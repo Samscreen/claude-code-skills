@@ -22,9 +22,9 @@ jobs:
           persist-credentials: false
 
       - name: Set up uv
-        uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
         with:
-          version: "0.13.8"
+          version: "0.13.10"
 
       - name: Install from the lockfile, failing on drift
         run: uv sync --locked
@@ -77,6 +77,10 @@ jobs:
       - name: Check skills and catalog
         run: uv run skillcheck .
 
+      # The repository's own steward skill, as other repositories check theirs.
+      - name: Check the repository's own skills
+        run: uv run skillcheck --project
+
       # ShellCheck comes from the locked dev group; pwsh is on GitHub's Ubuntu image. A tool
       # that's missing fails the step rather than passing what it couldn't check.
       - name: Run every example in the skills under its language's tool
@@ -118,7 +122,7 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
 
-      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version: "1.27"
           cache: false

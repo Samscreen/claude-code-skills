@@ -6,6 +6,15 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- `house-style`'s shipped prose workflow and `prose-check` pin Vale v3.29.0, which finds nothing
+  new in this repository's Markdown.
+
+
+- A source on a host whose pages a script can't read, starting with the SOLIDWORKS API help,
+  is checked by hand like a PDF, instead of failing every week.
+
 ### Added
 
 - `business-apps` gains three modules, rebuilt from the owner's old `excel-master` and
@@ -25,6 +34,20 @@ Notable changes to this repository. The format follows
   say which examples haven't run on a named release. Three Excel modules are planned:
   `excel-modeling`, `power-query-and-dax` and `office-scripts-and-add-ins`.
 
+- `skillcheck --project` checks a repository's own skills, in its `.claude/skills/`, by every
+  rule but the catalog's, so a repository runs one command in CI with no finding expected. The
+  reporting section and the rationale file are optional there; a section still holding the
+  placeholder fails. It works alone or with `--due`, `--verify`, `--examples`, `--triggers` and
+  `--tries`, and this repository's CI runs it on its own steward skill.
+- A draft skill is marked `metadata: {status: "draft"}`. `skillcheck` names each draft in its
+  summary without failing, and fails the word DRAFT in a description or title, and any other
+  status. What ends a draft is in `docs/authoring-a-skill.md` and `pr-stewardship`.
+- `skillcheck` warns of a script in a skill's `scripts/` that no file in the repository's
+  `tests/` or `test/` names or imports. A warning fails nothing.
+- `pr-stewardship`: a steward skill is checked in CI with `skillcheck --project`, its scripts
+  tested in the repository's suite, and a draft marked in `metadata`. The steward template
+  starts as a draft.
+
 - Lessons from an AI-written compendium, each checked at its source, in four modules: a list
   passed with `shell=True` (`python-security`), a scanner gate that ignores the exit code
   (`test-gates`), token audience and passthrough for MCP servers (`secure-coding`), and a
@@ -35,11 +58,6 @@ Notable changes to this repository. The format follows
 
 - `skillcheck --verify` no longer stops the whole run when a source's retry reaches a PDF; that
   quote is left to be checked by hand, as a PDF's always was.
-
-### Changed
-
-- A source on a host whose pages a script can't read, starting with the SOLIDWORKS API help,
-  is checked by hand like a PDF, instead of failing every week.
 
 ## [0.1.37] - 2026-11-25
 
