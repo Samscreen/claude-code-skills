@@ -35,7 +35,7 @@ freshness run and the release workflow both run it.
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 219 |
+| Markdown | 220 |
 | JSON | 90 |
 | Python | 63 |
 | YAML | 25 |
@@ -65,7 +65,7 @@ skillcheck 0.0.0 (this repository's checks)
 ├── pytest 9.2.0 (dev)
 │   ├── colorama 0.4.6 (dev; only when sys_platform == 'win32')
 │   ├── iniconfig 2.3.1 (dev)
-│   ├── packaging 26.3 (dev)
+│   ├── packaging 26.4 (dev)
 │   ├── pluggy 1.7.0 (dev)
 │   └── pygments 2.21.0 (dev)
 ├── pytest-cov 7.1.0 (dev)
@@ -75,7 +75,7 @@ skillcheck 0.0.0 (this repository's checks)
 ├── pyyaml 6.0.4
 ├── ruff 0.17.6 (dev)
 ├── shellcheck-py 0.11.0.1 (dev)
-└── zizmor 1.32.0 (dev)
+└── zizmor 1.33.1 (dev)
 ```
 
 ## Node packages
@@ -85,15 +85,15 @@ plugins ship.
 
 ```text
 package.json
-└── @anthropic-ai/claude-code 2.1.330 (dev)
-    ├── @anthropic-ai/claude-code-darwin-arm64 2.1.330 (dev; optional)
-    ├── @anthropic-ai/claude-code-darwin-x64 2.1.330 (dev; optional)
-    ├── @anthropic-ai/claude-code-linux-arm64 2.1.330 (dev; optional)
-    ├── @anthropic-ai/claude-code-linux-arm64-musl 2.1.330 (dev; optional)
-    ├── @anthropic-ai/claude-code-linux-x64 2.1.330 (dev; optional)
-    ├── @anthropic-ai/claude-code-linux-x64-musl 2.1.330 (dev; optional)
-    ├── @anthropic-ai/claude-code-win32-arm64 2.1.330 (dev; optional)
-    └── @anthropic-ai/claude-code-win32-x64 2.1.330 (dev; optional)
+└── @anthropic-ai/claude-code 2.1.332 (dev)
+    ├── @anthropic-ai/claude-code-darwin-arm64 2.1.332 (dev; optional)
+    ├── @anthropic-ai/claude-code-darwin-x64 2.1.332 (dev; optional)
+    ├── @anthropic-ai/claude-code-linux-arm64 2.1.332 (dev; optional)
+    ├── @anthropic-ai/claude-code-linux-arm64-musl 2.1.332 (dev; optional)
+    ├── @anthropic-ai/claude-code-linux-x64 2.1.332 (dev; optional)
+    ├── @anthropic-ai/claude-code-linux-x64-musl 2.1.332 (dev; optional)
+    ├── @anthropic-ai/claude-code-win32-arm64 2.1.332 (dev; optional)
+    └── @anthropic-ai/claude-code-win32-x64 2.1.332 (dev; optional)
 ```
 
 ## GitHub Actions
