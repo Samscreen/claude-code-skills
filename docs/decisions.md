@@ -6,6 +6,18 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-11-30 — Standard v0.52.1: Scorecard's twenty checks, and what its score is associated with
+
+- **Asked, by the owner:** "approved" (2026-11-30), of F171, proposed when R21b was filed.
+- **Changed:** the standard's two counts of Scorecard's checks read twenty, from its own
+  `checks.md`, read 2026-11-30, whose twenty headings carry no experimental mark. R21b's
+  "18" came from a paper describing one configuration. The caveat now cites `arXiv:2504.14026`:
+  across 145K npm packages, adopted practices were associated with 5.2 fewer vulnerabilities,
+  quoted from its abstract on 2026-11-30. R21b's earlier 2,422-package study, said to find the
+  reverse, isn't on that page, so it isn't cited.
+- **Applied on its own,** as the standard's changes are, with its version history and the
+  skill's stated version and file hash.
+
 ## 2026-11-30 — R24 taken in: `actions-security` keeps the cache and the publish token apart
 
 - **Received:** research R24 (supply chain: installing, verifying, publishing and scanning), run

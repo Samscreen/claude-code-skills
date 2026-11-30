@@ -2,9 +2,9 @@
 name: project-bootstrap-and-audit
 description: "Re-runnable configuration standard for one maintainer. A skill whose procedure is its SKILL.md, with this file and the other references read in ranges rather than end to end, that proposes changes to itself at the approval gate. Chooses a language and a shape for something new, sets up the repository, retrofits an existing one, or audits configuration that already exists — against a two-axis stakes model and ten dimensions, then sequences what is left. Emits a fixed schema so two runs on the same repository produce comparable output. Folds in file governance, the release and deploy currency gate, secret handling, licensing, and cross-repository contracts. Stops at a hard approval gate before changing anything."
 metadata:
-  version: "0.52.0"
-  updated: "2026-11-17"
-  supersedes: "0.51.0"
+  version: "0.52.1"
+  updated: "2026-11-30"
+  supersedes: "0.52.0"
   reading: "Read in ranges. Start at the skill's SKILL.md, whose routing table names the sections each job takes."
   absorbs: "REPO-RECON.md, TEST-PROCEDURE.md, the standalone test procedure for this file — all deleted, their content is below"
   standards_repo: "<asked at the Phase 3 wait, recorded in the Phase 0 block — none is a valid answer>"
@@ -248,7 +248,7 @@ pinning anything — and check what answered you, per the probe rule above.**
 
 | Standard | What it already covers | Where this file defers to it |
 |---|---|---|
-| **OpenSSF Scorecard** | Nineteen automated supply-chain and process checks, runnable as a workflow | Dimension 8, and parts of 6 and 7 |
+| **OpenSSF Scorecard** | Twenty automated supply-chain and process checks, runnable as a workflow | Dimension 8, and parts of 6 and 7 |
 | **OpenSSF Best Practices Badge** | Self-attested practices a scanner cannot detect | A T3 project with external users |
 | **MADR** (4.x) | A published decision-record format, minimal and full variants | Dimension 10 |
 | **Keep a Changelog**, **Semantic Versioning**, a commit grammar: **Conventional Commits** or *area: summary* | Changelog shape, version meaning, commit grammar | Dimension 10 |
@@ -1870,12 +1870,13 @@ dependency lockfile isn't rated on SHA pins, since the lockfile pins more. Where
 feature is acceptable, a lockfile may be offered as `optional`.
 
 **Do not re-derive supply-chain hygiene from first principles.** OpenSSF Scorecard already
-specifies and automates nineteen checks over exactly this ground — pinned dependencies,
+specifies and automates twenty checks over exactly this ground — pinned dependencies,
 dependency update tooling, signed releases, dangerous workflows, token permissions, branch
 protection — and runs as a workflow. Where the repository would benefit, **propose Scorecard
 rather than writing an equivalent by hand**, and cite it instead of inventing thresholds.
-Its own caveat travels with it: the score measures process, and published work found no clean
-correlation between a high score and fewer vulnerabilities. It is a hygiene signal, not a
+Its own caveat travels with it: the score measures process. Across 145K npm packages, adopted
+practices were associated with 5.2 fewer vulnerabilities and faster fixes (`arXiv:2504.14026`),
+an association, not proof that a high-scoring package is safe. It is a hygiene signal, not a
 security guarantee, and saying so is part of proposing it.
 
 **Inbound license allowlist:** MIT/BSD/Apache/ISC fine · MPL/LGPL fine · GPL fine **with a
@@ -4691,6 +4692,11 @@ development is for. Versions 1.0.0 through 1.12.1 are the same content as 0.1.0 
 records are append-only and are not edited for this.
 
 ## Entries
+
+**0.52.1**: **one correction**, F171, approved by the owner on 2026-11-30 after R21b: OpenSSF
+Scorecard runs twenty checks, by its own `checks.md`, not nineteen; and its caveat no longer says
+published work found no correlation, since a study of 145K npm packages found adopted practices
+associated with 5.2 fewer vulnerabilities and faster fixes. It stays a hygiene signal.
 
 **0.52.0**: **one change**, F170, which the owner asked for on 2026-11-17: where a run's report
 is kept follows who owns the audited repository. A personal repository's report stays in that
