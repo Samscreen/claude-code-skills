@@ -6,6 +6,27 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-11-30 — `model-choice` planned, and R31 written for it and `agent-harness`
+
+- **Asked, by the owner:** after attaching a reference document on a hybrid local and cloud
+  stack, "i like your recommendation of a new module", and to consolidate the research needed
+  "to as few research sessions as possible" (2026-11-30).
+- **Planned:** `model-choice` in `agent-engineering`: choosing a local or hosted model per
+  task, what may leave the machine under each provider's terms, open-weight licenses, sizing
+  hardware, running local model servers safely, and routing. Routing moves to it from
+  `agent-harness`, which keeps the tool loop, its limits, state, approval and verifiers. A new
+  module, not a skill: new coverage of agent work, which `agent-engineering` already holds.
+- **One run for both:** R31 asks for `model-choice` first and `agent-harness` second, so one
+  session serves the whole document. The document's claims, unsourced, are its "What we
+  believe", with the compendium intake's LangGraph and cascade leads. MCP's revision and
+  OWASP's agentic list stay with R01b, and privacy law with R18, so nothing is asked twice.
+- **Left out:** the document's voice, image and video pipelines. No module plans them, and the
+  compendium intake already found its video and speech code broken (`moviepy.editor`, Google's
+  speech API); they wait until a task needs them. Its MCP and agent-security section is
+  `ai-agent-security`'s, shipped from R01, and R01b takes what changed.
+- **Kept outside the repository:** the document itself, which is the owner's. Its claims travel
+  in R31's prompt, and nothing in a skill rests on it until R31 checks it.
+
 ## 2026-11-30 — `security`'s `supply-chain-security`, built from R24 and R21b
 
 - **Asked, by the owner:** "start building" (2026-11-30), once R24 and R21b were filed.
