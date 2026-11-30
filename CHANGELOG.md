@@ -6,6 +6,8 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.39] - 2026-11-30
+
 ### Added
 
 - `business-apps` gains three modules, rebuilt from the owner's old `excel-master` and

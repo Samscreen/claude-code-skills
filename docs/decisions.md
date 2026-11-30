@@ -44,6 +44,12 @@ the last section lists each that still stands or is cited.
   own skills and in the organization library's inventory. Nothing else there depends on them.
   This merges after the owner deletes them.
 
+- **Released as 0.1.39,** with wave 3: `coding`'s `vba-coding` and `business-apps`'
+  `excel-master`, `epicor-kinetic` and `solidworks-automation`, merged on the owner's word of
+  2026-11-30 after the owner deleted the old `vba-coding`, `excel-master` and `epicor-bpm` from
+  claude.ai. `src/skillcheck/core/` is unchanged since 0.1.38, so that release's mutation run
+  stands.
+
 ## 2026-11-26 — Wave 3 in `coding`: `vba-coding`
 
 - **Asked, by the owner:** "do what you can on public", and that every old skill a new one
