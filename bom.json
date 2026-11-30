@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:0cf3f668-f642-50bf-8680-903f96937f9c",
+  "serialNumber": "urn:uuid:48b49e80-6e1e-596f-bfaa-505e4ff084c8",
   "version": 1,
   "metadata": {
     "tools": {
@@ -33,11 +33,11 @@
       "properties": [
         {
           "name": "claude-code-skills:language",
-          "value": "Markdown: 220 file(s)"
+          "value": "Markdown: 222 file(s)"
         },
         {
           "name": "claude-code-skills:language",
-          "value": "JSON: 90 file(s)"
+          "value": "JSON: 91 file(s)"
         },
         {
           "name": "claude-code-skills:language",
@@ -692,7 +692,7 @@
           "properties": [
             {
               "name": "claude-code-skills:fact-source",
-              "value": "learn.microsoft.com: 81 fact(s)"
+              "value": "learn.microsoft.com: 95 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -756,6 +756,10 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "devblogs.microsoft.com: 7 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "www.rfc-editor.org: 7 fact(s)"
             },
             {
@@ -777,10 +781,6 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "cwe.mitre.org: 5 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "devblogs.microsoft.com: 5 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1113,6 +1113,10 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "support.apple.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "support.microsoft.com: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
