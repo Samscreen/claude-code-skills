@@ -69,7 +69,7 @@ research. These rules are that structure.
 | `testing` | `engineering` | Writing, reviewing or fixing tests, and choosing a test strategy | shipped |
 | `architecture` | `engineering` | Laying out a repository: where each file and folder goes (planned: designing systems, APIs and plans, and modernizing old code) | shipped |
 | `data` | `engineering` | SQL, schemas, migrations, indexes and transactions | planned |
-| `security` | `engineering` | Threat models, authentication, authorization and cryptography (planned: dependencies and the supply chain, privacy and licenses) | shipped |
+| `security` | `engineering` | Threat models, authentication, authorization, cryptography, dependencies and the supply chain (planned: privacy and licenses) | shipped |
 | `agent-engineering` | `engineering` | Building skills and agent context files, agents reviewing each other, and defending agents against injection | shipped |
 | `operations` | `engineering` | Running, troubleshooting or hardening Windows Server, Linux, containers and networks, and reading their logs and crash dumps (planned: cloud) | shipped |
 | `business-apps` | `engineering` | Automating or extending Excel, Word, Epicor Kinetic and SOLIDWORKS (shipped: Word, Excel from code, Epicor Kinetic, SOLIDWORKS; planned: workbook modeling, Power Query and DAX, Office Scripts and add-ins) | shipped |
