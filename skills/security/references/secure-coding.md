@@ -60,6 +60,10 @@ party, or changes sign-in, permissions or cryptography.
 - **Authorization:** one central check. Scope each lookup to what the caller may reach, such as
   the owner's ID in the query, and test that a second user is refused. A URL the server fetches
   for a user is access control too: the 2025 Top 10 puts SSRF in A01 (fact `sec-a01`).
+- **A service that takes bearer tokens accepts only those issued for it,** by their audience,
+  and never forwards a caller's token to the API behind it. The MCP specification requires
+  both of an MCP server (fact `sec-mcp-token-audience`), and advises the fewest scopes up
+  front, raised when a tool first needs more.
 
 ### Cryptography, randomness and secrets
 
@@ -176,6 +180,7 @@ holds the keys. A09:2025 names both. The cost is storage, and a review of each l
 | `sec-go-mlkem` | Go's hybrid TLS default needs no curve list | [Go 1.24](https://go.dev/doc/go1.24) | "enabled by default when Config.CurvePreferences is nil." | 2026-11-11 | 2027-02-11 |
 | `sec-csprng` | A PRNG is never for security | [OWASP](https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html) | "they must not be used for anything security critical" | 2026-11-11 | 2027-05-11 |
 | `sec-logging` | What to log, and leave out | [OWASP](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html) | "Authentication successes and failures" and "Access tokens" and "Authentication passwords" | 2026-11-11 | 2027-05-11 |
+| `sec-mcp-token-audience` | An MCP server accepts only tokens issued for it, and passes none through | [MCP security best practices](https://modelcontextprotocol.io/specification/latest/basic/security_best_practices) | "accept any tokens that were not explicitly issued for the MCP server" and "Token passthrough is explicitly forbidden" | 2026-11-30 | 2027-02-28 |
 | `sec-a10` | Fail closed | [A10:2025](https://owasp.org/Top10/2025/A10_2025-Mishandling_of_Exceptional_Conditions/) | "also known as failing closed" | 2026-11-11 | 2027-05-11 |
 
 ## Sources
@@ -189,3 +194,4 @@ holds the keys. A09:2025 names both. The cost is storage, and a review of each l
 | [NIST SP 800-63B-4](https://pages.nist.gov/800-63-4/sp800-63b/authenticators/) | Password rules | NIST publication: our own words, short quotes |
 | [Threat Modeling Manifesto](https://www.threatmodelingmanifesto.org/) | The four questions | CC BY 4.0: quoted with attribution |
 | [Go 1.24 release notes](https://go.dev/doc/go1.24) | Hybrid key exchange | Not stated on the page: a short quote |
+| [MCP specification](https://modelcontextprotocol.io/specification/latest) | Token audience and passthrough | Apache-2.0, MIT and CC BY 4.0: short quotes |

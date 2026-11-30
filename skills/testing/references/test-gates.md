@@ -91,6 +91,9 @@ absent? If it can only fail then, it's an indicator, not a score.
 - **A sweep over a computed list with no floor.** An empty list passes. Assert a minimum count.
 - **Reading every non-zero exit from a tool the check calls as "nothing found".** Many tools
   exit one way for no match and another for an error. Mixing them up passes a missing file.
+- **A scanner gate that looks for a key its report doesn't have, and ignores the exit code.**
+  It passes every finding. Gate on the documented exit code: Snyk Code's is 1 for findings and
+  3 when it found nothing to scan (fact `tg-snyk-exit`). Plant a finding and see it fail.
 - **Comparing the first 16 characters of a hash,** or a cited file with its manifest row while
   never reading the hash beside the citation. A changed hash passes both. Compare every field,
   whole.
@@ -134,7 +137,9 @@ Severity uses the standard's status words.
   checker cut two hashes to 16 characters; another never read the hash a record wrote beside its
   citation; a diff tool said "unchanged" over the commit that added a flag, because a row filter
   skipped its row; two probes found tests that couldn't fail. L56 adds four more, listed under
-  Rules. Each would have failed one case above.
+  Rules. Each would have failed one case above. An AI-written verifier (intake of 2026-11-30)
+  lost its scanners' arguments to a shell and failed every change; fixed, it read a key the
+  report lacks and would pass every one.
 - **What others do, and why:** project-bootstrap-and-audit's standard, in dimension 5,
   *Testing and verification*, rates gates this way in an audit: prove a gate by mutating what it
   guards, run it against the parent commit, and treat "couldn't check" as a third outcome that
@@ -208,6 +213,7 @@ Practices and behavior, each named elsewhere in this module by its ID.
 | `tg-mutation-diff` | Google runs mutation testing on changed code only, during code review | [Practical Mutation Testing at Scale](https://arxiv.org/abs/2102.11378) | "Mutation testing is done incrementally, mutating only changed code during code review, rather than the entire code base" | 2026-11-10 | 2027-05-10 |
 | `tg-arid-lines` | Google mutates only changed lines that are covered and not arid, meaning uninteresting | [State of Mutation Testing at Google](https://research.google.com/pubs/archive/46584.pdf) | "Only lines affected by the diff under review that are covered and are not arid are mutated." | 2026-11-10 | 2027-05-10 |
 | `tg-eval-unscored` | In a two-arm `claude plugin eval` run, a grader that can't pass without the plugin is left out of the score in both arms | [Plugin evals](https://code.claude.com/docs/en/plugin-evals) | "A check like \"the skill was invoked\" can never pass without the plugin" and "Claude Code excludes such graders from the score in both arms" | 2026-11-10 | 2027-02-10 |
+| `tg-snyk-exit` | `snyk code test` exits 0 with no issues, 1 with issues, 2 on failure, 3 with no supported projects | [Snyk CLI: code test](https://docs.snyk.io/developer-tools/snyk-cli/commands/code-test) | "action_needed (scan completed), vulnerabilities found" and "failure, no supported projects detected" | 2026-11-30 | 2027-02-28 |
 
 ## Sources
 
@@ -215,6 +221,7 @@ Practices and behavior, each named elsewhere in this module by its ID.
 |---|---|---|
 | [Practical Mutation Testing at Scale](https://arxiv.org/abs/2102.11378), Petrović and others | Mutation testing on the diff, at review | arXiv's non-exclusive distribution license: facts in our own words, short quotes |
 | [State of Mutation Testing at Google](https://research.google.com/pubs/archive/46584.pdf), Petrović and Ivanković, ICSE-SEIP 2018 | Arid lines | Copyright held by the authors: facts in our own words, short quotes |
+| [Snyk CLI: code test](https://docs.snyk.io/developer-tools/snyk-cli/commands/code-test) | A scanner's exit codes | Snyk's documentation, no license stated: a short quote |
 | [Claude Code docs: plugin evals](https://code.claude.com/docs/en/plugin-evals) | Graders left out of the score | Anthropic's documentation, restricted: facts in our own words, short quotes |
 | project-bootstrap-and-audit's standard, dimension 5 | How an audit rates gates | This repository's own, Apache-2.0 |
 | Live repositories audited for this repository, unnamed here (L1, L5 to L10, L31, L56) | The cases behind each rule | Observed practice, in our own words |
