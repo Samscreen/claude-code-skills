@@ -3,7 +3,7 @@ name: security
 description: "Software security: threat models, authentication and sessions, authorization, cryptography, secrets, security events, OWASP, CWE. Read it before building or reviewing anything handling users, data or keys, and before answering a question about it."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-11-11"
+  reviewed: "2026-11-30"
 ---
 
 # Security

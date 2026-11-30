@@ -17,17 +17,17 @@ freshness run and the release workflow both run it.
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
 | `standards` | 0.1.37 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.0 |
-| `engineering` | 0.1.37 | Apache-2.0 | `agent-engineering` | reviewed 2026-11-11 |
+| `engineering` | 0.1.37 | Apache-2.0 | `agent-engineering` | reviewed 2026-11-30 |
 | `engineering` | 0.1.37 | Apache-2.0 | `architecture` | reviewed 2026-11-11 |
 | `engineering` | 0.1.37 | Apache-2.0 | `business-apps` | reviewed 2026-11-24 |
-| `engineering` | 0.1.37 | Apache-2.0 | `coding` | reviewed 2026-11-16 |
+| `engineering` | 0.1.37 | Apache-2.0 | `coding` | reviewed 2026-11-30 |
 | `engineering` | 0.1.37 | Apache-2.0 | `git-workflows` | reviewed 2026-11-24 |
 | `engineering` | 0.1.37 | Apache-2.0 | `house-style` | reviewed 2026-11-16 |
 | `engineering` | 0.1.37 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
 | `engineering` | 0.1.37 | Apache-2.0 | `operations` | reviewed 2026-11-11 |
 | `engineering` | 0.1.37 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-11-16 |
-| `engineering` | 0.1.37 | Apache-2.0 | `security` | reviewed 2026-11-11 |
-| `engineering` | 0.1.37 | Apache-2.0 | `testing` | reviewed 2026-11-16 |
+| `engineering` | 0.1.37 | Apache-2.0 | `security` | reviewed 2026-11-30 |
+| `engineering` | 0.1.37 | Apache-2.0 | `testing` | reviewed 2026-11-30 |
 | `engineering` | 0.1.37 | Apache-2.0 | `user-experience` | reviewed 2026-11-16 |
 | `engineering` | 0.1.37 | Apache-2.0 | `visual-design` | reviewed 2026-11-16 |
 
@@ -35,7 +35,7 @@ freshness run and the release workflow both run it.
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 219 |
+| Markdown | 220 |
 | JSON | 90 |
 | Python | 63 |
 | YAML | 25 |
@@ -130,7 +130,7 @@ again.
 | Skill | Source | Facts |
 |---|---|---|
 | `project-bootstrap-and-audit` | no dated facts | — |
-| `agent-engineering` | code.claude.com | 27 |
+| `agent-engineering` | code.claude.com | 28 |
 | `agent-engineering` | arxiv.org | 8 |
 | `agent-engineering` | agentskills.io | 5 |
 | `agent-engineering` | raw.githubusercontent.com | 3 |
@@ -172,7 +172,7 @@ again.
 | `business-apps` | api.libreoffice.org | 1 |
 | `business-apps` | committee.iso.org | 1 |
 | `coding` | learn.microsoft.com | 81 |
-| `coding` | docs.python.org | 37 |
+| `coding` | docs.python.org | 38 |
 | `coding` | raw.githubusercontent.com | 26 |
 | `coding` | nodejs.org | 19 |
 | `coding` | cheatsheetseries.owasp.org | 18 |
@@ -433,6 +433,7 @@ again.
 | `security` | owasp.org | 6 |
 | `security` | cwe.mitre.org | 1 |
 | `security` | go.dev | 1 |
+| `security` | modelcontextprotocol.io | 1 |
 | `security` | pages.nist.gov | 1 |
 | `security` | www.threatmodelingmanifesto.org | 1 |
 | `testing` | arxiv.org | 10 |
@@ -459,6 +460,7 @@ again.
 | `testing` | developer.apple.com | 1 |
 | `testing` | docs.cypress.io | 1 |
 | `testing` | docs.pact.io | 1 |
+| `testing` | docs.snyk.io | 1 |
 | `testing` | factoryboy.readthedocs.io | 1 |
 | `testing` | github.com | 1 |
 | `testing` | go.dev | 1 |
