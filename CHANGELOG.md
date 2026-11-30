@@ -6,6 +6,16 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- `coding`'s `vba-coding` module, rebuilt from the owner's old `vba-coding` skill, every topic
+  of which was read and either rebuilt, dropped with its reason or moved: one handler and one
+  cleanup per entry point, saved and restored `Application` settings, arrays over cell loops,
+  late and early binding, 64-bit `PtrSafe` and `LongPtr`, VBScript's removal and the built-in
+  `RegExp`, blocked macros and trusted locations, DAO parameters, and when to choose Office
+  Scripts, Python in Excel or PowerShell instead. Its examples are not yet run on a named
+  Office build. `coding`'s description now names VBA.
+
 ## [0.1.38] - 2026-11-30
 
 ### Changed
@@ -18,14 +28,6 @@ Notable changes to this repository. The format follows
   is checked by hand like a PDF, instead of failing every week.
 
 ### Added
-
-- `coding`'s `vba-coding` module, rebuilt from the owner's old `vba-coding` skill, every topic
-  of which was read and either rebuilt, dropped with its reason or moved: one handler and one
-  cleanup per entry point, saved and restored `Application` settings, arrays over cell loops,
-  late and early binding, 64-bit `PtrSafe` and `LongPtr`, VBScript's removal and the built-in
-  `RegExp`, blocked macros and trusted locations, DAO parameters, and when to choose Office
-  Scripts, Python in Excel or PowerShell instead. Its examples are not yet run on a named
-  Office build. `coding`'s description now names VBA.
 
 - `skillcheck --project` checks a repository's own skills, in its `.claude/skills/`, by every
   rule but the catalog's, so a repository runs one command in CI with no finding expected. The
