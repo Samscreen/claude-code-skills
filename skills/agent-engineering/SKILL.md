@@ -3,7 +3,7 @@ name: agent-engineering
 description: "AI agents: AGENTS.md and CLAUDE.md, settings and hooks, Agent Skills, prompt injection and permissions, agents reviewing each other. Read it before setting up, securing or reviewing agents, and before answering any question about them."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-11-11"
+  reviewed: "2026-11-30"
 ---
 
 # Agent engineering

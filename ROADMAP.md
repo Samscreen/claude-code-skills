@@ -91,6 +91,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `skill-builder` | `agent-engineering` | Design, write, test and tune a skill | shipped | core | done |
 | `agent-context-files` | `agent-engineering` | AGENTS.md, CLAUDE.md, rules, settings, hooks, subagents, MCP, other agents' files | shipped | core | R01, R01b |
 | `review-loops` | `agent-engineering` | Agent sessions in two repositories reviewing each other's work: the few rules that end rounds, the ones that cost more than they caught, and where agents have to stop for a person | shipped | core | R26, R01b |
+| `agent-harness` | `agent-engineering` | Building an agent of your own on a framework or SDK: the tool loop and its step and spending limits, state and checkpoints, routing between a local and a hosted model, a verifier that feeds failures back | planned | standard | none yet: leads in `research/runs/2026-11-30-compendium-intake.md` |
 
 ### B. Engineering practice, for every language
 

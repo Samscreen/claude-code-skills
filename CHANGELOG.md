@@ -16,6 +16,12 @@ Notable changes to this repository. The format follows
   Scripts, Python in Excel or PowerShell instead. Its examples are not yet run on a named
   Office build. `coding`'s description now names VBA.
 
+- Lessons from an AI-written compendium, each checked at its source, in four modules: a list
+  passed with `shell=True` (`python-security`), a scanner gate that ignores the exit code
+  (`test-gates`), token audience and passthrough for MCP servers (`secure-coding`), and a
+  worktree for each parallel helper (`agent-context-files`). A planned `agent-harness` module
+  holds the rest of its leads.
+
 ### Fixed
 
 - `skillcheck --verify` no longer stops the whole run when a source's retry reaches a PDF; that

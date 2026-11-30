@@ -29,6 +29,31 @@ the last section lists each that still stands or is cited.
   the organization library's inventory. The old `excel-master` names it and goes with
   `business-apps`' wave 3. This merges after the owner deletes it.
 
+## 2026-11-30 — An AI-written compendium, taken in as a lead
+
+- **Asked, by the owner:** fold a Word file sent on 2026-11-30 into the skills as a research
+  lead: check each claim at its source, fold in what holds up, and drop and list the rest. The
+  file is "The Master Compendium of Hybrid Intelligence, Agentic Engineering, and Archival Media
+  Preservation", v5.0, AI-generated, citing no sources.
+- **Checked:** 39 claims at primary sources, and its code run where it could be: 17 held, 12
+  were wrong in whole or part, 7 couldn't be checked, and 3 were left to modules that already
+  cover them. The table is in `research/runs/2026-11-30-compendium-intake.md`.
+- **Folded in, each in the module's own words with a fact checked that day:** a list passed with
+  `shell=True` (`python-security`); a scanner gate that reads a key its report lacks and ignores
+  the exit code (`test-gates`); a service accepts only tokens issued for it and forwards none,
+  from the MCP specification (`secure-coding`); a worktree for each parallel helper that edits
+  (`agent-context-files`). A planned `agent-harness` module in `agent-engineering` takes the
+  leads on building an agent on a framework, LangGraph's default step limit of 10,007 among them.
+- **Chosen:** the record keeps a paraphrase of each claim and none of the document's text,
+  departing from `research/README.md`'s step 3, which files a result's original under its table.
+  Rejected: filing the text, since its origin and license are unknown and this repository is
+  public. Nothing of its code was copied.
+- **Dropped:** the self-help framework, out of scope; the hardware guide, unsourced and
+  inconsistent; tool signing, which the specification doesn't name, and description scanning,
+  which OWASP says can't reliably stop injection; the Schemathesis option change, for want of room in
+  `testing-patterns`. Its CD-ripping and vinyl claims were checked and reported to the owner's
+  session for the project they serve, since no audio skill lives here.
+
 ## 2026-11-26 — Sources a script can't read are checked by hand
 
 - **Why:** the `solidworks-automation` module, built for wave 3, rests on the SOLIDWORKS API

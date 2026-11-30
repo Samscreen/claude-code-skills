@@ -105,6 +105,9 @@ def upload_path(name: str) -> Path:
 
 - **`subprocess.run(f"convert {name}", shell=True)`, or `["sh", "-c", f"convert {name}"]`.**
   The input becomes shell syntax. Pass a list that runs `convert` itself.
+- **A list with `shell=True`, such as `subprocess.run(["ls", folder], shell=True)`.** On POSIX
+  the items after the first go to the shell, not the program (fact `py-subprocess-list-shell`):
+  this lists the current directory and exits 0, so a gate built on it passes. Drop the shell.
 - **`yaml.load` or `pickle.loads` on an upload, a request or a cache others can write.** Both
   can run code. Use `yaml.safe_load`, and JSON instead of pickle.
 - **`f"SELECT … WHERE name = '{name}'"` passed to `execute`,** which lets the input rewrite the
@@ -183,6 +186,7 @@ Each named by its ID, here or in `python-coding`.
 | `py-sql-params` | `sqlite3`'s docs warn against queries built from strings | [sqlite3](https://docs.python.org/3/library/sqlite3.html) | "as they are vulnerable to SQL injection attacks" | 2026-10-26 | 2027-10-26 |
 | `py-secrets` | `random` is for modeling, `secrets` for security | [secrets](https://docs.python.org/3/library/secrets.html) | "designed for modelling and simulation, not security or cryptography" and "the most secure source of randomness that your operating system provides" | 2026-10-26 | 2027-10-26 |
 | `py-subprocess-shell` | With `shell=True`, quoting input is the caller's job, and on Windows a batch file runs in a shell regardless | [subprocess](https://docs.python.org/3/library/subprocess.html) | "it is the application's responsibility to ensure that all whitespace and metacharacters are quoted appropriately" and "may be launched by the operating system in a system shell regardless of the arguments passed to this library." | 2026-10-26 | 2027-10-26 |
+| `py-subprocess-list-shell` | With `shell=True` on POSIX, a list's items after the first are the shell's arguments | [subprocess](https://docs.python.org/3/library/subprocess.html) | "any additional items will be treated as additional arguments to the shell itself" | 2026-11-30 | 2027-11-30 |
 | `py-eval` | `eval` runs arbitrary code | [Built-in functions](https://docs.python.org/3/library/functions.html) | "Calling it with untrusted user-supplied input will lead to security vulnerabilities." | 2026-10-26 | 2027-10-26 |
 | `py-literal-eval` | `ast.literal_eval` isn't recommended for untrusted data | [ast](https://docs.python.org/3/library/ast.html) | "Calling it on untrusted data is thus not recommended." | 2026-10-26 | 2027-10-26 |
 | `py-pickle` | Unpickling can run code | [pickle](https://docs.python.org/3/library/pickle.html) | "The pickle module is not secure. Only unpickle data you trust." | 2026-10-26 | 2027-10-26 |
