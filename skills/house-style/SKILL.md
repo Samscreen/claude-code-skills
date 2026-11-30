@@ -3,7 +3,7 @@ name: house-style
 description: "Prose and Markdown in one house style: the answer first, plain words, facts with sources, American spelling; ships a Vale style. Read it before writing a README, docs, records, changelogs, pull requests or reports, and before any question on style."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-11-16"
+  reviewed: "2026-11-30"
 ---
 
 # House style

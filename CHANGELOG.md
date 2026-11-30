@@ -6,6 +6,15 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- `house-style`'s shipped prose workflow and `prose-check` pin Vale v3.29.0, which finds nothing
+  new in this repository's Markdown.
+
+
+- A source on a host whose pages a script can't read, starting with the SOLIDWORKS API help,
+  is checked by hand like a PDF, instead of failing every week.
+
 ### Added
 
 - `skillcheck --project` checks a repository's own skills, in its `.claude/skills/`, by every
@@ -32,11 +41,6 @@ Notable changes to this repository. The format follows
 
 - `skillcheck --verify` no longer stops the whole run when a source's retry reaches a PDF; that
   quote is left to be checked by hand, as a PDF's always was.
-
-### Changed
-
-- A source on a host whose pages a script can't read, starting with the SOLIDWORKS API help,
-  is checked by hand like a PDF, instead of failing every week.
 
 ## [0.1.37] - 2026-11-25
 
