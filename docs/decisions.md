@@ -27,6 +27,9 @@ the last section lists each that still stands or is cited.
   and the publishing job; one trigger evaluation added. No repository is named but TanStack's,
   a public incident and the source.
 - **Not run:** `--triggers actions-security`, which is run by hand only.
+- **Released as 0.1.40,** with the steward's private-pin step (#207) and R24's prompt fix
+  (#208). `src/skillcheck/core/` is unchanged since 0.1.38, so that release's mutation run
+  stands.
 
 ## 2026-11-30 — A release reaches claude.ai only through the private catalog
 

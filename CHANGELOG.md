@@ -6,6 +6,8 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.40] - 2026-11-30
+
 ### Changed
 
 - `actions-security` keeps the publish token in a job that only publishes, with `cache-mode:
