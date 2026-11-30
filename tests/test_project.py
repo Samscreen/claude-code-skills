@@ -117,6 +117,14 @@ def test_a_draft_project_skill_is_named_in_the_project_summary(project):
     assert ", 1 draft(s): steward, 0 finding(s)" in check_repository(project.root, True).summary()
 
 
+def test_several_drafts_are_listed_with_commas(project):
+    for name in ("alpha", "beta"):
+        project.skill(name, DEFAULT_FRONTMATTER.format(name=name) + DRAFT)
+    assert (
+        ", 2 draft(s): alpha, beta, 0 finding(s)" in check_repository(project.root, True).summary()
+    )
+
+
 def test_another_status_fires_alone(project):
     project.skill(
         "steward", DEFAULT_FRONTMATTER.format(name="steward") + "metadata:\n  status: wip\n"
@@ -207,6 +215,22 @@ def test_a_script_here_is_looked_for_in_this_repositorys_tests(repo):
     (repo.root / "tests").mkdir()
     (repo.root / "tests/test_wrap.py").write_text('SCRIPT = "wrap-check.sh"\n', encoding="utf-8")
     assert check_repository(repo.root).warnings == []
+
+
+def test_a_test_file_with_bytes_that_are_not_utf8_still_counts(project):
+    script(project.skill("steward"), "check_holds.py")
+    tests = project.root.parent / "tests"
+    tests.mkdir()
+    (tests / "test_steward.py").write_bytes(b"# caf\xe9\nfrom check_holds import main\n")
+    assert check_repository(project.root, project=True).warnings == []
+
+
+def test_only_code_files_in_tests_count_as_naming_a_script(project):
+    script(project.skill("steward"), "check_holds.py")
+    tests = project.root.parent / "tests"
+    tests.mkdir()
+    (tests / "notes.txt").write_text("check_holds.py is untested\n", encoding="utf-8")
+    assert [w.rule for w in check_repository(project.root, project=True).warnings] == ["scripts"]
 
 
 @pytest.mark.parametrize(

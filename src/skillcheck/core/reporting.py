@@ -55,7 +55,7 @@ def section(issues: str | None) -> str:
     return f"## {HEADING}\n\n{TEXT.format(issues=issues or UNKNOWN)}"
 
 
-def check(root: Path, skill_dir: Path, issues: str | None, add: Add, required: bool = True) -> None:
+def check(root: Path, skill_dir: Path, issues: str | None, add: Add, *, required: bool) -> None:
     """Hold the skill's section to the shared text.
 
     A repository's own skill (``required`` false) needn't carry the section: the session using it
