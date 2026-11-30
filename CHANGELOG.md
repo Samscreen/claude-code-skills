@@ -6,6 +6,8 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.38] - 2026-11-30
+
 ### Changed
 
 - `house-style`'s shipped prose workflow and `prose-check` pin Vale v3.29.0, which finds nothing
