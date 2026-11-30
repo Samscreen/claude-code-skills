@@ -128,7 +128,13 @@ as required too, whether or not the ruleset lists them yet.
     `docs/decisions.md`;
   - merge it, and wait for CI to pass on the merge commit;
   - dispatch `release.yml` with the version and that commit's full SHA;
-  - check the tag, the release page and `gh attestation verify` on one of its files.
+  - check the tag, the release page and `gh attestation verify` on one of its files;
+  - open a pull request in the private companion that moves both catalog plugins' `ref` and
+    `sha`, CI's `TOOLS_COMMIT` and the dependencies workflow's pin to the release, as that
+    repository's `AGENTS.md` says. claude.ai reads that catalog, not this one, so the release
+    reaches no chat until it merges: on 2026-11-30 a try of 0.1.39's `vba-coding` ran on
+    0.1.36 for that reason. Give the owner the claude.ai tries only once the marketplace shows
+    the new commit synced.
 - **Messages to another repository** go through the owner, as text or a file they send, and go
   out only after their pull request here is merged and green. Each carries the condition it
   depends on, such as "if the pull request is still open". Findings about another repository go

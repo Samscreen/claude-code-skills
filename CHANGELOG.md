@@ -6,6 +6,11 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- The steward's release steps end with the private companion's pin pull request, since
+  claude.ai reads that catalog and a release reaches no chat until the pin moves.
+
 ## [0.1.39] - 2026-11-30
 
 ### Added
