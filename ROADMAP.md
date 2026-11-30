@@ -106,7 +106,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `types` | `coding` | Static and gradual typing, strictness, type checkers, types at trust boundaries | shipped | core | R03, R03b |
 | `input-handling` | `coding` | Validation, sanitization and output encoding by context | shipped | core | R04, R04b |
 | `secure-coding` | `security` | OWASP Top 10, ASVS, CWE Top 25, authentication, cryptography, threat modeling | shipped | core | R04, R04b |
-| `supply-chain-security` | `security` | Dependencies, lockfiles, pinning, SBOMs, provenance, malicious and hallucinated packages | planned | core | R05, R21, R24, R21b |
+| `supply-chain-security` | `security` | Dependencies, lockfiles, pinning, SBOMs, provenance, malicious and hallucinated packages | shipped | core | R05, R21, R24, R21b |
 | `ai-agent-security` | `agent-engineering` | Prompt injection, permission design, secret exposure, MCP, skills as a supply chain, hidden Unicode | shipped | core | R01, R01b |
 | `error-handling` | `coding` | Failure classes, retries, timeouts, circuit breakers, causes per language, bulkheads | shipped | core | R07, R07b, R07d |
 | `error-responses` | `coding` | Errors that reach a person or a client: RFC 9457 problem details and each framework's defaults, honest status codes, and messages that say what happened and what to do | shipped | core | R07, R07d, R07f |
@@ -362,8 +362,9 @@ branch at `archive:2026-11-16/roadmap-lessons-taken-in.md`.
 - **L34, `api-patterns`:** where two sides validate the same value, they agree one rule on the
   same raw bytes, the stricter side's, and a property test runs one side's code against a port
   of the other's. A looser rule would have passed a code the other side's own report flagged.
-- **L51, `supply-chain-security`:** a build from source is pinned by the full commit SHA, the
-  commit it landed on is compared with that SHA, and a dirty tree stops the build. One app
+- **L51, `supply-chain-security`, taken in 2026-11-30, to the archive with the next batch:** a
+  build from source is pinned by the full commit SHA, the commit it landed on is compared with
+  that SHA, and a dirty tree stops the build. One app
   built a dependency at a 7-character prefix, never compared the full commit, and only warned
   on a dirty tree. An update is verified by provenance, not by a checksum published beside it,
   which anyone who can replace the file can replace too, and a downgrade is refused.
@@ -524,6 +525,12 @@ Applied since the archive was cut:
   reverse; asked for by the owner 2026-11-17.
 - **F171, in v0.52.1:** Scorecard runs twenty checks, not nineteen, and its caveat takes R21b's
   145K-package association with fewer vulnerabilities; approved 2026-11-30.
+
+Proposed, for the owner's approval:
+
+- **F172, planned:** dimension 8's hallucination rate cites `arXiv:2605.17062` at 4.62% to
+  6.10%; the paper's revised abstract, read 2026-11-30, says 3.6% to 5.0% of package mentions
+  after a live check against PyPI and npm.
 
 The owner asked for one more rule, researched before it's written:
 

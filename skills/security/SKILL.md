@@ -1,6 +1,6 @@
 ---
 name: security
-description: "Software security: threat models, authentication and sessions, authorization, cryptography, secrets, security events, OWASP, CWE. Read it before building or reviewing anything handling users, data or keys, and before answering a question about it."
+description: "Software security: threat models, authentication, authorization, cryptography, secrets, security events, the supply chain, OWASP, CWE. Read it before building or reviewing code handling users, data, keys or packages, and before any question about it."
 license: Apache-2.0
 metadata:
   reviewed: "2026-11-30"
@@ -16,8 +16,8 @@ correctly, and recording security events. Each language's dangerous calls are `c
 language security modules, and validating input and encoding output is `coding`'s
 `input-handling`; prompt injection and agent permissions are `agent-engineering`'s
 `ai-agent-security`. The standard rules on secrets (dimension 7) and dependencies
-(dimension 8); this skill cites those. Dependencies and the supply chain are a planned module,
-`supply-chain-security`, waiting for research.
+(dimension 8); this skill cites those. What code and agents do with dependencies is
+`supply-chain-security`.
 
 ## What applies to every module
 
@@ -36,6 +36,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 | Module | Read it for |
 |---|---|
 | [`secure-coding`](references/secure-coding.md) | Threat modeling a change, authentication, sessions and passwords, authorization, cryptography and randomness, security logging, and a security review, against the OWASP Top 10, ASVS and the CWE Top 25 |
+| [`supply-chain-security`](references/supply-chain-security.md) | Adding a dependency and choosing its version, frozen installs, install scripts, building from source, verifying an update's provenance, publishing, scanning, SBOMs, and a malicious package already installed |
 
 ## When something here is wrong
 
