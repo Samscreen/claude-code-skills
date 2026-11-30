@@ -28,6 +28,8 @@ the last section lists each that still stands or is cited.
   No repository it was drawn from is named but TanStack's, a public incident.
 - **Not run:** `--triggers supply-chain-security`, run by hand only; the source-build script ran
   only as written here, not against a real dependency.
+- **Released as 0.1.41,** with standard v0.52.1 (#213) and R21b's filing (#212).
+  `src/skillcheck/core/` is unchanged since 0.1.38, so that release's mutation run stands.
 
 ## 2026-11-30 — Standard v0.52.1: Scorecard's twenty checks, and what its score is associated with
 
