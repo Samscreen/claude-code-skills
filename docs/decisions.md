@@ -31,6 +31,14 @@ the last section lists each that still stands or is cited.
   `testing-patterns`. Its CD-ripping and vinyl claims were checked and reported to the owner's
   session for the project they serve, since no audio skill lives here.
 
+- **Released as 0.1.38,** with every change merged since 0.1.37: `skillcheck --project`,
+  drafts and scripts' tests (#188), sources checked by hand (#199), this intake, and the
+  dependency updates (#197, #198, #202). Its mutation run, mutmut 3.8.1 on the five core files
+  changed since 0.1.37, made 2,096 mutants: 1,996 killed, 3 timed out, 1 crashed the run and 96
+  survived. Of the 11 on new lines, #204's tests kill 7 and remove 1; the 3 left spell UTF-8
+  another way, which changes nothing a run sees. The other 85 are on lines unchanged since
+  0.1.37.
+
 ## 2026-11-26 — Sources a script can't read are checked by hand
 
 - **Why:** the `solidworks-automation` module, built for wave 3, rests on the SOLIDWORKS API
