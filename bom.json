@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:48b49e80-6e1e-596f-bfaa-505e4ff084c8",
+  "serialNumber": "urn:uuid:04c564a4-a617-5daf-b38c-b2114c980d9f",
   "version": 1,
   "metadata": {
     "tools": {
@@ -33,11 +33,11 @@
       "properties": [
         {
           "name": "claude-code-skills:language",
-          "value": "Markdown: 222 file(s)"
+          "value": "Markdown: 225 file(s)"
         },
         {
           "name": "claude-code-skills:language",
-          "value": "JSON: 91 file(s)"
+          "value": "JSON: 94 file(s)"
         },
         {
           "name": "claude-code-skills:language",
@@ -646,7 +646,7 @@
           "type": "data",
           "bom-ref": "skill:business-apps",
           "name": "business-apps",
-          "description": "reviewed 2026-11-24",
+          "description": "reviewed 2026-11-26",
           "licenses": [
             {
               "expression": "Apache-2.0"
@@ -655,15 +655,31 @@
           "properties": [
             {
               "name": "claude-code-skills:fact-source",
-              "value": "learn.microsoft.com: 7 fact(s)"
+              "value": "help.solidworks.com: 13 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "support.microsoft.com: 3 fact(s)"
+              "value": "learn.microsoft.com: 10 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "pypi.org: 2 fact(s)"
+              "value": "support.microsoft.com: 7 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.epiusers.help: 7 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.epicor.com: 5 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "xlsxwriter.readthedocs.io: 5 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "pypi.org: 4 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -676,6 +692,22 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "committee.iso.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "help.libreoffice.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "openpyxl.readthedocs.io: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "owasp.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "pandas.pydata.org: 1 fact(s)"
             }
           ]
         },
