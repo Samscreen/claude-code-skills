@@ -22,7 +22,7 @@ freshness run and the release workflow both run it.
 | `engineering` | 0.1.37 | Apache-2.0 | `business-apps` | reviewed 2026-11-24 |
 | `engineering` | 0.1.37 | Apache-2.0 | `coding` | reviewed 2026-11-16 |
 | `engineering` | 0.1.37 | Apache-2.0 | `git-workflows` | reviewed 2026-11-24 |
-| `engineering` | 0.1.37 | Apache-2.0 | `house-style` | reviewed 2026-11-16 |
+| `engineering` | 0.1.37 | Apache-2.0 | `house-style` | reviewed 2026-11-30 |
 | `engineering` | 0.1.37 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
 | `engineering` | 0.1.37 | Apache-2.0 | `operations` | reviewed 2026-11-11 |
 | `engineering` | 0.1.37 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-11-16 |
@@ -52,8 +52,8 @@ freshness run and the release workflow both run it.
 | Go | 1.27 | `.github/workflows/ci.yml`, `.github/workflows/prose.yml` | — |
 | Node.js | 26 | `.github/workflows/ci.yml` | — |
 | gitleaks | v8.30.1 | `.github/workflows/ci.yml` | — |
-| uv | 0.13.8 | `.github/workflows/ci.yml`, `.github/workflows/freshness.yml`, `.github/workflows/release.yml` | — |
-| vale | v3.27.0 | `.github/workflows/prose.yml` | — |
+| uv | 0.13.10 | `.github/workflows/ci.yml`, `.github/workflows/freshness.yml`, `.github/workflows/release.yml` | — |
+| vale | v3.29.0 | `.github/workflows/prose.yml` | — |
 
 ## Python packages
 

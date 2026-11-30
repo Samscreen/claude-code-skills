@@ -6,6 +6,11 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- `house-style`'s shipped prose workflow and `prose-check` pin Vale v3.29.0, which finds nothing
+  new in this repository's Markdown.
+
 ### Fixed
 
 - `skillcheck --verify` no longer stops the whole run when a source's retry reaches a PDF; that
