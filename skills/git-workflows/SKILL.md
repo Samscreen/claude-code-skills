@@ -3,7 +3,7 @@ name: git-workflows
 description: "Git and GitHub: commits, branches, pull requests and agents tending them, merges, conflicts, CI and deploys, hooks, leaked secrets, releases, tags, changelogs, versions. Read it before doing or fixing any, and before answering a question about them."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-11-24"
+  reviewed: "2026-11-30"
 ---
 
 # Git workflows
@@ -59,7 +59,7 @@ as fact `node20`, and the fact's row is in whichever module holds it.
 | [`rebasing-and-recovery`](references/rebasing-and-recovery.md) | deleting a branch, rebasing and pushing your own branch, conflicts and conflict markers, recovering a lost commit, leaving shared history alone, reading Git's paths with `-z`, or 64-character commit IDs |
 | [`ci-workflows`](references/ci-workflows.md) | a GitHub Actions workflow's triggers, timeouts, installs, path filters and required checks; checking that a gate, a test job or a workflow ran |
 | [`ci-speed`](references/ci-speed.md) | how long CI should take, which suites run before and after merge, making CI faster without testing less, canceling superseded runs, caching builds, timing tests, and timeouts that come and go |
-| [`actions-security`](references/actions-security.md) | a workflow's permissions and credentials, untrusted input in a `run:` step, `pull_request_target` and `workflow_run`, approving fork runs, or linting and scanning workflows with actionlint, zizmor or CodeQL |
+| [`actions-security`](references/actions-security.md) | a workflow's permissions and credentials, untrusted input in a `run:` step, `pull_request_target` and `workflow_run`, the cache they can write, the job that publishes, approving fork runs, or linting and scanning workflows with actionlint, zizmor or CodeQL |
 | [`action-pinning`](references/action-pinning.md) | pinning a workflow's actions to commit SHAs, finding a tag's commit, workflow dependency lockfiles, Dependabot for actions and its cooldown, the SHA-pinning policy, or moving off Node 20 actions |
 | [`git-hooks`](references/git-hooks.md) | writing, installing or testing a commit or push hook, or a hook that didn't run |
 | [`releases-and-versions`](references/releases-and-versions.md) | cutting and publishing a release; release tags, annotated or lightweight, and protecting them; a release or publish workflow that didn't run; writing a changelog entry; choosing the next version number; release branches and backporting a fix to one |

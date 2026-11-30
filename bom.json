@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:fee38619-b06a-547f-a1d3-f70b2e983a75",
+  "serialNumber": "urn:uuid:c2b48fa4-118a-5ad4-81e3-12a28eea6ccc",
   "version": 1,
   "metadata": {
     "tools": {
@@ -1224,7 +1224,7 @@
           "type": "data",
           "bom-ref": "skill:git-workflows",
           "name": "git-workflows",
-          "description": "reviewed 2026-11-24",
+          "description": "reviewed 2026-11-30",
           "licenses": [
             {
               "expression": "Apache-2.0"
@@ -1245,7 +1245,7 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "github.blog: 7 fact(s)"
+              "value": "github.blog: 9 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1354,6 +1354,10 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "sre.google: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "tanstack.com: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",

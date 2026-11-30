@@ -21,7 +21,7 @@ freshness run and the release workflow both run it.
 | `engineering` | 0.1.39 | Apache-2.0 | `architecture` | reviewed 2026-11-11 |
 | `engineering` | 0.1.39 | Apache-2.0 | `business-apps` | reviewed 2026-11-26 |
 | `engineering` | 0.1.39 | Apache-2.0 | `coding` | reviewed 2026-11-30 |
-| `engineering` | 0.1.39 | Apache-2.0 | `git-workflows` | reviewed 2026-11-24 |
+| `engineering` | 0.1.39 | Apache-2.0 | `git-workflows` | reviewed 2026-11-30 |
 | `engineering` | 0.1.39 | Apache-2.0 | `house-style` | reviewed 2026-11-30 |
 | `engineering` | 0.1.39 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
 | `engineering` | 0.1.39 | Apache-2.0 | `operations` | reviewed 2026-11-11 |
@@ -306,7 +306,7 @@ again.
 | `git-workflows` | docs.github.com | 67 |
 | `git-workflows` | git-scm.com | 18 |
 | `git-workflows` | raw.githubusercontent.com | 10 |
-| `git-workflows` | github.blog | 7 |
+| `git-workflows` | github.blog | 9 |
 | `git-workflows` | code.claude.com | 4 |
 | `git-workflows` | keepachangelog.com | 4 |
 | `git-workflows` | docs.kernel.org | 3 |
@@ -334,6 +334,7 @@ again.
 | `git-workflows` | pip.pypa.io | 1 |
 | `git-workflows` | semgrep.dev | 1 |
 | `git-workflows` | sre.google | 1 |
+| `git-workflows` | tanstack.com | 1 |
 | `git-workflows` | towncrier.readthedocs.io | 1 |
 | `git-workflows` | www.conventionalcommits.org | 1 |
 | `house-style` | developers.google.com | 6 |

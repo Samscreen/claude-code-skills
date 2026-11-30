@@ -1,8 +1,8 @@
 # Actions security
 
 Read this for writing or reviewing a workflow's permissions and credentials, untrusted input in a
-`run:` step, triggers that run with secrets such as `pull_request_target`, or linting and
-scanning workflows.
+`run:` step, triggers that run with secrets such as `pull_request_target`, the cache and the job
+that publishes, or linting and scanning workflows.
 
 It covers what a workflow can be made to do by someone else. Pinning third-party actions, and
 moving off Node 20 actions, are `action-pinning`. Triggers, timeouts and required checks are
@@ -28,6 +28,9 @@ moving off Node 20 actions, are `action-pinning`. Triggers, timeouts and require
 - **`persist-credentials: false` on checkout,** unless a later step in that job pushes. Otherwise
   the token stays in the checkout for every later step, including third-party ones (fact
   `persist-creds`).
+- **The `id-token` permission goes on a job that only publishes,** with `cache-mode: none` and no
+  build, test or install: any code in it can mint the publishing token (facts `tanstack`,
+  `cache-mode`). Build elsewhere and pass the files on as an artifact.
 - **Secrets come only through `secrets.*`, into the steps that need them.** Never echo a secret,
   never write one to a file you upload, and never put one in a command's arguments, where
   process listings and logs can show it.
@@ -58,6 +61,8 @@ contains, so pass it through an environment variable (fact `injection`):
   request's code in it.
 - **`workflow_run` carries the same risk** when it acts on the output of a pull request's run.
   Treat what that run produced as untrusted input.
+- **Leave their cache read-only,** as it has been since 26 June 2026 (fact `cache-readonly`).
+  `cache-mode: write` there lets the run poison what a release restores (fact `cache-mode`).
 - **On a public repository, require approval for all external contributors** before their pull
   requests' workflows run. The default asks only first-time contributors, and one merged
   change, however small, ends that (fact `fork-approval`).
@@ -91,6 +96,8 @@ contains, so pass it through an environment variable (fact `injection`):
   `injection`).
 - **Checking out the pull request's head in `pull_request_target`** to build or test it. Fork
   code then runs with your secrets.
+- **Testing in the job that holds the `id-token` permission,** as TanStack's release did (fact
+  `tanstack`).
 
 ## Audit
 
@@ -105,6 +112,8 @@ the trigger policy and the token's default need admin access to the settings, or
 | `pull_request_target` on a public repository with no event policy | Read the workflows, and the repository's Actions policy | `GAP`: it stops from 2 December 2026 (fact `prt-default`) | Move it, or set a policy |
 | Untrusted text inside a `run:` script | `grep -nE -e '[$][{][{] *github[.]event' -e '[$][{][{] *github[.]head_ref' .github/workflows/*.y*ml`, then zizmor, whose injection audit follows more contexts | `BLOCKER` where the value is user-written | An environment variable (fact `injection`) |
 | A checkout keeps its credentials, and no later step in the job pushes | `grep -n -A4 'actions/checkout' .github/workflows/*.y*ml` for `persist-credentials: false`, or zizmor's `artipacked` audit | `GAP` per checkout | `persist-credentials: false` (facts `persist-creds`, `zizmor-artipacked`) |
+| A job with the `id-token` permission does more than publish | Read its steps | `GAP` | A job of its own (fact `tanstack`) |
+| `cache-mode: write` on an untrusted trigger | `grep -n 'cache-mode' .github/workflows/*.y*ml` | `BLOCKER` | Remove it (fact `cache-mode`) |
 | Workflows aren't linted and scanned in CI | A job running actionlint and zizmor, each pinned by version | `GAP` | Add both, pinned (facts `actionlint`, `zizmor`) |
 | The token's default is read and write | Settings, Actions, General, Workflow permissions | `GAP`, whatever the workflows declare: one that forgets its block gets write access | The read-only setting (fact `workflow-permissions`) |
 
@@ -127,6 +136,11 @@ permissions error the first time it runs.
 step that uploads the workspace can publish it (fact `zizmor-artipacked`). **Cost:** a job that
 pushes keeps them, or sets them back for that step.
 
+### Publishing in a job of its own
+
+**Why.** Trusted publishing proves which workflow published, not that the publish was meant
+(fact `tanstack`). **Cost:** one more job.
+
 ### Linting and scanning in CI
 
 **Why.** A workflow that isn't valid never runs its jobs, and actionlint says so before the
@@ -146,6 +160,9 @@ push. A scan in CI catches an injection or a widened permission in review, not a
 | `workflow-permissions` | Settings, Actions, General, Workflow permissions sets the token's default, read and write or read-only, and whether it can create and approve pull requests | [Actions settings](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository) | "read access for the contents and packages permissions (the restricted setting)" and "Allow GitHub Actions to create and approve pull requests" | 2026-10-05 | 2027-04-05 |
 | `token-default` | A new personal repository's token starts read-only, unable to create or approve pull requests | [Actions settings](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository) | "in your personal account, GITHUB_TOKEN only has read access" and "not allowed to create or approve pull requests" | 2026-10-05 | 2027-04-05 |
 | `fork-approval` | Public repositories hold a first-time contributor's workflows for approval; one merged change ends that, and a stricter setting covers every external contributor | [Actions settings](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository) | "all first-time contributors require approval" and "any commit or pull request merged into the repository will not require approval" and "Require approval for all external contributors" | 2026-10-05 | 2027-04-05 |
+| `cache-readonly` | Untrusted triggers get a read-only cache from 2026-06-26 | [Changelog](https://github.blog/changelog/2026-06-26-read-only-actions-cache-for-untrusted-triggers/) | "read-only cache tokens to the default branch" | 2026-11-30 | 2027-05-30 |
+| `cache-mode` | `cache-mode` is `read`, `write`, `write-only` or `none`; a declared one overrides that default | [Changelog](https://github.blog/changelog/2026-09-10-control-github-actions-cache-access-with-cache-mode/) | "none prevents all cache access" | 2026-11-30 | 2027-05-30 |
+| `tanstack` | On 2026-05-11 a poisoned cache let TanStack's release job publish 84 malicious versions with its own token | [Postmortem](https://tanstack.com/blog/npm-supply-chain-compromise-postmortem) | "any code path in the workflow can mint a publish-capable token" | 2026-11-30 | 2027-05-30 |
 | `actionlint` | actionlint's newest tag is v1.7.12 | `git ls-remote --tags https://github.com/rhysd/actionlint` | `refs/tags/v1.7.12` | 2026-09-30 | 2026-12-31 |
 | `zizmor` | zizmor 1.30.1, released 2026-09-09, MIT: static security analysis for workflows | [PyPI](https://pypi.org/project/zizmor/) | version 1.30.1, uploaded 2026-09-09 | 2026-09-30 | 2026-12-31 |
 | `zizmor-artipacked` | zizmor's `artipacked` audit flags a checkout that keeps its credential on disk, at lower severity from checkout v6, which keeps it under `$RUNNER_TEMP` | [zizmor audits](https://docs.zizmor.sh/audits/) | "Detects local filesystem git credential storage on GitHub Actions" and "this audit produces lower-severity findings when v6.0.0 or higher of actions/checkout is used" | 2026-10-27 | 2027-04-27 |
@@ -156,6 +173,7 @@ push. A scan in CI catches an injection or a widened permission in review, not a
 | Source | Used for | License |
 |---|---|---|
 | [GitHub Docs](https://docs.github.com/) (security hardening, workflow syntax, Actions settings, code scanning) | Permissions, injection, approval, scanning | CC BY 4.0: facts in our own words, with short quotes |
-| [GitHub changelog](https://github.blog/changelog/) (2025-11-07, 2026-06-18, 2026-09-17) | Dated platform changes | © GitHub: short quotes only |
+| [GitHub changelog](https://github.blog/changelog/) (2025-11-07, 2026-06-18, 2026-06-26, 2026-09-10, 2026-09-17) | Dated platform changes | © GitHub: short quotes only |
 | [actions/checkout README](https://github.com/actions/checkout) | Credentials left in a checkout | MIT: facts with short quotes |
+| [TanStack's postmortem](https://tanstack.com/blog/npm-supply-chain-compromise-postmortem) | The attack | Not stated: short quotes |
 | [zizmor's audits](https://docs.zizmor.sh/audits/), its [PyPI page](https://pypi.org/project/zizmor/), and tags of [actionlint](https://github.com/rhysd/actionlint) | What zizmor flags, and tool versions | MIT: facts with short quotes, versions only |

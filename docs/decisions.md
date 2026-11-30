@@ -6,6 +6,28 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-11-30 — R24 taken in: `actions-security` keeps the cache and the publish token apart
+
+- **Received:** research R24 (supply chain: installing, verifying, publishing and scanning), run
+  by the owner on prompt version 4 and attached with no message. Filed as
+  `research/runs/2026-11-30-R24-installs-provenance-registries.md`.
+- **Checked:** only the claims that change or confirm a shipped file, as for R16. Most of R24 is
+  for `supply-chain-security` and `keeping-current`, which aren't built; it is checked then.
+  R24 contradicts nothing shipped: `ci-workflows`' `uv-locked` was found again at uv's
+  reference, and the install hook already pins the signer and checks the repository's ID.
+- **Applied to `actions-security`:** the TanStack attack of 2026-05-11, from its postmortem,
+  gives two rules. The `id-token` permission goes on a job that only publishes, with
+  `cache-mode: none`; and an untrusted trigger keeps its read-only cache. R24 advised "no cache
+  writes from untrusted jobs" without the two changelog entries that made that GitHub's default
+  on 2026-06-26 and added `cache-mode` on 2026-09-10, found while checking it. Three facts,
+  each quote found at its source on 2026-11-30 by `skillcheck`'s verify.
+- **Review, against `docs/authoring-a-skill.md`:** sources are GitHub's changelog (short
+  quotes) and TanStack's postmortem (no license stated: short quotes only). The module stays
+  within 16,000 characters, at 15,798; the router's row and the module's opener name the cache
+  and the publishing job; one trigger evaluation added. No repository is named but TanStack's,
+  a public incident and the source.
+- **Not run:** `--triggers actions-security`, which is run by hand only.
+
 ## 2026-11-30 — A release reaches claude.ai only through the private catalog
 
 - **Found:** the owner's first claude.ai try of 0.1.39's `vba-coding`, after the release at
