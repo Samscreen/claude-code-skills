@@ -11,15 +11,22 @@ Notable changes to this repository. The format follows
 - `house-style`'s shipped prose workflow and `prose-check` pin Vale v3.29.0, which finds nothing
   new in this repository's Markdown.
 
+
+- A source on a host whose pages a script can't read, starting with the SOLIDWORKS API help,
+  is checked by hand like a PDF, instead of failing every week.
+
+### Added
+
+- Lessons from an AI-written compendium, each checked at its source, in four modules: a list
+  passed with `shell=True` (`python-security`), a scanner gate that ignores the exit code
+  (`test-gates`), token audience and passthrough for MCP servers (`secure-coding`), and a
+  worktree for each parallel helper (`agent-context-files`). A planned `agent-harness` module
+  holds the rest of its leads.
+
 ### Fixed
 
 - `skillcheck --verify` no longer stops the whole run when a source's retry reaches a PDF; that
   quote is left to be checked by hand, as a PDF's always was.
-
-### Changed
-
-- A source on a host whose pages a script can't read, starting with the SOLIDWORKS API help,
-  is checked by hand like a PDF, instead of failing every week.
 
 ## [0.1.37] - 2026-11-25
 

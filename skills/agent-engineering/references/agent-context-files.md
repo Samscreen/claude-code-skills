@@ -37,7 +37,8 @@ Injected instructions, vetting MCP servers, skills and plugins, and how far deny
 8. **Give each subagent the fewest tools its job needs, and the rules it must keep in its
    prompt.** One with no `tools` list inherits them all (fact `acf-subagent-tools`).
 9. **Split parallel helpers by files and number ranges, and run the full gate once, on the
-   combined tree.**
+   combined tree.** Each helper that edits works in its own worktree: `isolation: worktree` in
+   a subagent's frontmatter (fact `acf-worktree`).
 10. **Commit `.mcp.json` only for servers every contributor needs, each secret a `${VAR}`**
     (fact `acf-mcp-project`), and justify each, as the standard's dimension 4 asks.
 11. **Keep one source:** every other tool reads `AGENTS.md`, or a file pointing at it, never a
@@ -133,7 +134,7 @@ Severity uses the standard's status words.
   rule they must keep goes in the prompt. Parallel helpers' read-only audits found real
   defects, but seven full suites on four cores pushed one past its limit (L39). Helpers on one
   record took the same task number and duplicated rows, and a failure showed only on the
-  combined tree (L57).
+  combined tree (L57). A worktree each keeps their edits apart (fact `acf-worktree`).
 - **What it costs:** the final gate runs once, through one integrator.
 - **When to choose differently:** one helper on a machine with room can run its own suite.
 
@@ -165,6 +166,7 @@ Severity uses the standard's status words.
 | `acf-skill-overrides` | `/skills` saves locally; plugin skills are out of reach | [Skills](https://code.claude.com/docs/en/skills) | "then Esc to save to .claude/settings.local.json" and "Plugin skills are not affected by skillOverrides." | 2026-11-11 | 2027-02-11 |
 | `acf-sync-project` | Committed settings can't stop the skill sync | [Settings](https://code.claude.com/docs/en/settings) | "a false in .claude/settings.json is ignored" | 2026-11-11 | 2027-02-11 |
 | `acf-subagent-tools` | No `tools` inherits all; Explore and Plan skip `CLAUDE.md` | [Subagents](https://code.claude.com/docs/en/sub-agents) | "Inherits every tool available to subagents if omitted." and "Explore and Plan start without your CLAUDE.md files" | 2026-11-11 | 2027-02-11 |
+| `acf-worktree` | A subagent can run in its own worktree, so parallel edits don't conflict | [Worktrees](https://code.claude.com/docs/en/worktrees) | "Subagents can run in their own worktrees so parallel edits don't conflict." | 2026-11-30 | 2027-02-28 |
 | `acf-mcp-project` | `.mcp.json` expands variables; a clone can't approve its servers | [MCP](https://code.claude.com/docs/en/mcp) | "environment variable expansion in .mcp.json files" and "A cloned repository can't approve its own servers" | 2026-11-11 | 2027-02-11 |
 | `acf-agents-nearest` | The nearest `AGENTS.md` wins | [AGENTS.md](https://agents.md/) | "closest AGENTS.md to the edited file wins" | 2026-11-11 | 2027-05-11 |
 | `acf-copilot-agents` | Copilot's cloud agent reads `AGENTS.md` | [GitHub Docs](https://docs.github.com/en/copilot/reference/custom-instructions-support) | "Agent instructions (using AGENTS.md, CLAUDE.md or GEMINI.md files)" | 2026-11-11 | 2027-02-11 |
