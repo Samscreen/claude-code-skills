@@ -1,6 +1,6 @@
 # RESEARCH RUN R24: Supply chain: installing, verifying, publishing and scanning
 
-For the repository rmccann-hub/claude-code-skills · Prompt version 3 · Written 26 October 2026, updated 16 November 2026
+For the repository rmccann-hub/claude-code-skills · Prompt version 4 · Written 26 October 2026, updated 30 November 2026
 
 Paste this whole file into a new chat with Research turned on. Nothing else is needed.
 
@@ -9,7 +9,7 @@ Paste this whole file into a new chat with Research turned on. Nothing else is n
 A public repository that is the reference other code repositories are set up, audited and kept
 current against. It holds Agent Skills for Claude Code (Markdown guidance plus small scripts), the
 checks that test them, and research like this. Professional developers will judge it, so it must
-be current, precise and sourced. Today is 16 November 2026.
+be current, precise and sourced. Today is 30 November 2026.
 
 This run informs these categories: supply-chain-security, keeping-current, ci-cd, and the install advice in every language skill.
 
@@ -71,15 +71,15 @@ Then these sections, in this order:
 
 ## What we believe (confirm or correct each)
 
-- pm ci` installs exactly what `package-lock.json` holds and fails when it disagrees with
+- `npm ci` installs exactly what `package-lock.json` holds and fails when it disagrees with
   `package.json`; it doesn't update the lockfile.
-- v sync --locked` fails when `uv.lock` is out of date, and `--frozen` installs from it without
+- `uv sync --locked` fails when `uv.lock` is out of date, and `--frozen` installs from it without
   checking.
-- m provenance links a package to the source repository and the workflow that built it, through
+- npm provenance links a package to the source repository and the workflow that built it, through
   Sigstore, and `npm audit signatures` checks it, but `npm install` doesn't check it by default.
-- PI accepts PEP 740 attestations from trusted publishers, and neither pip nor uv checks them on
+- PyPI accepts PEP 740 attestations from trusted publishers, and neither pip nor uv checks them on
   install yet.
-- tHub artifact attestations, checked with `gh attestation verify --signer-workflow`, prove
+- GitHub artifact attestations, checked with `gh attestation verify --signer-workflow`, prove
   which workflow built a file; a checksum published beside the file proves nothing about who
   made it.
 - CycloneDX 1.7 is the newest release, and CycloneDX 2.0 hasn't shipped.
@@ -112,7 +112,7 @@ Then these sections, in this order:
    what slsa-github-generator adds; SLSA 1.2's Source Track and any later version; trusted
    publishing and provenance today on npm, PyPI, crates.io and NuGet, from each registry's docs;
    and how the 2026 "Mini Shai-Hulud" campaign produced valid-looking provenance, from a primary
-   write-up. Leave checking provenance on install to R24.
+   write-up. Checking provenance on install is question 2.
 
 ### Standard
 
