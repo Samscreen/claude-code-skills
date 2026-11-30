@@ -62,7 +62,7 @@ research. These rules are that structure.
 
 | Skill | Plugin | Loads when | Status |
 |---|---|---|---|
-| `project-bootstrap-and-audit` | `standards` | Setting up, retrofitting, auditing or re-checking a repository against the standard, v0.52.0 | shipped |
+| `project-bootstrap-and-audit` | `standards` | Setting up, retrofitting, auditing or re-checking a repository against the standard, v0.52.1 | shipped |
 | `git-workflows` | `engineering` | Commits, branches, pull requests, CI, hooks, tags, changelogs and releases | shipped |
 | `house-style` | `engineering` | Writing prose, Markdown, READMEs and documentation | shipped |
 | `coding` | `engineering` | Writing, reviewing or fixing code in any language: the contract every change meets, then the language and the practice at hand | shipped |
@@ -522,13 +522,8 @@ Applied since the archive was cut:
 - **F170, in v0.52.0:** where a report is kept follows who owns the audited repository: a
   personal one's stays in it or the session, never in a company's report repository, or the
   reverse; asked for by the owner 2026-11-17.
-
-Proposed, for the owner's approval:
-
-- **F171, planned:** Scorecard runs twenty checks, not nineteen (its `checks.md`, read
-  2026-11-30), and its caveat needs R21b's evidence: across 145K npm packages, adopted practices
-  were associated with 5.2 fewer vulnerabilities and faster fixes, a correlation, where the
-  standard says published work found none.
+- **F171, in v0.52.1:** Scorecard runs twenty checks, not nineteen, and its caveat takes R21b's
+  145K-package association with fewer vulnerabilities; approved 2026-11-30.
 
 The owner asked for one more rule, researched before it's written:
 

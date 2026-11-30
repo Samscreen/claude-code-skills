@@ -6,6 +6,11 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- The standard is v0.52.1: OpenSSF Scorecard runs twenty checks, and its caveat cites a study
+  of 145K npm packages that associates its practices with fewer vulnerabilities (F171).
+
 ## [0.1.40] - 2026-11-30
 
 ### Changed
