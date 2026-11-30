@@ -6,17 +6,6 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
-## [0.1.38] - 2026-11-30
-
-### Changed
-
-- `house-style`'s shipped prose workflow and `prose-check` pin Vale v3.29.0, which finds nothing
-  new in this repository's Markdown.
-
-
-- A source on a host whose pages a script can't read, starting with the SOLIDWORKS API help,
-  is checked by hand like a PDF, instead of failing every week.
-
 ### Added
 
 - `business-apps` gains three modules, rebuilt from the owner's old `excel-master` and
@@ -35,6 +24,19 @@ Notable changes to this repository. The format follows
   The skill's description now names all four applications, and its rules ask each module to
   say which examples haven't run on a named release. Three Excel modules are planned:
   `excel-modeling`, `power-query-and-dax` and `office-scripts-and-add-ins`.
+
+## [0.1.38] - 2026-11-30
+
+### Changed
+
+- `house-style`'s shipped prose workflow and `prose-check` pin Vale v3.29.0, which finds nothing
+  new in this repository's Markdown.
+
+
+- A source on a host whose pages a script can't read, starting with the SOLIDWORKS API help,
+  is checked by hand like a PDF, instead of failing every week.
+
+### Added
 
 - `skillcheck --project` checks a repository's own skills, in its `.claude/skills/`, by every
   rule but the catalog's, so a repository runs one command in CI with no finding expected. The
