@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:c919ee16-ba12-5754-a54b-97a66371f669",
+  "serialNumber": "urn:uuid:8759c56a-b586-5a36-bcf4-1f93cddf4f6f",
   "version": 1,
   "metadata": {
     "tools": {
@@ -480,7 +480,7 @@
           "type": "data",
           "bom-ref": "skill:agent-engineering",
           "name": "agent-engineering",
-          "description": "reviewed 2026-11-11",
+          "description": "reviewed 2026-11-30",
           "licenses": [
             {
               "expression": "Apache-2.0"
@@ -489,7 +489,7 @@
           "properties": [
             {
               "name": "claude-code-skills:fact-source",
-              "value": "code.claude.com: 27 fact(s)"
+              "value": "code.claude.com: 28 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -683,7 +683,7 @@
           "type": "data",
           "bom-ref": "skill:coding",
           "name": "coding",
-          "description": "reviewed 2026-11-16",
+          "description": "reviewed 2026-11-30",
           "licenses": [
             {
               "expression": "Apache-2.0"
@@ -696,7 +696,7 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "docs.python.org: 37 fact(s)"
+              "value": "docs.python.org: 38 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1793,7 +1793,7 @@
           "type": "data",
           "bom-ref": "skill:security",
           "name": "security",
-          "description": "reviewed 2026-11-11",
+          "description": "reviewed 2026-11-30",
           "licenses": [
             {
               "expression": "Apache-2.0"
@@ -1818,6 +1818,10 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "modelcontextprotocol.io: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "pages.nist.gov: 1 fact(s)"
             },
             {
@@ -1830,7 +1834,7 @@
           "type": "data",
           "bom-ref": "skill:testing",
           "name": "testing",
-          "description": "reviewed 2026-11-16",
+          "description": "reviewed 2026-11-30",
           "licenses": [
             {
               "expression": "Apache-2.0"
@@ -1932,6 +1936,10 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "docs.pact.io: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "docs.snyk.io: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
