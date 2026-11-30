@@ -523,6 +523,13 @@ Applied since the archive was cut:
   personal one's stays in it or the session, never in a company's report repository, or the
   reverse; asked for by the owner 2026-11-17.
 
+Proposed, for the owner's approval:
+
+- **F171, planned:** Scorecard runs twenty checks, not nineteen (its `checks.md`, read
+  2026-11-30), and its caveat needs R21b's evidence: across 145K npm packages, adopted practices
+  were associated with 5.2 fewer vulnerabilities and faster fixes, a correlation, where the
+  standard says published work found none.
+
 The owner asked for one more rule, researched before it's written:
 
 - **Fewest dependencies, newest versions:** a repository the standard sets up or audits runs on
@@ -531,7 +538,8 @@ The owner asked for one more rule, researched before it's written:
   asks where it needs a limit. Its checked result goes into the standard as a change of its
   own, in dimensions 2, 6 and 8 and in what a new project starts with, so the pieces move text
   that already carries it. Dimension 8's part is in, as F169; the rest waits on claims R21
-  didn't verify, which R21b asks again.
+  didn't verify, which R21b asked again. R21b is filed (2026-11-30), and its claims are checked
+  when the rule is written.
 
 The owner also asked for one command that starts the standard from any repository, researched
 before it's built:
