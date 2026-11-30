@@ -8,6 +8,9 @@ Notable changes to this repository. The format follows
 
 ### Changed
 
+- `actions-security` keeps the publish token in a job that only publishes, with `cache-mode:
+  none`, and an untrusted trigger's cache read-only, from research R24 and the TanStack attack
+  of May 2026. R24 is filed under `research/runs/`.
 - The steward's release steps end with the private companion's pin pull request, since
   claude.ai reads that catalog and a release reaches no chat until the pin moves.
 

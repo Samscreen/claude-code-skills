@@ -20,6 +20,10 @@
     "should_trigger": true
   },
   {
+    "query": "Our release job runs the tests, then publishes to npm with trusted publishing. Is one job for both a problem?",
+    "should_trigger": true
+  },
+  {
     "query": "I committed an API key and pushed it. What now?",
     "should_trigger": false,
     "note": "leaked-data"
