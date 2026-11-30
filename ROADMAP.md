@@ -70,7 +70,7 @@ research. These rules are that structure.
 | `architecture` | `engineering` | Laying out a repository: where each file and folder goes (planned: designing systems, APIs and plans, and modernizing old code) | shipped |
 | `data` | `engineering` | SQL, schemas, migrations, indexes and transactions | planned |
 | `security` | `engineering` | Threat models, authentication, authorization, cryptography, dependencies and the supply chain (planned: privacy and licenses) | shipped |
-| `agent-engineering` | `engineering` | Building skills and agent context files, agents reviewing each other, and defending agents against injection | shipped |
+| `agent-engineering` | `engineering` | Building skills and agent context files, agents reviewing each other, and defending agents against injection (planned: choosing and running models, and agent harnesses) | shipped |
 | `operations` | `engineering` | Running, troubleshooting or hardening Windows Server, Linux, containers and networks, and reading their logs and crash dumps (planned: cloud) | shipped |
 | `business-apps` | `engineering` | Automating or extending Excel, Word, Epicor Kinetic and SOLIDWORKS (shipped: Word, Excel from code, Epicor Kinetic, SOLIDWORKS; planned: workbook modeling, Power Query and DAX, Office Scripts and add-ins) | shipped |
 | `visual-design` | `engineering` | Themes, palettes, contrast and charts (planned: accessibility) | shipped |
@@ -91,7 +91,8 @@ Grouped by subject; the Skill column is each module's one home.
 | `skill-builder` | `agent-engineering` | Design, write, test and tune a skill | shipped | core | done |
 | `agent-context-files` | `agent-engineering` | AGENTS.md, CLAUDE.md, rules, settings, hooks, subagents, MCP, other agents' files | shipped | core | R01, R01b |
 | `review-loops` | `agent-engineering` | Agent sessions in two repositories reviewing each other's work: the few rules that end rounds, the ones that cost more than they caught, and where agents have to stop for a person | shipped | core | R26, R01b |
-| `agent-harness` | `agent-engineering` | Building an agent of your own on a framework or SDK: the tool loop and its step and spending limits, state and checkpoints, routing between a local and a hosted model, a verifier that feeds failures back | planned | standard | none yet: leads in `research/runs/2026-11-30-compendium-intake.md` |
+| `agent-harness` | `agent-engineering` | Building an agent of your own on a framework or SDK: the tool loop and its step and spending limits, state and checkpoints, a person approving a step, a verifier that feeds failures back, several agents at once | planned | standard | R31; leads in `research/runs/2026-11-30-compendium-intake.md` |
+| `model-choice` | `agent-engineering` | Choosing a local or a hosted model for each task, what data may leave the machine and each provider's terms, open-weight licenses, sizing hardware, running local model servers safely, and routing between local and hosted | planned | core | R31 |
 
 ### B. Engineering practice, for every language
 
