@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:9cbc3edf-0c9c-563f-a885-5803fb7ae28d",
+  "serialNumber": "urn:uuid:3c7b47a7-e818-5058-90f4-ae0bcf44e6a9",
   "version": 1,
   "metadata": {
     "tools": {
@@ -18,7 +18,7 @@
       "type": "application",
       "bom-ref": "claude-code-skills",
       "name": "claude-code-skills",
-      "version": "0.1.40",
+      "version": "0.1.41",
       "licenses": [
         {
           "expression": "Apache-2.0"
@@ -466,9 +466,9 @@
     },
     {
       "type": "application",
-      "bom-ref": "plugin:engineering@0.1.40",
+      "bom-ref": "plugin:engineering@0.1.41",
       "name": "engineering",
-      "version": "0.1.40",
+      "version": "0.1.41",
       "description": "A Claude Code plugin from this repository's catalog.",
       "licenses": [
         {
@@ -2381,9 +2381,9 @@
     },
     {
       "type": "application",
-      "bom-ref": "plugin:standards@0.1.40",
+      "bom-ref": "plugin:standards@0.1.41",
       "name": "standards",
-      "version": "0.1.40",
+      "version": "0.1.41",
       "description": "A Claude Code plugin from this repository's catalog.",
       "licenses": [
         {
@@ -2604,8 +2604,8 @@
         "pkg:golang/github.com/vale-cli/vale/v3/cmd/vale@v3.29.0",
         "pkg:golang/github.com/zricethezav/gitleaks/v8@v8.30.1",
         "pkg:npm/%40anthropic-ai/claude-code@2.1.332",
-        "plugin:engineering@0.1.40",
-        "plugin:standards@0.1.40",
+        "plugin:engineering@0.1.41",
+        "plugin:standards@0.1.41",
         "project:skillcheck@0.0.0",
         "tool:GitHub-hosted runner@ubuntu-latest",
         "tool:Go@1.27",

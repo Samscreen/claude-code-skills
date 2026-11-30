@@ -6,6 +6,8 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.41] - 2026-11-30
+
 ### Added
 
 - `security` gains `supply-chain-security`, from research R05, R21, R24 and R21b: adding a
