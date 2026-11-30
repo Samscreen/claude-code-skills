@@ -35,8 +35,8 @@ freshness run and the release workflow both run it.
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 227 |
-| JSON | 94 |
+| Markdown | 228 |
+| JSON | 95 |
 | Python | 66 |
 | YAML | 25 |
 | Shell | 4 |
@@ -441,11 +441,30 @@ again.
 | `optimization-and-scheduling` | www.tandfonline.com | 1 |
 | `security` | cheatsheetseries.owasp.org | 7 |
 | `security` | owasp.org | 6 |
+| `security` | docs.npmjs.com | 3 |
+| `security` | go.dev | 2 |
+| `security` | pnpm.io | 2 |
+| `security` | api.osv.dev | 1 |
+| `security` | arxiv.org | 1 |
+| `security` | best.openssf.org | 1 |
+| `security` | blog.trailofbits.com | 1 |
+| `security` | cli.github.com | 1 |
 | `security` | cwe.mitre.org | 1 |
-| `security` | go.dev | 1 |
+| `security` | cyclonedx.org | 1 |
+| `security` | doc.rust-lang.org | 1 |
+| `security` | git-scm.com | 1 |
+| `security` | guides.rubygems.org | 1 |
+| `security` | learn.microsoft.com | 1 |
 | `security` | modelcontextprotocol.io | 1 |
 | `security` | pages.nist.gov | 1 |
+| `security` | pip.pypa.io | 1 |
+| `security` | pkg.go.dev | 1 |
+| `security` | raw.githubusercontent.com | 1 |
+| `security` | research.swtch.com | 1 |
+| `security` | tanstack.com | 1 |
+| `security` | www.cisa.gov | 1 |
 | `security` | www.threatmodelingmanifesto.org | 1 |
+| `security` | yarnpkg.com | 1 |
 | `testing` | arxiv.org | 10 |
 | `testing` | code.claude.com | 8 |
 | `testing` | abseil.io | 4 |

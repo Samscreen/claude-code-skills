@@ -6,6 +6,13 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- `security` gains `supply-chain-security`, from research R05, R21, R24 and R21b: adding a
+  dependency and looking its version up, installs that fail on a stale lockfile in nine
+  ecosystems, install scripts, source builds at a full commit, verifying an update's
+  provenance, publishing, scanning, SBOMs, and what to do after a malicious version installs.
+
 ### Changed
 
 - The standard is v0.52.1: OpenSSF Scorecard runs twenty checks, and its caveat cites a study

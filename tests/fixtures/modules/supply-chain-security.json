@@ -1,0 +1,37 @@
+[
+  {
+    "query": "Add a date-parsing library to this Python project and pin it in pyproject.toml.",
+    "should_trigger": true
+  },
+  {
+    "query": "Our app downloads its own updates from GitHub releases and checks a SHA-256 file. Is that enough?",
+    "should_trigger": true
+  },
+  {
+    "query": "We build a C library from its git repository during our build. How should we pin it?",
+    "should_trigger": true
+  },
+  {
+    "query": "One of our npm dependencies shipped a malicious version and we installed it yesterday. What do we do?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should our Dockerfile use npm install or npm ci?",
+    "should_trigger": true
+  },
+  {
+    "query": "Pin the actions in our GitHub workflows to commit SHAs.",
+    "should_trigger": false,
+    "note": "action-pinning"
+  },
+  {
+    "query": "I committed an API key and pushed it. What now?",
+    "should_trigger": false,
+    "note": "leaked-data"
+  },
+  {
+    "query": "Write a changelog entry and tag the 2.1.0 release.",
+    "should_trigger": false,
+    "note": "releases-and-versions"
+  }
+]

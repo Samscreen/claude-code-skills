@@ -6,6 +6,29 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-11-30 — `security`'s `supply-chain-security`, built from R24 and R21b
+
+- **Asked, by the owner:** "start building" (2026-11-30), once R24 and R21b were filed.
+- **Built from:** research R05, R21, R24 and R21b as leads, draft #73's structure and its
+  source-build script, and lesson L51. Rebuilt from `main`, as #73's last comment planned.
+- **Sources:** 23 facts, each quote found at its source on 2026-11-30 by `skillcheck`'s
+  verify: the package managers' own docs for installs, hashes and scripts; the gh manual,
+  Trail of Bits and pypi-attestations for provenance; OSV for pnpm's CVE-2025-69264, since
+  GitHub's advisory API is closed to sessions; PinTrace's abstract; TanStack and CISA.
+- **Corrections found while checking:** pnpm 11 runs only builds listed in `allowBuilds` and
+  fails on others, stricter than R24's pnpm 10; PinTrace's abstract supports version anchoring
+  but not R24's line that prompt instructions failed, so the module says only the first; and
+  the hallucination paper the standard cites was revised to 3.6% to 5.0%, proposed as F172.
+- **Scope:** the standard's dimension 8 keeps the audit rules (name lookups, age gates, unused
+  dependencies, Scorecard), cited, not restated. Actions and the publishing job stay in
+  `git-workflows`.
+- **Review, against `docs/authoring-a-skill.md`:** facts in our own words with short quotes;
+  15,990 characters; the router row, scope line and description name the supply chain, the
+  description at 250 characters; eight trigger evaluations. Lesson L51 is taken in and cited.
+  No repository it was drawn from is named but TanStack's, a public incident.
+- **Not run:** `--triggers supply-chain-security`, run by hand only; the source-build script ran
+  only as written here, not against a real dependency.
+
 ## 2026-11-30 — Standard v0.52.1: Scorecard's twenty checks, and what its score is associated with
 
 - **Asked, by the owner:** "approved" (2026-11-30), of F171, proposed when R21b was filed.
