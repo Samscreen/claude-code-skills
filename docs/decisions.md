@@ -6,6 +6,22 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-11-30 — A release reaches claude.ai only through the private catalog
+
+- **Found:** the owner's first claude.ai try of 0.1.39's `vba-coding`, after the release at
+  17:15 UTC, loaded no skill. claude.ai's marketplace is the private companion, whose catalog
+  pinned both public plugins to v0.1.36: its pin pull request had waited since 0.1.37 on that
+  repository's Actions billing. 0.1.36 has no `vba-coding`, and its `coding` description names
+  no VBA. The chat still skipped `coding`, whose description asks to be read before any
+  question about code.
+- **Fixed:** the owner merged the private pin to v0.1.39 at 18:40 UTC without CI, on checks run
+  locally. On the next try, claude.ai loaded `coding` and `business-apps`, then read
+  `vba-coding.md` and `performance-and-concurrency.md`: a pass. `business-apps` was loaded and
+  none of its modules read.
+- **Decided, by the owner:** "do it" (2026-11-30): the steward's release steps end with the
+  private pin pull request, and the claude.ai tries wait for the marketplace to show it synced.
+  Only the owner merges this change, since it is under `.claude/`.
+
 ## 2026-11-26 — Wave 3 in `business-apps`: `excel-master`, `epicor-kinetic`, `solidworks-automation`
 
 - **Asked, by the owner:** "do what you can on public", and that every old skill a new one
