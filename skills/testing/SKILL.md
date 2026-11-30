@@ -3,7 +3,7 @@ name: testing
 description: "Tests: strategy, test data, doubles, coverage, frameworks, checks that can fail, oracles, flaky and agent-written tests, hardware acceptance. Read it before writing or fixing tests, when output is wrong yet tests pass, and before a question on tests."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-11-16"
+  reviewed: "2026-11-30"
 ---
 
 # Testing

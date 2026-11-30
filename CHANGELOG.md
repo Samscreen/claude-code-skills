@@ -25,6 +25,12 @@ Notable changes to this repository. The format follows
   say which examples haven't run on a named release. Three Excel modules are planned:
   `excel-modeling`, `power-query-and-dax` and `office-scripts-and-add-ins`.
 
+- Lessons from an AI-written compendium, each checked at its source, in four modules: a list
+  passed with `shell=True` (`python-security`), a scanner gate that ignores the exit code
+  (`test-gates`), token audience and passthrough for MCP servers (`secure-coding`), and a
+  worktree for each parallel helper (`agent-context-files`). A planned `agent-harness` module
+  holds the rest of its leads.
+
 ### Fixed
 
 - `skillcheck --verify` no longer stops the whole run when a source's retry reaches a PDF; that
