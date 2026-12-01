@@ -1,0 +1,32 @@
+[
+  {
+    "query": "Should we run a local model or use Claude's API for summarizing our customer contracts?",
+    "should_trigger": true
+  },
+  {
+    "query": "How long does the Gemini API keep our prompts, and can we turn that off?",
+    "should_trigger": true
+  },
+  {
+    "query": "Will Qwen 14B fit on my 6 GB GPU with 32 GB of RAM?",
+    "should_trigger": true
+  },
+  {
+    "query": "I run Ollama in Podman; how do I make it reachable from my laptop safely?",
+    "should_trigger": true
+  },
+  {
+    "query": "Route easy questions to a local model and hard ones to a hosted one.",
+    "should_trigger": true
+  },
+  {
+    "query": "Our CLAUDE.md is too long; what should we cut?",
+    "should_trigger": false,
+    "note": "agent-context-files"
+  },
+  {
+    "query": "Someone could put instructions in a web page our agent reads. How do we limit what it can do?",
+    "should_trigger": false,
+    "note": "ai-agent-security"
+  }
+]
