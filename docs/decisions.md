@@ -6,6 +6,22 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-01 — R31 and R32 filed, and R31b written for what R31 didn't reach
+
+- **Received:** research R31, attached by the owner with the R32 prompt, which matched the
+  repository's copy and needed nothing. Filed as
+  `research/runs/2026-12-01-R31-models-local-and-hosted-and-agent-harnesses.md`.
+- **Checked:** nothing shipped rests on it. Of ten primary quotes spot-checked for the planned
+  modules, nine were on their pages; Bedrock's "doesn't store or log" isn't on the page cited.
+- **Not reached:** two of its nine questions (loops that check an agent's work; several agents
+  at once), and providers' terms, local servers' defaults and hardware from primary sources.
+  R31b asks only those, as one run, so both modules start from checked research.
+- **R32 received the same day,** filed as `research/runs/2026-12-01-R32-multimodal-pipelines.md`.
+  Nothing shipped rests on it. Of ten primary quotes spot-checked, seven held, two pages
+  couldn't be fetched, and one claim was contradicted: PaddleOCR-VL-1.6 doesn't lead
+  OmniDocBench, which has at least seven models above it and moved to v1.7. Its gaps are small
+  enough for the module's build to settle, so it gets no follow-up run.
+
 ## 2026-12-01 — Voice, image and video pipelines queued, reversing their exclusion
 
 - **Asked, by the owner:** "Voice, image and video pipelines queue these next" (2026-12-01).
