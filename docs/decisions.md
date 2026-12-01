@@ -16,6 +16,8 @@ the last section lists each that still stands or is cited.
   registries. The rule to look a name up before installing it is unchanged.
 - **Applied on its own,** with the version history, the skill's version and file hash, the
   README, the roadmap and the changelog.
+- **Released as 0.1.42,** with research R31b's filing (#219). `src/skillcheck/core/` is
+  unchanged since 0.1.38, so that release's mutation run stands.
 
 ## 2026-12-01 — R31b filed, and draft #73 closed
 

@@ -6,6 +6,8 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.42] - 2026-12-01
+
 ### Changed
 
 - The standard is v0.52.2: dimension 8's rate of hallucinated package names takes its source's
