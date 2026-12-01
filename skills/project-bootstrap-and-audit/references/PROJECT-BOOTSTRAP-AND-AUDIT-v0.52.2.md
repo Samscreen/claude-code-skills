@@ -2,9 +2,9 @@
 name: project-bootstrap-and-audit
 description: "Re-runnable configuration standard for one maintainer. A skill whose procedure is its SKILL.md, with this file and the other references read in ranges rather than end to end, that proposes changes to itself at the approval gate. Chooses a language and a shape for something new, sets up the repository, retrofits an existing one, or audits configuration that already exists — against a two-axis stakes model and ten dimensions, then sequences what is left. Emits a fixed schema so two runs on the same repository produce comparable output. Folds in file governance, the release and deploy currency gate, secret handling, licensing, and cross-repository contracts. Stops at a hard approval gate before changing anything."
 metadata:
-  version: "0.52.1"
-  updated: "2026-11-30"
-  supersedes: "0.52.0"
+  version: "0.52.2"
+  updated: "2026-12-01"
+  supersedes: "0.52.1"
   reading: "Read in ranges. Start at the skill's SKILL.md, whose routing table names the sections each job takes."
   absorbs: "REPO-RECON.md, TEST-PROCEDURE.md, the standalone test procedure for this file — all deleted, their content is below"
   standards_repo: "<asked at the Phase 3 wait, recorded in the Phase 0 block — none is a valid answer>"
@@ -1810,8 +1810,9 @@ so for each one the run proposes, or finds added since the last run, it asks in 
 1. Does the runtime the project targets already do it?
 2. How many packages does it add? Count them from the lockfile's diff.
 3. Does a package of exactly that name exist on its registry, published longer ago than the
-   cooldown? Code models still name packages that don't exist, 4.62% to 6.10% of the time
-   across five models in a 2026 replication (`arXiv:2605.17062`), so a name an agent proposed
+   cooldown? Code models still name packages that don't exist, in 3.6% to 5.0% of package
+   mentions across five models in a 2026 replication checked against the live registries
+   (`arXiv:2605.17062`, version 4 of 2026-11-09), so a name an agent proposed
    is looked up before anything installs it.
 
 **A declared dependency that nothing uses is `OVER`,** with its removal as the amendment. It
@@ -4692,6 +4693,11 @@ development is for. Versions 1.0.0 through 1.12.1 are the same content as 0.1.0 
 records are append-only and are not edited for this.
 
 ## Entries
+
+**0.52.2**: **one correction**, F172, approved by the owner on 2026-12-01: dimension 8's rate of
+hallucinated package names cites `arXiv:2605.17062`, whose version 4 (2026-11-09) checks names
+against the live PyPI and npm registries and reports 3.6% to 5.0% of package mentions, not the
+4.62% to 6.10% of its first version. The rule built on it is unchanged.
 
 **0.52.1**: **one correction**, F171, approved by the owner on 2026-11-30 after R21b: OpenSSF
 Scorecard runs twenty checks, by its own `checks.md`, not nineteen; and its caveat no longer says

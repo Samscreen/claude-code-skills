@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:5b0a4176-7c25-55b7-8c9c-666c1266ea02",
+  "serialNumber": "urn:uuid:60a8baae-2e45-5f38-b3f0-c5ba8d5c8dcb",
   "version": 1,
   "metadata": {
     "tools": {
@@ -2395,7 +2395,7 @@
           "type": "data",
           "bom-ref": "skill:project-bootstrap-and-audit",
           "name": "project-bootstrap-and-audit",
-          "description": "standard v0.52.1",
+          "description": "standard v0.52.2",
           "licenses": [
             {
               "expression": "CC0-1.0"

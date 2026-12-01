@@ -6,6 +6,17 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-01 — Standard v0.52.2: the revised hallucination rate
+
+- **Asked, by the owner:** "if you recommend, do this" (2026-12-01), of F172, which the session
+  recommended because the standard cited a figure its own source has withdrawn.
+- **Changed:** dimension 8 cited `arXiv:2605.17062` at 4.62% to 6.10%. Its version 4, of
+  2026-11-09, read again on 2026-12-01, says "hallucination rates are 3.6-5.0% of package
+  mentions (2.2-3.4% of generations)", after checking each name against the live PyPI and npm
+  registries. The rule to look a name up before installing it is unchanged.
+- **Applied on its own,** with the version history, the skill's version and file hash, the
+  README, the roadmap and the changelog.
+
 ## 2026-12-01 — R31b filed, and draft #73 closed
 
 - **Received:** R31b, filed as
