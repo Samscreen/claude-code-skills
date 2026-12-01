@@ -1,0 +1,32 @@
+[
+  {
+    "query": "My LangGraph agent hit GraphRecursionError. What's the default limit and how do I set it?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I stop a Claude Agent SDK run from spending more than $5?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our agent fixes its code and reviews its own fix in a loop. How many rounds should it run?",
+    "should_trigger": true
+  },
+  {
+    "query": "Make the agent pause for my approval before it deletes database rows.",
+    "should_trigger": true
+  },
+  {
+    "query": "We run four coding agents in parallel worktrees. How do we stop merge conflicts?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should this agent use a local model or Claude's API?",
+    "should_trigger": false,
+    "note": "model-choice"
+  },
+  {
+    "query": "Two Claude sessions in different repositories keep reviewing each other's pull requests. How do we end the rounds?",
+    "should_trigger": false,
+    "note": "review-loops"
+  }
+]
