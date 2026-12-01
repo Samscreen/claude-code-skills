@@ -6,6 +6,22 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-01 — R31b filed, and draft #73 closed
+
+- **Received:** R31b, filed as
+  `research/runs/2026-12-01-R31b-models-and-agent-harnesses-follow-up.md`. Nothing shipped
+  rests on it. Its primary claims held on Anthropic's Covered Models and HIPAA
+  readiness, Bedrock's `aws_review`, Gemini's 55 days, OpenAI's BAA, LangGraph and worktrees.
+- **Contradicted:** its correction of R31 on llama-server's port. llama.cpp's own README says
+  `--port` defaults to 9931 and the server listens on `127.0.0.1:9931`; R31b read a stale
+  mirror. R31 stands.
+- **No further run:** R31b didn't reach local servers beyond llama.cpp, hardware, speed or
+  price. Those are read from the makers' and projects' own pages when `model-choice` is built,
+  which a session can do directly, rather than in a third research run.
+- **#73 closed,** on the owner's word ("you figure out what to do with #73", 2026-12-01): its
+  `review-loops` shipped in #140 and its `supply-chain-security` in #214. The steward's line
+  naming it goes in a pull request of its own, since it changes `.claude/`.
+
 ## 2026-12-01 — R31 and R32 filed, and R31b written for what R31 didn't reach
 
 - **Received:** research R31, attached by the owner with the R32 prompt, which matched the
