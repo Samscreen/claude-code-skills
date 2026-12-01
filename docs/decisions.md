@@ -6,6 +6,25 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-01 — `agent-engineering`'s `multimodal-pipelines`, built from R32
+
+- **Asked, by the owner:** "do the next modules" (2026-12-01), the second after
+  `agent-harness`.
+- **Built from:** R32, with its leads checked again at their sources; R31's and R31b's speech
+  leads where they overlap.
+- **Sources:** 20 new facts, each quote found at its source on 2026-12-01: model cards and
+  license files, Anthropic's, OpenAI's and Google's documentation, ffmpeg, PyAV, MoviePy,
+  PaddleOCR and SpeechRecognition, and the GDPR's definition as retained in UK law (EUR-Lex
+  returned nothing to the checker).
+- **Found while checking:** R32 named an OmniDocBench leader that the benchmark's current
+  version contradicts, so the module names no OCR leader and says to compare figures from one
+  run. Piper's license is in `COPYING`, not the `LICENSE.md` R32 cited. Real-time voice, in the
+  planned scope, isn't covered: R32 gave nothing checkable on it, so the roadmap row drops it.
+- **Review, against `docs/authoring-a-skill.md`:** facts in our own words with short quotes; the
+  ffmpeg commands are ours and pass `--examples`; 12,400 characters; the router row and scope
+  line name it; seven trigger evaluations.
+- **Not run:** `--triggers multimodal-pipelines`, by hand only.
+
 ## 2026-12-01 — `agent-engineering`'s `agent-harness`, built from R31 and R31b
 
 - **Asked, by the owner:** "do the next modules" (2026-12-01), after `model-choice`.

@@ -13,8 +13,9 @@ metadata:
 How to build and run AI agents that work with each other and with people: the context files
 that steer a session, the skills it loads, defending it against text that tries to steer it,
 and agent sessions reviewing each other's work, within one repository or across two that
-depend on each other, choosing a local or hosted model and running a local one safely, and
-building an agent of your own on a framework or SDK.
+depend on each other, choosing a local or hosted model and running a local one safely,
+building an agent of your own on a framework or SDK, and turning speech, images and video
+into a model's input.
 Driving one repository's own pull requests to green is `git-workflows`' `pr-stewardship`.
 The standard rules on agent context files' budgets and placement, and its
 *Cross-repository contracts* section sets what an audit checks between repositories; this
@@ -44,6 +45,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`skill-builder`](references/skill-builder.md) | Designing, writing, testing and tuning an Agent Skill: frontmatter and descriptions, a router with modules, sourced facts, runnable examples, trigger tests with near misses, measuring with and without the skill, and distribution |
 | [`model-choice`](references/model-choice.md) | Choosing a local or hosted model for a task, what each provider keeps and for how long, health data and BAAs, open-weight licenses, sizing GPU memory for a local model, running Ollama, llama.cpp or vLLM safely, and routing between local and hosted models |
 | [`agent-harness`](references/agent-harness.md) | Building an agent on LangGraph, the Claude Agent SDK or the OpenAI Agents SDK: step and spending limits, a verifier gating the loop and how many repairs help, durable state, a person approving a step, and several agents working at once |
+| [`multimodal-pipelines`](references/multimodal-pipelines.md) | Speech, images, documents or video into a model, or a reply spoken aloud: transcription, vision limits and image tokens, OCR, frames and timestamps from video, text to speech, and the licenses and privacy of each |
 
 ## When something here is wrong
 

@@ -6,7 +6,7 @@ or memory for a local model, running a local model server safely, or routing bet
 a hosted model.
 
 Building the agent loop itself, its limits, state and verifiers, is `agent-harness`.
-Speech, images and video are the planned `multimodal-pipelines`. Prompt injection and permissions
+Speech, images and video are `multimodal-pipelines`. Prompt injection and permissions
 are `ai-agent-security`; installing the packages safely is `security`'s `supply-chain-security`.
 
 ## Rules
