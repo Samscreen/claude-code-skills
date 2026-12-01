@@ -11,6 +11,9 @@ Notable changes to this repository. The format follows
 - `agent-engineering` gains `agent-harness`, from research R31 and R31b: step and spending
   limits in LangGraph and the Claude and OpenAI agent SDKs, gating the loop on an external check
   and how many repairs help, durable state, a person approving a step, and parallel agents.
+- `agent-engineering` gains `multimodal-pipelines`, from research R32: speech to text and
+  diarization, image limits and tokens for Claude, OpenAI and Gemini, OCR, frames and
+  presentation-time timestamps from video, text-to-speech licenses, and media privacy.
 
 ## [0.1.43] - 2026-12-01
 

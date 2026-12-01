@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:09384f5d-84a2-5d70-99cc-d12bfe52dcd8",
+  "serialNumber": "urn:uuid:30cb54b7-3e76-50f9-84af-840a54dbfe75",
   "version": 1,
   "metadata": {
     "tools": {
@@ -33,11 +33,11 @@
       "properties": [
         {
           "name": "claude-code-skills:language",
-          "value": "Markdown: 236 file(s)"
+          "value": "Markdown: 237 file(s)"
         },
         {
           "name": "claude-code-skills:language",
-          "value": "JSON: 97 file(s)"
+          "value": "JSON: 98 file(s)"
         },
         {
           "name": "claude-code-skills:language",
@@ -497,7 +497,11 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "raw.githubusercontent.com: 6 fact(s)"
+              "value": "raw.githubusercontent.com: 11 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "platform.claude.com: 7 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -505,7 +509,11 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "platform.claude.com: 5 fact(s)"
+              "value": "ai.google.dev: 4 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "developers.openai.com: 4 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -513,15 +521,15 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "ai.google.dev: 3 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "developers.openai.com: 2 fact(s)"
+              "value": "huggingface.co: 4 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
               "value": "docs.github.com: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "openai.com: 2 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -565,6 +573,10 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "ffmpeg.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "geminicli.com: 1 fact(s)"
             },
             {
@@ -574,6 +586,10 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "github.blog: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "github.com: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -601,11 +617,15 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "openai.com: 1 fact(s)"
+              "value": "openai.github.io: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "openai.github.io: 1 fact(s)"
+              "value": "pyav.basswood.io: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "pypi.org: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -618,6 +638,10 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "www.anthropic.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.legislation.gov.uk: 1 fact(s)"
             }
           ]
         },

@@ -1,0 +1,32 @@
+[
+  {
+    "query": "Transcribe our meeting recordings offline. faster-whisper or whisper.cpp?",
+    "should_trigger": true
+  },
+  {
+    "query": "How many tokens will a 4000x3000 photo cost when I send it to Claude?",
+    "should_trigger": true
+  },
+  {
+    "query": "I pull frames from a phone video with OpenCV and the timestamps drift. Why?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can we use XTTS-v2 to voice our product's help videos?",
+    "should_trigger": true
+  },
+  {
+    "query": "My script fails with No module named moviepy.editor.",
+    "should_trigger": true
+  },
+  {
+    "query": "Which local model fits a 12 GB GPU for chat?",
+    "should_trigger": false,
+    "note": "model-choice"
+  },
+  {
+    "query": "How do I cap how many steps my LangGraph agent takes?",
+    "should_trigger": false,
+    "note": "agent-harness"
+  }
+]

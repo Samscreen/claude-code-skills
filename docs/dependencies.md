@@ -35,8 +35,8 @@ freshness run and the release workflow both run it.
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 236 |
-| JSON | 97 |
+| Markdown | 237 |
+| JSON | 98 |
 | Python | 66 |
 | YAML | 25 |
 | Shell | 4 |
@@ -132,13 +132,15 @@ again.
 | `project-bootstrap-and-audit` | no dated facts | — |
 | `agent-engineering` | code.claude.com | 29 |
 | `agent-engineering` | arxiv.org | 14 |
-| `agent-engineering` | raw.githubusercontent.com | 6 |
+| `agent-engineering` | raw.githubusercontent.com | 11 |
+| `agent-engineering` | platform.claude.com | 7 |
 | `agent-engineering` | agentskills.io | 5 |
-| `agent-engineering` | platform.claude.com | 5 |
+| `agent-engineering` | ai.google.dev | 4 |
+| `agent-engineering` | developers.openai.com | 4 |
 | `agent-engineering` | docs.langchain.com | 4 |
-| `agent-engineering` | ai.google.dev | 3 |
-| `agent-engineering` | developers.openai.com | 2 |
+| `agent-engineering` | huggingface.co | 4 |
 | `agent-engineering` | docs.github.com | 2 |
+| `agent-engineering` | openai.com | 2 |
 | `agent-engineering` | agents.md | 1 |
 | `agent-engineering` | ai.meta.com | 1 |
 | `agent-engineering` | blog.google | 1 |
@@ -149,20 +151,24 @@ again.
 | `agent-engineering` | docs.ollama.com | 1 |
 | `agent-engineering` | docs.pact.io | 1 |
 | `agent-engineering` | docs.vllm.ai | 1 |
+| `agent-engineering` | ffmpeg.org | 1 |
 | `agent-engineering` | geminicli.com | 1 |
 | `agent-engineering` | git-scm.com | 1 |
 | `agent-engineering` | github.blog | 1 |
+| `agent-engineering` | github.com | 1 |
 | `agent-engineering` | google.github.io | 1 |
 | `agent-engineering` | help.openai.com | 1 |
 | `agent-engineering` | invariantlabs.ai | 1 |
 | `agent-engineering` | martin.kleppmann.com | 1 |
 | `agent-engineering` | mistral.ai | 1 |
 | `agent-engineering` | oasdiff.com | 1 |
-| `agent-engineering` | openai.com | 1 |
 | `agent-engineering` | openai.github.io | 1 |
+| `agent-engineering` | pyav.basswood.io | 1 |
+| `agent-engineering` | pypi.org | 1 |
 | `agent-engineering` | simonwillison.net | 1 |
 | `agent-engineering` | support.claude.com | 1 |
 | `agent-engineering` | www.anthropic.com | 1 |
+| `agent-engineering` | www.legislation.gov.uk | 1 |
 | `architecture` | learn.microsoft.com | 3 |
 | `architecture` | git-scm.com | 2 |
 | `architecture` | go.dev | 2 |
