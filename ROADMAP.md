@@ -62,7 +62,7 @@ research. These rules are that structure.
 
 | Skill | Plugin | Loads when | Status |
 |---|---|---|---|
-| `project-bootstrap-and-audit` | `standards` | Setting up, retrofitting, auditing or re-checking a repository against the standard, v0.52.1 | shipped |
+| `project-bootstrap-and-audit` | `standards` | Setting up, retrofitting, auditing or re-checking a repository against the standard, v0.52.2 | shipped |
 | `git-workflows` | `engineering` | Commits, branches, pull requests, CI, hooks, tags, changelogs and releases | shipped |
 | `house-style` | `engineering` | Writing prose, Markdown, READMEs and documentation | shipped |
 | `coding` | `engineering` | Writing, reviewing or fixing code in any language: the contract every change meets, then the language and the practice at hand | shipped |
@@ -527,12 +527,8 @@ Applied since the archive was cut:
   reverse; asked for by the owner 2026-11-17.
 - **F171, in v0.52.1:** Scorecard runs twenty checks, not nineteen, and its caveat takes R21b's
   145K-package association with fewer vulnerabilities; approved 2026-11-30.
-
-Proposed, for the owner's approval:
-
-- **F172, planned:** dimension 8's hallucination rate cites `arXiv:2605.17062` at 4.62% to
-  6.10%; the paper's revised abstract, read 2026-11-30, says 3.6% to 5.0% of package mentions
-  after a live check against PyPI and npm.
+- **F172, in v0.52.2:** dimension 8's hallucination rate takes the cited paper's revised 3.6% to
+  5.0% of package mentions; approved 2026-12-01.
 
 The owner asked for one more rule, researched before it's written:
 

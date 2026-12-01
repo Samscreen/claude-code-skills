@@ -6,6 +6,11 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- The standard is v0.52.2: dimension 8's rate of hallucinated package names takes its source's
+  revision, 3.6% to 5.0% of package mentions (F172).
+
 ## [0.1.41] - 2026-11-30
 
 ### Added
