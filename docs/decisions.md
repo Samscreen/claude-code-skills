@@ -6,6 +6,22 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-01 — `agent-engineering`'s `agent-harness`, built from R31 and R31b
+
+- **Asked, by the owner:** "do the next modules" (2026-12-01), after `model-choice`.
+- **Built from:** R31 and R31b, and the compendium intake's LangGraph and cascade leads, each
+  checked again at its source. `review-loops`' `rl-self-correct` and `agent-context-files`'
+  `acf-worktree` are cited, not restated.
+- **Sources:** 12 new facts, each quote found at its source on 2026-12-01: LangGraph's,
+  Anthropic's and OpenAI's own documentation and source, and four papers' abstracts.
+- **Found while checking:** LangGraph, the OpenAI Agents SDK and the Claude Agent SDK each had
+  a newer release than R31b reported a day earlier, so the module tells the reader to pin and
+  look versions up, and states none.
+- **Review, against `docs/authoring-a-skill.md`:** facts in our own words with short quotes; the
+  LangGraph example is ours and passes `--examples`; 10,100 characters; the router row and
+  scope line name it; seven trigger evaluations.
+- **Not run:** `--triggers agent-harness`, by hand only.
+
 ## 2026-12-01 — `agent-engineering`'s `model-choice`, built from R31, R31b and R32
 
 - **Asked, by the owner:** "all as recommended" (2026-12-01), of the session's recommendation to

@@ -5,7 +5,7 @@ for how long, health data and business associate agreements, open-weight license
 or memory for a local model, running a local model server safely, or routing between a local and
 a hosted model.
 
-Building the agent loop itself, its limits, state and verifiers, is the planned `agent-harness`.
+Building the agent loop itself, its limits, state and verifiers, is `agent-harness`.
 Speech, images and video are the planned `multimodal-pipelines`. Prompt injection and permissions
 are `ai-agent-security`; installing the packages safely is `security`'s `supply-chain-security`.
 

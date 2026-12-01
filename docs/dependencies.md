@@ -35,8 +35,8 @@ freshness run and the release workflow both run it.
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 235 |
-| JSON | 96 |
+| Markdown | 236 |
+| JSON | 97 |
 | Python | 66 |
 | YAML | 25 |
 | Shell | 4 |
@@ -130,11 +130,12 @@ again.
 | Skill | Source | Facts |
 |---|---|---|
 | `project-bootstrap-and-audit` | no dated facts | — |
-| `agent-engineering` | code.claude.com | 28 |
-| `agent-engineering` | arxiv.org | 10 |
+| `agent-engineering` | code.claude.com | 29 |
+| `agent-engineering` | arxiv.org | 14 |
+| `agent-engineering` | raw.githubusercontent.com | 6 |
 | `agent-engineering` | agentskills.io | 5 |
-| `agent-engineering` | raw.githubusercontent.com | 5 |
-| `agent-engineering` | platform.claude.com | 4 |
+| `agent-engineering` | platform.claude.com | 5 |
+| `agent-engineering` | docs.langchain.com | 4 |
 | `agent-engineering` | ai.google.dev | 3 |
 | `agent-engineering` | developers.openai.com | 2 |
 | `agent-engineering` | docs.github.com | 2 |
@@ -158,6 +159,7 @@ again.
 | `agent-engineering` | mistral.ai | 1 |
 | `agent-engineering` | oasdiff.com | 1 |
 | `agent-engineering` | openai.com | 1 |
+| `agent-engineering` | openai.github.io | 1 |
 | `agent-engineering` | simonwillison.net | 1 |
 | `agent-engineering` | support.claude.com | 1 |
 | `agent-engineering` | www.anthropic.com | 1 |
