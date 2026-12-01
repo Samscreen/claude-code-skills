@@ -24,6 +24,8 @@ the last section lists each that still stands or is cited.
   12,600 characters; the router row, scope line and description name models, the description
   at 244 characters, which drops "settings and" to fit; seven trigger evaluations.
 - **Not run:** `--triggers model-choice`, which is by hand only.
+- **Released as 0.1.43.** `src/skillcheck/core/` is unchanged since 0.1.38, so that release's
+  mutation run stands.
 
 ## 2026-12-01 — Standard v0.52.2: the revised hallucination rate
 

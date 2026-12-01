@@ -6,6 +6,8 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.43] - 2026-12-01
+
 ### Added
 
 - `agent-engineering` gains `model-choice`, from research R31, R31b and R32: choosing a local or
