@@ -6,6 +6,8 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.44] - 2026-12-01
+
 ### Added
 
 - `agent-engineering` gains `agent-harness`, from research R31 and R31b: step and spending
