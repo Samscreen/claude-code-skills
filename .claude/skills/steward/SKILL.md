@@ -51,9 +51,7 @@ and either disagree, stop and ask the owner, because one of them is wrong.
   one branch, regenerate the dependency map with `uv run skillcheck --bom`, and merge that once
   it passes, as #58 did. A single Dependabot pull request fails `--bom-check` by design. A batch
   that changes `.github/workflows/` is the owner's to merge.
-- **Drafts are never merged,** and only the owner marks one ready. Pull request #73
-  (`claude/brave-pasteur-40a2fq`) holds draft modules: leave its branch as it is unless the
-  owner asks.
+- **Drafts are never merged,** and only the owner marks one ready.
 - **A pull request the session didn't open:** comment, and push only with its author's word.
 
 ## Holds
