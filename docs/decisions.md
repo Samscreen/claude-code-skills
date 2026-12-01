@@ -6,6 +6,18 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-01 — Voice, image and video pipelines queued, reversing their exclusion
+
+- **Asked, by the owner:** "Voice, image and video pipelines queue these next" (2026-12-01).
+  This supersedes the "Left out" line of the 2026-11-30 entry below.
+- **Planned:** `multimodal-pipelines` in `agent-engineering`, beside `model-choice`: speech to
+  text, images and documents for vision models, frames and audio from video, text to speech,
+  real-time voice, and the licenses and privacy rules on media. Choosing a model in general
+  stays `model-choice`'s, and recording law stays with R18.
+- **Research:** R32, one run, after R31. The owner's reference document's section 6 and the
+  compendium intake's two broken calls (`moviepy.editor`, `recognize_google`) are its "What we
+  believe".
+
 ## 2026-11-30 — `model-choice` planned, and R31 written for it and `agent-harness`
 
 - **Asked, by the owner:** after attaching a reference document on a hybrid local and cloud

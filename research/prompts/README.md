@@ -1,10 +1,12 @@
 # Research runs
 
-Fifty-eight prompts, one file each. Of those, 22 are still to run and are marked `not run`; the
+Fifty-nine prompts, one file each. Of those, 23 are still to run and are marked `not run`; the
 other 36 link their filed result in the Result column. R24 and R21b, which unblocked
-`supply-chain-security`, are in; R31 next, which unblocks `model-choice` and `agent-harness`, then
-the rest of priority 1, several at a time in separate chats (the owner, 2026-11-16). Each file is the whole prompt: paste all of it into a new
-claude.ai chat with Research turned on (or Web search, if Research isn't offered).
+`supply-chain-security`, are in; R31 next, which unblocks `model-choice` and `agent-harness`, and
+R32 after it for `multimodal-pipelines` (the owner, 2026-12-01), then the rest of priority 1,
+several at a time in separate chats (the owner, 2026-11-16). Each file is the whole prompt:
+paste all of it into a new claude.ai chat with Research turned on (or Web search, if Research
+isn't offered).
 
 How to save a report and send it back is in [Taking in a result](../README.md#taking-in-a-result).
 
@@ -68,6 +70,7 @@ How to save a report and send it back is in [Taking in a result](../README.md#ta
 | R30 | 2 | [R30-from-user-issues-to-fixes.md](R30-from-user-issues-to-fixes.md) | From user issues to fixes: feedback in the product, crash reports and usage data with consent, triage, building an interface to change, visual regression tests, measuring whether a fix helped | user-experience (feedback-loop), testing, logging-and-observability, git-workflows | [2026-11-16](../runs/2026-11-16-R30-user-issues-to-fixes.md) |
 | R30b | 2 | [R30b-from-user-issues-to-fixes-follow-up.md](R30b-from-user-issues-to-fixes-follow-up.md) | From user issues to fixes, what R30 didn't reach | feedback-loop, logging-and-observability, gui-testing | not run |
 | R31 | 1 | [R31-models-local-and-hosted-and-agent-harnesses.md](R31-models-local-and-hosted-and-agent-harnesses.md) | Models, local and hosted: choosing, privacy, hardware, running, routing, and agent harnesses | model-choice, agent-harness, and the local-server part of ai-agent-security | not run |
+| R32 | 1 | [R32-multimodal-pipelines.md](R32-multimodal-pipelines.md) | Voice, image and video pipelines for models: speech to text, vision and documents, video, speech output, real-time voice, media privacy | multimodal-pipelines, and the media part of model-choice | not run |
 
 Four topics were researched in the building session, before these prompts, so none has a prompt
 here. Their results are filed with the rest:
