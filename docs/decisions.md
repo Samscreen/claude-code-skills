@@ -24,6 +24,8 @@ the last section lists each that still stands or is cited.
   ffmpeg commands are ours and pass `--examples`; 12,400 characters; the router row and scope
   line name it; seven trigger evaluations.
 - **Not run:** `--triggers multimodal-pipelines`, by hand only.
+- **Released as 0.1.44,** with `agent-harness` (#225). `src/skillcheck/core/` is unchanged
+  since 0.1.38, so that release's mutation run stands.
 
 ## 2026-12-01 — `agent-engineering`'s `agent-harness`, built from R31 and R31b
 
