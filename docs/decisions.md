@@ -6,6 +6,25 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-01 — `agent-engineering`'s `model-choice`, built from R31, R31b and R32
+
+- **Asked, by the owner:** "all as recommended" (2026-12-01), of the session's recommendation to
+  build `model-choice` first of the three newly researched modules.
+- **Built from:** R31, R31b and R32 as leads, and the owner's reference document's claims, each
+  checked again at its source. The owner's own 6 GB GPU is the worked example, by class only.
+- **Sources:** 18 facts, each quote found at its source on 2026-12-01: the providers' own
+  retention, terms and BAA pages; Meta's, Google's, Mistral's and OpenAI's license pages; Ollama,
+  llama.cpp, vLLM and LiteLLM's documentation; and the FrugalGPT and RouteLLM abstracts.
+- **Corrections found while checking:** llama.cpp's quantize README no longer has a
+  bits-per-weight table, so sizing is taken from the model file, not R31's 4.89; vLLM's docs
+  give no default address for its HTTP server, so the module says to pass `--host`, not what
+  the default is; and llama-server's port is 9931, as R31 said and R31b denied.
+- **Routing moves here** from `agent-harness`, which keeps the loop, its limits and verifiers.
+- **Review, against `docs/authoring-a-skill.md`:** facts in our own words with short quotes;
+  12,600 characters; the router row, scope line and description name models, the description
+  at 244 characters, which drops "settings and" to fit; seven trigger evaluations.
+- **Not run:** `--triggers model-choice`, which is by hand only.
+
 ## 2026-12-01 — Standard v0.52.2: the revised hallucination rate
 
 - **Asked, by the owner:** "if you recommend, do this" (2026-12-01), of F172, which the session

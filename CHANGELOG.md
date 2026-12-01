@@ -6,6 +6,13 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- `agent-engineering` gains `model-choice`, from research R31, R31b and R32: choosing a local or
+  hosted model, what Anthropic, OpenAI, Google and Amazon keep and for how long, health-data
+  agreements, open-weight licenses, sizing GPU memory, running Ollama, llama.cpp and vLLM
+  safely, and routing between local and hosted.
+
 ## [0.1.42] - 2026-12-01
 
 ### Changed

@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:20fa9a79-1ca9-5618-a7f1-6cf3629b6014",
+  "serialNumber": "urn:uuid:da008daf-da0e-5400-a546-cea6ea0ac51b",
   "version": 1,
   "metadata": {
     "tools": {
@@ -33,11 +33,11 @@
       "properties": [
         {
           "name": "claude-code-skills:language",
-          "value": "Markdown: 234 file(s)"
+          "value": "Markdown: 235 file(s)"
         },
         {
           "name": "claude-code-skills:language",
-          "value": "JSON: 95 file(s)"
+          "value": "JSON: 96 file(s)"
         },
         {
           "name": "claude-code-skills:language",
@@ -480,7 +480,7 @@
           "type": "data",
           "bom-ref": "skill:agent-engineering",
           "name": "agent-engineering",
-          "description": "reviewed 2026-11-30",
+          "description": "reviewed 2026-12-01",
           "licenses": [
             {
               "expression": "Apache-2.0"
@@ -493,7 +493,7 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "arxiv.org: 8 fact(s)"
+              "value": "arxiv.org: 10 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -501,15 +501,23 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "raw.githubusercontent.com: 3 fact(s)"
+              "value": "raw.githubusercontent.com: 5 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "platform.claude.com: 4 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "ai.google.dev: 3 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "developers.openai.com: 2 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
               "value": "docs.github.com: 2 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "platform.claude.com: 2 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -521,6 +529,10 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "blog.google: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "cursor.com: 1 fact(s)"
             },
             {
@@ -529,11 +541,23 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "developers.openai.com: 1 fact(s)"
+              "value": "docs.aws.amazon.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "docs.litellm.ai: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "docs.ollama.com: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
               "value": "docs.pact.io: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "docs.vllm.ai: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -553,6 +577,10 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "help.openai.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "invariantlabs.ai: 1 fact(s)"
             },
             {
@@ -561,7 +589,15 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "mistral.ai: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "oasdiff.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "openai.com: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
