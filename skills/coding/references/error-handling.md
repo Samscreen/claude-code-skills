@@ -146,8 +146,8 @@ Severity uses the standard's status words.
 ### Causes, and bulkheads
 
 - **Causes:** the cause holds the type and trace that say where it failed, and each language
-  loses it its own way. A library's callers match on thiserror's variants; anyhow's one type
-  suits an application (fact `eh-rust-crates`).
+  loses it its own way. Callers match on thiserror's variants; anyhow suits an application
+  (fact `eh-rust-crates`).
 - **Bulkheads:** the Azure Architecture Center's pattern, with retries and circuit breakers
   (fact `eh-bulkhead`). Without one, a slow dependency holds every thread, and calls that never
   touch it fail too. The cost: pools to size, and capacity held idle.
@@ -177,7 +177,7 @@ Versions, dates and defaults, each named elsewhere in this module by its ID.
 | `eh-php-throwable` | PHP: `$previous` takes any `Throwable`; `Error` isn't an `Exception` | [Exception::__construct](https://www.php.net/manual/en/exception.construct.php), [Error](https://www.php.net/manual/en/class.error.php) | "?Throwable $previous = null" and "class Error implements Throwable" | 2026-11-16 | 2027-05-16 |
 | `eh-ruby-cause` | Ruby: `cause` defaults to `$!` | [Kernel (3.4)](https://docs.ruby-lang.org/en/3.4/Kernel.html) | "If keyword argument cause is not given, the cause is the value of $!." | 2026-11-16 | 2027-05-16 |
 | `eh-rust-result` | Rust: `Result` for expected failure | [The Book, 9.3](https://doc.rust-lang.org/book/ch09-03-to-panic-or-not-to-panic.html) | "However, when failure is expected, it’s more appropriate to return a Result than to make a panic! call." | 2026-11-16 | 2027-05-16 |
-| `eh-rust-crates` | thiserror 2.0.21 (2026-09-23); anyhow 1.0.104 (2026-07-18), for applications | [anyhow](https://github.com/dtolnay/anyhow), [crates.io](https://crates.io/crates/thiserror) | "This is common in application code." and "2.0.21" and "1.0.104" | 2026-11-16 | 2027-02-16 |
+| `eh-rust-crates` | thiserror 2.0.21 (2026-09-23); anyhow 1.0.105 (2026-11-23) | [anyhow](https://raw.githubusercontent.com/dtolnay/anyhow/master/README.md), [crates.io](https://crates.io/api/v1/crates/thiserror), [crates.io](https://crates.io/api/v1/crates/anyhow) | "This is common in application code." and "\"max_stable_version\":\"2.0.21\"" and "\"max_stable_version\":\"1.0.105\"" | 2026-12-02 | 2027-03-02 |
 | `eh-bulkhead` | Bulkhead libraries; use the platform's controls | [Bulkhead pattern](https://learn.microsoft.com/azure/architecture/patterns/bulkhead) | "Projects like resilience4j and Polly offer a framework for creating consumer bulkheads." and "Don't re-create these throttling and isolation mechanisms in your application code." | 2026-11-16 | 2027-05-16 |
 
 ## Sources

@@ -428,6 +428,34 @@ def test_a_source_on_a_host_checked_by_hand_is_never_fetched(monkeypatch):
         facts.fetch_text("https://help.solidworks.com/2027/english/api/page.htm")
 
 
+def test_a_page_checked_by_hand_is_never_fetched_but_its_hosts_other_pages_are(monkeypatch):
+    fetched: list[str] = []
+
+    class Response:
+        headers = email.message.Message()
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *exc):
+            return False
+
+        def read(self):
+            return b"readable"
+
+    def urlopen(request, timeout):
+        fetched.append(request.full_url)
+        return Response()
+
+    monkeypatch.setattr(facts.urllib.request, "urlopen", urlopen)
+    monkeypatch.setattr(facts, "BY_HAND", ("example.com/blocked/",))
+    with pytest.raises(facts.NotText, match="example.com/blocked/, checked by hand"):
+        facts.fetch_text("https://example.com/blocked/post")
+    assert facts.fetch_text("https://example.com/open/page") == "readable"
+    assert facts.fetch_text("https://other.example/blocked/post") == "readable"
+    assert fetched == ["https://example.com/open/page", "https://other.example/blocked/post"]
+
+
 def test_a_retry_that_reaches_a_pdf_leaves_the_quote_to_be_checked_by_hand():
     calls: list[str] = []
 

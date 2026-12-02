@@ -53,9 +53,23 @@ END = re.compile(
 WARNING = timedelta(days=183)
 # A source served as one of these has no text to search: its quote is checked by hand.
 NOT_TEXT = ("application/pdf",)
-# Hosts whose pages can't be read by a fetch, so their quotes are checked by hand too: the
-# SOLIDWORKS API help answered 403 to scripts and fills its text in with JavaScript (2026-11-26).
-BY_HAND = ("help.solidworks.com",)
+# Sources that can't be read by a fetch, so their quotes are checked by hand too: the SOLIDWORKS
+# API help answered 403 to scripts and fills its text in with JavaScript (2026-11-26); the
+# publishers after it answered 403 to every weekly run (2026-12-02). An entry with a slash names
+# where a source starts, host and path, for a host whose other pages can be read.
+BY_HAND = (
+    "help.solidworks.com",
+    "aisel.aisnet.org",
+    "journals.sagepub.com",
+    "papers.ssrn.com",
+    "repositorio.ispa.pt",
+    "www.epicor.com",
+    "www.scielo.br",
+    "www.sciencedirect.com",
+    "www.thefreelibrary.com",
+    "doi.org/10.1109/",
+    "openai.com/index/sycophancy-in-gpt-4o/",
+)
 
 
 class NotText(Exception):
@@ -218,13 +232,22 @@ def _fetch_once_more(fetch: Fetch, source: str) -> str | Exception:
             return exc
 
 
+def _by_hand(source: str) -> str:
+    """The `BY_HAND` entry a source falls under, or an empty string."""
+    parts = urllib.parse.urlsplit(source)
+    where = f"{parts.hostname}{parts.path}"
+    for entry in BY_HAND:
+        if entry == parts.hostname or ("/" in entry and where.startswith(entry)):
+            return entry
+    return ""
+
+
 def fetch_text(source: str) -> str:
     """A page's visible text, a non-HTML response as it came, or a command's output."""
     if source.startswith(LS_REMOTE):
         return _ls_remote(source.removeprefix(LS_REMOTE))
-    host = urllib.parse.urlsplit(source).hostname
-    if host in BY_HAND:
-        raise NotText(f"{host}, checked by hand")
+    if by_hand := _by_hand(source):
+        raise NotText(f"{by_hand}, checked by hand")
     request = urllib.request.Request(source, headers={"User-Agent": USER_AGENT})
     with urllib.request.urlopen(request, timeout=TIMEOUT_SECONDS) as response:
         charset = response.headers.get_content_charset() or "utf-8"
