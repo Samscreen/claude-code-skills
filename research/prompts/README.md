@@ -1,6 +1,6 @@
 # Research runs
 
-Sixty prompts, one file each. Of those, 21 are still to run and are marked `not run`; the
+Sixty-two prompts, one file each. Of those, 23 are still to run and are marked `not run`; the
 other 39 link their filed result in the Result column. R24 and R21b, which unblocked
 `supply-chain-security`, are in, and so are R31, R31b and R32, which unblock `model-choice`,
 `agent-harness` and `multimodal-pipelines` (the owner, 2026-12-01). Then the rest of priority 1,
@@ -43,8 +43,10 @@ How to save a report and send it back is in [Taking in a result](../README.md#ta
 | R13 | 3 | [R13-java-kotlin-php-ruby-perl.md](R13-java-kotlin-php-ruby-perl.md) | Java, Kotlin, PHP, Ruby and Perl | java-coding, kotlin-coding, php-coding, ruby-coding, and legacy-languages (Perl, PHP 5-7, Java 8) | not run |
 | R14 | 2 | [R14-data-sql.md](R14-data-sql.md) | Data and SQL | sql-craftsman, epicor-kinetic (SQL Server), excel-master (data connections) | not run |
 | R15 | 3 | [R15-shell-config-containers-linux-cloud.md](R15-shell-config-containers-linux-cloud.md) | Shell, configuration formats, containers, Kubernetes, infrastructure as code, Linux, networking and cloud | shell, config-formats, containers, kubernetes, infrastructure-as-code, cloud, linux, networking-security, linux-gaming | [2026-10-26](../runs/2026-10-26-R15-shell-config-containers-linux-cloud.md) |
+| R15b | 1 | [R15b-linux-gaming-kubernetes-iac-and-cloud-follow-up.md](R15b-linux-gaming-kubernetes-iac-and-cloud-follow-up.md) | Linux gaming, Kubernetes, infrastructure as code and cloud, what R15 didn't reach | linux-gaming, kubernetes, infrastructure-as-code, cloud | not run |
 | R16 | 2 | [R16-office-epicor-solidworks.md](R16-office-epicor-solidworks.md) | Office (Excel, Word, VBA), Epicor Kinetic and SOLIDWORKS | excel-master, vba-coding, word-documents, epicor-kinetic, solidworks-automation, legacy-languages (VBA, VBScript) | [2026-11-24](../runs/2026-11-24-R16-office-epicor-solidworks.md) |
 | R16b | 2 | [R16b-word-documents.md](R16b-word-documents.md) | Word templates and generated documents, what R16 didn't reach | word-documents | [2026-11-24](../runs/2026-11-24-R16b-word-documents.md) |
+| R16c | 1 | [R16c-spreadsheets-and-office-scripting-follow-up.md](R16c-spreadsheets-and-office-scripting-follow-up.md) | Spreadsheets and office scripting, what R16 didn't reach: Google Sheets and Apps Script first, then workbook design, Excel, Power Query and DAX, Office Scripts and add-ins | google-sheets-and-apps-script, excel-modeling, power-query-and-dax, office-scripts-and-add-ins | not run |
 | R17 | 3 | [R17-legacy-modernization.md](R17-legacy-modernization.md) | Legacy languages and modernization | legacy-languages, legacy-modernization | not run |
 | R18 | 2 | [R18-accessibility-i18n-privacy-licensing.md](R18-accessibility-i18n-privacy-licensing.md) | Accessibility, internationalization, privacy and licensing compliance | accessibility, internationalization, privacy-and-compliance, documentation (licenses and notices) | not run |
 | R19 | 3 | [R19-architecture-api-planning-optimization.md](R19-architecture-api-planning-optimization.md) | Architecture, API design and planning (optimization and scheduling moved to R28) | architecture-and-design, api-patterns | not run |

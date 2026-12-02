@@ -6,6 +6,14 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Research prompts R16c, on spreadsheets and office scripting (Google Sheets and Apps Script
+  first, then workbook design, Excel, Power Query and DAX, Office Scripts and add-ins), and
+  R15b, on Linux gaming, Kubernetes practice, infrastructure as code and cloud baselines. Both
+  cover what R16 and R15 reported as not covered. `ROADMAP.md` plans
+  `google-sheets-and-apps-script` in `business-apps`.
+
 ## [0.1.45] - 2026-12-02
 
 ### Fixed
