@@ -8,6 +8,13 @@ Notable changes to this repository. The format follows
 
 ### Added
 
+- Research results R19 and R15b, filed with their checks, and prompt R19b. R19 covers REST
+  design, API specifications and API security for `api-patterns`; R15b covers Linux gaming,
+  Kubernetes, infrastructure as code and cloud baselines. R19b asks what R19 didn't cover, for
+  `architecture-and-design`.
+
+### Added
+
 - Research prompts R16c, on spreadsheets and office scripting (Google Sheets and Apps Script
   first, then workbook design, Excel, Power Query and DAX, Office Scripts and add-ins), and
   R15b, on Linux gaming, Kubernetes practice, infrastructure as code and cloud baselines. Both

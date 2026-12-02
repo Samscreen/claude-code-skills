@@ -6,6 +6,23 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-02 — R19 and R15b filed, and R19b for what R19 didn't reach
+
+- **Asked, by the owner:** to run R19 and R15b (2026-12-02), to replace the old claude.ai skills
+  `code-standards`, `api-patterns` and `linux-gaming`, and to plan the operations modules.
+- **Checked:** 10 of R19's primary claims and 10 of R15b's, each at its source on 2026-12-02;
+  all held but one, Steam's rating page, which can't be read by script. The rest are checked
+  when the modules are built, as `research/README.md` says.
+- **What they reach:** R19 settles REST design, API specifications and API security, enough
+  for `api-patterns`. It reports architecture, planning with AI agents, refactoring and contracts
+  as not covered, so `architecture-and-design` waits for R19b. R15b's cloud and
+  infrastructure-as-code findings rest on vendors' own pages; its Linux gaming findings are
+  mostly secondary and its Kubernetes findings couldn't reach kubernetes.io, so those modules'
+  facts are found at primary sources while they're built.
+- **Licenses that bind the modules:** CIS Benchmarks are CC BY-NC-SA 4.0, so the modules link
+  and paraphrase them and adapt none of their text; Zalando's guidelines are contested between
+  CC BY 4.0 and CC BY-SA 4.0, so they are quoted briefly only.
+
 ## 2026-12-02 — R16c and R15b before the spreadsheet, gaming and operations modules
 
 - **Asked, by the owner:** build the Excel modules, `linux-gaming`, and `kubernetes`, `cloud`
