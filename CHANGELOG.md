@@ -6,6 +6,8 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.45] - 2026-12-02
+
 ### Fixed
 
 - Facts the weekly freshness run found changed at their source (#169). Claude Code Review's
