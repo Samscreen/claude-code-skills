@@ -23,6 +23,10 @@ the last section lists each that still stands or is cited.
   The decision of 2026-11-26 rejected a per-row mark, and a page entry keeps to that.
 - **Checked:** every one of the 39 facts touched, at its sources on 2026-12-02; the hand-checked
   ones keep the quotes a person checks when they fall due.
+- **Released as 0.1.45.** Its mutation run, mutmut 3.8.1 on `facts.py` with `test_facts.py`,
+  made 424 mutants: 377 killed, 30 survived and 17 reached by other test files only. None of
+  the survivors is in `_by_hand` or on a line this change touched. The three in `fetch_text`
+  spell a header or a codec name in another case, which changes nothing a run sees.
 
 ## 2026-12-01 — `agent-engineering`'s `multimodal-pipelines`, built from R32
 
