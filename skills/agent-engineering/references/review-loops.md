@@ -144,8 +144,9 @@ Severity uses the standard's status words.
 - **The reason:** no number of messages stood in for hardware time, a design, or the owner's
   acts (L26). Approval given with the request saved a round trip per message (L30).
 - **What others do, and why:** Google records a resolution "for future readers" (fact
-  `rl-google-disagree`). Claude Code Review never approves or runs code, and reads its rules
-  from the base branch (fact `rl-claude-review`). Copilot's approvals count only once an admin
+  `rl-google-disagree`). Claude Code Review doesn't approve or run code by itself, and reads
+  its rules from the base branch; a Claude approvals policy file can count its result (fact
+  `rl-claude-review`). Copilot's approvals count only once an admin
   turns them on (fact `rl-copilot-approvals`).
 - **What it costs:** the person's attention.
 - **When to choose differently:** a standing word, quoted with its date, covers what it names.
@@ -166,7 +167,7 @@ Checked 2026-11-10; `rl-git-push` 2026-11-11.
 | `rl-agent-stops` | Anthropic: pause at blockers, cap iterations | [Anthropic](https://www.anthropic.com/research/building-effective-agents) | "pause for human feedback at checkpoints or when encountering blockers" and "a maximum number of iterations" | 2026-11-10 | 2027-05-10 |
 | `rl-fencing` | A fencing token rises with each grant (Kleppmann) | [Blog](https://martin.kleppmann.com/2016/02/08/how-to-do-distributed-locking.html) | "a fencing token is simply a number that increases" | 2026-11-10 | 2027-05-10 |
 | `rl-git-push` | `git push` refuses a non-fast-forward; a lease fails unless the ref is as expected | [Git](https://git-scm.com/docs/git-push) | "git push refuses to update a remote ref that is not an ancestor of the local ref" and "the current value of the remote ref is the expected value. git push fails otherwise." | 2026-11-11 | 2027-05-11 |
-| `rl-claude-review` | Claude Code Review never approves or runs code, reads `REVIEW.md` from the base or default branch, and no findings isn't a pass | [Code Review](https://code.claude.com/docs/en/code-review) | "A review never approves or blocks the pull request" and "without building or running your code" and "never from the pull request's own changes" and "A review with no findings doesn't mean your code is error-free or secure." | 2026-11-10 | 2027-02-10 |
+| `rl-claude-review` | Claude Code Review doesn't approve or run code by itself, though an approvals policy file can count its result; it reads `REVIEW.md` from the base or default branch; no findings isn't a pass | [Code Review](https://code.claude.com/docs/en/code-review) | "by itself, a review doesn't approve or block the pull request" and "its result counts toward approvals in a repository whose" and "without building or running your code" and "never from the pull request's own changes" and "A review with no findings doesn't mean your code is error-free or secure." | 2026-12-02 | 2027-03-02 |
 | `rl-copilot-approvals` | Copilot approvals, GA 2026-10-28: off by default; count once on; dismissed by new commits | [GitHub](https://github.blog/changelog/2026-10-28-copilot-code-review-merge-with-confidence-with-max-and-approvals/) | "Approvals are off by default." and "counts toward your repository's required approvals" and "the approval is dismissed" | 2026-11-10 | 2027-02-10 |
 | `rl-copilot-repeats` | A Copilot re-review may repeat resolved comments | [GitHub Docs](https://docs.github.com/en/copilot/how-tos/copilot-on-github/use-copilot-agents/copilot-code-review) | "Copilot may repeat previous comments, even if you resolved or downvoted them" | 2026-11-10 | 2027-02-10 |
 | `rl-google-disagree` | Google: facts over opinions; escalate; record the result | [Google](https://google.github.io/eng-practices/review/reviewer/standard.html) | "Technical facts and data overrule opinions" and "the most common way to resolve it would be to escalate" and "for future readers" | 2026-11-10 | 2027-05-10 |

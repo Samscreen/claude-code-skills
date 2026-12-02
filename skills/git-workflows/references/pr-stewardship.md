@@ -42,9 +42,9 @@ checks, CI time and releases are other modules': `commits-and-pull-requests`,
 
 ### Where it lives, and why that name
 
-A committed project skill loads in its repository's sessions, not a project's cloud threads
-(fact `project-skills`). Name it `steward`: a cloud session driving a pull request is told to
-read `.claude/skills/steward/SKILL.md`, or `babysit/` without one, from the head branch, as its
+A committed project skill loads in its repository's sessions and most cloud threads (fact
+`project-skills`). Name it `steward`: a cloud session driving a pull request is told to read
+`.claude/skills/steward/SKILL.md`, or `babysit/` without one, from the head branch, as its
 instructions said on 2026-11-03. The public docs name neither path, so the audit checks it.
 Auto-fix gets no event when the base branch moves into a conflict (fact `autofix-conflicts`).
 
@@ -180,7 +180,7 @@ Severity uses the standard's status words, defined in this skill's `SKILL.md`.
 
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|
-| `project-skills` | A project skill loads in its repository's sessions, not a project's cloud threads | [Skills](https://code.claude.com/docs/en/skills) | "Sessions in this repository, but not cloud threads in a project" | 2026-11-03 | 2027-05-03 |
+| `project-skills` | Loads in its repository's sessions and most project cloud threads | [Skills](https://code.claude.com/docs/en/skills), [Projects](https://code.claude.com/docs/en/claude-projects) | "Sessions in this repository" and "cloud threads can load each repository's skills" | 2026-12-02 | 2027-06-02 |
 | `autofix-events` | Auto-fix follows a pull request's activity, and asks before an ambiguous fix | [Cloud sessions](https://code.claude.com/docs/en/claude-code-on-the-web) | "Claude subscribes to GitHub activity on the PR" and "Claude asks you before acting" | 2026-11-03 | 2027-05-03 |
 | `autofix-conflicts` | No event reaches auto-fix when the base branch moves into a conflict | [Cloud sessions](https://code.claude.com/docs/en/claude-code-on-the-web) | "GitHub does not emit a webhook when the base branch advances and creates a merge conflict" | 2026-11-03 | 2027-05-03 |
 | `autofix-replies` | Auto-fix's replies post under the user's account, and can trigger comment automation | [Cloud sessions](https://code.claude.com/docs/en/claude-code-on-the-web) | "These replies are posted using your GitHub account" and "Claude can reply on your behalf, which can trigger those workflows" | 2026-11-03 | 2027-05-03 |

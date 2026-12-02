@@ -6,6 +6,24 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-02 — The freshness issue's facts, and pages checked by hand
+
+- **Asked, by the owner:** "Fix #169's facts", chosen on 2026-12-02 from a review of open work.
+- **Changed at the source, so the skills changed:** Claude Code Review can count toward
+  approvals through a Claude approvals policy file; a project's cloud threads load repository
+  skills except older threads, a repository named with a leading dot and self-hosted runners;
+  `AnalysisLevel`'s default follows the target framework; Spring Framework 7.1.0 is released;
+  OpenTelemetry logs are stable in Go, PHP and Rust; four package versions moved on.
+- **The claim held, the source moved:** Cursor's AGENTS.md and plugin-trust wording, Vale's
+  package wording, GMP's address, PubMed's pages (now its E-utilities API), anyhow's and
+  semantic_logger's READMEs (raw files, since GitHub's pages answered 403 to this session).
+- **Checked by hand:** `BY_HAND` takes an entry with a slash as the start of a source, so one
+  page can be marked without its host: OpenAI's blog post, whose usage policies still read. Nine
+  publishers' hosts and IEEE's DOI prefix joined it; each answered 403 in the run of 2026-11-30.
+  The decision of 2026-11-26 rejected a per-row mark, and a page entry keeps to that.
+- **Checked:** every one of the 39 facts touched, at its sources on 2026-12-02; the hand-checked
+  ones keep the quotes a person checks when they fall due.
+
 ## 2026-12-01 — `agent-engineering`'s `multimodal-pipelines`, built from R32
 
 - **Asked, by the owner:** "do the next modules" (2026-12-01), the second after

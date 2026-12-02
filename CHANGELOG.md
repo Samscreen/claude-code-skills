@@ -6,6 +6,23 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- Facts the weekly freshness run found changed at their source (#169). Claude Code Review's
+  result can now count toward approvals through a policy file; a project's cloud threads now
+  load repository skills, with exceptions; `AnalysisLevel` defaults to the target framework's
+  version, not always `latest`; Spring Framework 7.1 is released; OpenTelemetry logs are stable
+  in Go, PHP and Rust; and py-spy, cachetools, lru-cache and anyhow have newer releases. Others
+  kept their claim and gained a source that still carries the quote: PubMed's API, Microsoft's
+  MSBuild reference, raw READMEs, and GMP's new address.
+
+### Changed
+
+- `skillcheck`'s list of sources checked by hand can name one page as well as a whole host, and
+  now holds the publishers that answer every weekly run with 403: SAGE, ScienceDirect, SSRN,
+  SciELO, AIS eLibrary, The Free Library, a university repository, Epicor's site, IEEE's DOIs
+  and one OpenAI post.
+
 ## [0.1.44] - 2026-12-01
 
 ### Added

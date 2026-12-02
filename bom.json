@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:6bf20542-4c46-5f81-afe2-2b4aaddb6c55",
+  "serialNumber": "urn:uuid:d086dac0-9206-51fc-a306-fa0c4ca9cb70",
   "version": 1,
   "metadata": {
     "tools": {
@@ -800,7 +800,7 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "raw.githubusercontent.com: 26 fact(s)"
+              "value": "raw.githubusercontent.com: 29 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -848,10 +848,6 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "github.com: 8 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
               "value": "pkg.go.dev: 8 fact(s)"
             },
             {
@@ -865,6 +861,10 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "go.dev: 6 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "repo1.maven.org: 6 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -888,15 +888,15 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "github.com: 5 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "html.spec.whatwg.org: 5 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
               "value": "opentelemetry.io: 5 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "repo1.maven.org: 5 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1551,15 +1551,15 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "eutils.ncbi.nlm.nih.gov: 3 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "ixdf.org: 3 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
               "value": "journals.sagepub.com: 3 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "pubmed.ncbi.nlm.nih.gov: 3 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
