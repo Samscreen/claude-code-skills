@@ -199,9 +199,10 @@ Grouped by subject; the Skill column is each module's one home.
 |---|---|---|---|---|---|
 | `windows-admin` | `operations` | AD, Group Policy, DNS/DHCP, certificates, file services, updates, hardening | shipped | core | R11, R11b |
 | `excel-master` | `business-apps` | Workbooks from code: choosing openpyxl or XlsxWriter, formulas from code, cached values, validation, tables, dates, large files, checking the output | shipped | core | R16 |
-| `excel-modeling` | `business-apps` | Workbooks people use: inputs, calculations and outputs apart, named inputs, check cells, accessibility, and formulas written by hand, such as XLOOKUP, LET, LAMBDA and GROUPBY | planned | core | R16 |
-| `power-query-and-dax` | `business-apps` | Power Query M and the data model: sources, query folding, refresh, DAX measures and time intelligence | planned | core | R16 |
-| `office-scripts-and-add-ins` | `business-apps` | Office Scripts with Power Automate, Office JavaScript add-ins, custom functions and the unified manifest | planned | core | R16 |
+| `excel-modeling` | `business-apps` | Workbooks people use: inputs, calculations and outputs apart, named inputs, check cells, accessibility, and formulas written by hand, such as XLOOKUP, LET, LAMBDA and GROUPBY | planned | core | R16, R16c |
+| `power-query-and-dax` | `business-apps` | Power Query M and the data model: sources, query folding, refresh, DAX measures and time intelligence | planned | core | R16, R16c |
+| `office-scripts-and-add-ins` | `business-apps` | Office Scripts with Power Automate, Office JavaScript add-ins, custom functions and the unified manifest | planned | core | R16, R16c |
+| `google-sheets-and-apps-script` | `business-apps` | Google Sheets workbooks people use and Apps Script: limits, named functions, `LET` and `LAMBDA`, protected ranges, Gemini in Sheets, triggers, quotas and `clasp` | planned | core | R16c |
 | `word-documents` | `business-apps` | Generating and filling Word templates | shipped | core | R16, R16b |
 | `epicor-kinetic` | `business-apps` | BPM, BAQ, REST API v2, Functions, from public knowledge only | shipped | core | R16 |
 | `solidworks-automation` | `business-apps` | VBA and C# macros, documents, drawings, sheet metal, exports | shipped | core | R16 |
@@ -212,10 +213,10 @@ Grouped by subject; the Skill column is each module's one home.
 | `optimization-and-scheduling` | `optimization-and-scheduling` | Solvers, business rules as constraints, the human factors in plans, with `human-factors` | shipped | standard | R28, R23, R28b, R28c |
 | `plan-checking` | `optimization-and-scheduling` | Checking what a solver returns and testing a planner: an independent checker, runs stopped at a limit, reproducible runs, published instances as oracles | shipped | standard | R28, R28b, R28c, R23d |
 | `rosters-and-replanning` | `optimization-and-scheduling` | Rosters and plans people work to: fairness across people, skills and cross-training, worker-dependent setups, objective weights, and re-planning without churn | shipped | standard | R28c, R23d |
-| `linux-gaming` | `linux-gaming` | Proton, Steam, handhelds | planned | on request | R15 |
-| `kubernetes` | `operations` | Clusters, workloads, the Gateway API | planned | on request | R15 |
-| `cloud` | `operations` | Azure, AWS and Google Cloud baselines | planned | on request | R15 |
-| `infrastructure-as-code` | `operations` | Terraform, OpenTofu, Bicep | planned | on request | R15 |
+| `linux-gaming` | `linux-gaming` | Proton, Steam, handhelds | planned | on request | R15, R15b |
+| `kubernetes` | `operations` | Clusters, workloads, the Gateway API | planned | on request | R15, R15b |
+| `cloud` | `operations` | Azure, AWS and Google Cloud baselines | planned | on request | R15, R15b |
+| `infrastructure-as-code` | `operations` | Terraform, OpenTofu, Bicep | planned | on request | R15, R15b |
 
 ### F. Output and presentation
 

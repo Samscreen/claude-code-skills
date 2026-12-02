@@ -6,6 +6,19 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-02 — R16c and R15b before the spreadsheet, gaming and operations modules
+
+- **Asked, by the owner:** build the Excel modules, `linux-gaming`, and `kubernetes`, `cloud`
+  and `infrastructure-as-code` (2026-12-02).
+- **Found:** the research filed for them doesn't cover them. R16 reports Power Query M, Office
+  Scripts, the Power Platform and workbook design as not covered; R15 reports Linux gaming and
+  cloud baselines as not found, and gives Kubernetes and infrastructure as code versions without
+  practice. Building from them would put unsourced advice in modules.
+- **Chosen:** two follow-up prompts, the owner's choice of two over one or three. R16c covers
+  Google Sheets and Apps Script first and Excel second (the owner's choice, 2026-12-02), so
+  `ROADMAP.md` gains `google-sheets-and-apps-script`. R15b covers gaming and the operations
+  topics. The modules wait for their results.
+
 ## 2026-12-02 — The freshness issue's facts, and pages checked by hand
 
 - **Asked, by the owner:** "Fix #169's facts", chosen on 2026-12-02 from a review of open work.
