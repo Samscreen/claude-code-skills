@@ -6,6 +6,11 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- The 26 lessons their modules took in by 2026-12-03 moved from `ROADMAP.md` to the `archive`
+  branch, at `2026-12-03/roadmap-lessons-taken-in.md`; L58 still waits for `wall-displays`.
+
 ## [0.1.47] - 2026-12-03
 
 ### Added
