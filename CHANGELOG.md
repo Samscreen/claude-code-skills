@@ -10,6 +10,7 @@ Notable changes to this repository. The format follows
 
 - Research result R16c, on Google Sheets and Apps Script, workbook design, Excel, Power Query
   and DAX, Office Scripts and add-ins, filed with its checks. It unblocks the spreadsheet modules.
+
 ### Changed
 
 - `skillcheck`: a catalog whose `owner` names an email address has its skills report problems
