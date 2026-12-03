@@ -9,7 +9,7 @@ What to catch, causes, exit codes, retries and timeouts are `error-handling`'s; 
 syntax is its own module's. What goes into the log is logging-and-observability's. Where an
 error appears on screen is the `user-experience` skill's interface-patterns, and preventing it
 its usability-review.
-API design beyond errors is the planned api-patterns module of the `architecture` skill.
+API design beyond errors is `architecture`'s `api-patterns`.
 
 ## Rules
 

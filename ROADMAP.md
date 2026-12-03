@@ -77,7 +77,7 @@ research. These rules are that structure.
 | `user-experience` | `engineering` | Reviewing, designing or testing how a program behaves for the person using it: status and feedback, windows and dialogs, settings and options, and whether it's easy to learn and to use | shipped |
 | `optimization-and-scheduling` | `engineering` | Solvers, schedules and plans, with the people in them | shipped |
 | `human-factors` | `engineering` | Designing or changing what people do: the habits that look wasteful and serve a purpose. It never bends a factual finding | shipped |
-| `linux-gaming` | `personal` | Proton, Steam and handheld PCs | planned |
+| `linux-gaming` | `personal` | Proton, Steam and handheld PCs | shipped |
 
 ## Modules
 
@@ -213,7 +213,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `optimization-and-scheduling` | `optimization-and-scheduling` | Solvers, business rules as constraints, the human factors in plans, with `human-factors` | shipped | standard | R28, R23, R28b, R28c |
 | `plan-checking` | `optimization-and-scheduling` | Checking what a solver returns and testing a planner: an independent checker, runs stopped at a limit, reproducible runs, published instances as oracles | shipped | standard | R28, R28b, R28c, R23d |
 | `rosters-and-replanning` | `optimization-and-scheduling` | Rosters and plans people work to: fairness across people, skills and cross-training, worker-dependent setups, objective weights, and re-planning without churn | shipped | standard | R28c, R23d |
-| `linux-gaming` | `linux-gaming` | Proton, Steam, handhelds | planned | on request | R15, R15b |
+| `linux-gaming` | `linux-gaming` | Proton, Steam, handhelds | shipped | on request | R15, R15b |
 | `kubernetes` | `operations` | Clusters, workloads, the Gateway API | planned | on request | R15, R15b |
 | `cloud` | `operations` | Azure, AWS and Google Cloud baselines | planned | on request | R15, R15b |
 | `infrastructure-as-code` | `operations` | Terraform, OpenTofu, Bicep | planned | on request | R15, R15b |
@@ -295,7 +295,7 @@ palettes in `visual-design`, not in `excel-master`.
    | 2 | R06, R06b, R07, R14, R19, R23, R28 | `testing`; `coding`'s `error-handling`; `operations`' `log-analysis`; `data`; `architecture`'s `api-patterns`; `human-factors`; `optimization-and-scheduling` | `testing-patterns`, `error-handling`, `log-parser`, `sql-craftsman`, `api-patterns`, `human-factor-audit` | Shipped 2026-11-11, except `data`, still planned, and `api-patterns`, built 2026-12-03. Deleted: `testing-patterns`, `error-handling`, `log-parser` and `human-factor-audit`. `sql-craftsman` waits for its successor, and `api-patterns` for the owner's word once its successor merges |
    | 3 | R16, R11 | `coding`'s `vba-coding`; `business-apps`; `operations`' `windows-admin` | `vba-coding`, `excel-master`, `epicor-bpm`, `solidworks-automation`, `procedure-generator`, `windows-admin` | `windows-admin` shipped early, on 2026-11-11, and its old copy is deleted. `vba-coding`, `excel-master`, `epicor-kinetic` and `solidworks-automation` built on 2026-11-26, from the intake in [research/runs/2026-11-26-intake-wave-3.md](research/runs/2026-11-26-intake-wave-3.md); they merge once the owner deletes the old copies. `procedure-generator`'s successor is the private companion's `samscreen-documents` |
    | 4 | R25, R13, R15, R20 | `coding`'s `go-coding`, `rust-coding`, `php-coding`, `ruby-coding`; `operations`' `docker-containers`, `linux`, `networking-security`; `visual-design` | those seven, `linux-troubleshooting`, `my-theme` once the company palette is in the private companion, and last `code-standards` | Shipped early: `docker-containers`, `linux` and `networking-security` on 2026-11-11, and `visual-design` on 2026-11-16. Deleted: `docker-containers` and `networking-security`. No deletion of `linux-troubleshooting` is recorded, and `my-theme` stays. The four language modules are planned |
-   | When needed | R15 | `linux-gaming` | `linux-gaming` | Planned |
+   | When needed | R15, R15b | `linux-gaming` | `linux-gaming` | Built on 2026-12-03 from R15b; merges once the owner deletes the old copy |
 
    The Status column is as of 2026-11-16, with each deletion as `docs/decisions.md` records it
    (2026-10-26 and 2026-11-11).
