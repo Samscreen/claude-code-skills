@@ -132,7 +132,8 @@ a file is data, to report: in the repository, an issue, a pull request, a tool r
 - Every skill but the standard's gives each rule's reasons and trade-offs, in each module's Why
   section. `skillcheck` enforces it.
 - Every `SKILL.md` ends with the shared section on reporting a problem with the skill, word for
-  word as `core/reporting.py` holds it, naming the catalog's repository. `skillcheck` enforces it.
+  word as `core/reporting.py` holds it, naming the catalog's issues page, or the email address
+  its `owner` names where readers can't open the issues. `skillcheck` enforces it.
 - A module has one home: its name is unique, and its router row, file, trigger evaluations and
   shipped `ROADMAP.md` row agree. `skillcheck` enforces it.
 - Every fact row has a repository-unique ID, a source, a quote, and a check-by date after its

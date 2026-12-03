@@ -8,6 +8,9 @@ Notable changes to this repository. The format follows
 
 ### Changed
 
+- `skillcheck`: a catalog whose `owner` names an email address has its skills report problems
+  by email to it, rather than on its repository's issues page, which a company's readers often
+  can't open. The issues wording is unchanged, word for word.
 - The 26 lessons their modules took in by 2026-12-03 moved from `ROADMAP.md` to the `archive`
   branch, at `2026-12-03/roadmap-lessons-taken-in.md`; L58 still waits for `wall-displays`.
 

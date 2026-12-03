@@ -227,7 +227,7 @@ def check_repository(root: Path, project: bool = False) -> Report:
     standards = standard.find(root)
     carriers = {path.parent.parent for path in standards}
     found_facts: list[facts.Fact] = []
-    issues = reporting.issues_url(root)
+    route = reporting.report_to(root)
     for skill_dir in skills:
         # A skill made of modules gives its reasons in each module's Why section. A repository's
         # own skill points to that repository's records for its reasons instead, as
@@ -236,7 +236,7 @@ def check_repository(root: Path, project: bool = False) -> Report:
         needs_rationale = not modular and not project and skill_dir not in carriers
         _check_skill(skill_dir, report, needs_rationale=needs_rationale)
         found_facts += facts.check(root, skill_dir, report.add)
-        reporting.check(root, skill_dir, issues, report.add, required=not project)
+        reporting.check(root, skill_dir, route, report.add, required=not project)
     report.facts = len(found_facts)
     _check_fact_ids(found_facts, report)
     facts.check_references(root, skills, {fact.id for fact in found_facts}, report.add)
