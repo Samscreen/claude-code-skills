@@ -48,6 +48,50 @@ the last section lists each that still stands or is cited.
   waits for the owner to delete both (`docs/authoring-a-skill.md`, item 12).
 - **Not run:** `--triggers go-coding` and `--triggers rust-coding`, by hand only.
 
+## 2026-12-03 — `coding`'s `php-coding` and `ruby-coding`, built from R13
+
+- **Asked, by the owner:** "id like to do as many as we can right now" (2026-12-03), of the
+  planned modules with research filed.
+- **Built from:** R13's PHP and Ruby sections and its facts table, as leads
+  (`research/runs/2026-12-03-R13-java-kotlin-php-ruby-perl.md`, in #240). Each claim used was
+  found again at a primary source. `error-handling`, `logging-libraries`, the testing skill's
+  `testing-patterns` and `security`'s `supply-chain-security` are pointed to, and their facts
+  named, not repeated. `logging-libraries` no longer calls PHP and Ruby modules planned.
+- **Sources:** 47 facts, 23 in `php-coding` and 24 in `ruby-coding`, each quote found at its
+  source on 2026-12-03: php.net's support, release and manual pages, PHP-FIG, PHP-CS-Fixer's
+  rule-set index, PHPStan, Rector, PHPUnit, Pest, Composer's docs and blog, Laravel, Symfony
+  and Packagist; ruby-lang.org's branches and release posts, docs.ruby-lang.org, the issue
+  tracker, RuboCop, Standard, Sorbet, Brakeman, rubyonrails.org, the Rails Guides, the RubyGems
+  guides and RubyGems.
+- **Found while checking:**
+  - R13 lists a cooldown on new releases among Composer's defaults. Composer's own docs say
+    its period "Defaults to null (no cooldown period)", and the 2.11 post that it "is not
+    enabled by default": only advisory and malware blocking are on.
+  - Rails' maintenance page reads as R13 says: 8.1's bug fixes until 2026-10-10, its security
+    fixes until 2027-10-10, and 8.0's security fixes until 2026-11-07. The same page also says
+    support is extended for the previous release when no release comes in a year, and no
+    series has followed 8.1.0, so the module states both and doesn't call 8.1's bug fixes
+    ended. No release-team post was found to settle it.
+  - R13 sourced Pest 5's PHP floor to Packagist; Pest's documentation states it. Ruby 4.0's
+    release notes also remove process creation by `Kernel#open` with a leading pipe, which R13
+    didn't report and the module uses.
+  - Brakeman's license, which R13 names, makes it free for non-commercial use only; the module
+    says so.
+- **Left out:** Veracode's study, a secondary source; WordPress Coding Standards against
+  PHP_CodeSniffer 4, for want of a home and space; Laravel 13's and Symfony 8's features, and
+  Minitest 6 and RSpec 4 changes, which R13 didn't cover; Ruby 4.1's preview; Kamal and Solid
+  Queue; the tool versions R13 gave for bundler-audit, Kamal and rubocop-rails.
+- **Licenses:** the PHP manual is CC BY 3.0, quoted briefly with its notice in Sources. The
+  Rails Guides are CC BY-SA 4.0: two short quotes, attributed, and nothing adapted; the
+  controller example is ours. Every example and command is ours.
+- **Review, against `docs/authoring-a-skill.md`:** facts in our own words with short quotes;
+  `php-coding` 15,960 characters and `ruby-coding` 15,688; the router rows, the description and
+  the scope line name them, the description at 250 characters; seven trigger evaluations each.
+  `--examples` has no PHP or Ruby checker, so the PHP block passed `php -l` (PHP 8.3.6) and the
+  Ruby blocks `ruby -c` (3.3.6), and the `findUser` and `read_settings` examples were run. No
+  old copy of either module is in this session's `~/.claude/skills/synced/`.
+- **Not run:** `--triggers php-coding` and `--triggers ruby-coding`, by hand only.
+
 ## 2026-12-03 — Lessons L59 to L79 taken in
 
 - **Asked, by the owner:** "do A" (2026-12-03): take in every lesson in `ROADMAP.md` marked

@@ -36,8 +36,8 @@ freshness run and the release workflow both run it.
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 254 |
-| JSON | 105 |
+| Markdown | 256 |
+| JSON | 107 |
 | Python | 66 |
 | YAML | 25 |
 | Shell | 4 |
@@ -216,7 +216,7 @@ again.
 | `business-apps` | pandas.pydata.org | 1 |
 | `coding` | learn.microsoft.com | 95 |
 | `coding` | docs.python.org | 38 |
-| `coding` | raw.githubusercontent.com | 32 |
+| `coding` | raw.githubusercontent.com | 36 |
 | `coding` | go.dev | 27 |
 | `coding` | nodejs.org | 19 |
 | `coding` | cheatsheetseries.owasp.org | 18 |
@@ -224,6 +224,7 @@ again.
 | `coding` | tiswww.case.edu | 16 |
 | `coding` | developer.mozilla.org | 15 |
 | `coding` | man7.org | 15 |
+| `coding` | www.php.net | 13 |
 | `coding` | mesonbuild.com | 12 |
 | `coding` | pypi.org | 12 |
 | `coding` | doc.rust-lang.org | 11 |
@@ -234,7 +235,9 @@ again.
 | `coding` | devblogs.microsoft.com | 7 |
 | `coding` | www.rfc-editor.org | 7 |
 | `coding` | crates.io | 6 |
+| `coding` | docs.ruby-lang.org | 6 |
 | `coding` | repo1.maven.org | 6 |
+| `coding` | www.ruby-lang.org | 6 |
 | `coding` | aws.amazon.com | 5 |
 | `coding` | blog.rust-lang.org | 5 |
 | `coding` | clang.llvm.org | 5 |
@@ -250,6 +253,7 @@ again.
 | `coding` | mypy.readthedocs.io | 4 |
 | `coding` | packaging.python.org | 4 |
 | `coding` | registry.npmjs.org | 4 |
+| `coding` | rubygems.org | 4 |
 | `coding` | typescript-eslint.io | 4 |
 | `coding` | git-scm.com | 3 |
 | `coding` | rust-lang.github.io | 3 |
@@ -264,12 +268,14 @@ again.
 | `coding` | docs.pydantic.dev | 2 |
 | `coding` | docs.spring.io | 2 |
 | `coding` | eslint.org | 2 |
+| `coding` | guides.rubyonrails.org | 2 |
 | `coding` | logging.apache.org | 2 |
 | `coding` | man.freebsd.org | 2 |
 | `coding` | openjdk.org | 2 |
 | `coding` | peps.python.org | 2 |
 | `coding` | prometheus.io | 2 |
 | `coding` | pyyaml.org | 2 |
+| `coding` | rubyonrails.org | 2 |
 | `coding` | sre.google | 2 |
 | `coding` | www.brendangregg.com | 2 |
 | `coding` | www.shellcheck.net | 2 |
@@ -278,6 +284,8 @@ again.
 | `coding` | arxiv.org | 1 |
 | `coding` | bheisler.github.io | 1 |
 | `coding` | biomejs.dev | 1 |
+| `coding` | blog.packagist.com | 1 |
+| `coding` | bugs.ruby-lang.org | 1 |
 | `coding` | cachetools.readthedocs.io | 1 |
 | `coding` | check-jsonschema.readthedocs.io | 1 |
 | `coding` | community.owasp.org | 1 |
@@ -289,18 +297,21 @@ again.
 | `coding` | docs.cloud.google.com | 1 |
 | `coding` | docs.github.com | 1 |
 | `coding` | docs.oracle.com | 1 |
-| `coding` | docs.ruby-lang.org | 1 |
 | `coding` | documentation.ubuntu.com | 1 |
 | `coding` | eur-lex.europa.eu | 1 |
 | `coding` | expressjs.com | 1 |
 | `coding` | fastapi.tiangolo.com | 1 |
+| `coding` | getcomposer.org | 1 |
+| `coding` | getrector.com | 1 |
 | `coding` | git.kernel.org | 1 |
 | `coding` | gmplib.org | 1 |
 | `coding` | grafana.com | 1 |
+| `coding` | guides.rubygems.org | 1 |
 | `coding` | ico.org.uk | 1 |
 | `coding` | isaacs.github.io | 1 |
 | `coding` | jinja.palletsprojects.com | 1 |
 | `coding` | json-schema.org | 1 |
+| `coding` | laravel.com | 1 |
 | `coding` | lists.gnu.org | 1 |
 | `coding` | llvm.org | 1 |
 | `coding` | logback.qos.ch | 1 |
@@ -313,17 +324,22 @@ again.
 | `coding` | packages.debian.org | 1 |
 | `coding` | pandas.pydata.org | 1 |
 | `coding` | pester.dev | 1 |
+| `coding` | pestphp.com | 1 |
+| `coding` | phpstan.org | 1 |
+| `coding` | phpunit.de | 1 |
 | `coding` | proxy.golang.org | 1 |
 | `coding` | pytest-benchmark.readthedocs.io | 1 |
-| `coding` | rubygems.org | 1 |
+| `coding` | repo.packagist.org | 1 |
 | `coding` | savannah.gnu.org | 1 |
 | `coding` | services.nvd.nist.gov | 1 |
+| `coding` | sorbet.org | 1 |
 | `coding` | sourceware.org | 1 |
 | `coding` | specifications.freedesktop.org | 1 |
 | `coding` | src.fedoraproject.org | 1 |
 | `coding` | starlette.dev | 1 |
 | `coding` | support.apple.com | 1 |
 | `coding` | support.microsoft.com | 1 |
+| `coding` | symfony.com | 1 |
 | `coding` | tc39.es | 1 |
 | `coding` | toml.io | 1 |
 | `coding` | valgrind.org | 1 |
@@ -334,7 +350,7 @@ again.
 | `coding` | www.kernel.org | 1 |
 | `coding` | www.nngroup.com | 1 |
 | `coding` | www.open-std.org | 1 |
-| `coding` | www.php.net | 1 |
+| `coding` | www.php-fig.org | 1 |
 | `coding` | www.powershellgallery.com | 1 |
 | `coding` | www.structlog.org | 1 |
 | `coding` | www.unicode.org | 1 |

@@ -1,0 +1,32 @@
+[
+  {
+    "query": "We're on Ruby 3.3. Is it still supported, and should we jump straight to Ruby 4.0?",
+    "should_trigger": true
+  },
+  {
+    "query": "Ruby 4.0 freezes string literals now, right? Can I delete the frozen_string_literal comments?",
+    "should_trigger": true
+  },
+  {
+    "query": "Review this Rails controller: it calls params.permit! and loads a cookie with Marshal.load.",
+    "should_trigger": true
+  },
+  {
+    "query": "Should I enable ZJIT or YJIT for our Ruby app in production?",
+    "should_trigger": true
+  },
+  {
+    "query": "Set up RuboCop for our gem, and tell me whether to use Sorbet or RBS with Steep for types.",
+    "should_trigger": true
+  },
+  {
+    "query": "How should I structure RSpec shared examples and test doubles for this service object?",
+    "should_trigger": false,
+    "note": "testing-patterns (testing skill)"
+  },
+  {
+    "query": "Our YAML config has duplicate keys and 'no' turns into false. Which format should we switch to?",
+    "should_trigger": false,
+    "note": "config-formats"
+  }
+]

@@ -1,6 +1,6 @@
 ---
 name: coding
-description: "Code in Python, TypeScript, HTML/CSS, C#, PowerShell, Bash, C, Go, Rust and VBA; errors, logging, caching, performance, settings, naming. Read it before writing, reviewing or debugging code, and before any question about code, even a quick one."
+description: "Code in Python, TypeScript, HTML/CSS, C#, PowerShell, Bash, C, Go, Rust, PHP, Ruby, VBA; errors, logging, caching, performance, config, naming. Read it before writing, reviewing or debugging code, and before any question about code, even a quick one."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-03"
@@ -97,6 +97,8 @@ the fact's row is in whichever module holds it.
 | [`logging-libraries`](references/logging-libraries.md) | Choosing and configuring a logging library: structlog, pino, Serilog, Logback, Log4j 2, Monolog, semantic_logger and Rust's tracing, their versions, how each attaches trace IDs and redacts values, and OpenTelemetry severity numbers |
 | [`error-responses`](references/error-responses.md) | Errors that reach a client or a person: RFC 9457 problem details, honest status codes, what ASP.NET Core and Spring do by default, contract tests, a client reading error bodies, keeping internals out, and messages that say what happened and what to do |
 | [`vba-coding`](references/vba-coding.md) | VBA macros in Excel, Word, Access and Outlook: `Option Explicit`, `On Error` handlers and cleanup, restoring `Application` settings, arrays over cell loops, late and early binding, 64-bit `PtrSafe` and `LongPtr`, VBScript and `RegExp`, blocked macros and trusted locations, and when to use Office Scripts, Python in Excel or PowerShell instead |
+| [`php-coding`](references/php-coding.md) | PHP 8: supported branches and their end dates, Composer and PSR-4, `strict_types`, PER Coding Style, PHPStan, Psalm and Rector, PHPUnit 13 and Pest 5, Composer's advisory and malware blocking, prepared statements, `unserialize()` and `password_hash()`, and Laravel and Symfony versions |
+| [`ruby-coding`](references/ruby-coding.md) | Ruby 3.3 to 4.0: branches and their end dates, Bundler, frozen string literals, RuboCop and Standard, RBS, Steep and Sorbet, YJIT against ZJIT, `Marshal.load` and safe YAML loading, commands without a shell, and Rails 8.1, its support dates, Strong Parameters and Brakeman |
 
 ## Check before you act
 
@@ -132,7 +134,7 @@ status words are the standard's:
   by the sections named above.
 - **Git, pull requests, workflows and releases:** git-workflows.
 - **Dependencies as a supply chain:** lockfiles, provenance, invented package names and install
-  scripts belong to the `security` skill's planned `supply-chain-security` module.
+  scripts belong to the `security` skill's `supply-chain-security` module.
 - **Designing tests:** the `testing` skill. Each module here names its language's test runner
   and leaves test design there.
 - **Prose and Markdown:** house-style.
@@ -144,8 +146,9 @@ status words are the standard's:
   research results of 2026-10-26.
 - Research runs R03 (style and types), R04 (input and configuration), R07 to R07e (errors,
   logging, performance, caching and benchmarks), R09 (Python), R10 (TypeScript and the web), R11
-  (.NET and PowerShell), R12 (C and Meson), R15 (shell) and R25 (Go and Rust), filed in this
-  skill's repository. They were leads until each claim was checked at its source.
+  (.NET and PowerShell), R12 (C and Meson), R13 (PHP and Ruby), R15 (shell) and R25 (Go and
+  Rust), filed in this skill's repository. They were leads until each claim was checked at its
+  source.
 
 ## When something here is wrong
 

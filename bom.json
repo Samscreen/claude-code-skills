@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:4e6589ac-f9b9-5e67-a9d5-83ac4067a404",
+  "serialNumber": "urn:uuid:2f6b4747-7400-50e5-847a-b683e644e1bb",
   "version": 1,
   "metadata": {
     "tools": {
@@ -33,11 +33,11 @@
       "properties": [
         {
           "name": "claude-code-skills:language",
-          "value": "Markdown: 254 file(s)"
+          "value": "Markdown: 256 file(s)"
         },
         {
           "name": "claude-code-skills:language",
-          "value": "JSON: 105 file(s)"
+          "value": "JSON: 107 file(s)"
         },
         {
           "name": "claude-code-skills:language",
@@ -868,7 +868,7 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "raw.githubusercontent.com: 32 fact(s)"
+              "value": "raw.githubusercontent.com: 36 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -897,6 +897,10 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "man7.org: 15 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.php.net: 13 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -940,7 +944,15 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "docs.ruby-lang.org: 6 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "repo1.maven.org: 6 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.ruby-lang.org: 6 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1004,6 +1016,10 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "rubygems.org: 4 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "typescript-eslint.io: 4 fact(s)"
             },
             {
@@ -1060,6 +1076,10 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "guides.rubyonrails.org: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "logging.apache.org: 2 fact(s)"
             },
             {
@@ -1081,6 +1101,10 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "pyyaml.org: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "rubyonrails.org: 2 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1113,6 +1137,14 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "biomejs.dev: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "blog.packagist.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "bugs.ruby-lang.org: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1160,10 +1192,6 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "docs.ruby-lang.org: 1 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
               "value": "documentation.ubuntu.com: 1 fact(s)"
             },
             {
@@ -1180,6 +1208,14 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "getcomposer.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "getrector.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "git.kernel.org: 1 fact(s)"
             },
             {
@@ -1189,6 +1225,10 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "grafana.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "guides.rubygems.org: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1205,6 +1245,10 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "json-schema.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "laravel.com: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1256,6 +1300,18 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "pestphp.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "phpstan.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "phpunit.de: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "proxy.golang.org: 1 fact(s)"
             },
             {
@@ -1264,7 +1320,7 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "rubygems.org: 1 fact(s)"
+              "value": "repo.packagist.org: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1273,6 +1329,10 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "services.nvd.nist.gov: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "sorbet.org: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1297,6 +1357,10 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "support.microsoft.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "symfony.com: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1340,7 +1404,7 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "www.php.net: 1 fact(s)"
+              "value": "www.php-fig.org: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
