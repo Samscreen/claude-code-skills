@@ -14,6 +14,19 @@ Notable changes to this repository. The format follows
   security calls. Ruby: branches to 4.0, frozen string literals, RuboCop and Standard, gradual
   types, YJIT over ZJIT, safe loading, commands without a shell, and Rails 8.1 with its support
   dates, Strong Parameters and Brakeman.
+- `data`, a new skill in the `engineering` plugin, with its module `sql-craftsman`: table
+  design, parameterized queries in each language, migrations applied at deploy time under a
+  login of their own, Flyway, Liquibase's change to a source-available license and EF Core
+  migrations, SQLFluff with the `tsql` dialect, indexes, window frames, SQL Server compatibility
+  levels, retries on snapshot and serialization conflicts, row-level security for tenants, and
+  encrypted connections. SQL Server first, PostgreSQL second, SQLite and DuckDB where they
+  differ. Built from R14, with every fact found again at a primary source.
+- `architecture`'s `architecture-and-design`, built from R19 and R19b: a modular monolith first
+  and what forces a split, with the evidence's limits stated; bounded contexts and module
+  boundaries enforced by a check in CI, with an import-linter example; fitness functions;
+  decision records by Nygard and MADR 4.0.0; C4, arc42 and diagrams as code; planning work for
+  an AI agent; consumer-driven contracts with Pact, the tolerant reader qualified by RFC 9413,
+  and expand and contract; and refactoring by Fowler's definition.
 - Research results R14, on data and SQL, and R19b, on architecture, planning with AI agents,
   contracts and refactoring, filed with their checks. They unblock the `data` skill and
   `architecture-and-design`.
