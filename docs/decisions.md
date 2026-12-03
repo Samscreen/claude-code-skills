@@ -6,6 +6,18 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-03 — Standard v0.52.3: the Rust row
+
+- **Asked, by the owner:** "approve F173" (2026-12-03), proposed after R25 found the row out of
+  date.
+- **Changed:** *Language toolchains*' Rust row named 1.99.1 (2026-10-15); Rust 1.100.1 shipped
+  on 2026-11-27 (the stable channel manifest and release post, read 2026-12-03). Its lockfile
+  cell said `Cargo.lock` is "committed for libraries too"; Cargo's 2023 post changed the default,
+  not the rule, advising projects to do what is best for them and to test against the latest
+  dependencies either way. The 0.48.2 history entry naming 1.99.x is a record and stays.
+- **Applied on its own,** with the version history, the skill's version and file hash, the
+  README, the roadmap and the changelog.
+
 ## 2026-12-03 — The catalog owner's report address isn't test data
 
 - **Found:** pinning 0.1.48 in the private companion, its catalog's `owner` named the real
