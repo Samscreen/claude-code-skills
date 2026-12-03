@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:6b6b0827-2371-5114-8c8c-a6ca795dfa68",
+  "serialNumber": "urn:uuid:835e41a9-5957-56a6-a5f1-8c12cf98fd9b",
   "version": 1,
   "metadata": {
     "tools": {
@@ -33,7 +33,7 @@
       "properties": [
         {
           "name": "claude-code-skills:language",
-          "value": "Markdown: 252 file(s)"
+          "value": "Markdown: 254 file(s)"
         },
         {
           "name": "claude-code-skills:language",
@@ -489,7 +489,7 @@
           "properties": [
             {
               "name": "claude-code-skills:fact-source",
-              "value": "code.claude.com: 29 fact(s)"
+              "value": "code.claude.com: 30 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1441,7 +1441,7 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "raw.githubusercontent.com: 10 fact(s)"
+              "value": "raw.githubusercontent.com: 12 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -2589,7 +2589,15 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "doc.qt.io: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "echarts.apache.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "gnome.pages.gitlab.gnome.org: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",

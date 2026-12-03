@@ -36,7 +36,7 @@ freshness run and the release workflow both run it.
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 252 |
+| Markdown | 254 |
 | JSON | 105 |
 | Python | 66 |
 | YAML | 25 |
@@ -131,7 +131,7 @@ again.
 | Skill | Source | Facts |
 |---|---|---|
 | `project-bootstrap-and-audit` | no dated facts | — |
-| `agent-engineering` | code.claude.com | 29 |
+| `agent-engineering` | code.claude.com | 30 |
 | `agent-engineering` | arxiv.org | 14 |
 | `agent-engineering` | raw.githubusercontent.com | 11 |
 | `agent-engineering` | platform.claude.com | 7 |
@@ -356,7 +356,7 @@ again.
 | `coding` | zod.dev | 1 |
 | `git-workflows` | docs.github.com | 67 |
 | `git-workflows` | git-scm.com | 18 |
-| `git-workflows` | raw.githubusercontent.com | 10 |
+| `git-workflows` | raw.githubusercontent.com | 12 |
 | `git-workflows` | github.blog | 9 |
 | `git-workflows` | code.claude.com | 4 |
 | `git-workflows` | keepachangelog.com | 4 |
@@ -617,7 +617,9 @@ again.
 | `visual-design` | learn.microsoft.com | 2 |
 | `visual-design` | matplotlib.org | 2 |
 | `visual-design` | bids.github.io | 1 |
+| `visual-design` | doc.qt.io | 1 |
 | `visual-design` | echarts.apache.org | 1 |
+| `visual-design` | gnome.pages.gitlab.gnome.org | 1 |
 | `visual-design` | medium.com | 1 |
 | `visual-design` | quarto.org | 1 |
 | `visual-design` | recharts.github.io | 1 |

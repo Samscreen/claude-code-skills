@@ -5,26 +5,25 @@ status code, what ASP.NET Core, Spring, FastAPI, Express and Go send by default 
 change it, contract tests for error bodies, and a client reading them. Read it too for an
 error message a person reads, in a dialog, a page or a terminal: what it says and its tone.
 
-What to catch, causes, exit codes, retries and timeouts are `error-handling`'s; each language's
-syntax is its own module's. What goes into the log is logging-and-observability's. Where an
-error appears on screen is the `user-experience` skill's interface-patterns, and preventing it
-its usability-review.
-API design beyond errors is `architecture`'s `api-patterns`.
+What to catch, causes, exit codes, retries and timeouts are `error-handling`'s; each
+language's syntax its own module's; the log logging-and-observability's. Where an error shows
+on screen is `user-experience`'s interface-patterns; preventing it, its usability-review. API
+design beyond errors is `architecture`'s `api-patterns`.
 
 ## Rules
 
-1. **An HTTP API answers every error with problem details,** RFC 9457's JSON shape, so one
-   client handler reads them all.
+1. **An HTTP API answers every error with problem details,** RFC 9457's JSON shape, which one
+   client handler reads.
 2. **The status is honest:** 4xx when the request is wrong, 5xx when the server or its
    dependency failed. The body's `status` matches the response's, and an error is never a 200.
 3. **Turn the framework's support on, then check what it sends.** No framework in the table
    covers every error by default, and each version changes what it fills in.
 4. **Contract tests pin what you set, not what the framework fills in:** the status, your own
    `type` URIs and extension members. Never assert `"about:blank"` or a generated `instance`.
-5. **Internals stay out of the response and the dialog.** No stack trace, exception message,
-   SQL or path; they go to the log, with an ID the response carries.
+5. **Internals stay out of the response, the dialog and the terminal.** No stack trace,
+   exception text, SQL or path; they go to the log, with an ID the response carries.
 6. **A message for a person says what happened and what to do,** in plain words, without
-   blaming them. An error code or ID follows the sentence; it never replaces it.
+   blaming them. A code or ID follows the sentence, never replaces it.
 
 ### Problem details
 
@@ -50,13 +49,13 @@ never on `detail` (fact `eh-rfc9457-members`). A failed dependency is 5xx (fact
 | ASP.NET Core, everything else | An unhandled exception or an empty-body status code gets no problem details | `AddProblemDetails()` with `UseExceptionHandler()` and `UseStatusCodePages()`; an `Accept` of XML or HTML falls back to plain text (fact `er-aspnet-addproblemdetails`) |
 | Spring Boot | `spring.mvc.problemdetails.enabled` and `spring.webflux.problemdetails.enabled` are false (fact `er-spring-boot-off`) | Set the one for your stack |
 | Spring Framework 7.0 | `type` is unset, so the JSON omits it; 6.2 set `about:blank` (fact `er-spring-type`) | Set `type` yourself where clients branch on it |
-| Spring Framework 7.1 | Released (7.1.0). It stops setting `instance` (fact `er-spring-71`) | Unhandled exceptions as problem details are opt-in: `configureProblemDetails` in a `WebMvcConfigurer`, calling `renderUnhandledExceptions(true)` |
+| Spring Framework 7.1 | 7.1.0 stops setting `instance` (fact `er-spring-71`) | Unhandled exceptions as problem details are opt-in: `configureProblemDetails` in a `WebMvcConfigurer`, calling `renderUnhandledExceptions(true)` |
 | FastAPI | `HTTPException` and invalid requests get FastAPI's own JSON, not problem details (fact `er-fastapi`) | `@app.exception_handler` for Starlette's `HTTPException`, `RequestValidationError` and `Exception` |
 | Express | Its built-in handler sends HTML, or `err.stack` unless `NODE_ENV` is `production` (fact `er-express`) | An error-handling middleware, with four arguments, added last |
 | Go `net/http` | `http.Error` writes plain text; a handler that panics gets no response (fact `er-go-http`) | A helper that writes problem details, and a middleware that recovers panics |
 
-Through ASP.NET Core 10, an unhandled `BadHttpRequestException` becomes a 500 unless the handler
-copies its status, or a client's mistake reads as a server failure; 11 keeps it (fact
+Through ASP.NET Core 10, an unhandled `BadHttpRequestException` becomes a 500, a client's
+mistake read as a server failure, unless the handler copies its status; 11 keeps it (fact
 `er-aspnet-11`).
 
 ### Messages for people
@@ -64,33 +63,33 @@ copies its status, or a client's mistake reads as a server failure; 11 keeps it 
 - **Answer three questions:** what happened and why, what it means for the person, and what
   they can do (fact `er-win32-questions`). One message per known cause, not one for all.
 - **Plain words, precise, with a fix** (facts `er-nng-h9`, `eh-govuk`): "The file is over 10
-  MB. Choose a smaller one." The code or ID goes after, for support.
-- **Don't blame the person** (fact `er-ms-blame`): "The date isn't valid", not "You entered an
-  invalid date".
-- **"Please": Microsoft's pages disagree.** Win32's say avoid it, as it makes a required action
-  sound optional (fact `er-win32-questions`); Style and Tone allows it where the person is
-  inconvenienced (fact `er-ms-please`). Our choice: never in an instruction; "Please wait" is
-  fine.
+  MB. Choose a smaller one." A code or ID goes after, for support.
+- **Don't blame** (fact `er-ms-blame`): "The date isn't valid", not "You entered an invalid
+  date".
+- **"Please": Microsoft's pages disagree.** Win32's avoid it, as it makes a required action
+  sound optional (fact `er-win32-questions`); Style and Tone allows it for an inconvenience
+  (fact `er-ms-please`). Ours: never in an instruction; "Please wait" is fine.
+- **A desktop or command-line program maps causes, never prints exceptions:** no `[Errno 2]`
+  or repr, but a sentence per known cause, and the log's path for the rest. An argument error
+  names the option as typed, never an internal variable or type, and ends by pointing to
+  `--help`: "--start: 25:00 isn't a time. Use HH:MM. See --help."
 - **The client reads the body by its real shape.** FastAPI's 422 sends `detail` as a list of
   errors, each with `loc` and `msg` (fact `er-fastapi`); read as a string, it shows `undefined`
-  or `[object Object]`. Put each message by its field; when the body can't be read, say what
-  failed in a sentence of your own.
+  or `[object Object]`. Put each message by its field, and give an unreadable body a sentence
+  of your own.
 
 ## Mistakes
 
-- **400 with a plain string when the database is down.** The client blames its request and
-  doesn't retry. Send 503 or 500 as problem details.
-- **A 200 with `{"error": ...}` in the body.** Caches, proxies and retry logic read success.
+- **400 with a plain string when the database is down.** The client blames its request, and
+  won't retry. Send 503 or 500.
+- **A 200 with `{"error": ...}`,** which caches, proxies and retry logic read as success.
 - **A stack trace or `exception.Message` in `detail` or a dialog,** or Express run without
-  `NODE_ENV=production` (fact `er-express`). The person can't act on it; an attacker can (fact
-  `er-aspnet-sensitive`).
-- **Citing RFC 7807.** Assistants and Microsoft's pages still do. Cite RFC 9457.
-- **Assuming Spring Boot sends problem details.** The properties are off (fact
-  `er-spring-boot-off`).
-- **Assuming `AddProblemDetails()` covers every client.** A browser's `text/html` gets the
-  fallback (fact `er-aspnet-addproblemdetails`).
-- **A contract test asserting `"type": "about:blank"`.** It fails on Spring 7, which omits it
-  (fact `er-spring-type`). Assert the `type` you set, or none.
+  `NODE_ENV=production` (fact `er-express`): an attacker can act on it, the person can't.
+- **Citing RFC 7807,** as assistants and Microsoft's pages still do.
+- **Assuming Spring Boot sends problem details** (fact `er-spring-boot-off`), or that
+  `AddProblemDetails()` covers a browser's `text/html` (fact `er-aspnet-addproblemdetails`).
+- **A contract test asserting `"type": "about:blank"`,** which fails on Spring 7 (fact
+  `er-spring-type`). Assert the `type` you set, or none.
 - **`Error 0x80070057` or "Invalid input" as the whole message.** Say which value, why, and the
   fix.
 
@@ -103,9 +102,9 @@ Severity uses the standard's status words.
 | Wrong status class | 4xx for a server or dependency failure; 200 with an error body | `DRIFT` | 5xx, problem details |
 | No common error shape | Ad hoc bodies, several shapes, `text/plain` errors | `GAP` | Rule 1 |
 | Support left off | Spring Boot without the property; ASP.NET Core without `AddProblemDetails()` | `GAP` | Rule 3 and the table |
-| Internals shown | A stack trace, exception text, SQL or path in a response or dialog | `GAP` | Message and ID; detail to the log |
+| Internals shown | A stack trace, exception text, SQL or path in a response, dialog or terminal | `GAP` | Message and ID; detail to the log |
 | Tests pin defaults | `about:blank` or a generated `instance` asserted | `DRIFT` | Rule 4 |
-| A message with no way out | No cause or next step; a bare code; blame; `undefined` or `[object Object]` on screen | `GAP` | Rule 6; parse the body's shape |
+| A message with no way out | No cause or next step; a bare code; blame; `undefined`, `[object Object]`, `[Errno` or an internal name on screen | `GAP` | Rule 6; parse the body's shape; map causes |
 
 ## Why
 
@@ -113,41 +112,42 @@ Severity uses the standard's status words.
 
 - **The advice:** one shape, RFC 9457's, with 4xx and 5xx as RFC 9110 defines them.
 - **The reason:** clients decide from the class whether to retry (fact `eh-aws-retry`), so a
-  4xx for an outage stops a retry that would have worked. One shape lets one handler read every
-  error and branch on `type`.
-- **What it costs:** a `type` URI per problem a client acts on, documented.
-- **When to choose differently:** a public API with its own published error schema keeps it.
-  Changing shape breaks its clients; add problem details in a new version.
+  4xx for an outage stops a retry that would have worked. One shape lets one handler read
+  every error.
+- **What it costs:** a documented `type` URI per problem a client acts on.
+- **When to choose differently:** a public API with its own published error schema keeps it,
+  and adds problem details in a new version.
 
 ### Framework defaults
 
 - **The advice:** turn support on, check the bodies by hand, and test only what you own.
-- **The reason:** the defaults differ by framework and move by version. Spring 7.0 stopped
-  setting `type` and 7.1 stops setting `instance` (facts `er-spring-type`, `er-spring-71`), so a
-  test pinned to either breaks on an upgrade that clients don't notice.
-- **What it costs:** a setting or a middleware, and a look at the bodies after each upgrade.
+- **The reason:** defaults differ by framework and move by version. Spring 7.0 stopped setting
+  `type` and 7.1 `instance` (facts `er-spring-type`, `er-spring-71`), so a test pinned to
+  either breaks on an upgrade clients don't notice.
+- **What it costs:** a setting or a middleware, and a look at the bodies per upgrade.
 
 ### Internals out of the response
 
-- **The advice:** the response says what failed; the log says why, joined by an ID.
-- **The reason:** exception text tells an attacker the stack, the queries and the paths, and
-  the person nothing. Microsoft calls serving it a security risk (fact `er-aspnet-sensitive`);
+- **The advice:** the response says what failed, the log why, joined by an ID.
+- **The reason:** exception text tells an attacker the stack, queries and paths, and the
+  person nothing. Microsoft calls serving it a security risk (fact `er-aspnet-sensitive`);
   Spring 7.1's opt-in never exposes the message (fact `er-spring-71`).
-- **What it costs:** an ID in every error response and its log record.
+- **What it costs:** an ID in each error response and its log record.
 
 ### Messages for people
 
-- **The advice:** what happened, why, and what to do, in plain words, without blame.
-- **The reason:** a person can act on "The file is over 10 MB. Choose a smaller one", not on
-  `Error 0x80070057`. NN/g, GOV.UK and Microsoft agree (facts `er-nng-h9`, `eh-govuk`,
-  `er-win32-questions`, `er-ms-blame`).
+- **The advice:** what happened, why, and what to do, plainly, without blame.
+- **The reason:** a person can act on a cause and a fix, not on `Error 0x80070057`; NN/g,
+  GOV.UK and Microsoft agree (facts `er-nng-h9`, `eh-govuk`, `er-win32-questions`,
+  `er-ms-blame`). Reviews of a desktop app and a command-line tool found exception text and
+  internal names in their messages (lesson L68), which told nobody what to change.
 - **What it costs:** a message per cause a person can fix, kept current.
-- **When to choose differently:** for developers, add the code and the cause after the
-  sentence; they will search for it.
+- **When to choose differently:** for developers, add the code and cause after the sentence,
+  to search for.
 
 ## Facts
 
-Each named elsewhere by its ID. `eh-` rows moved here from `error-handling` with their dates.
+Each named elsewhere by its ID.
 
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|
@@ -171,8 +171,6 @@ Each named elsewhere by its ID. `eh-` rows moved here from `error-handling` with
 | `er-nng-h9` | NN/g heuristic 9 | [NN/g](https://www.nngroup.com/articles/ten-usability-heuristics/) | "Error messages should be expressed in plain language (no error codes), precisely indicate the problem, and constructively suggest a solution." | 2026-11-16 | 2027-05-16 |
 
 ## Sources
-
-Rules are in our own words; each quote is a dated fact above.
 
 | Source | Used for | License |
 |---|---|---|

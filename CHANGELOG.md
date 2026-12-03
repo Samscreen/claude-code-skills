@@ -17,9 +17,17 @@ Notable changes to this repository. The format follows
 - Research results R14, on data and SQL, and R19b, on architecture, planning with AI agents,
   contracts and refactoring, filed with their checks. They unblock the `data` skill and
   `architecture-and-design`.
+- Research results R13, on Java, Kotlin, PHP, Ruby and Perl, and R25, on Go, Rust and C++,
+  filed with their checks. They unblock the language modules in `coding`.
 
 ### Changed
 
+- Lessons L59 to L79 are taken in, each as a rule with its mistake, audit row and reason:
+  `usability-review`, `gui-testing`, `visual-theme`, `interface-patterns`, `html-coding`,
+  `writing-style`, `windows-and-dialogs`, `error-responses`, `command-line-interfaces`,
+  `settings-and-options`, `leaked-data`, `releases-and-versions` and `skill-builder`. Four new
+  facts back them: `filter-repo-blob-ids`, `vt-theme-change`, `repo-identifier` and
+  `sb-plugin-copy`.
 - `git-workflows`' `actions-security`: GitHub's default rule against `pull_request_target` on
   public repositories with no event policy is in force since 2 December 2026, and the module
   says so instead of warning ahead of it.
