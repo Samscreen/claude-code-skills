@@ -72,7 +72,7 @@ research. These rules are that structure.
 | `security` | `engineering` | Threat models, authentication, authorization, cryptography, dependencies and the supply chain (planned: privacy and licenses) | shipped |
 | `agent-engineering` | `engineering` | Building skills and agent context files, agents reviewing each other, and defending agents against injection, choosing and running models, building agents, and speech, image and video pipelines | shipped |
 | `operations` | `engineering` | Running, troubleshooting or hardening Windows Server, Linux, containers, Kubernetes, cloud accounts, infrastructure as code and networks, and reading their logs and crash dumps | shipped |
-| `business-apps` | `engineering` | Automating or extending Excel, Word, Google Sheets, Epicor Kinetic and SOLIDWORKS (shipped: Word, Excel from code, Google Sheets and Apps Script, Epicor Kinetic, SOLIDWORKS; planned: workbook modeling, Power Query and DAX, Office Scripts and add-ins) | shipped |
+| `business-apps` | `engineering` | Automating or extending Excel, Word, Google Sheets, Epicor Kinetic and SOLIDWORKS (shipped: Word, Excel from code, Power Query and DAX, Google Sheets and Apps Script, Epicor Kinetic, SOLIDWORKS; planned: workbook modeling, Office Scripts and add-ins) | shipped |
 | `visual-design` | `engineering` | Themes, palettes, contrast and charts (planned: accessibility) | shipped |
 | `user-experience` | `engineering` | Reviewing, designing or testing how a program behaves for the person using it: status and feedback, windows and dialogs, settings and options, and whether it's easy to learn and to use | shipped |
 | `optimization-and-scheduling` | `engineering` | Solvers, schedules and plans, with the people in them | shipped |
@@ -200,7 +200,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `windows-admin` | `operations` | AD, Group Policy, DNS/DHCP, certificates, file services, updates, hardening | shipped | core | R11, R11b |
 | `excel-master` | `business-apps` | Workbooks from code: choosing openpyxl or XlsxWriter, formulas from code, cached values, validation, tables, dates, large files, checking the output | shipped | core | R16 |
 | `excel-modeling` | `business-apps` | Workbooks people use: inputs, calculations and outputs apart, named inputs, check cells, accessibility, and formulas written by hand, such as XLOOKUP, LET, LAMBDA and GROUPBY | planned | core | R16, R16c |
-| `power-query-and-dax` | `business-apps` | Power Query M and the data model: sources, query folding, refresh, DAX measures and time intelligence | planned | core | R16, R16c |
+| `power-query-and-dax` | `business-apps` | Power Query M and the data model: sources, query folding, refresh, DAX measures and time intelligence | shipped | core | R16, R16c |
 | `office-scripts-and-add-ins` | `business-apps` | Office Scripts with Power Automate, Office JavaScript add-ins, custom functions and the unified manifest | planned | core | R16, R16c |
 | `google-sheets-and-apps-script` | `business-apps` | Google Sheets workbooks people use and Apps Script: limits, named functions, `LET` and `LAMBDA`, protected ranges, Gemini in Sheets, triggers, quotas and `clasp` | shipped | core | R16c |
 | `word-documents` | `business-apps` | Generating and filling Word templates | shipped | core | R16, R16b |

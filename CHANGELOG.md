@@ -6,6 +6,16 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- `business-apps`' `power-query-and-dax`, built from R16c: the star schema, query folding that
+  isn't sequential and indicators only Power Query Online shows, `Value.NativeQuery` with
+  parameters and `EnableFolding`, privacy levels and `Formula.Firewall` errors, the Power BI
+  service's refresh limits, gateways and incremental refresh, measures against calculated
+  columns, `CALCULATE`, `VAR` and `DIVIDE`, date tables and calendar-based time intelligence
+  (a preview), Power BI projects in git, Desktop's version, and Copilot's January 2027
+  retirements.
+
 ### Changed
 
 - The standard is v0.52.3: *Language toolchains*' Rust row names 1.100.1, and says what Cargo
