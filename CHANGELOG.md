@@ -16,6 +16,12 @@ Notable changes to this repository. The format follows
 
 ### Changed
 
+- Lessons L59 to L79 are taken in, each as a rule with its mistake, audit row and reason:
+  `usability-review`, `gui-testing`, `visual-theme`, `interface-patterns`, `html-coding`,
+  `writing-style`, `windows-and-dialogs`, `error-responses`, `command-line-interfaces`,
+  `settings-and-options`, `leaked-data`, `releases-and-versions` and `skill-builder`. Four new
+  facts back them: `filter-repo-blob-ids`, `vt-theme-change`, `repo-identifier` and
+  `sb-plugin-copy`.
 - `git-workflows`' `actions-security`: GitHub's default rule against `pull_request_target` on
   public repositories with no event policy is in force since 2 December 2026, and the module
   says so instead of warning ahead of it.

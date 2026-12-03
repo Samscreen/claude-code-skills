@@ -4,8 +4,8 @@ Read this for writing, reviewing or fixing HTML and CSS: semantic markup, the ac
 every page needs, forms and their bounds, focus kept through a re-render, sticky headers, and
 modern CSS with dark mode and reduced motion.
 
-Browser-side security, from escaping output and `innerHTML` to CSP and Subresource Integrity,
-is `web-security`'s; JavaScript `javascript-coding`'s; a full accessibility audit a planned
+Browser-side security, from escaping output to CSP and Subresource Integrity, is
+`web-security`'s; JavaScript `javascript-coding`'s; a full accessibility audit a planned
 module's; design tokens and forced colors the visual-design skill's; pinning and CI the
 project-bootstrap-and-audit standard's *Language toolchains*. HTML email isn't covered.
 
@@ -22,12 +22,12 @@ project-bootstrap-and-audit standard's *Language toolchains*. HTML email isn't c
 ### Semantic markup and roles
 
 - **A control is a `<button>`, a link is an `<a href>`.** ARIA roles add no keyboard behavior or
-  styling (fact `web-aria-promise`), so `role="button"` on a `<div>` promises what the script
-  must then build. Don't restate an element's own role either (fact `web-aria-redundant`).
+  styling (fact `web-aria-promise`): `role="button"` on a `<div>` promises what script must
+  build. Don't restate an element's own role either (fact `web-aria-redundant`).
 - **Headings in order,** one `<h1>` for the page's subject and no level skipped, and landmarks
-  (`<header>`, `<nav>`, `<main>`, `<footer>`) for the page's regions.
+  (`<header>`, `<nav>`, `<main>`, `<footer>`) for its regions.
 - **`lang` on `<html>`,** so a screen reader picks the right voice (fact `web-wcag-lang`), and
-  `<meta charset="utf-8">` and a viewport `<meta>` in every page's `<head>`.
+  `<meta charset="utf-8">` and a viewport `<meta>` in every `<head>`.
 
 ### Accessibility basics
 
@@ -38,10 +38,11 @@ WCAG 2.2 is the current W3C Recommendation, and W3C advises it (fact `web-wcag22
   for one that adds nothing the text doesn't say (fact `web-alt-empty`). An icon-only button
   needs an accessible name, such as `aria-label`.
 - **Contrast:** 4.5:1 for body text and 3:1 for large text (fact `web-wcag-contrast`); 3:1 for
-  controls' boundaries and focus indicators against what's next to them (fact `web-wcag-nontext`).
+  controls' boundaries and focus indicators against their neighbors (fact `web-wcag-nontext`).
 - **Visible focus** for everything reachable by keyboard (fact `web-wcag-focus-visible`), not
-  hidden under a sticky header (2.4.11): give the scrolling element `scroll-padding-top` at the
-  header's height (fact `web-scroll-padding`).
+  hidden under a sticky header, footer or save bar (2.4.11): give `html` `scroll-padding-top`
+  and `scroll-padding-bottom` at their heights (fact `web-scroll-padding`). A browser test
+  tabs through, checking each focused box against every fixed or sticky one.
 - **Targets at least 24 by 24 CSS pixels,** or spaced as the criterion allows (fact
   `web-wcag-target`).
 
@@ -51,7 +52,7 @@ WCAG 2.2 is the current W3C Recommendation, and W3C advises it (fact `web-wcag22
   label (fact `web-placeholder`). Related controls go in a `<fieldset>` with a `<legend>`.
 - **The real `type` and an `autocomplete` token,** such as `email` or `new-password`, so phones
   and password managers fill the field right (fact `web-wcag-input-purpose`).
-- **Every `<button>` names its `type`.** In a form, one without it submits (fact
+- **Every `<button>` names its `type`:** in a form, one without it submits (fact
   `web-button-submit`).
 - **Bound every number on both sides, in the page and on the server:** `min` and `max` on the
   input, and the same limits in the server's model. Browser checks are a convenience that a
@@ -102,15 +103,15 @@ body { background: var(--surface); color: var(--text); }
 }
 ```
 
-By WCAG's formula, the text here is over 15:1 in both schemes, and the focus colors 6.4:1 and
+By WCAG's formula, the text here is over 15:1 in both schemes, the focus colors 6.4:1 and
 8.9:1.
 
 ## Mistakes
 
 - **`outline: none` on focus** with nothing in its place, a placeholder as the only label (fact
   `web-placeholder`), or a `<div>` as a button (fact `web-aria-promise`).
-- **`alt` text that repeats the file name or says "image of".** Describe the purpose, or use
-  `alt=""` for decoration.
+- **`alt` text that repeats the file name or says "image of".** Describe the purpose, or
+  `alt=""`.
 
 ## Audit
 
@@ -120,7 +121,7 @@ Severity uses the standard's status words.
 |---|---|---|---|
 | Text alternatives and language | `<img>` with no `alt`; icon-only buttons with no name; `<html>` without `lang` | `GAP` | Facts `web-wcag-alt`, `web-alt-empty`, `web-wcag-lang` |
 | Labels and buttons | Controls with no `<label>`; a form's `<button>` with no `type` | `GAP` | Facts `web-placeholder`, `web-button-submit` |
-| Focus and contrast | `outline: none` with no `:focus-visible` style; a sticky header with no `scroll-padding-top`; colors below the ratios | `GAP` | Facts `web-wcag-focus-visible`, `web-scroll-padding`, `web-wcag-contrast` |
+| Focus and contrast | `outline: none` with no `:focus-visible` style; a sticky header or footer with no `scroll-padding`; colors below the ratios | `GAP` | Facts `web-wcag-focus-visible`, `web-scroll-padding`, `web-wcag-contrast` |
 | Clickable non-controls | `onclick` on `<div>` or `<span>`, `role="button"` without key handlers | `GAP` | A `<button>` (fact `web-aria-promise`) |
 | Motion | Animations outside a reduced-motion query | `GAP` | Fact `web-media-prefs` |
 | Bounds | A number input, or its server field, missing `min` or `max` | `GAP` | Both bounds, in both places |
@@ -131,25 +132,25 @@ Severity uses the standard's status words.
 ### Semantic markup before roles
 
 **Why.** A `<button>` gets focus, Enter, Space and its role from the browser. ARIA changes only
-what assistive technology is told, so each keyboard behavior is hand-written, as W3C's guide
-warns (fact `web-aria-promise`). **Choose differently:** what HTML can't express, such as a tree
+what assistive technology is told, so each keyboard behavior is hand-written (fact
+`web-aria-promise`). **Choose differently:** what HTML can't express, such as a tree
 view, takes ARIA with the guide's keyboard pattern.
 
 ### The accessibility floor
 
-**Why.** Content meeting 2.2 meets 2.0 and 2.1 (fact `web-wcag22`). The basics are cheap to write and costly to retrofit. **The cost:** some
-brand colors fail contrast, and small icon buttons need padding.
+**Why.** Content meeting 2.2 meets 2.0 and 2.1 (fact `web-wcag22`). The basics are cheap to
+write and costly to retrofit. A sticky footer or save bar hides a focused field as a header
+does; only a test comparing boxes sees it (lesson L63). **The cost:** some brand colors
+fail contrast, small icon buttons need padding, and sticky bars need a browser test.
 
 ### Forms and styles that adapt to the user
 
 **Why.** A label is what a screen reader announces and what a click on the text focuses, and
-`autocomplete` lets browsers fill fields correctly (fact `web-wcag-input-purpose`). Users choose a dark scheme or reduced
-motion for comfort or for medical reasons, such as vestibular motion disorders, and both queries
-are widely available (fact `web-media-prefs`).
-
-A bound in the page alone holds nothing against a crafted request, and a bound on one
-side lets a typo of 10,000 through. A control rebuilt under the cursor drops the person's place.
-**The cost:** a range per field, and updates that patch rather than redraw. **Choose
+`autocomplete` lets browsers fill fields correctly (fact `web-wcag-input-purpose`). Users
+choose a dark scheme or reduced motion for comfort or health, such as vestibular disorders
+(fact `web-media-prefs`). A bound in the page alone stops no crafted request, and one on one
+side lets a typo of 10,000 through. A control rebuilt under the cursor drops the person's
+place. **The cost:** a range per field, and updates that patch rather than redraw. **Choose
 differently:** a framework that diffs the page keeps an unchanged input, if its items are keyed.
 
 ## Facts
@@ -185,8 +186,6 @@ Each named above, or in `web-security`, by its ID.
 | `web-webdev-license` | web.dev's text is CC BY 4.0, its code Apache 2.0 | [web.dev](https://web.dev/articles/strict-csp) | "Creative Commons Attribution 4.0 License, and code samples are licensed under the Apache 2.0 License" | 2026-10-26 | 2027-10-26 |
 
 ## Sources
-
-Rules are in this module's own words; each quote is a dated fact.
 
 | Source | Used for | License |
 |---|---|---|
