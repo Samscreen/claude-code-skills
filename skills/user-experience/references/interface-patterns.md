@@ -2,8 +2,8 @@
 
 Read this for what a current interface is built from: each platform's design language and its
 toolkit, at which version; stock components against custom ones; keeping many screens
-consistent; layouts for narrow and wide windows; form validation and where errors go; and
-loading, empty and failed states; and a value the program corrects.
+consistent; one list per subject; layouts for narrow and wide windows; form validation and
+where errors go; loading, empty and failed states; and a value the program corrects.
 
 Colors and charts are the `visual-design` skill's; a heuristic review `usability-review`'s;
 windows and dialogs `windows-and-dialogs`'; settings `settings-and-options`'; tests
@@ -20,9 +20,8 @@ windows and dialogs `windows-and-dialogs`'; settings `settings-and-options`'; te
    controls took new shapes by size (fact `ip-macos-controls`). A custom control follows none of
    that until someone ports it: our practice, not a platform's stated rule.
 3. **One component per pattern, used on every screen:** one error message, one empty state, one
-   date field. This is our inference from GOV.UK's validation pattern, which fixes the
-   components and refuses the browser's own messages because they can't match them (fact
-   `ip-govuk-html5`).
+   date field (our inference from GOV.UK, fact `ip-govuk-html5`). And one list per subject:
+   after an operation, add columns, not a second table of the same items.
 4. **Lay out by window width, not by device:** Material's five size classes (fact
    `ip-size-classes`), with one pane when narrow, two at expanded and large widths, and three
    considered at extra-large (fact `ip-m3-panes`). No other platform's breakpoints were found;
@@ -34,7 +33,8 @@ windows and dialogs `windows-and-dialogs`'; settings `settings-and-options`'; te
 6. **Validate forms on the server, on submit, with errors beside their fields.** Turn off the
    browser's validation and always check on the server (facts `ip-govuk-html5`,
    `web-owasp-validation`). On submit, put a summary at the top and each message by its field
-   (fact `ip-govuk-errors`), saying how to fix it (fact `eh-govuk`). Keep what the person typed,
+   (fact `ip-govuk-errors`), saying how to fix it (fact `eh-govuk`). Report every error in one
+   pass: range checks run with parsing, in the person's words. Keep what they typed,
    and never change it unseen: a value the program corrects, such as one held to a limit, goes
    back into the field, with a message saying what changed.
 7. **Fit the loading state to the wait and the area:** nothing under a second (fact
@@ -69,6 +69,9 @@ windows and dialogs `windows-and-dialogs`'; settings `settings-and-options`'; te
 - **Leaving the browser's `required` bubbles on, or validating as the person tabs away.** Turn
   them off; validate on submit, and on the server.
 - **Saving 100 when the field still shows 500,** or dropping a value that failed to parse.
+- **One layer of errors per save,** as an audited form reported, the second only in its top
+  bar.
+- **The same items in two tables,** each with its own status words.
 - **A spinner that flashes on a 200 ms load,** or a skeleton for one widget. Show nothing, or
   the spinner.
 - **Adopting a redesign's spacious sizes in a dense work tool,** or dropping options from narrow
@@ -88,7 +91,8 @@ Severity uses the standard's status words.
 | Options lost at narrow widths | Resize; count the reachable options | `GAP` | Panes behind a button; every option kept |
 | Browser validation on | Forms without `novalidate` | `GAP` | Turn it off; use the error components |
 | Client-only validation | A handler trusting the form's checks | `BLOCKER` | Validate on the server |
-| Errors in one place only | Submit a bad form | `GAP` | A summary and each message by its field |
+| Errors in one place, or one layer, only | Submit with every field wrong; count the messages | `GAP` | All of them at once: a summary, and each by its field |
+| One subject, two lists | The same items in two tables | `GAP` | One list, with columns added after an operation |
 | Input changed unseen | A handler that clamps, rounds or drops a value and doesn't show it | `GAP` | Write it back and say so |
 | An indicator for every load | Spinners on fast loads; skeletons for one module | `GAP` | By the wait and the area |
 | Blank empty or failed views | No data; the network off | `GAP` | A state saying which, and what to do |
@@ -98,58 +102,50 @@ Severity uses the standard's status words.
 
 ### Toolkit and version
 
-- **The advice:** the platform's own toolkit, on a release still serviced.
 - **The reason:** the toolkit carries the platform's look, input and accessibility, and an
   unsupported release gets no fixes. Windows App SDK ships a major at most every six months,
-  and each is serviced for a fixed term (fact `ip-wasdk`).
-- **What others do, and why:** cross-platform toolkits, such as Qt or a web view, trade each
-  platform's details for one codebase.
+  each serviced for a fixed term (fact `ip-wasdk`).
 - **What it costs:** a move every year or so, and a toolkit per platform.
-- **When to choose differently:** one codebase for several platforms, following the host's
-  guidelines where the toolkit lets you.
+- **When to choose differently:** one codebase for several platforms, such as Qt or a web
+  view, following each host's guidelines where the toolkit lets you.
 
 ### Stock components and one component per pattern
 
-- **The advice:** stock widgets first, then one component per pattern.
 - **The reason:** a redesign or a new system setting reaches stock widgets with the toolkit
   (facts `ip-adw-gnome50`, `ip-macos-controls`). GOV.UK keeps one error message and one
   summary, and turns browser messages off because they "cannot be made consistent" (fact
-  `ip-govuk-html5`). That copied markup drifts apart is our inference; the research found no
-  study of what goes wrong without a design system.
+  `ip-govuk-html5`). That copied markup drifts apart is our inference. Two tables of the same
+  items, with different status words, confused an end-user review (lesson L73).
 - **What it costs:** a stock widget limits a screen, and a shared component needs an owner.
 - **When to choose differently:** a control the toolkit lacks, such as a waveform: build it from
   the toolkit's parts and the platform's tokens.
 
 ### Width and density
 
-- **The advice:** size classes and panes, with density kept.
 - **The reason:** Material added large and extra-large classes for desktops and external
   displays (fact `ip-size-classes`), and Apple kept small controls on macOS for dense layouts
   (fact `ip-macos-controls`).
 - **What it costs:** testing each class.
-- **When to choose differently:** a touch-first program needs larger targets; keep every option
-  reachable all the same.
+- **When to choose differently:** a touch-first program needs larger targets, with every option
+  still reachable.
 
 ### Forms
 
-- **The advice:** browser checks off, server checks always, errors at the top and by the field,
-  on submit.
 - **The reason:** browser messages can't match the rest, and client checks can be bypassed (fact
-  `web-owasp-validation`). Errors shown as someone tabs away interrupt an answer not yet
-  finished (fact `ip-govuk-errors`).
-  A value changed out of sight leaves the screen and the record disagreeing; the first
-  heuristic asks that nothing with consequences go unannounced (fact `uxr-h1-consequences`).
+  `web-owasp-validation`). Errors shown as someone tabs away interrupt an unfinished answer
+  (fact `ip-govuk-errors`), and one layer of errors per save costs a round trip per layer
+  (lesson L62). A value changed out of sight leaves the screen and the record disagreeing; the
+  first heuristic asks that nothing with consequences go unannounced (fact
+  `uxr-h1-consequences`).
 - **What it costs:** a round trip before a mistake shows.
 - **When to choose differently:** check live where a limit can't be guessed, such as a
   character count, and say so as the person types.
 
 ### Loading states
 
-- **The advice:** by the wait and the area, with no claim that skeletons feel faster.
 - **The reason:** NN/g says a skeleton "reduces the perceived loading time" (fact
   `ip-nng-skeleton`); Viget tested 136 people and the skeleton did worst on every measure (fact
-  `ip-viget-skeleton`). So choose by fit: a skeleton keeps a page's shape, a spinner marks an
-  area.
+  `ip-viget-skeleton`). So choose by fit: a skeleton keeps a page's shape, a spinner an area.
 - **What it costs:** a skeleton is a second layout to keep in step with the real one.
 - **When to choose differently:** for long work, show progress and a Cancel, as
   `windows-and-dialogs` says.

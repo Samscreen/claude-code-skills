@@ -53,6 +53,81 @@ the last section lists each that still stands or is cited.
   243 characters; seven trigger evaluations; `api-patterns` now names it without "planned".
 - **Not run:** `--triggers architecture-and-design`, by hand only.
 
+## 2026-12-03 — Lessons L59 to L79 taken in
+
+- **Asked, by the owner:** "do A" (2026-12-03): take in every lesson in `ROADMAP.md` marked
+  waiting, module shipped. That is 21 lessons, L59 to L79; L58 waits for `wall-displays`,
+  which isn't built.
+- **Taken in, by module,** each in the module's own style, with a Why entry citing the lesson:
+  - `usability-review` (L59, L67, L77): scheduled work's status in its own hours, the next
+    check as a clock time, an empty state that says when data comes; strings searched for
+    internal terms; records moved into another repository filed by its own session.
+  - `gui-testing` (L60, L74): the real program run offscreen from an empty home folder, with
+    outside commands refused; screenshots at fixed times of day and across a restart.
+  - `visual-theme` (L61, L71): a second signal seen at the text's size and distance, categories
+    that differ in lightness, and colors chosen again on a live theme change.
+  - `interface-patterns` (L62, L73): every error in one pass, range checks with parsing; one
+    list per subject, widened by columns.
+  - `html-coding` (L63): focus kept clear of a sticky footer or save bar, by
+    `scroll-padding-bottom`, with a browser test.
+  - `writing-style` (L64, L65): one word for one thing in interface text; a README's first
+    screen.
+  - `windows-and-dialogs` (L66): at launch, at most one dialog, the rest a banner.
+  - `error-responses` (L68): a desktop or command-line message maps the cause, never a raw
+    exception, and an argument error names the option as typed and points to `--help`.
+  - `command-line-interfaces` (L69, L70): output another program parses is a contract; progress
+    throttled, with no carriage returns off a terminal.
+  - `settings-and-options` (L72): a value from a known list is chosen, never typed.
+  - `leaked-data` (L75, L76): a purge list from every version, blob IDs for a path that stays,
+    a rehearsal on a fresh mirror, and a check that the rewritten tip's tree is today's.
+  - `releases-and-versions` (L78): a provenance check knows the repository by its ID, and the
+    release test runs the installed hook on the published release.
+  - `skill-builder` (L79): a plugin's source is the narrowest folder holding its skills, and an
+    install is measured as a colleague would make it.
+- **New facts:** `filter-repo-blob-ids` (git-filter-repo's manual), `vt-theme-change` (Qt's
+  and libadwaita's documentation), `repo-identifier` (Sigstore Fulcio's OID document) and
+  `sb-plugin-copy` (Claude Code's plugin loading page).
+- **Left waiting:** none of the 21.
+- **Room made:** every module stays within 16,000 characters, trimmed in introductions,
+  restated advice, long quotes, fact descriptions and Sources rows, with no rule dropped.
+- **Checked:** every new or changed fact's quote, 17 rows, found at its source on 2026-12-03
+  by `skillcheck`'s verify; `skillcheck .`, the tests, the examples, the dependency map and
+  Vale, as the pull request lists. Trigger evaluations weren't added.
+
+## 2026-12-03 — R13 and R25 filed
+
+- **Asked, by the owner:** "you run R19b R25 R13 R14" (2026-12-03).
+- **Checked:** 6 of R13's primary claims and 7 of R25's, each at its source on 2026-12-03; all
+  held. R25's C++26 ballot findings rest on secondary sources and weren't checked. The rest are
+  checked when the modules are built.
+- **What they reach:** R13 is enough for `php-coding` and `ruby-coding`, then `java-coding` and
+  `kotlin-coding`; R25 for `go-coding` and `rust-coding`, with `cpp-coding` thinner while C++26
+  is unpublished.
+- **Found against the standard:** its Rust row names 1.99.1 as current (1.100.1 since
+  2026-11-27), and says `Cargo.lock` is committed for libraries too, where Cargo's own advice
+  since 2023 is to do what is best for the project. The standard changes only by an approved
+  proposal, so these are reported to the owner, not applied.
+- **Licenses that bind the modules:** the C++ Core Guidelines allow only personal or internal
+  business use, so rule titles are quoted briefly and nothing is adapted; golangci-lint's docs
+  are GPL-3.0, so they are paraphrased; OpenRewrite's Java migration recipes are under the
+  Moderne Source Available License, which the module states.
+
+## 2026-12-03 — R14 and R19b filed
+
+- **Asked, by the owner:** "you run R19b R25 R13 R14" (2026-12-03), in this session rather
+  than in claude.ai chats.
+- **Checked:** 6 of R14's primary claims and 5 of R19b's, each at its source on 2026-12-03; all
+  held but one, the archived dates of Structurizr Lite and Service Weaver, which this session
+  can't read. R14 called Microsoft.Data.SqlClient's newest stable release contested; NuGet's own
+  index settles it as 8.0.0. The rest are checked when the modules are built.
+- **What they reach:** R14 is enough for the `data` skill's `sql-craftsman`, short of deadlock
+  handling, statistics upkeep and zero-downtime migrations from a primary source. R19b is enough
+  for `architecture-and-design`; it found no controlled study comparing a modular monolith with
+  microservices, and says so rather than filling the gap.
+- **Licenses that bind the modules:** the arc42 template is CC BY-SA 4.0, so the module links
+  it and adapts none of its text; Liquibase from 5.0 is FSL-1.1-ALv2, which the module states
+  rather than calling it open source.
+
 ## 2026-12-03 — `linux-gaming`'s `linux-gaming`, built from R15b
 
 - **Asked, by the owner:** "id like to do as many as we can right now" (2026-12-03), of the

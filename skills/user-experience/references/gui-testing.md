@@ -1,15 +1,15 @@
 # GUI testing
 
-Read this for testing a desktop or web interface by machine: choosing a driver for Qt, GTK, the
-web, Electron or Windows, writing tests that catch a window or dialog at the wrong time, a stale
-status or a view that keeps a removed device, and running them in CI with no display. Read it too
-for testing with people: task-based sessions, think-aloud and the System Usability Scale (SUS).
+Read this for testing a desktop or web interface by machine: a driver for Qt, GTK, the web,
+Electron or Windows; tests that catch a window or dialog at the wrong time, a stale status or a
+removed device still shown; the real program from a first launch and at set hours; and CI with
+no display. Read it too for testing with people: task-based sessions, think-aloud and the
+System Usability Scale (SUS).
 
-A review against heuristics is `usability-review`. What a window or dialog should do is
-`windows-and-dialogs`, and settings are `settings-and-options`; this module tests that the program
-does it. A screenshot test that guards a fix is `feedback-loop`'s. General test design (doubles, flaky tests, gates) belongs to the testing skill,
-and accessibility itself to the planned accessibility module of the visual-design skill: here the
-accessibility interfaces are a way in.
+A heuristic review is `usability-review`'s. What a window, dialog or setting should do is
+`windows-and-dialogs`' and `settings-and-options`'; this module tests that it does. A screenshot
+test guarding a fix is `feedback-loop`'s; test design in general, the testing skill's; and
+accessibility, the visual-design skill's planned module: here its interfaces are a way in.
 
 ## Rules
 
@@ -26,6 +26,7 @@ accessibility interfaces are a way in.
 6. **Prove each test can fail:** plant the defect once and watch the test go red.
 7. **Test with people too:** a few task-based sessions with think-aloud, then SUS. Never a survey
    alone.
+8. **Run the real program as well, at every hour it serves,** stubbing only the world outside.
 
 ### Choosing the driver
 
@@ -44,12 +45,12 @@ Each reached users of an audited desktop application:
 
 - **Unasked:** start the program, do nothing, and assert no dialog opens. A file picker there
   opened by itself, under the next dialog.
-- **Before it's ready:** assert that the window's first visible state holds real data, not a
-  placeholder or a value never measured. A start-up estimate there showed a speed it had never
-  measured. This one is this repository's practice; no platform states it.
-- **Hidden or left open:** after each flow, assert no modal window is open, including one behind
-  the main window, and that each dialog's parent is the window it serves. Each update offer there
-  left a modal behind the main window, blocking input.
+- **Before it's ready:** assert that the first visible state holds real data, not a placeholder
+  or a value never measured, as a start-up speed estimate there was. Our practice; no platform
+  states it.
+- **Hidden or left open:** after each flow, assert no modal window is open, behind the main
+  window included, and that each dialog's parent is the window it serves. Each update offer
+  there left a modal behind the main window, blocking input.
 - **Stale status:** finish a job, start the next, and assert the old verdict is gone. A status
   line there kept "Passed" through the next job.
 - **Removed device:** simulate removal with a fake device source, and assert the device leaves
@@ -107,32 +108,42 @@ defect planted.
 
 ### Headless in CI
 
-Qt ships an `offscreen` platform plugin (fact `uxt-qt-headless`), and `QT_QPA_PLATFORM=offscreen`
-runs widget tests with no display. Tools that need a real session, such as dogtail, run under a
-virtual X server or a nested compositor, with a session bus. These setups are this repository's
-practice. None shows real stacking or focus: test those on a desktop.
+Qt's `offscreen` platform plugin (fact `uxt-qt-headless`), as `QT_QPA_PLATFORM=offscreen`, runs
+widget tests with no display. Tools needing a real session, such as dogtail, run under a virtual
+X server or a nested compositor, with a session bus: our practice. None shows real stacking or
+focus: test those on a desktop.
+
+### The real program, at every hour
+
+- **First launch, unstubbed:** start the real program offscreen with `HOME` pointed at a new
+  empty folder and a `PATH` whose outside commands refuse to run, grab every window as it
+  changes, and answer its dialogs from a script.
+- **Fixed times of day:** screenshot it with the clock set to the start of the day, after each
+  cutoff, after hours and on a weekend, then restart it and screenshot again. A restart isn't
+  a clock change: one display said its clock had moved, beside "updated 1s ago", after a
+  reboot.
 
 ### Testing with people
 
-Give a few people real tasks, such as "export last week's results", not "click Start". Ask them
-to think aloud, and watch without helping. Then they fill in SUS, whose average is 68 (fact
+Give a few people real tasks, such as "export last week's results", not "click Start". They
+think aloud; watch without helping. Then they fill in SUS, whose average is 68 (fact
 `uxt-sus-average`): average, not a pass. The score compares; what you watched says what to fix.
-The session count and think-aloud are this repository's practice; its research didn't cover them.
+Session count and think-aloud are our practice; the research didn't cover them.
 
 ## Mistakes
 
-- **`time.sleep(2)` before an assertion.** Too short on a slow runner, wasted on a fast one. Wait
-  on the condition (`qtbot.waitUntil`, Playwright's waiting assertions).
+- **`time.sleep(2)` before an assertion,** too short on a slow runner and wasted on a fast one.
+  Wait on the condition (`qtbot.waitUntil`, Playwright's waiting assertions).
 - **Asserting on the model.** `window.model.devices` can be right while the list still shows the
-  drive. Read the list's rows.
+  drive.
 - **"The dialog exists" as the whole test.** A modal behind the main window exists and is visible
   to the toolkit. Assert it was asked for, has the right parent, and is closed when the flow ends.
 - **Clicking through GTK 4's test API.** `gtk_test_widget_click` is GTK 3's, and deprecated; GTK 4
   has none (facts `uxt-gtk3-click`, `uxt-gtk4-test-api`). Drive it through AT-SPI.
-- **A test never seen red.** It may assert on the wrong widget, or on a condition that always
+- **A test never seen red.** It may assert on the wrong widget, or a condition that always
   holds. Plant the defect, see it fail, restore the fix.
-- **Mocking the window away.** A test of a double proves the double. Double the hardware and
-  the network, not the interface under test.
+- **Mocking the window away.** A test of a double proves the double: double the hardware and
+  network, not the interface.
 - **Reading a SUS of 68 as a pass,** or sending a survey instead of watching anyone.
 - **Pinning pywinauto 1.0.0b1 as the highest version.** It's a pre-release (fact `uxt-pywinauto`).
 
@@ -148,40 +159,46 @@ Severity uses the standard's status words.
 | Assertions on internal state | Asserts on model fields where the view shows the value | `ADVISORY` | Assert on the visible text or accessible name |
 | A GUI test never seen to fail | No planted-defect run in the pull request or its record | `ADVISORY` | Plant the defect, record the red run, restore |
 | GUI tests skipped in CI for lack of a display | A skip on `DISPLAY`, or no GUI job | `GAP` | Offscreen, a virtual display or a nested compositor |
+| Only stubbed runs | No run of the real program from an empty home folder | `GAP` | A scripted first launch, offscreen |
+| One time of day | Screenshot tests with no set clock, or no restart | `GAP` | Fixed times, and a run across a restart |
 | A usability claim from a survey alone | SUS or a questionnaire with no observed tasks | `ADVISORY` | Watch a few task-based sessions |
 
 ## Why
 
 **Drivers.** The toolkit helper is fastest and sees widget state; the accessibility interface
 sees what assistive technology sees, across processes, and catches a control with no name.
-GTK 4 removed click synthesis from its test API (fact `uxt-gtk4-test-api`), so AT-SPI is its way
-in. Cost: accessibility-interface tests need a desktop session. Choose the toolkit helper when a
-test is about one widget's logic.
+GTK 4 has no click synthesis in its test API (fact `uxt-gtk4-test-api`), so AT-SPI is its way
+in. Cost: a desktop session. Choose the toolkit helper for one widget's logic.
 
 **Classic failures.** Each reached users of an audited desktop application, and a test per
 failure keeps a fixed one fixed. Cost: a fake device source or a hook to finish a job, which the
-program may lack. Where adding one is out of reach, put a manual check in the release steps.
+program may lack; failing that, a manual check in the release steps.
 
 **What the person sees.** A view can drop a model's update, as the unplugged device showed, and
-only an assertion on the view catches it. Cost: tests break when a label's wording changes. Find
+only an assertion on the view catches it. Cost: tests break when a label's wording does. Find
 elements by object name or role, and assert on text only where the text is the point.
 
-**Conditions, not sleeps.** A sleep is a guess about timing that the next runner breaks. A
-condition with a timeout passes as soon as it holds, and fails with a reason.
+**Conditions, not sleeps.** A sleep guesses at timing, and the next runner breaks it. A
+condition with a timeout passes once it holds, and fails with a reason.
 
-**Headless.** CI with no display still runs most widget tests. Stacking and focus belong to
-the window manager, so they need a real session or people.
+**Headless.** CI with no display still runs most widget tests; stacking and focus need the
+window manager's real session, or people.
 
-**Planted defects.** A test that has never failed may test nothing. This repository plants each
-defect once before trusting a check. Cost: one extra run per new test.
+**The real program, at set hours.** Stubs answer as the test expects: a first launch from an
+empty home found a bug that one audited suite, stubbing every dialog, couldn't see (lesson
+L74). Status that depends on the hour can be right when CI runs and wrong at night (lesson
+L60). Cost: a redirected home, a clock read through one seam, a screenshot set per time.
 
-**People.** Machine tests protect behavior once it's defined; they don't find that a task is
-confusing. Watching people does, and SUS gives a number to compare across releases, not a
-verdict. Choose differently only for a change with no visible effect.
+**Planted defects.** A test that has never failed may test nothing. We plant each defect once
+before trusting a check. Cost: one extra run per new test.
+
+**People.** Machine tests protect defined behavior; they don't find a confusing task.
+Watching people does, and SUS gives a number to compare across releases, not a verdict.
+Choose differently only for a change with no visible effect.
 
 ## Facts
 
-Versions, defaults and figures, each named elsewhere in this module by its ID.
+Each named elsewhere by its ID.
 
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|
@@ -189,7 +206,7 @@ Versions, defaults and figures, each named elsewhere in this module by its ID.
 | `uxt-qt-headless` | Qt's platform plugins include `offscreen`, and `minimal`, which runs where there's no GUI | [QGuiApplication](https://doc.qt.io/qt-6/qguiapplication.html) | "offscreen" and "you can use the plugin to run GUI applications in environments without a GUI, such as servers" | 2026-11-10 | 2027-02-10 |
 | `uxt-pytest-qt` | pytest-qt 4.5.0, 2025-07-01, for PyQt and PySide | [PyPI](https://pypi.org/pypi/pytest-qt/json) | "pytest support for PyQt and PySide applications" and "4.5.0" and "2025-07-01T17:24:38" | 2026-11-10 | 2027-02-10 |
 | `uxt-pytest` | pytest 9.2.0, 2026-10-27 | [PyPI](https://pypi.org/pypi/pytest/json) | "9.2.0" and "2026-10-27T21:30:19" | 2026-11-10 | 2027-02-10 |
-| `uxt-gtk4-test-api` | GTK 4's test functions cover set-up, type registration, waiting for a draw and accessibility assertions, with no click or key synthesis | [GTK 4 reference](https://docs.gtk.org/gtk4/index.html) | "test_widget_wait_for_draw" and "test_accessible_assert_role" | 2026-11-10 | 2027-02-10 |
+| `uxt-gtk4-test-api` | GTK 4's test functions: set-up, types, waiting for a draw, accessibility assertions; no click or key synthesis | [GTK 4 reference](https://docs.gtk.org/gtk4/index.html) | "test_widget_wait_for_draw" and "test_accessible_assert_role" | 2026-11-10 | 2027-02-10 |
 | `uxt-gtk3-click` | GTK 3's click helper is deprecated since 3.20, in favor of reftests | [gtk_test_widget_click](https://docs.gtk.org/gtk3/func.test_widget_click.html) | "Deprecated since: 3.20" and "This testing infrastructure is phased out in favor of reftests." | 2026-11-10 | 2027-02-10 |
 | `uxt-gtk4-test-init` | `gtk_test_init` makes the test environment deterministic | [gtk_test_init](https://docs.gtk.org/gtk4/func.test_init.html) | "This is done to make test program environments as deterministic as possible." | 2026-11-10 | 2027-02-10 |
 | `uxt-dogtail` | dogtail 2.1.2, 2026-10-26, drives applications through AT-SPI on Xorg and Wayland GNOME | [PyPI](https://pypi.org/pypi/dogtail/json) | "uses Accessibility (AT-SPI) technologies" and "Dogtail supports both **Xorg** and **Wayland GNOME** environments." and "2026-10-26T13:40:27" | 2026-11-10 | 2027-02-10 |
@@ -204,9 +221,9 @@ Versions, defaults and figures, each named elsewhere in this module by its ID.
 
 | Source | Used for | License |
 |---|---|---|
-| [Qt documentation](https://doc.qt.io/qt-6/) | Qt Test's scope, platform plugins | GFDL 1.3: short quotes with attribution, our own words otherwise |
-| [GTK documentation](https://docs.gtk.org/) | GTK 4's and GTK 3's test functions | LGPL-2.1-or-later: short quotes, our own words otherwise |
+| [Qt documentation](https://doc.qt.io/qt-6/) | Qt Test's scope, platform plugins | GFDL 1.3: short quotes, attributed |
+| [GTK documentation](https://docs.gtk.org/) | GTK 4's and GTK 3's test functions | LGPL-2.1-or-later: short quotes |
 | [PyPI](https://pypi.org/) and [NuGet](https://www.nuget.org/) package data | Versions, dates and summaries | pytest-qt, pytest MIT; dogtail GPL-2.0; pywinauto BSD-3-Clause; Playwright Apache-2.0: metadata quoted, no code |
 | [Playwright documentation](https://playwright.dev/docs/intro) | Waiting assertions, Electron | Not checked: short quotes only |
 | [MeasuringU, SUS](https://measuringu.com/sus/) | The SUS average and grades | No license seen: short quotes only |
-| An audited desktop application, unnamed | The classic failures | Observed practice, in our own words |
+| An audited desktop application, unnamed; lessons L60, L74 | The classic failures; the real program at set hours | Observed practice, in our own words |
