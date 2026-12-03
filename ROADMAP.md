@@ -67,7 +67,7 @@ research. These rules are that structure.
 | `house-style` | `engineering` | Writing prose, Markdown, READMEs and documentation | shipped |
 | `coding` | `engineering` | Writing, reviewing or fixing code in any language: the contract every change meets, then the language and the practice at hand | shipped |
 | `testing` | `engineering` | Writing, reviewing or fixing tests, and choosing a test strategy | shipped |
-| `architecture` | `engineering` | Laying out a repository: where each file and folder goes (planned: designing systems, APIs and plans, and modernizing old code) | shipped |
+| `architecture` | `engineering` | Laying out a repository: where each file and folder goes, and designing APIs (planned: designing systems and plans, and modernizing old code) | shipped |
 | `data` | `engineering` | SQL, schemas, migrations, indexes and transactions | planned |
 | `security` | `engineering` | Threat models, authentication, authorization, cryptography, dependencies and the supply chain (planned: privacy and licenses) | shipped |
 | `agent-engineering` | `engineering` | Building skills and agent context files, agents reviewing each other, and defending agents against injection, choosing and running models, building agents, and speech, image and video pipelines | shipped |
@@ -119,7 +119,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `test-oracles` | `testing` | What a result is checked against: independent references, recorded samples, baselines, scoring by the worst case | shipped | core | R06 |
 | `flaky-tests` | `testing` | A test that passes and fails on the same code: the cause, races in the program, quarantine, keeping a fix | shipped | core | R06 |
 | `test-strategy` | `testing` | The mix of tests by size and scope, a command-line program's tests, test data and factories, what no test covers, skipped tests, metamorphic and differential testing | shipped | core | R06c |
-| `api-patterns` | `architecture` | REST, OpenAPI, GraphQL, gRPC, auth flows, pagination, versioning, webhooks | planned | core | R19 |
+| `api-patterns` | `architecture` | REST, OpenAPI, GraphQL, gRPC, auth flows, pagination, versioning, webhooks | shipped | core | R19 |
 | `sql-craftsman` | `data` | Schema design, migrations, SQL style, indexing, transactions | planned | core | R14 |
 | `commits-and-pull-requests` | `git-workflows` | Commit grammar and messages, trailers, the author's address, branch names, pull requests and review comments | shipped | core | R08, R08b |
 | `branches-and-merging` | `git-workflows` | Branching models, protecting the default branch, merge strategies | shipped | core | R08, R08b |
@@ -292,7 +292,7 @@ palettes in `visual-design`, not in `excel-master`.
    | Wave | Research | Skills and modules | Old copies deleted when it ships | Status |
    |---|---|---|---|---|
    | 1 | R15, R09, R11, R10 | `coding` with its contract, `bash-coding`, `python-coding`, `powershell-scripts`, `csharp-coding`, `javascript-coding`, `html-coding` | the six old language skills | Shipped 2026-10-26 in release 0.1.22. The six old copies are deleted |
-   | 2 | R06, R06b, R07, R14, R19, R23, R28 | `testing`; `coding`'s `error-handling`; `operations`' `log-analysis`; `data`; `architecture`'s `api-patterns`; `human-factors`; `optimization-and-scheduling` | `testing-patterns`, `error-handling`, `log-parser`, `sql-craftsman`, `api-patterns`, `human-factor-audit` | Shipped 2026-11-11, except `data` and `api-patterns`, still planned. Deleted: `testing-patterns`, `error-handling`, `log-parser` and `human-factor-audit`. `sql-craftsman` and `api-patterns` wait for their successors |
+   | 2 | R06, R06b, R07, R14, R19, R23, R28 | `testing`; `coding`'s `error-handling`; `operations`' `log-analysis`; `data`; `architecture`'s `api-patterns`; `human-factors`; `optimization-and-scheduling` | `testing-patterns`, `error-handling`, `log-parser`, `sql-craftsman`, `api-patterns`, `human-factor-audit` | Shipped 2026-11-11, except `data`, still planned, and `api-patterns`, built 2026-12-03. Deleted: `testing-patterns`, `error-handling`, `log-parser` and `human-factor-audit`. `sql-craftsman` waits for its successor, and `api-patterns` for the owner's word once its successor merges |
    | 3 | R16, R11 | `coding`'s `vba-coding`; `business-apps`; `operations`' `windows-admin` | `vba-coding`, `excel-master`, `epicor-bpm`, `solidworks-automation`, `procedure-generator`, `windows-admin` | `windows-admin` shipped early, on 2026-11-11, and its old copy is deleted. `vba-coding`, `excel-master`, `epicor-kinetic` and `solidworks-automation` built on 2026-11-26, from the intake in [research/runs/2026-11-26-intake-wave-3.md](research/runs/2026-11-26-intake-wave-3.md); they merge once the owner deletes the old copies. `procedure-generator`'s successor is the private companion's `samscreen-documents` |
    | 4 | R25, R13, R15, R20 | `coding`'s `go-coding`, `rust-coding`, `php-coding`, `ruby-coding`; `operations`' `docker-containers`, `linux`, `networking-security`; `visual-design` | those seven, `linux-troubleshooting`, `my-theme` once the company palette is in the private companion, and last `code-standards` | Shipped early: `docker-containers`, `linux` and `networking-security` on 2026-11-11, and `visual-design` on 2026-11-16. Deleted: `docker-containers` and `networking-security`. No deletion of `linux-troubleshooting` is recorded, and `my-theme` stays. The four language modules are planned |
    | When needed | R15 | `linux-gaming` | `linux-gaming` | Planned |
@@ -351,20 +351,22 @@ when it's built, and its reasons cite them. A lesson taken in moves to the archi
 number still resolves: the 52 of L1 to L57 taken in by 2026-11-16 are on the `archive`
 branch at `archive:2026-11-16/roadmap-lessons-taken-in.md`.
 
-- **L21, `api-patterns`:** a contract derived from format strings can't see a change of meaning.
-  An error count began to include encoder failures, and the contract diff showed one row of
-  303. A contract records every argument as used, declined with a reason, or not yet examined.
-- **L22, `api-patterns`:** when a provider rewords a line its consumer parses, the consumer's
-  release that reads both wordings ships first.
-- **L33, `api-patterns`:** between two tools, the consumer takes a value only from output that
-  carries it, knows every name the producer may give a file, names the light mode where the
-  default action is heavy, sends an optional flag only to builds that declare it, and ships
-  the parser for a new output shape before the producer changes the shape. One runner took a
-  build tag from a refusal's message, and probe steps that named no mode fell through into
-  the tool's heavy default action.
-- **L34, `api-patterns`:** where two sides validate the same value, they agree one rule on the
-  same raw bytes, the stricter side's, and a property test runs one side's code against a port
-  of the other's. A looser rule would have passed a code the other side's own report flagged.
+- **L21, `api-patterns`, taken in 2026-12-03, to the archive with the next batch:** a contract
+  derived from format strings can't see a change of meaning. An error count began to include encoder
+  failures, and the contract diff showed one row of 303. A contract records every argument as used,
+  declined with a reason, or not yet examined.
+- **L22, `api-patterns`, taken in 2026-12-03, to the archive with the next batch:** when a provider
+  rewords a line its consumer parses, the consumer's release that reads both wordings ships first.
+- **L33, `api-patterns`, taken in 2026-12-03, to the archive with the next batch:** between two
+  tools, the consumer takes a value only from output that carries it, knows every name the producer
+  may give a file, names the light mode where the default action is heavy, sends an optional flag
+  only to builds that declare it, and ships the parser for a new output shape before the producer
+  changes the shape. One runner took a build tag from a refusal's message, and probe steps that
+  named no mode fell through into the tool's heavy default action.
+- **L34, `api-patterns`, taken in 2026-12-03, to the archive with the next batch:** where two sides
+  validate the same value, they agree one rule on the same raw bytes, the stricter side's, and a
+  property test runs one side's code against a port of the other's. A looser rule would have passed
+  a code the other side's own report flagged.
 - **L51, `supply-chain-security`, taken in 2026-11-30, to the archive with the next batch:** a
   build from source is pinned by the full commit SHA, the commit it landed on is compared with
   that SHA, and a dirty tree stops the build. One app

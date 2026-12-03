@@ -6,6 +6,32 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-03 — architecture's api-patterns, built from R19
+
+- **Asked, by the owner:** "id like to do as many as we can right now" (2026-12-03).
+- **Built from:** R19, with each lead found again at a primary source: RFCs and IETF drafts,
+  the OpenAPI, AsyncAPI, JSON Schema, GraphQL and Protobuf specifications, Microsoft's Azure
+  and Google's AIP guidelines, Zalando's guidelines, Standard Webhooks, OWASP, gRPC, Buf,
+  Spectral's source and Redocly's docs. Lessons L21, L22, L33 and L34 are taken in and cited.
+- **Sources:** 21 new facts, each quote found at its source on 2026-12-03, and `coding`'s
+  `eh-rfc9457` named, not repeated. Error bodies stay in `error-responses`.
+- **Found while checking:** GraphQL's latest edition is September 2026, released 2026-11-12,
+  not R19's September 2025, and a GraphQL over HTTP specification shipped the same week, with
+  its own media type. OAuth 2.1 is at draft -17, not -16. The JWT BCP's successor is in the RFC
+  Editor's queue, still unpublished. Standard Webhooks' asymmetric identifier reads `v2a` with
+  a `v1a` footnote, so the module covers symmetric signing only. R19's QUERY preflight caveat
+  rested on a blog; RFC 10008 itself states it. Spectral's 3.2 support rests on its source
+  (`oas3_2` in its formats), since its release notes are on GitHub's pages, which answer 403
+  here. Left out: Protobuf edition 2026, contested; R19's secondary claims on OpenAPI 3.2.1's
+  content and the Idempotency-Key error table's source, replaced by the draft's own text.
+- **Review, against `docs/authoring-a-skill.md`:** facts in our own words with short quotes,
+  Zalando's only briefly; the webhook receiver is ours and passes `--examples`; 15,783
+  characters; the router row, scope line and description name it, the description at 247
+  characters; seven trigger evaluations. No synced copy of the old `api-patterns` is in this
+  session's `~/.claude/skills/synced/`, so none was found to depend on it; the owner deletes
+  the old copy once this merges. Its Epicor material is `epicor-kinetic`'s.
+- **Not run:** `--triggers api-patterns`, by hand only.
+
 ## 2026-12-02 — R19 and R15b filed, and R19b for what R19 didn't reach
 
 - **Asked, by the owner:** to run R19 and R15b (2026-12-02), to replace the old claude.ai skills

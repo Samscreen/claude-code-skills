@@ -1,9 +1,9 @@
 ---
 name: architecture
-description: "Project layout: where files and folders go, layouts by ecosystem, naming, where tests live, monorepo or several repositories, moving files. Read it before starting, reorganizing or splitting a codebase, and before answering any question about one."
+description: "Project layout and API design: where files go, naming, monorepos, moving files; REST, OpenAPI, GraphQL, gRPC, versioning, webhooks, OAuth. Read it before laying out or reorganizing a codebase or designing an API, and before any question on either."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-11-11"
+  reviewed: "2026-12-03"
 ---
 
 # Architecture
@@ -11,10 +11,10 @@ metadata:
 **This page is an index. Before you answer, use the Read tool on the module file below that fits the request** (`references/<module>.md`, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
 
 How a codebase is arranged so the next person can find things and change them: its layout,
-where each kind of file goes, and when to split or merge repositories. The standard rules on a
-repository's root files and layouts by project shape (*Project shapes and layout*); this skill
-cites it and covers the choices it leaves. API design, legacy modernization and design
-principles are planned modules (`api-patterns`, `legacy-modernization`,
+where each kind of file goes, when to split or merge repositories, and the APIs its parts and
+other programs call. The standard rules on a repository's root files and layouts by project
+shape (*Project shapes and layout*); this skill cites it and covers the choices it leaves.
+Legacy modernization and design principles are planned modules (`legacy-modernization`,
 `architecture-and-design`), waiting for research.
 
 ## What applies to every module
@@ -33,6 +33,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 | Module | Read it for |
 |---|---|
 | [`repo-structure`](references/repo-structure.md) | Layouts by project type and ecosystem, where tests and each kind of file go, feature or layer folders, naming files and folders, monorepo or several repositories, and moving files without losing history |
+| [`api-patterns`](references/api-patterns.md) | Designing or reviewing an API: resource names, idempotency and QUERY, status codes, pagination, versioning, long-running operations, ETags, rate limits, webhooks, OpenAPI, AsyncAPI, GraphQL, gRPC, OAuth and JWTs, and changing a contract two programs share |
 
 ## When something here is wrong
 

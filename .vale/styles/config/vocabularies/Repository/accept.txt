@@ -6,3 +6,5 @@ Kinetic
 XlsxWriter
 Access
 Excel
+GraphQL
+gRPC
