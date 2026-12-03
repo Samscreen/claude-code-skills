@@ -114,7 +114,9 @@ and dependencies. A second version of a published rule drifts from the first.
      each starting with a link to `references/<module>.md`. It ends with the section every
      skill shares, `When something here is wrong`, which tells the model to say in a sentence
      whether a problem a person raises is the skill's fault, and to draft a full report when it
-     is. The text lives once, in `src/skillcheck/core/reporting.py`; `--new` writes it.
+     is. The text lives once, in `src/skillcheck/core/reporting.py`; `--new` writes it. It
+     reports to the catalog's issues page, or, where the catalog's `owner` names an email
+     address, by email to it: a company catalog's readers often can't open its issues.
    - **A module,** `references/<module>.md`, stands alone, and holds every part of its story
      under these headings, so it can move to another skill whole: `Rules`, `Mistakes`, `Audit`
      (each check, what to look for, its severity in the standard's status words, and the fix),

@@ -14,6 +14,16 @@ Notable changes to this repository. The format follows
   clang-format and clang-tidy gates, libstdc++ assertions and libc++ hardening in release
   builds, CFI, GoogleTest, and the memory-safety roadmap guidance. What C++ shares with C points
   to `c-coding`, `c-build` and `c-security`.
+- Research result R16c, on Google Sheets and Apps Script, workbook design, Excel, Power Query
+  and DAX, Office Scripts and add-ins, filed with its checks. It unblocks the spreadsheet modules.
+
+### Changed
+
+- `skillcheck`: a catalog whose `owner` names an email address has its skills report problems
+  by email to it, rather than on its repository's issues page, which a company's readers often
+  can't open. The issues wording is unchanged, word for word.
+- The 26 lessons their modules took in by 2026-12-03 moved from `ROADMAP.md` to the `archive`
+  branch, at `2026-12-03/roadmap-lessons-taken-in.md`; L58 still waits for `wall-displays`.
 
 ## [0.1.47] - 2026-12-03
 
