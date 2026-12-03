@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:bbbfcd31-8fd2-5ff4-a6b3-c6ea51ba940a",
+  "serialNumber": "urn:uuid:4e6589ac-f9b9-5e67-a9d5-83ac4067a404",
   "version": 1,
   "metadata": {
     "tools": {
@@ -33,11 +33,11 @@
       "properties": [
         {
           "name": "claude-code-skills:language",
-          "value": "Markdown: 252 file(s)"
+          "value": "Markdown: 254 file(s)"
         },
         {
           "name": "claude-code-skills:language",
-          "value": "JSON: 103 file(s)"
+          "value": "JSON: 105 file(s)"
         },
         {
           "name": "claude-code-skills:language",
@@ -851,7 +851,7 @@
           "type": "data",
           "bom-ref": "skill:coding",
           "name": "coding",
-          "description": "reviewed 2026-11-30",
+          "description": "reviewed 2026-12-03",
           "licenses": [
             {
               "expression": "Apache-2.0"
@@ -868,7 +868,11 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "raw.githubusercontent.com: 29 fact(s)"
+              "value": "raw.githubusercontent.com: 32 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "go.dev: 27 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -904,6 +908,10 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "doc.rust-lang.org: 11 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "pubs.opengroup.org: 11 fact(s)"
             },
             {
@@ -916,7 +924,7 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "pkg.go.dev: 8 fact(s)"
+              "value": "pkg.go.dev: 9 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -928,7 +936,7 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "go.dev: 6 fact(s)"
+              "value": "crates.io: 6 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -940,11 +948,11 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "clang.llvm.org: 5 fact(s)"
+              "value": "blog.rust-lang.org: 5 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "crates.io: 5 fact(s)"
+              "value": "clang.llvm.org: 5 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1000,11 +1008,11 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "doc.rust-lang.org: 3 fact(s)"
+              "value": "git-scm.com: 3 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "git-scm.com: 3 fact(s)"
+              "value": "rust-lang.github.io: 3 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1073,10 +1081,6 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "pyyaml.org: 2 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "rust-lang.github.io: 2 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1228,6 +1232,10 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "nexte.st: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "numpy.org: 1 fact(s)"
             },
             {
@@ -1245,6 +1253,10 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "pester.dev: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "proxy.golang.org: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",

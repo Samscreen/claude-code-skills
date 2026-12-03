@@ -20,7 +20,7 @@ freshness run and the release workflow both run it.
 | `engineering` | 0.1.46 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-01 |
 | `engineering` | 0.1.46 | Apache-2.0 | `architecture` | reviewed 2026-12-03 |
 | `engineering` | 0.1.46 | Apache-2.0 | `business-apps` | reviewed 2026-11-26 |
-| `engineering` | 0.1.46 | Apache-2.0 | `coding` | reviewed 2026-11-30 |
+| `engineering` | 0.1.46 | Apache-2.0 | `coding` | reviewed 2026-12-03 |
 | `engineering` | 0.1.46 | Apache-2.0 | `git-workflows` | reviewed 2026-11-30 |
 | `engineering` | 0.1.46 | Apache-2.0 | `house-style` | reviewed 2026-11-30 |
 | `engineering` | 0.1.46 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
@@ -36,8 +36,8 @@ freshness run and the release workflow both run it.
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 252 |
-| JSON | 103 |
+| Markdown | 254 |
+| JSON | 105 |
 | Python | 66 |
 | YAML | 25 |
 | Shell | 4 |
@@ -216,7 +216,8 @@ again.
 | `business-apps` | pandas.pydata.org | 1 |
 | `coding` | learn.microsoft.com | 95 |
 | `coding` | docs.python.org | 38 |
-| `coding` | raw.githubusercontent.com | 29 |
+| `coding` | raw.githubusercontent.com | 32 |
+| `coding` | go.dev | 27 |
 | `coding` | nodejs.org | 19 |
 | `coding` | cheatsheetseries.owasp.org | 18 |
 | `coding` | www.w3.org | 17 |
@@ -225,17 +226,18 @@ again.
 | `coding` | man7.org | 15 |
 | `coding` | mesonbuild.com | 12 |
 | `coding` | pypi.org | 12 |
+| `coding` | doc.rust-lang.org | 11 |
 | `coding` | pubs.opengroup.org | 11 |
 | `coding` | docs.astral.sh | 9 |
 | `coding` | gcc.gnu.org | 9 |
-| `coding` | pkg.go.dev | 8 |
+| `coding` | pkg.go.dev | 9 |
 | `coding` | devblogs.microsoft.com | 7 |
 | `coding` | www.rfc-editor.org | 7 |
-| `coding` | go.dev | 6 |
+| `coding` | crates.io | 6 |
 | `coding` | repo1.maven.org | 6 |
 | `coding` | aws.amazon.com | 5 |
+| `coding` | blog.rust-lang.org | 5 |
 | `coding` | clang.llvm.org | 5 |
-| `coding` | crates.io | 5 |
 | `coding` | cwe.mitre.org | 5 |
 | `coding` | docs.rs | 5 |
 | `coding` | github.com | 5 |
@@ -249,8 +251,8 @@ again.
 | `coding` | packaging.python.org | 4 |
 | `coding` | registry.npmjs.org | 4 |
 | `coding` | typescript-eslint.io | 4 |
-| `coding` | doc.rust-lang.org | 3 |
 | `coding` | git-scm.com | 3 |
+| `coding` | rust-lang.github.io | 3 |
 | `coding` | web.dev | 3 |
 | `coding` | www.nuget.org | 3 |
 | `coding` | api.nuget.org | 2 |
@@ -268,7 +270,6 @@ again.
 | `coding` | peps.python.org | 2 |
 | `coding` | prometheus.io | 2 |
 | `coding` | pyyaml.org | 2 |
-| `coding` | rust-lang.github.io | 2 |
 | `coding` | sre.google | 2 |
 | `coding` | www.brendangregg.com | 2 |
 | `coding` | www.shellcheck.net | 2 |
@@ -306,11 +307,13 @@ again.
 | `coding` | manpages.debian.org | 1 |
 | `coding` | martinfowler.com | 1 |
 | `coding` | neverworkintheory.org | 1 |
+| `coding` | nexte.st | 1 |
 | `coding` | numpy.org | 1 |
 | `coding` | oxc.rs | 1 |
 | `coding` | packages.debian.org | 1 |
 | `coding` | pandas.pydata.org | 1 |
 | `coding` | pester.dev | 1 |
+| `coding` | proxy.golang.org | 1 |
 | `coding` | pytest-benchmark.readthedocs.io | 1 |
 | `coding` | rubygems.org | 1 |
 | `coding` | savannah.gnu.org | 1 |
