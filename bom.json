@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:60cd6d17-bd92-555f-8e83-e70c410f5215",
+  "serialNumber": "urn:uuid:bbbfcd31-8fd2-5ff4-a6b3-c6ea51ba940a",
   "version": 1,
   "metadata": {
     "tools": {
@@ -33,7 +33,7 @@
       "properties": [
         {
           "name": "claude-code-skills:language",
-          "value": "Markdown: 248 file(s)"
+          "value": "Markdown: 252 file(s)"
         },
         {
           "name": "claude-code-skills:language",
@@ -2717,9 +2717,9 @@
     },
     {
       "type": "library",
-      "bom-ref": "tool:uv_build@>=0.13.9,<0.14",
+      "bom-ref": "tool:uv_build@>=0.13.10,<0.14",
       "name": "uv_build",
-      "version": ">=0.13.9,<0.14",
+      "version": ">=0.13.10,<0.14",
       "properties": [
         {
           "name": "claude-code-skills:set-in",
@@ -2852,7 +2852,7 @@
         "tool:Node.js@26",
         "tool:Python@3.15",
         "tool:uv@0.13.10",
-        "tool:uv_build@>=0.13.9,<0.14"
+        "tool:uv_build@>=0.13.10,<0.14"
       ]
     },
     {

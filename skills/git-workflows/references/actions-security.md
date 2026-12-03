@@ -53,7 +53,7 @@ contains, so pass it through an environment variable (fact `injection`):
 - **`pull_request_target` runs in the base repository's context, with its secrets,** for pull
   requests from forks. Since 8 December 2025 it always runs the default branch's copy of the
   workflow (fact `prt-branch`). `actions/checkout` v7 refuses the common unsafe checkouts in it,
-  and `allow-unsafe-pr-checkout` opts out (fact `checkout-v7`). From 2 December 2026, public
+  and `allow-unsafe-pr-checkout` opts out (fact `checkout-v7`). Since 2 December 2026, public
   repositories that set no event policy of their own have it disabled by default (fact
   `prt-default`).
 - **So prefer `pull_request`,** which runs a fork's code without your secrets. Where you need
@@ -87,8 +87,8 @@ contains, so pass it through an environment variable (fact `injection`):
 1. Move what the workflow does to `pull_request`, which has no secrets for forks.
 2. Where it must stay, because it labels or comments, make sure it never checks out or runs the
    pull request's code.
-3. On a public repository, set an explicit event policy before 2 December 2026, or it stops
-   running (fact `prt-default`).
+3. On a public repository, set an explicit event policy: since 2 December 2026, without one it
+   doesn't run (fact `prt-default`).
 
 ## Mistakes
 
@@ -109,7 +109,7 @@ the trigger policy and the token's default need admin access to the settings, or
 |---|---|---|---|
 | Every workflow narrows its token at the top | `grep -L '^permissions:' .github/workflows/*.y*ml`, then read each top-level block for `write-all` or a write grant | `GAP` per workflow | `contents: read` at the top, and any wider grant on the job that needs it (fact `permissions`) |
 | `pull_request_target` or `workflow_run` runs a pull request's code | Read those workflows' checkout and `run:` steps | `BLOCKER` | Move it to `pull_request`, which runs a fork's code without your secrets |
-| `pull_request_target` on a public repository with no event policy | Read the workflows, and the repository's Actions policy | `GAP`: it stops from 2 December 2026 (fact `prt-default`) | Move it, or set a policy |
+| `pull_request_target` on a public repository with no event policy | Read the workflows, and the repository's Actions policy | `GAP`: it hasn't run since 2 December 2026 (fact `prt-default`) | Move it, or set a policy |
 | Untrusted text inside a `run:` script | `grep -nE -e '[$][{][{] *github[.]event' -e '[$][{][{] *github[.]head_ref' .github/workflows/*.y*ml`, then zizmor, whose injection audit follows more contexts | `BLOCKER` where the value is user-written | An environment variable (fact `injection`) |
 | A checkout keeps its credentials, and no later step in the job pushes | `grep -n -A4 'actions/checkout' .github/workflows/*.y*ml` for `persist-credentials: false`, or zizmor's `artipacked` audit | `GAP` per checkout | `persist-credentials: false` (facts `persist-creds`, `zizmor-artipacked`) |
 | A job with the `id-token` permission does more than publish | Read its steps | `GAP` | A job of its own (fact `tanstack`) |
@@ -156,7 +156,7 @@ push. A scan in CI catches an injection or a widened permission in review, not a
 | `checkout-v7` | `actions/checkout` v7 refuses common pwn-request checkouts; SHA, minor and patch pins got no backport; `allow-unsafe-pr-checkout` opts out | [Changelog, 2026-06-18](https://github.blog/changelog/2026-06-18-safer-pull_request_target-defaults-for-github-actions-checkout/) | "refuses common pwn request patterns by default" | 2026-09-30 | 2026-12-31 |
 | `persist-creds` | `actions/checkout` leaves the token in the git config unless `persist-credentials: false` | [checkout README](https://raw.githubusercontent.com/actions/checkout/main/README.md) | "configure the token or SSH key with the local git config" and "Default: true" | 2026-09-30 | 2026-12-31 |
 | `prt-branch` | From 2025-12-08, `pull_request_target` takes its workflow file and checkout commit from the default branch | [Changelog, 2025-11-07](https://github.blog/changelog/2025-11-07-actions-pull_request_target-and-environment-branch-protections-changes/) | "always be taken from the repository’s default branch" | 2026-09-30 | 2027-03-31 |
-| `prt-default` | A default rule blocks `pull_request_target` on public repositories with no event policy from 2026-12-02, moved from 2026-11-02 by an editor's note of 2026-10-21 | [Changelog, 2026-09-17](https://github.blog/changelog/2026-09-17-workflow-execution-protections-in-github-actions-generally-available/) | "On December 2nd, 2026, we'll automatically enforce the default rule" | 2026-10-26 | 2026-12-01 |
+| `prt-default` | A default rule blocks `pull_request_target` on public repositories with no event policy, enforced from 2026-12-02 (moved from 2026-11-02 by an editor's note of 2026-10-21) | [Changelog, 2026-09-17](https://github.blog/changelog/2026-09-17-workflow-execution-protections-in-github-actions-generally-available/) | "On December 2nd, 2026, we'll automatically enforce the default rule" | 2026-12-03 | 2027-06-03 |
 | `workflow-permissions` | Settings, Actions, General, Workflow permissions sets the token's default, read and write or read-only, and whether it can create and approve pull requests | [Actions settings](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository) | "read access for the contents and packages permissions (the restricted setting)" and "Allow GitHub Actions to create and approve pull requests" | 2026-10-05 | 2027-04-05 |
 | `token-default` | A new personal repository's token starts read-only, unable to create or approve pull requests | [Actions settings](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository) | "in your personal account, GITHUB_TOKEN only has read access" and "not allowed to create or approve pull requests" | 2026-10-05 | 2027-04-05 |
 | `fork-approval` | Public repositories hold a first-time contributor's workflows for approval; one merged change ends that, and a stricter setting covers every external contributor | [Actions settings](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository) | "all first-time contributors require approval" and "any commit or pull request merged into the repository will not require approval" and "Require approval for all external contributors" | 2026-10-05 | 2027-04-05 |
