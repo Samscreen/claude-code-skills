@@ -305,8 +305,9 @@ palettes in `visual-design`, not in `excel-master`.
    tests. Before it merges, the owner deletes the old copies the table names from claude.ai, in
    their own settings and in the organization library's inventory, because the merge reaches
    chat through the plugins' sync of `main` (2026-10-26). The owner's claude.ai tries follow
-   the merge, and the release then reaches cloud sessions through the release's hook. `code-standards` goes last because the old
-   language skills, `docker-containers` and `networking-security` say they must read it first.
+   the merge, and the release then reaches cloud sessions through the release's hook.
+   `code-standards` goes last because the old language skills, `docker-containers` and
+   `networking-security` say they must read it first.
 
 4. **Colleagues:** as of 2026-10-16, the organization's library installed all 28 of the
    owner's old skills then on claude.ai for everyone in the organization, where colleagues use
@@ -333,8 +334,8 @@ palettes in `visual-design`, not in `excel-master`.
   and the owner's, that load on claude.ai but not in Claude Code. The bootstrap skill writes
   it into each repository's `.claude/settings.json` as `skillOverrides`, which Claude Code
   applies to synced skills, tested here on 2026-10-15. It starts with `procedure-generator`,
-  `markdown-standards`, the three retired skills, and Anthropic's skills the owner doesn't use in repositories. Its
-  bootstrap step is a change to the standard, proposed on its own (2026-10-15).
+  `markdown-standards`, the three retired skills, and Anthropic's skills the owner doesn't use
+  in repositories. Its bootstrap step is a change to the standard, proposed on its own (2026-10-15).
 - **Anthropic's skills:** `docx`, `xlsx`, `pptx` and `pdf` stay on. `skill-creator` stays as a
   reference, on in this repository only, unless `skill-builder` replaces it (2026-10-15).
 - **Company material,** such as the company theme, template and the Epicor and SOLIDWORKS
@@ -384,92 +385,98 @@ desktop GUI and a command-line tool, each run and screenshotted as a first-time 
   same screen; and comes back by itself after a reboot. One audited display showed 5 of its 10
   rows at 1366x768, put its unit only in a tooltip, and needed a password typed after every
   reboot.
-- **L59, `usability-review`, waiting, module shipped:** status for scheduled work outside its
-  hours measures age in the work's own hours, gives the next check as a clock time rather than
-  "in 577m", and an empty state says when data arrives and who can fetch it now. One audited
-  display went red with "do not quote" every night and weekend, and opened empty and red on a
-  first start after 6 pm in a mode with no data source to wait for.
-- **L60, `gui-testing`, waiting, module shipped:** screenshot tests run at fixed times of day
-  (start of day, after each cutoff, after hours, a weekend) and across a restart. A restart is
-  not a clock change: one display said its clock had moved, beside "updated 1s ago", after a
-  reboot.
-- **L61, `visual-theme`, waiting, module shipped:** "never color alone" holds only when the second
-  signal is visible at the size and distance of the text it marks, and when categories differ in
-  lightness as well as hue (check pairwise luminance and a color-blindness simulation, not only
-  contrast with the background). The names in settings match the colors drawn. One display's
-  second signal was a 3 px border style, about 1.4 arc minutes at its reading distance.
-- **L62, `interface-patterns`, waiting, module shipped:** a form reports every error in one pass,
-  beside each box: submit with every field wrong and count the messages. Range checks run with
-  parsing, in the user's words. One audited form reported one layer of errors per save, the
-  second only in its top bar.
-- **L63, `html-coding`, waiting, module shipped:** a sticky footer or save bar can hide the
-  focused field (WCAG 2.2, 2.4.11), as a sticky header can. `scroll-padding` on `html` fixes it;
-  a browser test checks the focused element's box against every fixed or sticky element.
-- **L64, `writing-style`, waiting, module shipped:** interface text keeps one noun for one thing,
-  a unit beside every number, one date and one time format across screens, messages and file
-  names, the users' spelling, no first-person option labels ("I type the days"), no "(s)"
-  plurals, no exclamation marks in errors, and routine conditions said as status, not as errors.
-  One audited product used seven date formats and three names for one product.
-- **L65, `writing-style`, waiting, module shipped:** a README's first screen holds what the
-  program does, for whom and how to start, in about 150 words before the first heading after the
-  title, with no release history or internal decision numbers above the install steps. Two
-  audited READMEs opened with over 300 words of project history.
-- **L66, `windows-and-dialogs`, waiting, module shipped:** at launch, at most one dialog; the
-  rest wait as a banner. A declined offer stays declined for that launch. One audited desktop app
-  opened four dialogs within 10 seconds after the user answered No, one reporting failures of a
-  setup that never ran.
-- **L67, `usability-review`, waiting, module shipped:** user-facing strings are searched for the
-  project's internal terms (process rounds, decision numbers, library names); no verdict word
-  such as "Done." sits over a warning; and a result a non-expert reads says what to do next.
-- **L68, `error-responses`, waiting, module shipped:** a desktop or command-line message never
-  shows exception text (`[Errno 2]`, a language's repr); it maps the known causes and offers the
-  log. An argument error names the option as typed, never an internal variable or type, and ends
-  by pointing to `--help`.
-- **L69, `command-line-interfaces`, waiting, module shipped:** when another program parses the
-  human output, that output is a contract: add hint lines rather than reword, and give the
-  consumer a machine channel before changing the text. Moving errors to stderr, as the module's
-  rule 3 says, would have hidden them from one audited tool's only consumer.
-- **L70, `command-line-interfaces`, waiting, module shipped:** progress redraws a few times a
-  second at most, never as `\r` animation when not a terminal, and labels a whole-job estimate as
-  such; help opens with a usage line and an example, fits 80 columns and prints defaults as typed;
-  a re-run that silently replaces earlier output is destructive; a linked library's messages go
-  to the program's log, not raw to the terminal. One audited tool redrew per frame into files, a
-  4-second job making one 15 KB line.
-- **L71, `visual-theme`, waiting, module shipped:** on the desktop, colors chosen at start-up are
-  chosen again on a live theme change (Qt's `PaletteChange`, GTK's `notify::dark`), and a test
-  flips the palette. One audited app measured both themes' colors and still kept the old ones
-  after a switch.
-- **L72, `settings-and-options`, waiting, module shipped:** a value from a known list of any length
-  is chosen, never typed (a time zone, a product group); list items follow the labels' case; a
-  preset marks the rows it changes.
-- **L73, `interface-patterns`, waiting, module shipped:** one list per subject: the same items in
-  two tables with different status words confuse. Add columns after an operation instead.
-- **L74, `gui-testing`, waiting, module shipped:** run the real program offscreen with its home
-  directory redirected and outside commands refused, grab every window as it changes, and script
-  answers to its dialogs. It found a first-launch bug that one audited suite, which stubs every
-  dialog, could not see.
-- **L75, `leaked-data`, waiting, module shipped:** a purge's file list comes from every version
-  of every file in history, matched by content and by path, never from the tip alone, and a
-  rehearsal runs on a fresh full clone of the remote's current refs. Here the tip-built list
-  missed two files, and the first rehearsal ran on stale, then shallow, local branches.
-- **L76, `leaked-data`, waiting, module shipped:** a file that stays at a purged path, such as a
-  README rewritten clean, is removed from history by blob ID (`--strip-blobs-with-ids`), not by
-  path, or the purge deletes the clean copy too. When the tip is cleaned first, the rewritten
-  tip's tree must equal today's: one exact check for the whole job.
-- **L77, `usability-review`, waiting, module shipped:** records moved into another repository
-  meet that repository's gates. Hand them to its session to file by its own rules, its evidence
-  tooling included, rather than merging them raw: the raw records here failed both destinations'
-  documentation tests.
-- **L79, `skill-builder`, waiting, module shipped:** a plugin's source is the narrowest folder
-  that holds its skills, never a repository root that holds the repository's own tools. Every
-  install copies the whole source, and Claude Code installs a source's npm dependencies when it
-  holds a `package.json` and a lockfile. Here each install of a 2 MB skills plugin was 692 MB.
-  Install the plugins as a colleague would, from a new home folder, and measure the copy.
-- **L78, `releases-and-versions`, waiting, module shipped:** a check of a release's provenance
-  knows the repository by the ID GitHub gives it, read from the signing certificate
-  (`sourceRepositoryIdentifier`), never by its name alone, which changes when the repository
-  moves to another owner. Here the move broke every verifying install, and nothing showed it
-  until a release was built after the move; a release test should run the installed hook against
+- **L59, `usability-review`, taken in 2026-12-03, to the archive with the next batch:** status for
+  scheduled work outside its hours measures age in the work's own hours, gives the next check as a
+  clock time rather than "in 577m", and an empty state says when data arrives and who can fetch it
+  now. One audited display went red with "do not quote" every night and weekend, and opened empty
+  and red on a first start after 6 pm in a mode with no data source to wait for.
+- **L60, `gui-testing`, taken in 2026-12-03, to the archive with the next batch:** screenshot tests
+  run at fixed times of day (start of day, after each cutoff, after hours, a weekend) and across a
+  restart. A restart is not a clock change: one display said its clock had moved, beside "updated 1s
+  ago", after a reboot.
+- **L61, `visual-theme`, taken in 2026-12-03, to the archive with the next batch:** "never color
+  alone" holds only when the second signal is visible at the size and distance of the text it marks,
+  and when categories differ in lightness as well as hue (check pairwise luminance and a
+  color-blindness simulation, not only contrast with the background). The names in settings match
+  the colors drawn. One display's second signal was a 3 px border style, about 1.4 arc minutes at
+  its reading distance.
+- **L62, `interface-patterns`, taken in 2026-12-03, to the archive with the next batch:** a form
+  reports every error in one pass, beside each box: submit with every field wrong and count the
+  messages. Range checks run with parsing, in the user's words. One audited form reported one layer
+  of errors per save, the second only in its top bar.
+- **L63, `html-coding`, taken in 2026-12-03, to the archive with the next batch:** a sticky footer
+  or save bar can hide the focused field (WCAG 2.2, 2.4.11), as a sticky header can.
+  `scroll-padding` on `html` fixes it; a browser test checks the focused element's box against every
+  fixed or sticky element.
+- **L64, `writing-style`, taken in 2026-12-03, to the archive with the next batch:** interface text
+  keeps one noun for one thing, a unit beside every number, one date and one time format across
+  screens, messages and file names, the users' spelling, no first-person option labels ("I type the
+  days"), no "(s)" plurals, no exclamation marks in errors, and routine conditions said as status,
+  not as errors. One audited product used seven date formats and three names for one product.
+- **L65, `writing-style`, taken in 2026-12-03, to the archive with the next batch:** a README's
+  first screen holds what the program does, for whom and how to start, in about 150 words before the
+  first heading after the title, with no release history or internal decision numbers above the
+  install steps. Two audited READMEs opened with over 300 words of project history.
+- **L66, `windows-and-dialogs`, taken in 2026-12-03, to the archive with the next batch:** at
+  launch, at most one dialog; the rest wait as a banner. A declined offer stays declined for that
+  launch. One audited desktop app opened four dialogs within 10 seconds after the user answered No,
+  one reporting failures of a setup that never ran.
+- **L67, `usability-review`, taken in 2026-12-03, to the archive with the next batch:** user-facing
+  strings are searched for the project's internal terms (process rounds, decision numbers, library
+  names); no verdict word such as "Done." sits over a warning; and a result a non-expert reads says
+  what to do next.
+- **L68, `error-responses`, taken in 2026-12-03, to the archive with the next batch:** a desktop or
+  command-line message never shows exception text (`[Errno 2]`, a language's repr); it maps the
+  known causes and offers the log. An argument error names the option as typed, never an internal
+  variable or type, and ends by pointing to `--help`.
+- **L69, `command-line-interfaces`, taken in 2026-12-03, to the archive with the next batch:** when
+  another program parses the human output, that output is a contract: add hint lines rather than
+  reword, and give the consumer a machine channel before changing the text. Moving errors to stderr,
+  as the module's rule 3 says, would have hidden them from one audited tool's only consumer.
+- **L70, `command-line-interfaces`, taken in 2026-12-03, to the archive with the next batch:**
+  progress redraws a few times a second at most, never as `\r` animation when not a terminal, and
+  labels a whole-job estimate as such; help opens with a usage line and an example, fits 80 columns
+  and prints defaults as typed; a re-run that silently replaces earlier output is destructive; a
+  linked library's messages go to the program's log, not raw to the terminal. One audited tool
+  redrew per frame into files, a 4-second job making one 15 KB line.
+- **L71, `visual-theme`, taken in 2026-12-03, to the archive with the next batch:** on the desktop,
+  colors chosen at start-up are chosen again on a live theme change (Qt's `PaletteChange`, GTK's
+  `notify::dark`), and a test flips the palette. One audited app measured both themes' colors and
+  still kept the old ones after a switch.
+- **L72, `settings-and-options`, taken in 2026-12-03, to the archive with the next batch:** a value
+  from a known list of any length is chosen, never typed (a time zone, a product group); list items
+  follow the labels' case; a preset marks the rows it changes.
+- **L73, `interface-patterns`, taken in 2026-12-03, to the archive with the next batch:** one list
+  per subject: the same items in two tables with different status words confuse. Add columns after
+  an operation instead.
+- **L74, `gui-testing`, taken in 2026-12-03, to the archive with the next batch:** run the real
+  program offscreen with its home directory redirected and outside commands refused, grab every
+  window as it changes, and script answers to its dialogs. It found a first-launch bug that one
+  audited suite, which stubs every dialog, could not see.
+- **L75, `leaked-data`, taken in 2026-12-03, to the archive with the next batch:** a purge's file
+  list comes from every version of every file in history, matched by content and by path, never from
+  the tip alone, and a rehearsal runs on a fresh full clone of the remote's current refs. Here the
+  tip-built list missed two files, and the first rehearsal ran on stale, then shallow, local
+  branches.
+- **L76, `leaked-data`, taken in 2026-12-03, to the archive with the next batch:** a file that stays
+  at a purged path, such as a README rewritten clean, is removed from history by blob ID
+  (`--strip-blobs-with-ids`), not by path, or the purge deletes the clean copy too. When the tip is
+  cleaned first, the rewritten tip's tree must equal today's: one exact check for the whole job.
+- **L77, `usability-review`, taken in 2026-12-03, to the archive with the next batch:** records
+  moved into another repository meet that repository's gates. Hand them to its session to file by
+  its own rules, its evidence tooling included, rather than merging them raw: the raw records here
+  failed both destinations' documentation tests.
+- **L79, `skill-builder`, taken in 2026-12-03, to the archive with the next batch:** a plugin's
+  source is the narrowest folder that holds its skills, never a repository root that holds the
+  repository's own tools. Every install copies the whole source, and Claude Code installs a source's
+  npm dependencies when it holds a `package.json` and a lockfile. Here each install of a 2 MB skills
+  plugin was 692 MB. Install the plugins as a colleague would, from a new home folder, and measure
+  the copy.
+- **L78, `releases-and-versions`, taken in 2026-12-03, to the archive with the next batch:** a check
+  of a release's provenance knows the repository by the ID GitHub gives it, read from the signing
+  certificate (`sourceRepositoryIdentifier`), never by its name alone, which changes when the
+  repository moves to another owner. Here the move broke every verifying install, and nothing showed
+  it until a release was built after the move; a release test should run the installed hook against
   the release it has published.
 
 ## Rebuilding `project-bootstrap-and-audit`

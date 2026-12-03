@@ -1,14 +1,21 @@
 # Writing style
 
 Read this for writing or reviewing what prose says: a claim and the evidence behind it,
-instructions a reader who isn't a programmer can follow, words to cut, plain words, American
-spelling, dates and records, and why each rule is what it is.
+instructions a reader who isn't a programmer can follow, words to cut, plain words, a README's
+first screen, a program's interface text, American spelling, dates and records, and why each
+rule is what it is.
 
 It details this skill's rules 1 to 7 and 11 to 13, numbered as in `SKILL.md`. Headings, lists,
 wrapping, code blocks, tables, links, file names and a README's sections are `markdown-format`;
 running the check is `prose-check`; commits and the changelog, git-workflows.
 
 ## Rules
+
+### A README's first screen
+
+The answer first (rule 1), for a README: what the program does, for whom, and how to start, in
+about 150 words between the title and the first heading. Release history and internal decision
+numbers go below the install steps, or in their own files.
 
 ### Claims and their evidence
 
@@ -65,6 +72,18 @@ Rule 2: a common word where one exists, and one term for each thing.
 | at this point in time | now |
 | due to the fact that | because |
 
+### Interface text
+
+What a program shows its users follows rule 2 across every screen, message and file name:
+
+- **One noun for one thing,** and the users' own word and spelling for it, such as a product's
+  name as they write it.
+- **A unit beside every number,** and one date format and one time format everywhere.
+- **Labels in the program's voice:** "Type the days", not "I type the days"; "1 file" or "3
+  files", never "file(s)".
+- **No exclamation marks in errors, and a routine condition said as status,** not as an error:
+  "No new orders today", not "Error: no data".
+
 ### American spelling
 
 HouseStyle's `Spelling` rule finds common British forms, such as -ise, -our and -re, and gives
@@ -103,7 +122,9 @@ first, and the documentation follows.
   searched (rule 4).
 - **"Open Konsole" to a reader who isn't a programmer,** or three commands in one block with
   no expected output (rule 7).
-- **Three names for one thing,** such as "the record", "the log" and "the history" (rule 2).
+- **Three names for one thing,** such as "the record", "the log" and "the history" (rule 2),
+  or, in an interface, seven date formats across its screens and files.
+- **A README that opens with the project's history,** so the install steps are a scroll away.
 - **Session detail,** such as "as we discussed" or "the earlier run", which a reader who wasn't
   there can't follow (rule 7).
 - **Restyling what the style leaves alone:** shared files, third-party files, quotes, generated
@@ -119,7 +140,8 @@ Severity uses the standard's status words: `BLOCKER`, `DRIFT`, `GAP`, `OVER`, `M
 | Check | What to look for | Severity | Fix |
 |---|---|---|---|
 | The checked rules pass | `git ls-files -z '*.md' \| xargs -0 vale`, where `prose-check` is set up | `GAP` per file that fails | Fix the text, or add a flagged name to the vocabulary |
-| The answer comes first | The first paragraph of each README, report and pull request description | `GAP` where it opens with background | Move the result to the top |
+| The answer comes first | The first paragraph of each README, report and pull request description; a README's first 150 words | `GAP` where it opens with background | Move the result to the top |
+| Interface text is consistent | Each thing's names, the date and time formats, units, "(s)" and "!" in the program's strings | `GAP` | One word and one format each; a unit on every number |
 | Facts carry sources and dates | Versions, dates and support windows in the prose | `GAP` per stale-prone fact lacking either | Check it and add both, or say it wasn't checked |
 | Claims match their evidence | Each "fixed", "verified", "passes" or "no errors" in a report or pull request | `GAP` per claim with no named run or artifact | Name it, or weaken the verb to what was done |
 | Steps a non-programmer can follow | An application's name in code formatting; several commands in one block; no expected output | `GAP` | Name where to find it, one command per block, and its output |
@@ -136,11 +158,20 @@ on a phone, an agent reading a context file. A reason read first is read without
 it's for. **Cost:** a reader who needs the reasoning to trust the answer reads on. **Choose
 differently:** in a tutorial, where the reader builds up to the result, the steps come first.
 
+A README's first screen is all most visitors read. Two audited READMEs opened with over 300
+words of project history, so a newcomer met decision numbers before the install steps (L65).
+**Cost:** the history moves to a changelog or a record, one link away.
+
 ### 2. Plain words, and one term for each thing
 
 **Why:** readers vary in their English, and many read through a translation tool. A plain word
 survives that, and a synonym used for variety looks like a second thing. GOV.UK makes plain
 English mandatory (fact `govuk-avoid`). **Cost:** plainer prose, which is the intent.
+
+In an interface, a second name or format reads as a second thing. One audited product used
+seven date formats and three names for one product (L64); a first-person label reads as the
+program speaking for the user, and an error for a routine condition teaches people to ignore
+errors. **Cost:** a word list and a format kept for the whole program.
 
 ### 3. No filler, hype or unearned hedging
 

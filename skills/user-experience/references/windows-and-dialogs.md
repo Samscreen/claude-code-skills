@@ -7,9 +7,9 @@ progress and notifications.
 
 A heuristic review of a whole interface, and status lines in general, are `usability-review`'s;
 where settings live, `settings-and-options`; testing dialogs, `gui-testing`; platform
-components and layout, `interface-patterns`. Keyboard access
-and screen readers are the planned `accessibility` module's, in the `visual-design` skill; this module
-covers only a dialog's focus and keys.
+components and layout, `interface-patterns`. Keyboard access and screen readers are the
+planned `accessibility` module's, in the `visual-design` skill; this module covers only a
+dialog's focus and keys.
 
 ## Rules
 
@@ -26,7 +26,9 @@ habits. They differ on button order and the default button.
 3. **One dialog at a time.** A dialog doesn't open another (facts `uxw-kde-one-dialog`,
    `uxw-gnome-secondary`). Apple lets one alert sit over a modal view, never two alerts (fact
    `uxw-apple-modality`); WinUI throws on a second ContentDialog (fact `uxw-winui-api`). When a
-   second trigger fires, bring the open dialog forward, queue the request, or refuse it.
+   second trigger fires, bring the open dialog forward, queue the request, or refuse it. At
+   launch, show at most one dialog, and let the rest wait as a banner; an offer the person
+   declined stays declined until the next launch.
 4. **Focus starts where the person acts first, and Return never runs a destructive action.**
    Return activates the affirmative button; on a destructive or irreversible one, set no
    default. Cancel isn't the default either, and Esc cancels. Every dialog has a safe way out,
@@ -69,6 +71,8 @@ habits. They differ on button order and the default button.
   measured. Show a loading state until the value exists.
 - **A window that keeps a gone subject.** Its main window kept showing an unplugged device.
   Handle the removal.
+- **A dialog per start-up check.** An audited desktop app opened four within 10 seconds after
+  the person answered No, one reporting failures of a setup that never ran.
 - **A confirmation for every delete,** which people click through. Delete, then offer undo.
 - **A destructive default,** so Return deletes. Set no default there.
 - **WinUI's `ShowAsync` without `XamlRoot`, or the deprecated `MessageDialog`** (fact
@@ -82,7 +86,7 @@ Severity uses the standard's status words.
 |---|---|---|---|
 | A modal dialog with no parent | No parent argument or transient-for | `BLOCKER` where it can block input unseen; `GAP` otherwise | Parent it to the window that asked |
 | A dialog no user action opened | Dialogs shown from timers, threads, network replies or start-up | `GAP` | A banner, the status line or a notification |
-| Two dialogs at once | A dialog that opens one; two triggers that can fire together | `BLOCKER` where it throws (fact `uxw-winui-api`); `GAP` otherwise | Bring forward, queue or refuse the second |
+| Two dialogs at once | A dialog that opens one; two triggers that can fire together; start-up checks that each show one | `BLOCKER` where it throws (fact `uxw-winui-api`); `GAP` otherwise | Bring forward, queue or refuse the second |
 | A destructive default | Return or the default role on Delete, Overwrite or Discard | `GAP` | No default there |
 | Confirming an undoable action | Confirm dialogs on deletes the app could undo | `OVER` | Undo instead |
 | A window shown before its state | Values drawn before they're loaded or measured | `DRIFT` | A loading state |
@@ -97,7 +101,8 @@ Severity uses the standard's status words.
 - **The advice:** rules 1 to 3.
 - **The reason:** a dialog nobody asked for takes focus from work in progress. Without a
   parent, it may land anywhere, and a modal one hidden behind its window blocks input with no
-  sign why. Both audit findings began so.
+  sign why. Both audit findings began so. At launch, a chain of dialogs met a person who had
+  said No, and went on asking (lesson L66).
 - **What others do, and why:** GNOME allows only dialogs that answer an action (fact
   `uxw-gnome-unexpected`); KDE names two reasons to interrupt (fact `uxw-kde-interrupt`); Apple
   asks for a clear benefit, and dismissal before the next modal view (fact
@@ -174,4 +179,4 @@ Guidelines, each named elsewhere in this module by its ID.
 | [KDE HIG: Getting input](https://develop.kde.org/hig/getting_input/) | When to interrupt, one dialog at a time | CC BY-SA 4.0: brief quotes with attribution, our own words otherwise |
 | [Apple HIG](https://developer.apple.com/design/human-interface-guidelines/): Modality, Alerts, Buttons, read through each page's data | Modal views, alerts, buttons | All rights reserved: facts in our own words, short quotes |
 | [Microsoft Learn: Dialogs](https://learn.microsoft.com/en-us/windows/apps/develop/ui/controls/dialogs-and-flyouts/dialogs) | WinUI's ContentDialog | None stated: facts in our own words, short quotes |
-| An audited desktop application, unnamed here | The audit evidence in Mistakes | Observed practice, in our own words |
+| An audited desktop application, unnamed here; lesson L66 | The audit evidence in Mistakes | Observed practice, in our own words |

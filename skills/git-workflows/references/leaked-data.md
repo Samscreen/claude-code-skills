@@ -40,12 +40,18 @@ Removing it means rewriting history, and only when the owner asks for it.
    - release notes and release files, and published packages;
    - tags, branches and pull request refs.
 
-   Then let the owner choose the scope with the numbers in front of them. Some copies can't be
+   Build the list of files to purge from every version of every file in history, matched by
+   content and by path, never from the tip alone: `git rev-list --all | xargs git grep -l -I
+   -e '<pattern>'` finds content in every commit, and `git log --all --name-only --format= |
+   sort -u` lists every path history has held, to match by name. Then let the owner choose the
+   scope with the numbers in front of them. Some copies can't be
    changed at all: a published package, an immutable release, a transparency log. A username
    that also starts the owner's public handle hides almost nothing when it's removed. In one
    live repository, narrowing the job to the email address alone made it about fifty times
    smaller, and left the other repository it shared a review loop with untouched.
-2. **Change only what you must.** For an address in metadata only, use
+2. **Change only what you must.** A file that stays at a purged path, such as a README
+   rewritten clean, goes by blob ID with `--strip-blobs-with-ids` (fact `filter-repo-blob-ids`),
+   never by path, which deletes the clean copy too. For an address in metadata only, use
    `git filter-repo --mailmap` (fact `filter-repo-mailmap`) with `--sensitive-data-removal`,
    version 2.47 or later (fact `sdr-version`). Add `--preserve-commit-hashes` to keep commit
    messages byte for byte (fact `filter-repo-hashes`). Every commit ID still changes, from the
@@ -55,7 +61,9 @@ Removing it means rewriting history, and only when the owner asks for it.
    old objects. Leave sent records as written. Keep the map file out of any citation scan:
    otherwise it meets the scan's floor on its own. Where another repository cites yours, agree
    the change with it word for word first, then run each side's checker on the other's tree.
-4. **Rehearse on a scratch mirror,** and run the full test suite there. In that live rewrite,
+4. **Rehearse on a fresh full clone of the remote's current refs,** `git clone --mirror` made
+   for the rehearsal, never a local clone, whose branches may be stale or shallow. Run the
+   full test suite there. In that live rewrite,
    the suite found all 32 places that read commit IDs in one pass. The rewrite is
    deterministic, so the rehearsal's map has the same digest as the real run's, unless a
    branch moved in between.
@@ -63,7 +71,8 @@ Removing it means rewriting history, and only when the owner asks for it.
    - works in a new folder it names at the start and the end;
    - installs the pinned tool there, checked with `--require-hashes`;
    - before it pushes, checks for zero matches, the same commit count and the same refs, and
-     that the trees, names, dates and messages are unchanged;
+     that the trees, names, dates and messages are unchanged; where the tip was cleaned first,
+     the rewritten tip's tree equals today's, one exact check for the whole job;
    - asks the owner to type `YES`, and pushes only then;
    - pushes with `--atomic` and `--force-with-lease=<ref>:<old>` on every ref, under
      `-c credential.helper=`, so the token isn't saved;
@@ -99,6 +108,8 @@ Removing it means rewriting history, and only when the owner asks for it.
 - **A force push without a lease,** or one that saves the token in the credential helper. Push
   with `--force-with-lease=<ref>:<old>` under `-c credential.helper=`.
 - **Trusting a clone made before the rewrite.** Its branches still point at the old history.
+- **A purge list built from the tip.** One missed two files that only older commits held.
+- **Purging by path a file that stays,** which removes its clean copy from the tip too.
 
 ## Audit
 
@@ -107,6 +118,7 @@ Severity uses the standard's status words, defined in this skill's `SKILL.md`.
 | Check | What to look for | Severity | Fix |
 |---|---|---|---|
 | A secret file is tracked | `git ls-files -z \| tr '\0' '\n' \| grep -E '(^\|/)\.env($\|\.)' \| grep -v '\.example$'`, and a secret scanner such as `gitleaks` over the history | `BLOCKER` while the value is live | Rotate it, untrack the file, ignore it, and commit an example file (`gitignore`) |
+| A purge list from the tip alone | The list's source: every commit's content and paths, or only today's tree | `GAP` | Build it from every version, by content and path |
 | A rewrite's map isn't used | After a history rewrite: the old-to-new map is committed, and every reader of commit IDs looks old IDs up in it | `DRIFT`: citations of old IDs fail | Commit the map, and route every reader through it |
 
 ## Why
@@ -132,6 +144,18 @@ of commit IDs must consult from then on.
 **When to choose differently.** Personal information can't be rotated, so there the rewrite is
 the only remedy, and the owner decides whether its cost is worth paying.
 
+### Purge by content, check one tree
+
+**Why.** A secret or an address can live in a version of a file the tip no longer has, so a
+list built from today's tree misses it: one tip-built list missed two files (lesson L75). A
+file that stays, rewritten clean, shares its path with its leaking versions, so only the
+leaking blobs' IDs tell them apart (lesson L76). And where the tip was cleaned first, a correct
+rewrite leaves today's tree as it is: comparing the two trees checks the whole job at once.
+
+**Cost.** A search of every commit, slower than one of the tip, and a blob-ID list to build.
+A fresh mirror costs a full download, but a local clone's rehearsal ran on stale, then shallow,
+branches (lesson L75).
+
 ## Facts
 
 Versions, dates and defaults, each named elsewhere by its ID.
@@ -139,6 +163,7 @@ Versions, dates and defaults, each named elsewhere by its ID.
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|
 | `filter-repo-mailmap` | `git filter-repo --mailmap` rewrites names and email addresses, and nothing else | [git-filter-repo manual](https://raw.githubusercontent.com/newren/git-filter-repo/main/Documentation/git-filter-repo.txt) | "when rewriting author, committer, and tagger names and emails" | 2026-10-12 | 2027-10-12 |
+| `filter-repo-blob-ids` | git-filter-repo's `--strip-blobs-with-ids` removes listed blobs from all of history | [git-filter-repo manual](https://raw.githubusercontent.com/newren/git-filter-repo/main/Documentation/git-filter-repo.txt) | "Read git object ids from each line of the given file" | 2026-12-03 | 2027-06-03 |
 | `filter-repo-hashes` | git-filter-repo rewrites old commit IDs written in commit messages unless given `--preserve-commit-hashes` | [git-filter-repo manual](https://raw.githubusercontent.com/newren/git-filter-repo/main/Documentation/git-filter-repo.txt) | "Use this flag to turn off updating commit hashes in commit messages." | 2026-10-12 | 2027-10-12 |
 | `sdr-version` | GitHub's procedure for removing sensitive data needs git-filter-repo 2.47 or later, for `--sensitive-data-removal` | [Removing sensitive data](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository) | "You need a version with the `--sensitive-data-removal` flag, meaning at least version 2.47." | 2026-10-12 | 2027-04-12 |
 | `rewrite-signatures` | Rewriting history removes commit and tag signatures, so rewritten commits lose GitHub's Verified badge | [Removing sensitive data](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository) | "will simply remove the signatures" | 2026-10-12 | 2027-04-12 |
@@ -149,5 +174,5 @@ Versions, dates and defaults, each named elsewhere by its ID.
 | Source | Used for | License |
 |---|---|---|
 | [GitHub Docs: removing sensitive data](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository) | The procedure, its tool version, and what a rewrite can't reach | CC BY 4.0: facts in our own words, with short quotes |
-| [git-filter-repo manual](https://raw.githubusercontent.com/newren/git-filter-repo/main/Documentation/git-filter-repo.txt) | `--mailmap` and `--preserve-commit-hashes` | MIT: facts with short quotes |
-| One live history rewrite by this skill's owner, unnamed here | Counting first, the map, the rehearsal, the script, the support route | Observed practice, in our own words |
+| [git-filter-repo manual](https://raw.githubusercontent.com/newren/git-filter-repo/main/Documentation/git-filter-repo.txt) | `--mailmap`, `--preserve-commit-hashes`, `--strip-blobs-with-ids` | MIT: facts with short quotes |
+| One live history rewrite by this skill's owner, unnamed here | Counting first, the map, the rehearsal, the script, the support route; lessons L75 and L76 | Observed practice, in our own words |
