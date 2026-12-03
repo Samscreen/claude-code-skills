@@ -1,6 +1,6 @@
 # Dependency map
 
-What `claude-code-skills` 0.1.45 is built from, runs on and relies on: the
+What `claude-code-skills` 0.1.46 is built from, runs on and relies on: the
 plugins it ships, the languages it's written in, its runtimes and tools, every package
 at its exact version, the GitHub Actions it pins, the services it uses, and the sources
 its skills' facts cite.
@@ -16,21 +16,21 @@ freshness run and the release workflow both run it.
 
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
-| `standards` | 0.1.45 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.2 |
-| `engineering` | 0.1.45 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-01 |
-| `engineering` | 0.1.45 | Apache-2.0 | `architecture` | reviewed 2026-12-03 |
-| `engineering` | 0.1.45 | Apache-2.0 | `business-apps` | reviewed 2026-11-26 |
-| `engineering` | 0.1.45 | Apache-2.0 | `coding` | reviewed 2026-11-30 |
-| `engineering` | 0.1.45 | Apache-2.0 | `git-workflows` | reviewed 2026-11-30 |
-| `engineering` | 0.1.45 | Apache-2.0 | `house-style` | reviewed 2026-11-30 |
-| `engineering` | 0.1.45 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
-| `engineering` | 0.1.45 | Apache-2.0 | `operations` | reviewed 2026-12-03 |
-| `engineering` | 0.1.45 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-11-16 |
-| `engineering` | 0.1.45 | Apache-2.0 | `security` | reviewed 2026-11-30 |
-| `engineering` | 0.1.45 | Apache-2.0 | `testing` | reviewed 2026-11-30 |
-| `engineering` | 0.1.45 | Apache-2.0 | `user-experience` | reviewed 2026-11-16 |
-| `engineering` | 0.1.45 | Apache-2.0 | `visual-design` | reviewed 2026-11-16 |
-| `personal` | 0.1.45 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
+| `standards` | 0.1.46 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.2 |
+| `engineering` | 0.1.46 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-01 |
+| `engineering` | 0.1.46 | Apache-2.0 | `architecture` | reviewed 2026-12-03 |
+| `engineering` | 0.1.46 | Apache-2.0 | `business-apps` | reviewed 2026-11-26 |
+| `engineering` | 0.1.46 | Apache-2.0 | `coding` | reviewed 2026-11-30 |
+| `engineering` | 0.1.46 | Apache-2.0 | `git-workflows` | reviewed 2026-11-30 |
+| `engineering` | 0.1.46 | Apache-2.0 | `house-style` | reviewed 2026-11-30 |
+| `engineering` | 0.1.46 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
+| `engineering` | 0.1.46 | Apache-2.0 | `operations` | reviewed 2026-12-03 |
+| `engineering` | 0.1.46 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-11-16 |
+| `engineering` | 0.1.46 | Apache-2.0 | `security` | reviewed 2026-11-30 |
+| `engineering` | 0.1.46 | Apache-2.0 | `testing` | reviewed 2026-11-30 |
+| `engineering` | 0.1.46 | Apache-2.0 | `user-experience` | reviewed 2026-11-16 |
+| `engineering` | 0.1.46 | Apache-2.0 | `visual-design` | reviewed 2026-11-16 |
+| `personal` | 0.1.46 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
 
 ## Languages
 
