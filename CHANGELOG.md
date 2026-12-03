@@ -6,6 +6,8 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.48] - 2026-12-03
+
 ### Added
 
 - `business-apps`' `google-sheets-and-apps-script`, built from R16c: the 20 million cell limit,
