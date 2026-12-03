@@ -89,9 +89,10 @@ Each says what fails when it's broken. One that names nothing is advice: nothing
 - **Commit subjects read "area: summary",** such as `skillcheck: name the stale map file`. The
   `subjects` check fails any other, merges and reverts aside. Dependabot's carry a `deps:` prefix.
 - **A session merges its own pull request once every check passes,** for work the owner asked
-  for, and Dependabot's once tested together on `main`; the owner merges the rest, and changes
-  to `.claude/`, `AGENTS.md`, `CLAUDE.md` or a workflow, except a `.claude/` change that is only
-  `skillOverrides` lines for a new skill (2026-11-11). A merge ships. Nothing checks it.
+  for, `.claude/`, `AGENTS.md`, `CLAUDE.md` and workflows included, and Dependabot's once tested
+  together on `main`; it asks the owner only when it must ("i shouldnt have to unless absolutely
+  necessary", 2026-12-03). Only the owner merges a change to these merge rules, here and in the
+  steward's *Merging*. A merge ships. Nothing checks it.
 - **Prose follows the house style,** in `skills/house-style/`. The `prose` check fails Markdown
   that breaks a rule it checks. Past entries in records and dated research stay as written.
 - **A commit that adds a Markdown file names the homes it considered,** and why none fit; **a

@@ -6,6 +6,17 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-03 — Sessions merge workflow and agent-file changes too
+
+- **The owner's word:** "cant you merge all and release what you need? do that, i shouldnt have
+  to unless absolutely necessary" (2026-12-03), then "do 1, 2, 4", where 2 was writing it here.
+- **Changed:** a session merges its own pull request once every check passes, changes to
+  `.claude/`, `AGENTS.md`, `CLAUDE.md` and workflows included. It replaces the word of
+  2026-11-03 that reserved those to the owner, and the 2026-11-11 exception for `skillOverrides`
+  lines, which it covers. Releases were already delegated, on 2026-11-16.
+- **Kept for the owner:** a change to the merge rules themselves, in `AGENTS.md`'s *Conventions*
+  and the steward's *Merging*, and to a ruleset. This pull request is one, so the owner merges it.
+
 ## 2026-12-03 — `business-apps`' `excel-modeling`, built from R16c
 
 - **Asked, by the owner:** "build Excel" (2026-12-03), after "id like to do as many as we can

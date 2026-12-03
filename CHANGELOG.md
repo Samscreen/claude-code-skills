@@ -6,6 +6,12 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- Sessions merge their own pull requests once every check passes, changes to `.claude/`,
+  `AGENTS.md`, `CLAUDE.md` and workflows included; only a change to the merge rules themselves
+  stays the owner's.
+
 ## [0.1.50] - 2026-12-03
 
 ### Added
