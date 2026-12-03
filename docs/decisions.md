@@ -48,6 +48,149 @@ the last section lists each that still stands or is cited.
   Google files through a connector, a neighbor rather than an old copy.
 - **Not run:** `--triggers google-sheets-and-apps-script`, by hand only.
 
+## 2026-12-03 — `coding`'s `java-coding` and `kotlin-coding`, built from R13
+
+- **Asked, by the owner:** "build Java, Kotlin and C++" (2026-12-03), after "id like to do as
+  many as we can right now" the same day.
+- **Built from:** R13's Java and Kotlin sections and its facts table, as leads
+  (`research/runs/2026-12-03-R13-java-kotlin-php-ruby-perl.md`). Each claim used was found
+  again at a primary source. `error-handling`, `logging-libraries`, `error-responses`,
+  `performance-and-concurrency`, `config-formats`, the testing skill's `testing-patterns` and
+  `security`'s `supply-chain-security` are pointed to, and their facts named, not repeated.
+  `logging-libraries` no longer calls a Java module planned.
+- **Sources:** 34 facts, 17 in `java-coding` and 17 in `kotlin-coding`, each quote found at its
+  source on 2026-12-03: openjdk.org, Oracle's roadmap, Secure Coding Guidelines and API docs,
+  Adoptium, Maven's site, Gradle, Error Prone, NullAway, SpotBugs, JUnit, Spring, Jakarta EE,
+  OpenRewrite's recipe file and Moderne's license; kotlinlang.org's docs and API reference,
+  ktlint's changelog and docs, detekt, and Maven Central. `facts.verify` confirmed 30; Maven
+  Central answered its fetcher 429 for the other four rows' metadata files, whose quotes were
+  then found in the same files by `curl`.
+- **Found while checking:**
+  - R13 gives ktlint 1.8.0 with "no newer release found". ktlint's changelog has 2.0.0-ALPHA-4
+    (2026-08-20) and 2.0.0-ALPHA-5 (2026-11-23), and says the project is no longer maintained
+    by Pinterest, its coordinates moving from `com.pinterest.ktlint` to `io.github.ktlint.core`.
+    1.8.0 stays the newest stable; the module says both.
+  - R13's check of OpenRewrite's license cites rewrite-migrate-java's `LICENSE` file, which
+    answers 404. The license is stated in each recipe file's header, which the fact cites, and
+    Moderne's license allows in-house use but not offering the function to others as a
+    service. OpenRewrite's core is Apache-2.0.
+  - Kotlin/Wasm, as asked, is stated both ways. The Multiplatform platform page that lists it
+    as Beta is dated 10 September 2025, before 2.5.0; the component stability page agrees with
+    the 2.5.0 notes that it is Stable from 2.5.0. The module cites all three.
+  - R13 left Spring Boot 3's move to `jakarta.*` unsourced. The module sources the namespace
+    change to Jakarta EE 9 and ties the mistake to Spring Boot 4.2's Servlet 6.1 containers,
+    from its system requirements.
+  - Error Prone's JDK floor, which R13 left unresearched: it must run on JDK 21 or newer, and
+    2.42.0 was its last release on JDK 17.
+- **Left out:** Veracode's study, a secondary source; JSpecify's, Kover's, Checkstyle's, PMD's
+  and the formatters' versions, and google-java-format needing JDK 21, for space; the Java 8
+  upgrade path (JEPs 320 and 403), which belongs to the planned `legacy-languages`; Android.
+- **Licenses:** Oracle's and JetBrains' pages are quoted briefly and nothing is adapted;
+  Moderne's license is quoted, not applied. Every example and command is ours.
+- **Review, against `docs/authoring-a-skill.md`:** facts in our own words with short quotes;
+  `java-coding` 15,973 characters and `kotlin-coding` 15,251; router rows and the research
+  line name them; seven trigger evaluations each. The description is unchanged at 250
+  characters and doesn't name Java or Kotlin, as the cap leaves no room. `--examples` has no
+  Java or Kotlin checker: the Java example compiled with `javac --release 21 -Xlint:all
+  -Werror` (JDK 21.0.13.1), and the Kotlin SQL example compiled as a Gradle 8.14.3 script
+  (Kotlin 2.0.21). The coroutine example and the `build.gradle.kts` block weren't compiled:
+  this session had no Kotlin compiler with kotlinx.coroutines or the 2.5.0 plugin.
+- **The old copies:** neither name is in the 2026-11-11 decision or in the roadmap's
+  *Rebuilding the owner's older skills*, so there is no old copy to delete.
+- **Not run:** `--triggers java-coding` and `--triggers kotlin-coding`, by hand only.
+
+## 2026-12-03 — `coding`'s `cpp-coding`, built from R25
+
+- **Asked, by the owner:** "build Java, Kotlin and C++" (2026-12-03).
+- **Built from:** R25, filed as `research/runs/2026-12-03-R25-go-rust-cpp.md`, its C++ sections
+  and facts table as leads, each found again at the compilers', CMake's, Microsoft's, vcpkg's,
+  Conan's, GoogleTest's and CISA's own pages. What C++ shares with C, such as Meson, hardening
+  flags, sanitizers, analyzers and fuzz targets, stays in `c-coding`, `c-build` and
+  `c-security`, which the module names rather than repeats, citing their facts `cb-c-std`,
+  `cb-clang-tidy`, `cb-openssf`, `cb-libfuzzer` and `csec-cisa`. The C++98 part of
+  `legacy-languages` isn't part of this.
+- **Sources:** 21 facts, each quote found at its source on 2026-12-03 by `facts.verify`. C++26's
+  status rests on two secondary sources, since iso.org answers 403: Herb Sutter's trip reports
+  and Mateusz Pusz's post. The module says so where it states them.
+- **Found while checking:**
+  - Herb Sutter isn't the committee's convenor now: his blog says he chaired it from 2002 to
+    2025 and writes in a personal capacity. His November report says the ballot "did not pass
+    unanimously" and was sent back; "failed" and the close on 2026-10-23 come from Pusz's post,
+    which quotes the C committee's convenor. The module cites both.
+  - MSVC Build Tools 14.52, in Visual Studio 2026 18.12, made `/std:c++23` a stable switch, by
+    its release notes; R25 doesn't say so. Microsoft's `/std` page still lists only
+    `/std:c++23preview`. With `import std`, that is a second place where Microsoft's pages
+    disagree, and the module states both sides of each.
+  - libstdc++ now defines `_GLIBCXX_ASSERTIONS` by default without optimization and not with
+    it, so a debug build catches what a release build misses unless the macro is named. R25
+    lists the macro but not this default.
+  - Clang 18.1 over GCC 13's libstdc++ has no `std::expected` at `-std=c++23` (tried
+    2026-12-03, Ubuntu 24.04), so the module's example builds with GCC 13.3 only, and the
+    module says to build each compiler and library pairing in CI.
+  - LLVM's release page answers with a compressed body the checker can't read, so LLVM 23.1.7
+    comes from the release announcements on LLVM's Discourse; vcpkg's tag comes from `git
+    ls-remote`, as GitHub's pages answer 403.
+  - R25's mistakes for assistants rest on secondary sources and the C++ Core Guidelines. The
+    module lists only cases a compiler's or tool's own documentation settles, and quotes
+    nothing from the Guidelines, whose license allows only personal or internal business use.
+  - "The Case for Memory Safe Roadmaps" (2023) is a PDF the checker can't search, so the module
+    cites the 2025 bad-practices page for the roadmap date and its exemption for products whose
+    support ends before 2030, and leaves the six roadmap elements out.
+- **Left out, for room or for want of a primary source:** Catch2's version (3.16.1, verified),
+  ASan's container annotations, doctest, AFL++ (R25 found no year for 5.03c), Google's Android
+  data (a vendor's), and the detail of safety profiles.
+- **Review, against `docs/authoring-a-skill.md`:** facts in our own words with short quotes;
+  examples ours. The C++ example built with GCC 13.3 at `-std=c++23 -Wall -Wextra -Wpedantic
+  -Wconversion -Werror` and ran under ASan and UBSan; the CMake example configured, built and
+  passed CTest with CMake 3.28.3, Ninja and GCC 13.3. `skillcheck --examples` doesn't check
+  C++ or CMake blocks. `cpp-coding` at 15,892 characters; a router row; the description left
+  at 250 characters, without naming C++, as it has no room; seven trigger evaluations.
+- **The old copy:** none. No claude.ai skill named `cpp-coding` is in the roadmap's
+  *Rebuilding the owner's older skills* or the decisions of 2026-11-11, and this session's
+  synced copies hold none, so nothing is deleted after the merge.
+- **Not run:** `--triggers cpp-coding`, by hand only.
+
+## 2026-12-03 — R16c filed
+
+- **Asked, by the owner:** "run R16c" (2026-12-03), in this session.
+- **Checked:** 5 of its primary claims, each at its source on 2026-12-03; all held. The rest
+  are checked when the modules are built.
+- **What it reaches:** enough for `google-sheets-and-apps-script` first, then `excel-modeling`,
+  `power-query-and-dax` and `office-scripts-and-add-ins`. Google's pages disagree on whether
+  Rhino still runs, and on XLOOKUP's no-match result; a module states both sides.
+- **Licenses that bind the modules:** Google's developer docs are CC BY 4.0 with code under
+  Apache-2.0; Office Add-ins and Office Scripts docs are CC BY 4.0 with code under MIT; the
+  support sites and the ICAEW Financial Modelling Code have no open license, so they are
+  paraphrased and quoted briefly.
+
+## 2026-12-03 — A catalog's owner email as the place to report a problem
+
+- **Asked, by the owner:** "H2 change the tool" (2026-12-03), answering the private
+  companion's audit: its colleagues can't open its repository's issues, and every skill's
+  reporting section had to name them.
+- **Changed:** `skillcheck` reads the catalog's `owner.email`, a field the marketplace format
+  already has. Where it holds an address, the shared section says to send the report by email
+  to it; otherwise it names the issues page as before, word for word, so no shipped skill
+  changes. `--new` writes whichever applies.
+- **Why the owner field:** it's the catalog's own statement of who owns it, it needs no new
+  field that `claude plugin validate --strict` might refuse, and this repository's catalog
+  names no email, so its route stays the issues page.
+- **Checked:** four new tests (923 in all, 100% coverage), and the issues wording compared
+  byte for byte before and after. mutmut 3.8.1 on `core/reporting.py`: 109 of 116 mutants
+  killed; the 7 that survived are equivalent (an encoding of `None` or `"UTF-8"` where
+  `"utf-8"` stands, and `rstrip("XX/XX")` for `rstrip("/")`), five of them in code this change
+  doesn't touch.
+- **Who merges:** the owner, since it changes `AGENTS.md`.
+
+## 2026-12-03 — Lessons L21, L22, L33, L34, L51 and L59 to L79 to the archive
+
+- **Asked, by the owner:** "archive the lessons" (2026-12-03), recommended as keeping
+  `ROADMAP.md` short and losing nothing.
+- **Moved, verbatim, to `archive:2026-12-03/roadmap-lessons-taken-in.md`:** the 26 lessons
+  marked taken in, each now a rule, mistake, audit row and reason in its module. Their numbers
+  still resolve there, and `docs/archive.md` indexes the file.
+- **Stays on `main`:** L58, which waits for `wall-displays`.
+
 ## 2026-12-03 — `coding`'s `go-coding` and `rust-coding`, built from R25
 
 - **Asked, by the owner:** "id like to do as many as we can right now" (2026-12-03), of the

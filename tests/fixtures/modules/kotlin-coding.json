@@ -1,0 +1,32 @@
+[
+  {
+    "query": "Which Kotlin version should our Gradle build use, and how long does each release line get security fixes?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our build.gradle.kts still has kotlinOptions { jvmTarget = \"17\" }. How should the Kotlin compiler be configured now?",
+    "should_trigger": true
+  },
+  {
+    "query": "Review this Kotlin code: it launches work with GlobalScope and wraps suspend calls in runCatching.",
+    "should_trigger": true
+  },
+  {
+    "query": "Set up ktlint and detekt for a Kotlin 2.5 project. Does detekt 1.23 work with it?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is Kotlin/Wasm stable yet, or still in beta?",
+    "should_trigger": true
+  },
+  {
+    "query": "Which JDK should our Spring Boot service run on, and is Oracle JDK 21 still free in production?",
+    "should_trigger": false,
+    "note": "java-coding"
+  },
+  {
+    "query": "Explain structured concurrency and cancellation across languages, and how Python's TaskGroup compares with Java's StructuredTaskScope.",
+    "should_trigger": false,
+    "note": "performance-and-concurrency"
+  }
+]

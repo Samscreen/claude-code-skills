@@ -5,8 +5,8 @@ its version; getting `trace_id` and `span_id` into its records; what it redacts 
 write yourself; bridging it to OpenTelemetry; and mapping its levels to severity numbers.
 
 What to log, the fields, choosing a level, what to keep out, retention and sampling are
-`logging-and-observability`'s. Each language's style is its own module's, where one exists; a Java
-module is planned.
+`logging-and-observability`'s. Each language's style is its own module's, where one exists:
+Java's is `java-coding`.
 
 ## Rules
 

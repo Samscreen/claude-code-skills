@@ -32,3 +32,4 @@ each difference deliberate, recorded and obvious.
 | 2026-11-16 | `2026-11-16/roadmap-r22-front-door-choices.md` | The front door's choices of 2026-10-13 | `ROADMAP.md` |
 | 2026-11-16 | `2026-11-16/decisions-2026-09-23-to-2026-10-15.md` | Every decision entry dated before 2026-10-16 | `docs/decisions.md` |
 | 2026-11-16 | `2026-11-16/decisions-releases.md` | The entries for releases 0.1.17, 0.1.18, 0.1.21 and 0.1.23 to 0.1.30, which only record a release | `docs/decisions.md` |
+| 2026-12-03 | `2026-12-03/roadmap-lessons-taken-in.md` | The 26 lessons taken in by 2026-12-03: L21, L22, L33, L34, L51 and L59 to L79 | `ROADMAP.md` |

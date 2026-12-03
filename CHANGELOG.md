@@ -13,6 +13,32 @@ Notable changes to this repository. The format follows
   `IMPORTRANGE`, protection that isn't security, Gemini's `AI()` function, V8 and the contested
   state of Rhino, the 6-minute and 30-second limits, triggers, scopes, the admin switch, `clasp`
   3.x, and moving workbooks between Sheets and Excel.
+- `coding`'s `java-coding` and `kotlin-coding`, built from R13. Java: LTS releases with
+  Oracle's and Temurin's support dates, Oracle JDK 21's change to the OTN license, `--release`
+  and toolchains, Maven 3.10 with Maven 4 still a release candidate, Gradle 9, Error Prone,
+  NullAway and SpotBugs, JUnit 6, the deserialization, XML, SQL and process calls, Spring
+  Boot's support dates, `jakarta.*`, and OpenRewrite's source-available recipes. Kotlin: release
+  lines and the standard library's 18-month window, K2, `compilerOptions` and `jvmToolchain`,
+  explicit API mode, ktlint's move away from Pinterest and detekt's lag behind the compiler,
+  coroutine scopes and swallowed cancellation, JSpecify, SQL in string templates, Spring's
+  compiler plugin, and Kotlin/Wasm's disputed status. `logging-libraries` now names
+  `java-coding`.
+- `coding`'s `cpp-coding`, built from R25: C++23 in force and C++26 still unpublished after its
+  first ISO ballot failed, GCC 16, Clang and MSVC 14.52 defaults and C++26 support, CMake 4.5
+  version ranges and `import std` on Ninja only, vcpkg baselines and Conan lockfiles,
+  clang-format and clang-tidy gates, libstdc++ assertions and libc++ hardening in release
+  builds, CFI, GoogleTest, and the memory-safety roadmap guidance. What C++ shares with C points
+  to `c-coding`, `c-build` and `c-security`.
+- Research result R16c, on Google Sheets and Apps Script, workbook design, Excel, Power Query
+  and DAX, Office Scripts and add-ins, filed with its checks. It unblocks the spreadsheet modules.
+
+### Changed
+
+- `skillcheck`: a catalog whose `owner` names an email address has its skills report problems
+  by email to it, rather than on its repository's issues page, which a company's readers often
+  can't open. The issues wording is unchanged, word for word.
+- The 26 lessons their modules took in by 2026-12-03 moved from `ROADMAP.md` to the `archive`
+  branch, at `2026-12-03/roadmap-lessons-taken-in.md`; L58 still waits for `wall-displays`.
 
 ## [0.1.47] - 2026-12-03
 
