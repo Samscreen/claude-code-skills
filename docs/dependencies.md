@@ -30,13 +30,14 @@ freshness run and the release workflow both run it.
 | `engineering` | 0.1.45 | Apache-2.0 | `testing` | reviewed 2026-11-30 |
 | `engineering` | 0.1.45 | Apache-2.0 | `user-experience` | reviewed 2026-11-16 |
 | `engineering` | 0.1.45 | Apache-2.0 | `visual-design` | reviewed 2026-11-16 |
+| `personal` | 0.1.45 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
 
 ## Languages
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 242 |
-| JSON | 98 |
+| Markdown | 244 |
+| JSON | 99 |
 | Python | 66 |
 | YAML | 25 |
 | Shell | 4 |
@@ -580,3 +581,11 @@ again.
 | `visual-design` | recharts.github.io | 1 |
 | `visual-design` | styledictionary.com | 1 |
 | `visual-design` | www.nature.com | 1 |
+| `linux-gaming` | docs.bazzite.gg | 8 |
+| `linux-gaming` | github.com | 5 |
+| `linux-gaming` | raw.githubusercontent.com | 5 |
+| `linux-gaming` | newreleases.io | 2 |
+| `linux-gaming` | partner.steamgames.com | 2 |
+| `linux-gaming` | docs.usebottles.com | 1 |
+| `linux-gaming` | kernelnewbies.org | 1 |
+| `linux-gaming` | lore.kernel.org | 1 |

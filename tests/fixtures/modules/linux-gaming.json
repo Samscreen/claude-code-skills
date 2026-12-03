@@ -1,0 +1,32 @@
+[
+  {
+    "query": "My game crashes on launch with Proton 11 but worked last week. Should I switch to GE-Proton?",
+    "should_trigger": true
+  },
+  {
+    "query": "ProtonDB says Gold but Steam says Unsupported for my Deck. Which one do I believe?",
+    "should_trigger": true
+  },
+  {
+    "query": "Why won't this multiplayer shooter start on Linux when single player works fine? Something about Easy Anti-Cheat.",
+    "should_trigger": true
+  },
+  {
+    "query": "A Bazzite update broke my handheld's Gaming Mode. How do I go back to the previous version?",
+    "should_trigger": true
+  },
+  {
+    "query": "Games stutter for the first few minutes under Steam on Linux, then smooth out. Is that normal?",
+    "should_trigger": true
+  },
+  {
+    "query": "My Fedora server won't boot after a kernel update; how do I pick the old kernel?",
+    "should_trigger": false,
+    "note": "linux"
+  },
+  {
+    "query": "Read this journalctl output and tell me why the service keeps restarting.",
+    "should_trigger": false,
+    "note": "log-analysis"
+  }
+]
