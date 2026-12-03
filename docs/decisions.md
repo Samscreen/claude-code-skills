@@ -47,6 +47,10 @@ the last section lists each that still stands or is cited.
   modules. The synced skills in this session include Anthropic's `google-workspace`, which edits
   Google files through a connector, a neighbor rather than an old copy.
 - **Not run:** `--triggers google-sheets-and-apps-script`, by hand only.
+- **Released as 0.1.48,** with `java-coding` and `kotlin-coding` (#251), `cpp-coding` (#249),
+  R16c filed (#250), reporting by the catalog owner's email (#248) and the lessons moved to the
+  archive (#247). `src/skillcheck/core/reporting.py` changed, and its mutation run is recorded
+  in #248's entry: 109 of 116 killed, the 7 survivors equivalent.
 
 ## 2026-12-03 — `coding`'s `java-coding` and `kotlin-coding`, built from R13
 
