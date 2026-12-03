@@ -6,6 +6,19 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-03 — The catalog owner's report address isn't test data
+
+- **Found:** pinning 0.1.48 in the private companion, its catalog's `owner` named the real
+  address the owner chose for problem reports, and the test-data rule failed the skill whose
+  reporting section names it: the rule refuses every real email domain.
+- **Changed:** the rule lets through that one address, matched whole and ignoring case. Any
+  other real address, on the same line or elsewhere, still fails.
+- **Checked:** one new test (924 in all, 100% coverage). mutmut 3.8.1 on `core/content.py`: the
+  new lines' mutants are killed, the one that stopped at the owner's address once a test held a
+  second address on its line; the 11 survivors are in code this change doesn't touch.
+- **Merged and released by the session,** on the owner's "cant you merge all and release what
+  you need? do that, i shouldnt have to unless absolutely necessary" (2026-12-03).
+
 ## 2026-12-03 — `business-apps`' `google-sheets-and-apps-script`, built from R16c
 
 - **Asked, by the owner:** "Both, Sheets first", of the spreadsheet modules; "run R16c" for them
