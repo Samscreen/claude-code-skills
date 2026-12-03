@@ -37,8 +37,8 @@ freshness run and the release workflow both run it.
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 261 |
-| JSON | 111 |
+| Markdown | 262 |
+| JSON | 112 |
 | Python | 66 |
 | YAML | 25 |
 | Shell | 4 |
@@ -234,8 +234,8 @@ again.
 | `business-apps` | openpyxl.readthedocs.io | 1 |
 | `business-apps` | owasp.org | 1 |
 | `business-apps` | pandas.pydata.org | 1 |
-| `coding` | learn.microsoft.com | 95 |
-| `coding` | raw.githubusercontent.com | 40 |
+| `coding` | learn.microsoft.com | 99 |
+| `coding` | raw.githubusercontent.com | 41 |
 | `coding` | docs.python.org | 38 |
 | `coding` | go.dev | 27 |
 | `coding` | nodejs.org | 19 |
@@ -245,29 +245,30 @@ again.
 | `coding` | developer.mozilla.org | 15 |
 | `coding` | kotlinlang.org | 15 |
 | `coding` | man7.org | 15 |
+| `coding` | pypi.org | 13 |
 | `coding` | www.php.net | 13 |
+| `coding` | gcc.gnu.org | 12 |
 | `coding` | mesonbuild.com | 12 |
-| `coding` | pypi.org | 12 |
 | `coding` | doc.rust-lang.org | 11 |
 | `coding` | pubs.opengroup.org | 11 |
 | `coding` | docs.astral.sh | 9 |
-| `coding` | gcc.gnu.org | 9 |
 | `coding` | pkg.go.dev | 9 |
 | `coding` | repo1.maven.org | 9 |
+| `coding` | clang.llvm.org | 7 |
 | `coding` | devblogs.microsoft.com | 7 |
 | `coding` | www.rfc-editor.org | 7 |
 | `coding` | crates.io | 6 |
 | `coding` | docs.ruby-lang.org | 6 |
+| `coding` | github.com | 6 |
 | `coding` | www.ruby-lang.org | 6 |
 | `coding` | aws.amazon.com | 5 |
 | `coding` | blog.rust-lang.org | 5 |
-| `coding` | clang.llvm.org | 5 |
 | `coding` | cwe.mitre.org | 5 |
 | `coding` | docs.rs | 5 |
-| `coding` | github.com | 5 |
 | `coding` | html.spec.whatwg.org | 5 |
 | `coding` | opentelemetry.io | 5 |
 | `coding` | www.typescriptlang.org | 5 |
+| `coding` | cmake.org | 4 |
 | `coding` | curl.se | 4 |
 | `coding` | dotnet.microsoft.com | 4 |
 | `coding` | google.github.io | 4 |
@@ -293,6 +294,7 @@ again.
 | `coding` | docs.pydantic.dev | 2 |
 | `coding` | eslint.org | 2 |
 | `coding` | guides.rubyonrails.org | 2 |
+| `coding` | herbsutter.com | 2 |
 | `coding` | logging.apache.org | 2 |
 | `coding` | man.freebsd.org | 2 |
 | `coding` | maven.apache.org | 2 |
@@ -302,6 +304,7 @@ again.
 | `coding` | rubyonrails.org | 2 |
 | `coding` | sre.google | 2 |
 | `coding` | www.brendangregg.com | 2 |
+| `coding` | www.cisa.gov | 2 |
 | `coding` | www.shellcheck.net | 2 |
 | `coding` | yaml.org | 2 |
 | `coding` | 12factor.net | 1 |
@@ -320,8 +323,10 @@ again.
 | `coding` | design-system.service.gov.uk | 1 |
 | `coding` | detekt.dev | 1 |
 | `coding` | developers.cloudflare.com | 1 |
+| `coding` | discourse.llvm.org | 1 |
 | `coding` | doc.qt.io | 1 |
 | `coding` | docs.cloud.google.com | 1 |
+| `coding` | docs.conan.io | 1 |
 | `coding` | docs.github.com | 1 |
 | `coding` | docs.gradle.org | 1 |
 | `coding` | docs.junit.org | 1 |
@@ -344,6 +349,7 @@ again.
 | `coding` | json-schema.org | 1 |
 | `coding` | junit.org | 1 |
 | `coding` | laravel.com | 1 |
+| `coding` | libcxx.llvm.org | 1 |
 | `coding` | lists.gnu.org | 1 |
 | `coding` | llvm.org | 1 |
 | `coding` | logback.qos.ch | 1 |
@@ -375,8 +381,8 @@ again.
 | `coding` | symfony.com | 1 |
 | `coding` | tc39.es | 1 |
 | `coding` | toml.io | 1 |
+| `coding` | train-it.eu | 1 |
 | `coding` | valgrind.org | 1 |
-| `coding` | www.cisa.gov | 1 |
 | `coding` | www.cnil.fr | 1 |
 | `coding` | www.edpb.europa.eu | 1 |
 | `coding` | www.freedesktop.org | 1 |
