@@ -6,6 +6,12 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Research results R14, on data and SQL, and R19b, on architecture, planning with AI agents,
+  contracts and refactoring, filed with their checks. They unblock the `data` skill and
+  `architecture-and-design`.
+
 ### Changed
 
 - `git-workflows`' `actions-security`: GitHub's default rule against `pull_request_target` on
