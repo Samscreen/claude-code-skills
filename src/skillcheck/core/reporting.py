@@ -8,6 +8,7 @@ a change to how problems are reported reaches every skill in one edit.
 """
 
 import json
+import re
 from collections.abc import Callable
 from pathlib import Path
 
@@ -24,15 +25,44 @@ problem first. Then say in one sentence whether the fault looks like this skill'
 fact past its check-by date, an example that fails, two rules that disagree, or a case the skill
 doesn't cover. If the fault is elsewhere, such as their setup, say that instead.
 
-When the fault is the skill's own, draft a full report they can paste as a new issue at
-{issues}.
+When the fault is the skill's own, draft a full report they can {route}.
 Give the skill and module, the plugin's version or the skill's date in its frontmatter, their
 request word for word, the line of the skill that misled, what happened, what's right with its
 source, and the fix you'd suggest. Leave out their private data, company detail and repository
 names. File it only if they ask you to.
 """
 
+# How the report reaches the catalog's owner: an issue on its one repository, or, where the
+# catalog's owner names an email address, a message to it. A company catalog whose readers can't
+# open its repository's issues names the address.
+BY_ISSUE = "paste as a new issue at\n{where}"
+BY_EMAIL = "send by email to\n{where}"
+_EMAIL = re.compile(r"[^@\s/:]+@[^@\s/:]+\.[^@\s/:]+")
+
 Add = Callable[[str, str, str], None]
+
+
+def is_email(where: str) -> bool:
+    """Whether ``where`` is an email address rather than a page."""
+    return _EMAIL.fullmatch(where) is not None
+
+
+def owner_email(root: Path) -> str | None:
+    """The email address the catalog's owner names, or None when it names none."""
+    path = root / CATALOG
+    if not path.is_file():
+        return None
+    try:
+        owner = json.loads(path.read_text(encoding="utf-8")).get("owner")
+    except json.JSONDecodeError, AttributeError:
+        return None
+    email = owner.get("email") if isinstance(owner, dict) else None
+    return email if isinstance(email, str) and is_email(email) else None
+
+
+def report_to(root: Path) -> str | None:
+    """Where a skill reports: the catalog owner's email if it names one, else the issues page."""
+    return owner_email(root) or issues_url(root)
 
 
 def issues_url(root: Path) -> str | None:
@@ -50,12 +80,19 @@ def issues_url(root: Path) -> str | None:
     return f"{urls.pop()}/issues" if len(urls) == 1 else None
 
 
-def section(issues: str | None) -> str:
+def text(where: str | None) -> str:
+    """The shared text, reporting to ``where``: an issues page or an email address."""
+    where = where or UNKNOWN
+    route = (BY_EMAIL if is_email(where) else BY_ISSUE).format(where=where)
+    return TEXT.format(route=route)
+
+
+def section(where: str | None) -> str:
     """The section as a skill holds it, heading included."""
-    return f"## {HEADING}\n\n{TEXT.format(issues=issues or UNKNOWN)}"
+    return f"## {HEADING}\n\n{text(where)}"
 
 
-def check(root: Path, skill_dir: Path, issues: str | None, add: Add, *, required: bool) -> None:
+def check(root: Path, skill_dir: Path, route: str | None, add: Add, *, required: bool) -> None:
     """Hold the skill's section to the shared text.
 
     A repository's own skill (``required`` false) needn't carry the section: the session using it
@@ -82,9 +119,9 @@ def check(root: Path, skill_dir: Path, issues: str | None, add: Add, *, required
                 "issues page, or remove the section",
             )
         return
-    if issues is None:
+    if route is None:
         return
-    if found != TEXT.format(issues=issues).strip():
+    if found != text(route).strip():
         add(
             where,
             "reporting",

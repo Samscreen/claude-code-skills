@@ -1,5 +1,7 @@
 """Every skill's "When something here is wrong" section (core/reporting.py)."""
 
+import json
+
 from conftest import REPORTING
 
 from skillcheck import scaffold
@@ -79,3 +81,52 @@ def test_a_new_skill_carries_the_shared_section(repo):
     scaffold.create(repo.root, "fresh-skill")
     text = (repo.root / "skills/fresh-skill/SKILL.md").read_text(encoding="utf-8")
     assert text.endswith(reporting.section(ISSUES))
+
+
+def test_the_issues_wording_is_unchanged(repo):
+    # Every shipped skill holds this text; the email route must not move a byte of it.
+    assert "draft a full report they can paste as a new issue at\n" + ISSUES + ".\nGive" in (
+        reporting.section(ISSUES)
+    )
+
+
+def test_a_catalog_naming_its_owners_email_reports_by_email(repo):
+    skill_dir = repo.skill("example-skill")
+    path = skill_dir / "SKILL.md"
+    body = "\n" + reporting.section("help@example.com")
+    path.write_text(path.read_text(encoding="utf-8").replace(REPORTING, body), encoding="utf-8")
+    repo.catalog(repo.plugin("example", "./skills/example-skill") | {"repository": URL})
+    catalog = repo.root / ".claude-plugin/marketplace.json"
+    data = json.loads(catalog.read_text(encoding="utf-8"))
+    data["owner"] = {"name": "Example", "email": "help@example.com"}
+    catalog.write_text(json.dumps(data), encoding="utf-8")
+    assert reporting.report_to(repo.root) == "help@example.com"
+    assert "send by email to\nhelp@example.com.\n" in reporting.section("help@example.com")
+    assert findings(repo) == []
+    data["owner"]["email"] = "other@example.com"
+    catalog.write_text(json.dumps(data), encoding="utf-8")
+    assert [rule for _, rule, _ in findings(repo)] == ["reporting"]
+
+
+def test_an_owner_without_a_valid_email_falls_back_to_the_issues_page(repo):
+    repo.catalog(repo.plugin("example") | {"repository": URL})
+    catalog = repo.root / ".claude-plugin/marketplace.json"
+    data = json.loads(catalog.read_text(encoding="utf-8"))
+    for owner in ({"name": "Example"}, {"name": "E", "email": "not an address"}, "Example"):
+        data["owner"] = owner
+        catalog.write_text(json.dumps(data), encoding="utf-8")
+        assert reporting.report_to(repo.root) == ISSUES
+    repo.catalog_text("not json")
+    assert reporting.owner_email(repo.root) is None
+    assert reporting.is_email("https://example.com/a@b.c") is False
+
+
+def test_a_new_skill_in_an_email_catalog_reports_by_email(repo):
+    repo.catalog(repo.plugin("example") | {"repository": URL})
+    catalog = repo.root / ".claude-plugin/marketplace.json"
+    data = json.loads(catalog.read_text(encoding="utf-8"))
+    data["owner"] = {"name": "Example", "email": "help@example.com"}
+    catalog.write_text(json.dumps(data), encoding="utf-8")
+    scaffold.create(repo.root, "fresh-skill")
+    text = (repo.root / "skills/fresh-skill/SKILL.md").read_text(encoding="utf-8")
+    assert text.endswith(reporting.section("help@example.com"))
