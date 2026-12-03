@@ -11,11 +11,11 @@ metadata:
 **This page is an index. Before you answer, use the Read tool on the module file below that fits the request** (`references/<module>.md`, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
 
 Code that produces, fills or extends what a business runs on: Word documents from templates,
-Excel workbooks written and read from code, Google Sheets workbooks and the Apps Script behind
-them, Epicor Kinetic directives, Functions, BAQs and its REST API, and SOLIDWORKS macros, add-ins
-and exports. The language the code is written in is `coding`, VBA included; colors and fonts are
-`visual-design`; a company's own templates, configuration and approval rules live in that
-company's own skills, which use these for the mechanics.
+Excel workbooks written and read from code or built by hand, Google Sheets workbooks and the Apps
+Script behind them, Epicor Kinetic directives, Functions, BAQs and its REST API, and SOLIDWORKS
+macros, add-ins and exports. The language the code is written in is `coding`, VBA included;
+colors and fonts are `visual-design`; a company's own templates, configuration and approval rules
+live in that company's own skills, which use these for the mechanics.
 
 ## What applies to every module
 
@@ -42,6 +42,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 |---|---|
 | [`word-documents`](references/word-documents.md) | Filling a Word template from code: opening a `.dotx`, replacing prompts split across runs, `DATE` and `FILENAME` fields, a table of contents or fields right in Word but stale in a PDF or preview, restarting numbered and lettered lists, change records, and checking the result |
 | [`excel-master`](references/excel-master.md) | Writing or reading `.xlsx` from code: openpyxl or XlsxWriter, `#NAME?` and `_xlfn.` prefixes, formulas that don't spill, totals that read as 0 or None, formula injection, list validation, tables and names, dates and time zones, large files, and checking the output |
+| [`excel-modeling`](references/excel-modeling.md) | Excel workbooks people use and keep by hand: inputs, calculations and outputs apart, named inputs, check cells and review, accessibility, `LET`, `LAMBDA`, `XLOOKUP`, `GROUPBY`, spills, `TRIMRANGE` and trim references, regex functions, whole-column references, circular references, sheet protection, Python in Excel's limits, and moving to and from Google Sheets |
 | [`solidworks-automation`](references/solidworks-automation.md) | The SOLIDWORKS API from a VBA macro, a C# add-in or a stand-alone program: opening documents and checking load errors, custom properties, configurations, drawing views, sheet-metal flat patterns to DXF, STEP and PDF export, batch runs over a folder, and releasing COM objects |
 | [`epicor-kinetic`](references/epicor-kinetic.md) | Epicor Kinetic and ERP 10.2.x on the server: BPM method, data and updatable BAQ directives, what an in-transaction directive may do, C# in directives and Epicor Functions, BAQs, REST API v2 and API keys, and code that breaks when upgrading to Kinetic |
 | [`google-sheets-and-apps-script`](references/google-sheets-and-apps-script.md) | Google Sheets workbooks people use and Apps Script: the 20 million cell limit, whole-column slowness, named functions, `LET`, `LAMBDA`, `XLOOKUP` and `QUERY`, protected ranges, `IMPORTRANGE`, `=AI()`, triggers, quotas and the 6-minute limit, scopes, V8 and Rhino, `clasp`, the admin switch, and moving between Sheets and Excel |

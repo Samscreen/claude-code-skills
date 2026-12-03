@@ -6,6 +6,16 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- `business-apps`' `excel-modeling`, built from R16c: inputs, calculations and outputs apart,
+  named inputs, check cells with a tolerance and a second reviewer, accessibility and the
+  contested hidden A1 text, `LET`, `LAMBDA`, `XLOOKUP` and `GROUPBY` by Excel version, spills
+  and tables, `TRIMRANGE` and trim references by channel, PCRE2 against Sheets' RE2, whole-column
+  references in Excel against Sheets, volatile functions, iterative calculation, sheet
+  protection that isn't security, Python in Excel's limits, and moving to and from Google
+  Sheets.
+
 ## [0.1.49] - 2026-12-03
 
 ### Fixed

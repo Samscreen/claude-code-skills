@@ -6,6 +6,62 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-03 — `business-apps`' `excel-modeling`, built from R16c
+
+- **Asked, by the owner:** "build Excel" (2026-12-03), after "id like to do as many as we can
+  right now" the same day.
+- **Built from:** R16c's sections on designing a workbook people use and on Excel where it's
+  still used, its contested and not-found lists, and its facts table, as leads
+  (`research/runs/2026-12-03-R16c-spreadsheets-and-office-scripting.md`). Each claim used was
+  found again at Microsoft Support, Microsoft Learn, the Excel blog, ICAEW's own web pages,
+  Google's help and RE2's syntax file. `excel-master` (`.xlsx` from code) and
+  `google-sheets-and-apps-script` are pointed to, and their facts `gs-excel-whole-column`,
+  `gs-open-ranges`, `gs-to-excel` and `gs-panko` named, not repeated. That module no longer
+  calls `excel-modeling` planned, and its trigger fixture's note says the same. The skill's
+  scope line names workbooks built by hand. Its description, at 244 characters, is left
+  unchanged: it already names Excel, and the cap is 250.
+- **Sources:** 18 facts, each quote found at its source on 2026-12-03 by `facts.verify`.
+  ICAEW's Financial Modelling Code is a PDF and all rights reserved, so it is paraphrased only;
+  the two ICAEW facts rest on ICAEW's HTML articles on error checks and on reviewing AI-built
+  models. Panko's figures are used through `gs-panko`, as a direction and not a rate, with no
+  new fact row.
+- **Found while checking:**
+  - R16c's `TRIMRANGE` notes held: the function page lists only Excel for Microsoft 365, the
+    March 2025 post names Windows Current and Monthly Enterprise channels, and Semi-Annual
+    devices get Monthly Enterprise builds from Version 2606. A reader's reply under that post
+    says Mac Insiders were getting it; that isn't Microsoft's statement, so the module still
+    says none was found for Mac, the web or mobile.
+  - R16c said the Python in Excel page excludes device-based and shared-computer licenses; the
+    same page also excludes free and perpetual consumer licenses, and says a Python cell shows
+    an error when recalculated where Python in Excel isn't available.
+  - R16c compared Excel's PCRE2 with nothing in Sheets. Google's help says Sheets uses RE2, and
+    RE2's own syntax file marks backreferences and lookaround as not supported, so a pattern
+    can work in one product and fail in the other. The module says to test in each.
+  - The `GROUPBY` page lists Excel for Microsoft 365 alone; `PIVOTBY`'s page wasn't read, so the
+    module names `GROUPBY` only.
+  - R16c's contested A1 text held: Microsoft says instruction text in A1 can match the
+    background; ICAEW's 2026 checklist has reviewers hunt hidden sheets, rows and columns. The
+    module states both and advises visible text, which satisfies both.
+  - Microsoft's circular-reference page says to keep iterative calculation off in most
+    worksheets and gives its defaults (100 iterations or a change under 0.001); R16c didn't
+    cover iteration, which the old `excel-master` had left for this module.
+  - R16c found no controlled study showing that layout or check cells reduce errors; neither did
+    this check, and the module says the advice rests on practice.
+- **Review, against `docs/authoring-a-skill.md`:** facts in our own words with short quotes;
+  Microsoft Support, ICAEW and Google's help quoted only briefly; the formula examples ours, in
+  a `text` block, not yet run in Excel, which the module says; 15,813 characters; a router row
+  next to `excel-master`'s; seven trigger evaluations, two near misses naming `excel-master` and
+  `google-sheets-and-apps-script`. Vale 3.29.0 passed the module and the changed files.
+- **The old copy:** none remains. The roadmap's *Rebuilding the owner's older skills* maps the
+  old claude.ai `excel-master` to `business-apps`, and wave 3's intake left its workbook
+  architecture, hand-written formulas, check cells, circular references, formula tuning and
+  sheet protection to `excel-modeling`; this module covers them. The owner deleted the old
+  `excel-master` before 2026-11-30's merge of wave 3, and no synced skill in this session holds
+  or names it, so there's nothing left to delete. Its
+  new home is complete once `power-query-and-dax` and `office-scripts-and-add-ins`, built
+  alongside this, also ship.
+- **Not run:** `--triggers excel-modeling`, by hand only.
+
 ## 2026-12-03 — The catalog owner's report address isn't test data
 
 - **Found:** pinning 0.1.48 in the private companion, its catalog's `owner` named the real

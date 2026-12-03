@@ -22,7 +22,7 @@
   {
     "query": "Write an XLOOKUP formula I can type into Excel to pull the price for each part number from my price list sheet",
     "should_trigger": false,
-    "note": "Formulas typed by hand in Excel are the planned excel-modeling module's, not Google Sheets'"
+    "note": "Formulas typed by hand in Excel are excel-modeling's, not Google Sheets'"
   },
   {
     "query": "My Python script writes an .xlsx with openpyxl and the totals read back as None in pandas. Why?",
