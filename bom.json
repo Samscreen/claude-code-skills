@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:80a89bd2-4d51-52c2-812e-55ecd8ee2c7b",
+  "serialNumber": "urn:uuid:72746524-b498-5317-a641-ac0bfd0b311f",
   "version": 1,
   "metadata": {
     "tools": {
@@ -33,11 +33,11 @@
       "properties": [
         {
           "name": "claude-code-skills:language",
-          "value": "Markdown: 244 file(s)"
+          "value": "Markdown: 245 file(s)"
         },
         {
           "name": "claude-code-skills:language",
-          "value": "JSON: 99 file(s)"
+          "value": "JSON: 100 file(s)"
         },
         {
           "name": "claude-code-skills:language",
@@ -649,7 +649,7 @@
           "type": "data",
           "bom-ref": "skill:architecture",
           "name": "architecture",
-          "description": "reviewed 2026-11-11",
+          "description": "reviewed 2026-12-03",
           "licenses": [
             {
               "expression": "Apache-2.0"
@@ -658,7 +658,19 @@
           "properties": [
             {
               "name": "claude-code-skills:fact-source",
+              "value": "www.rfc-editor.org: 5 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "datatracker.ietf.org: 4 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "learn.microsoft.com: 3 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "raw.githubusercontent.com: 3 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -678,6 +690,14 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "buf.build: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "cheatsheetseries.owasp.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "doc.rust-lang.org: 1 fact(s)"
             },
             {
@@ -690,7 +710,35 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "google.aip.dev: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "graphql.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "grpc.io: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "json-schema.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "learn.openapis.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "nodejs.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "opensource.zalando.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "owasp.org: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -707,6 +755,26 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "pnpm.io: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "protobuf.dev: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "redocly.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "spec.graphql.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "spec.openapis.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.asyncapi.com: 1 fact(s)"
             }
           ]
         },

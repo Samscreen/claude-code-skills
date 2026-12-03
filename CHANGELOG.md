@@ -13,6 +13,11 @@ Notable changes to this repository. The format follows
   anti-cheat, Bazzite's images, updates and rollback, ntsync, Lutris, Heroic and Bottles,
   gamescope and MangoHud, and documented fixes for common problems. Built from R15b, with every
   fact found again at a primary source.
+- `architecture`'s `api-patterns`, built from R19: resource names, idempotency and QUERY, status
+  codes, pagination, versioning and changing a contract, long-running operations, ETags, rate
+  limits, Standard Webhooks with a verified receiver, OpenAPI 3.2.1, AsyncAPI 3.1.0, GraphQL's
+  September 2026 edition and GraphQL over HTTP, Protobuf and gRPC, and OAuth and JWTs by RFC
+  9700, RFC 10017 and RFC 8725. Lessons L21, L22, L33 and L34 are taken in.
 - Research results R19 and R15b, filed with their checks, and prompt R19b. R19 covers REST
   design, API specifications and API security for `api-patterns`; R15b covers Linux gaming,
   Kubernetes, infrastructure as code and cloud baselines. R19b asks what R19 didn't cover, for
