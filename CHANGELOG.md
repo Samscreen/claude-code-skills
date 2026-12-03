@@ -8,6 +8,13 @@ Notable changes to this repository. The format follows
 
 ### Added
 
+- `data`, a new skill in the `engineering` plugin, with its module `sql-craftsman`: table
+  design, parameterized queries in each language, migrations applied at deploy time under a
+  login of their own, Flyway, Liquibase's change to a source-available license and EF Core
+  migrations, SQLFluff with the `tsql` dialect, indexes, window frames, SQL Server compatibility
+  levels, retries on snapshot and serialization conflicts, row-level security for tenants, and
+  encrypted connections. SQL Server first, PostgreSQL second, SQLite and DuckDB where they
+  differ. Built from R14, with every fact found again at a primary source.
 - `architecture`'s `architecture-and-design`, built from R19 and R19b: a modular monolith first
   and what forces a split, with the evidence's limits stated; bounded contexts and module
   boundaries enforced by a check in CI, with an import-linter example; fitness functions;

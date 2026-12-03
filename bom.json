@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:6ba959ad-08f9-54e9-b8b6-3f72d069819c",
+  "serialNumber": "urn:uuid:d5d75c0c-f4dc-53e4-bb60-6bf55b9beacc",
   "version": 1,
   "metadata": {
     "tools": {
@@ -33,11 +33,11 @@
       "properties": [
         {
           "name": "claude-code-skills:language",
-          "value": "Markdown: 253 file(s)"
+          "value": "Markdown: 255 file(s)"
         },
         {
           "name": "claude-code-skills:language",
-          "value": "JSON: 104 file(s)"
+          "value": "JSON: 105 file(s)"
         },
         {
           "name": "claude-code-skills:language",
@@ -1429,6 +1429,47 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "zod.dev: 1 fact(s)"
+            }
+          ]
+        },
+        {
+          "type": "data",
+          "bom-ref": "skill:data",
+          "name": "data",
+          "description": "reviewed 2026-12-03",
+          "licenses": [
+            {
+              "expression": "Apache-2.0"
+            }
+          ],
+          "properties": [
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "learn.microsoft.com: 10 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.postgresql.org: 4 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "docs.sqlfluff.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "duckdb.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "raw.githubusercontent.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "sqlite.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.liquibase.com: 1 fact(s)"
             }
           ]
         },
