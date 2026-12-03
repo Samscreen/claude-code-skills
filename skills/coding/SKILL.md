@@ -84,6 +84,7 @@ the fact's row is in whichever module holds it.
 | [`c-security`](references/c-security.md) | C handling outside data: `strncpy`, `snprintf` and `strlcpy`, format strings, `strtol` not `atoi`, `ckd_*` on counts, file names with `openat` and `O_NOFOLLOW`, `posix_spawn` not `system`, `mkstemp`, escaping logs, wiping secrets, secrets in `argv`, HTTPS |
 | [`go-coding`](references/go-coding.md) | Go: supported releases and the `go` line in `go.mod`, the layout without `pkg/`, `gofmt`, `go vet` and the rebuilt `go fix`, staticcheck, golangci-lint and govulncheck, generic methods, `encoding/json` on v2, `b.Loop`, `synctest` and fuzzing, and the old idioms assistants write |
 | [`rust-coding`](references/rust-coding.md) | Rust: the stable toolchain, `rust-toolchain.toml` and `rust-version`, edition 2024 and its `unsafe` changes, rustfmt's `style_edition`, Clippy levels in `[lints]`, `unsafe` with Miri, `Cargo.lock`, Cargo's dependency cooldown, nextest and doctests, and Tokio's LTS lines |
+| [`cpp-coding`](references/cpp-coding.md) | C++: the standard in force and C++26's unpublished status, GCC, Clang and MSVC defaults and feature support, CMake version ranges and `import std`, vcpkg baselines and Conan lockfiles, clang-format and clang-tidy, the standard library's hardened modes, CFI, GoogleTest, and memory-safety roadmaps |
 | [`code-style`](references/code-style.md) | Naming, formatting by the formatter, function size and structure, comments that say why, doc comments per ecosystem, dead code, and matching the code around a change |
 | [`types`](references/types.md) | Adding types to untyped code behind a ratchet, what strict mode turns on, escape hatches such as any and casts, and parsing data from outside at the boundary |
 | [`input-handling`](references/input-handling.md) | Validating input at the trust boundary, allow-lists, parsing into types, canonicalizing paths, Unicode and URLs, size limits, and encoding output for HTML, SQL, shells, logs, terminals and CSV |
@@ -146,9 +147,9 @@ status words are the standard's:
   research results of 2026-10-26.
 - Research runs R03 (style and types), R04 (input and configuration), R07 to R07e (errors,
   logging, performance, caching and benchmarks), R09 (Python), R10 (TypeScript and the web), R11
-  (.NET and PowerShell), R12 (C and Meson), R13 (PHP and Ruby), R15 (shell) and R25 (Go and
-  Rust), filed in this skill's repository. They were leads until each claim was checked at its
-  source.
+  (.NET and PowerShell), R12 (C and Meson), R13 (PHP and Ruby), R15 (shell) and R25 (Go, Rust
+  and C++), filed in this skill's repository. They were leads until each claim was checked at
+  its source.
 
 ## When something here is wrong
 

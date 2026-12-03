@@ -6,6 +6,15 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- `coding`'s `cpp-coding`, built from R25: C++23 in force and C++26 still unpublished after its
+  first ISO ballot failed, GCC 16, Clang and MSVC 14.52 defaults and C++26 support, CMake 4.5
+  version ranges and `import std` on Ninja only, vcpkg baselines and Conan lockfiles,
+  clang-format and clang-tidy gates, libstdc++ assertions and libc++ hardening in release
+  builds, CFI, GoogleTest, and the memory-safety roadmap guidance. What C++ shares with C points
+  to `c-coding`, `c-build` and `c-security`.
+
 ## [0.1.47] - 2026-12-03
 
 ### Added

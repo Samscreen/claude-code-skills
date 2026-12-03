@@ -180,7 +180,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `vba-coding` | `coding` | VBA in Office applications | shipped | core | R16 |
 | `go-coding` | `coding` | Go | shipped | standard | R25 |
 | `rust-coding` | `coding` | Rust | shipped | standard | R25 |
-| `cpp-coding` | `coding` | C++ | planned | standard | R25 |
+| `cpp-coding` | `coding` | C++ | shipped | standard | R25 |
 | `java-coding` | `coding` | Java | planned | standard | R13 |
 | `kotlin-coding` | `coding` | Kotlin | planned | standard | R13 |
 | `php-coding` | `coding` | PHP | shipped | standard | R13 |
