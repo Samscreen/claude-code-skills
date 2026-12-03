@@ -37,8 +37,8 @@ freshness run and the release workflow both run it.
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 266 |
-| JSON | 115 |
+| Markdown | 267 |
+| JSON | 116 |
 | Python | 66 |
 | YAML | 25 |
 | Shell | 4 |
@@ -220,17 +220,18 @@ again.
 | `architecture` | www.cognitect.com | 1 |
 | `architecture` | www.domainlanguage.com | 1 |
 | `architecture` | www.thoughtworks.com | 1 |
-| `business-apps` | learn.microsoft.com | 48 |
+| `business-apps` | learn.microsoft.com | 52 |
+| `business-apps` | support.microsoft.com | 20 |
 | `business-apps` | help.solidworks.com | 13 |
 | `business-apps` | developers.google.com | 9 |
-| `business-apps` | support.microsoft.com | 8 |
-| `business-apps` | support.google.com | 7 |
+| `business-apps` | support.google.com | 8 |
 | `business-apps` | www.epiusers.help | 7 |
 | `business-apps` | www.epicor.com | 5 |
 | `business-apps` | xlsxwriter.readthedocs.io | 5 |
 | `business-apps` | pypi.org | 4 |
-| `business-apps` | raw.githubusercontent.com | 3 |
+| `business-apps` | raw.githubusercontent.com | 4 |
 | `business-apps` | registry.npmjs.org | 2 |
+| `business-apps` | www.icaew.com | 2 |
 | `business-apps` | api.libreoffice.org | 1 |
 | `business-apps` | committee.iso.org | 1 |
 | `business-apps` | help.libreoffice.org | 1 |
@@ -239,6 +240,7 @@ again.
 | `business-apps` | owasp.org | 1 |
 | `business-apps` | pandas.pydata.org | 1 |
 | `business-apps` | panko.com | 1 |
+| `business-apps` | techcommunity.microsoft.com | 1 |
 | `business-apps` | workspaceupdates.googleblog.com | 1 |
 | `business-apps` | www.microsoft.com | 1 |
 | `coding` | learn.microsoft.com | 99 |

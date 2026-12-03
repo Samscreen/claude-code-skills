@@ -1,0 +1,32 @@
+[
+  {
+    "query": "I'm building a pricing workbook in Excel that the sales team will use. How should I lay out the sheets so inputs, calculations and the quote they print don't get tangled, and how do I catch mistakes?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can I use TRIMRANGE or A:.A in a workbook that people open on Excel 2021 and on Mac? Some of them are on the Semi-Annual channel.",
+    "should_trigger": true
+  },
+  {
+    "query": "My Excel model has SUMPRODUCT(A:A*B:B) in a few hundred cells and every edit takes seconds to recalculate. Is it the whole-column references?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our finance team wants to put Python in Excel formulas in a shared budget workbook. Some people use it on iPads and on a shared PC in the office. Will that work, and can the Python pull data from our API?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I make an Excel workbook accessible to a colleague who uses a screen reader? Someone suggested putting white instructions in A1.",
+    "should_trigger": true
+  },
+  {
+    "query": "Write a Python script with openpyxl that fills our Excel template with this month's orders and keeps the formulas working.",
+    "should_trigger": false,
+    "note": "Writing .xlsx from code is excel-master's"
+  },
+  {
+    "query": "My Google Sheet with IMPORTRANGE and QUERY has got slow, and an onEdit script stopped emailing. What should I change?",
+    "should_trigger": false,
+    "note": "Google Sheets formulas and Apps Script are google-sheets-and-apps-script's"
+  }
+]

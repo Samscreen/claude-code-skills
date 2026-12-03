@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:1c1c84b3-e37a-5c35-a3af-cabd5ce74ecf",
+  "serialNumber": "urn:uuid:94f15f15-0ed0-50b6-8d2a-44a7dcb651cf",
   "version": 1,
   "metadata": {
     "tools": {
@@ -33,11 +33,11 @@
       "properties": [
         {
           "name": "claude-code-skills:language",
-          "value": "Markdown: 266 file(s)"
+          "value": "Markdown: 267 file(s)"
         },
         {
           "name": "claude-code-skills:language",
-          "value": "JSON: 115 file(s)"
+          "value": "JSON: 116 file(s)"
         },
         {
           "name": "claude-code-skills:language",
@@ -867,7 +867,11 @@
           "properties": [
             {
               "name": "claude-code-skills:fact-source",
-              "value": "learn.microsoft.com: 48 fact(s)"
+              "value": "learn.microsoft.com: 52 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "support.microsoft.com: 20 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -879,11 +883,7 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "support.microsoft.com: 8 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "support.google.com: 7 fact(s)"
+              "value": "support.google.com: 8 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -903,11 +903,15 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "raw.githubusercontent.com: 3 fact(s)"
+              "value": "raw.githubusercontent.com: 4 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
               "value": "registry.npmjs.org: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.icaew.com: 2 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -940,6 +944,10 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "panko.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "techcommunity.microsoft.com: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",

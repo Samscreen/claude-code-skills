@@ -8,6 +8,13 @@ Notable changes to this repository. The format follows
 
 ### Added
 
+- `business-apps`' `excel-modeling`, built from R16c: inputs, calculations and outputs apart,
+  named inputs, check cells with a tolerance and a second reviewer, accessibility and the
+  contested hidden A1 text, `LET`, `LAMBDA`, `XLOOKUP` and `GROUPBY` by Excel version, spills
+  and tables, `TRIMRANGE` and trim references by channel, PCRE2 against Sheets' RE2, whole-column
+  references in Excel against Sheets, volatile functions, iterative calculation, sheet
+  protection that isn't security, Python in Excel's limits, and moving to and from Google
+  Sheets.
 - `business-apps`' `office-scripts-and-add-ins`, built from R16c: choosing Office Scripts, an
   add-in, VBA or Python in Excel; Office Scripts' TypeScript 4.0.3 rules, round trips, scripts
   in Power Automate flows and their limits, `fetch` failing in flows and from SharePoint,

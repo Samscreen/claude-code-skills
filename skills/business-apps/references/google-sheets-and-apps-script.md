@@ -5,8 +5,8 @@ named functions, `LET`, `LAMBDA`, `XLOOKUP`, `QUERY`, protection, Gemini's `AI()
 quotas, scopes, the admin switch, `clasp`, and moving between Sheets and Excel.
 
 `.xlsx` from code is `excel-master`'s; VBA and JavaScript are `coding`'s `vba-coding` and
-`javascript-coding`; charts are `visual-design`'s. Excel layout is the planned `excel-modeling`,
-Office Scripts the planned `office-scripts-and-add-ins`. The Sheets API isn't covered.
+`javascript-coding`; charts are `visual-design`'s. Excel layout is `excel-modeling`'s,
+Office Scripts `office-scripts-and-add-ins`'s. The Sheets API isn't covered.
 
 The script has run only under Node.js with stand-ins; whoever runs it in Apps Script records the
 date here.
