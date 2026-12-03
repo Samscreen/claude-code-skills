@@ -6,6 +6,48 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-03 — `coding`'s `go-coding` and `rust-coding`, built from R25
+
+- **Asked, by the owner:** "id like to do as many as we can right now" (2026-12-03), of the
+  planned modules with research filed.
+- **Built from:** R25, filed as `research/runs/2026-12-03-R25-go-rust-cpp.md`, its facts table
+  and findings as leads, each found again at the Go or Rust project's own pages, the tools'
+  docs and the registries. Errors, concurrency and the supply chain stay with
+  `error-handling`, `performance-and-concurrency` and `supply-chain-security`, which the
+  modules name rather than repeat.
+- **Sources:** 40 facts, 23 in `go-coding` and 17 in `rust-coding`, each quote found at its
+  source on 2026-12-03 by `facts.verify`.
+- **Found while checking:**
+  - R25 reads Go 1.27's JSON change as stricter defaults reaching `encoding/json`. The release
+    notes say v1's marshaling and unmarshaling behavior is preserved and only its error text
+    may differ; rejecting invalid UTF-8 and duplicate names is `encoding/json/v2`'s own
+    default. The module says so, and its mistake is a test that compares error strings.
+  - R25 gives Cargo's lockfile advice as "do what is best for your project". The same 2023
+    post also suggests committing `Cargo.lock` as the starting point and testing against the
+    latest dependencies either way; the module states all three.
+  - Tokio's 1.53.x LTS line has an MSRV of 1.71, like 1.51.x; R25 gave it only for 1.51.x.
+  - golangci-lint's install advice, which R25 left unverified: its docs recommend the release
+    binary over `go install` and `go tool`. Those docs are GPL-3.0, so the module paraphrases
+    them and quotes none; its version comes from proxy.golang.org.
+  - R25's claims about assistants' mistakes in Rust rest on secondary sources. The module lists
+    only cases where Rust's own documentation defines the right behavior: edition 2024's
+    `unsafe` changes, `restriction`, `style_edition`, doctests under nextest, and the
+    newest edition. R25's 2021 Copilot study is not used. Go's list rests on the Go team's own
+    post.
+  - The standard's Rust row (1.99.1, and `Cargo.lock` "committed for libraries too") is out of
+    date, as R25 found. It is reported to the owner separately, not changed here.
+- **Review, against `docs/authoring-a-skill.md`:** facts in our own words with short quotes;
+  examples ours, the Go code compiled, vetted and run under go1.27.4 with staticcheck 2026.2.2
+  added by `go get -tool`, the Rust code built, tested and linted with Clippy under rustc 1.97,
+  edition 2024; `go-coding` at 15,949 characters and `rust-coding` at 15,500; router rows,
+  the description at 244 characters naming Go and Rust; seven trigger evaluations each.
+- **The old copies:** the owner's claude.ai skills `go-coding` and `rust-coding` have these
+  modules' names. This session's synced copies include neither, so what depends on them
+  couldn't be searched; the decision of 2026-11-11 records that the old `go-coding` names
+  `testing-patterns` and the old `rust-coding` has a file named `error-handling`. The merge
+  waits for the owner to delete both (`docs/authoring-a-skill.md`, item 12).
+- **Not run:** `--triggers go-coding` and `--triggers rust-coding`, by hand only.
+
 ## 2026-12-03 — `coding`'s `php-coding` and `ruby-coding`, built from R13
 
 - **Asked, by the owner:** "id like to do as many as we can right now" (2026-12-03), of the

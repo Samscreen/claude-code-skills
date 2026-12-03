@@ -32,6 +32,13 @@ Notable changes to this repository. The format follows
   `architecture-and-design`.
 - Research results R13, on Java, Kotlin, PHP, Ruby and Perl, and R25, on Go, Rust and C++,
   filed with their checks. They unblock the language modules in `coding`.
+- `coding`'s `go-coding`: supported Go releases and the `go` line, the layout without `pkg/`,
+  `gofmt`, `go vet` and the rebuilt `go fix`, pinned linters and govulncheck, generic methods,
+  `encoding/json` on v2, `b.Loop`, `synctest` and fuzzing, and the old idioms assistants write.
+- `coding`'s `rust-coding`: the stable toolchain and `rust-version`, edition 2024 and its
+  `unsafe` changes, `style_edition`, Clippy levels in `[lints]`, `unsafe` with Miri, what Cargo
+  says about `Cargo.lock`, Cargo's dependency cooldown, doctests beside nextest, and Tokio's LTS
+  lines. Both built from R25, every fact found again at a primary source.
 
 ### Changed
 

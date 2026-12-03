@@ -1,0 +1,32 @@
+[
+  {
+    "query": "Set up a new Go module for a CLI tool: what go line should go.mod have, how should I lay out the folders, and which linters should CI run?",
+    "should_trigger": true
+  },
+  {
+    "query": "Review this Go code an assistant wrote: it uses ioutil.ReadFile, calls rand.Seed in main, and copies the loop variable with x := x. Is any of that still needed?",
+    "should_trigger": true
+  },
+  {
+    "query": "We bumped our Go toolchain to 1.27 and a test that compares json.Unmarshal error messages started failing. What changed?",
+    "should_trigger": true
+  },
+  {
+    "query": "Which Go versions are still supported, and should I install staticcheck with a tool line in go.mod or use golangci-lint?",
+    "should_trigger": true
+  },
+  {
+    "query": "Rewrite this Go benchmark that loops over b.N, and add a fuzz test for the parser it calls.",
+    "should_trigger": true
+  },
+  {
+    "query": "Our Go HTTP handler starts goroutines that never finish when the client disconnects. How should context cancellation flow through them?",
+    "should_trigger": false,
+    "note": "performance-and-concurrency: goroutines, context and leaks"
+  },
+  {
+    "query": "govulncheck flagged a vulnerable version of golang.org/x/net in our dependencies. How do we decide whether to upgrade now and verify the new version?",
+    "should_trigger": false,
+    "note": "the security skill's supply-chain-security: scanning results and updating a dependency"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "query": "Start a new Rust library crate: which edition, how do I pin the toolchain and set rust-version, and should Cargo.lock be committed?",
+    "should_trigger": true
+  },
+  {
+    "query": "I moved our crate to edition 2024 and now taking a reference to a static mut and calling std::env::set_var both fail to compile. How do I fix them properly?",
+    "should_trigger": true
+  },
+  {
+    "query": "Set up Clippy and rustfmt for our Rust workspace so CI fails on warnings. Should we turn on clippy::restriction and pedantic?",
+    "should_trigger": true
+  },
+  {
+    "query": "We switched our Rust CI to cargo-nextest. Is there anything it doesn't run that cargo test did?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I make Cargo wait a few days before it picks up newly published crate versions, and still take an urgent fix?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our tokio service stalls under load and I think a std::thread::sleep in an async task is blocking the runtime. How do I find and fix it?",
+    "should_trigger": false,
+    "note": "performance-and-concurrency: blocking in async code and tokio's spawn_blocking"
+  },
+  {
+    "query": "Should our Rust library define its errors with thiserror or anyhow, and how should it keep the underlying cause?",
+    "should_trigger": false,
+    "note": "error-handling: causes per language and the Rust error crates"
+  }
+]
