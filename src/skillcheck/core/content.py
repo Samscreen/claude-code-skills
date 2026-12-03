@@ -28,7 +28,7 @@ import re
 from collections.abc import Callable, Iterator
 from pathlib import Path
 
-from skillcheck.core import paths
+from skillcheck.core import paths, reporting
 
 Add = Callable[[str, str, str], None]
 
@@ -90,9 +90,12 @@ WORD = re.compile(r"[a-z0-9]+(?:[-_.][a-z0-9]+)*")
 
 
 def check(root: Path, add: Add) -> None:
+    # The address the catalog's owner names for reports is real on purpose: the reporting
+    # section every skill carries must reach a person, so it isn't test data.
+    owner = reporting.owner_email(root)
     for path in _files(root, TEST_DATA_ROOTS, ()):
         for number, line in _lines(path):
-            problem = _test_data(line)
+            problem = _test_data(line, owner)
             if problem:
                 add(_where(root, path), "test-data", f"line {number}: {problem}")
     for path in _files(root, AGENT_ROOTS, AGENT_FILES, suffixes={".md"}):
@@ -139,10 +142,12 @@ def words(line: str) -> Iterator[str]:
         yield from re.split(r"[-_.]", compound)
 
 
-def _test_data(line: str) -> str:
+def _test_data(line: str, owner: str | None = None) -> str:
     if match := REAL_PREFIX.search(line):
         return f"`{match.group()[:8]}…` has a real credential's prefix; use CHANGEME"
     for match in EMAIL.finditer(line):
+        if owner is not None and match.group().lower() == owner.lower():
+            continue
         if not RESERVED_DOMAINS.search(match.group(1)):
             return f"the email domain {match.group(1)} is real; use example.com"
     for match in IPV4.finditer(line):

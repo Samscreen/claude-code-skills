@@ -1,5 +1,7 @@
 """What the text says: test data, agent-steering text, withheld names (core/content.py)."""
 
+import json
+
 import pytest
 
 from skillcheck.cli import main
@@ -203,3 +205,19 @@ def test_an_address_after_a_version_number_on_the_same_line_is_checked(tmp_path)
     written(tmp_path, "tests/fixtures/sample.py", f"# 1.2.3.400 on {REAL_ADDRESS}\n")
     [(_, _, message)] = found(tmp_path)
     assert message.startswith(f"line 1: {REAL_ADDRESS} isn't a documentation address")
+
+
+def test_the_catalog_owners_report_address_is_not_test_data(tmp_path):
+    # A company catalog names a real address for problem reports; only that one is let through.
+    written(
+        tmp_path,
+        ".claude-plugin/marketplace.json",
+        json.dumps({"owner": {"name": "Example", "email": f"help@{REAL_DOMAIN}"}, "plugins": []}),
+    )
+    written(tmp_path, "skills/s/SKILL.md", f"send by email to\nhelp@{REAL_DOMAIN}.\n")
+    assert found(tmp_path) == []
+    written(tmp_path, "skills/s/SKILL.md", f"Write to someone@{REAL_DOMAIN}.\n")
+    assert [rule for _, rule, _ in found(tmp_path)] == ["test-data"]
+    both = f"Email help@{REAL_DOMAIN} or someone@{REAL_DOMAIN}.\n"
+    written(tmp_path, "skills/s/SKILL.md", both)
+    assert [rule for _, rule, _ in found(tmp_path)] == ["test-data"]

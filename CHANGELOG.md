@@ -6,6 +6,11 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- `skillcheck`'s test-data rule lets through the one email address a catalog's `owner` names
+  for problem reports, which is real on purpose; any other real address still fails.
+
 ## [0.1.48] - 2026-12-03
 
 ### Added
