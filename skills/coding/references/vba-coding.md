@@ -4,8 +4,9 @@ Read this for writing, reviewing or fixing VBA in Excel, Word, Access or Outlook
 cleanup, COM objects and binding, 64-bit `Declare`, speed, blocked macros, VBScript's removal, and
 when another tool fits better.
 
-Workbooks from code, formulas, Power Query, DAX, Office Scripts and add-ins are `business-apps`'
-`excel-master`; Word templates, its `word-documents`; SOLIDWORKS macros, its
+Workbooks from code and formulas are `business-apps`' `excel-master`; Power Query and DAX, its
+`power-query-and-dax`; Office Scripts and add-ins, its `office-scripts-and-add-ins`; Word
+templates, its `word-documents`; SOLIDWORKS macros, its
 `solidworks-automation`; Epicor, its `epicor-kinetic`. Naming is `code-style`'s.
 
 No example here has run on a named Office build yet: each was checked against Microsoft's

@@ -16,7 +16,7 @@ freshness run and the release workflow both run it.
 
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
-| `standards` | 0.1.49 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.2 |
+| `standards` | 0.1.49 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
 | `engineering` | 0.1.49 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-01 |
 | `engineering` | 0.1.49 | Apache-2.0 | `architecture` | reviewed 2026-12-03 |
 | `engineering` | 0.1.49 | Apache-2.0 | `business-apps` | reviewed 2026-12-03 |
@@ -37,8 +37,8 @@ freshness run and the release workflow both run it.
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 265 |
-| JSON | 114 |
+| Markdown | 266 |
+| JSON | 115 |
 | Python | 66 |
 | YAML | 25 |
 | Shell | 4 |
@@ -220,7 +220,7 @@ again.
 | `architecture` | www.cognitect.com | 1 |
 | `architecture` | www.domainlanguage.com | 1 |
 | `architecture` | www.thoughtworks.com | 1 |
-| `business-apps` | learn.microsoft.com | 28 |
+| `business-apps` | learn.microsoft.com | 48 |
 | `business-apps` | help.solidworks.com | 13 |
 | `business-apps` | developers.google.com | 9 |
 | `business-apps` | support.microsoft.com | 8 |
@@ -240,6 +240,7 @@ again.
 | `business-apps` | pandas.pydata.org | 1 |
 | `business-apps` | panko.com | 1 |
 | `business-apps` | workspaceupdates.googleblog.com | 1 |
+| `business-apps` | www.microsoft.com | 1 |
 | `coding` | learn.microsoft.com | 99 |
 | `coding` | raw.githubusercontent.com | 41 |
 | `coding` | docs.python.org | 38 |
