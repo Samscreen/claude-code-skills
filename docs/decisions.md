@@ -6,6 +6,57 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-03 — `coding`'s `java-coding` and `kotlin-coding`, built from R13
+
+- **Asked, by the owner:** "build Java, Kotlin and C++" (2026-12-03), after "id like to do as
+  many as we can right now" the same day.
+- **Built from:** R13's Java and Kotlin sections and its facts table, as leads
+  (`research/runs/2026-12-03-R13-java-kotlin-php-ruby-perl.md`). Each claim used was found
+  again at a primary source. `error-handling`, `logging-libraries`, `error-responses`,
+  `performance-and-concurrency`, `config-formats`, the testing skill's `testing-patterns` and
+  `security`'s `supply-chain-security` are pointed to, and their facts named, not repeated.
+  `logging-libraries` no longer calls a Java module planned.
+- **Sources:** 34 facts, 17 in `java-coding` and 17 in `kotlin-coding`, each quote found at its
+  source on 2026-12-03: openjdk.org, Oracle's roadmap, Secure Coding Guidelines and API docs,
+  Adoptium, Maven's site, Gradle, Error Prone, NullAway, SpotBugs, JUnit, Spring, Jakarta EE,
+  OpenRewrite's recipe file and Moderne's license; kotlinlang.org's docs and API reference,
+  ktlint's changelog and docs, detekt, and Maven Central. `facts.verify` confirmed 30; Maven
+  Central answered its fetcher 429 for the other four rows' metadata files, whose quotes were
+  then found in the same files by `curl`.
+- **Found while checking:**
+  - R13 gives ktlint 1.8.0 with "no newer release found". ktlint's changelog has 2.0.0-ALPHA-4
+    (2026-08-20) and 2.0.0-ALPHA-5 (2026-11-23), and says the project is no longer maintained
+    by Pinterest, its coordinates moving from `com.pinterest.ktlint` to `io.github.ktlint.core`.
+    1.8.0 stays the newest stable; the module says both.
+  - R13's check of OpenRewrite's license cites rewrite-migrate-java's `LICENSE` file, which
+    answers 404. The license is stated in each recipe file's header, which the fact cites, and
+    Moderne's license allows in-house use but not offering the function to others as a
+    service. OpenRewrite's core is Apache-2.0.
+  - Kotlin/Wasm, as asked, is stated both ways. The Multiplatform platform page that lists it
+    as Beta is dated 10 September 2025, before 2.5.0; the component stability page agrees with
+    the 2.5.0 notes that it is Stable from 2.5.0. The module cites all three.
+  - R13 left Spring Boot 3's move to `jakarta.*` unsourced. The module sources the namespace
+    change to Jakarta EE 9 and ties the mistake to Spring Boot 4.2's Servlet 6.1 containers,
+    from its system requirements.
+  - Error Prone's JDK floor, which R13 left unresearched: it must run on JDK 21 or newer, and
+    2.42.0 was its last release on JDK 17.
+- **Left out:** Veracode's study, a secondary source; JSpecify's, Kover's, Checkstyle's, PMD's
+  and the formatters' versions, and google-java-format needing JDK 21, for space; the Java 8
+  upgrade path (JEPs 320 and 403), which belongs to the planned `legacy-languages`; Android.
+- **Licenses:** Oracle's and JetBrains' pages are quoted briefly and nothing is adapted;
+  Moderne's license is quoted, not applied. Every example and command is ours.
+- **Review, against `docs/authoring-a-skill.md`:** facts in our own words with short quotes;
+  `java-coding` 15,973 characters and `kotlin-coding` 15,251; router rows and the research
+  line name them; seven trigger evaluations each. The description is unchanged at 250
+  characters and doesn't name Java or Kotlin, as the cap leaves no room. `--examples` has no
+  Java or Kotlin checker: the Java example compiled with `javac --release 21 -Xlint:all
+  -Werror` (JDK 21.0.13.1), and the Kotlin SQL example compiled as a Gradle 8.14.3 script
+  (Kotlin 2.0.21). The coroutine example and the `build.gradle.kts` block weren't compiled:
+  this session had no Kotlin compiler with kotlinx.coroutines or the 2.5.0 plugin.
+- **The old copies:** neither name is in the 2026-11-11 decision or in the roadmap's
+  *Rebuilding the owner's older skills*, so there is no old copy to delete.
+- **Not run:** `--triggers java-coding` and `--triggers kotlin-coding`, by hand only.
+
 ## 2026-12-03 — `coding`'s `cpp-coding`, built from R25
 
 - **Asked, by the owner:** "build Java, Kotlin and C++" (2026-12-03).

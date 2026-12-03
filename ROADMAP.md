@@ -181,8 +181,8 @@ Grouped by subject; the Skill column is each module's one home.
 | `go-coding` | `coding` | Go | shipped | standard | R25 |
 | `rust-coding` | `coding` | Rust | shipped | standard | R25 |
 | `cpp-coding` | `coding` | C++ | shipped | standard | R25 |
-| `java-coding` | `coding` | Java | planned | standard | R13 |
-| `kotlin-coding` | `coding` | Kotlin | planned | standard | R13 |
+| `java-coding` | `coding` | Java | shipped | standard | R13 |
+| `kotlin-coding` | `coding` | Kotlin | shipped | standard | R13 |
 | `php-coding` | `coding` | PHP | shipped | standard | R13 |
 | `ruby-coding` | `coding` | Ruby | shipped | standard | R13 |
 | `config-formats` | `coding` | YAML, JSON, TOML, XML | shipped | standard | R15 |

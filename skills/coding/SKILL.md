@@ -100,6 +100,8 @@ the fact's row is in whichever module holds it.
 | [`vba-coding`](references/vba-coding.md) | VBA macros in Excel, Word, Access and Outlook: `Option Explicit`, `On Error` handlers and cleanup, restoring `Application` settings, arrays over cell loops, late and early binding, 64-bit `PtrSafe` and `LongPtr`, VBScript and `RegExp`, blocked macros and trusted locations, and when to use Office Scripts, Python in Excel or PowerShell instead |
 | [`php-coding`](references/php-coding.md) | PHP 8: supported branches and their end dates, Composer and PSR-4, `strict_types`, PER Coding Style, PHPStan, Psalm and Rector, PHPUnit 13 and Pest 5, Composer's advisory and malware blocking, prepared statements, `unserialize()` and `password_hash()`, and Laravel and Symfony versions |
 | [`ruby-coding`](references/ruby-coding.md) | Ruby 3.3 to 4.0: branches and their end dates, Bundler, frozen string literals, RuboCop and Standard, RBS, Steep and Sorbet, YJIT against ZJIT, `Marshal.load` and safe YAML loading, commands without a shell, and Rails 8.1, its support dates, Strong Parameters and Brakeman |
+| [`java-coding`](references/java-coding.md) | Java: LTS releases and their support dates, Oracle JDK 21's license change, `--release` and toolchains, Maven 3.10 against Maven 4, Gradle 9, Error Prone, NullAway and SpotBugs, JUnit 6, deserialization, XML, SQL and process calls, Spring Boot's support dates, `jakarta.*`, and OpenRewrite's license |
+| [`kotlin-coding`](references/kotlin-coding.md) | Kotlin on the JVM: release lines and the standard library's support window, K2, `compilerOptions` and `jvmToolchain`, explicit API mode, ktlint and detekt, coroutine scopes and swallowed cancellation, nulls from Java and JSpecify, SQL in string templates, Spring's compiler plugin, and Kotlin/Wasm's status |
 
 ## Check before you act
 
@@ -147,9 +149,9 @@ status words are the standard's:
   research results of 2026-10-26.
 - Research runs R03 (style and types), R04 (input and configuration), R07 to R07e (errors,
   logging, performance, caching and benchmarks), R09 (Python), R10 (TypeScript and the web), R11
-  (.NET and PowerShell), R12 (C and Meson), R13 (PHP and Ruby), R15 (shell) and R25 (Go, Rust
-  and C++), filed in this skill's repository. They were leads until each claim was checked at
-  its source.
+  (.NET and PowerShell), R12 (C and Meson), R13 (Java, Kotlin, PHP and Ruby), R15 (shell) and
+  R25 (Go, Rust and C++), filed in this skill's repository. They were leads until each claim
+  was checked at its source.
 
 ## When something here is wrong
 

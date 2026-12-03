@@ -8,6 +8,16 @@ Notable changes to this repository. The format follows
 
 ### Added
 
+- `coding`'s `java-coding` and `kotlin-coding`, built from R13. Java: LTS releases with
+  Oracle's and Temurin's support dates, Oracle JDK 21's change to the OTN license, `--release`
+  and toolchains, Maven 3.10 with Maven 4 still a release candidate, Gradle 9, Error Prone,
+  NullAway and SpotBugs, JUnit 6, the deserialization, XML, SQL and process calls, Spring
+  Boot's support dates, `jakarta.*`, and OpenRewrite's source-available recipes. Kotlin: release
+  lines and the standard library's 18-month window, K2, `compilerOptions` and `jvmToolchain`,
+  explicit API mode, ktlint's move away from Pinterest and detekt's lag behind the compiler,
+  coroutine scopes and swallowed cancellation, JSpecify, SQL in string templates, Spring's
+  compiler plugin, and Kotlin/Wasm's disputed status. `logging-libraries` now names
+  `java-coding`.
 - `coding`'s `cpp-coding`, built from R25: C++23 in force and C++26 still unpublished after its
   first ISO ballot failed, GCC 16, Clang and MSVC 14.52 defaults and C++26 support, CMake 4.5
   version ranges and `import std` on Ninja only, vcpkg baselines and Conan lockfiles,
