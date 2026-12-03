@@ -25,6 +25,15 @@ the last section lists each that still stands or is cited.
   doesn't touch.
 - **Who merges:** the owner, since it changes `AGENTS.md`.
 
+## 2026-12-03 — Lessons L21, L22, L33, L34, L51 and L59 to L79 to the archive
+
+- **Asked, by the owner:** "archive the lessons" (2026-12-03), recommended as keeping
+  `ROADMAP.md` short and losing nothing.
+- **Moved, verbatim, to `archive:2026-12-03/roadmap-lessons-taken-in.md`:** the 26 lessons
+  marked taken in, each now a rule, mistake, audit row and reason in its module. Their numbers
+  still resolve there, and `docs/archive.md` indexes the file.
+- **Stays on `main`:** L58, which waits for `wall-displays`.
+
 ## 2026-12-03 — `coding`'s `go-coding` and `rust-coding`, built from R25
 
 - **Asked, by the owner:** "id like to do as many as we can right now" (2026-12-03), of the
