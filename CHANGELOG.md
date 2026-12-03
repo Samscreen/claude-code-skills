@@ -6,6 +6,8 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.50] - 2026-12-03
+
 ### Added
 
 - `business-apps`' `excel-modeling`, built from R16c: inputs, calculations and outputs apart,

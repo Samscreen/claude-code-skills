@@ -59,8 +59,11 @@ the last section lists each that still stands or is cited.
   `excel-master` before 2026-11-30's merge of wave 3, and no synced skill in this session holds
   or names it, so there's nothing left to delete. Its
   new home is complete once `power-query-and-dax` and `office-scripts-and-add-ins`, built
-  alongside this, also ship.
+  alongside this, also ship. They did, so the old `excel-master`'s new home is complete.
 - **Not run:** `--triggers excel-modeling`, by hand only.
+- **Released as 0.1.50,** with `power-query-and-dax` (#257), `office-scripts-and-add-ins` (#258)
+  and standard v0.52.3 (#256). `src/skillcheck/core/` is unchanged since 0.1.49, so that
+  release's mutation run stands.
 
 ## 2026-12-03 — `business-apps`' `office-scripts-and-add-ins`, built from R16c
 
