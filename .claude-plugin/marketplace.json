@@ -46,6 +46,21 @@
         "./user-experience",
         "./visual-design"
       ]
+    },
+    {
+      "name": "personal",
+      "source": "./skills",
+      "strict": false,
+      "description": "The owner's own skills, outside work: running Windows games on Linux with Proton, Steam and handheld PCs.",
+      "version": "0.1.45",
+      "author": {
+        "name": "Samscreen"
+      },
+      "repository": "https://github.com/Samscreen/claude-code-skills",
+      "license": "Apache-2.0",
+      "skills": [
+        "./linux-gaming"
+      ]
     }
   ]
 }

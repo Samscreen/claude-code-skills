@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:e418ebc3-39f1-51c5-939a-8f49256c62e2",
+  "serialNumber": "urn:uuid:80a89bd2-4d51-52c2-812e-55ecd8ee2c7b",
   "version": 1,
   "metadata": {
     "tools": {
@@ -33,11 +33,11 @@
       "properties": [
         {
           "name": "claude-code-skills:language",
-          "value": "Markdown: 242 file(s)"
+          "value": "Markdown: 244 file(s)"
         },
         {
           "name": "claude-code-skills:language",
-          "value": "JSON: 98 file(s)"
+          "value": "JSON: 99 file(s)"
         },
         {
           "name": "claude-code-skills:language",
@@ -2449,6 +2449,65 @@
     },
     {
       "type": "application",
+      "bom-ref": "plugin:personal@0.1.45",
+      "name": "personal",
+      "version": "0.1.45",
+      "description": "A Claude Code plugin from this repository's catalog.",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "components": [
+        {
+          "type": "data",
+          "bom-ref": "skill:linux-gaming",
+          "name": "linux-gaming",
+          "description": "reviewed 2026-12-03",
+          "licenses": [
+            {
+              "expression": "Apache-2.0"
+            }
+          ],
+          "properties": [
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "docs.bazzite.gg: 8 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "github.com: 5 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "raw.githubusercontent.com: 5 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "newreleases.io: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "partner.steamgames.com: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "docs.usebottles.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "kernelnewbies.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "lore.kernel.org: 1 fact(s)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "application",
       "bom-ref": "plugin:standards@0.1.45",
       "name": "standards",
       "version": "0.1.45",
@@ -2673,6 +2732,7 @@
         "pkg:golang/github.com/zricethezav/gitleaks/v8@v8.30.1",
         "pkg:npm/%40anthropic-ai/claude-code@2.1.332",
         "plugin:engineering@0.1.45",
+        "plugin:personal@0.1.45",
         "plugin:standards@0.1.45",
         "project:skillcheck@0.0.0",
         "tool:GitHub-hosted runner@ubuntu-latest",

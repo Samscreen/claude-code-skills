@@ -7,7 +7,7 @@ try them, how to report a problem, and how to send a change.
 
 ## What's here
 
-- **Skills** for Claude Code and claude.ai, shipped as two plugins. A skill is a set of
+- **Skills** for Claude Code and claude.ai, shipped as three plugins. A skill is a set of
   instructions Claude loads when a request matches what it's for. The README's
   [skill table](README.md#skills) lists each one and what it covers.
 - **`skillcheck`**, the Python tool that checks the skills, the catalog and the records.

@@ -6,6 +6,46 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-03 — `linux-gaming`'s `linux-gaming`, built from R15b
+
+- **Asked, by the owner:** "id like to do as many as we can right now" (2026-12-03), of the
+  planned modules with research filed.
+- **Built from:** R15b's section 4.1 and its facts table, as leads; R15 adds nothing on gaming.
+  A new skill in a new catalog plugin, `personal`, as `ROADMAP.md` planned, at the other
+  plugins' version, Apache-2.0. `.claude/settings.json` gains only its `skillOverrides` line.
+- **Sources:** 23 facts, each quote found at its source on 2026-12-03: Valve's Proton README,
+  changelog and Steamworks pages, GE-Proton's README, Bazzite's documentation, Bottles' and
+  DXVK's documentation, gamescope's README, Kernel Newbies and the ntsync patch series, and
+  `git ls-remote` for Proton, GE-Proton, Lutris, Heroic and Bottles. GitHub's release pages
+  answered 403 to this session, so the two release-note facts cite each page with a
+  newreleases.io copy of its text beside it, which is where the quote was found.
+- **Found while checking:**
+  - The Fedora wiki page R15b cites for ntsync is a rejected Change proposal, so it doesn't
+    show Fedora loading the module by default. Linux 6.14 is taken from Kernel Newbies.
+  - R15b found no current Lutris, Heroic or Bottles versions, only that Bazzite shipped Lutris
+    0.5.22 in March 2026; their tags give 0.5.23, 2.22.4 and 67.7.
+  - What R15b found only at secondary sources is on Valve's own pages: kernel-mode anti-cheat
+    ("Kernel-space solutions are not currently supported"), the four Deck ratings, and that
+    Deck and Steam Machine ratings are set separately. The English Steamworks page carries the
+    Easy Anti-Cheat wording R15b read in French.
+  - R15b's "not found" on how a version is forced per game is answered by GE-Proton's README
+    and Bazzite's docs; on Bottles, by its docs (Flatpak only).
+  - ntsync's large gains are the patch author's own table, against upstream Wine. No primary
+    source states the gain over Proton's fsync, so the module says why to expect less and to
+    measure, and gives no figure.
+- **Left out, with no primary source this session could read:** ProtonDB's tiers and method
+  (its site renders by JavaScript), Bazzite's current version and Fedora base, the NVIDIA
+  driver version, DXVK's version, GE-Proton's HDR variables, Proton 11's release date and the
+  Steam news posts (also rendered by JavaScript).
+- **The old copy:** the owner's claude.ai skill `linux-gaming` has this skill's name. This
+  session's synced copies don't include it, so what depends on it couldn't be searched, and the
+  old `linux-troubleshooting` and `log-parser` gaming material couldn't be read. The merge waits
+  for the owner to delete the old copy (`docs/authoring-a-skill.md`, item 12).
+- **Review, against `docs/authoring-a-skill.md`:** facts in our own words with short quotes;
+  commands are ours and pass `--examples`; 15,900 characters; the router row and scope line
+  name it; the description at 245 characters; seven trigger evaluations.
+- **Not run:** `--triggers linux-gaming`, by hand only.
+
 ## 2026-12-02 — R19 and R15b filed, and R19b for what R19 didn't reach
 
 - **Asked, by the owner:** to run R19 and R15b (2026-12-02), to replace the old claude.ai skills

@@ -8,6 +8,11 @@ Notable changes to this repository. The format follows
 
 ### Added
 
+- `linux-gaming`, a new skill in a new plugin, `personal`, with its module `linux-gaming`:
+  Proton, Proton Experimental and GE-Proton chosen per game, ProtonDB and Steam Deck ratings,
+  anti-cheat, Bazzite's images, updates and rollback, ntsync, Lutris, Heroic and Bottles,
+  gamescope and MangoHud, and documented fixes for common problems. Built from R15b, with every
+  fact found again at a primary source.
 - Research results R19 and R15b, filed with their checks, and prompt R19b. R19 covers REST
   design, API specifications and API security for `api-patterns`; R15b covers Linux gaming,
   Kubernetes, infrastructure as code and cloud baselines. R19b asks what R19 didn't cover, for
