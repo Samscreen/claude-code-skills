@@ -6,6 +6,14 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- `business-apps`' `google-sheets-and-apps-script`, built from R16c: the 20 million cell limit,
+  closed ranges over whole columns, named functions, `LET`, `LAMBDA`, `XLOOKUP` and `QUERY`,
+  `IMPORTRANGE`, protection that isn't security, Gemini's `AI()` function, V8 and the contested
+  state of Rhino, the 6-minute and 30-second limits, triggers, scopes, the admin switch, `clasp`
+  3.x, and moving workbooks between Sheets and Excel.
+
 ## [0.1.47] - 2026-12-03
 
 ### Added

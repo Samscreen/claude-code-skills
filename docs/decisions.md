@@ -6,6 +6,48 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-03 — `business-apps`' `google-sheets-and-apps-script`, built from R16c
+
+- **Asked, by the owner:** "Both, Sheets first", of the spreadsheet modules; "run R16c" for them
+  (2026-12-03); and "id like to do as many as we can right now" (2026-12-03).
+- **Built from:** R16c's Google Sheets, Apps Script and moving-between sections and its facts
+  table, as leads (`research/runs/2026-12-03-R16c-spreadsheets-and-office-scripting.md`, filed
+  in #250). Each claim used was found again at Google's Apps Script docs, Docs Editors and Drive
+  help, Workspace Updates, the Workspace admin help, the `clasp` README and npm, and Microsoft's
+  pages. `.xlsx` from code stays with `excel-master`, Excel layout with the planned
+  `excel-modeling`, and Office Scripts with the planned `office-scripts-and-add-ins`, which the
+  module names rather than repeats. The skill's description now names Google Sheets and Apps
+  Script, at 244 characters.
+- **Sources:** 21 facts, each quote found at its source on 2026-12-03 by `facts.verify`.
+  support.google.com answered the repository's fetcher this time, so every quote R16c took
+  through a fetch tool was found again in the page itself.
+- **Found while checking:**
+  - Google's own custom-functions guide recommends named functions first, as they need no
+    authorization and use no quota; R16c didn't report it. It backs the module's rule 4.
+  - Microsoft's migration page has an `IMPORTRANGE` heading whose text repeats the one for
+    `IMPORTHTML`, pointing at its article on repairing workbook links. R16c's "no direct
+    equivalent" stands; the module says to rebuild it as a workbook link.
+  - R16c's 18,278-column cap has no primary source, as R16c said, so the module leaves it out
+    rather than call it gone.
+  - R16c's Panko figures are on Panko's own site, dated 2014, which summarizes others' studies.
+    The module uses two of them, as a direction and not a rate.
+  - The rest held: the 20 million cell limit, `AI()`'s limits, the Rhino pages disagreeing, the
+    core service and data regions, the admin switch, `clasp` 3.4.1 needing Node.js 20, and the
+    Macro Converter's editions.
+- **Review, against `docs/authoring-a-skill.md`:** facts in our own words with short quotes,
+  Google's support and blog pages and Microsoft's being quoted only briefly; the Apps Script
+  example ours, syntax-checked with Node.js 22 and run there against stand-ins for
+  `SpreadsheetApp`, `PropertiesService` and `LockService`, including a run that stops and
+  resumes, but not yet in Apps Script, which the module says; 15,939 characters; a router row;
+  seven trigger evaluations, two near misses naming `excel-master` and `excel-modeling`.
+  `Google`, `Sheets` and `Apps Script` join the repository's Vale vocabulary, so the module's
+  headings pass the sentence-case rule. Vale wasn't run here; CI's `prose` check runs it.
+- **The old copy:** none. No old skill on the owner's account has this name, and the roadmap's
+  *Rebuilding the owner's older skills* maps none here: its `excel-master` maps to the Excel
+  modules. The synced skills in this session include Anthropic's `google-workspace`, which edits
+  Google files through a connector, a neighbor rather than an old copy.
+- **Not run:** `--triggers google-sheets-and-apps-script`, by hand only.
+
 ## 2026-12-03 — `coding`'s `go-coding` and `rust-coding`, built from R25
 
 - **Asked, by the owner:** "id like to do as many as we can right now" (2026-12-03), of the

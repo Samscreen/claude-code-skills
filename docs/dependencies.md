@@ -19,7 +19,7 @@ freshness run and the release workflow both run it.
 | `standards` | 0.1.47 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.2 |
 | `engineering` | 0.1.47 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-01 |
 | `engineering` | 0.1.47 | Apache-2.0 | `architecture` | reviewed 2026-12-03 |
-| `engineering` | 0.1.47 | Apache-2.0 | `business-apps` | reviewed 2026-11-26 |
+| `engineering` | 0.1.47 | Apache-2.0 | `business-apps` | reviewed 2026-12-03 |
 | `engineering` | 0.1.47 | Apache-2.0 | `coding` | reviewed 2026-12-03 |
 | `engineering` | 0.1.47 | Apache-2.0 | `data` | reviewed 2026-12-03 |
 | `engineering` | 0.1.47 | Apache-2.0 | `git-workflows` | reviewed 2026-11-30 |
@@ -37,8 +37,8 @@ freshness run and the release workflow both run it.
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 259 |
-| JSON | 109 |
+| Markdown | 260 |
+| JSON | 110 |
 | Python | 66 |
 | YAML | 25 |
 | Shell | 4 |
@@ -221,19 +221,25 @@ again.
 | `architecture` | www.domainlanguage.com | 1 |
 | `architecture` | www.thoughtworks.com | 1 |
 | `business-apps` | help.solidworks.com | 13 |
-| `business-apps` | learn.microsoft.com | 10 |
-| `business-apps` | support.microsoft.com | 7 |
+| `business-apps` | learn.microsoft.com | 11 |
+| `business-apps` | developers.google.com | 9 |
+| `business-apps` | support.microsoft.com | 8 |
+| `business-apps` | support.google.com | 7 |
 | `business-apps` | www.epiusers.help | 7 |
 | `business-apps` | www.epicor.com | 5 |
 | `business-apps` | xlsxwriter.readthedocs.io | 5 |
 | `business-apps` | pypi.org | 4 |
-| `business-apps` | raw.githubusercontent.com | 2 |
+| `business-apps` | raw.githubusercontent.com | 3 |
 | `business-apps` | api.libreoffice.org | 1 |
 | `business-apps` | committee.iso.org | 1 |
 | `business-apps` | help.libreoffice.org | 1 |
+| `business-apps` | knowledge.workspace.google.com | 1 |
 | `business-apps` | openpyxl.readthedocs.io | 1 |
 | `business-apps` | owasp.org | 1 |
 | `business-apps` | pandas.pydata.org | 1 |
+| `business-apps` | panko.com | 1 |
+| `business-apps` | registry.npmjs.org | 1 |
+| `business-apps` | workspaceupdates.googleblog.com | 1 |
 | `coding` | learn.microsoft.com | 95 |
 | `coding` | docs.python.org | 38 |
 | `coding` | raw.githubusercontent.com | 36 |
