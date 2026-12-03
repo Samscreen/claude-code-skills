@@ -44,9 +44,14 @@ the last section lists each that still stands or is cited.
 - **The old copies:** the owner's claude.ai skills `go-coding` and `rust-coding` have these
   modules' names. This session's synced copies include neither, so what depends on them
   couldn't be searched; the decision of 2026-11-11 records that the old `go-coding` names
-  `testing-patterns` and the old `rust-coding` has a file named `error-handling`. The merge
-  waits for the owner to delete both (`docs/authoring-a-skill.md`, item 12).
+  `testing-patterns` and the old `rust-coding` has a file named `error-handling`. The owner
+  asked for the merge before deleting them ("can you merge?", 2026-12-03), so both are deleted
+  after it (`docs/authoring-a-skill.md`, item 12).
 - **Not run:** `--triggers go-coding` and `--triggers rust-coding`, by hand only.
+- **Released as 0.1.47,** with `php-coding` and `ruby-coding` (#244), `data`'s `sql-craftsman`
+  (#243), `architecture-and-design` (#242), lessons L59 to L79 (#241), R13, R14, R19b and R25
+  filed (#239, #240) and the upkeep (#238). `src/skillcheck/core/` is unchanged since 0.1.45,
+  so that release's mutation run stands.
 
 ## 2026-12-03 — `coding`'s `php-coding` and `ruby-coding`, built from R13
 

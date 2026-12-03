@@ -6,6 +6,8 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.47] - 2026-12-03
+
 ### Added
 
 - `coding`'s `php-coding` and `ruby-coding`, built from R13. PHP: branches to 8.6 with 8.2's
