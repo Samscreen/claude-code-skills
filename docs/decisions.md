@@ -6,6 +6,51 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-03 — `business-apps`' `office-scripts-and-add-ins`, built from R16c
+
+- **Asked, by the owner:** "id like to do as many as we can right now" (2026-12-03), and "build
+  Excel" (2026-12-03).
+- **Built from:** R16c's Office Scripts and add-ins section, its corrections C6 and its facts
+  F49 to F56, as leads (`research/runs/2026-12-03-R16c-spreadsheets-and-office-scripting.md`).
+  Each claim used was found again at Microsoft Learn's Office Scripts and Office Add-ins docs,
+  the Excel requirement sets page, the Microsoft 365 admin docs and the npm registry. VBA and
+  Python in Excel stay with `coding`'s `vba-coding`, whose facts the module names by ID;
+  `.xlsx` from code with `excel-master`; Power Query with `power-query-and-dax`; formulas typed
+  by hand with `excel-modeling`. The skill's description, at 244 characters, is unchanged: it
+  names Excel already, and there was no room. The scope line names Office Scripts and add-ins.
+- **Sources:** 18 facts, each quote found at its source on 2026-12-03 by `facts.verify`.
+- **Found while checking:**
+  - Microsoft's admin page gives two deadlines for moving the Office Scripts settings to the
+    Cloud Policy service, October 20 and October 27, 2025; R16c reported only the second. The
+    same page says settings not moved by then went back to on, which R16c didn't report and
+    which the module's rule 8 rests on.
+  - Microsoft's pages disagree on scheduling: the overview says it's "temporarily disabled",
+    and the Power Automate page's tip still says to use it. The module follows the overview.
+  - R16c didn't record where a unified-manifest add-in installs: Microsoft 365 on Windows 2501
+    or later, Mac 16.103 or later and the web, not perpetual Office or mobile, so an add-in for
+    those needs the XML manifest too. Nor that volume-licensed Office 2024 stops at ExcelApi
+    1.17, or that sovereign and government clouds have no Integrated apps portal.
+  - The flow troubleshooting page, which R16c didn't read, says scripts in flows run in UTC,
+    that refreshes do nothing there, and that a changed signature needs a new action.
+  - The rest held: the platforms and Windows 2210, the flow limits, `fetch` failing in flows
+    and from SharePoint, ExcelApi 1.21, custom functions' platforms and `#BUSY!`, and the
+    Integrated apps route for unified add-ins.
+- **Review, against `docs/authoring-a-skill.md`:** facts in our own words with short quotes;
+  the Office docs are CC BY 4.0 with code under MIT, and the examples are ours, not adapted;
+  the requirement sets and admin pages quoted only briefly. The two TypeScript examples were
+  type-checked with `tsc` 6.0.2 in strict mode against stand-in declarations for `ExcelScript`
+  and `CustomFunctions`, never run in Excel, which the module says. 15,878 characters; a router
+  row; seven trigger evaluations, two near misses naming `vba-coding` and
+  `google-sheets-and-apps-script`. `Office Scripts` joins the repository's Vale vocabulary, so
+  the module's title passes the sentence-case rule; Vale 3.29.0 reports nothing on the module
+  and the router.
+- **Noticed, not changed:** `coding`'s `vba-coding` says Office Scripts and add-ins are
+  `excel-master`'s. They're this module's now; that line belongs to a change to `vba-coding`.
+- **The old copy:** none. The roadmap's *Rebuilding the owner's older skills* maps no old skill
+  here: its `excel-master` maps to the Excel modules, and no other old skill covers Office
+  Scripts or add-ins.
+- **Not run:** `--triggers office-scripts-and-add-ins`, by hand only.
+
 ## 2026-12-03 — The catalog owner's report address isn't test data
 
 - **Found:** pinning 0.1.48 in the private companion, its catalog's `owner` named the real
