@@ -6,6 +6,24 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-03 — R13 and R25 filed
+
+- **Asked, by the owner:** "you run R19b R25 R13 R14" (2026-12-03).
+- **Checked:** 6 of R13's primary claims and 7 of R25's, each at its source on 2026-12-03; all
+  held. R25's C++26 ballot findings rest on secondary sources and weren't checked. The rest are
+  checked when the modules are built.
+- **What they reach:** R13 is enough for `php-coding` and `ruby-coding`, then `java-coding` and
+  `kotlin-coding`; R25 for `go-coding` and `rust-coding`, with `cpp-coding` thinner while C++26
+  is unpublished.
+- **Found against the standard:** its Rust row names 1.99.1 as current (1.100.1 since
+  2026-11-27), and says `Cargo.lock` is committed for libraries too, where Cargo's own advice
+  since 2023 is to do what is best for the project. The standard changes only by an approved
+  proposal, so these are reported to the owner, not applied.
+- **Licenses that bind the modules:** the C++ Core Guidelines allow only personal or internal
+  business use, so rule titles are quoted briefly and nothing is adapted; golangci-lint's docs
+  are GPL-3.0, so they are paraphrased; OpenRewrite's Java migration recipes are under the
+  Moderne Source Available License, which the module states.
+
 ## 2026-12-03 — R14 and R19b filed
 
 - **Asked, by the owner:** "you run R19b R25 R13 R14" (2026-12-03), in this session rather

@@ -11,6 +11,8 @@ Notable changes to this repository. The format follows
 - Research results R14, on data and SQL, and R19b, on architecture, planning with AI agents,
   contracts and refactoring, filed with their checks. They unblock the `data` skill and
   `architecture-and-design`.
+- Research results R13, on Java, Kotlin, PHP, Ruby and Perl, and R25, on Go, Rust and C++,
+  filed with their checks. They unblock the language modules in `coding`.
 
 ### Changed
 

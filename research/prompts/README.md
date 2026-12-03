@@ -1,7 +1,7 @@
 # Research runs
 
-Sixty-three prompts, one file each. Of those, 20 are still to run and are marked `not run`; the
-other 43 link their filed result in the Result column. R24 and R21b, which unblocked
+Sixty-three prompts, one file each. Of those, 18 are still to run and are marked `not run`; the
+other 45 link their filed result in the Result column. R24 and R21b, which unblocked
 `supply-chain-security`, are in, and so are R31, R31b and R32, which unblock `model-choice`,
 `agent-harness` and `multimodal-pipelines` (the owner, 2026-12-01). Then the rest of priority 1,
 several at a time in separate chats (the owner, 2026-11-16). Each file is the whole prompt:
@@ -40,7 +40,7 @@ How to save a report and send it back is in [Taking in a result](../README.md#ta
 | R11b | 2 | [R11b-csharp-powershell-and-windows-server-follow-up.md](R11b-csharp-powershell-and-windows-server-follow-up.md) | C#, PowerShell and Windows Server, what R11 didn't reach | windows-admin, powershell-scripts, csharp-coding | not run |
 | R12 | 1 | [R12-c-and-meson.md](R12-c-and-meson.md) | C built with Meson: standards, compilers, warnings, hardening, sanitizers, static analysis, Meson itself, and C security | c (`c-coding` and `c-security`), and the standard's C with Meson rows | [2026-10-27](../runs/2026-10-27-R12-c-and-meson.md) |
 | R12b | 1 | [R12b-c-built-with-meson-follow-up.md](R12b-c-built-with-meson-follow-up.md) | C built with Meson, what R12 didn't reach | c-build, c-coding, c-security, testing-patterns | not run |
-| R13 | 3 | [R13-java-kotlin-php-ruby-perl.md](R13-java-kotlin-php-ruby-perl.md) | Java, Kotlin, PHP, Ruby and Perl | java-coding, kotlin-coding, php-coding, ruby-coding, and legacy-languages (Perl, PHP 5-7, Java 8) | not run |
+| R13 | 3 | [R13-java-kotlin-php-ruby-perl.md](R13-java-kotlin-php-ruby-perl.md) | Java, Kotlin, PHP, Ruby and Perl | java-coding, kotlin-coding, php-coding, ruby-coding, and legacy-languages (Perl, PHP 5-7, Java 8) | [2026-12-03](../runs/2026-12-03-R13-java-kotlin-php-ruby-perl.md) |
 | R14 | 2 | [R14-data-sql.md](R14-data-sql.md) | Data and SQL | sql-craftsman, epicor-kinetic (SQL Server), excel-master (data connections) | [2026-12-03](../runs/2026-12-03-R14-data-sql.md) |
 | R15 | 3 | [R15-shell-config-containers-linux-cloud.md](R15-shell-config-containers-linux-cloud.md) | Shell, configuration formats, containers, Kubernetes, infrastructure as code, Linux, networking and cloud | shell, config-formats, containers, kubernetes, infrastructure-as-code, cloud, linux, networking-security, linux-gaming | [2026-10-26](../runs/2026-10-26-R15-shell-config-containers-linux-cloud.md) |
 | R15b | 1 | [R15b-linux-gaming-kubernetes-iac-and-cloud-follow-up.md](R15b-linux-gaming-kubernetes-iac-and-cloud-follow-up.md) | Linux gaming, Kubernetes, infrastructure as code and cloud, what R15 didn't reach | linux-gaming, kubernetes, infrastructure-as-code, cloud | [2026-12-02](../runs/2026-12-02-R15b-linux-gaming-kubernetes-iac-and-cloud-follow-up.md) |
@@ -61,7 +61,7 @@ How to save a report and send it back is in [Taking in a result](../README.md#ta
 | R23c | 2 | [R23c-human-factors-second-follow-up.md](R23c-human-factors-second-follow-up.md) | Human factors, what R23b didn't reach: cross-cultural replications, cognitive task analysis, what shortens the dip, deterministic-people plans in their authors' words, familiarity in redesigns | human-factors, optimization-and-scheduling | [2026-11-16](../runs/2026-11-16-R23c-human-factors-second.md) |
 | R23d | 2 | [R23d-people-and-plans-follow-up.md](R23d-people-and-plans-follow-up.md) | People and plans, what R23c and R28c didn't reach | human-factors, studying-work, cognitive-task-analysis, optimization-and-scheduling, rosters-and-replanning, plan-checking | not run |
 | R24 | 1 | [R24-installs-provenance-registries.md](R24-installs-provenance-registries.md) | Supply chain: installing, verifying, publishing and scanning | supply-chain-security, keeping-current, ci-cd, and the install advice in every language skill | [2026-11-30](../runs/2026-11-30-R24-installs-provenance-registries.md) |
-| R25 | 3 | [R25-go-rust-cpp.md](R25-go-rust-cpp.md) | Go, Rust and C++, split from R12 | go-coding, rust-coding, cpp-coding, and legacy-languages (C++98) | not run |
+| R25 | 3 | [R25-go-rust-cpp.md](R25-go-rust-cpp.md) | Go, Rust and C++, split from R12 | go-coding, rust-coding, cpp-coding, and legacy-languages (C++98) | [2026-12-03](../runs/2026-12-03-R25-go-rust-cpp.md) |
 | R26 | 2 | [R26-review-loops.md](R26-review-loops.md) | Agents reviewing each other's work: published practice on multi-agent review, AI code review, human review that carries over, contracts between codebases, turn-taking and stopping | review-loops | [2026-11-10](../runs/2026-11-10-R26-review-loops.md) |
 | R27 | 2 | [R27-user-experience.md](R27-user-experience.md) | User experience: heuristic review, windows and dialogs, settings and options, status and feedback, testing a GUI by machine and with people | user-experience (usability-review, windows-and-dialogs, settings-and-options, gui-testing), accessibility (basics) | [2026-11-10](../runs/2026-11-10-R27-user-experience.md) |
 | R27b | 2 | [R27b-user-experience-follow-up.md](R27b-user-experience-follow-up.md) | User experience, what R27 didn't reach | user-experience | not run |
