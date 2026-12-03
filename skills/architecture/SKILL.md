@@ -1,6 +1,6 @@
 ---
 name: architecture
-description: "Project layout and API design: where files go, naming, monorepos, moving files; REST, OpenAPI, GraphQL, gRPC, versioning, webhooks, OAuth. Read it before laying out or reorganizing a codebase or designing an API, and before any question on either."
+description: "Layout, design and APIs: where files go, monorepos, boundaries, decision records, C4, plans, refactoring; REST, OpenAPI, GraphQL, gRPC, versioning, OAuth. Read it before designing or reorganizing code or an API, and before any question on one."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-03"
@@ -11,11 +11,11 @@ metadata:
 **This page is an index. Before you answer, use the Read tool on the module file below that fits the request** (`references/<module>.md`, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
 
 How a codebase is arranged so the next person can find things and change them: its layout,
-where each kind of file goes, when to split or merge repositories, and the APIs its parts and
-other programs call. The standard rules on a repository's root files and layouts by project
-shape (*Project shapes and layout*); this skill cites it and covers the choices it leaves.
-Legacy modernization and design principles are planned modules (`legacy-modernization`,
-`architecture-and-design`), waiting for research.
+where each kind of file goes, when to split or merge repositories, the APIs its parts and other
+programs call, and its design: boundaries, decisions, diagrams, plans and refactoring. The
+standard rules on a repository's root files and layouts by project shape (*Project shapes and
+layout*); this skill cites it and covers the choices it leaves. Legacy modernization is a
+planned module (`legacy-modernization`), waiting for research.
 
 ## What applies to every module
 
@@ -34,6 +34,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 |---|---|
 | [`repo-structure`](references/repo-structure.md) | Layouts by project type and ecosystem, where tests and each kind of file go, feature or layer folders, naming files and folders, monorepo or several repositories, and moving files without losing history |
 | [`api-patterns`](references/api-patterns.md) | Designing or reviewing an API: resource names, idempotency and QUERY, status codes, pagination, versioning, long-running operations, ETags, rate limits, webhooks, OpenAPI, AsyncAPI, GraphQL, gRPC, OAuth and JWTs, and changing a contract two programs share |
+| [`architecture-and-design`](references/architecture-and-design.md) | Choosing an architecture, a modular monolith or services, module boundaries and checks that enforce them, decision records, C4, arc42 and diagrams as code, planning work for an AI agent, contract tests, expand and contract, and refactoring |
 
 ## When something here is wrong
 

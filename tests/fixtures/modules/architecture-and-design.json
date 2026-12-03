@@ -1,0 +1,32 @@
+[
+  {
+    "query": "We're three developers starting a new product. Should it be microservices from day one or one app?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our modules keep importing each other's internals. How do we stop that in a Python monolith?",
+    "should_trigger": true
+  },
+  {
+    "query": "What should go in an architecture decision record, and what do we do when we reverse a decision?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should I write a detailed plan before letting Claude Code build this feature, or just let it go?",
+    "should_trigger": true
+  },
+  {
+    "query": "We need to rename a column that three services read. How do we do it without breaking them?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should our REST API put the version in the URL or in a header?",
+    "should_trigger": false,
+    "note": "api-patterns"
+  },
+  {
+    "query": "Where should the tests folder go in a Python project with a src layout?",
+    "should_trigger": false,
+    "note": "repo-structure"
+  }
+]

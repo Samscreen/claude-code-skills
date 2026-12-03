@@ -5,8 +5,8 @@ long-running operations, rate limits, webhooks, OpenAPI, GraphQL, gRPC, OAuth an
 changing a contract two programs share.
 
 Error bodies in depth are `coding`'s error-responses; sessions, passwords and authorization
-checks are `security`'s secure-coding. Boundaries, decision records and planning are the
-planned `architecture-and-design`. Epicor's REST API is `business-apps`' epicor-kinetic.
+checks are `security`'s secure-coding. Boundaries, decision records, planning and contract
+tests are `architecture-and-design`. Epicor's REST API is `business-apps`' epicor-kinetic.
 
 ## Rules
 

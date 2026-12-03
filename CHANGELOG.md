@@ -6,6 +6,15 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- `architecture`'s `architecture-and-design`, built from R19 and R19b: a modular monolith first
+  and what forces a split, with the evidence's limits stated; bounded contexts and module
+  boundaries enforced by a check in CI, with an import-linter example; fitness functions;
+  decision records by Nygard and MADR 4.0.0; C4, arc42 and diagrams as code; planning work for
+  an AI agent; consumer-driven contracts with Pact, the tolerant reader qualified by RFC 9413,
+  and expand and contract; and refactoring by Fowler's definition.
+
 ### Changed
 
 - `git-workflows`' `actions-security`: GitHub's default rule against `pull_request_target` on
