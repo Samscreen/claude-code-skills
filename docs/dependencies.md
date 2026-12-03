@@ -16,7 +16,7 @@ freshness run and the release workflow both run it.
 
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
-| `standards` | 0.1.49 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.2 |
+| `standards` | 0.1.49 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
 | `engineering` | 0.1.49 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-01 |
 | `engineering` | 0.1.49 | Apache-2.0 | `architecture` | reviewed 2026-12-03 |
 | `engineering` | 0.1.49 | Apache-2.0 | `business-apps` | reviewed 2026-12-03 |

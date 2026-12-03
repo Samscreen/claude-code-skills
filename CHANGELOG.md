@@ -16,6 +16,11 @@ Notable changes to this repository. The format follows
   (a preview), Power BI projects in git, Desktop's version, and Copilot's January 2027
   retirements.
 
+### Changed
+
+- The standard is v0.52.3: *Language toolchains*' Rust row names 1.100.1, and says what Cargo
+  says about `Cargo.lock` for libraries rather than that they must commit it (F173).
+
 ## [0.1.49] - 2026-12-03
 
 ### Fixed

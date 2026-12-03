@@ -62,7 +62,7 @@ research. These rules are that structure.
 
 | Skill | Plugin | Loads when | Status |
 |---|---|---|---|
-| `project-bootstrap-and-audit` | `standards` | Setting up, retrofitting, auditing or re-checking a repository against the standard, v0.52.2 | shipped |
+| `project-bootstrap-and-audit` | `standards` | Setting up, retrofitting, auditing or re-checking a repository against the standard, v0.52.3 | shipped |
 | `git-workflows` | `engineering` | Commits, branches, pull requests, CI, hooks, tags, changelogs and releases | shipped |
 | `house-style` | `engineering` | Writing prose, Markdown, READMEs and documentation | shipped |
 | `coding` | `engineering` | Writing, reviewing or fixing code in any language: the contract every change meets, then the language and the practice at hand | shipped |
@@ -421,6 +421,8 @@ Applied since the archive was cut:
   145K-package association with fewer vulnerabilities; approved 2026-11-30.
 - **F172, in v0.52.2:** dimension 8's hallucination rate takes the cited paper's revised 3.6% to
   5.0% of package mentions; approved 2026-12-01.
+- **F173, in v0.52.3:** *Language toolchains*' Rust row names 1.100.1 and says what Cargo says
+  about `Cargo.lock` for libraries; approved 2026-12-03.
 
 The owner asked for one more rule, researched before it's written:
 
