@@ -21,6 +21,7 @@ freshness run and the release workflow both run it.
 | `engineering` | 0.1.46 | Apache-2.0 | `architecture` | reviewed 2026-12-03 |
 | `engineering` | 0.1.46 | Apache-2.0 | `business-apps` | reviewed 2026-11-26 |
 | `engineering` | 0.1.46 | Apache-2.0 | `coding` | reviewed 2026-11-30 |
+| `engineering` | 0.1.46 | Apache-2.0 | `data` | reviewed 2026-12-03 |
 | `engineering` | 0.1.46 | Apache-2.0 | `git-workflows` | reviewed 2026-11-30 |
 | `engineering` | 0.1.46 | Apache-2.0 | `house-style` | reviewed 2026-11-30 |
 | `engineering` | 0.1.46 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
@@ -36,8 +37,8 @@ freshness run and the release workflow both run it.
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 248 |
-| JSON | 103 |
+| Markdown | 250 |
+| JSON | 104 |
 | Python | 66 |
 | YAML | 25 |
 | Shell | 4 |
@@ -338,6 +339,13 @@ again.
 | `coding` | www.vldb.org | 1 |
 | `coding` | yamllint.readthedocs.io | 1 |
 | `coding` | zod.dev | 1 |
+| `data` | learn.microsoft.com | 10 |
+| `data` | www.postgresql.org | 4 |
+| `data` | docs.sqlfluff.com | 1 |
+| `data` | duckdb.org | 1 |
+| `data` | raw.githubusercontent.com | 1 |
+| `data` | sqlite.org | 1 |
+| `data` | www.liquibase.com | 1 |
 | `git-workflows` | docs.github.com | 67 |
 | `git-workflows` | git-scm.com | 18 |
 | `git-workflows` | raw.githubusercontent.com | 10 |

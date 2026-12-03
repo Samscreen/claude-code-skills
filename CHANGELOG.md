@@ -6,6 +6,16 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- `data`, a new skill in the `engineering` plugin, with its module `sql-craftsman`: table
+  design, parameterized queries in each language, migrations applied at deploy time under a
+  login of their own, Flyway, Liquibase's change to a source-available license and EF Core
+  migrations, SQLFluff with the `tsql` dialect, indexes, window frames, SQL Server compatibility
+  levels, retries on snapshot and serialization conflicts, row-level security for tenants, and
+  encrypted connections. SQL Server first, PostgreSQL second, SQLite and DuckDB where they
+  differ. Built from R14, with every fact found again at a primary source.
+
 ### Changed
 
 - `git-workflows`' `actions-security`: GitHub's default rule against `pull_request_target` on

@@ -6,6 +6,49 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-03 — `data` and its `sql-craftsman`, built from R14
+
+- **Asked, by the owner:** "id like to do as many as we can right now" (2026-12-03), of the
+  planned modules with research filed.
+- **Built from:** R14, `research/runs/2026-12-03-R14-data-sql.md` (filed in pull request #239),
+  as leads. A new skill in the `engineering` plugin, as `ROADMAP.md` planned, Apache-2.0, at the
+  plugin's version. `.claude/settings.json` gains only its `skillOverrides` line. The module
+  names `coding`'s `cs-sql-params` and `js-sql-params` rather than repeating them, and points to
+  `epicor-kinetic` for BAQs and company filters.
+- **Sources:** 19 facts, each quote found at its source on 2026-12-03: Microsoft Learn's T-SQL,
+  SqlClient, ODBC, EF Core and lifecycle pages, the PostgreSQL documentation and versioning
+  page, SQLite's and DuckDB's documentation, SQLFluff's dialect list, Flyway's license file and
+  Liquibase's announcement.
+- **Found while checking:**
+  - Microsoft Learn's SqlClient lifecycle page now lists 8.0 (released 2026-11-26, short-term
+    support), so R14's "Learn still names 7.1.2" no longer holds; the fact cites Learn, not the
+    NuGet registry.
+  - R14 sourced PostgreSQL's row-level security bypass to an Azure architecture page; the
+    PostgreSQL documentation states it, and the module cites that.
+  - R14 found the retry rule for snapshot conflicts in the row-versioning guide; SqlClient's
+    retry page adds that the whole transaction is retried, not the statement.
+  - R14 gave SQLite and DuckDB versions only; their own documentation gives the differences the
+    module uses: SQLite's foreign keys are off on each connection, and one DuckDB process
+    writes a file.
+  - SQLFluff 4.5.0's identifier rule fails Microsoft-style PascalCase names under its default
+    policy, so the module's `.sqlfluff` sets `pascal` and ignores system names. Both SQL
+    examples pass `sqlfluff lint` 4.5.0 with that file.
+  - Maven Central answered 429, so Flyway's license is cited from its repository's license
+    file, not R14's parent POM.
+- **Left out:** R14's mistakes of AI assistants rest on one arXiv paper (secondary); the module
+  lists the mistakes against the Microsoft or PostgreSQL page that defines the right behavior,
+  with no claim about how often assistants make them. Also left out: the PostgreSQL wiki's
+  advice (community-edited), data formats, validation libraries and ORMs (a later module), and
+  deadlock handling, statistics upkeep and zero-downtime migrations, which R14 didn't cover; the
+  module says so.
+- **The old copy:** the owner's claude.ai skill `sql-craftsman` is this module's predecessor.
+  This session's synced copies don't include it, so what depends on it couldn't be searched.
+  The owner deletes the old copy once this merges (`docs/authoring-a-skill.md`, item 12).
+- **Review, against `docs/authoring-a-skill.md`:** facts in our own words with short quotes;
+  the examples are ours; 15,962 characters; the router row and scope line name it; the
+  description at 242 characters; seven trigger evaluations.
+- **Not run:** `--triggers sql-craftsman`, by hand only.
+
 ## 2026-12-03 — `linux-gaming`'s `linux-gaming`, built from R15b
 
 - **Asked, by the owner:** "id like to do as many as we can right now" (2026-12-03), of the
