@@ -1,0 +1,32 @@
+[
+  {
+    "query": "My running total in SQL Server jumps when two orders have the same date. What's wrong with SUM() OVER (ORDER BY OrderDate)?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should our .NET app apply EF Core migrations when it starts up, or is there a better way to roll out schema changes?",
+    "should_trigger": true
+  },
+  {
+    "query": "GENERATE_SERIES says it isn't a recognized function on our SQL Server 2022 box. Why?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I stop one customer seeing another customer's rows in a shared PostgreSQL table?",
+    "should_trigger": true
+  },
+  {
+    "query": "We get error 3960 under snapshot isolation now and then. How should the app handle it?",
+    "should_trigger": true
+  },
+  {
+    "query": "Write a BAQ in Epicor Kinetic that lists open sales orders for the current company.",
+    "should_trigger": false,
+    "note": "epicor-kinetic"
+  },
+  {
+    "query": "Is cursor.execute(f\"SELECT * FROM users WHERE name = '{name}'\") with sqlite3 in my Flask app a security problem, and what about pickle.loads on uploaded files?",
+    "should_trigger": false,
+    "note": "python-security"
+  }
+]

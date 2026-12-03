@@ -92,6 +92,96 @@ the last section lists each that still stands or is cited.
   old copy of either module is in this session's `~/.claude/skills/synced/`.
 - **Not run:** `--triggers php-coding` and `--triggers ruby-coding`, by hand only.
 
+## 2026-12-03 — `data` and its `sql-craftsman`, built from R14
+
+- **Asked, by the owner:** "id like to do as many as we can right now" (2026-12-03), of the
+  planned modules with research filed.
+- **Built from:** R14, `research/runs/2026-12-03-R14-data-sql.md` (filed in pull request #239),
+  as leads. A new skill in the `engineering` plugin, as `ROADMAP.md` planned, Apache-2.0, at the
+  plugin's version. `.claude/settings.json` gains only its `skillOverrides` line. The module
+  names `coding`'s `cs-sql-params` and `js-sql-params` rather than repeating them, and points to
+  `epicor-kinetic` for BAQs and company filters.
+- **Sources:** 19 facts, each quote found at its source on 2026-12-03: Microsoft Learn's T-SQL,
+  SqlClient, ODBC, EF Core and lifecycle pages, the PostgreSQL documentation and versioning
+  page, SQLite's and DuckDB's documentation, SQLFluff's dialect list, Flyway's license file and
+  Liquibase's announcement.
+- **Found while checking:**
+  - Microsoft Learn's SqlClient lifecycle page now lists 8.0 (released 2026-11-26, short-term
+    support), so R14's "Learn still names 7.1.2" no longer holds; the fact cites Learn, not the
+    NuGet registry.
+  - R14 sourced PostgreSQL's row-level security bypass to an Azure architecture page; the
+    PostgreSQL documentation states it, and the module cites that.
+  - R14 found the retry rule for snapshot conflicts in the row-versioning guide; SqlClient's
+    retry page adds that the whole transaction is retried, not the statement.
+  - R14 gave SQLite and DuckDB versions only; their own documentation gives the differences the
+    module uses: SQLite's foreign keys are off on each connection, and one DuckDB process
+    writes a file.
+  - SQLFluff 4.5.0's identifier rule fails Microsoft-style PascalCase names under its default
+    policy, so the module's `.sqlfluff` sets `pascal` and ignores system names. Both SQL
+    examples pass `sqlfluff lint` 4.5.0 with that file.
+  - Maven Central answered 429, so Flyway's license is cited from its repository's license
+    file, not R14's parent POM.
+- **Left out:** R14's mistakes of AI assistants rest on one arXiv paper (secondary); the module
+  lists the mistakes against the Microsoft or PostgreSQL page that defines the right behavior,
+  with no claim about how often assistants make them. Also left out: the PostgreSQL wiki's
+  advice (community-edited), data formats, validation libraries and ORMs (a later module), and
+  deadlock handling, statistics upkeep and zero-downtime migrations, which R14 didn't cover; the
+  module says so.
+- **The old copy:** the owner's claude.ai skill `sql-craftsman` is this module's predecessor.
+  This session's synced copies don't include it, so what depends on it couldn't be searched.
+  The owner deletes the old copy once this merges (`docs/authoring-a-skill.md`, item 12).
+- **Review, against `docs/authoring-a-skill.md`:** facts in our own words with short quotes;
+  the examples are ours; 15,962 characters; the router row and scope line name it; the
+  description at 242 characters; seven trigger evaluations.
+- **Not run:** `--triggers sql-craftsman`, by hand only.
+
+## 2026-12-03 — `architecture`'s `architecture-and-design`, built from R19b
+
+- **Asked, by the owner:** "id like to do as many as we can right now" (2026-12-03), of the
+  planned modules with research filed.
+- **Built from:** R19b
+  (`research/runs/2026-12-03-R19b-architecture-planning-and-contracts.md`, filed in pull
+  request #239) and R19's MADR finding
+  (`research/runs/2026-12-02-R19-architecture-api-planning-optimization.md`), as leads. Each
+  fact was found again at a primary source: martinfowler.com, Microsoft's Azure Architecture
+  Center, DORA, Evans' DDD Reference, c4model.com, arc42.org, MADR, Nygard's post, the
+  projects' own READMEs and docs, the two arXiv abstracts, the HotOS '23 paper, Anthropic's
+  and Claude Code's pages, the Thoughtworks Radar, docs.pact.io and RFC 9413. It cites the
+  standard's *The decisions inside the shape*, *Project shapes and layout* and dimension 10
+  rather than restating them, and names `tp-pact`, `cicd-parallel-change`, `api-protobuf` and
+  `docs-github-diagrams` rather than repeating them.
+- **Sources:** 21 new facts, each quote found at its source on 2026-12-03. Two rest on PDFs,
+  the DDD Reference and the HotOS paper, whose quotes were found with `pdftotext`; the
+  freshness check reads them by hand.
+- **Found while checking:**
+  - The arXiv 2609.20804 figures R19b quotes (11.6 points for the weaker model, about 30%
+    cheaper for the stronger) aren't on the abstract page it cites; the module states the
+    abstract's own finding and gives no number.
+  - Service Weaver's README plans the archive for 2025-06-06; R19b's 2026-03-04 comes from
+    GitHub's banner, which answers 403 here. Structurizr Lite's README says it gets no more
+    updates but gives no archive date, and the docs list binaries at v2026.09.19, not R19b's
+    v2026.10.26. The module gives neither date nor version, and leaves Service Weaver out.
+  - The fitness-function definition R19b quotes came through InfoQ, a secondary source; the
+    book's own site says only "with as much automation as possible", which the module uses.
+  - C4's "No, particularly for long-lived documentation" is on the code diagram page, not its
+    FAQ. Every quote R19b marked "(fetch)" that the module uses was found word for word.
+  - Packwerk, which Shopify's 2020 post planned to open-source, has its own public README.
+- **Left out, for the 16,000-character budget:** the Well-Architected pillars and AWS's
+  2026-11-16 restructure, hexagonal and clean architecture (no measured outcome found), METR's
+  productivity studies, Prime Video's case (secondary only), the planning papers before 2026,
+  and tool versions. R19b's API findings (filters, CORS, API keys, AIPs) are `api-patterns`'
+  to take in, and differential property tests are `testing`'s.
+- **The old copy:** `ROADMAP.md` gives the old claude.ai skill `code-standards` five new homes,
+  and this module is the last of them. It isn't among this session's synced copies, as the
+  2026-10-16 entry found, so nothing that depends on it could be searched. The owner deletes
+  the old copy once this merges (`docs/authoring-a-skill.md`, item 12).
+- **Review, against `docs/authoring-a-skill.md`:** facts in our own words with short quotes;
+  arc42 named and linked, none of its text adapted; Fowler's site quoted briefly; the
+  import-linter contract is ours, run against a sample package, and passes `--examples`;
+  15,886 characters; the router row, scope line and description name it, the description at
+  243 characters; seven trigger evaluations; `api-patterns` now names it without "planned".
+- **Not run:** `--triggers architecture-and-design`, by hand only.
+
 ## 2026-12-03 — Lessons L59 to L79 taken in
 
 - **Asked, by the owner:** "do A" (2026-12-03): take in every lesson in `ROADMAP.md` marked

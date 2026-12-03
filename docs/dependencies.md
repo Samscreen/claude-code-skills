@@ -21,6 +21,7 @@ freshness run and the release workflow both run it.
 | `engineering` | 0.1.46 | Apache-2.0 | `architecture` | reviewed 2026-12-03 |
 | `engineering` | 0.1.46 | Apache-2.0 | `business-apps` | reviewed 2026-11-26 |
 | `engineering` | 0.1.46 | Apache-2.0 | `coding` | reviewed 2026-12-03 |
+| `engineering` | 0.1.46 | Apache-2.0 | `data` | reviewed 2026-12-03 |
 | `engineering` | 0.1.46 | Apache-2.0 | `git-workflows` | reviewed 2026-11-30 |
 | `engineering` | 0.1.46 | Apache-2.0 | `house-style` | reviewed 2026-11-30 |
 | `engineering` | 0.1.46 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
@@ -36,8 +37,8 @@ freshness run and the release workflow both run it.
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 256 |
-| JSON | 107 |
+| Markdown | 259 |
+| JSON | 109 |
 | Python | 66 |
 | YAML | 25 |
 | Shell | 4 |
@@ -170,36 +171,55 @@ again.
 | `agent-engineering` | support.claude.com | 1 |
 | `agent-engineering` | www.anthropic.com | 1 |
 | `agent-engineering` | www.legislation.gov.uk | 1 |
-| `architecture` | www.rfc-editor.org | 5 |
+| `architecture` | raw.githubusercontent.com | 6 |
+| `architecture` | www.rfc-editor.org | 6 |
 | `architecture` | datatracker.ietf.org | 4 |
-| `architecture` | learn.microsoft.com | 3 |
-| `architecture` | raw.githubusercontent.com | 3 |
+| `architecture` | learn.microsoft.com | 4 |
+| `architecture` | martinfowler.com | 3 |
+| `architecture` | arxiv.org | 2 |
 | `architecture` | git-scm.com | 2 |
 | `architecture` | go.dev | 2 |
 | `architecture` | abseil.io | 1 |
+| `architecture` | adr.github.io | 1 |
 | `architecture` | angular.dev | 1 |
+| `architecture` | arc42.org | 1 |
 | `architecture` | buf.build | 1 |
+| `architecture` | c4model.com | 1 |
 | `architecture` | cheatsheetseries.owasp.org | 1 |
+| `architecture` | cloud.google.com | 1 |
+| `architecture` | code.claude.com | 1 |
 | `architecture` | doc.rust-lang.org | 1 |
 | `architecture` | docs.npmjs.com | 1 |
+| `architecture` | docs.pact.io | 1 |
+| `architecture` | dora.dev | 1 |
+| `architecture` | evolutionaryarchitecture.com | 1 |
 | `architecture` | github.com | 1 |
 | `architecture` | google.aip.dev | 1 |
 | `architecture` | graphql.org | 1 |
 | `architecture` | grpc.io | 1 |
 | `architecture` | json-schema.org | 1 |
+| `architecture` | kiro.dev | 1 |
 | `architecture` | learn.openapis.org | 1 |
 | `architecture` | nodejs.org | 1 |
 | `architecture` | opensource.zalando.com | 1 |
 | `architecture` | owasp.org | 1 |
 | `architecture` | packaging.python.org | 1 |
+| `architecture` | pages.cs.wisc.edu | 1 |
 | `architecture` | peps.python.org | 1 |
 | `architecture` | pkg.go.dev | 1 |
 | `architecture` | pnpm.io | 1 |
 | `architecture` | protobuf.dev | 1 |
+| `architecture` | pypi.org | 1 |
 | `architecture` | redocly.com | 1 |
+| `architecture` | shopify.engineering | 1 |
 | `architecture` | spec.graphql.org | 1 |
 | `architecture` | spec.openapis.org | 1 |
+| `architecture` | www.anthropic.com | 1 |
+| `architecture` | www.archunit.org | 1 |
 | `architecture` | www.asyncapi.com | 1 |
+| `architecture` | www.cognitect.com | 1 |
+| `architecture` | www.domainlanguage.com | 1 |
+| `architecture` | www.thoughtworks.com | 1 |
 | `business-apps` | help.solidworks.com | 13 |
 | `business-apps` | learn.microsoft.com | 10 |
 | `business-apps` | support.microsoft.com | 7 |
@@ -357,6 +377,13 @@ again.
 | `coding` | www.vldb.org | 1 |
 | `coding` | yamllint.readthedocs.io | 1 |
 | `coding` | zod.dev | 1 |
+| `data` | learn.microsoft.com | 10 |
+| `data` | www.postgresql.org | 4 |
+| `data` | docs.sqlfluff.com | 1 |
+| `data` | duckdb.org | 1 |
+| `data` | raw.githubusercontent.com | 1 |
+| `data` | sqlite.org | 1 |
+| `data` | www.liquibase.com | 1 |
 | `git-workflows` | docs.github.com | 67 |
 | `git-workflows` | git-scm.com | 18 |
 | `git-workflows` | raw.githubusercontent.com | 12 |
