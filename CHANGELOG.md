@@ -6,6 +6,13 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- `git-workflows`' `actions-security`: GitHub's default rule against `pull_request_target` on
+  public repositories with no event policy is in force since 2 December 2026, and the module
+  says so instead of warning ahead of it.
+- The build requires `uv_build` 0.13.10 or later, Dependabot's #231.
+
 ## [0.1.46] - 2026-12-03
 
 ### Added

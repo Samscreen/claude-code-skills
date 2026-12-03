@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:aa21df30-6682-5149-be07-949d2481f4fe",
+  "serialNumber": "urn:uuid:ec24641b-e522-5057-9ac3-d1ff8b377f9b",
   "version": 1,
   "metadata": {
     "tools": {
@@ -2709,9 +2709,9 @@
     },
     {
       "type": "library",
-      "bom-ref": "tool:uv_build@>=0.13.9,<0.14",
+      "bom-ref": "tool:uv_build@>=0.13.10,<0.14",
       "name": "uv_build",
-      "version": ">=0.13.9,<0.14",
+      "version": ">=0.13.10,<0.14",
       "properties": [
         {
           "name": "claude-code-skills:set-in",
@@ -2844,7 +2844,7 @@
         "tool:Node.js@26",
         "tool:Python@3.15",
         "tool:uv@0.13.10",
-        "tool:uv_build@>=0.13.9,<0.14"
+        "tool:uv_build@>=0.13.10,<0.14"
       ]
     },
     {
