@@ -6,6 +6,72 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-03 — `linux-gaming`'s `linux-gaming`, built from R15b
+
+- **Asked, by the owner:** "id like to do as many as we can right now" (2026-12-03), of the
+  planned modules with research filed.
+- **Built from:** R15b's section 4.1 and its facts table, as leads; R15 adds nothing on gaming.
+  A new skill in a new catalog plugin, `personal`, as `ROADMAP.md` planned, at the other
+  plugins' version, Apache-2.0. `.claude/settings.json` gains only its `skillOverrides` line.
+- **Sources:** 23 facts, each quote found at its source on 2026-12-03: Valve's Proton README,
+  changelog and Steamworks pages, GE-Proton's README, Bazzite's documentation, Bottles' and
+  DXVK's documentation, gamescope's README, Kernel Newbies and the ntsync patch series, and
+  `git ls-remote` for Proton, GE-Proton, Lutris, Heroic and Bottles. GitHub's release pages
+  answered 403 to this session, so the two release-note facts cite each page with a
+  newreleases.io copy of its text beside it, which is where the quote was found.
+- **Found while checking:**
+  - The Fedora wiki page R15b cites for ntsync is a rejected Change proposal, so it doesn't
+    show Fedora loading the module by default. Linux 6.14 is taken from Kernel Newbies.
+  - R15b found no current Lutris, Heroic or Bottles versions, only that Bazzite shipped Lutris
+    0.5.22 in March 2026; their tags give 0.5.23, 2.22.4 and 67.7.
+  - What R15b found only at secondary sources is on Valve's own pages: kernel-mode anti-cheat
+    ("Kernel-space solutions are not currently supported"), the four Deck ratings, and that
+    Deck and Steam Machine ratings are set separately. The English Steamworks page carries the
+    Easy Anti-Cheat wording R15b read in French.
+  - R15b's "not found" on how a version is forced per game is answered by GE-Proton's README
+    and Bazzite's docs; on Bottles, by its docs (Flatpak only).
+  - ntsync's large gains are the patch author's own table, against upstream Wine. No primary
+    source states the gain over Proton's fsync, so the module says why to expect less and to
+    measure, and gives no figure.
+- **Left out, with no primary source this session could read:** ProtonDB's tiers and method
+  (its site renders by JavaScript), Bazzite's current version and Fedora base, the NVIDIA
+  driver version, DXVK's version, GE-Proton's HDR variables, Proton 11's release date and the
+  Steam news posts (also rendered by JavaScript).
+- **The old copy:** the owner's claude.ai skill `linux-gaming` has this skill's name. This
+  session's synced copies don't include it, so what depends on it couldn't be searched, and the
+  old `linux-troubleshooting` and `log-parser` gaming material couldn't be read. The merge waits
+  for the owner to delete the old copy (`docs/authoring-a-skill.md`, item 12).
+- **Review, against `docs/authoring-a-skill.md`:** facts in our own words with short quotes;
+  commands are ours and pass `--examples`; 15,900 characters; the router row and scope line
+  name it; the description at 245 characters; seven trigger evaluations.
+- **Not run:** `--triggers linux-gaming`, by hand only.
+
+## 2026-12-03 — architecture's api-patterns, built from R19
+
+- **Asked, by the owner:** "id like to do as many as we can right now" (2026-12-03).
+- **Built from:** R19, with each lead found again at a primary source: RFCs and IETF drafts,
+  the OpenAPI, AsyncAPI, JSON Schema, GraphQL and Protobuf specifications, Microsoft's Azure
+  and Google's AIP guidelines, Zalando's guidelines, Standard Webhooks, OWASP, gRPC, Buf,
+  Spectral's source and Redocly's docs. Lessons L21, L22, L33 and L34 are taken in and cited.
+- **Sources:** 21 new facts, each quote found at its source on 2026-12-03, and `coding`'s
+  `eh-rfc9457` named, not repeated. Error bodies stay in `error-responses`.
+- **Found while checking:** GraphQL's latest edition is September 2026, released 2026-11-12,
+  not R19's September 2025, and a GraphQL over HTTP specification shipped the same week, with
+  its own media type. OAuth 2.1 is at draft -17, not -16. The JWT BCP's successor is in the RFC
+  Editor's queue, still unpublished. Standard Webhooks' asymmetric identifier reads `v2a` with
+  a `v1a` footnote, so the module covers symmetric signing only. R19's QUERY preflight caveat
+  rested on a blog; RFC 10008 itself states it. Spectral's 3.2 support rests on its source
+  (`oas3_2` in its formats), since its release notes are on GitHub's pages, which answer 403
+  here. Left out: Protobuf edition 2026, contested; R19's secondary claims on OpenAPI 3.2.1's
+  content and the Idempotency-Key error table's source, replaced by the draft's own text.
+- **Review, against `docs/authoring-a-skill.md`:** facts in our own words with short quotes,
+  Zalando's only briefly; the webhook receiver is ours and passes `--examples`; 15,783
+  characters; the router row, scope line and description name it, the description at 247
+  characters; seven trigger evaluations. No synced copy of the old `api-patterns` is in this
+  session's `~/.claude/skills/synced/`, so none was found to depend on it; the owner deletes
+  the old copy once this merges. Its Epicor material is `epicor-kinetic`'s.
+- **Not run:** `--triggers api-patterns`, by hand only.
+
 ## 2026-12-03 — `operations`' `cloud`, `infrastructure-as-code` and `kubernetes`, built from R15b
 
 - **Asked, by the owner:** "id like to do as many as we can right now" (2026-12-03).

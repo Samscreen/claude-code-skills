@@ -6,3 +6,8 @@ Kinetic
 XlsxWriter
 Access
 Excel
+GraphQL
+gRPC
+Proton
+Steam
+MangoHud

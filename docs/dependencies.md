@@ -18,7 +18,7 @@ freshness run and the release workflow both run it.
 |---|---|---|---|---|
 | `standards` | 0.1.45 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.2 |
 | `engineering` | 0.1.45 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-01 |
-| `engineering` | 0.1.45 | Apache-2.0 | `architecture` | reviewed 2026-11-11 |
+| `engineering` | 0.1.45 | Apache-2.0 | `architecture` | reviewed 2026-12-03 |
 | `engineering` | 0.1.45 | Apache-2.0 | `business-apps` | reviewed 2026-11-26 |
 | `engineering` | 0.1.45 | Apache-2.0 | `coding` | reviewed 2026-11-30 |
 | `engineering` | 0.1.45 | Apache-2.0 | `git-workflows` | reviewed 2026-11-30 |
@@ -30,13 +30,14 @@ freshness run and the release workflow both run it.
 | `engineering` | 0.1.45 | Apache-2.0 | `testing` | reviewed 2026-11-30 |
 | `engineering` | 0.1.45 | Apache-2.0 | `user-experience` | reviewed 2026-11-16 |
 | `engineering` | 0.1.45 | Apache-2.0 | `visual-design` | reviewed 2026-11-16 |
+| `personal` | 0.1.45 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
 
 ## Languages
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 245 |
-| JSON | 101 |
+| Markdown | 248 |
+| JSON | 103 |
 | Python | 66 |
 | YAML | 25 |
 | Shell | 4 |
@@ -169,19 +170,36 @@ again.
 | `agent-engineering` | support.claude.com | 1 |
 | `agent-engineering` | www.anthropic.com | 1 |
 | `agent-engineering` | www.legislation.gov.uk | 1 |
+| `architecture` | www.rfc-editor.org | 5 |
+| `architecture` | datatracker.ietf.org | 4 |
 | `architecture` | learn.microsoft.com | 3 |
+| `architecture` | raw.githubusercontent.com | 3 |
 | `architecture` | git-scm.com | 2 |
 | `architecture` | go.dev | 2 |
 | `architecture` | abseil.io | 1 |
 | `architecture` | angular.dev | 1 |
+| `architecture` | buf.build | 1 |
+| `architecture` | cheatsheetseries.owasp.org | 1 |
 | `architecture` | doc.rust-lang.org | 1 |
 | `architecture` | docs.npmjs.com | 1 |
 | `architecture` | github.com | 1 |
+| `architecture` | google.aip.dev | 1 |
+| `architecture` | graphql.org | 1 |
+| `architecture` | grpc.io | 1 |
+| `architecture` | json-schema.org | 1 |
+| `architecture` | learn.openapis.org | 1 |
 | `architecture` | nodejs.org | 1 |
+| `architecture` | opensource.zalando.com | 1 |
+| `architecture` | owasp.org | 1 |
 | `architecture` | packaging.python.org | 1 |
 | `architecture` | peps.python.org | 1 |
 | `architecture` | pkg.go.dev | 1 |
 | `architecture` | pnpm.io | 1 |
+| `architecture` | protobuf.dev | 1 |
+| `architecture` | redocly.com | 1 |
+| `architecture` | spec.graphql.org | 1 |
+| `architecture` | spec.openapis.org | 1 |
+| `architecture` | www.asyncapi.com | 1 |
 | `business-apps` | help.solidworks.com | 13 |
 | `business-apps` | learn.microsoft.com | 10 |
 | `business-apps` | support.microsoft.com | 7 |
@@ -589,3 +607,11 @@ again.
 | `visual-design` | recharts.github.io | 1 |
 | `visual-design` | styledictionary.com | 1 |
 | `visual-design` | www.nature.com | 1 |
+| `linux-gaming` | docs.bazzite.gg | 8 |
+| `linux-gaming` | github.com | 5 |
+| `linux-gaming` | raw.githubusercontent.com | 5 |
+| `linux-gaming` | newreleases.io | 2 |
+| `linux-gaming` | partner.steamgames.com | 2 |
+| `linux-gaming` | docs.usebottles.com | 1 |
+| `linux-gaming` | kernelnewbies.org | 1 |
+| `linux-gaming` | lore.kernel.org | 1 |

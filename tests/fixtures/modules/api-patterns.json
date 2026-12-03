@@ -1,0 +1,32 @@
+[
+  {
+    "query": "Should our REST API put the version in the URL like /v1/orders, or somewhere else?",
+    "should_trigger": true
+  },
+  {
+    "query": "How should I paginate a list endpoint that returns thousands of rows: offset and limit, or cursors?",
+    "should_trigger": true
+  },
+  {
+    "query": "We send webhooks to customers. How do we sign them so they can check they came from us?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our React app keeps the OAuth access token in localStorage. Is that OK, and what should we do instead?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is OpenAPI 3.2 worth moving to from 3.0, and will Spectral lint it?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our FastAPI app returns its own JSON on validation errors. How do we make it send RFC 9457 problem details?",
+    "should_trigger": false,
+    "note": "error-responses"
+  },
+  {
+    "query": "Where should the tests folder go in a Python project with a src layout?",
+    "should_trigger": false,
+    "note": "repo-structure"
+  }
+]

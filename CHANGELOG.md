@@ -8,6 +8,16 @@ Notable changes to this repository. The format follows
 
 ### Added
 
+- `linux-gaming`, a new skill in a new plugin, `personal`, with its module `linux-gaming`:
+  Proton, Proton Experimental and GE-Proton chosen per game, ProtonDB and Steam Deck ratings,
+  anti-cheat, Bazzite's images, updates and rollback, ntsync, Lutris, Heroic and Bottles,
+  gamescope and MangoHud, and documented fixes for common problems. Built from R15b, with every
+  fact found again at a primary source.
+- `architecture`'s `api-patterns`, built from R19: resource names, idempotency and QUERY, status
+  codes, pagination, versioning and changing a contract, long-running operations, ETags, rate
+  limits, Standard Webhooks with a verified receiver, OpenAPI 3.2.1, AsyncAPI 3.1.0, GraphQL's
+  September 2026 edition and GraphQL over HTTP, Protobuf and gRPC, and OAuth and JWTs by RFC
+  9700, RFC 10017 and RFC 8725. Lessons L21, L22, L33 and L34 are taken in.
 - `operations` gains three modules: `cloud`, for AWS, Azure and Google Cloud accounts (identity
   without long-lived keys, default logs, encryption, budgets and baselines);
   `infrastructure-as-code`, for Terraform and OpenTofu (state, secrets out of state, locking,

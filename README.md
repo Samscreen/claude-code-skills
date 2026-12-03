@@ -17,6 +17,9 @@ In Claude Code:
 /plugin install engineering@claude-code-skills
 ```
 
+The third plugin, `personal`, holds the owner's own skills, such as `linux-gaming`; install it
+with `/plugin install personal@claude-code-skills` if you want them.
+
 Before 0.1.1 the marketplace was called `rmccann-skills`. If you added it under that name,
 run `/plugin marketplace remove rmccann-skills`, then add it again as above.
 
@@ -100,12 +103,13 @@ To check another repository's prose against the house style, follow the house-st
 | `testing` | `engineering` | Tests and checks a pass can be trusted from: proving a test, gate or grader can fail, checking results against an independent reference, scoring by the worst case, flaky tests, coverage and doubles, test strategy and test data, metamorphic and differential testing, tests AI agents write, and unattended acceptance runs on hardware with fault injection, with the reasons for each |
 | `user-experience` | `engineering` | How a desktop, web or command-line program behaves for its user: each platform's current design language and toolkit, heuristic reviews with severity ratings, status that stays current, windows and dialogs that appear when they should, settings with good defaults and one place each, command-line conventions, GUI tests by machine and with people, and the loop from user reports to safe fixes |
 | `visual-design` | `engineering` | How an interface, a chart or a document looks: design tokens built for CSS, charts and documents, dark mode, contrast measured on the shipped color, never color alone, choosing a chart, and charting libraries with their versions and how active each is |
-| `architecture` | `engineering` | Where each file and folder goes: layouts by ecosystem, tests' places, feature or layer folders, naming, one repository or several, and moving files without losing history |
+| `architecture` | `engineering` | Where each file and folder goes: layouts by ecosystem, tests' places, feature or layer folders, naming, one repository or several, and moving files without losing history; designing APIs: REST, OpenAPI, GraphQL, gRPC, pagination, versioning, webhooks and OAuth |
 | `security` | `engineering` | Threat modeling, authentication, sessions and passwords, authorization, cryptography and randomness, security logging, and security review, against OWASP Top 10:2025, ASVS 5.0.0 and the CWE Top 25; dependencies and the supply chain: installs, provenance, publishing and compromises |
 | `operations` | `engineering` | Running, troubleshooting and hardening Windows Server and Active Directory, Linux hosts, Docker images and Compose, Kubernetes, AWS, Azure and Google Cloud accounts, Terraform and OpenTofu, and office or home networks, and reading their logs and crash dumps, with every change rehearsed or reversible |
 | `human-factors` | `engineering` | Before a design, an automation or an optimization removes a step people take: finding what it's for, telling a purpose from a bias or a drift, keeping, changing or overriding it, and keeping facts apart from preferences |
 | `business-apps` | `engineering` | Code that writes, fills or extends business applications: Word templates, with prompts split across runs, fields, the table of contents, numbered lists and change records; Excel workbooks from code, with formulas that open correctly, validation, dates and large files; Epicor Kinetic directives, Functions, BAQs and REST API v2; and SOLIDWORKS macros, custom properties, drawings and exports. Every result is checked by opening it |
 | `optimization-and-scheduling` | `engineering` | Solvers and schedules with the people in them: choosing a solver, modeling rules as constraints, fatigue, fairness and re-planning, lead-time quotes from backlog and capacity, and checking every plan without trusting the solver |
+| `linux-gaming` | `personal` | Windows games on Linux: Proton and GE-Proton per game, ProtonDB and Steam Deck ratings, anti-cheat, Bazzite on desktops and handheld PCs with updates and rollback, ntsync, Lutris, Heroic and Bottles, gamescope and MangoHud, and documented fixes for common problems |
 
 More arrive one at a time, each through the review in
 [docs/authoring-a-skill.md](docs/authoring-a-skill.md). [ROADMAP.md](ROADMAP.md) lists every skill
