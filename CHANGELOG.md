@@ -6,6 +6,8 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.46] - 2026-12-03
+
 ### Added
 
 - `linux-gaming`, a new skill in a new plugin, `personal`, with its module `linux-gaming`:

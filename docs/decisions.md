@@ -45,6 +45,9 @@ the last section lists each that still stands or is cited.
   commands are ours and pass `--examples`; 15,900 characters; the router row and scope line
   name it; the description at 245 characters; seven trigger evaluations.
 - **Not run:** `--triggers linux-gaming`, by hand only.
+- **Released as 0.1.46,** with `api-patterns` (#235), `cloud`, `infrastructure-as-code` and
+  `kubernetes` (#236), and R19 and R15b filed (#233). `src/skillcheck/core/` is unchanged since
+  0.1.45, so that release's mutation run stands.
 
 ## 2026-12-03 — architecture's api-patterns, built from R19
 
