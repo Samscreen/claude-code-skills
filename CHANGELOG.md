@@ -8,6 +8,11 @@ Notable changes to this repository. The format follows
 
 ### Added
 
+- `business-apps`' `google-sheets-and-apps-script`, built from R16c: the 20 million cell limit,
+  closed ranges over whole columns, named functions, `LET`, `LAMBDA`, `XLOOKUP` and `QUERY`,
+  `IMPORTRANGE`, protection that isn't security, Gemini's `AI()` function, V8 and the contested
+  state of Rhino, the 6-minute and 30-second limits, triggers, scopes, the admin switch, `clasp`
+  3.x, and moving workbooks between Sheets and Excel.
 - `coding`'s `java-coding` and `kotlin-coding`, built from R13. Java: LTS releases with
   Oracle's and Temurin's support dates, Oracle JDK 21's change to the OTN license, `--release`
   and toolchains, Maven 3.10 with Maven 4 still a release candidate, Gradle 9, Error Prone,

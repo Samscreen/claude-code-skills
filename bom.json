@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:fa03bfb7-cca0-5569-8b17-8247c209aeec",
+  "serialNumber": "urn:uuid:6ca81a86-2368-57d3-b1e3-b159d7c87a35",
   "version": 1,
   "metadata": {
     "tools": {
@@ -33,11 +33,11 @@
       "properties": [
         {
           "name": "claude-code-skills:language",
-          "value": "Markdown: 263 file(s)"
+          "value": "Markdown: 264 file(s)"
         },
         {
           "name": "claude-code-skills:language",
-          "value": "JSON: 112 file(s)"
+          "value": "JSON: 113 file(s)"
         },
         {
           "name": "claude-code-skills:language",
@@ -858,7 +858,7 @@
           "type": "data",
           "bom-ref": "skill:business-apps",
           "name": "business-apps",
-          "description": "reviewed 2026-11-26",
+          "description": "reviewed 2026-12-03",
           "licenses": [
             {
               "expression": "Apache-2.0"
@@ -871,11 +871,19 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "learn.microsoft.com: 10 fact(s)"
+              "value": "learn.microsoft.com: 11 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "support.microsoft.com: 7 fact(s)"
+              "value": "developers.google.com: 9 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "support.microsoft.com: 8 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "support.google.com: 7 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -895,7 +903,7 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "raw.githubusercontent.com: 2 fact(s)"
+              "value": "raw.githubusercontent.com: 3 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -911,6 +919,10 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "knowledge.workspace.google.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "openpyxl.readthedocs.io: 1 fact(s)"
             },
             {
@@ -920,6 +932,18 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "pandas.pydata.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "panko.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "registry.npmjs.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "workspaceupdates.googleblog.com: 1 fact(s)"
             }
           ]
         },

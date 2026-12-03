@@ -11,4 +11,7 @@ gRPC
 Proton
 Steam
 MangoHud
+Google
+Sheets
+Apps Script
 CMake

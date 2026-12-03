@@ -1,0 +1,32 @@
+[
+  {
+    "query": "My Apps Script loops over 8,000 rows calling getValue and setValue on each one and dies with 'Exceeded maximum execution time'. How do I make it finish?",
+    "should_trigger": true
+  },
+  {
+    "query": "I wrote an onEdit function in my Google Sheet that should email the manager when a status changes to Approved, but nothing is sent. What's wrong?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can I put =IF(B2=\"\",\"\",AI(\"summarize this comment\",B2)) in Google Sheets so the summary updates whenever the comment changes?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our shared Google Sheet has a hidden tab with salary data and the rate cells are protected. Is that enough to keep people from seeing or changing them?",
+    "should_trigger": true
+  },
+  {
+    "query": "clasp push isn't compiling my TypeScript files for my Apps Script project anymore after I upgraded clasp. What changed?",
+    "should_trigger": true
+  },
+  {
+    "query": "Write an XLOOKUP formula I can type into Excel to pull the price for each part number from my price list sheet",
+    "should_trigger": false,
+    "note": "Formulas typed by hand in Excel are the planned excel-modeling module's, not Google Sheets'"
+  },
+  {
+    "query": "My Python script writes an .xlsx with openpyxl and the totals read back as None in pandas. Why?",
+    "should_trigger": false,
+    "note": "Writing and reading .xlsx from code is excel-master's"
+  }
+]
