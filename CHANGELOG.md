@@ -6,6 +6,8 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.49] - 2026-12-03
+
 ### Fixed
 
 - `skillcheck`'s test-data rule lets through the one email address a catalog's `owner` names

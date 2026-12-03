@@ -18,6 +18,7 @@ the last section lists each that still stands or is cited.
   second address on its line; the 11 survivors are in code this change doesn't touch.
 - **Merged and released by the session,** on the owner's "cant you merge all and release what
   you need? do that, i shouldnt have to unless absolutely necessary" (2026-12-03).
+- **Released as 0.1.49** (#254), the fix alone; its mutation run is above.
 
 ## 2026-12-03 — `business-apps`' `google-sheets-and-apps-script`, built from R16c
 
