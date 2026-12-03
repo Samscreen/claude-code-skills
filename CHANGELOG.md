@@ -8,6 +8,12 @@ Notable changes to this repository. The format follows
 
 ### Added
 
+- `operations` gains three modules: `cloud`, for AWS, Azure and Google Cloud accounts (identity
+  without long-lived keys, default logs, encryption, budgets and baselines);
+  `infrastructure-as-code`, for Terraform and OpenTofu (state, secrets out of state, locking,
+  tests and pinned scanners); and `kubernetes`, for clusters and workloads (support windows, Pod
+  Security, NetworkPolicy, Secrets, RBAC, the Gateway API and Helm 4). Built from R15 and R15b,
+  with every fact found again at a primary source.
 - Research results R19 and R15b, filed with their checks, and prompt R19b. R19 covers REST
   design, API specifications and API security for `api-patterns`; R15b covers Linux gaming,
   Kubernetes, infrastructure as code and cloud baselines. R19b asks what R19 didn't cover, for

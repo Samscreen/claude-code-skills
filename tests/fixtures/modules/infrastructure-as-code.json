@@ -1,0 +1,32 @@
+[
+  {
+    "query": "Our Terraform state in S3 has the RDS master password in plain text even though the variable is marked sensitive. How do we fix that?",
+    "should_trigger": true
+  },
+  {
+    "query": "We're moving from Terraform to OpenTofu. How do we turn on state encryption for an existing state file without breaking it?",
+    "should_trigger": true
+  },
+  {
+    "query": "Two people ran terraform apply at the same time and the state got corrupted. How should locking be set up on the S3 backend?",
+    "should_trigger": true
+  },
+  {
+    "query": "Which scanners should run on our Terraform pull requests, and how do we pin them after the Trivy compromise?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I write tests for a Terraform module with terraform test, and will they create real resources?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should our CI deploy to AWS with OIDC instead of the access key stored in a repository secret?",
+    "should_trigger": false,
+    "note": "ci-cd"
+  },
+  {
+    "query": "What should a Kubernetes Deployment's security context look like to pass the Restricted Pod Security Standard?",
+    "should_trigger": false,
+    "note": "kubernetes"
+  }
+]

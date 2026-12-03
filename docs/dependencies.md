@@ -24,7 +24,7 @@ freshness run and the release workflow both run it.
 | `engineering` | 0.1.45 | Apache-2.0 | `git-workflows` | reviewed 2026-11-30 |
 | `engineering` | 0.1.45 | Apache-2.0 | `house-style` | reviewed 2026-11-30 |
 | `engineering` | 0.1.45 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
-| `engineering` | 0.1.45 | Apache-2.0 | `operations` | reviewed 2026-11-11 |
+| `engineering` | 0.1.45 | Apache-2.0 | `operations` | reviewed 2026-12-03 |
 | `engineering` | 0.1.45 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-11-16 |
 | `engineering` | 0.1.45 | Apache-2.0 | `security` | reviewed 2026-11-30 |
 | `engineering` | 0.1.45 | Apache-2.0 | `testing` | reviewed 2026-11-30 |
@@ -35,8 +35,8 @@ freshness run and the release workflow both run it.
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 242 |
-| JSON | 98 |
+| Markdown | 245 |
+| JSON | 101 |
 | Python | 66 |
 | YAML | 25 |
 | Shell | 4 |
@@ -401,10 +401,16 @@ again.
 | `human-factors` | www.ri.cmu.edu | 1 |
 | `human-factors` | www.scielo.br | 1 |
 | `human-factors` | www.sciencedirect.com | 1 |
-| `operations` | learn.microsoft.com | 22 |
+| `operations` | learn.microsoft.com | 29 |
+| `operations` | kubernetes.io | 16 |
 | `operations` | docs.docker.com | 12 |
-| `operations` | raw.githubusercontent.com | 4 |
-| `operations` | github.com | 3 |
+| `operations` | github.com | 10 |
+| `operations` | docs.aws.amazon.com | 9 |
+| `operations` | raw.githubusercontent.com | 8 |
+| `operations` | docs.cloud.google.com | 6 |
+| `operations` | opentofu.org | 5 |
+| `operations` | www.cisecurity.org | 5 |
+| `operations` | developer.hashicorp.com | 4 |
 | `operations` | ubuntu.com | 3 |
 | `operations` | www.freedesktop.org | 3 |
 | `operations` | www.rfc-editor.org | 3 |
@@ -412,20 +418,23 @@ again.
 | `operations` | docs.fedoraproject.org | 2 |
 | `operations` | man.openbsd.org | 2 |
 | `operations` | man7.org | 2 |
+| `operations` | pypi.org | 2 |
 | `operations` | suricata.io | 2 |
 | `operations` | wiki.nftables.org | 2 |
 | `operations` | www.cisa.gov | 2 |
 | `operations` | www.debian.org | 2 |
 | `operations` | access.redhat.com | 1 |
 | `operations` | blog.snort.org | 1 |
+| `operations` | cloud.google.com | 1 |
+| `operations` | cveawg.mitre.org | 1 |
 | `operations` | dnf.readthedocs.io | 1 |
 | `operations` | docs.sigstore.dev | 1 |
 | `operations` | fedoraproject.org | 1 |
 | `operations` | firewalld.org | 1 |
 | `operations` | grafana.com | 1 |
+| `operations` | helm.sh | 1 |
 | `operations` | jsonlines.org | 1 |
 | `operations` | netfilter.org | 1 |
-| `operations` | pypi.org | 1 |
 | `operations` | techcommunity.microsoft.com | 1 |
 | `operations` | wiki.almalinux.org | 1 |
 | `operations` | www.netfilter.org | 1 |

@@ -6,6 +6,39 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-03 — `operations`' `cloud`, `infrastructure-as-code` and `kubernetes`, built from R15b
+
+- **Asked, by the owner:** "id like to do as many as we can right now" (2026-12-03).
+- **Built from:** R15b, and R15 for Kubernetes' release dates, ingress-nginx's retirement and
+  the Gateway API, each lead checked again at a primary source. kubernetes.io, which R15b
+  couldn't reach, was fetched for every Kubernetes fact. `docker-containers`, `linux`,
+  `networking-security` and `git-workflows`' `ci-cd` are pointed to, not restated.
+- **Sources:** 66 new facts, all verified at their sources on 2026-12-03: 23 in `cloud` (AWS,
+  Microsoft Learn, Google Cloud and CIS pages), 19 in `infrastructure-as-code` (HashiCorp's
+  documentation and changelog, OpenTofu's documentation, blog and license, the CVE record, and
+  tags and PyPI for versions), and 24 in `kubernetes` (kubernetes.io, helm.sh, the EKS, AKS and
+  GKE pages, CIS, and tags).
+- **Found while checking:** several versions had moved since R15 and R15b: Terraform is at
+  1.17.3 (2026-12-02), not 1.16.6; OpenTofu at 1.13.11; Helm at 4.3.2, not 4.3.1; the Gateway
+  API at v1.7.0, past R15's v1.5; Trivy at v0.77.0, not v0.76.2; and Checkov's 3.4.14, which
+  R15b couldn't confirm, is on PyPI. CIS's Google Cloud Platform Foundation is at 5.0.1, not
+  5.0.0, and CIS lists GKE at 2.1.0, not R15b's v1.9.0. R15b sourced the Trivy compromise to a
+  third party's issue; the module cites the CVE record GitHub filed (CVE-2026-33634), and EKS's
+  14 and 12 months to AWS's own page rather than R15b's secondary one. The NSA/CISA guide's PDF
+  host refused the checker, so its version is cited from the Kubernetes blog's note on it.
+- **Left out:** Bicep, Pulumi and the AWS CDK, which the research didn't cover; Kustomize and
+  kube-bench versions; budget-action prices and the study of assistant-written Terraform, which
+  R15b had only from secondary sources.
+- **Licenses:** CIS Benchmarks are linked and their versions stated, with none of their text
+  adapted (CC BY-NC-SA 4.0). Kubernetes' documentation is CC BY 4.0; the rest are short quotes
+  with facts in our own words. Every example is ours.
+- **Review, against `docs/authoring-a-skill.md`:** `cloud` 15,987 characters, `kubernetes` 15,918
+  and `infrastructure-as-code` 14,823; Vale finds nothing; the YAML and shell examples pass
+  `--examples` (HCL has no checker); router rows, scope line and description updated, the
+  description within 250 characters; seven trigger evaluations each.
+- **Not run:** `--triggers cloud`, `--triggers infrastructure-as-code` and
+  `--triggers kubernetes`, by hand only.
+
 ## 2026-12-02 — R19 and R15b filed, and R19b for what R19 didn't reach
 
 - **Asked, by the owner:** to run R19 and R15b (2026-12-02), to replace the old claude.ai skills
