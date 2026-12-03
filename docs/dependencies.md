@@ -37,8 +37,8 @@ freshness run and the release workflow both run it.
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 264 |
-| JSON | 113 |
+| Markdown | 265 |
+| JSON | 114 |
 | Python | 66 |
 | YAML | 25 |
 | Shell | 4 |
@@ -220,8 +220,8 @@ again.
 | `architecture` | www.cognitect.com | 1 |
 | `architecture` | www.domainlanguage.com | 1 |
 | `architecture` | www.thoughtworks.com | 1 |
+| `business-apps` | learn.microsoft.com | 31 |
 | `business-apps` | help.solidworks.com | 13 |
-| `business-apps` | learn.microsoft.com | 11 |
 | `business-apps` | developers.google.com | 9 |
 | `business-apps` | support.microsoft.com | 8 |
 | `business-apps` | support.google.com | 7 |
@@ -240,6 +240,7 @@ again.
 | `business-apps` | panko.com | 1 |
 | `business-apps` | registry.npmjs.org | 1 |
 | `business-apps` | workspaceupdates.googleblog.com | 1 |
+| `business-apps` | www.microsoft.com | 1 |
 | `coding` | learn.microsoft.com | 99 |
 | `coding` | raw.githubusercontent.com | 41 |
 | `coding` | docs.python.org | 38 |
