@@ -108,6 +108,47 @@ the last section lists each that still stands or is cited.
   synced copies hold none, so nothing is deleted after the merge.
 - **Not run:** `--triggers cpp-coding`, by hand only.
 
+## 2026-12-03 — R16c filed
+
+- **Asked, by the owner:** "run R16c" (2026-12-03), in this session.
+- **Checked:** 5 of its primary claims, each at its source on 2026-12-03; all held. The rest
+  are checked when the modules are built.
+- **What it reaches:** enough for `google-sheets-and-apps-script` first, then `excel-modeling`,
+  `power-query-and-dax` and `office-scripts-and-add-ins`. Google's pages disagree on whether
+  Rhino still runs, and on XLOOKUP's no-match result; a module states both sides.
+- **Licenses that bind the modules:** Google's developer docs are CC BY 4.0 with code under
+  Apache-2.0; Office Add-ins and Office Scripts docs are CC BY 4.0 with code under MIT; the
+  support sites and the ICAEW Financial Modelling Code have no open license, so they are
+  paraphrased and quoted briefly.
+
+## 2026-12-03 — A catalog's owner email as the place to report a problem
+
+- **Asked, by the owner:** "H2 change the tool" (2026-12-03), answering the private
+  companion's audit: its colleagues can't open its repository's issues, and every skill's
+  reporting section had to name them.
+- **Changed:** `skillcheck` reads the catalog's `owner.email`, a field the marketplace format
+  already has. Where it holds an address, the shared section says to send the report by email
+  to it; otherwise it names the issues page as before, word for word, so no shipped skill
+  changes. `--new` writes whichever applies.
+- **Why the owner field:** it's the catalog's own statement of who owns it, it needs no new
+  field that `claude plugin validate --strict` might refuse, and this repository's catalog
+  names no email, so its route stays the issues page.
+- **Checked:** four new tests (923 in all, 100% coverage), and the issues wording compared
+  byte for byte before and after. mutmut 3.8.1 on `core/reporting.py`: 109 of 116 mutants
+  killed; the 7 that survived are equivalent (an encoding of `None` or `"UTF-8"` where
+  `"utf-8"` stands, and `rstrip("XX/XX")` for `rstrip("/")`), five of them in code this change
+  doesn't touch.
+- **Who merges:** the owner, since it changes `AGENTS.md`.
+
+## 2026-12-03 — Lessons L21, L22, L33, L34, L51 and L59 to L79 to the archive
+
+- **Asked, by the owner:** "archive the lessons" (2026-12-03), recommended as keeping
+  `ROADMAP.md` short and losing nothing.
+- **Moved, verbatim, to `archive:2026-12-03/roadmap-lessons-taken-in.md`:** the 26 lessons
+  marked taken in, each now a rule, mistake, audit row and reason in its module. Their numbers
+  still resolve there, and `docs/archive.md` indexes the file.
+- **Stays on `main`:** L58, which waits for `wall-displays`.
+
 ## 2026-12-03 — `coding`'s `go-coding` and `rust-coding`, built from R25
 
 - **Asked, by the owner:** "id like to do as many as we can right now" (2026-12-03), of the

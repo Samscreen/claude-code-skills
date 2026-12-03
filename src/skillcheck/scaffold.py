@@ -25,7 +25,7 @@ def create(root: Path, name: str) -> list[Path]:
     path = f"{SKILLS_DIR}/{name}/SKILL.md"
     title = name.replace("-", " ").capitalize()
     text = _SKILL.format(name=name, title=title, todo=PLACEHOLDER)
-    text += "\n" + reporting.section(reporting.issues_url(root))
+    text += "\n" + reporting.section(reporting.report_to(root))
     return _write(root, {path: text})
 
 
