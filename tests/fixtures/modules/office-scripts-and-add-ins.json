@@ -1,0 +1,32 @@
+[
+  {
+    "query": "My Office Script works when I press Run in Excel, but when Power Automate runs it the flow fails with 'fetch is not defined'. How do I get the API data into the workbook?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I schedule an Office Script to run every morning? I can't find the scheduling option in the script editor anymore.",
+    "should_trigger": true
+  },
+  {
+    "query": "My Excel custom function add-in shows #BUSY! in every cell and never returns a value. What's wrong with my manifest?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should we build our Excel add-in with the new unified JSON manifest or the XML one? Some of our users are on Office 2021 from a volume license.",
+    "should_trigger": true
+  },
+  {
+    "query": "Should I automate this monthly Excel report with VBA, an Office Script or Python in Excel? People open it in Excel on the web and on their PCs.",
+    "should_trigger": true
+  },
+  {
+    "query": "My VBA macro loops over 50,000 rows with Cells(i, 1).Value and takes ten minutes. How do I speed it up?",
+    "should_trigger": false,
+    "note": "VBA itself is coding's vba-coding module, not Office Scripts"
+  },
+  {
+    "query": "My Apps Script onEdit trigger in Google Sheets should email the manager, but nothing is sent. Why?",
+    "should_trigger": false,
+    "note": "Apps Script in Google Sheets is business-apps' google-sheets-and-apps-script module"
+  }
+]

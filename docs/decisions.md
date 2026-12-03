@@ -62,6 +62,105 @@ the last section lists each that still stands or is cited.
   alongside this, also ship.
 - **Not run:** `--triggers excel-modeling`, by hand only.
 
+## 2026-12-03 — `business-apps`' `office-scripts-and-add-ins`, built from R16c
+
+- **Asked, by the owner:** "id like to do as many as we can right now" (2026-12-03), and "build
+  Excel" (2026-12-03).
+- **Built from:** R16c's Office Scripts and add-ins section, its corrections C6 and its facts
+  F49 to F56, as leads (`research/runs/2026-12-03-R16c-spreadsheets-and-office-scripting.md`).
+  Each claim used was found again at Microsoft Learn's Office Scripts and Office Add-ins docs,
+  the Excel requirement sets page, the Microsoft 365 admin docs and the npm registry. VBA and
+  Python in Excel stay with `coding`'s `vba-coding`, whose facts the module names by ID;
+  `.xlsx` from code with `excel-master`; Power Query with `power-query-and-dax`; formulas typed
+  by hand with `excel-modeling`. The skill's description, at 244 characters, is unchanged: it
+  names Excel already, and there was no room. The scope line names Office Scripts and add-ins.
+- **Sources:** 18 facts, each quote found at its source on 2026-12-03 by `facts.verify`.
+- **Found while checking:**
+  - Microsoft's admin page gives two deadlines for moving the Office Scripts settings to the
+    Cloud Policy service, October 20 and October 27, 2025; R16c reported only the second. The
+    same page says settings not moved by then went back to on, which R16c didn't report and
+    which the module's rule 8 rests on.
+  - Microsoft's pages disagree on scheduling: the overview says it's "temporarily disabled",
+    and the Power Automate page's tip still says to use it. The module follows the overview.
+  - R16c didn't record where a unified-manifest add-in installs: Microsoft 365 on Windows 2501
+    or later, Mac 16.103 or later and the web, not perpetual Office or mobile, so an add-in for
+    those needs the XML manifest too. Nor that volume-licensed Office 2024 stops at ExcelApi
+    1.17, or that sovereign and government clouds have no Integrated apps portal.
+  - The flow troubleshooting page, which R16c didn't read, says scripts in flows run in UTC,
+    that refreshes do nothing there, and that a changed signature needs a new action.
+  - The rest held: the platforms and Windows 2210, the flow limits, `fetch` failing in flows
+    and from SharePoint, ExcelApi 1.21, custom functions' platforms and `#BUSY!`, and the
+    Integrated apps route for unified add-ins.
+- **Review, against `docs/authoring-a-skill.md`:** facts in our own words with short quotes;
+  the Office docs are CC BY 4.0 with code under MIT, and the examples are ours, not adapted;
+  the requirement sets and admin pages quoted only briefly. The two TypeScript examples were
+  type-checked with `tsc` 6.0.2 in strict mode against stand-in declarations for `ExcelScript`
+  and `CustomFunctions`, never run in Excel, which the module says. 15,878 characters; a router
+  row; seven trigger evaluations, two near misses naming `vba-coding` and
+  `google-sheets-and-apps-script`. `Office Scripts` joins the repository's Vale vocabulary, so
+  the module's title passes the sentence-case rule; Vale 3.29.0 reports nothing on the module
+  and the router.
+- **Noticed, not changed:** `coding`'s `vba-coding` says Office Scripts and add-ins are
+  `excel-master`'s. They're this module's now; that line belongs to a change to `vba-coding`.
+- **The old copy:** none. The roadmap's *Rebuilding the owner's older skills* maps no old skill
+  here: its `excel-master` maps to the Excel modules, and no other old skill covers Office
+  Scripts or add-ins.
+- **Not run:** `--triggers office-scripts-and-add-ins`, by hand only.
+
+## 2026-12-03 — `business-apps`' `power-query-and-dax`, built from R16c
+
+- **Asked, by the owner:** "id like to do as many as we can right now" (2026-12-03), and "build
+  Excel" (2026-12-03).
+- **Built from:** R16c's Power Query and DAX section, its corrections and its facts table, as
+  leads (`research/runs/2026-12-03-R16c-spreadsheets-and-office-scripting.md`), with R16's DAX
+  user-defined functions finding. Each claim used was found again at Microsoft Learn's Power
+  Query, Power BI and DAX pages, or the Microsoft Download Center. SQL itself is pointed to
+  `data`'s `sql-craftsman`, an Epicor BAQ's URL and key to `epicor-kinetic`, `.xlsx` from code to
+  `excel-master`, and typed formulas and Office Scripts to `excel-modeling` and
+  `office-scripts-and-add-ins`, built alongside. The skill's description is 244 characters, so
+  it stays as it was; the scope line in `SKILL.md` names Power Query and the data model.
+  `Power Query`, `Power BI` and `DAX` join the Vale vocabulary, for the module's title.
+- **Sources:** 21 facts, each quote found at its source on 2026-12-03 by `facts.verify`.
+- **Found while checking:**
+  - R16c's folding correction holds: Microsoft says the indicators' state "isn't sequential",
+    the engine may reorder steps, and the indicators exist only in Power Query Online. The
+    module says to use View Native Query, Query Diagnostics or the source's trace elsewhere.
+  - Power BI Desktop 2.160.1151.0, published 2026-11-23, which R16c took through a summarizing
+    fetch, is on the Download Center page itself, so the module keeps it.
+  - Microsoft's pages disagree on incremental refresh over a native SQL query: the folding
+    guidance says it "can't use a native SQL query", while the incremental refresh overview
+    shows one carrying the range. R16c didn't report it; the module states both.
+  - Ignoring privacy levels doesn't carry to a published semantic model, and Excel for Mac has
+    no privacy levels; both are on Microsoft's privacy page.
+  - R16's DAX user-defined functions being generally available from June 2026, taken from a
+    community blog, is on Microsoft Learn's own page.
+  - Calendar-based time intelligence is still a preview, behind a Desktop preview switch; no
+    general availability date was found, and the module gives none.
+  - Not covered, as R16c said: Power Query parameters, beyond incremental refresh's two, and
+    Excel's refresh on the desktop and the web. The module says so.
+- **Review, against `docs/authoring-a-skill.md`:** facts in our own words with brief quotes,
+  since the license of Microsoft's Power Query and Power BI docs isn't confirmed; the M and DAX
+  examples ours, unchecked by `--examples` (no checker for either), and not yet run in Power BI
+  Desktop, which the module says; 15,853 characters; a router row; seven trigger evaluations,
+  two near misses naming `sql-craftsman` and `excel-master`. Vale wasn't run here; CI's `prose`
+  check runs it.
+- **The old copy:** none. No old skill on the owner's account covers Power Query or DAX, and
+  the roadmap's *Rebuilding the owner's older skills* maps none here: its `excel-master` maps
+  to the `excel-master` module.
+- **Not run:** `--triggers power-query-and-dax`, by hand only.
+
+## 2026-12-03 — Standard v0.52.3: the Rust row
+
+- **Asked, by the owner:** "approve F173" (2026-12-03), proposed after R25 found the row out of
+  date.
+- **Changed:** *Language toolchains*' Rust row named 1.99.1 (2026-10-15); Rust 1.100.1 shipped
+  on 2026-11-27 (the stable channel manifest and release post, read 2026-12-03). Its lockfile
+  cell said `Cargo.lock` is "committed for libraries too"; Cargo's 2023 post changed the default,
+  not the rule, advising projects to do what is best for them and to test against the latest
+  dependencies either way. The 0.48.2 history entry naming 1.99.x is a record and stays.
+- **Applied on its own,** with the version history, the skill's version and file hash, the
+  README, the roadmap and the changelog.
+
 ## 2026-12-03 — The catalog owner's report address isn't test data
 
 - **Found:** pinning 0.1.48 in the private companion, its catalog's `owner` named the real

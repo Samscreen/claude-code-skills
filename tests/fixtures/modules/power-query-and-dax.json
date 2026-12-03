@@ -1,0 +1,32 @@
+[
+  {
+    "query": "My Power BI Desktop query pulls 20 million rows from SQL Server and refresh takes an hour. I added a Capitalize Each Word step near the top. Does that stop everything after it from folding, and how do I see what SQL it sends?",
+    "should_trigger": true
+  },
+  {
+    "query": "Power Query says Formula.Firewall: Query 'Orders' references other queries or steps, so it may not directly access a data source. Can I just set privacy levels to ignore?",
+    "should_trigger": true
+  },
+  {
+    "query": "My DAX measure with SAMEPERIODLASTYEAR throws an error about dates. My date table only has the days we shipped orders. What should I do?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should profit margin be a calculated column or a measure in my Power BI model? The total row shows a margin that's way too high.",
+    "should_trigger": true
+  },
+  {
+    "query": "Our Power BI semantic model on a Pro workspace reads an on-premises SQL Server. Scheduled refresh stopped and I want it every hour. What are the limits and what do I need?",
+    "should_trigger": true
+  },
+  {
+    "query": "Write a T-SQL view that ranks each customer's orders by date with a window function, so the report can read the latest one",
+    "should_trigger": false,
+    "note": "SQL itself is data's sql-craftsman, even when a report reads the view"
+  },
+  {
+    "query": "My openpyxl script writes a SUMIFS formula into the workbook, but pandas reads the total back as None. Why?",
+    "should_trigger": false,
+    "note": "Writing and reading .xlsx from code is excel-master's"
+  }
+]

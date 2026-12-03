@@ -15,3 +15,7 @@ Google
 Sheets
 Apps Script
 CMake
+Office Scripts
+Power Query
+Power BI
+DAX

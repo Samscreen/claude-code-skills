@@ -16,7 +16,7 @@ freshness run and the release workflow both run it.
 
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
-| `standards` | 0.1.49 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.2 |
+| `standards` | 0.1.49 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
 | `engineering` | 0.1.49 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-01 |
 | `engineering` | 0.1.49 | Apache-2.0 | `architecture` | reviewed 2026-12-03 |
 | `engineering` | 0.1.49 | Apache-2.0 | `business-apps` | reviewed 2026-12-03 |
@@ -37,8 +37,8 @@ freshness run and the release workflow both run it.
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 265 |
-| JSON | 114 |
+| Markdown | 267 |
+| JSON | 116 |
 | Python | 66 |
 | YAML | 25 |
 | Shell | 4 |
@@ -220,8 +220,8 @@ again.
 | `architecture` | www.cognitect.com | 1 |
 | `architecture` | www.domainlanguage.com | 1 |
 | `architecture` | www.thoughtworks.com | 1 |
+| `business-apps` | learn.microsoft.com | 52 |
 | `business-apps` | support.microsoft.com | 20 |
-| `business-apps` | learn.microsoft.com | 15 |
 | `business-apps` | help.solidworks.com | 13 |
 | `business-apps` | developers.google.com | 9 |
 | `business-apps` | support.google.com | 8 |
@@ -230,6 +230,7 @@ again.
 | `business-apps` | xlsxwriter.readthedocs.io | 5 |
 | `business-apps` | pypi.org | 4 |
 | `business-apps` | raw.githubusercontent.com | 4 |
+| `business-apps` | registry.npmjs.org | 2 |
 | `business-apps` | www.icaew.com | 2 |
 | `business-apps` | api.libreoffice.org | 1 |
 | `business-apps` | committee.iso.org | 1 |
@@ -239,9 +240,9 @@ again.
 | `business-apps` | owasp.org | 1 |
 | `business-apps` | pandas.pydata.org | 1 |
 | `business-apps` | panko.com | 1 |
-| `business-apps` | registry.npmjs.org | 1 |
 | `business-apps` | techcommunity.microsoft.com | 1 |
 | `business-apps` | workspaceupdates.googleblog.com | 1 |
+| `business-apps` | www.microsoft.com | 1 |
 | `coding` | learn.microsoft.com | 99 |
 | `coding` | raw.githubusercontent.com | 41 |
 | `coding` | docs.python.org | 38 |

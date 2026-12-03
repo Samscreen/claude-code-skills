@@ -2,9 +2,9 @@
 name: project-bootstrap-and-audit
 description: "Re-runnable configuration standard for one maintainer. A skill whose procedure is its SKILL.md, with this file and the other references read in ranges rather than end to end, that proposes changes to itself at the approval gate. Chooses a language and a shape for something new, sets up the repository, retrofits an existing one, or audits configuration that already exists — against a two-axis stakes model and ten dimensions, then sequences what is left. Emits a fixed schema so two runs on the same repository produce comparable output. Folds in file governance, the release and deploy currency gate, secret handling, licensing, and cross-repository contracts. Stops at a hard approval gate before changing anything."
 metadata:
-  version: "0.52.2"
-  updated: "2026-12-01"
-  supersedes: "0.52.1"
+  version: "0.52.3"
+  updated: "2026-12-03"
+  supersedes: "0.52.2"
   reading: "Read in ranges. Start at the skill's SKILL.md, whose routing table names the sections each job takes."
   absorbs: "REPO-RECON.md, TEST-PROCEDURE.md, the standalone test procedure for this file — all deleted, their content is below"
   standards_repo: "<asked at the Phase 3 wait, recorded in the Phase 0 block — none is a valid answer>"
@@ -240,7 +240,7 @@ pinning anything — and check what answered you, per the probe rule above.**
 | **.NET / C#** | 10, the LTS for new work, until 2028-11-14; 11, an STS released 2026-11-10, also until 2028-11-14; 8 and 9 ended on 2026-11-10 (Microsoft's support policy and its release index, read 2026-11-16) | `packages.lock.json`, opt-in | `Directory.Build.props` for shared properties, `Directory.Packages.props` for central versions |
 | **JS / TS** | Node 26 for new work, Active LTS from 2026-10-28; 24 in maintenance since 2026-10-20; 22 ends 2027-04-30 (Node's release schedule, read 2026-10-26) | `package-lock.json` / `pnpm-lock.yaml` | Biome 2.x for a new project; ESLint plus Prettier where plugins already exist. Vitest for new tests |
 | **Go** | 1.27 | `go.mod` + `go.sum`, both committed | `go vet`, `go test -race`, `gofmt`. Pin `golangci-lint` by version in CI |
-| **Rust** | 1.99.x (1.99.1, 2026-10-15), edition 2024 | `Cargo.lock`, **committed for libraries too** | `cargo fmt --check`, `clippy -D warnings`. That lockfile guidance reversed in 2023 — old advice says otherwise |
+| **Rust** | 1.100.x (1.100.1, 2026-11-27), edition 2024 (Rust's stable channel manifest and release post, read 2026-12-03) | `Cargo.lock`, committed by default for libraries too; Cargo's advice is to do what is best for the project, and to test against the latest dependencies either way | `cargo fmt --check`, `clippy -D warnings`. In 2023 Cargo changed the default, not the rule; older advice says to leave the lockfile out of libraries |
 | **C with meson** | `meson.options` is the current filename; `meson_options.txt` still works | none | Every building directory carries its own `meson.build` |
 | **Shell** | — | none | `shellcheck`, `shfmt`, `bats` |
 
@@ -4693,6 +4693,12 @@ development is for. Versions 1.0.0 through 1.12.1 are the same content as 0.1.0 
 records are append-only and are not edited for this.
 
 ## Entries
+
+**0.52.3**: **one correction**, F173, approved by the owner on 2026-12-03 after R25: *Language
+toolchains*' Rust row names 1.100.1 (2026-11-27), not 1.99.1, and its lockfile cell says what
+Cargo says: since 2023 `cargo new` tracks `Cargo.lock` for libraries too, and the advice is to do
+what is best for the project and to test against the latest dependencies either way, not that
+libraries must commit it.
 
 **0.52.2**: **one correction**, F172, approved by the owner on 2026-12-01: dimension 8's rate of
 hallucinated package names cites `arXiv:2605.17062`, whose version 4 (2026-11-09) checks names
