@@ -6,6 +6,47 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-03 — Lessons L59 to L79 taken in
+
+- **Asked, by the owner:** "do A" (2026-12-03): take in every lesson in `ROADMAP.md` marked
+  waiting, module shipped. That is 21 lessons, L59 to L79; L58 waits for `wall-displays`,
+  which isn't built.
+- **Taken in, by module,** each in the module's own style, with a Why entry citing the lesson:
+  - `usability-review` (L59, L67, L77): scheduled work's status in its own hours, the next
+    check as a clock time, an empty state that says when data comes; strings searched for
+    internal terms; records moved into another repository filed by its own session.
+  - `gui-testing` (L60, L74): the real program run offscreen from an empty home folder, with
+    outside commands refused; screenshots at fixed times of day and across a restart.
+  - `visual-theme` (L61, L71): a second signal seen at the text's size and distance, categories
+    that differ in lightness, and colors chosen again on a live theme change.
+  - `interface-patterns` (L62, L73): every error in one pass, range checks with parsing; one
+    list per subject, widened by columns.
+  - `html-coding` (L63): focus kept clear of a sticky footer or save bar, by
+    `scroll-padding-bottom`, with a browser test.
+  - `writing-style` (L64, L65): one word for one thing in interface text; a README's first
+    screen.
+  - `windows-and-dialogs` (L66): at launch, at most one dialog, the rest a banner.
+  - `error-responses` (L68): a desktop or command-line message maps the cause, never a raw
+    exception, and an argument error names the option as typed and points to `--help`.
+  - `command-line-interfaces` (L69, L70): output another program parses is a contract; progress
+    throttled, with no carriage returns off a terminal.
+  - `settings-and-options` (L72): a value from a known list is chosen, never typed.
+  - `leaked-data` (L75, L76): a purge list from every version, blob IDs for a path that stays,
+    a rehearsal on a fresh mirror, and a check that the rewritten tip's tree is today's.
+  - `releases-and-versions` (L78): a provenance check knows the repository by its ID, and the
+    release test runs the installed hook on the published release.
+  - `skill-builder` (L79): a plugin's source is the narrowest folder holding its skills, and an
+    install is measured as a colleague would make it.
+- **New facts:** `filter-repo-blob-ids` (git-filter-repo's manual), `vt-theme-change` (Qt's
+  and libadwaita's documentation), `repo-identifier` (Sigstore Fulcio's OID document) and
+  `sb-plugin-copy` (Claude Code's plugin loading page).
+- **Left waiting:** none of the 21.
+- **Room made:** every module stays within 16,000 characters, trimmed in introductions,
+  restated advice, long quotes, fact descriptions and Sources rows, with no rule dropped.
+- **Checked:** every new or changed fact's quote, 17 rows, found at its source on 2026-12-03
+  by `skillcheck`'s verify; `skillcheck .`, the tests, the examples, the dependency map and
+  Vale, as the pull request lists. Trigger evaluations weren't added.
+
 ## 2026-12-03 — `linux-gaming`'s `linux-gaming`, built from R15b
 
 - **Asked, by the owner:** "id like to do as many as we can right now" (2026-12-03), of the

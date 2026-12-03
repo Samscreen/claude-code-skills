@@ -6,6 +6,15 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- Lessons L59 to L79 are taken in, each as a rule with its mistake, audit row and reason:
+  `usability-review`, `gui-testing`, `visual-theme`, `interface-patterns`, `html-coding`,
+  `writing-style`, `windows-and-dialogs`, `error-responses`, `command-line-interfaces`,
+  `settings-and-options`, `leaked-data`, `releases-and-versions` and `skill-builder`. Four new
+  facts back them: `filter-repo-blob-ids`, `vt-theme-change`, `repo-identifier` and
+  `sb-plugin-copy`.
+
 ## [0.1.46] - 2026-12-03
 
 ### Added
