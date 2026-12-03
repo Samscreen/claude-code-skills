@@ -91,7 +91,7 @@ rpm-ostree rollback       # make the previous deployment the default; reboot to 
 - **Secure Boot** needs Universal Blue's key: `ujust enroll-secure-boot-key` (fact
   `lg-bz-install`).
 
-### ntsync
+### The ntsync driver
 
 - **In the kernel from Linux 6.14** (fact `lg-ntsync-kernel`). Proton 11 can use it or fsync
   (fact `lg-proton-readme`); GE-Proton turns it on when present (fact `lg-ge-readme`).
@@ -105,7 +105,7 @@ Lutris (many stores and emulators) and Heroic (Epic, GOG and Amazon) run GE-Prot
 which recreates Steam's runtime: the only supported way outside Steam (fact `lg-ge-readme`).
 Bottles runs Windows programs, each in its own prefix. Versions: fact `lg-tool-tags`.
 
-### gamescope and MangoHud
+### Gamescope and MangoHud
 
 - **gamescope**, Valve's compositor, runs nested on a desktop: the game sees its own screen at a
   set resolution and refresh rate, upscaled and frame-limited (fact `lg-gamescope`). NVIDIA's

@@ -6,3 +6,6 @@ Kinetic
 XlsxWriter
 Access
 Excel
+Proton
+Steam
+MangoHud
