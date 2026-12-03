@@ -6,6 +6,12 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- `skillcheck`: a catalog whose `owner` names an email address has its skills report problems
+  by email to it, rather than on its repository's issues page, which a company's readers often
+  can't open. The issues wording is unchanged, word for word.
+
 ## [0.1.47] - 2026-12-03
 
 ### Added
