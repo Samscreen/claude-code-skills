@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:3898ba2b-2a72-5341-b669-6f8f9044065e",
+  "serialNumber": "urn:uuid:1c1c84b3-e37a-5c35-a3af-cabd5ce74ecf",
   "version": 1,
   "metadata": {
     "tools": {
@@ -33,11 +33,11 @@
       "properties": [
         {
           "name": "claude-code-skills:language",
-          "value": "Markdown: 265 file(s)"
+          "value": "Markdown: 266 file(s)"
         },
         {
           "name": "claude-code-skills:language",
-          "value": "JSON: 114 file(s)"
+          "value": "JSON: 115 file(s)"
         },
         {
           "name": "claude-code-skills:language",
@@ -867,7 +867,7 @@
           "properties": [
             {
               "name": "claude-code-skills:fact-source",
-              "value": "learn.microsoft.com: 31 fact(s)"
+              "value": "learn.microsoft.com: 48 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -907,6 +907,10 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "registry.npmjs.org: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "api.libreoffice.org: 1 fact(s)"
             },
             {
@@ -936,10 +940,6 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "panko.com: 1 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "registry.npmjs.org: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",

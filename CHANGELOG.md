@@ -8,6 +8,12 @@ Notable changes to this repository. The format follows
 
 ### Added
 
+- `business-apps`' `office-scripts-and-add-ins`, built from R16c: choosing Office Scripts, an
+  add-in, VBA or Python in Excel; Office Scripts' TypeScript 4.0.3 rules, round trips, scripts
+  in Power Automate flows and their limits, `fetch` failing in flows and from SharePoint,
+  scheduling through a flow, and the admin settings' move to the Cloud Policy service; add-ins'
+  `context.sync()`, requirement sets up to ExcelApi 1.21, custom functions and `#BUSY!`, the
+  unified and XML manifests, and deployment through Integrated apps.
 - `business-apps`' `power-query-and-dax`, built from R16c: the star schema, query folding that
   isn't sequential and indicators only Power Query Online shows, `Value.NativeQuery` with
   parameters and `EnableFolding`, privacy levels and `Formula.Firewall` errors, the Power BI
