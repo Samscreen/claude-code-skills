@@ -1,0 +1,32 @@
+[
+  {
+    "query": "We run our Java services on Oracle JDK 21. Is that still free in production, and which JDK should a new project target?",
+    "should_trigger": true
+  },
+  {
+    "query": "Set up a new Maven project for Java 25 with Error Prone and NullAway, and tell me whether Maven 4 is ready to use.",
+    "should_trigger": true
+  },
+  {
+    "query": "Review this Java endpoint: it reads an ObjectInputStream from the request body and builds its SQL query with string concatenation.",
+    "should_trigger": true
+  },
+  {
+    "query": "Our Spring Boot app is on 4.0. When does its open-source support end, and why do our javax.servlet imports no longer compile?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can we use OpenRewrite's UpgradeToJava25 recipe in the migration service we sell to customers?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should our Java service log through Logback or Log4j 2, and how do we get trace IDs into the records?",
+    "should_trigger": false,
+    "note": "logging-libraries"
+  },
+  {
+    "query": "How should a Spring REST API shape its error responses, with problem details and the right status codes?",
+    "should_trigger": false,
+    "note": "error-responses"
+  }
+]

@@ -6,6 +6,19 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- `coding`'s `java-coding` and `kotlin-coding`, built from R13. Java: LTS releases with
+  Oracle's and Temurin's support dates, Oracle JDK 21's change to the OTN license, `--release`
+  and toolchains, Maven 3.10 with Maven 4 still a release candidate, Gradle 9, Error Prone,
+  NullAway and SpotBugs, JUnit 6, the deserialization, XML, SQL and process calls, Spring
+  Boot's support dates, `jakarta.*`, and OpenRewrite's source-available recipes. Kotlin: release
+  lines and the standard library's 18-month window, K2, `compilerOptions` and `jvmToolchain`,
+  explicit API mode, ktlint's move away from Pinterest and detekt's lag behind the compiler,
+  coroutine scopes and swallowed cancellation, JSpecify, SQL in string templates, Spring's
+  compiler plugin, and Kotlin/Wasm's disputed status. `logging-libraries` now names
+  `java-coding`.
+
 ## [0.1.47] - 2026-12-03
 
 ### Added
