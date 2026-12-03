@@ -6,6 +6,19 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-03 — R16c filed
+
+- **Asked, by the owner:** "run R16c" (2026-12-03), in this session.
+- **Checked:** 5 of its primary claims, each at its source on 2026-12-03; all held. The rest
+  are checked when the modules are built.
+- **What it reaches:** enough for `google-sheets-and-apps-script` first, then `excel-modeling`,
+  `power-query-and-dax` and `office-scripts-and-add-ins`. Google's pages disagree on whether
+  Rhino still runs, and on XLOOKUP's no-match result; a module states both sides.
+- **Licenses that bind the modules:** Google's developer docs are CC BY 4.0 with code under
+  Apache-2.0; Office Add-ins and Office Scripts docs are CC BY 4.0 with code under MIT; the
+  support sites and the ICAEW Financial Modelling Code have no open license, so they are
+  paraphrased and quoted briefly.
+
 ## 2026-12-03 — A catalog's owner email as the place to report a problem
 
 - **Asked, by the owner:** "H2 change the tool" (2026-12-03), answering the private
