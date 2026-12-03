@@ -6,6 +6,53 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-03 — `architecture`'s `architecture-and-design`, built from R19b
+
+- **Asked, by the owner:** "id like to do as many as we can right now" (2026-12-03), of the
+  planned modules with research filed.
+- **Built from:** R19b
+  (`research/runs/2026-12-03-R19b-architecture-planning-and-contracts.md`, filed in pull
+  request #239) and R19's MADR finding
+  (`research/runs/2026-12-02-R19-architecture-api-planning-optimization.md`), as leads. Each
+  fact was found again at a primary source: martinfowler.com, Microsoft's Azure Architecture
+  Center, DORA, Evans' DDD Reference, c4model.com, arc42.org, MADR, Nygard's post, the
+  projects' own READMEs and docs, the two arXiv abstracts, the HotOS '23 paper, Anthropic's
+  and Claude Code's pages, the Thoughtworks Radar, docs.pact.io and RFC 9413. It cites the
+  standard's *The decisions inside the shape*, *Project shapes and layout* and dimension 10
+  rather than restating them, and names `tp-pact`, `cicd-parallel-change`, `api-protobuf` and
+  `docs-github-diagrams` rather than repeating them.
+- **Sources:** 21 new facts, each quote found at its source on 2026-12-03. Two rest on PDFs,
+  the DDD Reference and the HotOS paper, whose quotes were found with `pdftotext`; the
+  freshness check reads them by hand.
+- **Found while checking:**
+  - The arXiv 2609.20804 figures R19b quotes (11.6 points for the weaker model, about 30%
+    cheaper for the stronger) aren't on the abstract page it cites; the module states the
+    abstract's own finding and gives no number.
+  - Service Weaver's README plans the archive for 2025-06-06; R19b's 2026-03-04 comes from
+    GitHub's banner, which answers 403 here. Structurizr Lite's README says it gets no more
+    updates but gives no archive date, and the docs list binaries at v2026.09.19, not R19b's
+    v2026.10.26. The module gives neither date nor version, and leaves Service Weaver out.
+  - The fitness-function definition R19b quotes came through InfoQ, a secondary source; the
+    book's own site says only "with as much automation as possible", which the module uses.
+  - C4's "No, particularly for long-lived documentation" is on the code diagram page, not its
+    FAQ. Every quote R19b marked "(fetch)" that the module uses was found word for word.
+  - Packwerk, which Shopify's 2020 post planned to open-source, has its own public README.
+- **Left out, for the 16,000-character budget:** the Well-Architected pillars and AWS's
+  2026-11-16 restructure, hexagonal and clean architecture (no measured outcome found), METR's
+  productivity studies, Prime Video's case (secondary only), the planning papers before 2026,
+  and tool versions. R19b's API findings (filters, CORS, API keys, AIPs) are `api-patterns`'
+  to take in, and differential property tests are `testing`'s.
+- **The old copy:** `ROADMAP.md` gives the old claude.ai skill `code-standards` five new homes,
+  and this module is the last of them. It isn't among this session's synced copies, as the
+  2026-10-16 entry found, so nothing that depends on it could be searched. The owner deletes
+  the old copy once this merges (`docs/authoring-a-skill.md`, item 12).
+- **Review, against `docs/authoring-a-skill.md`:** facts in our own words with short quotes;
+  arc42 named and linked, none of its text adapted; Fowler's site quoted briefly; the
+  import-linter contract is ours, run against a sample package, and passes `--examples`;
+  15,886 characters; the router row, scope line and description name it, the description at
+  243 characters; seven trigger evaluations; `api-patterns` now names it without "planned".
+- **Not run:** `--triggers architecture-and-design`, by hand only.
+
 ## 2026-12-03 — Lessons L59 to L79 taken in
 
 - **Asked, by the owner:** "do A" (2026-12-03): take in every lesson in `ROADMAP.md` marked

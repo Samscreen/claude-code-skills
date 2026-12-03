@@ -36,8 +36,8 @@ freshness run and the release workflow both run it.
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 252 |
-| JSON | 103 |
+| Markdown | 253 |
+| JSON | 104 |
 | Python | 66 |
 | YAML | 25 |
 | Shell | 4 |
@@ -170,36 +170,55 @@ again.
 | `agent-engineering` | support.claude.com | 1 |
 | `agent-engineering` | www.anthropic.com | 1 |
 | `agent-engineering` | www.legislation.gov.uk | 1 |
-| `architecture` | www.rfc-editor.org | 5 |
+| `architecture` | raw.githubusercontent.com | 6 |
+| `architecture` | www.rfc-editor.org | 6 |
 | `architecture` | datatracker.ietf.org | 4 |
-| `architecture` | learn.microsoft.com | 3 |
-| `architecture` | raw.githubusercontent.com | 3 |
+| `architecture` | learn.microsoft.com | 4 |
+| `architecture` | martinfowler.com | 3 |
+| `architecture` | arxiv.org | 2 |
 | `architecture` | git-scm.com | 2 |
 | `architecture` | go.dev | 2 |
 | `architecture` | abseil.io | 1 |
+| `architecture` | adr.github.io | 1 |
 | `architecture` | angular.dev | 1 |
+| `architecture` | arc42.org | 1 |
 | `architecture` | buf.build | 1 |
+| `architecture` | c4model.com | 1 |
 | `architecture` | cheatsheetseries.owasp.org | 1 |
+| `architecture` | cloud.google.com | 1 |
+| `architecture` | code.claude.com | 1 |
 | `architecture` | doc.rust-lang.org | 1 |
 | `architecture` | docs.npmjs.com | 1 |
+| `architecture` | docs.pact.io | 1 |
+| `architecture` | dora.dev | 1 |
+| `architecture` | evolutionaryarchitecture.com | 1 |
 | `architecture` | github.com | 1 |
 | `architecture` | google.aip.dev | 1 |
 | `architecture` | graphql.org | 1 |
 | `architecture` | grpc.io | 1 |
 | `architecture` | json-schema.org | 1 |
+| `architecture` | kiro.dev | 1 |
 | `architecture` | learn.openapis.org | 1 |
 | `architecture` | nodejs.org | 1 |
 | `architecture` | opensource.zalando.com | 1 |
 | `architecture` | owasp.org | 1 |
 | `architecture` | packaging.python.org | 1 |
+| `architecture` | pages.cs.wisc.edu | 1 |
 | `architecture` | peps.python.org | 1 |
 | `architecture` | pkg.go.dev | 1 |
 | `architecture` | pnpm.io | 1 |
 | `architecture` | protobuf.dev | 1 |
+| `architecture` | pypi.org | 1 |
 | `architecture` | redocly.com | 1 |
+| `architecture` | shopify.engineering | 1 |
 | `architecture` | spec.graphql.org | 1 |
 | `architecture` | spec.openapis.org | 1 |
+| `architecture` | www.anthropic.com | 1 |
+| `architecture` | www.archunit.org | 1 |
 | `architecture` | www.asyncapi.com | 1 |
+| `architecture` | www.cognitect.com | 1 |
+| `architecture` | www.domainlanguage.com | 1 |
+| `architecture` | www.thoughtworks.com | 1 |
 | `business-apps` | help.solidworks.com | 13 |
 | `business-apps` | learn.microsoft.com | 10 |
 | `business-apps` | support.microsoft.com | 7 |

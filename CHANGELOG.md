@@ -8,6 +8,12 @@ Notable changes to this repository. The format follows
 
 ### Added
 
+- `architecture`'s `architecture-and-design`, built from R19 and R19b: a modular monolith first
+  and what forces a split, with the evidence's limits stated; bounded contexts and module
+  boundaries enforced by a check in CI, with an import-linter example; fitness functions;
+  decision records by Nygard and MADR 4.0.0; C4, arc42 and diagrams as code; planning work for
+  an AI agent; consumer-driven contracts with Pact, the tolerant reader qualified by RFC 9413,
+  and expand and contract; and refactoring by Fowler's definition.
 - Research results R14, on data and SQL, and R19b, on architecture, planning with AI agents,
   contracts and refactoring, filed with their checks. They unblock the `data` skill and
   `architecture-and-design`.
