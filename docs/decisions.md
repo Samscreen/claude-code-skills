@@ -6,6 +6,57 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-03 — `coding`'s `cpp-coding`, built from R25
+
+- **Asked, by the owner:** "build Java, Kotlin and C++" (2026-12-03).
+- **Built from:** R25, filed as `research/runs/2026-12-03-R25-go-rust-cpp.md`, its C++ sections
+  and facts table as leads, each found again at the compilers', CMake's, Microsoft's, vcpkg's,
+  Conan's, GoogleTest's and CISA's own pages. What C++ shares with C, such as Meson, hardening
+  flags, sanitizers, analyzers and fuzz targets, stays in `c-coding`, `c-build` and
+  `c-security`, which the module names rather than repeats, citing their facts `cb-c-std`,
+  `cb-clang-tidy`, `cb-openssf`, `cb-libfuzzer` and `csec-cisa`. The C++98 part of
+  `legacy-languages` isn't part of this.
+- **Sources:** 21 facts, each quote found at its source on 2026-12-03 by `facts.verify`. C++26's
+  status rests on two secondary sources, since iso.org answers 403: Herb Sutter's trip reports
+  and Mateusz Pusz's post. The module says so where it states them.
+- **Found while checking:**
+  - Herb Sutter isn't the committee's convenor now: his blog says he chaired it from 2002 to
+    2025 and writes in a personal capacity. His November report says the ballot "did not pass
+    unanimously" and was sent back; "failed" and the close on 2026-10-23 come from Pusz's post,
+    which quotes the C committee's convenor. The module cites both.
+  - MSVC Build Tools 14.52, in Visual Studio 2026 18.12, made `/std:c++23` a stable switch, by
+    its release notes; R25 doesn't say so. Microsoft's `/std` page still lists only
+    `/std:c++23preview`. With `import std`, that is a second place where Microsoft's pages
+    disagree, and the module states both sides of each.
+  - libstdc++ now defines `_GLIBCXX_ASSERTIONS` by default without optimization and not with
+    it, so a debug build catches what a release build misses unless the macro is named. R25
+    lists the macro but not this default.
+  - Clang 18.1 over GCC 13's libstdc++ has no `std::expected` at `-std=c++23` (tried
+    2026-12-03, Ubuntu 24.04), so the module's example builds with GCC 13.3 only, and the
+    module says to build each compiler and library pairing in CI.
+  - LLVM's release page answers with a compressed body the checker can't read, so LLVM 23.1.7
+    comes from the release announcements on LLVM's Discourse; vcpkg's tag comes from `git
+    ls-remote`, as GitHub's pages answer 403.
+  - R25's mistakes for assistants rest on secondary sources and the C++ Core Guidelines. The
+    module lists only cases a compiler's or tool's own documentation settles, and quotes
+    nothing from the Guidelines, whose license allows only personal or internal business use.
+  - "The Case for Memory Safe Roadmaps" (2023) is a PDF the checker can't search, so the module
+    cites the 2025 bad-practices page for the roadmap date and its exemption for products whose
+    support ends before 2030, and leaves the six roadmap elements out.
+- **Left out, for room or for want of a primary source:** Catch2's version (3.16.1, verified),
+  ASan's container annotations, doctest, AFL++ (R25 found no year for 5.03c), Google's Android
+  data (a vendor's), and the detail of safety profiles.
+- **Review, against `docs/authoring-a-skill.md`:** facts in our own words with short quotes;
+  examples ours. The C++ example built with GCC 13.3 at `-std=c++23 -Wall -Wextra -Wpedantic
+  -Wconversion -Werror` and ran under ASan and UBSan; the CMake example configured, built and
+  passed CTest with CMake 3.28.3, Ninja and GCC 13.3. `skillcheck --examples` doesn't check
+  C++ or CMake blocks. `cpp-coding` at 15,892 characters; a router row; the description left
+  at 250 characters, without naming C++, as it has no room; seven trigger evaluations.
+- **The old copy:** none. No claude.ai skill named `cpp-coding` is in the roadmap's
+  *Rebuilding the owner's older skills* or the decisions of 2026-11-11, and this session's
+  synced copies hold none, so nothing is deleted after the merge.
+- **Not run:** `--triggers cpp-coding`, by hand only.
+
 ## 2026-12-03 — R16c filed
 
 - **Asked, by the owner:** "run R16c" (2026-12-03), in this session.

@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:b1839075-c1f2-54c1-949b-6ab39ab0112d",
+  "serialNumber": "urn:uuid:64f6533f-ecd7-5110-b80a-0a403231233f",
   "version": 1,
   "metadata": {
     "tools": {
@@ -33,11 +33,11 @@
       "properties": [
         {
           "name": "claude-code-skills:language",
-          "value": "Markdown: 260 file(s)"
+          "value": "Markdown: 261 file(s)"
         },
         {
           "name": "claude-code-skills:language",
-          "value": "JSON: 109 file(s)"
+          "value": "JSON: 110 file(s)"
         },
         {
           "name": "claude-code-skills:language",
@@ -936,7 +936,7 @@
           "properties": [
             {
               "name": "claude-code-skills:fact-source",
-              "value": "learn.microsoft.com: 95 fact(s)"
+              "value": "learn.microsoft.com: 99 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -944,7 +944,7 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "raw.githubusercontent.com: 36 fact(s)"
+              "value": "raw.githubusercontent.com: 37 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -976,15 +976,19 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "pypi.org: 13 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "www.php.net: 13 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "mesonbuild.com: 12 fact(s)"
+              "value": "gcc.gnu.org: 12 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "pypi.org: 12 fact(s)"
+              "value": "mesonbuild.com: 12 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1000,11 +1004,11 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "gcc.gnu.org: 9 fact(s)"
+              "value": "pkg.go.dev: 9 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "pkg.go.dev: 9 fact(s)"
+              "value": "clang.llvm.org: 7 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1024,6 +1028,10 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "github.com: 6 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "repo1.maven.org: 6 fact(s)"
             },
             {
@@ -1040,19 +1048,11 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "clang.llvm.org: 5 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
               "value": "cwe.mitre.org: 5 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
               "value": "docs.rs: 5 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "github.com: 5 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1065,6 +1065,10 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "www.typescriptlang.org: 5 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "cmake.org: 4 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1156,6 +1160,10 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "herbsutter.com: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "logging.apache.org: 2 fact(s)"
             },
             {
@@ -1189,6 +1197,10 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "www.brendangregg.com: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.cisa.gov: 2 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1252,11 +1264,19 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "discourse.llvm.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "doc.qt.io: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
               "value": "docs.cloud.google.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "docs.conan.io: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1325,6 +1345,10 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "laravel.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "libcxx.llvm.org: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1448,11 +1472,11 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "valgrind.org: 1 fact(s)"
+              "value": "train-it.eu: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "www.cisa.gov: 1 fact(s)"
+              "value": "valgrind.org: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",

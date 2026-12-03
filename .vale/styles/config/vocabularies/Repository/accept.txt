@@ -11,3 +11,4 @@ gRPC
 Proton
 Steam
 MangoHud
+CMake

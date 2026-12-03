@@ -1,0 +1,32 @@
+[
+  {
+    "query": "Starting a new C++ library with CMake: which C++ standard should we target, and how do I make the build fail if the compiler can't do it?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is C++26 out yet? Can I use reflection and contracts with Clang and GCC in production code?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our vcpkg.json lists version constraints but vcpkg seems to ignore them. How do we pin our C++ dependencies properly, or should we use Conan?",
+    "should_trigger": true
+  },
+  {
+    "query": "I want import std in our C++ project. Which CMake version and generator do I need, and does MSVC support it?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I turn on bounds checking in the C++ standard library for release builds with libstdc++ and libc++, and set up clang-tidy in CI?",
+    "should_trigger": true
+  },
+  {
+    "query": "Set up a Meson build for our C program with hardening flags and a CI job that fails on new compiler warnings.",
+    "should_trigger": false,
+    "note": "c-build: Meson, hardening flags and the C warning gate"
+  },
+  {
+    "query": "Our C parser uses strcpy and atoi on bytes read from the network. What should replace them?",
+    "should_trigger": false,
+    "note": "c-security: strings, number parsing and outside data in C"
+  }
+]

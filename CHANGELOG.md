@@ -8,6 +8,12 @@ Notable changes to this repository. The format follows
 
 ### Added
 
+- `coding`'s `cpp-coding`, built from R25: C++23 in force and C++26 still unpublished after its
+  first ISO ballot failed, GCC 16, Clang and MSVC 14.52 defaults and C++26 support, CMake 4.5
+  version ranges and `import std` on Ninja only, vcpkg baselines and Conan lockfiles,
+  clang-format and clang-tidy gates, libstdc++ assertions and libc++ hardening in release
+  builds, CFI, GoogleTest, and the memory-safety roadmap guidance. What C++ shares with C points
+  to `c-coding`, `c-build` and `c-security`.
 - Research result R16c, on Google Sheets and Apps Script, workbook design, Excel, Power Query
   and DAX, Office Scripts and add-ins, filed with its checks. It unblocks the spreadsheet modules.
 
