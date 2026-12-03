@@ -1,21 +1,22 @@
 ---
 name: operations
-description: "Windows Server and Active Directory, Linux hosts, Docker and Compose, networks, logs and crash dumps. Read it before administering, fixing or securing them, and before answering any question about them, even a quick one."
+description: "Windows Server and Active Directory, Linux, Docker, Kubernetes, AWS, Azure and Google Cloud, Terraform, networks, logs and crash dumps. Read it before administering, fixing or securing them, and before any question about them, even a quick one."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-11-11"
+  reviewed: "2026-12-03"
 ---
 
 # Operations
 
 **This page is an index. Before you answer, use the Read tool on the module file below that fits the request** (`references/<module>.md`, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
 
-How to run, troubleshoot and harden the systems code runs on: Windows Server and Active
-Directory, Linux hosts, containers, and the networks between them. Scripting itself is
-`coding`'s `powershell-scripts` and `bash-coding`, with their security modules; deploying from
-CI is `git-workflows`' `ci-cd`; application security is `security`. Reading logs and crash
-dumps is `log-analysis`, here; what a program should log is `coding`'s
-`logging-and-observability`. Kubernetes, cloud baselines and infrastructure as code are planned on request.
+How to run, troubleshoot and harden the systems code runs on: Windows Server and Active Directory,
+Linux hosts, containers and Kubernetes, cloud accounts and the Terraform or OpenTofu that builds
+them, and the networks between them. Scripting itself is `coding`'s `powershell-scripts` and
+`bash-coding`, with their security modules; deploying from CI is `git-workflows`' `ci-cd`;
+application security is `security`. Reading logs and crash dumps is `log-analysis`, here; what a
+program should log is `coding`'s `logging-and-observability`. Bicep, Pulumi and the AWS CDK aren't
+covered yet.
 
 ## What applies to every module
 
@@ -45,6 +46,9 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`docker-containers`](references/docker-containers.md) | Dockerfiles, Compose files and images: multi-stage builds, pinned bases, no secrets in layers, non-root and read-only containers, health checks, registries, signing and scanning, and debugging |
 | [`networking-security`](references/networking-security.md) | Networks for an office or home: default-deny firewalls applied safely, VLAN segmentation, IDS, WireGuard and other VPNs, WPA3 Wi-Fi, encrypted DNS, exposing services, and packet capture |
 | [`log-analysis`](references/log-analysis.md) | Reading logs as evidence: Windows event logs and `.evtx` triage, crash dumps and blue screens, the systemd journal and kernel log, IIS, JSON and CSV logs, time zones and clock skew across hosts, and reporting findings |
+| [`cloud`](references/cloud.md) | AWS, Azure and Google Cloud accounts: signing in without long-lived keys, what each logs by default and what it doesn't, encryption defaults, budgets that don't stop spending, the vendors' baselines and CIS Foundations, and what a small team turns on first |
+| [`infrastructure-as-code`](references/infrastructure-as-code.md) | Terraform and OpenTofu: state as a secret, ephemeral values and write-only arguments, OpenTofu state encryption, remote state and locking, `terraform test` and `tofu test`, TFLint, Checkov, Trivy and Conftest pinned by digest, and the two licenses |
+| [`kubernetes`](references/kubernetes.md) | Kubernetes clusters and workloads: supported versions and EKS, AKS and GKE support windows, Pod Security Standards, requests, limits and probes, NetworkPolicy, Secrets at rest, RBAC, images by digest, the Gateway API after ingress-nginx, Helm 4, and the CIS and NSA/CISA guides |
 
 ## When something here is wrong
 

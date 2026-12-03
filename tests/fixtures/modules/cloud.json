@@ -1,0 +1,32 @@
+[
+  {
+    "query": "We're setting up a new AWS account for a small team. What should we turn on first for security, logging and cost?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our GitHub Actions deploy to Azure uses a client secret that expires every year. What's the better way for a workload to sign in?",
+    "should_trigger": true
+  },
+  {
+    "query": "Does Google Cloud log who read data from our Cloud Storage buckets by default, or do we have to turn something on?",
+    "should_trigger": true
+  },
+  {
+    "query": "If our Azure bill goes over the budget I set, does Azure stop the resources?",
+    "should_trigger": true
+  },
+  {
+    "query": "Which baseline should we check our AWS accounts against, CIS or AWS's own, and does Security Hub cover the newest CIS version?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our Terraform state in S3 has database passwords in it. How do we keep secrets out of state?",
+    "should_trigger": false,
+    "note": "infrastructure-as-code"
+  },
+  {
+    "query": "Our EKS cluster is still on Kubernetes 1.34. How long is it supported and what should we upgrade to?",
+    "should_trigger": false,
+    "note": "kubernetes"
+  }
+]

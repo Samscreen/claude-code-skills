@@ -18,6 +18,12 @@ Notable changes to this repository. The format follows
   limits, Standard Webhooks with a verified receiver, OpenAPI 3.2.1, AsyncAPI 3.1.0, GraphQL's
   September 2026 edition and GraphQL over HTTP, Protobuf and gRPC, and OAuth and JWTs by RFC
   9700, RFC 10017 and RFC 8725. Lessons L21, L22, L33 and L34 are taken in.
+- `operations` gains three modules: `cloud`, for AWS, Azure and Google Cloud accounts (identity
+  without long-lived keys, default logs, encryption, budgets and baselines);
+  `infrastructure-as-code`, for Terraform and OpenTofu (state, secrets out of state, locking,
+  tests and pinned scanners); and `kubernetes`, for clusters and workloads (support windows, Pod
+  Security, NetworkPolicy, Secrets, RBAC, the Gateway API and Helm 4). Built from R15 and R15b,
+  with every fact found again at a primary source.
 - Research results R19 and R15b, filed with their checks, and prompt R19b. R19 covers REST
   design, API specifications and API security for `api-patterns`; R15b covers Linux gaming,
   Kubernetes, infrastructure as code and cloud baselines. R19b asks what R19 didn't cover, for

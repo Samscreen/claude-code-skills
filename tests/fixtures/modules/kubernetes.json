@@ -1,0 +1,32 @@
+[
+  {
+    "query": "What should a Kubernetes Deployment's security context look like to pass the Restricted Pod Security Standard, and how do we roll that out without breaking things?",
+    "should_trigger": true
+  },
+  {
+    "query": "ingress-nginx is retired. What should we move our cluster's ingress to?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our pods keep getting OOMKilled and restarted. How should requests, limits and liveness probes be set?",
+    "should_trigger": true
+  },
+  {
+    "query": "Are Kubernetes Secrets encrypted by default, and who in a namespace can read them?",
+    "should_trigger": true
+  },
+  {
+    "query": "We still use Helm 3 on AKS. When does its support end, and how long does AKS support our Kubernetes version?",
+    "should_trigger": true
+  },
+  {
+    "query": "My Dockerfile runs as root and the image is 1.5 GB. How do I slim it down and run it as a normal user?",
+    "should_trigger": false,
+    "note": "docker-containers"
+  },
+  {
+    "query": "Do AWS budgets stop resources when we go over, or only send an email?",
+    "should_trigger": false,
+    "note": "cloud"
+  }
+]
