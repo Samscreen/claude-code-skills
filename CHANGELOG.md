@@ -8,6 +8,12 @@ Notable changes to this repository. The format follows
 
 ### Added
 
+- `coding`'s `php-coding` and `ruby-coding`, built from R13. PHP: branches to 8.6 with 8.2's
+  security support ending 2026-12-31, Composer, `strict_types`, PER Coding Style 3.1, PHPStan 2,
+  Psalm 7, Rector 2, PHPUnit 13 and Pest 5, Composer's advisory and malware blocking, and the
+  security calls. Ruby: branches to 4.0, frozen string literals, RuboCop and Standard, gradual
+  types, YJIT over ZJIT, safe loading, commands without a shell, and Rails 8.1 with its support
+  dates, Strong Parameters and Brakeman.
 - Research results R14, on data and SQL, and R19b, on architecture, planning with AI agents,
   contracts and refactoring, filed with their checks. They unblock the `data` skill and
   `architecture-and-design`.

@@ -1,0 +1,32 @@
+[
+  {
+    "query": "Our Laravel app still runs on PHP 8.2. When does it stop getting security fixes, and which version should we move to?",
+    "should_trigger": true
+  },
+  {
+    "query": "Set up PHPStan and PHP-CS-Fixer for a new Composer project, and tell me which PHPUnit version to use.",
+    "should_trigger": true
+  },
+  {
+    "query": "Review this PHP login code: it builds the SQL query with string concatenation and stores md5 password hashes.",
+    "should_trigger": true
+  },
+  {
+    "query": "composer update now fails saying a package version is blocked by a security advisory. Should I pass --no-blocking in CI?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is PER Coding Style the same as PSR-12, and should I add declare(strict_types=1) to every PHP file?",
+    "should_trigger": true
+  },
+  {
+    "query": "Which logging library should a PHP service use, and how do I add trace IDs to its records?",
+    "should_trigger": false,
+    "note": "logging-libraries"
+  },
+  {
+    "query": "Should we turn on a package cooldown and generate an SBOM for all our repositories' dependencies?",
+    "should_trigger": false,
+    "note": "supply-chain-security"
+  }
+]
