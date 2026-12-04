@@ -40,6 +40,7 @@
         "./git-workflows",
         "./house-style",
         "./human-factors",
+        "./manufacturing",
         "./operations",
         "./optimization-and-scheduling",
         "./security",

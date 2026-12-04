@@ -1,0 +1,14 @@
+[
+  {"prefix": "DRW", "domain": "drawings-and-dimensioning", "file": "drawings-and-dimensioning.jsonl", "about": "drawing practice, views, title blocks, revisions, GD&T, tolerances, abbreviations, units"},
+  {"prefix": "WLD", "domain": "welding", "file": "welding.jsonl", "about": "processes, joints, symbols, positions, consumables, gases, defects, inspection, qualification"},
+  {"prefix": "MAT", "domain": "materials", "file": "materials.jsonl", "about": "product forms, grades and specifications, properties, hardness, chemistry, heat treatment"},
+  {"prefix": "FIN", "domain": "coatings-and-finishes", "file": "coatings-and-finishes.jsonl", "about": "galvanizing, paint and powder, surface preparation, stainless finishing, plating, corrosion"},
+  {"prefix": "CUT", "domain": "cutting-and-machining", "file": "cutting-and-machining.jsonl", "about": "plasma, oxyfuel, laser, waterjet, shearing, sawing, punching, drilling, tapping, cut quality"},
+  {"prefix": "CAM", "domain": "cad-cam-and-nesting", "file": "cad-cam-and-nesting.jsonl", "about": "CAD files and modeling, interchange formats, DXF, nesting, NC programs and post processors"},
+  {"prefix": "FRM", "domain": "forming", "file": "forming.jsonl", "about": "press brake bending, plate rolling, wire forming, sheet-metal design rules"},
+  {"prefix": "HDW", "domain": "fasteners-and-hardware", "file": "fasteners-and-hardware.jsonl", "about": "threads, fasteners, grades, self-clinching hardware, structural bolting, torque"},
+  {"prefix": "QA", "domain": "quality-and-inspection", "file": "quality-and-inspection.jsonl", "about": "quality systems, nonconformance, inspection, calibration, measuring tools, document control"},
+  {"prefix": "SAF", "domain": "safety", "file": "safety.jsonl", "about": "OSHA and shop safety: guarding, lockout, fume, exposure limits, hot work, machine standards"},
+  {"prefix": "SCR", "domain": "screening-media", "file": "screening-media.jsonl", "about": "perforated plate, woven wire, piano-wire, wedge wire, panels, tensioning, vibrating screens, sizing"},
+  {"prefix": "ERP", "domain": "manufacturing-and-erp", "file": "manufacturing-and-erp.jsonl", "about": "planning and production terms, and Epicor Kinetic's own names for them"}
+]
