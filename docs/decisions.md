@@ -6,6 +6,19 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-04 — R36: screen hooks and hook-weld research, public by the same word
+
+- **Asked, by the owner (2026-12-04):** "any research you want to start based on this?", answered
+  by choosing all four proposed topics. Three are general and filed here as R36 under
+  `research/runs/`: how hooks are attached to wire screens, the fatigue of hook-strip welds on
+  vibrating perforated plate, and the hook designs that avoid welding AR plate. The fourth, weld
+  testing near the company, names places and stays in the private companion.
+- **Public by the owner's word recorded under R33 below.** The files name no company; one report
+  notes that the company's pages came up in search results unasked, and cites nothing from them.
+- **Checked:** D1.1:2000's prohibition of intermittent and undersized fillets on cyclically loaded
+  joints, and the Durex quote on formed and welded edges, in each file's verification table.
+  Nothing in a skill changes yet.
+
 ## 2026-12-04 — R35: structural plate and welding research, public by the same word
 
 - **Asked, by the owner (2026-12-04):** a "really deep dive on the materials? AR steel vs Hardox,
