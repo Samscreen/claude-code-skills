@@ -6,6 +6,33 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-04 — `manufacturing`, a new skill, with its glossary module `manufacturing-terms`
+
+- **Asked, by the owner (2026-12-04):** "if we are going to do it, make it exhaustive, and also,
+  prepare for me to introduce a lot more in this area. i would like the general terminology to
+  live in the public repo, and our translation/terminology to live in the private." That is the
+  permission to publish the general terms; the company's own words stay in its repository.
+- **Why a new skill:** no skill covered the engineering of making metal parts, and the owner
+  plans much more in this area; `manufacturing` is its home, starting with one module.
+  `business-apps` keeps the code that automates SOLIDWORKS, Excel and Epicor.
+- **Built from:** R33 (2026-12-04) and a session's domain-by-domain compilation the same day:
+  thirteen domains in JSON Lines under `assets/glossary/`, each entry with a definition in our
+  own words, its US and international standard, synonyms, traps, confident translations and a
+  free https source, or a note saying why there is none. `scripts/glossary.py` finds, shows and
+  checks terms and checks a company map's references; `tests/test_manufacturing_glossary.py`
+  tests it and holds the shipped glossary to its own check.
+- **Sources and licenses:** the 851 distinct source links were each fetched on 2026-12-04; four
+  that had moved or died were replaced, and the rest answered, or refused automated requests
+  (403, 429) while serving browsers. No standard's definition is copied; ASME, AWS, ASTM and ISO
+  are named, not quoted. Values that came from memory carry a note to check them before use
+  (ISO 9013 ranges, two ISO 4063 sub-numbers).
+- **Size and speed:** the glossary is several hundred kilobytes, far past a module's 16,000
+  characters, so it lives in `assets/` as data and is looked up a few lines at a time; only the
+  skill's description loads until a term is asked for. A company map in another repository
+  costs nothing at run time: it names glossary IDs, and IDs never change.
+- **Draft until the owner accepts it,** by `docs/authoring-a-skill.md` item 14: its trigger tests
+  run, and the owner's word comes off with the mark.
+
 ## 2026-12-04 — R33: CAD, CAM and fabrication research, public by the owner's word
 
 - **The owner's word (2026-12-04):** "this is all private of course" and then "or at least the

@@ -10,5 +10,6 @@
   {"prefix": "QA", "domain": "quality-and-inspection", "file": "quality-and-inspection.jsonl", "about": "quality systems, nonconformance, inspection, calibration, measuring tools, document control"},
   {"prefix": "SAF", "domain": "safety", "file": "safety.jsonl", "about": "OSHA and shop safety: guarding, lockout, fume, exposure limits, hot work, machine standards"},
   {"prefix": "SCR", "domain": "screening-media", "file": "screening-media.jsonl", "about": "perforated plate, woven wire, piano-wire, wedge wire, panels, tensioning, vibrating screens, sizing"},
-  {"prefix": "ERP", "domain": "manufacturing-and-erp", "file": "manufacturing-and-erp.jsonl", "about": "planning and production terms, and Epicor Kinetic's own names for them"}
+  {"prefix": "ERP", "domain": "manufacturing-and-erp", "file": "manufacturing-and-erp.jsonl", "about": "planning and production terms, and Epicor Kinetic's own names for them"},
+  {"prefix": "CRU", "domain": "crushing-and-wear-parts", "file": "crushing-and-wear-parts.jsonl", "about": "crushers and their wear parts, wear liners, wear materials and wear mechanisms"}
 ]
