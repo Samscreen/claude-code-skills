@@ -6,6 +6,23 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-04 — R33: CAD, CAM and fabrication research, public by the owner's word
+
+- **The owner's word (2026-12-04):** "this is all private of course" and then "or at least the
+  answer and our part, the research can be public".
+- **So:** the general research a session did that day for the owner's work, on CAD and CAM
+  standards, drawing practice, welding, forming, galvanized sheet, screening media, ERP
+  engineering data, international equivalents, machine practice, hardware, finishes, safety,
+  quality, parametric design and automation, is filed as R33 under `research/runs/`, fourteen
+  files dated 2026-12-04. Each names no company, person, customer or vendor relationship; "the
+  owner" in them is the team's lead. The company's answers, its questionnaire and its own
+  decisions stay in the private companion.
+- **Checked:** each file's headline claims were spot-checked at their sources, listed in each
+  file's verification table. Nothing in a skill changes yet: a module that uses a fact checks it
+  again, by `research/README.md`.
+- **Next:** the research may feed `business-apps`' `solidworks-automation` and `epicor-kinetic`,
+  and a future fabrication-drafting module, once the owner's decisions are taken.
+
 ## 2026-12-03 — Sessions merge workflow and agent-file changes too
 
 - **The owner's word:** "cant you merge all and release what you need? do that, i shouldnt have
