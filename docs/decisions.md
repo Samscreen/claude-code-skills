@@ -28,6 +28,11 @@ the last section lists each that still stands or is cited.
   table. One error in R34's data was confirmed and corrected there: Astralloy's heat input read
   3.94-11.81 kJ/in, which is 10-30 kJ/cm divided by 2.54; it now reads about 25-76 kJ/in. Nothing in
   a skill changes yet.
+- **A false secret-scan finding is accepted** in a new `.gitleaksignore`, the repository's first:
+  the seven fingerprints of an SSAB data-sheet link whose document ID follows "key=". The link sat
+  in commit 3594b3c, on the branch of closed pull request 265; this branch cites SSAB's product page
+  instead. CI scans every fetched branch, and a session can't delete one, so only the fingerprints
+  clear it.
 
 ## 2026-12-04 — R34: abrasion-resistant plate research, public by the same word
 
