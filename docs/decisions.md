@@ -30,8 +30,12 @@ the last section lists each that still stands or is cited.
   characters, so it lives in `assets/` as data and is looked up a few lines at a time; only the
   skill's description loads until a term is asked for. A company map in another repository
   costs nothing at run time: it names glossary IDs, and IDs never change.
-- **Draft until the owner accepts it,** by `docs/authoring-a-skill.md` item 14: its trigger tests
-  run, and the owner's word comes off with the mark.
+- **Trigger tests, 2026-12-04:** four runs of `--triggers manufacturing-terms`. Every run loaded
+  the skill for all four requests meant for it and none of the two near misses; the module itself
+  was read in two to five of the four, varying run to run. The index page lost a sentence that
+  answered for the module, as other skills' index pages don't.
+- **Draft until the owner accepts it,** by `docs/authoring-a-skill.md` item 14: the owner's word
+  comes off with the mark.
 
 ## 2026-12-04 — R33: CAD, CAM and fabrication research, public by the owner's word
 

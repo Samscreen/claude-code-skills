@@ -4,10 +4,11 @@ Read this for what a fabrication or manufacturing term means, which standard def
 metric or foreign file calls it, the traps in using it, and for adding terms or mapping a
 company's own words onto the glossary.
 
-The glossary covers twelve domains: drawings and dimensioning, welding, materials, coatings and
+The glossary covers thirteen domains: drawings and dimensioning, welding, materials, coatings and
 finishes, cutting and machining, CAD, CAM and nesting, forming, fasteners and hardware, quality
-and inspection, safety, screening media, and manufacturing and ERP. It holds terms, not
-practice: how to weld, bend or dimension belongs to the module for that field, as each is added.
+and inspection, safety, screening media, crushing and wear parts, and manufacturing and ERP. It
+holds terms, not practice: how to weld, bend or dimension belongs to the module for that field,
+as each is added.
 
 ## Rules
 

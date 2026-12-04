@@ -11,11 +11,7 @@ from pathlib import Path
 import pytest
 
 SCRIPT = (
-    Path(__file__).resolve().parent.parent
-    / "skills"
-    / "manufacturing"
-    / "scripts"
-    / "glossary.py"
+    Path(__file__).resolve().parent.parent / "skills" / "manufacturing" / "scripts" / "glossary.py"
 )
 
 
@@ -32,10 +28,21 @@ g = load()
 
 def entry(i: str, term: str, **over) -> dict:
     e = {
-        "id": i, "term": term, "domain": "welding", "topic": "weld types",
-        "definition": f"A {term}.", "also_called": [], "avoid": [], "see_also": [],
-        "us_ref": "", "intl": "", "lang": {}, "units": "", "source": "https://example.com/x",
-        "checked": "2026-12-04", "note": "",
+        "id": i,
+        "term": term,
+        "domain": "welding",
+        "topic": "weld types",
+        "definition": f"A {term}.",
+        "also_called": [],
+        "avoid": [],
+        "see_also": [],
+        "us_ref": "",
+        "intl": "",
+        "lang": {},
+        "units": "",
+        "source": "https://example.com/x",
+        "checked": "2026-12-04",
+        "note": "",
     }
     e.update(over)
     return e
@@ -43,13 +50,26 @@ def entry(i: str, term: str, **over) -> dict:
 
 @pytest.fixture
 def root(tmp_path: Path) -> Path:
-    (tmp_path / "domains.json").write_text(json.dumps([
-        {"prefix": "WLD", "domain": "welding", "file": "welding.jsonl", "about": "welds"},
-    ]), encoding="utf-8")
+    (tmp_path / "domains.json").write_text(
+        json.dumps(
+            [
+                {"prefix": "WLD", "domain": "welding", "file": "welding.jsonl", "about": "welds"},
+            ]
+        ),
+        encoding="utf-8",
+    )
     rows = [
-        entry("WLD-fillet-weld", "fillet weld", also_called=["fillet"], see_also=["WLD-throat"],
-              avoid=["leg called throat (they differ)"], intl="fillet weld (ISO 2553)",
-              lang={"de": "Kehlnaht"}, note="ISO gives the throat."),
+        entry(
+            "WLD-fillet-weld",
+            "fillet weld",
+            also_called=["fillet"],
+            see_also=["WLD-throat"],
+            definition="A weld sized by its leg, or by its throat in ISO.",
+            avoid=["leg called throat (they differ)"],
+            intl="fillet weld (ISO 2553)",
+            lang={"de": "Kehlnaht"},
+            note="ISO gives the throat.",
+        ),
         entry("WLD-throat", "throat", definition="Distance through a weld."),
     ]
     write(tmp_path, rows)
@@ -79,9 +99,19 @@ def test_each_broken_rule_is_reported(root):
     bad["see_also"] = ["WLD-nowhere"]
     write(root, [bad, entry("weld", "weld"), entry("CUT-kerf", "kerf"), "", "{not json"])
     out = "\n".join(g.check(root))
-    for text in ("term is empty", "isn't this file's", "isn't a list of strings", "lang keys",
-                 "isn't an https link", "isn't YYYY-MM-DD", "WLD-nowhere", "isn't PREFIX-slug",
-                 "this file's prefix WLD", "blank line", "not JSON"):
+    for text in (
+        "term is empty",
+        "isn't this file's",
+        "isn't a list of strings",
+        "lang keys",
+        "isn't an https link",
+        "isn't YYYY-MM-DD",
+        "WLD-nowhere",
+        "isn't PREFIX-slug",
+        "this file's prefix WLD",
+        "blank line",
+        "not JSON",
+    ):
         assert text in out
 
 
@@ -90,15 +120,22 @@ def test_duplicate_ids_keys_and_missing_files_are_reported(root):
     extra["colour"] = "x"
     reordered = {k: entry("WLD-root", "root")[k] for k in reversed(g.KEYS)}
     nosource = entry("WLD-toe", "toe", source="")
-    write(root, [entry("WLD-throat", "throat"), entry("WLD-throat", "throat"), extra,
-                 reordered, nosource])
+    write(
+        root,
+        [entry("WLD-throat", "throat"), entry("WLD-throat", "throat"), extra, reordered, nosource],
+    )
     out = "\n".join(g.check(root))
     assert "already used" in out and "extra ['colour']" in out and "out of order" in out
     assert "no source and no note" in out
-    (root / "domains.json").write_text(json.dumps([
-        {"prefix": "WLD", "domain": "welding", "file": "welding.jsonl", "about": ""},
-        {"prefix": "WLD", "domain": "w2", "file": "gone.jsonl", "about": ""},
-    ]), encoding="utf-8")
+    (root / "domains.json").write_text(
+        json.dumps(
+            [
+                {"prefix": "WLD", "domain": "welding", "file": "welding.jsonl", "about": ""},
+                {"prefix": "WLD", "domain": "w2", "file": "gone.jsonl", "about": ""},
+            ]
+        ),
+        encoding="utf-8",
+    )
     out = "\n".join(g.check(root))
     assert "listed twice" in out and "gone.jsonl: listed in domains.json but missing" in out
 
@@ -127,13 +164,18 @@ def test_the_command_line(root, capsys, tmp_path):
     assert "2 terms" in capsys.readouterr().out
     assert g.main(["check"], root) == 0
     company = tmp_path / "map.jsonl"
-    company.write_text("\n".join([
-        json.dumps({"our_term": "fillet", "means": ["WLD-fillet-weld"]}),
-        "",
-        json.dumps({"our_term": "x", "means": ["WLD-gone"]}),
-        json.dumps({"our_term": "y", "means": "WLD-throat"}),
-        "{bad",
-    ]), encoding="utf-8")
+    company.write_text(
+        "\n".join(
+            [
+                json.dumps({"our_term": "fillet", "means": ["WLD-fillet-weld"]}),
+                "",
+                json.dumps({"our_term": "x", "means": ["WLD-gone"]}),
+                json.dumps({"our_term": "y", "means": "WLD-throat"}),
+                "{bad",
+            ]
+        ),
+        encoding="utf-8",
+    )
     assert g.main(["check-map", str(company)], root) == 1
     out = capsys.readouterr().out
     assert "WLD-gone" in out and "means isn't a list" in out and "not JSON" in out
