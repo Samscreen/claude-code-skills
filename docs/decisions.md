@@ -6,6 +6,27 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-04 — R34: abrasion-resistant plate research, public by the same word
+
+- **Asked, by the owner (2026-12-04):** "do full research on all actual grades of this material,
+  ar steel. also look at hardox and if there is a difference ... look at metallurgy, data sheets,
+  physical and engineering specification of all AR steel for all thicknesses. we will need this
+  fully built out for later structure, such as forming, rolling, machining, plasma cutting, etc."
+  And: "we need to be able to read standards from everywhere in the world", with steel bought
+  only from North American melt and slab.
+- **So:** four reports and one data file are filed as R34 under `research/runs/`, dated
+  2026-12-04: North American producers and where they melt, branded grades and Hardox, fabrication
+  by grade and thickness, and the standards, names and buying. The data file holds 307 rows in
+  JSON Lines, one per producer, grade and thickness band. It's public by the owner's word recorded
+  under R33 below. The files name no company, person or customer; the one requirement of the
+  team's they carry, North American melt, is stated without whose it is, as R33 carried the team's
+  answers. Which grades the company buys and sells stays in the private companion.
+- **Checked:** spot-checks at the sources, in each file's verification table. SSAB's 2026
+  guarantee and 2024 bending brochure disagree for Hardox 400 under 8 mm (R/t 2.5 against 3.0); the
+  rows keep the guarantee and name the brochure's figure. Nothing in a skill changes yet.
+- **Next:** a materials or fabrication module may use it, checking each fact again by
+  `research/README.md`.
+
 ## 2026-12-04 — R33: CAD, CAM and fabrication research, public by the owner's word
 
 - **The owner's word (2026-12-04):** "this is all private of course" and then "or at least the
