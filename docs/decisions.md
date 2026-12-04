@@ -6,6 +6,29 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-04 — R35: structural plate and welding research, public by the same word
+
+- **Asked, by the owner (2026-12-04):** a "really deep dive on the materials? AR steel vs Hardox,
+  vs A36, vs A572 Grade 50 and ASTM A514. in all commonly available thicknesses"; then "look astm,
+  asme, ansi, iso, etc steel charts, metallurgy, but most the mechanical and material
+  specifications so we can look at apples to apples"; then the AWS codes, "D1.0, D1.1, and
+  anything else relevent"; then "best practices and wps and others for welding specs between
+  all".
+- **So:** seven files and one data file are filed as R35 under `research/runs/`, dated 2026-12-04:
+  A36 and A572-50, A514, a five-family comparison, a cross-standard crosswalk with metallurgy, the
+  welding codes, welding practice for every pair of the ten steels, and a blank WPS template with
+  two examples marked as not qualified. The data file holds 1,703 rows, each with its test basis.
+  It's public by the owner's word recorded under R33 below, and names no company.
+- **Links to unofficial copies of standards were removed** before filing, 336 of them: a public
+  repository shouldn't point readers at pirated text. Where a figure was read from such a copy, the
+  text says so and names the standard. Public-domain copies stay linked: D1.1:2000, incorporated by
+  reference in federal regulation, at law.resource.org, and a US Army bulletin.
+- **Checked:** editions at ASTM's store, the D1.1:2025 and D14.0:2024 previews, the galvanizers'
+  statement, the G65 figures, and SSAB's and Algoma's welding guides, in each file's verification
+  table. One error in R34's data was confirmed and corrected there: Astralloy's heat input read
+  3.94-11.81 kJ/in, which is 10-30 kJ/cm divided by 2.54; it now reads about 25-76 kJ/in. Nothing in
+  a skill changes yet.
+
 ## 2026-12-04 — R34: abrasion-resistant plate research, public by the same word
 
 - **Asked, by the owner (2026-12-04):** "do full research on all actual grades of this material,
