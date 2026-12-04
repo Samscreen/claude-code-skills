@@ -6,6 +6,13 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- `manufacturing`, a new skill, with its first module, `manufacturing-terms`: a glossary of
+  fabrication and manufacturing terms in thirteen domains, each entry with its US and
+  international standard, metric and foreign names, traps and a free source, and
+  `scripts/glossary.py` to find, show and check terms and to check a company's map onto them.
+
 ## [0.1.50] - 2026-12-03
 
 ### Added
