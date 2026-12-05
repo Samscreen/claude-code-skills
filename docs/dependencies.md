@@ -37,7 +37,7 @@ freshness run and the release workflow both run it.
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 302 |
+| Markdown | 306 |
 | JSON | 119 |
 | Python | 66 |
 | YAML | 25 |

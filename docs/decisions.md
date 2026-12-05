@@ -6,6 +6,26 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-05 — R38: gauge, wire, trials, ISO and hardfacing research; document-sharing links swept
+
+- **Asked, by the owner (2026-12-05):** "prepare to do more to fill in gaps or research", then
+  choosing all the proposed topics. Four general reports are filed as R38 under `research/runs/`:
+  galvanized sheet gauge with a gauge table in CSV, screen wire specifications and callouts, paired
+  field trials of screen media and ISO 9001 for a small fabricator, and hardfacing and overlay. A
+  fifth, on mill letters and held market research, is private. Public by the owner's word recorded
+  under R33 below; the files name no company.
+- **Removed before filing:** the trials report cited two files of the private companion by path;
+  those citations were taken out and the paragraph kept its point without them.
+- **Checked:** NBS Circular 391's galvanized gauge definition and ASTM E2016-22's currency, in each
+  file's verification table; ISO 9001:2026's publication is the researcher's reading, since iso.org
+  refuses scripts.
+- **Swept:** links to copies on document-sharing sites were left in earlier runs. They are now
+  plain notes naming each document, as R35 and R37 did for theirs: R33's epicor-engineering,
+  pronest and screen-media (an Epicor REST guide and two ProNest manuals), R34's
+  north-american-producers and its data file (a plate specification guide and the Astralloy
+  guide), R06b (a book copy) and R23c (a 1952 paper and an article). Those runs are otherwise
+  unchanged. Links to papers on academia.edu stay, as authors' own uploads.
+
 ## 2026-12-05 — `user-help`, `wall-displays` and `accessibility`: easy to use, with help, for everyone
 
 - **Asked, by the owner (2026-12-05):** "if you have gaps, ui, ux, help files, documentation,
