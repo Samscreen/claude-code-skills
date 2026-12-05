@@ -1,6 +1,6 @@
 ---
 name: visual-design
-description: "How interfaces, charts and documents look: tokens, palettes, OKLCH, dark mode, fonts, contrast, chart choice, charting libraries. Read it before choosing colors, styling or charting, and before answering any question about them, even a quick one."
+description: "How interfaces, charts and documents look and who can use them: tokens, palettes, dark mode, contrast, accessibility and WCAG, charts and their libraries. Read it before styling, charting or checking accessibility, and before any question about them."
 license: Apache-2.0
 metadata:
   reviewed: "2026-11-16"
@@ -14,7 +14,7 @@ How a program, a chart or a document looks: its colors, spacing and type kept as
 and built for every place they land, dark mode, contrast, and choosing and building charts.
 How the program behaves (status, dialogs, settings) belongs to `user-experience`; markup and the
 HTML side of accessibility to `coding`'s `html-coding`; diagrams and documentation to
-`house-style`. A full accessibility module is planned here. A company's own palette and
+`house-style`. Accessibility, from WCAG and the law to testing, is `accessibility`'s. A company's own palette and
 template belong in that company's repository, never in this one. Pinning the libraries named
 here follows the project-bootstrap-and-audit standard's dimension 8, *Dependencies*.
 
@@ -33,6 +33,9 @@ that fits before answering.
 6. **Take each standard's status and each library's version from the Facts.** Several popular
    charting libraries haven't released in years, and a token format can be stable without being
    a W3C standard.
+7. **Every interface is built to be usable by everyone.** The target, the laws, their dates and
+   the tests are `accessibility`'s; read it for any question on WCAG, ARIA, screen readers or
+   accessible documents.
 
 ## Modules
 
@@ -43,6 +46,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 |---|---|
 | [`visual-theme`](references/visual-theme.md) | Theming an interface or a document: design tokens in the DTCG format and building them with Style Dictionary, naming tokens by role, dark mode as a second value set, OKLCH and `light-dark()`, WCAG contrast thresholds and large text, Windows contrast themes (forced colors), Office's color scheme, and font fallbacks |
 | [`data-visualization`](references/data-visualization.md) | Building a chart: never color alone, color-blind-safe palettes from the tokens, the takeaway in words with the data on offer, contrast of marks, the chart type for the comparison, choosing a charting library by where the chart lands and how active it is, and figures computed in one run, stamped with when they were made |
+| [`accessibility`](references/accessibility.md) | Making desktop, web and document interfaces usable by everyone: WCAG 2.2 AA and its new criteria, WCAG 3.0's draft status, the ADA Title II rule, the European Accessibility Act with EN 301 549, and Section 508 with their dates, ARIA's first rule and the APG patterns, keyboard and focus, contrast themes, reduced motion and reflow, UI Automation, AT-SPI and AppKit with Qt and GTK, screen readers to test with, automated checkers and what they miss, and tagged Word and PDF/UA documents |
 
 ## When something here is wrong
 

@@ -9,7 +9,7 @@ System Usability Scale (SUS).
 A heuristic review is `usability-review`'s. What a window, dialog or setting should do is
 `windows-and-dialogs`' and `settings-and-options`'; this module tests that it does. A screenshot
 test guarding a fix is `feedback-loop`'s; test design in general, the testing skill's; and
-accessibility, the visual-design skill's planned module: here its interfaces are a way in.
+accessibility, `visual-design`'s `accessibility` module: here its interfaces are a way in.
 
 ## Rules
 
