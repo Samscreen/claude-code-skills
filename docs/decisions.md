@@ -6,6 +6,26 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-05 — R37: the remaining hook-weld and AR welding research, and two corrections
+
+- **Asked, by the owner (2026-12-05):** "any additional research for now?", answered by choosing all
+  four proposed topics: AR mill welding data, deck tensioning, fatigue tests of welds on AR plate,
+  and Hardox at low heat input. Filed as R37 under `research/runs/`, four reports and a 165-row data
+  file, public by the owner's word recorded under R33 below. They name no company. Links to copies
+  on document-sharing sites, 13 of them, were removed before filing.
+- **Checked:** SSAB Americas' current AR list, WeldCalc's lack-of-fusion note, DNV's 10 mm weld
+  termination rule and Deister's torque chart, in each file's verification table. The researcher
+  ran WeldCalc without an account; the script it wrote to reproduce the tool's arithmetic isn't
+  filed.
+- **Correction to the R35 entry below:** it said R34's Astralloy heat input "divided by 2.54" by
+  mistake. The 3.94-11.81 kJ/in figure is printed in the Astralloy 2013 guide itself; R34 copied it
+  as published. The corrected range, about 25-76 kJ/in, stays as an inference, and R34's data note
+  now says so.
+- **Correction to R35's welding-practice verification table:** its Algoma row quotes "210 °F" as a
+  welding preheat; that line of Algoma's brochure is the gas-cutting preheat. Algoma's welding table
+  gives 210 °F at combined thickness to 1.50 in at low restraint, so R35's worked example stands.
+  R35 stays as filed; this entry is the correction.
+
 ## 2026-12-04 — R36: screen hooks and hook-weld research, public by the same word
 
 - **Asked, by the owner (2026-12-04):** "any research you want to start based on this?", answered
