@@ -6,6 +6,8 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.51] - 2026-12-05
+
 ### Added
 
 - `user-experience`' `user-help`: help that makes a program easy to learn. The interface explains

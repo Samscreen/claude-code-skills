@@ -43,6 +43,8 @@ the last section lists each that still stands or is cited.
   reading the module, the variance seen before; every near miss stayed out in both runs. Between
   the runs, the seventh rules were cut to pointers, since a rule that answers on the index page
   lets the model skip the module.
+- **Released as 0.1.51** (#270). `src/skillcheck/core/` is unchanged since 0.1.50, so that
+  release's mutation run stands.
 
 ## 2026-12-05 — R37: the remaining hook-weld and AR welding research, and two corrections
 
