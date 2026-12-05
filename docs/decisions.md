@@ -6,6 +6,26 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-05 — R37: the remaining hook-weld and AR welding research, and two corrections
+
+- **Asked, by the owner (2026-12-05):** "any additional research for now?", answered by choosing all
+  four proposed topics: AR mill welding data, deck tensioning, fatigue tests of welds on AR plate,
+  and Hardox at low heat input. Filed as R37 under `research/runs/`, four reports and a 165-row data
+  file, public by the owner's word recorded under R33 below. They name no company. Links to copies
+  on document-sharing sites, 13 of them, were removed before filing.
+- **Checked:** SSAB Americas' current AR list, WeldCalc's lack-of-fusion note, DNV's 10 mm weld
+  termination rule and Deister's torque chart, in each file's verification table. The researcher
+  ran WeldCalc without an account; the script it wrote to reproduce the tool's arithmetic isn't
+  filed.
+- **Correction to the R35 entry below:** it said R34's Astralloy heat input "divided by 2.54" by
+  mistake. The 3.94-11.81 kJ/in figure is printed in the Astralloy 2013 guide itself; R34 copied it
+  as published. The corrected range, about 25-76 kJ/in, stays as an inference, and R34's data note
+  now says so.
+- **Correction to R35's welding-practice verification table:** its Algoma row quotes "210 °F" as a
+  welding preheat; that line of Algoma's brochure is the gas-cutting preheat. Algoma's welding table
+  gives 210 °F at combined thickness to 1.50 in at low restraint, so R35's worked example stands.
+  R35 stays as filed; this entry is the correction.
+
 ## 2026-12-04 — `manufacturing`, a new skill, with its glossary module `manufacturing-terms`
 
 - **Asked, by the owner (2026-12-04):** "if we are going to do it, make it exhaustive, and also,
@@ -36,6 +56,68 @@ the last section lists each that still stands or is cited.
   answered for the module, as other skills' index pages don't.
 - **Draft until the owner accepts it,** by `docs/authoring-a-skill.md` item 14: the owner's word
   comes off with the mark.
+
+## 2026-12-04 — R36: screen hooks and hook-weld research, public by the same word
+
+- **Asked, by the owner (2026-12-04):** "any research you want to start based on this?", answered
+  by choosing all four proposed topics. Three are general and filed here as R36 under
+  `research/runs/`: how hooks are attached to wire screens, the fatigue of hook-strip welds on
+  vibrating perforated plate, and the hook designs that avoid welding AR plate. The fourth, weld
+  testing near the company, names places and stays in the private companion.
+- **Public by the owner's word recorded under R33 below.** The files name no company; one report
+  notes that the company's pages came up in search results unasked, and cites nothing from them.
+- **Checked:** D1.1:2000's prohibition of intermittent and undersized fillets on cyclically loaded
+  joints, and the Durex quote on formed and welded edges, in each file's verification table.
+  Nothing in a skill changes yet.
+
+## 2026-12-04 — R35: structural plate and welding research, public by the same word
+
+- **Asked, by the owner (2026-12-04):** a "really deep dive on the materials? AR steel vs Hardox,
+  vs A36, vs A572 Grade 50 and ASTM A514. in all commonly available thicknesses"; then "look astm,
+  asme, ansi, iso, etc steel charts, metallurgy, but most the mechanical and material
+  specifications so we can look at apples to apples"; then the AWS codes, "D1.0, D1.1, and
+  anything else relevent"; then "best practices and wps and others for welding specs between
+  all".
+- **So:** seven files and one data file are filed as R35 under `research/runs/`, dated 2026-12-04:
+  A36 and A572-50, A514, a five-family comparison, a cross-standard crosswalk with metallurgy, the
+  welding codes, welding practice for every pair of the ten steels, and a blank WPS template with
+  two examples marked as not qualified. The data file holds 1,703 rows, each with its test basis.
+  It's public by the owner's word recorded under R33 below, and names no company.
+- **Links to unofficial copies of standards were removed** before filing, 336 of them: a public
+  repository shouldn't point readers at pirated text. Where a figure was read from such a copy, the
+  text says so and names the standard. Public-domain copies stay linked: D1.1:2000, incorporated by
+  reference in federal regulation, at law.resource.org, and a US Army bulletin.
+- **Checked:** editions at ASTM's store, the D1.1:2025 and D14.0:2024 previews, the galvanizers'
+  statement, the G65 figures, and SSAB's and Algoma's welding guides, in each file's verification
+  table. One error in R34's data was confirmed and corrected there: Astralloy's heat input read
+  3.94-11.81 kJ/in, which is 10-30 kJ/cm divided by 2.54; it now reads about 25-76 kJ/in. Nothing in
+  a skill changes yet.
+- **A false secret-scan finding is accepted** in a new `.gitleaksignore`, the repository's first:
+  the seven fingerprints of an SSAB data-sheet link whose document ID follows "key=". The link sat
+  in a commit on the branch of closed pull request 265, named in that file; this branch cites SSAB's product page
+  instead. CI scans every fetched branch, and a session can't delete one, so only the fingerprints
+  clear it.
+
+## 2026-12-04 — R34: abrasion-resistant plate research, public by the same word
+
+- **Asked, by the owner (2026-12-04):** "do full research on all actual grades of this material,
+  ar steel. also look at hardox and if there is a difference ... look at metallurgy, data sheets,
+  physical and engineering specification of all AR steel for all thicknesses. we will need this
+  fully built out for later structure, such as forming, rolling, machining, plasma cutting, etc."
+  And: "we need to be able to read standards from everywhere in the world", with steel bought
+  only from North American melt and slab.
+- **So:** four reports and one data file are filed as R34 under `research/runs/`, dated
+  2026-12-04: North American producers and where they melt, branded grades and Hardox, fabrication
+  by grade and thickness, and the standards, names and buying. The data file holds 307 rows in
+  JSON Lines, one per producer, grade and thickness band. It's public by the owner's word recorded
+  under R33 below. The files name no company, person or customer; the one requirement of the
+  team's they carry, North American melt, is stated without whose it is, as R33 carried the team's
+  answers. Which grades the company buys and sells stays in the private companion.
+- **Checked:** spot-checks at the sources, in each file's verification table. SSAB's 2026
+  guarantee and 2024 bending brochure disagree for Hardox 400 under 8 mm (R/t 2.5 against 3.0); the
+  rows keep the guarantee and name the brochure's figure. Nothing in a skill changes yet.
+- **Next:** a materials or fabrication module may use it, checking each fact again by
+  `research/README.md`.
 
 ## 2026-12-04 — R33: CAD, CAM and fabrication research, public by the owner's word
 
