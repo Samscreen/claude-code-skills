@@ -6,6 +6,11 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- `git-workflows`' `tests.yml` template pins `astral-sh/setup-uv` v10.4.2 by its commit, up from
+  v10.4.0.
+
 ## [0.1.50] - 2026-12-03
 
 ### Added
