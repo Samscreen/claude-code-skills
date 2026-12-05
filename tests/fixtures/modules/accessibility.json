@@ -1,0 +1,49 @@
+[
+  {
+    "query": "We sell to EU customers. Does the European Accessibility Act apply to our web shop, and which WCAG version do we have to meet?",
+    "should_trigger": true
+  },
+  {
+    "query": "When do state and local governments have to make their websites meet the ADA Title II rule, and is it WCAG 2.1 or 2.2?",
+    "should_trigger": true
+  },
+  {
+    "query": "I built a custom tree view with divs and role=tree. Screen readers announce it but arrow keys don't work. How should it behave?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our axe checks in CI all pass. Can we tell the client the app is WCAG 2.2 AA compliant?",
+    "should_trigger": true
+  },
+  {
+    "query": "My Qt app has a custom-painted gauge widget that NVDA and Orca say nothing about. How do I make it accessible?",
+    "should_trigger": true
+  },
+  {
+    "query": "Which screen readers should we test our web app with, and what should a manual accessibility pass cover?",
+    "should_trigger": true
+  },
+  {
+    "query": "What's new in WCAG 2.2 compared with 2.1, and should we wait for WCAG 3.0 instead?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our reports are exported from Word to PDF. What makes the PDF accessible, and is PDF/UA enough?",
+    "should_trigger": true
+  },
+  {
+    "query": "Build me a light and dark color token set and check the text colors pass 4.5:1 in both.",
+    "should_trigger": false,
+    "note": "visual-theme"
+  },
+  {
+    "query": "Write the HTML for a sign-up form with proper labels, autocomplete and a submit button.",
+    "should_trigger": false,
+    "note": "html-coding"
+  },
+  {
+    "query": "Write pytest-qt tests that click through the export wizard and check the result.",
+    "should_trigger": false,
+    "note": "gui-testing"
+  }
+]
