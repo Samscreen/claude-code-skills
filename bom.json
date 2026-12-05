@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:618f2ab6-81d6-5b6e-b5e0-f1f82684e9e8",
+  "serialNumber": "urn:uuid:72f0b3a1-d0d4-5cf0-aac6-d41f8ba18d38",
   "version": 1,
   "metadata": {
     "tools": {
@@ -33,15 +33,15 @@
       "properties": [
         {
           "name": "claude-code-skills:language",
-          "value": "Markdown: 299 file(s)"
+          "value": "Markdown: 301 file(s)"
         },
         {
           "name": "claude-code-skills:language",
-          "value": "JSON: 116 file(s)"
+          "value": "JSON: 118 file(s)"
         },
         {
           "name": "claude-code-skills:language",
-          "value": "Python: 66 file(s)"
+          "value": "Python: 68 file(s)"
         },
         {
           "name": "claude-code-skills:language",
@@ -2021,6 +2021,31 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "www.sciencedirect.com: 1 fact(s)"
+            }
+          ]
+        },
+        {
+          "type": "data",
+          "bom-ref": "skill:manufacturing",
+          "name": "manufacturing",
+          "description": "reviewed 2026-12-04",
+          "licenses": [
+            {
+              "expression": "Apache-2.0"
+            }
+          ],
+          "properties": [
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.astm.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.iso.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.osha.gov: 1 fact(s)"
             }
           ]
         },
