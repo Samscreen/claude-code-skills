@@ -4,7 +4,6 @@ description: "Metal fabrication: plate steels (A36, A572, A514, AR, Hardox), cut
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-07"
-  status: "draft"
 ---
 
 # Manufacturing
