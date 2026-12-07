@@ -1,0 +1,46 @@
+[
+  {
+    "query": "We oxyfuel cut 2.5 inch AR400 plate and some edges cracked a few days later. What should we change, preheat or slower travel speed?",
+    "should_trigger": true
+  },
+  {
+    "query": "Do I need to grind the plasma-cut edge on AR450 before it goes to the press brake?",
+    "should_trigger": true
+  },
+  {
+    "query": "What's the smallest hole I can plasma cut in 3/4 in plate and still get a bolt through it, or should I drill it?",
+    "should_trigger": true
+  },
+  {
+    "query": "Recommend drills, speeds and coolant for drilling and tapping M16 holes in 500 Brinell wear plate on a radial arm drill.",
+    "should_trigger": true
+  },
+  {
+    "query": "Small screen plate parts cut with a torch from 40 mm Hardox came out soft. Why, and what process should we use instead?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I write a cut-edge quality callout on a drawing using ISO 9013, and is AWS C4.1 okay for plasma edges?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can our shear cut 1/2 inch AR400, or does it have to go on the plasma table?",
+    "should_trigger": true
+  },
+  {
+    "query": "What minimum inside bend radius and die opening should I use for 1/2 in AR400 bent across the rolling direction?",
+    "should_trigger": false
+  },
+  {
+    "query": "Which preheat and filler metal should the WPS call for when fillet welding AR500 liners to A36?",
+    "should_trigger": false
+  },
+  {
+    "query": "Should we buy AR400F or AR450F for a chute liner, and what hardness should the purchase order state?",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a Python script that reads our nesting software's part list and totals the cut length per sheet.",
+    "should_trigger": false
+  }
+]

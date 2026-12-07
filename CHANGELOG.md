@@ -6,6 +6,21 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- `manufacturing`, a new skill, with its first module, `manufacturing-terms`: a glossary of
+  fabrication and manufacturing terms in thirteen domains, each entry with its US and
+  international standard, metric and foreign names, traps and a free source, and
+  `scripts/glossary.py` to find, show and check terms and to check a company's map onto them.
+- `manufacturing`' six practice modules: `structural-and-wear-plate` (choosing and specifying
+  A36, A572-50, A514 and abrasion-resistant plate and its brands), `plate-cutting-and-machining`
+  (thermal cutting, the heat-affected edge, cut quality, drilling and machining hard plate),
+  `plate-and-sheet-forming` (bending and rolling, radii and die openings, force, springback, K-factor
+  tests and galvanized gauges), `welding-procedures` (codes, WPS and PQR, preheat, heat input,
+  filler and hydrogen, dissimilar joints and fatigue), `wear-surfacing` (hardfacing, overlay plate
+  and liners) and `screen-media` (woven wire, perforated plate, hooks, deck tension and field
+  trials).
+
 ### Changed
 
 - `git-workflows`' `tests.yml` template pins `astral-sh/setup-uv` v10.4.2 by its commit, up from

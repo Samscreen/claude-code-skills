@@ -6,6 +6,44 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-07 — `manufacturing`: six practice modules from R33 to R38
+
+- **Asked, by the owner (2026-12-04):** AR steel "fully built out for later structure, such as
+  forming, rolling, machining, plasma cutting, etc.", then "keep going" (2026-12-07). R33 to R38
+  were filed as research, which no skill read.
+- **Built:** six modules in the draft `manufacturing` skill, each drafted from those runs with
+  every fact read again at its primary source on 2026-12-07, then reviewed here:
+  `structural-and-wear-plate` (17 facts), `plate-cutting-and-machining` (16),
+  `plate-and-sheet-forming` (19), `welding-procedures` (18), `wear-surfacing` (17) and
+  `screen-media` (17). Each names its siblings for what it leaves to them. A figure with no
+  primary source a reader can open, such as a table in a paid standard, a colored chart, or a
+  standard read only from an unofficial copy, is stated in words or left to the mill's own
+  table. The router gains two rules: take a setting from its maker, and say what a shop must
+  test.
+- **Research corrected by the sources** (the runs stay as written, being dated records):
+  - R33's postheat after thermal cutting starts "within 30 minutes"; SSAB's current cutting
+    brochure says within 60.
+  - R34's Hardox 400 plate from 2 mm: SSAB's dimension table gives plate from 4.0 mm and sheet
+    2.0 to 8.0 mm. AlgoTuf 400F's 360 to 440 HBW holds only under 2.25 in (57 mm).
+  - R35's SSAB A514 grades B, H and S at 3/16 to 2 in: grade H starts at 1.251 in, and E, F
+    and Q are offered too. AWS C4.6M adopts ISO 9013:2002, not the 2017 edition.
+  - R36's shroud wire limit of 0.362 in: the maker's pocket guide says 0.375 in (9.5 mm) or less.
+  - R38's hardfacing run: slower travel lowers dilution, not faster; the 309L and 600 °F rule
+    is for cobalt hardfacing, and an old overlay takes one similar layer or is gouged out; the
+    open-arc chromium carbide wire's US page gives 18.5 to 22.9 % Cr.
+  - Two makers' misprints, checked: SSAB's Hardox welding brochure gives a 25 °C step as 77 °F
+    (it is 45 °F), and its cutting brochure prints 900 °C as 482 °F.
+- **Review, against `docs/authoring-a-skill.md`:** facts in our own words with short quotes and
+  each source's license; no company detail, trade names of one fabricator, or document-sharing
+  links; 15,301 to 15,901 characters each; `skillcheck .` found nothing; 930 tests pass; Vale
+  3.30.0 passed every changed file. One unsourced claim, that D1.1's visual table changed in a
+  2026 amendment, was cut in review.
+- **Trigger tests,** one run of 72 requests over the seven modules: 63 passed. All nine misses
+  loaded `manufacturing` and answered without reading the module named, the variance seen
+  before; every near miss stayed out. Three of the nine were the glossary's, which a run before
+  the practice modules existed has not measured, so a second run follows acceptance.
+- **Draft:** the skill stays `draft` until the owner accepts it with pull request 263.
+
 ## 2026-12-05 — R38: gauge, wire, trials, ISO and hardfacing research; document-sharing links swept
 
 - **Asked, by the owner (2026-12-05):** "prepare to do more to fill in gaps or research", then
@@ -85,6 +123,37 @@ the last section lists each that still stands or is cited.
   welding preheat; that line of Algoma's brochure is the gas-cutting preheat. Algoma's welding table
   gives 210 °F at combined thickness to 1.50 in at low restraint, so R35's worked example stands.
   R35 stays as filed; this entry is the correction.
+
+## 2026-12-04 — `manufacturing`, a new skill, with its glossary module `manufacturing-terms`
+
+- **Asked, by the owner (2026-12-04):** "if we are going to do it, make it exhaustive, and also,
+  prepare for me to introduce a lot more in this area. i would like the general terminology to
+  live in the public repo, and our translation/terminology to live in the private." That is the
+  permission to publish the general terms; the company's own words stay in its repository.
+- **Why a new skill:** no skill covered the engineering of making metal parts, and the owner
+  plans much more in this area; `manufacturing` is its home, starting with one module.
+  `business-apps` keeps the code that automates SOLIDWORKS, Excel and Epicor.
+- **Built from:** R33 (2026-12-04) and a session's domain-by-domain compilation the same day:
+  thirteen domains in JSON Lines under `assets/glossary/`, each entry with a definition in our
+  own words, its US and international standard, synonyms, traps, confident translations and a
+  free https source, or a note saying why there is none. `scripts/glossary.py` finds, shows and
+  checks terms and checks a company map's references; `tests/test_manufacturing_glossary.py`
+  tests it and holds the shipped glossary to its own check.
+- **Sources and licenses:** the 851 distinct source links were each fetched on 2026-12-04; four
+  that had moved or died were replaced, and the rest answered, or refused automated requests
+  (403, 429) while serving browsers. No standard's definition is copied; ASME, AWS, ASTM and ISO
+  are named, not quoted. Values that came from memory carry a note to check them before use
+  (ISO 9013 ranges, two ISO 4063 sub-numbers).
+- **Size and speed:** the glossary is several hundred kilobytes, far past a module's 16,000
+  characters, so it lives in `assets/` as data and is looked up a few lines at a time; only the
+  skill's description loads until a term is asked for. A company map in another repository
+  costs nothing at run time: it names glossary IDs, and IDs never change.
+- **Trigger tests, 2026-12-04:** four runs of `--triggers manufacturing-terms`. Every run loaded
+  the skill for all four requests meant for it and none of the two near misses; the module itself
+  was read for one to three of the four, varying run to run. The index page lost a sentence that
+  answered for the module, as other skills' index pages don't.
+- **Draft until the owner accepts it,** by `docs/authoring-a-skill.md` item 14: the owner's word
+  comes off with the mark.
 
 ## 2026-12-04 — R36: screen hooks and hook-weld research, public by the same word
 

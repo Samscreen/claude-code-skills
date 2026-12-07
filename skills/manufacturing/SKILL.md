@@ -1,0 +1,64 @@
+---
+name: manufacturing
+description: "Metal fabrication: plate steels (A36, A572, A514, AR, Hardox), cutting, bending, welding codes, WPS and preheat, hardfacing, screen media, and standard terms with foreign names. Read it before such work, and before any question about it."
+license: Apache-2.0
+metadata:
+  reviewed: "2026-12-07"
+---
+
+# Manufacturing
+
+**This page is an index. Before you answer, use the Read tool on the module file below that fits the request** (`references/<module>.md`, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
+
+Load this for the engineering side of making metal parts: what a shop, a drawing, a weld
+procedure, a mill certificate, a nesting program or an ERP screen calls a thing, what that
+means, and what it's called in a metric or foreign file. It holds the glossary and the shop's
+practice for plate: choosing it, cutting, forming and welding it, protecting it from wear, and
+the screen media made from wire and plate. `business-apps` takes the code that automates
+SOLIDWORKS, Excel and Epicor; `data` takes the databases behind them. A company's own words for
+these terms belong in its own repository, as a map onto this glossary's IDs.
+
+## What applies to every module
+
+- **Name things by the standard term,** and say which standard: an ASME, AWS or ASTM word and
+  its ISO or EN counterpart often name different quantities.
+- **Look a term up rather than recall it,** by the way `manufacturing-terms` gives: a
+  remembered definition misses the trap the glossary records.
+- **Keep units with every number,** and an inch value and its metric source side by side when a
+  file came in metric.
+- **Take a setting from its maker:** a bend radius, preheat, heat input or cutting limit for a
+  given grade and thickness comes from that mill's current data sheet; a figure here is a check
+  on it, not a substitute.
+- **Say what a shop must test:** where only the shop's own machine, tooling or consumable can
+  settle a number, such as a K-factor or a weld procedure, say so, and give the test.
+- **Write definitions in your own words:** the standards' own definitions are copyrighted;
+  cite the standard and link a free source.
+
+## Modules
+
+Read the module that fits the request, and each one a request spans. Each holds its rules,
+mistakes, audit checks, reasons, dated facts and sources.
+
+| Module | Read it for |
+|---|---|
+| [`manufacturing-terms`](references/manufacturing-terms.md) | What a fabrication term means, its standard and international names, its translations and traps; looking one up; adding terms; mapping a company's words onto the glossary |
+| [`structural-and-wear-plate`](references/structural-and-wear-plate.md) | Choosing and specifying A36, A572, A514, AR and branded wear plate: strength against hardness, purchase order content, thickness effects, EN equivalents, substitution and melt origin |
+| [`plate-cutting-and-machining`](references/plate-cutting-and-machining.md) | Choosing a cutting process for structural or AR plate, the hard cut edge and when to grind it, oxyfuel preheat and delayed cracking, small parts that soften, plasma hole limits, ISO 9013, and drilling or tapping AR plate |
+| [`plate-and-sheet-forming`](references/plate-and-sheet-forming.md) | Bending and rolling sheet, structural and AR plate: die opening, minimum radius by mill and direction, force and tooling load, springback, edge grinding, K-factor, gauge against decimal, galvanized bends |
+| [`welding-procedures`](references/welding-procedures.md) | Which code governs (D1.1, D14.0, ISO), prequalified WPS or PQR, WPS and welder qualification, preheat, interpass and heat input on AR plate, filler and hydrogen, dissimilar joints, fatigue, visual acceptance |
+| [`wear-surfacing`](references/wear-surfacing.md) | Choosing a wear surface by mechanism (AR plate, carbide overlay, hardfacing, rubber, polyurethane, ceramic), hardfacing alloys and AWS classes, check cracks, layers, buffers, G65 and buying overlay |
+| [`screen-media`](references/screen-media.md) | Woven wire cloth and wire callouts, weaves, open area, self-cleaning and piano-wire screens, perforated plate, hooks, deck tension, rubber and polyurethane panels, and paired media trials |
+
+## When something here is wrong
+
+If the person says advice here is wrong, out of date, failed or doesn't fit, answer their
+problem first. Then say in one sentence whether the fault looks like this skill's, and why: a
+fact past its check-by date, an example that fails, two rules that disagree, or a case the skill
+doesn't cover. If the fault is elsewhere, such as their setup, say that instead.
+
+When the fault is the skill's own, draft a full report they can paste as a new issue at
+https://github.com/Samscreen/claude-code-skills/issues.
+Give the skill and module, the plugin's version or the skill's date in its frontmatter, their
+request word for word, the line of the skill that misled, what happened, what's right with its
+source, and the fix you'd suggest. Leave out their private data, company detail and repository
+names. File it only if they ask you to.

@@ -1,0 +1,46 @@
+[
+  {
+    "query": "Do I need a PQR to weld AR400 liners to an A36 frame under D1.1, or can I write a prequalified WPS?",
+    "should_trigger": true
+  },
+  {
+    "query": "What preheat and max interpass should we use fillet-welding 1 inch Hardox 450 to 3/4 inch A572-50?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our customer's drawing says weld per AWS D1.0. Is that still a code, and should a screen deck frame be D1.1 or D14.0?",
+    "should_trigger": true
+  },
+  {
+    "query": "Which essential variables in a WPS force requalification if we switch from E7018 to flux-cored wire?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can we stitch weld the side plates on a vibrating feeder to cut distortion, or does it have to be continuous?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I convert our MIG settings to heat input in kJ/mm so I can compare against SSAB's limit for quenched and tempered plate?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is E71T-8 self-shielded wire low enough in hydrogen for AR500, and how long can 7018 rods sit out of the oven?",
+    "should_trigger": true
+  },
+  {
+    "query": "Which chromium carbide overlay plate should we use on a chute liner, and how thick should the hardfacing be?",
+    "should_trigger": false
+  },
+  {
+    "query": "What kerf and cut speed should the plasma table run on 1/2 inch AR500, and will it harden the edge?",
+    "should_trigger": false
+  },
+  {
+    "query": "Should we buy AR400 or AR500 for a crusher feed hopper, and what Brinell range does each guarantee?",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a SOLIDWORKS macro that adds weld bead callouts to every drawing in a folder.",
+    "should_trigger": false
+  }
+]
