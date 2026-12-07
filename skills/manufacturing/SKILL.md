@@ -43,8 +43,8 @@ mistakes, audit checks, reasons, dated facts and sources.
 | Module | Read it for |
 |---|---|
 | [`manufacturing-terms`](references/manufacturing-terms.md) | What a fabrication term means, its standard and international names, its translations and traps; looking one up; adding terms; mapping a company's words onto the glossary |
-| [`structural-and-wear-plate`](references/structural-and-wear-plate.md) | TODO(new-skill) the requests it answers |
-| [`plate-cutting-and-machining`](references/plate-cutting-and-machining.md) | TODO(new-skill) the requests it answers |
+| [`structural-and-wear-plate`](references/structural-and-wear-plate.md) | Choosing and specifying A36, A572, A514, AR and branded wear plate: strength against hardness, purchase order content, thickness effects, EN equivalents, substitution and melt origin |
+| [`plate-cutting-and-machining`](references/plate-cutting-and-machining.md) | Choosing a cutting process for structural or AR plate, the hard cut edge and when to grind it, oxyfuel preheat and delayed cracking, small parts that soften, plasma hole limits, ISO 9013, and drilling or tapping AR plate |
 | [`plate-and-sheet-forming`](references/plate-and-sheet-forming.md) | TODO(new-skill) the requests it answers |
 | [`welding-procedures`](references/welding-procedures.md) | TODO(new-skill) the requests it answers |
 | [`wear-surfacing`](references/wear-surfacing.md) | TODO(new-skill) the requests it answers |
