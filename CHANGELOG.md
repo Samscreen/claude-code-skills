@@ -13,6 +13,32 @@ Notable changes to this repository. The format follows
   international standard, metric and foreign names, traps and a free source, and
   `scripts/glossary.py` to find, show and check terms and to check a company's map onto them.
 
+## [0.1.51] - 2026-12-05
+
+### Added
+
+- `user-experience`' `user-help`: help that makes a program easy to learn. The interface explains
+  itself first and a label that needs a tooltip is the wrong label; hint text, placeholders,
+  tooltips and info buttons and their accessibility limits; errors that link to the one help
+  topic; teaching in context over first-run tours; empty states that teach; task-based help
+  topics; each platform's F1 and Help menu; help versioned and shipped with the release; and
+  measuring whether help works.
+- `user-experience`' `wall-displays`: screens read from across a room and never touched. Text
+  sized by viewing distance, fitting every likely resolution and scaling without scrolling, no
+  hover-only meaning, a key for every coded mark, calm status and alarms, data age and what to
+  show when the source is down, and kiosk mode that comes back after a reboot.
+- `visual-design`' `accessibility`: WCAG 2.2 AA as the target, WCAG 3.0's draft status, the ADA
+  Title II rule's extended dates, the European Accessibility Act with EN 301 549, Section 508,
+  ARIA's first rule and the APG patterns, keyboard, focus, contrast themes, motion and reflow,
+  desktop accessibility APIs, screen readers, automated checkers and what they miss, and
+  accessible documents.
+
+### Changed
+
+- `user-experience` adds a seventh rule for every module: easy to use comes first, with help where
+  people need it. `visual-design` adds one: every interface is built to be usable by everyone. Both descriptions name the new coverage, and five modules that
+  called accessibility planned now name the module.
+
 ## [0.1.50] - 2026-12-03
 
 ### Added

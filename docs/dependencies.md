@@ -1,6 +1,6 @@
 # Dependency map
 
-What `claude-code-skills` 0.1.50 is built from, runs on and relies on: the
+What `claude-code-skills` 0.1.51 is built from, runs on and relies on: the
 plugins it ships, the languages it's written in, its runtimes and tools, every package
 at its exact version, the GitHub Actions it pins, the services it uses, and the sources
 its skills' facts cite.
@@ -16,30 +16,30 @@ freshness run and the release workflow both run it.
 
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
-| `standards` | 0.1.50 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
-| `engineering` | 0.1.50 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-01 |
-| `engineering` | 0.1.50 | Apache-2.0 | `architecture` | reviewed 2026-12-03 |
-| `engineering` | 0.1.50 | Apache-2.0 | `business-apps` | reviewed 2026-12-03 |
-| `engineering` | 0.1.50 | Apache-2.0 | `coding` | reviewed 2026-12-03 |
-| `engineering` | 0.1.50 | Apache-2.0 | `data` | reviewed 2026-12-03 |
-| `engineering` | 0.1.50 | Apache-2.0 | `git-workflows` | reviewed 2026-11-30 |
-| `engineering` | 0.1.50 | Apache-2.0 | `house-style` | reviewed 2026-11-30 |
-| `engineering` | 0.1.50 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
-| `engineering` | 0.1.50 | Apache-2.0 | `manufacturing` | reviewed 2026-12-04 |
-| `engineering` | 0.1.50 | Apache-2.0 | `operations` | reviewed 2026-12-03 |
-| `engineering` | 0.1.50 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-11-16 |
-| `engineering` | 0.1.50 | Apache-2.0 | `security` | reviewed 2026-11-30 |
-| `engineering` | 0.1.50 | Apache-2.0 | `testing` | reviewed 2026-11-30 |
-| `engineering` | 0.1.50 | Apache-2.0 | `user-experience` | reviewed 2026-11-16 |
-| `engineering` | 0.1.50 | Apache-2.0 | `visual-design` | reviewed 2026-11-16 |
-| `personal` | 0.1.50 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
+| `standards` | 0.1.51 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
+| `engineering` | 0.1.51 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-01 |
+| `engineering` | 0.1.51 | Apache-2.0 | `architecture` | reviewed 2026-12-03 |
+| `engineering` | 0.1.51 | Apache-2.0 | `business-apps` | reviewed 2026-12-03 |
+| `engineering` | 0.1.51 | Apache-2.0 | `coding` | reviewed 2026-12-03 |
+| `engineering` | 0.1.51 | Apache-2.0 | `data` | reviewed 2026-12-03 |
+| `engineering` | 0.1.51 | Apache-2.0 | `git-workflows` | reviewed 2026-11-30 |
+| `engineering` | 0.1.51 | Apache-2.0 | `house-style` | reviewed 2026-11-30 |
+| `engineering` | 0.1.51 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
+| `engineering` | 0.1.51 | Apache-2.0 | `manufacturing` | reviewed 2026-12-04 |
+| `engineering` | 0.1.51 | Apache-2.0 | `operations` | reviewed 2026-12-03 |
+| `engineering` | 0.1.51 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-11-16 |
+| `engineering` | 0.1.51 | Apache-2.0 | `security` | reviewed 2026-11-30 |
+| `engineering` | 0.1.51 | Apache-2.0 | `testing` | reviewed 2026-11-30 |
+| `engineering` | 0.1.51 | Apache-2.0 | `user-experience` | reviewed 2026-11-16 |
+| `engineering` | 0.1.51 | Apache-2.0 | `visual-design` | reviewed 2026-11-16 |
+| `personal` | 0.1.51 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
 
 ## Languages
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 301 |
-| JSON | 118 |
+| Markdown | 308 |
+| JSON | 121 |
 | Python | 68 |
 | YAML | 25 |
 | Shell | 4 |
@@ -630,33 +630,41 @@ again.
 | `testing` | testcontainers.com | 1 |
 | `testing` | users.cs.utah.edu | 1 |
 | `testing` | www.pantsbuild.org | 1 |
-| `user-experience` | www.nngroup.com | 19 |
-| `user-experience` | developer.apple.com | 7 |
+| `user-experience` | www.nngroup.com | 21 |
+| `user-experience` | learn.microsoft.com | 12 |
+| `user-experience` | developer.apple.com | 10 |
+| `user-experience` | developer.gnome.org | 8 |
+| `user-experience` | raw.githubusercontent.com | 8 |
+| `user-experience` | develop.kde.org | 7 |
 | `user-experience` | pypi.org | 7 |
-| `user-experience` | raw.githubusercontent.com | 7 |
-| `user-experience` | developer.gnome.org | 6 |
 | `user-experience` | clig.dev | 5 |
-| `user-experience` | develop.kde.org | 5 |
-| `user-experience` | learn.microsoft.com | 5 |
+| `user-experience` | www.w3.org | 5 |
+| `user-experience` | design-system.service.gov.uk | 4 |
+| `user-experience` | developer.android.com | 3 |
 | `user-experience` | doc.qt.io | 3 |
 | `user-experience` | docs.gtk.org | 3 |
 | `user-experience` | docs.sentry.io | 3 |
 | `user-experience` | m3.material.io | 3 |
 | `user-experience` | playwright.dev | 3 |
 | `user-experience` | registry.npmjs.org | 3 |
+| `user-experience` | rosap.ntl.bts.gov | 3 |
 | `user-experience` | api.nuget.org | 2 |
 | `user-experience` | chernev.com | 2 |
-| `user-experience` | design-system.service.gov.uk | 2 |
-| `user-experience` | developer.android.com | 2 |
 | `user-experience` | docs.python.org | 2 |
 | `user-experience` | release.gnome.org | 2 |
+| `user-experience` | apps.gnome.org | 1 |
+| `user-experience` | apps.kde.org | 1 |
 | `user-experience` | bixense.com | 1 |
 | `user-experience` | blogs.gnome.org | 1 |
 | `user-experience` | code.visualstudio.com | 1 |
 | `user-experience` | community.kde.org | 1 |
+| `user-experience` | developer.mozilla.org | 1 |
 | `user-experience` | docs.github.com | 1 |
+| `user-experience` | docs.readthedocs.com | 1 |
 | `user-experience` | download.gnome.org | 1 |
 | `user-experience` | eur-lex.europa.eu | 1 |
+| `user-experience` | fluent2.microsoft.design | 1 |
+| `user-experience` | github.com | 1 |
 | `user-experience` | guide.elm-lang.org | 1 |
 | `user-experience` | kde.org | 1 |
 | `user-experience` | measuringu.com | 1 |
@@ -666,27 +674,45 @@ again.
 | `user-experience` | react.dev | 1 |
 | `user-experience` | scheibehenne.com | 1 |
 | `user-experience` | services.nvd.nist.gov | 1 |
+| `user-experience` | support.google.com | 1 |
+| `user-experience` | www.access-board.gov | 1 |
 | `user-experience` | www.cs.umd.edu | 1 |
 | `user-experience` | www.edpb.europa.eu | 1 |
+| `user-experience` | www.gov.uk | 1 |
 | `user-experience` | www.mozilla.org | 1 |
+| `user-experience` | www.raspberrypi.com | 1 |
+| `user-experience` | www.samsung.com | 1 |
 | `user-experience` | www.viget.com | 1 |
-| `visual-design` | www.w3.org | 8 |
-| `visual-design` | raw.githubusercontent.com | 6 |
-| `visual-design` | registry.npmjs.org | 6 |
+| `visual-design` | www.w3.org | 18 |
+| `visual-design` | raw.githubusercontent.com | 7 |
+| `visual-design` | registry.npmjs.org | 7 |
 | `visual-design` | www.designtokens.org | 6 |
+| `visual-design` | learn.microsoft.com | 4 |
 | `visual-design` | pypi.org | 4 |
 | `visual-design` | developer.mozilla.org | 2 |
-| `visual-design` | learn.microsoft.com | 2 |
+| `visual-design` | doc.qt.io | 2 |
 | `visual-design` | matplotlib.org | 2 |
+| `visual-design` | accessibilityinsights.io | 1 |
 | `visual-design` | bids.github.io | 1 |
-| `visual-design` | doc.qt.io | 1 |
+| `visual-design` | developer.apple.com | 1 |
+| `visual-design` | developer.gnome.org | 1 |
 | `visual-design` | echarts.apache.org | 1 |
+| `visual-design` | eur-lex.europa.eu | 1 |
 | `visual-design` | gnome.pages.gitlab.gnome.org | 1 |
 | `visual-design` | medium.com | 1 |
+| `visual-design` | orca.gnome.org | 1 |
+| `visual-design` | pdfa.org | 1 |
 | `visual-design` | quarto.org | 1 |
 | `visual-design` | recharts.github.io | 1 |
 | `visual-design` | styledictionary.com | 1 |
+| `visual-design` | support.microsoft.com | 1 |
+| `visual-design` | wave.webaim.org | 1 |
+| `visual-design` | webaim.org | 1 |
+| `visual-design` | www.ada.gov | 1 |
+| `visual-design` | www.etsi.org | 1 |
+| `visual-design` | www.iso.org | 1 |
 | `visual-design` | www.nature.com | 1 |
+| `visual-design` | www.section508.gov | 1 |
 | `linux-gaming` | docs.bazzite.gg | 8 |
 | `linux-gaming` | github.com | 5 |
 | `linux-gaming` | raw.githubusercontent.com | 5 |

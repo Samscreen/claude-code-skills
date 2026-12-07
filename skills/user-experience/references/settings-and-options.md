@@ -5,7 +5,7 @@ a step away, each setting in one place under one name, the control for a choice,
 has too many options, confirming a save with wide effects, and an inventory of every setting.
 
 A heuristic review is `usability-review`'s; a settings dialog as a window `windows-and-dialogs`';
-tests `gui-testing`'s; a flag's syntax `command-line-interfaces`'. Accessibility is the planned
+tests `gui-testing`'s; a flag's syntax `command-line-interfaces`'. Accessibility is the
 `accessibility` module of the `visual-design` skill; this module asks only that a disabled
 control says why.
 

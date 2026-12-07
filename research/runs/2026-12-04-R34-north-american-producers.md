@@ -207,7 +207,7 @@ sheet was found on the page or in Nucor's Document Hub (https://nucor.com/?p=563
 - **Astralloy** (Birmingham, AL; "a wholly-owned subsidiary of Nucor Corporation" in its 2013
   guide) sold AstraWear 400F, 450F and 500F. These are "water quenched and tempered", 360–444,
   430–480 and 470–530 BHN.
-  - Source: the 2013 Product Guide on secondary hosts [S] (https://abcdocz.com/doc/700415/astralloy;
+  - Source: the 2013 Product Guide on secondary hosts [S] (copy of the Astralloy 2013 guide on a document-sharing site, read but not linked;
     https://danco.co/wp-content/uploads/2019/07/Astralloy-Aceros-antidesgaste.pdf).
   - Bending, AstraWear 500F under 0.8 in: Ri 7t perpendicular and 9t parallel to grain; V-die 18t
     and 22t.
@@ -308,7 +308,7 @@ preheating (>350 °F)" and avoid "Slow cooling rates".
   - Machining: milling at 45 % (400F) and 35 % (500F) of A572-50 speeds. Drilling, 0.4/0.8/1.2 in
     drills: 400F 250–450 rpm; 450F 200–300 rpm; 500F 150–250 rpm. 550F needs carbide.
 - The 2015–2016 ArcelorMittal USA Plate Steel Specification Guide [S]
-  (https://studylib.net/doc/18182006/plate-steel-specification-guide) also lists:
+  (copy of a plate steel specification guide on a document-sharing site, read but not linked) also lists:
   - AR200 and AR235 (carbon, as-rolled, to 1 in).
   - MITTAL 400/450/500 (">3 to 4" in; 360/444, 429/495, 460/544 HB).
   - MITTAL 550 (">3/8 to 4" in; 514/600 HB).
