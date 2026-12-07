@@ -6,6 +6,8 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.52] - 2026-12-07
+
 ### Added
 
 - `manufacturing`, a new skill, with its first module, `manufacturing-terms`: a glossary of
