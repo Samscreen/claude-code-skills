@@ -1,6 +1,6 @@
 ---
 name: manufacturing
-description: "Metal fabrication: plate steels such as A36, A572, A514, AR and Hardox; cutting, bending, welding codes, WPS and preheat; hardfacing; screen media; and the standard terms with metric and foreign names. Read it before such work, and before any question about it."
+description: "Metal fabrication: plate steels (A36, A572, A514, AR, Hardox), cutting, bending, welding codes, WPS and preheat, hardfacing, screen media, and standard terms with foreign names. Read it before such work, and before any question about it."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-07"
@@ -46,7 +46,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`structural-and-wear-plate`](references/structural-and-wear-plate.md) | Choosing and specifying A36, A572, A514, AR and branded wear plate: strength against hardness, purchase order content, thickness effects, EN equivalents, substitution and melt origin |
 | [`plate-cutting-and-machining`](references/plate-cutting-and-machining.md) | Choosing a cutting process for structural or AR plate, the hard cut edge and when to grind it, oxyfuel preheat and delayed cracking, small parts that soften, plasma hole limits, ISO 9013, and drilling or tapping AR plate |
 | [`plate-and-sheet-forming`](references/plate-and-sheet-forming.md) | TODO(new-skill) the requests it answers |
-| [`welding-procedures`](references/welding-procedures.md) | TODO(new-skill) the requests it answers |
+| [`welding-procedures`](references/welding-procedures.md) | Which code governs (D1.1, D14.0, ISO), prequalified WPS or PQR, WPS and welder qualification, preheat, interpass and heat input on AR plate, filler and hydrogen, dissimilar joints, fatigue, visual acceptance |
 | [`wear-surfacing`](references/wear-surfacing.md) | Choosing a wear surface by mechanism (AR plate, carbide overlay, hardfacing, rubber, polyurethane, ceramic), hardfacing alloys and AWS classes, check cracks, layers, buffers, G65 and buying overlay |
 | [`screen-media`](references/screen-media.md) | Woven wire cloth and wire callouts, weaves, open area, self-cleaning and piano-wire screens, perforated plate, hooks, deck tension, rubber and polyurethane panels, and paired media trials |
 
