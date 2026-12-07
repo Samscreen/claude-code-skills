@@ -25,6 +25,7 @@ freshness run and the release workflow both run it.
 | `engineering` | 0.1.51 | Apache-2.0 | `git-workflows` | reviewed 2026-11-30 |
 | `engineering` | 0.1.51 | Apache-2.0 | `house-style` | reviewed 2026-11-30 |
 | `engineering` | 0.1.51 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
+| `engineering` | 0.1.51 | Apache-2.0 | `manufacturing` | reviewed 2026-12-07 |
 | `engineering` | 0.1.51 | Apache-2.0 | `operations` | reviewed 2026-12-03 |
 | `engineering` | 0.1.51 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-11-16 |
 | `engineering` | 0.1.51 | Apache-2.0 | `security` | reviewed 2026-11-30 |
@@ -37,9 +38,9 @@ freshness run and the release workflow both run it.
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 306 |
-| JSON | 119 |
-| Python | 66 |
+| Markdown | 314 |
+| JSON | 127 |
+| Python | 68 |
 | YAML | 25 |
 | Shell | 4 |
 | TOML | 2 |
@@ -493,6 +494,41 @@ again.
 | `human-factors` | www.ri.cmu.edu | 1 |
 | `human-factors` | www.scielo.br | 1 |
 | `human-factors` | www.sciencedirect.com | 1 |
+| `manufacturing` | www.ssab.com | 38 |
+| `manufacturing` | store.astm.org | 7 |
+| `manufacturing` | www.iso.org | 7 |
+| `manufacturing` | pubs.aws.org | 4 |
+| `manufacturing` | www.hypertherm.com | 4 |
+| `manufacturing` | www.lincolnelectric.com | 4 |
+| `manufacturing` | www.hobartbrothers.com | 3 |
+| `manufacturing` | wwwassets.e-ci.com | 3 |
+| `manufacturing` | wdmrolls.com | 2 |
+| `manufacturing` | www.algoma.com | 2 |
+| `manufacturing` | www.aws.org | 2 |
+| `manufacturing` | www.buildusingsteel.org | 2 |
+| `manufacturing` | www.deistermachine.com | 2 |
+| `manufacturing` | www.galvinfo.com | 2 |
+| `manufacturing` | www.iperf.org | 2 |
+| `manufacturing` | www.majorflexmat.com | 2 |
+| `manufacturing` | www.metso.com | 2 |
+| `manufacturing` | www.osha.gov | 2 |
+| `manufacturing` | account.aisc.org | 1 |
+| `manufacturing` | amiresources.arcelormittal.com | 1 |
+| `manufacturing` | blog-oh.haverboecker.com | 1 |
+| `manufacturing` | cssbi.ca | 1 |
+| `manufacturing` | galvanizeit.org | 1 |
+| `manufacturing` | help.solidworks.com | 1 |
+| `manufacturing` | hypertherm.com | 1 |
+| `manufacturing` | nucor.com | 1 |
+| `manufacturing` | nvlpubs.nist.gov | 1 |
+| `manufacturing` | rules.dnv.com | 1 |
+| `manufacturing` | std.samr.gov.cn | 1 |
+| `manufacturing` | www.astm.org | 1 |
+| `manufacturing` | www.bisalloy.com | 1 |
+| `manufacturing` | www.ecfr.gov | 1 |
+| `manufacturing` | www.law.cornell.edu | 1 |
+| `manufacturing` | www.mate.com | 1 |
+| `manufacturing` | www.rockprocessing.sandvik | 1 |
 | `operations` | learn.microsoft.com | 29 |
 | `operations` | kubernetes.io | 16 |
 | `operations` | docs.docker.com | 12 |

@@ -1,0 +1,46 @@
+[
+  {
+    "query": "What minimum inside bend radius and V-die opening should I use to air bend 1/2 inch AR400 plate on the press brake, bend line parallel to the rolling direction?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our CAD gauge table has 16 gauge galvanized at 0.0598 in. Is that right, and what K-factor should the flat patterns use?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I measure the K-factor and bend deduction from test strips bent on our brake?",
+    "should_trigger": true
+  },
+  {
+    "query": "Will our 175 ton press brake bend a 10 foot piece of 3/8 Hardox 450, and what springback should I expect?",
+    "should_trigger": true
+  },
+  {
+    "query": "Do we need to grind plasma-cut edges on AR500 before bending, or can it go straight to the brake?",
+    "should_trigger": true
+  },
+  {
+    "query": "What's the smallest diameter I can roll 1/2 in A514 plate to, and how long will the flat ends be on a 4-roll machine?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should we coin or bottom 14 gauge mild steel brackets instead of air bending them?",
+    "should_trigger": true
+  },
+  {
+    "query": "Which is the better wear liner for a chute, AR400 or AR500, and what hardness should the drawing call for?",
+    "should_trigger": false
+  },
+  {
+    "query": "What preheat do I need to weld 3/4 in AR400 to A36 with E7018?",
+    "should_trigger": false
+  },
+  {
+    "query": "What plasma amperage and cut speed should we run on 1/2 in AR400, and does the cut edge need preheat to avoid cracking?",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a SOLIDWORKS API macro that exports every sheet metal flat pattern in an assembly to DXF.",
+    "should_trigger": false
+  }
+]
