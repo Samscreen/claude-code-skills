@@ -21,6 +21,11 @@ Notable changes to this repository. The format follows
   and liners) and `screen-media` (woven wire, perforated plate, hooks, deck tension and field
   trials).
 
+### Changed
+
+- `git-workflows`' `tests.yml` template pins `astral-sh/setup-uv` v10.4.2 by its commit, up from
+  v10.4.0.
+
 ## [0.1.51] - 2026-12-05
 
 ### Added

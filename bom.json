@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:2a9b525d-a8f2-5e74-913d-665a1f9a2394",
+  "serialNumber": "urn:uuid:9fbe468e-54dc-552a-a19f-1c804c43e955",
   "version": 1,
   "metadata": {
     "tools": {
@@ -163,10 +163,10 @@
     },
     {
       "type": "application",
-      "bom-ref": "pkg:github/astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
+      "bom-ref": "pkg:github/astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951",
       "name": "astral-sh/setup-uv",
-      "version": "v10.4.0",
-      "purl": "pkg:github/astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
+      "version": "v10.4.2",
+      "purl": "pkg:github/astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951",
       "properties": [
         {
           "name": "claude-code-skills:used-in",
@@ -174,7 +174,7 @@
         },
         {
           "name": "claude-code-skills:pinned-commit",
-          "value": "1db35dd8eee11c5894872e0b383ae6c406cf738d"
+          "value": "36300bab3f61b84e19f32b6bd26b7897f3c7e951"
         }
       ]
     },
@@ -3267,9 +3267,9 @@
     },
     {
       "type": "application",
-      "bom-ref": "tool:uv@0.13.10",
+      "bom-ref": "tool:uv@0.13.12",
       "name": "uv",
-      "version": "0.13.10",
+      "version": "0.13.12",
       "properties": [
         {
           "name": "claude-code-skills:set-in",
@@ -3401,7 +3401,7 @@
         "pkg:github/actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5",
         "pkg:github/actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
         "pkg:github/actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
-        "pkg:github/astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
+        "pkg:github/astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951",
         "pkg:golang/github.com/vale-cli/vale/v3/cmd/vale@v3.29.0",
         "pkg:golang/github.com/zricethezav/gitleaks/v8@v8.30.1",
         "pkg:npm/%40anthropic-ai/claude-code@2.1.332",
@@ -3413,7 +3413,7 @@
         "tool:Go@1.27",
         "tool:Node.js@26",
         "tool:Python@3.15",
-        "tool:uv@0.13.10",
+        "tool:uv@0.13.12",
         "tool:uv_build@>=0.13.10,<0.14"
       ]
     },
