@@ -77,7 +77,7 @@ research. These rules are that structure.
 | `user-experience` | `engineering` | Reviewing, designing or testing how a program behaves for the person using it: status and feedback, windows and dialogs, settings and options, whether it's easy to learn and to use, help files and in-app help, and wall displays | shipped |
 | `optimization-and-scheduling` | `engineering` | Solvers, schedules and plans, with the people in them | shipped |
 | `human-factors` | `engineering` | Designing or changing what people do: the habits that look wasteful and serve a purpose. It never bends a factual finding | shipped |
-| `manufacturing` | `engineering` | Metal fabrication and manufacturing terms and practice: the standard terms with their metric and foreign names, and a module per field as the work needs one | shipped |
+| `manufacturing` | `engineering` | Metal fabrication and manufacturing terms and practice: the standard terms with their metric and foreign names, plate selection, cutting, forming, welding, wear surfacing and screen media | shipped |
 | `linux-gaming` | `personal` | Proton, Steam and handheld PCs | shipped |
 
 ## Modules
@@ -209,6 +209,12 @@ Grouped by subject; the Skill column is each module's one home.
 | `epicor-kinetic` | `business-apps` | BPM, BAQ, REST API v2, Functions, from public knowledge only | shipped | core | R16 |
 | `solidworks-automation` | `business-apps` | VBA and C# macros, documents, drawings, sheet metal, exports | shipped | core | R16 |
 | `manufacturing-terms` | `manufacturing` | The glossary of fabrication and manufacturing terms: thirteen domains in JSON Lines, a lookup and check script, and company maps onto its IDs | shipped | standard | R33 |
+| `structural-and-wear-plate` | `manufacturing` | Choosing and specifying A36, A572-50, A514 and abrasion-resistant plate and its brands: strength against hardness, what a purchase order states, ISO equivalents, melt origin | shipped | standard | R34, R35 |
+| `plate-cutting-and-machining` | `manufacturing` | Plasma, oxyfuel, laser and waterjet cutting of structural and wear plate, the heat-affected edge, cut quality, and drilling and machining hard plate | shipped | standard | R33, R34 |
+| `plate-and-sheet-forming` | `manufacturing` | Press brake bending and rolling of sheet, structural and wear plate: radii and die openings, force, springback, K-factor tests, gauge thickness and galvanized coatings | shipped | standard | R33, R34, R38 |
+| `welding-procedures` | `manufacturing` | Codes, WPS and PQR, preheat, heat input, filler and hydrogen control for structural and wear plate, dissimilar joints and welds under fatigue | shipped | standard | R35, R36, R37 |
+| `wear-surfacing` | `manufacturing` | Hardfacing, chromium carbide overlay plate and liners: choosing by wear mechanism, buffer layers, check-cracking, abrasion tests and specifying an overlay | shipped | standard | R38 |
+| `screen-media` | `manufacturing` | Woven wire, perforated plate and modular screen media: specifications, open area, hooks and deck tension, and field trials | shipped | standard | R33, R36, R37, R38 |
 | `linux` | `operations` | Administration and troubleshooting across distributions | shipped | standard | R15 |
 | `networking-security` | `operations` | Firewalls, segmentation, IDS, VPN, Wi-Fi, DNS | shipped | standard | R15 |
 | `docker-containers` | `operations` | Dockerfiles, Compose, hardening, registries | shipped | standard | R15 |

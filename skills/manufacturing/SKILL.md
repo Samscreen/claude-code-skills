@@ -1,9 +1,9 @@
 ---
 name: manufacturing
-description: "Metal fabrication and manufacturing: standard terms for drawings, GD&T, welding, cutting, forming, materials, coatings, hardware, quality, safety, screening media and ERP, with metric and foreign equivalents. Read it before using or translating one."
+description: "Metal fabrication: plate steels such as A36, A572, A514, AR and Hardox; cutting, bending, welding codes, WPS and preheat; hardfacing; screen media; and the standard terms with metric and foreign names. Read it before such work, and before any question about it."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-04"
+  reviewed: "2026-12-07"
   status: "draft"
 ---
 
@@ -13,10 +13,11 @@ metadata:
 
 Load this for the engineering side of making metal parts: what a shop, a drawing, a weld
 procedure, a mill certificate, a nesting program or an ERP screen calls a thing, what that
-means, and what it's called in a metric or foreign file. It starts with one module, the
-glossary, and grows a module per field as the work needs one. `business-apps` takes the code
-that automates SOLIDWORKS, Excel and Epicor; `data` takes the databases behind them. A company's
-own words for these terms belong in its own repository, as a map onto this glossary's IDs.
+means, and what it's called in a metric or foreign file. It holds the glossary and the shop's
+practice for plate: choosing it, cutting, forming and welding it, protecting it from wear, and
+the screen media made from wire and plate. `business-apps` takes the code that automates
+SOLIDWORKS, Excel and Epicor; `data` takes the databases behind them. A company's own words for
+these terms belong in its own repository, as a map onto this glossary's IDs.
 
 ## What applies to every module
 
@@ -26,6 +27,11 @@ own words for these terms belong in its own repository, as a map onto this gloss
   remembered definition misses the trap the glossary records.
 - **Keep units with every number,** and an inch value and its metric source side by side when a
   file came in metric.
+- **Take a setting from its maker:** a bend radius, preheat, heat input or cutting limit for a
+  given grade and thickness comes from that mill's current data sheet; a figure here is a check
+  on it, not a substitute.
+- **Say what a shop must test:** where only the shop's own machine, tooling or consumable can
+  settle a number, such as a K-factor or a weld procedure, say so, and give the test.
 - **Write definitions in your own words:** the standards' own definitions are copyrighted;
   cite the standard and link a free source.
 
@@ -37,6 +43,12 @@ mistakes, audit checks, reasons, dated facts and sources.
 | Module | Read it for |
 |---|---|
 | [`manufacturing-terms`](references/manufacturing-terms.md) | What a fabrication term means, its standard and international names, its translations and traps; looking one up; adding terms; mapping a company's words onto the glossary |
+| [`structural-and-wear-plate`](references/structural-and-wear-plate.md) | TODO(new-skill) the requests it answers |
+| [`plate-cutting-and-machining`](references/plate-cutting-and-machining.md) | TODO(new-skill) the requests it answers |
+| [`plate-and-sheet-forming`](references/plate-and-sheet-forming.md) | TODO(new-skill) the requests it answers |
+| [`welding-procedures`](references/welding-procedures.md) | TODO(new-skill) the requests it answers |
+| [`wear-surfacing`](references/wear-surfacing.md) | TODO(new-skill) the requests it answers |
+| [`screen-media`](references/screen-media.md) | TODO(new-skill) the requests it answers |
 
 ## When something here is wrong
 
