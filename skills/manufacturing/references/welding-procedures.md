@@ -60,9 +60,9 @@ shop. Which grade to buy is the `structural-and-wear-plate` module; cutting and 
    `weld-dnv-edge`) and clear of holes, wrap fillets around ends, start and stop where stress
    is low, and grind or TIG-dress critical toes.
 10. **Remove zinc from the joint or extract the fume** (fact `zinc-indoors`).
-11. **Accept welds by the named code's visual table, after cracks have had time.** D1.1's
-    Table 8.1 changed in its 2026 amendment. On AR and quenched-and-tempered plate, inspect a
-    day or two after welding (fact `weld-crack-delay`) and record the time.
+11. **Accept welds by the named code's visual table, after cracks have had time.** Read the
+    table of the edition and amendment the drawing names. On AR and quenched-and-tempered
+    plate, inspect a day or two after welding (fact `weld-crack-delay`) and record the time.
 
 ## Mistakes
 

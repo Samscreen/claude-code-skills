@@ -25,9 +25,9 @@ grade choice and heat limits, `plate-cutting-and-machining` the blank, `welding-
 4. **Take the minimum inside radius from the mill's table for grade, thickness and direction.**
    Structural plate: fact `form-rp98-a36`; A514 needs more above 3/4 in (fact `form-rp98-a514`).
    AR plate: the brand's own table. The radius rises with hardness and thickness, and brands of
-   one nominal hardness differ: where several are accepted, use the largest. Above 500 HBW most mills give no radius:
-   ask. Bend across the rolling direction where you can: along it takes the larger column. Put
-   radius and bend direction on the drawing, and keep that direction on the nest.
+   one nominal hardness differ: where several are accepted, use the largest. Above 500 HBW most
+   mills give no radius: ask. Bend across the rolling direction where you can; along it takes the
+   larger column. Put radius and bend direction on the drawing, and keep them on the nest.
 5. **On AR plate the punch sets the radius,** and the bend can end a little tighter than the
    punch. Use a punch at or above the minimum, and die edges as hard as the plate with an edge
    radius of at least half the thickness (fact `form-hardox-die-edge`), ideally rollers.
@@ -35,7 +35,7 @@ grade choice and heat limits, `plate-cutting-and-machining` the blank, `welding-
    chart, scaled by tensile strength. AR plate: the mill's formula, such as SSAB's
    P = b·t²·Rm / ((W − Rd − Rp)·9,800), in metric tons, mm and MPa. Compare the total with the
    brake's rating, derated off center, and the force per foot with each punch's and die's rated
-   load per foot. At the minimum tooling, 1/2 in Hardox 400 takes about 52 US tons per foot.
+   load per foot. At minimum tooling, 1/2 in Hardox 400 takes about 52 US tons a foot (computed).
 7. **Overbend for springback, far more on AR plate:** several times mild steel's (fact
    `form-hardox-springback`). A 90° die can't make 90° in high-strength steel: use an acute die.
    Never rebend to correct an angle.
@@ -56,7 +56,8 @@ grade choice and heat limits, `plate-cutting-and-machining` the blank, `welding-
     diameter is a multiple of the top roll's, larger for AR plate and A514 (fact
     `form-roll-min-dia`). Shells keep unbent flat ends (fact `form-roll-flats`): prebend, press
     them out, or add stock and trim. The mill's minimum R/t still applies.
-12. **Form A514 and quenched-and-tempered AR plate cold.** Never heat them to bend.
+12. **Form A514 and quenched-and-tempered AR plate cold.** Any heat, even for straightening,
+    stays within the limits the `structural-and-wear-plate` module gives.
 13. **Treat every AR bend as able to crack and release suddenly.** SSAB: nobody stands in front of
     the press brake while high-strength steel is bent. Clear the flanges' path, guard the sides,
     and run trial bends on offcuts of the same heat.
@@ -64,13 +65,12 @@ grade choice and heat limits, `plate-cutting-and-machining` the blank, `welding-
 ## Mistakes
 
 - **Reading a gauge as a thickness.** 16 ga galvanized modeled at the bare decimal is 0.0037 in
-  (0.094 mm) thin, and every flat comes out long.
+  (0.094 mm) thin, and every flat comes out wrong.
 - **The mild-steel 8t die and tonnage chart on AR plate.** The radius is too tight and the force
   several times the chart's, so the bend cracks or a tool fails.
 - **Ignoring rolling direction on the nest.** A bend along rolling cracks at a radius that holds
   across it.
 - **Bending AR plate with plasma-cut edges as cut.** The hard, notched edge starts the crack.
-- **Bottoming AR plate to beat springback.** Overbend in an acute die instead.
 - **K from a chart, a CAD default or an AI answer.** K depends on brake, die and material; a
   generic value puts every flat off.
 
@@ -104,7 +104,7 @@ Severity uses the standard's status words.
 
 - **The advice:** take radius and die opening from the brand's own table.
 - **The reason:** mills test their own steel, brands differ, and bends along rolling crack sooner.
-- **What others do, and why:** some keep one conservative radius per hardness class.
+- **What others do, and why:** some keep one cautious radius per hardness class, for simplicity.
 - **What it costs:** a radius per brand, and a grain note nesting must honor.
 - **When to choose differently:** tighter only with the mill's written approval and a trial.
 
@@ -120,16 +120,16 @@ Severity uses the standard's status words.
 ### Grinding AR edges
 
 - **The advice:** grind and round cut edges in the bend zone.
-- **The reason:** cut edges are hard and notched, and the outer fiber's strain opens the notch.
-- **What others do, and why:** some cut AR blanks by waterjet to avoid the hard edge.
+- **The reason:** cut edges are hard and notched; the outer fiber's strain opens the notch.
+- **What others do, and why:** some cut AR blanks by waterjet, which leaves no hard edge.
 - **What it costs:** grinding time per part.
 - **When to choose differently:** edges well clear of the bend, or clean waterjet edges.
 
-### Test strips for K
+### Test strips, not a chart
 
 - **The advice:** measure K on the production tooling and keep it in CAD.
 - **The reason:** K moves with radius, die, material and method; a strip settles one setup.
-- **What others do, and why:** some use a chart value and fix flats after first articles.
+- **What others do, and why:** some take a chart value and fix flats after first articles.
 - **What it costs:** an hour of strips per material, thickness and die.
 - **When to choose differently:** one-off parts with loose tolerances.
 

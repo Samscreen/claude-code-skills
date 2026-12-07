@@ -6,6 +6,40 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-07 — `manufacturing`: six practice modules from R33 to R38
+
+- **Asked, by the owner (2026-12-04):** AR steel "fully built out for later structure, such as
+  forming, rolling, machining, plasma cutting, etc.", then "keep going" (2026-12-07). R33 to R38
+  were filed as research, which no skill read.
+- **Built:** six modules in the draft `manufacturing` skill, each drafted from those runs with
+  every fact read again at its primary source on 2026-12-07, then reviewed here:
+  `structural-and-wear-plate` (17 facts), `plate-cutting-and-machining` (16),
+  `plate-and-sheet-forming` (19), `welding-procedures` (18), `wear-surfacing` (17) and
+  `screen-media` (17). Each names its siblings for what it leaves to them. A figure with no
+  primary source a reader can open, such as a table in a paid standard, a colored chart, or a
+  standard read only from an unofficial copy, is stated in words or left to the mill's own
+  table. The router gains two rules: take a setting from its maker, and say what a shop must
+  test.
+- **Research corrected by the sources** (the runs stay as written, being dated records):
+  - R33's postheat after thermal cutting starts "within 30 minutes"; SSAB's current cutting
+    brochure says within 60.
+  - R34's Hardox 400 plate from 2 mm: SSAB's dimension table gives plate from 4.0 mm and sheet
+    2.0 to 8.0 mm. AlgoTuf 400F's 360 to 440 HBW holds only under 2.25 in (57 mm).
+  - R35's SSAB A514 grades B, H and S at 3/16 to 2 in: grade H starts at 1.251 in, and E, F
+    and Q are offered too. AWS C4.6M adopts ISO 9013:2002, not the 2017 edition.
+  - R36's shroud wire limit of 0.362 in: the maker's pocket guide says 0.375 in (9.5 mm) or less.
+  - R38's hardfacing run: slower travel lowers dilution, not faster; the 309L and 600 °F rule
+    is for cobalt hardfacing, and an old overlay takes one similar layer or is gouged out; the
+    open-arc chromium carbide wire's US page gives 18.5 to 22.9 % Cr.
+  - Two makers' misprints, checked: SSAB's Hardox welding brochure gives a 25 °C step as 77 °F
+    (it is 45 °F), and its cutting brochure prints 900 °C as 482 °F.
+- **Review, against `docs/authoring-a-skill.md`:** facts in our own words with short quotes and
+  each source's license; no company detail, trade names of one fabricator, or document-sharing
+  links; 15,301 to 15,901 characters each; `skillcheck .` found nothing; 930 tests pass; Vale
+  3.30.0 passed every changed file. One unsourced claim, that D1.1's visual table changed in a
+  2026 amendment, was cut in review.
+- **Draft:** the skill stays `draft` until the owner accepts it with pull request 263.
+
 ## 2026-12-05 — R38: gauge, wire, trials, ISO and hardfacing research; document-sharing links swept
 
 - **Asked, by the owner (2026-12-05):** "prepare to do more to fill in gaps or research", then
