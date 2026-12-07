@@ -48,7 +48,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`plate-and-sheet-forming`](references/plate-and-sheet-forming.md) | TODO(new-skill) the requests it answers |
 | [`welding-procedures`](references/welding-procedures.md) | TODO(new-skill) the requests it answers |
 | [`wear-surfacing`](references/wear-surfacing.md) | Choosing a wear surface by mechanism (AR plate, carbide overlay, hardfacing, rubber, polyurethane, ceramic), hardfacing alloys and AWS classes, check cracks, layers, buffers, G65 and buying overlay |
-| [`screen-media`](references/screen-media.md) | TODO(new-skill) the requests it answers |
+| [`screen-media`](references/screen-media.md) | Woven wire cloth and wire callouts, weaves, open area, self-cleaning and piano-wire screens, perforated plate, hooks, deck tension, rubber and polyurethane panels, and paired media trials |
 
 ## When something here is wrong
 
