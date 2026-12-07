@@ -8,7 +8,7 @@ rating severity, and what a review of the code alone can judge.
 Windows and dialogs are `windows-and-dialogs`'; settings, `settings-and-options`'; GUI tests
 and tests with people, `gui-testing`'s; components, layout, forms and loading states,
 `interface-patterns`'; command-line programs, `command-line-interfaces`'; reports after
-release, `feedback-loop`'s; accessibility, the `visual-design` skill's planned module.
+release, `feedback-loop`'s; accessibility, `visual-design`'s `accessibility` module.
 
 ## Rules
 

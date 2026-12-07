@@ -6,6 +6,66 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-05 — R38: gauge, wire, trials, ISO and hardfacing research; document-sharing links swept
+
+- **Asked, by the owner (2026-12-05):** "prepare to do more to fill in gaps or research", then
+  choosing all the proposed topics. Four general reports are filed as R38 under `research/runs/`:
+  galvanized sheet gauge with a gauge table in CSV, screen wire specifications and callouts, paired
+  field trials of screen media and ISO 9001 for a small fabricator, and hardfacing and overlay. A
+  fifth, on mill letters and held market research, is private. Public by the owner's word recorded
+  under R33 below; the files name no company.
+- **Removed before filing:** the trials report cited two files of the private companion by path;
+  those citations were taken out and the paragraph kept its point without them.
+- **Checked:** NBS Circular 391's galvanized gauge definition and ASTM E2016-22's currency, in each
+  file's verification table; ISO 9001:2026's publication is the researcher's reading, since iso.org
+  refuses scripts.
+- **Swept:** links to copies on document-sharing sites were left in earlier runs. They are now
+  plain notes naming each document, as R35 and R37 did for theirs: R33's epicor-engineering,
+  pronest and screen-media (an Epicor REST guide and two ProNest manuals), R34's
+  north-american-producers and its data file (a plate specification guide and the Astralloy
+  guide), R06b (a book copy) and R23c (a 1952 paper and an article). Those runs are otherwise
+  unchanged. Links to papers on academia.edu stay, as authors' own uploads.
+
+## 2026-12-05 — `user-help`, `wall-displays` and `accessibility`: easy to use, with help, for everyone
+
+- **Asked, by the owner (2026-12-05):** "if you have gaps, ui, ux, help files, documentation,
+  procedures, readme, anything, get this done and on a list to keep updated", then "i want us to
+  be recommending builds for mordern, easy to use, ui/ux and to stay current. most importantly,
+  easy to use, help files, etc".
+- **Found:** `user-experience` had no module on help files, in-app help or onboarding;
+  `visual-design`'s `accessibility` and `user-experience`'s `wall-displays` were planned, from
+  R18 and R29b. No UX or design fact was due, so the existing modules were current.
+- **Built:** three modules, each drafted from primary sources read on 2026-12-05, then reviewed
+  here:
+  - `user-help` (25 facts): the interface explains itself first, hint text over placeholders,
+    tooltips that add and never carry, errors that link to the one help topic, teaching in
+    context over tours, each platform's F1 and Help menu, and help shipped with the release.
+    Microsoft's only F1 and Help-menu guidance is the Windows 7 guide, which the fact says;
+    Material 3's pages couldn't be read, so its tooltip guidance comes through Android's docs.
+  - `wall-displays` (13 facts, prefix `wall-` because `wd-` is `word-documents`'): character
+    height from FAA HF-STD-001B, fitting Windows' default scalings, calm status, data age and
+    stale data, kiosk recovery on Windows, ChromeOS and Raspberry Pi. Raspberry Pi's site refuses
+    scripts, so its auto-login fact cites Raspberry Pi's documentation repository on GitHub and
+    the tutorial's row is checked by hand. Lesson L58 is taken in and marked for the next archive
+    batch, since this session pushes to no branch but its own.
+  - `accessibility` (24 facts): WCAG 2.2 AA, WCAG 3.0 as a draft, the European Accessibility Act
+    with EN 301 549, Section 508, and the ADA Title II rule's extended dates, checked here at the
+    Federal Register (interim final rule 2026-07663, effective 2026-04-20: 2027-04-26 and
+    2028-04-26). It names `html-coding` and builds on it.
+- **Routers:** each skill gains a seventh rule that points at its new module; both descriptions
+  name the new coverage within 250 characters; five modules that called accessibility planned
+  now name it, each kept within 16,000 characters.
+- **Review, against `docs/authoring-a-skill.md`:** facts in our own words with short quotes and
+  each source's license; no code examples; 15,540, 15,773 and 15,877 characters; `skillcheck .`
+  found nothing; 924 tests pass; Vale 3.30.0 passed all 13 changed files.
+- **Trigger tests,** three runs of 32 requests: the first failed in the harness as this session's
+  worker restarted; then 26 and 24 passed. Every miss loaded the right skill and answered without
+  reading the module, the variance seen before; every near miss stayed out in both runs. Between
+  the runs, the seventh rules were cut to pointers, since a rule that answers on the index page
+  lets the model skip the module.
+- **Released as 0.1.51** (#270). `src/skillcheck/core/` is unchanged since 0.1.50, so that
+  release's mutation run stands.
+
 ## 2026-12-05 — R37: the remaining hook-weld and AR welding research, and two corrections
 
 - **Asked, by the owner (2026-12-05):** "any additional research for now?", answered by choosing all

@@ -5,7 +5,7 @@ theme changes, color ramps, contrast, a second signal beside color, Windows cont
 (forced colors), and fonts with a fallback stack.
 
 Charts are `data-visualization`'s; markup and the CSS of `prefers-color-scheme`, `coding`'s
-`html-coding`; an accessibility module is planned here. A company's palette, fonts and
+`html-coding`; accessibility is `accessibility`'s. A company's palette, fonts and
 templates live in its own repository.
 
 ## Rules
