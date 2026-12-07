@@ -4,10 +4,9 @@ Read this for press brake bending and plate rolling of sheet, structural plate a
 opening, minimum inside radius, bend direction, force against brake and tooling, springback, edge
 grinding, K-factor from test strips, gauge against decimal thickness, galvanized bends and safety.
 
-It covers sheet from about 22 to 10 gauge, bare and galvanized; A36 and A572-50 plate from about
-3/16 to 3/4 in (4.8 to 19 mm); A514; and AR plate from AR235 to AR500, branded families such as
-Hardox included. The `structural-and-wear-plate` module takes grade selection, hardness and heat
-limits; `plate-cutting-and-machining` takes cutting the blank; `welding-procedures` takes welding.
+It covers sheet of about 22 to 10 gauge, bare and galvanized; A36, A572-50 and A514 plate; and AR
+plate from AR235 to AR500, branded families included. The `structural-and-wear-plate` module takes
+grade choice and heat limits, `plate-cutting-and-machining` the blank, `welding-procedures` welds.
 
 ## Rules
 
@@ -28,43 +27,40 @@ limits; `plate-cutting-and-machining` takes cutting the blank; `welding-procedur
    Structural plate: facts `form-rp98-a36` and `form-rp98-a514`. AR plate: the brand's own table.
    The radius rises with hardness and thickness, and brands of one nominal hardness differ, so
    where several brands are accepted, use the largest. Above 500 HBW most mills give no radius:
-   ask. Put radius and bend direction on the drawing, and keep that direction on the nest.
-5. **Bend across the rolling direction where you can.** A bend line parallel to rolling needs
-   1.5 times the radius on structural plate (fact `form-rp98-a36`) and the mill's along-rolling
-   column on AR plate.
-6. **On AR plate the punch sets the radius,** and the bend can end a little tighter than the
+   ask. Bend across the rolling direction where you can: along it takes the larger column. Put
+   radius and bend direction on the drawing, and keep that direction on the nest.
+5. **On AR plate the punch sets the radius,** and the bend can end a little tighter than the
    punch. Use a punch at or above the minimum, and die edges at least as hard as the plate with an
    edge radius of at least half the thickness (fact `form-hardox-die-edge`), ideally rollers.
-7. **Check force against the brake and every tool, per foot.** Mild steel: the brake maker's
+6. **Check force against the brake and every tool, per foot.** Mild steel: the brake maker's
    chart, scaled by tensile strength. AR plate: the mill's formula, such as SSAB's
    P = b·t²·Rm / ((W − Rd − Rp)·9,800), in metric tons, mm and MPa. Compare the total with the
    brake's rating, derated off center, and the force per foot with each punch's and die's rated
    load per foot. At the minimum tooling, 1/2 in Hardox 400 takes about 52 US tons per foot.
-8. **Overbend for springback, far more on AR plate.** For Hardox under 10 mm (0.394 in) SSAB
+7. **Overbend for springback, far more on AR plate.** For Hardox under 10 mm (0.394 in) SSAB
    puts it near the tensile strength in MPa divided by 100, in degrees (fact
    `form-hardox-springback`), several times mild steel's. A 90° die can't make 90° in
    high-strength steel: use an acute die. Never rebend to correct an angle.
-9. **Grind thermal-cut and sheared edges on AR plate before bending.** Deburr and round every cut
+8. **Grind thermal-cut and sheared edges on AR plate before bending.** Deburr and round every cut
    edge and hole edge in the bend zone, grinding across the bend line. No mill gives a depth for
    plasma edges: set one in-house and put it on the drawing. Don't bend over the mill's stamp.
    Bend at 68 °F (20 °C) or warmer (fact `form-ar235-radius`).
-10. **Find K with test strips on the production tooling.** Bend strips of measured flat length
-    L0 to 90° on the job's punch and die; measure both outside legs L1 and L2 to the virtual
-    sharp, the inside radius R and the thickness T. Then OSSB = R + T, BD = L1 + L2 − L0,
-    BA = L0 − L1 − L2 + 2·OSSB and K = (2·BA/π − R)/T, using CAD's BA = π(R + KT)A/180 (fact
-    `form-sw-kfactor`). Repeat per material, thickness, coating and die; store K in the CAD table.
-11. **Bend galvanized sheet within its coating's limit.** ASTM A653 (fact `a653-current`)
-    requires a bend test on the coated sheet, at a diameter set by coating and thickness: read it
-    from the current edition, as only unofficial copies are public. Zinc (GI) takes tight bends
-    (fact `form-galv-adherence`); galvanneal can powder or flake. Parts bent before batch
-    galvanizing take fact `form-aga-3t`.
-12. **Roll plate within the roll's minimum diameter, and plan the flat ends.** The smallest
+9. **Find K with test strips on the production tooling.** Bend strips of measured flat length
+   L0 to 90° on the job's punch and die; measure both outside legs L1 and L2 to the virtual
+   sharp, the inside radius R and the thickness T. Then OSSB = R + T, BD = L1 + L2 − L0,
+   BA = L0 − L1 − L2 + 2·OSSB and K = (2·BA/π − R)/T, from CAD's BA = π(R + KT)A/180 (fact
+   `form-sw-kfactor`). Repeat per material, thickness, coating and die; store K in the CAD table.
+10. **Bend galvanized sheet within its coating's limit.** ASTM A653 (fact `a653-current`)
+    requires a bend test on the coated sheet; take its diameters from the current edition, as
+    only unofficial copies are public. Zinc (GI) takes tight bends (fact `form-galv-adherence`);
+    galvanneal can powder or flake. Parts bent before batch galvanizing take fact `form-aga-3t`.
+11. **Roll plate within the roll's minimum diameter, and plan the flat ends.** The smallest
     diameter is a multiple of the top roll's, larger for AR plate and A514 (fact
     `form-roll-min-dia`). Shells keep unbent flat ends (fact `form-roll-flats`): prebend, press
     them out, or add stock and trim. The mill's minimum R/t still applies.
-13. **Form A514 and quenched-and-tempered AR plate cold.** A514 needs larger radii than A36 above
+12. **Form A514 and quenched-and-tempered AR plate cold.** A514 needs larger radii than A36 above
     3/4 in (fact `form-rp98-a514`). Heat limits are the `structural-and-wear-plate` module's.
-14. **Treat every AR bend as able to crack and release suddenly.** SSAB: nobody stands in front of
+13. **Treat every AR bend as able to crack and release suddenly.** SSAB: nobody stands in front of
     the press brake while high-strength steel is bent. Clear the flanges' path, guard the sides,
     and run trial bends on offcuts of the same heat.
 
@@ -103,8 +99,8 @@ Severity uses the standard's status words.
 ### Decimal thickness, not gauge
 
 - **The advice:** order and model sheet by the certified decimal, coated or base stated.
-- **The reason:** gauges aren't regulated, galvanized gauge is a heavier series, and mills sell
-  decimals; a part at the wrong decimal gets the wrong flat.
+- **The reason:** gauges aren't regulated and galvanized gauge is a heavier series; a part at the
+  wrong decimal gets the wrong flat.
 - **What others do, and why:** shops keep gauge names because the floor uses them.
 - **What it costs:** a gauge-to-decimal table per material and coating.
 - **When to choose differently:** never on a purchase order; on the floor, beside the decimal.
@@ -112,31 +108,27 @@ Severity uses the standard's status words.
 ### The mill's table, by direction
 
 - **The advice:** take radius and die opening from the brand's own table.
-- **The reason:** mills test their own steel, values differ between brands, and bends along
-  rolling crack sooner.
-- **What others do, and why:** some keep one conservative radius per hardness class, giving up
-  tighter tooling.
+- **The reason:** mills test their own steel, brands differ, and bends along rolling crack sooner.
+- **What others do, and why:** some keep one conservative radius per hardness class.
 - **What it costs:** a radius per brand, and a grain note nesting must honor.
-- **When to choose differently:** tighter only with the mill's written approval and a passed
-  trial.
+- **When to choose differently:** tighter only with the mill's written approval and a trial.
 
 ### Air bending, force checked
 
 - **The advice:** air bend, and check the brake and every tool.
-- **The reason:** air bending needs the least force; bottoming and coining multiply it and start
-  cracks in AR plate. A tool overloaded per foot breaks even when the brake is within rating.
+- **The reason:** bottoming and coining multiply force and crack AR plate; a tool overloaded per
+  foot breaks even when the brake is within its rating.
 - **What others do, and why:** sheet shops bottom thin mild sheet for consistent angles.
 - **What it costs:** springback must be measured and overbent.
-- **When to choose differently:** thin mild sheet with tight angles and force checked.
+- **When to choose differently:** thin mild sheet with tight angles, force checked.
 
 ### Grinding AR edges
 
 - **The advice:** grind and round cut edges in the bend zone.
-- **The reason:** cut edges are hard and notched, and the outer fiber's strain opens the notch;
-  every AR mill read asks for edge preparation.
+- **The reason:** cut edges are hard and notched, and the outer fiber's strain opens the notch.
 - **What others do, and why:** some cut AR blanks by waterjet to avoid the hard edge.
 - **What it costs:** grinding time per part.
-- **When to choose differently:** edges well clear of the bend, or burr-free waterjet edges.
+- **When to choose differently:** edges well clear of the bend, or clean waterjet edges.
 
 ### Test strips for K
 
@@ -162,7 +154,7 @@ Values from mills, standards bodies and equipment makers, each named above by it
 | `form-mate-6t` | No die opening under 6t | [Mate](https://www.mate.com/product/press-brake-tooling/press-brake-faq/) | "Never go below 6xMT" | 2026-12-07 | 2027-12-07 |
 | `form-rp98-a36` | Bend across rolling: A36 1.5t to 2 in (51 mm), 2.0t to 3 in (76 mm); A572-50 1.5t to 1 in, 2.0t to 2 in, 2.5t to 3 in; along rolling, times 1.5 | [AISI RP98-1](https://www.buildusingsteel.org/wp-content/uploads/2022/05/AISI-RP98-1-Fabrication-Guidelines-for-Cold-Bending-republished-May-2022.pdf) | "multiply values by 1.5" | 2026-12-07 | 2027-12-07 |
 | `form-rp98-a514` | A514 across rolling: 1.75t to 3/4 in (19 mm), 2.25t to 1 in, 4.5t to 2 in, 5.5t to 3 in | [AISI RP98-1](https://www.buildusingsteel.org/wp-content/uploads/2022/05/AISI-RP98-1-Fabrication-Guidelines-for-Cold-Bending-republished-May-2022.pdf) | "A514 1.75t 2.25t 4.5t 5.5t" | 2026-12-07 | 2027-12-07 |
-| `form-hardox-radius` | Hardox 400 punch radius across / along rolling, and die: 2.5t / 3.0t, 12t under 8 mm (0.315 in); 3.0t / 4.0t, 14t to 20 mm (0.787 in); 4.0t / 5.0t, 16t to 50 mm (1.969 in). Hardox 500: 3.5t / 4.5t under 8 mm, to 5.5t / 6.0t from 20 mm. 550 and 600: ask SSAB | [SSAB, Bending Hardox](https://www.ssab.com/-/media/files/en/hardox/bending-hardox-wear-plate-105-en-v3-2024.pdf) | "Please contact SSAB Tech Support" | 2026-12-07 | 2027-12-07 |
+| `form-hardox-radius` | Hardox 400 punch radius across / along rolling, die: 2.5t / 3.0t, 12t under 8 mm (0.315 in), to 4.0t / 5.0t, 16t from 20 mm (0.787 in). Hardox 500: 3.5t / 4.5t to 5.5t / 6.0t. 550 and 600: ask SSAB | [SSAB, Bending Hardox](https://www.ssab.com/-/media/files/en/hardox/bending-hardox-wear-plate-105-en-v3-2024.pdf) | "Please contact SSAB Tech Support" | 2026-12-07 | 2027-12-07 |
 | `form-hardox-die-edge` | Die edge radius at least half the thickness | [SSAB, Bending Hardox](https://www.ssab.com/-/media/files/en/hardox/bending-hardox-wear-plate-105-en-v3-2024.pdf) | "at least half the plate thickness" | 2026-12-07 | 2027-12-07 |
 | `form-hardox-springback` | Hardox under 10 mm (0.394 in), die 10 to 12t: springback in degrees about tensile MPa / 100; Hardox 400 (1250 MPa) about 12.5° | [SSAB, Bending Hardox](https://www.ssab.com/-/media/files/en/hardox/bending-hardox-wear-plate-105-en-v3-2024.pdf) | "by dividing the tensile strength (MPa) by 100" | 2026-12-07 | 2027-12-07 |
 | `form-ar400f-radius` | SSAB AR400F, 0.1875 to 0.75 in (4.8 to 19 mm): 4.0t across, 5.0t along, die 14t; to 2.00 in: 5.0t, 6.0t, 16t | [SSAB AR400F](https://www.ssab.com/en-us/brands-and-products/commercial-steel/abrasion-resistant-steels/400f) | "should be removed by grinding prior cold forming" | 2026-12-07 | 2027-12-07 |

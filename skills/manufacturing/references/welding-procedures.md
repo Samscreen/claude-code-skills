@@ -25,9 +25,9 @@ shop. Which grade to buy is the `structural-and-wear-plate` module; cutting and 
 3. **Write the WPS from the PQR, and hold its essential variables.** A WPS names process, transfer
    mode, joint, position, base metals and thicknesses, filler, gas, electrical values per pass,
    preheat, maximum interpass, heat-input range and PWHT; the PQR records what was run and the
-   test results. Raising filler strength, leaving low hydrogen, changing the steel
-   combination or transfer mode, cutting preheat or adding PWHT needs a new PQR. Welders
-   qualify separately (WPQ) by process, position and thickness.
+   test results. Raising filler strength, leaving low hydrogen, changing the steel combination
+   or transfer mode, cutting preheat or adding PWHT needs a new PQR. Welders qualify separately
+   (WPQ) by process, position and thickness.
 4. **Take preheat from the code for listed steels and from the mill for the rest.** For
    prequalified steels with low-hydrogen processes, read the code's category table at the
    thickest part (fact `weld-d11-2025-preheat` shows A992's row). For AR and
@@ -76,7 +76,7 @@ shop. Which grade to buy is the `structural-and-wear-plate` module; cutting and 
   wear; a hard cap is the `wear-surfacing` module's job.
 - **H8 or H16 flux-cored wire on AR plate,** or E7018 left out overnight.
 - **Stitch-welding a vibrating part against distortion.** Each stitch end starts a crack.
-- **Preheating A36 to AR400 by the A36 table.** The AR side cracks.
+- **Preheating A36 to AR400 by the A36 table.** The AR side cracks; the harder side governs.
 - **Visual sign-off on AR plate right after welding.** Delayed cracks aren't there yet.
 
 ## Audit
@@ -87,8 +87,8 @@ Severity uses the standard's status words.
 |---|---|---|---|
 | Code on drawings | No code, "D1.0", or no edition | `GAP` | Name D1.1 or D14.0 and its edition |
 | WPS basis | AR or A514 on a prequalified WPS; a WPS outside its PQR | `GAP` | Qualify a PQR, or narrow the WPS |
-| Preheat and interpass | AR WPS without the brand's chart, thickness basis or maximum interpass | `GAP` | Record the brand from the certificate, and its limits |
-| Heat input | No range, or a D1.1 figure checked against a k-based limit | `DRIFT` | State the range and the formula used |
+| Preheat and interpass | AR WPS without the brand's chart, thickness basis or maximum interpass | `GAP` | Record the brand and its limits |
+| Heat input | No range, or D1.1 arc energy checked against a k-based limit | `DRIFT` | State the range and formula |
 | Hydrogen | Filler above 5 ml/100 g on AR plate; no oven log | `GAP` | H4 filler, and a cabinet with a log |
 | Cyclic joints | Intermittent fillets, or weld ends at edges or holes | `GAP` | Continuous welds, ends held back |
 | Inspection timing | AR welds accepted the same day | `DRIFT` | Inspect a day or two later; record the time |
@@ -104,16 +104,15 @@ Severity uses the standard's status words.
   cracks.
 - **What others do, and why:** some shops weld AR plate on an A36 WPS because it usually holds;
   the failures show in service as toe cracks.
-- **What it costs:** one test plate per combination, plus lab time.
+- **What it costs:** a test plate and lab time per combination.
 - **When to choose differently:** work under no code may run on a written shop procedure;
   record that choice.
 
 ### The mill's chart, not a rule of thumb
 
-- **The advice:** take preheat, maximum interpass and the heat-input basis from the brand's own
-  chart or calculator.
-- **The reason:** too little preheat gives hydrogen cracks; too much, or too much heat input,
-  tempers quenched plate and lowers its hardness. Each mill measured its own chemistry.
+- **The advice:** take preheat, maximum interpass and heat-input basis from the brand's chart.
+- **The reason:** too little preheat cracks; too much, or too much heat input, tempers quenched
+  plate and lowers its hardness. Each mill tested its own chemistry.
 - **What others do, and why:** carbon-equivalent methods (CET, Annex B) work from the
   certificate and suit unbranded plate; SSAB finds them too conservative for its grades.
 - **What it costs:** tracing the brand and keeping charts current.
@@ -125,8 +124,7 @@ Severity uses the standard's status words.
   and holes.
 - **The reason:** a welded joint's fatigue strength is set by its geometry, and every weld end
   is a notch. A vibrating machine reaches millions of cycles quickly.
-- **What others do, and why:** static frames are stitched to save filler and distortion, which
-  the codes allow.
+- **What others do, and why:** static frames are stitched to save filler, as codes allow.
 - **What it costs:** more weld and more distortion control.
 - **When to choose differently:** a part off the load path, such as a cover, may be stitched.
 
@@ -149,11 +147,11 @@ Versions, dates and limits, each named elsewhere in this module by its ID. Check
 | `weld-ssab-filler` | SSAB recommends filler of at most 500 MPa (72 ksi) yield on Hardox | [SSAB, Welding of Hardox](https://www.ssab.com/-/media/files/en/hardox/welding-of-hardox-wear-plate-103env4-2026.pdf) | "maximum yield strength of 500 MPa (72 ksi) are generally recommended" | 2026-12-07 | 2027-12-07 |
 | `weld-austenitic-no-preheat` | 307 or 309 filler welds Hardox at 5-20 °C (41-68 °F) unpreheated, except Hardox 600 and Extreme | [SSAB, Welding of Hardox](https://www.ssab.com/-/media/files/en/hardox/welding-of-hardox-wear-plate-103env4-2026.pdf) | "They allow welding at room temperatures of 5-20 °C" | 2026-12-07 | 2027-12-07 |
 | `weld-ssab-cet` | CET = C + (Mn + Mo)/10 + (Cr + Cu)/20 + Ni/40, in weight percent | [SSAB Welding Handbook](https://www.ssab.com/-/media/Handbooks/Welding%20Handbook/ssab-welding-handbook-ed2.pdf) | "SSAB prefers the CET formula for the Hardox and Strenx grades" | 2026-12-07 | 2027-12-07 |
-| `weld-h-designators` | H16, H8 and H4 mean at most 16, 8 and 4 ml diffusible hydrogen per 100 g of weld metal | [Lincoln Electric](https://www.lincolnelectric.com/en/Welding-and-Cutting-Resource-Center/Process-and-Theory/Added-Low-Hydrogen-Designators) | "The levels are H16, H8, and H4, corresponding to 16, 8, and 4 ml. per 100 grams of weld metal." | 2026-12-07 | 2027-12-07 |
+| `weld-h-designators` | H16, H8 and H4 mean at most 16, 8 and 4 ml diffusible hydrogen per 100 g of weld metal | [Lincoln Electric](https://www.lincolnelectric.com/en/Welding-and-Cutting-Resource-Center/Process-and-Theory/Added-Low-Hydrogen-Designators) | "corresponding to 16, 8, and 4 ml. per 100 grams of weld metal" | 2026-12-07 | 2027-12-07 |
 | `weld-e7018-oven` | Opened low-hydrogen electrodes are kept at 250-300 °F (120-150 °C) | [Lincoln Electric](https://www.lincolnelectric.com/en/Welding-and-Cutting-Resource-Center/Welding-How-Tos/Storing-and-Redrying-Electrodes) | "Opened cans should be stored in a cabinet at 250 to 300°F (120 to 150°C)" | 2026-12-07 | 2027-12-07 |
-| `weld-fatigue-grade` | A welded joint's fatigue strength doesn't depend on the parent steel's strength | [SSAB](https://www.ssab.com/en/support/how-to-design/general-design/fatigue/20-questions) | "There is generally no impact on the fatigue resistance of welded joints from the parent material." | 2026-12-07 | 2027-12-07 |
+| `weld-fatigue-grade` | A welded joint's fatigue strength doesn't depend on the parent steel's strength | [SSAB](https://www.ssab.com/en/support/how-to-design/general-design/fatigue/20-questions) | "The geometry of the weld alone determines the fatigue strength." | 2026-12-07 | 2027-12-07 |
 | `weld-dnv-edge` | DNV's lap-joint fatigue details need weld ends over 10 mm (3/8 in) from a plate edge | [DNV-RP-C203](https://rules.dnv.com/docs/pdf/DNVPM/codes/docs/2011-10/RP-C203.pdf) | "Weld termination more than 10 mm from plate edge." | 2026-12-07 | 2027-12-07 |
-| `weld-crack-delay` | Hydrogen cracks are looked for 16-48 h after welding | [SSAB Welding Handbook](https://www.ssab.com/-/media/Handbooks/Welding%20Handbook/ssab-welding-handbook-ed2.pdf) | "Detection of potential cracks is normally made 16-48 hours after the completion of welding." | 2026-12-07 | 2027-12-07 |
+| `weld-crack-delay` | Hydrogen cracks are looked for 16-48 h after welding | [SSAB Welding Handbook](https://www.ssab.com/-/media/Handbooks/Welding%20Handbook/ssab-welding-handbook-ed2.pdf) | "normally made 16-48 hours after the completion of welding" | 2026-12-07 | 2027-12-07 |
 
 ## Sources
 
