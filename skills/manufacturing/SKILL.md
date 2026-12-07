@@ -47,7 +47,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`plate-cutting-and-machining`](references/plate-cutting-and-machining.md) | Choosing a cutting process for structural or AR plate, the hard cut edge and when to grind it, oxyfuel preheat and delayed cracking, small parts that soften, plasma hole limits, ISO 9013, and drilling or tapping AR plate |
 | [`plate-and-sheet-forming`](references/plate-and-sheet-forming.md) | TODO(new-skill) the requests it answers |
 | [`welding-procedures`](references/welding-procedures.md) | TODO(new-skill) the requests it answers |
-| [`wear-surfacing`](references/wear-surfacing.md) | TODO(new-skill) the requests it answers |
+| [`wear-surfacing`](references/wear-surfacing.md) | Choosing a wear surface by mechanism (AR plate, carbide overlay, hardfacing, rubber, polyurethane, ceramic), hardfacing alloys and AWS classes, check cracks, layers, buffers, G65 and buying overlay |
 | [`screen-media`](references/screen-media.md) | TODO(new-skill) the requests it answers |
 
 ## When something here is wrong
