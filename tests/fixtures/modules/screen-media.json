@@ -1,0 +1,50 @@
+[
+  {
+    "query": "How should I write the drawing note for 1 inch square opening woven wire cloth with 0.250 wire, oil tempered, double crimp?",
+    "should_trigger": true
+  },
+  {
+    "query": "What's the open area of 3/4 inch round holes on 1 inch centers, 60 degree staggered, in perforated screen plate?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our side-tension screen sections keep cracking at the hooks after a week. Is it the hook strip or the deck?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should the hook strip on a heavy perforated screen panel be stitch welded or welded continuously?",
+    "should_trigger": true
+  },
+  {
+    "query": "Lock crimp or double crimp for a scalping deck, and when does flat top make sense?",
+    "should_trigger": true
+  },
+  {
+    "query": "A quarry wants to compare our urethane panels against their wire cloth. How do we run a fair trial they'll believe?",
+    "should_trigger": true
+  },
+  {
+    "query": "What do I need to specify for a self-cleaning diamond-weave screen with poly strips?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is ASTM A229 or plain A510 high-carbon wire the right callout for woven screen cloth?",
+    "should_trigger": true
+  },
+  {
+    "query": "Which AR plate grade should we stock for chute liners, AR400 or AR500?",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a WPS for fillet welding A36 to AR400 with flux-core, including preheat.",
+    "should_trigger": false
+  },
+  {
+    "query": "What press brake tonnage and die opening do I need to bend 1/2 inch A36 plate 90 degrees?",
+    "should_trigger": false
+  },
+  {
+    "query": "Build a SQL query listing open sales orders for screen sections by due date.",
+    "should_trigger": false
+  }
+]
