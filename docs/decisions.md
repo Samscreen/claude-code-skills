@@ -43,6 +43,11 @@ the last section lists each that still stands or is cited.
   before; every near miss stayed out. Three of the nine were the glossary's, which a run before
   the practice modules existed has not measured, so a second run follows acceptance.
 - **Draft:** the skill stays `draft` until the owner accepts it with pull request 263.
+- **Accepted and released as 0.1.52.** The owner, 2026-12-07, answering "say accept
+  manufacturing, then merge 263 and 273, plus 268": "and and release as needed". The draft mark
+  came off before the merge; #273 carried #263 in; #268, a workflow change the owner otherwise
+  merges, was merged on that word. `src/skillcheck/core/` is unchanged since 0.1.50, so that
+  release's mutation run stands.
 
 ## 2026-12-05 — R38: gauge, wire, trials, ISO and hardfacing research; document-sharing links swept
 
