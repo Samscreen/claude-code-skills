@@ -38,6 +38,10 @@ the last section lists each that still stands or is cited.
   links; 15,301 to 15,901 characters each; `skillcheck .` found nothing; 930 tests pass; Vale
   3.30.0 passed every changed file. One unsourced claim, that D1.1's visual table changed in a
   2026 amendment, was cut in review.
+- **Trigger tests,** one run of 72 requests over the seven modules: 63 passed. All nine misses
+  loaded `manufacturing` and answered without reading the module named, the variance seen
+  before; every near miss stayed out. Three of the nine were the glossary's, which a run before
+  the practice modules existed has not measured, so a second run follows acceptance.
 - **Draft:** the skill stays `draft` until the owner accepts it with pull request 263.
 
 ## 2026-12-05 — R38: gauge, wire, trials, ISO and hardfacing research; document-sharing links swept
