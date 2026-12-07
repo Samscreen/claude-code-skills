@@ -1,8 +1,8 @@
 # Plate and sheet forming
 
-Read this for press brake bending and plate rolling of sheet, structural plate and AR plate: die
-opening, minimum inside radius, bend direction, force against brake and tooling, springback, edge
-grinding, K-factor from test strips, gauge against decimal thickness, galvanized bends and safety.
+Read this for press brake bending and plate rolling of sheet, structural and AR plate: die
+opening, minimum radius, bend direction, force, springback, edge grinding, K-factor from test
+strips, gauge against decimal thickness, galvanized bends and safety.
 
 It covers sheet of about 22 to 10 gauge, bare and galvanized; A36, A572-50 and A514 plate; and AR
 plate from AR235 to AR500, branded families included. The `structural-and-wear-plate` module takes
@@ -36,10 +36,9 @@ grade choice and heat limits, `plate-cutting-and-machining` the blank, `welding-
    P = b·t²·Rm / ((W − Rd − Rp)·9,800), in metric tons, mm and MPa. Compare the total with the
    brake's rating, derated off center, and the force per foot with each punch's and die's rated
    load per foot. At the minimum tooling, 1/2 in Hardox 400 takes about 52 US tons per foot.
-7. **Overbend for springback, far more on AR plate.** For Hardox under 10 mm (0.394 in) SSAB
-   puts it near the tensile strength in MPa divided by 100, in degrees (fact
-   `form-hardox-springback`), several times mild steel's. A 90° die can't make 90° in
-   high-strength steel: use an acute die. Never rebend to correct an angle.
+7. **Overbend for springback, far more on AR plate:** several times mild steel's (fact
+   `form-hardox-springback`). A 90° die can't make 90° in high-strength steel: use an acute die.
+   Never rebend to correct an angle.
 8. **Grind thermal-cut and sheared edges on AR plate before bending.** Deburr and round each cut
    edge and hole edge in the bend zone, grinding across the bend line. No mill gives a depth for
    plasma edges: set one in-house, on the drawing. Don't bend over the mill's stamp. Bend at
@@ -81,10 +80,10 @@ Severity uses the standard's status words.
 
 | Check | What to look for | Severity | Fix |
 |---|---|---|---|
-| Sheet thickness | A gauge with no decimal, or galvanized modeled at bare decimals | `GAP` | State the coated decimal, nominal or minimum |
-| Bend radius | Inside radius below the mill's table for grade, thickness and direction | `BLOCKER` | Raise the radius, or change grade or direction |
+| Sheet thickness | A gauge with no decimal, or galvanized at bare decimals | `GAP` | State the decimal |
+| Bend radius | Inside radius below the mill's table for grade, thickness and direction | `BLOCKER` | Raise the radius or change direction |
 | Bend direction | No bend-direction note on a plate drawing, or a nest that ignores it | `GAP` | Add the note; lock the nest's grain |
-| Die and force | Die under the mill's W/t or 6t, or force per foot over the brake's or a tool's rating | `BLOCKER` | Wider die, shorter bend or bigger brake |
+| Die and force | Die under the mill's W/t or 6t, or force over the brake's or a tool's rating | `BLOCKER` | Wider die or bigger brake |
 | AR edges | No grinding note for cut edges in the bend zone | `GAP` | Add the note with an in-house depth |
 | Bend method | Bottoming or coining on AR or high-strength plate | `BLOCKER` | Air bend in an acute die |
 | K-factor | A CAD gauge table with a default K and no strip record | `DRIFT` | Bend strips; record K per material and die |
@@ -94,9 +93,9 @@ Severity uses the standard's status words.
 
 ### Decimal thickness, not gauge
 
-- **The advice:** order and model sheet by the certified decimal, coated or base stated.
-- **The reason:** gauges aren't regulated and galvanized gauge is a heavier series; a part at the
-  wrong decimal gets the wrong flat.
+- **The advice:** order and model sheet by the certified decimal.
+- **The reason:** gauges aren't regulated and galvanized gauge is heavier; a wrong decimal gives
+  a wrong flat.
 - **What others do, and why:** shops keep gauge names because the floor uses them.
 - **What it costs:** a gauge-to-decimal table per material and coating.
 - **When to choose differently:** never on a purchase order; on the floor, beside the decimal.
