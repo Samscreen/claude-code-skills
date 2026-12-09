@@ -6,6 +6,8 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.53] - 2026-12-09
+
 ### Added
 
 - `agent-engineering`' `session-reports`: what a session prints for "session report". One fixed

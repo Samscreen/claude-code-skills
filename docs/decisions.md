@@ -33,6 +33,8 @@ the last section lists each that still stands or is cited.
   neighboring skill (`claude-api`, `coding`, `operations`) or none, the variance seen before.
 - **Fixed:** `plate-and-sheet-forming` limits "never rebend" to plate and puts folding machines
   and hooks in wire cloth outside its scope; `screen-media` says the same.
+- **Released as 0.1.53,** with R39 (#277). `src/skillcheck/core/` is unchanged since 0.1.50, so
+  that release's mutation run stands.
 
 ## 2026-12-09 — R39: wire, tool steel, rolling, cutting, sheet, punching, plastics and welding research
 
