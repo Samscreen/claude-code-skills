@@ -73,7 +73,6 @@ crown; `tool-steel-tooling` chooses punch and die steels; `cutting-process-setti
 
 - **One constant for every material.** A 304 or AR hit planned on mild steel's shear strength
   stalls the ironworker or overloads the turret.
-- **Planning at 100 percent of the press.** The sharp-tool figure is the least the job needs.
 - **Mixing total and per-side clearance.** The die comes out half or double. Write which.
 - **Tighter clearance for stainless.** Some web FAQs say so; the makers' printed tables give it
   more.
@@ -120,16 +119,6 @@ Severity uses the standard's status words.
 - **What it costs:** a die per material and thickness band.
 - **When to choose differently:** for least burr on thin mild steel some makers go tighter and
   accept more force and wear.
-
-### Spread the hits when perforating
-
-- **The advice:** every other hole first, spread cluster punches, start away from the clamps.
-- **The reason:** holes punched in close succession add their stretch into a bow and a pitch
-  error.
-- **What others do, and why:** perforating presses punch whole rows from die banks and then
-  level, cheapest for long runs of a standard pattern.
-- **What it costs:** more table travel and more hits.
-- **When to choose differently:** a few holes in thick stock barely distort.
 
 ### Punched holes and fatigue
 

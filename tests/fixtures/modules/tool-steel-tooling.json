@@ -1,14 +1,50 @@
 [
   {
-    "query": "TODO(new-skill) a request this module should answer",
+    "query": "We're making our own press brake punch for bending 3/4 in plate. Should it be A2, S7 or 4140 prehard, and what hardness?",
     "should_trigger": true
   },
   {
-    "query": "TODO(new-skill) another one, worded differently",
+    "query": "Our D2 hook-forming die keeps chipping on the edge after a few hundred parts of heavy spring wire. What steel should we switch to?",
     "should_trigger": true
   },
   {
-    "query": "TODO(new-skill) a near miss another module takes",
+    "query": "What should I write on the purchase order for tool steel bar for dies so I know I'm getting real A2 and not some brand-name substitute?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is it a bad idea to through-harden a 10 foot bending bar for the leaf press, or should we only harden the nose?",
+    "should_trigger": true
+  },
+  {
+    "query": "The heat treater sent back our A2 punches and they shrank instead of growing. Why, and how much grind stock should we leave next time?",
+    "should_trigger": true
+  },
+  {
+    "query": "Fine cracks showed up across the grinding marks on a hardened die after we resharpened it. What went wrong?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can I use a scrap piece of AR500 as the lower die for bending AR400 plate, or does it need hardened inserts?",
+    "should_trigger": true
+  },
+  {
+    "query": "Zinc keeps building up on our die shoulders bending galvanized sheet. What tool steel or coating holds up better?",
+    "should_trigger": true
+  },
+  {
+    "query": "What preheat and filler should I use to weld repair a cracked D2 trim die?",
+    "should_trigger": false
+  },
+  {
+    "query": "What V-die opening and inside radius should I use to air bend 3/8 in A572-50 on the press brake?",
+    "should_trigger": false
+  },
+  {
+    "query": "What punch-to-die clearance should our turret punch use for 12 gauge perforated plate with 1/4 in holes?",
+    "should_trigger": false
+  },
+  {
+    "query": "Which hardfacing wire should we put on the worn edges of a crusher liner?",
     "should_trigger": false
   }
 ]

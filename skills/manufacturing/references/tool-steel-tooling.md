@@ -46,13 +46,11 @@ prehardened 4140, 4340 and Toolox, and AR plate as cheap tooling. The
    `plate-and-sheet-forming` gives. AR plate can't be re-hardened and loses hardness above the
    mill's limit (fact `tool-hardox-250c`): a torch-cut or welded AR edge stays soft.
 6. **Buy by AISI grade and ASTM specification, not brand:** alloy tool steel to ASTM A681 (fact
-   `tool-astm-a681`), high-speed steel such as M2 to ASTM A600, carbon tool steel to ASTM A686.
-   Ask for heat chemistry, delivery hardness and the specification on the certificate. A brand
-   name hides the grade; write the grade beside it.
-7. **Choose annealed or prehardened on purpose.** Annealed tool steel arrives soft (fact
-   `tool-crucible-ht-table`): rough machine, stress relieve, harden, then grind. Prehardened
-   4140, 4340, Toolox or AR plate is machined and used, with no heat-treat distortion, at body
-   hardness only.
+   `tool-astm-a681`), high-speed steel such as M2 to A600, carbon tool steel to A686. Ask for
+   heat chemistry, delivery hardness and the specification on the certificate.
+7. **Choose annealed or prehardened on purpose.** Annealed tool steel arrives soft: rough
+   machine, stress relieve, harden, grind. Prehardened steel or AR plate is machined and used,
+   with no heat-treat distortion, at body hardness only.
 8. **Remove the decarburized skin before making the tool.** Uddeholm warns it can crack the tool
    in the quench or let working faces deform. Harden in vacuum, a controlled atmosphere, neutral
    salt or stainless foil, or the surface loses hardness for good.
@@ -79,8 +77,7 @@ prehardened 4140, 4340 and Toolox, and AR plate as cheap tooling. The
 
 ## Mistakes
 
-- **D2 because it's "the hard one".** It chips on heavy wire, thick plate and struck tools; A2 or
-  S7 lasts longer there.
+- **D2 because it's the hard one.** It chips on heavy wire, thick plate and struck tools.
 - **Tempering softer to stop chipping.** It trades chipping for denting; change grade instead.
 - **AR plate or prehard 4140 as the edge that bends AR plate or spring wire.** The tool is no
   harder than the work, so it grooves and rolls within a short run.
@@ -111,7 +108,7 @@ Severity uses the standard's status words.
 - **The reason:** a steel chosen for abrasion chips under shock; a tough one dents. A softer
   edge than the work grooves and marks parts, as SSAB says for its own plate.
 - **What others do, and why:** shops reorder what was there before, because it's known.
-- **What it costs:** looking at the failed tool, sometimes a trial.
+- **What it costs:** a look at the failed tool, sometimes a trial.
 - **When to choose differently:** a one-off short run; use what's on the shelf.
 
 ### Tough body, hard surface

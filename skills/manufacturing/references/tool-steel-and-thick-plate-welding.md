@@ -1,101 +1,81 @@
 # Tool steel and thick plate welding
 
-Read this for repair and build-up welding of O1, A2, D2, S7, H13 and prehardened tool steel, and
-for welding AR and Hardox plate from 1.25 to 5 in (32 to 127 mm) and its thermally cut edges.
+Read this for repair and build-up welding of O1, A2, D2, S7, H13 and prehard tool steel, for AR
+and Hardox plate from 1.25 to 5 in (32 to 127 mm), and for welding thermally cut edges.
 
-It extends the `welding-procedures` module, which holds the codes, the WPS and PQR, and the
-general preheat, heat-input, filler and hydrogen rules for AR and quenched-and-tempered plate;
-this module adds only tool steel and the thick range. Cutting, cut-edge hardness and postheat
-after cutting are the `plate-cutting-and-machining` module's; hardfacing alloys and overlays,
-`wear-surfacing`; choosing and heat treating tool steel, `tool-steel-tooling`.
+It extends the `welding-procedures` module, which holds codes, WPS and PQR, and the general
+preheat, heat-input, filler and hydrogen rules for AR plate; this module adds tool steel and the
+thick range. Cutting and postheat after cutting are the `plate-cutting-and-machining` module's;
+hardfacing, `wear-surfacing`; choosing and heat treating tool steel, `tool-steel-tooling`.
 
 ## Rules
 
-1. **Find the tool's condition and last tempering temperature before choosing a preheat.** An
-   annealed tool is preheated hot, then reannealed or high-tempered and hardened again (fact
-   `tsw-crucible-d2-annealed`). A hardened or prehardened tool keeps its hardness only if no step
-   of the repair passes its last temper. Hardness alone doesn't give the temper: ask the
-   toolroom or the heat treater's record.
-2. **For a hardened cold-work tool, pick one maker's route on purpose.** Crucible stays below the
-   last temper and keeps the hardness (fact `tsw-crucible-d2-hardened`). Uddeholm preheats above
-   most low tempers and accepts the softening (facts `tsw-uddeholm-d2-preheat`,
-   `tsw-uddeholm-hardness-drop`). Böhler splits by job: a low preheat for one or two layers, a
-   high one for build-up (fact `tsw-bohler-d2-ranges`). A die tempered above all of these loses
-   nothing; one tempered low softens under the higher preheats, so repair it within Crucible's
-   limits or plan to reharden. Hot-work steel such as H13 preheats hotter still (fact
-   `tsw-uddeholm-h13-preheat`).
-3. **Hold the interpass and finish hot.** Keep the whole tool at preheat, never let the weld zone
-   rise past Uddeholm's limit above it (fact `tsw-uddeholm-interpass`), and complete the repair
-   in one heat (fact `tsw-uddeholm-finish-hot`). Weld short stringers, peen them, then cool
-   slowly in a furnace or under insulation (fact `tsw-uddeholm-cooling`).
-4. **Temper at once, below the last temper.** A hardened tool is tempered as soon as it reaches
-   hand-warm (fact `tsw-uddeholm-temper`). A prehardened tool gets a post-heat below its own
-   temper (fact `tsw-swiss-prehard-postheat`), so a structural 4140 stress-relief cycle, which
-   runs hotter, softens it. Hobart's advice for quenched-and-tempered 4140 is to anneal or
-   normalize first (fact `tsw-hobart-4140-qt`); a prehard tool that must keep its hardness
-   follows its steel maker's route and a trial piece instead.
-5. **Put matching tool-steel filler on the working face, and soft filler only beneath it.** A
-   soft buffer (312, ERNiCrMo-3 or a maker's soft deposit) takes the shrinkage under a thick
-   build-up, capped with hard layers. 312 is limited in service temperature (fact
-   `tsw-312-800f`), so under hot-work tools, which run and are tempered hotter, use a nickel or
-   matching buffer and ask the filler maker. TIG runs with the tungsten negative (fact
-   `tsw-uddeholm-tig-negative`); confirm any data sheet that prints "D.C. positive" for TIG with
-   its maker.
-6. **Read thick-plate preheat from the mill's table for that grade, at its own basis.** SSAB's
-   Hardox tables use single plate thickness: the thicker plate governs, and across grades the one
-   needing most (fact `tsw-hardox-thicker-governs`). Algoma's tables use combined thickness.
-   Hardox preheats step up to about 2 in and then flatten (facts `tsw-hardox-400-450-thick`,
-   `tsw-hardox-500-550-thick`). Past the end of a grade's table there is no figure: ask the mill.
-7. **Prove the preheat leaves a window below the maximum interpass.** Add each 25 °C (45 °F)
-   raise that applies: heat input of 1.0 to 1.69 kJ/mm (fact `weld-hardox-heat-input-band`),
-   high humidity or steel below 5 °C (41 °F), and very high restraint (fact
-   `tsw-hardox-restraint`). Compare the sum with the maximum (fact `weld-hardox-interpass`).
-   Hardox 500 and 550 over 30 mm (1.18 in) already sit one raise below it, so there is no window:
-   weld at 1.7 kJ/mm or more in an unrestrained joint, use 307 or 309 filler (fact
-   `weld-austenitic-no-preheat`), or get SSAB's answer in writing.
-8. **Keep thick Hardox within its heat-input band.** From 30 mm up the band runs from 1.7 kJ/mm
-   to SSAB's maximum (fact `tsw-hardox-max-heat-input`), both including the process factor (fact
-   `weld-ssab-k`). For GMAW that is about 54 to 79 kJ/in of arc energy (arithmetic): spray or
-   pulsed stringers, or submerged arc.
-9. **Weld Hardox 600 over 30 mm and Hardox Extreme with austenitic filler, and still preheat.**
-   SSAB's low-alloy table for Hardox 600 stops at 30 mm; only the austenitic table goes on (fact
-   `tsw-hardox-600-austenitic`). Hardox Extreme takes austenitic filler only (fact
-   `tsw-hardox-extreme`). An austenitic joint can't be flame cut later (fact
-   `tsw-austenitic-no-flame-cut`). Only Hardox HiTuf may be stress relieved (fact
-   `tsw-hardox-pwht`).
-10. **Let the heat's own chemistry set preheat, not the grade name.** "AR500" from two mills is
-    two steels with two tables, and North American mills publish little past 2 in single or 4 in
-    combined. Use the mill on the certificate; with no table, calculate from that certificate's
-    chemistry (fact `tsw-algoma-mtr-ce`; CET in fact `weld-ssab-cet`) and qualify by test.
-    Hydrogen follows that mill too: SSAB asks for 5 ml/100 g (fact `weld-ar400f-preheat`),
-    Algoma recommends H8 with more preheat above it; on thick restrained joints use the lower.
-11. **Grind a thermal-cut joint face to bright metal before welding.** Every thermal cut on Hardox
-    carries an oxide or nitride skin to remove (fact `cut-weld-oxide`), and some mills grind
-    deeper (fact `cut-weld-grind`). Air or nitrogen plasma leaves nitride that causes porosity
-    (fact `tsw-air-plasma-nitride`). Oxygen plasma gives a weld-ready edge on carbon steel (fact
-    `tsw-oxygen-plasma-weld-ready`), but on wear plate the mill's removal rule still applies.
-12. **Inspect oxyfuel-cut bevels on thick AR plate before welding.** Cut-edge cracks show hours to
-    weeks after cutting (fact `cut-crack-delay`), most on hard, thick plate. Cut with the mill's
-    cutting preheat, slow-cool cut parts stacked under an insulating blanket, and check bevels by
-    magnetic particle or dye penetrant before fit-up.
+1. **Learn the tool's condition and last tempering temperature first.** An annealed tool is
+   preheated hot, then reannealed or high-tempered before hardening (fact
+   `tsw-crucible-d2-annealed`). A hardened or prehard tool keeps its hardness only if no step
+   passes its last temper. Hardness doesn't reveal the temper: ask for the heat-treat record.
+2. **For a hardened cold-work tool, choose a maker's route on purpose.** Crucible stays below
+   the last temper and keeps hardness (fact `tsw-crucible-d2-hardened`). Uddeholm preheats above
+   low tempers and accepts the softening (facts `tsw-uddeholm-d2-preheat`,
+   `tsw-uddeholm-hardness-drop`). Böhler preheats low for one or two layers and high for build-up
+   (fact `tsw-bohler-d2-ranges`). A die tempered low softens under the higher preheats: repair it
+   within Crucible's limits or plan to reharden. Hot-work steel such as H13 preheats hotter.
+3. **Hold the interpass and finish hot.** Keep the whole tool at preheat, keep the weld zone
+   within Uddeholm's rise above it (fact `tsw-uddeholm-interpass`), and finish in one heat (fact
+   `tsw-uddeholm-finish-hot`). Weld short stringers, peen them, and cool slowly under insulation.
+4. **Temper at once, below the last temper** (fact `tsw-uddeholm-temper`). A prehard tool's
+   post-heat stays below its own temper (fact `tsw-swiss-prehard-postheat`), so the hotter
+   structural 4140 stress relief softens it. Hobart anneals or normalizes quenched-and-tempered
+   4140 before welding (fact `tsw-hobart-4140-qt`); a prehard tool that must stay hard follows
+   its steel maker's route and a trial piece.
+5. **Matching tool-steel filler goes on the working face; soft filler only beneath it.** A 312,
+   ERNiCrMo-3 or soft-deposit buffer takes shrinkage under thick build-up, capped with hard
+   layers. 312 has a service limit (fact `tsw-312-800f`), so under hot-work tools use a nickel
+   or matching buffer and ask the filler maker. TIG runs with the tungsten negative, as Uddeholm
+   says; confirm a sheet that prints "D.C. positive" for TIG with its maker.
+6. **Read thick-plate preheat from that mill's table, on its basis.** SSAB uses single plate
+   thickness, the thicker plate or the more demanding grade governing; Algoma uses combined
+   thickness. Hardox preheat steps up to about 2 in, then flattens (facts
+   `tsw-hardox-400-450-thick`, `tsw-hardox-500-550-thick`). Past a table's end there is no
+   figure: ask the mill.
+7. **Prove a window below the maximum interpass.** Add 25 °C (45 °F) for each that applies: heat
+   input of 1.0 to 1.69 kJ/mm (fact `weld-hardox-heat-input-band`), humidity or steel below 5 °C
+   (41 °F), and very high restraint (SSAB's handbook). Compare with the maximum (fact
+   `weld-hardox-interpass`). Hardox 500 and 550 over 30 mm (1.18 in) sit one raise below it: weld
+   at 1.7 kJ/mm or more without restraint, use 307 or 309 (fact `weld-austenitic-no-preheat`),
+   or get SSAB's written answer.
+8. **Keep thick Hardox in its heat-input band:** 1.7 kJ/mm up to SSAB's maximum (fact
+   `tsw-hardox-max-heat-input`), both with k (fact `weld-ssab-k`). For GMAW that is about 54 to
+   79 kJ/in of arc energy (arithmetic): spray or pulsed stringers, or submerged arc.
+9. **Weld Hardox 600 over 30 mm and Hardox Extreme with austenitic filler, preheated** (facts
+   `tsw-hardox-600-austenitic`, `tsw-hardox-extreme`). SSAB notes such joints can't be flame cut
+   later, and allows stress relief on Hardox HiTuf alone.
+10. **The heat's chemistry sets preheat, not the grade name.** Two mills' "AR500" are two steels
+    with two tables, and North American mills publish little for thick joints. Use the mill on
+    the certificate; with no table, calculate from its chemistry (facts `tsw-algoma-mtr-ce`,
+    `weld-ssab-cet`) and qualify by test. Hydrogen follows the mill: SSAB 5 ml/100 g (fact
+    `weld-ar400f-preheat`), Algoma H8 with more preheat above it; on thick restrained joints take
+    the lower.
+11. **Grind a thermal-cut joint face to bright metal.** Hardox cuts carry an oxide or nitride skin
+    (fact `cut-weld-oxide`); some mills grind deeper (fact `cut-weld-grind`). Air and nitrogen
+    plasma nitride causes porosity (fact `tsw-air-plasma-nitride`). Hypertherm calls oxygen
+    plasma weld-ready on carbon steel, but on wear plate the mill's removal rule still applies.
+12. **Inspect oxyfuel-cut bevels on thick AR plate before welding.** Edge cracks show hours to
+    weeks later (fact `cut-crack-delay`). Use the mill's cutting preheat, slow-cool cut parts
+    stacked under a blanket, and check bevels by MT or PT before fit-up.
 
 ## Mistakes
 
-- **Preheating a hardened die by the annealed column.** That preheat tempers it soft. Use the
-  hardened route and its temper limit.
-- **One preheat for "D2" from memory,** as AI assistants give. It depends on the maker's route
-  and the die's last temper.
-- **Welding a tool in two sessions.** Cooling between them cracks it; finish hot.
-- **Stress relieving a prehard tool on the structural 4140 cycle.** It loses its hardness.
-- **A 312 buffer under a hot-work repair.** Its service limit is below the tool's; use nickel or
-  matching filler.
-- **Reading thick Hardox 500 preheat and adding nothing.** Restraint or low heat input reaches the
+- **One preheat for "D2" from memory,** as AI assistants give. It depends on the route and the
+  die's last temper; the annealed column tempers a hardened die soft.
+- **Welding a tool in two sessions.** Cooling between them cracks it.
+- **Stress relieving a prehard tool on the structural 4140 cycle.** It loses hardness.
+- **A 312 buffer under a hot-work repair.** The tool runs past 312's limit.
+- **Thick Hardox 500 at the table preheat with restraint or low heat input.** It reaches the
   maximum interpass.
-- **E7018 on Hardox Extreme or on Hardox 600 over 30 mm.** Those take austenitic filler.
-- **Taking Hardox 500's table for another mill's "AR500".** Different chemistry, different
-  preheat.
-- **Welding an oxyfuel bevel the day it was cut, unchecked.** A crack welded over is buried in
-  the joint.
+- **E7018 on Hardox Extreme or Hardox 600 over 30 mm.** Those take austenitic filler.
+- **Hardox 500's table for another mill's "AR500".** Different chemistry, different preheat.
+- **Welding an oxyfuel bevel unchecked the day it was cut.** A crack welded over is buried.
 
 ## Audit
 
@@ -103,51 +83,44 @@ Severity uses the standard's status words.
 
 | Check | What to look for | Severity | Fix |
 |---|---|---|---|
-| Tool repair record | No grade, condition or last tempering temperature | `GAP` | Record them before setting preheat |
-| Tool preheat | Above the last temper, with no plan to retemper or reharden | `GAP` | Use a route below the temper, or plan the heat treatment |
-| Tool post-weld | No temper, or a temper or stress relief above the last temper | `GAP` | Temper at once, below the last temper |
-| Tool filler | 309 or 312 as the working face; 312 under hot-work tools | `DRIFT` | Matching filler on the face; nickel or matching buffer |
-| Thick AR preheat | No mill named, or a thickness past the mill's table | `GAP` | The mill's table, or its written answer |
-| Preheat window | Preheat plus raises at or above the maximum interpass | `GAP` | Higher heat input, austenitic filler, or the mill's answer |
-| Thick heat input | A thick Hardox WPS outside 1.7 kJ/mm to the maximum | `DRIFT` | Set the range with k stated |
-| Austenitic-only grades | Low-alloy filler on Hardox Extreme or Hardox 600 over 30 mm | `GAP` | Austenitic filler at the listed preheat |
-| Cut joint faces | Air-plasma or oxyfuel faces welded unground; bevels not inspected | `DRIFT` | Grind to bright metal; MT or PT before fit-up |
+| Tool record | No grade, condition or last temper | `GAP` | Record them before preheat |
+| Tool heat | Preheat, temper or stress relief above the last temper, unplanned | `GAP` | A route below it, or plan the reharden |
+| Tool filler | 309 or 312 as the face; 312 under hot-work tools | `DRIFT` | Matching face; nickel or matching buffer |
+| Thick AR preheat | No mill named, or thickness past its table | `GAP` | The mill's table or written answer |
+| Window | Preheat plus raises at or over the maximum interpass | `GAP` | Higher heat input, austenitic filler, or the mill |
+| Heat input | Thick Hardox WPS outside 1.7 kJ/mm to the maximum | `DRIFT` | Set the range, k stated |
+| Austenitic grades | Low-alloy filler on Hardox Extreme or 600 over 30 mm | `GAP` | Austenitic filler, listed preheat |
+| Cut faces | Unground plasma or oxyfuel faces; bevels uninspected | `DRIFT` | Grind bright; MT or PT first |
 
 ## Why
 
 ### Choose the hardened-die preheat on purpose
 
-- **The advice:** learn the die's last temper, then pick a maker's route that matches it.
-- **The reason:** a cold tool cracks, since the weld metal turns to martensite between passes;
-  a preheat above the temper softens the die. Uddeholm holds the tool above the weld metal's
-  martensite start and says the hardness drop must be accepted.
+- **The advice:** learn the last temper, then pick the route that fits it.
+- **The reason:** a cold tool cracks as each pass turns to martensite; a preheat over the temper
+  softens it. Uddeholm holds the tool above the weld metal's martensite start and accepts that.
 - **What others do, and why:** Crucible and Swiss Steel stay below the temper to keep hardness;
-  Böhler preheats low for a quick one- or two-layer repair and high for build-up.
-- **What it costs:** below the temper, more crack risk and a tighter procedure; above it, a
-  softer die or a reharden.
-- **When to choose differently:** a die tempered high, or one being rehardened anyway, takes the
-  hotter preheat freely.
+  Böhler preheats low for a quick repair.
+- **What it costs:** below the temper, more crack risk; above it, a softer die or a reharden.
+- **When to choose differently:** a die tempered high, or being rehardened, takes the hot route.
 
 ### Check thick Hardox for a window
 
 - **The advice:** add every raise to the table preheat and compare with the maximum interpass.
-- **The reason:** too little preheat cracks the joint; passing the maximum tempers the plate and
-  widens a soft zone. On Hardox 500 and 550 over 30 mm one raise closes the gap.
-- **What others do, and why:** many shops weld thick AR plate with 307 or 309 to avoid preheat;
-  that trades strength and cost for crack resistance.
-- **What it costs:** a higher heat input needs heavier passes and position limits; austenitic
-  filler costs more and adds chromium fume.
-- **When to choose differently:** a joint in flat position with low restraint and a high heat
-  input needs no raise.
+- **The reason:** too little preheat cracks; over the maximum the plate tempers and a soft zone
+  widens. On Hardox 500 and 550 over 30 mm one raise closes the gap.
+- **What others do, and why:** many shops weld thick AR plate with 307 or 309 to skip preheat.
+- **What it costs:** heavier passes limit position; austenitic filler costs more and its fume
+  carries chromium.
+- **When to choose differently:** a flat, unrestrained joint at high heat input needs no raise.
 
 ### Inspect bevels before welding
 
 - **The advice:** slow-cool thick oxyfuel-cut parts and inspect bevels before fit-up.
-- **The reason:** cut-edge hydrogen cracks appear after the part has left the table, and once
-  welded over they're inside the joint, found only in service or by volumetric testing.
-- **What others do, and why:** some shops cut, bevel and weld the same shift, which works on thin
-  plate where the risk is low.
-- **What it costs:** a day or more of waiting and an MT or PT pass.
+- **The reason:** cut-edge cracks appear after the part leaves the table; welded over, they are
+  found only in service or by volumetric testing.
+- **What others do, and why:** some shops cut and weld the same shift; on thin plate that holds.
+- **What it costs:** a day's wait and an MT or PT pass.
 - **When to choose differently:** plasma, laser or waterjet cuts, and thin plate, carry less risk.
 
 ## Facts

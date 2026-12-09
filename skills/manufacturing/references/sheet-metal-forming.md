@@ -32,8 +32,8 @@ to `plate-rolling`, and punching to `punching-and-perforating`.
    `sheet-imoa-pressbrake`); HSLA and structural hot-rolled grades take the mill's or ASTM
    A1011's radius; galvanized its coating's (facts `a653-current`, `form-galv-adherence`).
 5. **Start K from a table, then measure.** Published K near R = t runs 0.35 to 0.45 (fact
-   `sheet-ptc-k`): on 16 ga in its 0.375 in (9.5 mm) die, 0.010 in (0.25 mm) of bend deduction
-   per 90° bend (computed). Bend strips as `plate-and-sheet-forming` says, at every angle the part
+   `sheet-ptc-k`): on 16 ga in its 0.375 in (9.5 mm) die, about 0.010 in (0.25 mm) of bend
+   deduction per 90° bend (computed). Bend strips as `plate-and-sheet-forming` says, at every angle the part
    uses, since CAD interpolates between cells (fact `sheet-adsk-table`), with a table per
    material, coating and supplier.
 6. **Overbend by material and check the first part.** Mild and stainless steel spring back
@@ -64,18 +64,18 @@ to `plate-rolling`, and punching to `punching-and-perforating`.
     film, a drape or a rotating die stops marking; a hem always marks (fact `sheet-wila-hem`).
 13. **Put long, thin, coated or finished panels on a folder.** Its angle ignores thickness and it
     barely slides on the face (fact `sheet-ras-folder`, a folder maker's claim). The brake keeps
-    heavy gauges, small parts, acute bends and offsets. Folders are rated in mild steel and lose
-    capacity with length and on stainless: read the maker's chart, and test its radius.
+    heavy gauges, small parts, acute bends and offsets. A folder is rated for one steel strength:
+    read the maker's chart for length and stainless, and test its radius.
 14. **Design oil canning out; nobody can promise it away.** Waviness in wide flats comes from
-    coil, slitting, forming and fixing. Use leveled coil, heavier gauge, narrower flats, ribs or
-    cross-breaks, and low gloss. Commercial steel can age into stretcher strain: level it before
-    forming, or order drawing steel Type B (fact `sheet-cc-cs`).
+    coil, painting, forming and installation. Use leveled coil, heavier gauge, narrower flats, ribs or
+    cross-breaks, and low gloss. Where commercial steel shows stretcher strain, order drawing
+    steel Type B (fact `sheet-cc-cs`).
 
 ## Mistakes
 
 - **A stainless gauge read from the steel chart.** 16 ga 304 is 0.0595 in from one supplier and
   0.0625 in on another's paper; every flat is off.
-- **One tonnage chart, believed.** Charts differ by a third for one die; tools rated on the low
+- **One tonnage chart, believed.** Charts differ by over a third for one die; tools rated on the low
   one break.
 - **A closed hem on HSLA, hard stainless or galvanneal.** It cracks or powders.
 - **A hole drawn 1t from the bend.** It pulls oval, and the blank is already cut.
@@ -152,7 +152,7 @@ Values from law, mills, trade bodies and equipment makers, named above by ID. Ch
 | `sheet-sw-relief` | Relief width and depth past the bend = ratio × t, ratio 0.05 to 2.0 | [SOLIDWORKS](https://help.solidworks.com/2026/English/SolidWorks/Sldworks/c_Auto_Reliefs.htm) | "must be between 0.05 and 2.0" | 2026-12-09 | 2027-12-09 |
 | `sheet-ptc-k` | Machinery's Handbook K at 90°: 0.35 soft copper; 0.41 soft steel, aluminum; 0.45 cold-rolled steel | [PTC Creo](https://support.ptc.com/help/creo/creo_pma/r12/usascii/sheetmetal/sheetmetaldesign/About_Bend_Tables.html) | "three standard bend tables for 90° bends" | 2026-12-09 | 2027-12-09 |
 | `sheet-adsk-table` | Bend tables interpolate between cells; each needs measured pieces | [Autodesk](https://help.autodesk.com/cloudhelp/2025/ENU/Inventor-Help/files/GUID-27FD9757-5B40-4528-B361-D9BDFDB2EA4D.htm) | "Each cell in such a table requires measured sample pieces" | 2026-12-09 | 2027-12-09 |
-| `sheet-cc-cs` | CS Type B bends flat on itself in any direction; DS Type B shows no stretcher strain | [Cleveland-Cliffs](https://www.clevelandcliffs.com/_assets/_986b77cbd5fa024fe96852fcb3a6acb0/clevelandcliffs/db/1190/10473/file/CLF_ProductData_Cold+Rolled_62024.pdf) | "can be bent flat on itself without cracking" | 2026-12-09 | 2027-12-09 |
+| `sheet-cc-cs` | CS Type B bends flat on itself in any direction; DS Type B shouldn't show stretcher strain | [Cleveland-Cliffs](https://www.clevelandcliffs.com/_assets/_986b77cbd5fa024fe96852fcb3a6acb0/clevelandcliffs/db/1190/10473/file/CLF_ProductData_Cold+Rolled_62024.pdf) | "can be bent flat on itself without cracking" | 2026-12-09 | 2027-12-09 |
 | `sheet-gi-galvanneal` | Galvanneal always powders some; A40 or lighter preferred; iron over 12% fouls dies | [GalvInfo](https://www.galvinfo.com/wp-content/uploads/sites/8/2017/05/GalvInfoNote_1_3.pdf) | "coating cracks and powdering are always present to some degree" | 2026-12-09 | 2027-12-09 |
 | `sheet-ras-folder` | On a folder, thickness variation doesn't change the angle | [RAS](https://ras-systems.com/products/folding-machines/comparison-metal-folding-press-brake-bending/) | "Sheet thickness tolerances do not affect the bend angle" | 2026-12-09 | 2027-12-09 |
 

@@ -18,8 +18,8 @@ It covers the wire joint. Codes for plate, preheat on plate and fatigue rules ar
    code plug weld: qualify it as its own joint.
 2. **Aim the arc at the plate and let the puddle wash onto the wire.** The wire is the thin
    member and melts first. Set current for the plate, keep the arc short, travel straight, and
-   clamp copper or aluminum chill bars behind the joint. Tack both ends,
-   then weld from the middle out. Fill to the wire's tangent line, not over its crown.
+   clamp copper or aluminum chill bars behind the joint. Tack both ends, then weld from the
+   middle out. Fill to the wire's tangent line, not over its crown.
 3. **Size the tungsten to the current, and pulse to narrow the arc.** Use Miller's ranges
    (fact `wirew-tungsten-ranges`) with 2% lanthanated or ceriated tungsten, ground lengthwise
    to a point. Start pulse at the maker's background setting (fact `wirew-pulse-background`); a
@@ -98,8 +98,8 @@ Severity uses the standard's status words.
 - **The advice:** keep welds off spring wire's working span; hold it by folding or clamping.
 - **The reason:** high-carbon wire hardens to martensite beside the weld, and a softened band
   lies beyond it. Hard sits next to soft where the wire bends, and a weld toe adds a notch. The
-  anneal that removes martensite also removes temper. Preheat isn't what softens the wire; the
-  weld's peak heat is. One spring maker found even a brazed joint hardened and broke easily.
+  anneal that removes martensite also removes temper. One spring maker found even a brazed
+  joint hardened and broke easily.
 - **What others do, and why:** wire butt-welders anneal the joint and accept the lost temper;
   screen makers spot-weld only the sheet shroud.
 - **What it costs:** forming or clamping parts, and design time.
