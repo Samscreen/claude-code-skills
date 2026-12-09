@@ -25,7 +25,7 @@ freshness run and the release workflow both run it.
 | `engineering` | 0.1.53 | Apache-2.0 | `git-workflows` | reviewed 2026-11-30 |
 | `engineering` | 0.1.53 | Apache-2.0 | `house-style` | reviewed 2026-11-30 |
 | `engineering` | 0.1.53 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
-| `engineering` | 0.1.53 | Apache-2.0 | `manufacturing` | reviewed 2026-12-07 |
+| `engineering` | 0.1.53 | Apache-2.0 | `manufacturing` | reviewed 2026-12-09 |
 | `engineering` | 0.1.53 | Apache-2.0 | `operations` | reviewed 2026-12-03 |
 | `engineering` | 0.1.53 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-11-16 |
 | `engineering` | 0.1.53 | Apache-2.0 | `security` | reviewed 2026-11-30 |
@@ -38,8 +38,8 @@ freshness run and the release workflow both run it.
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 324 |
-| JSON | 128 |
+| Markdown | 333 |
+| JSON | 137 |
 | Python | 68 |
 | YAML | 25 |
 | Shell | 4 |
@@ -494,41 +494,87 @@ again.
 | `human-factors` | www.ri.cmu.edu | 1 |
 | `human-factors` | www.scielo.br | 1 |
 | `human-factors` | www.sciencedirect.com | 1 |
-| `manufacturing` | www.ssab.com | 38 |
-| `manufacturing` | store.astm.org | 7 |
-| `manufacturing` | www.iso.org | 7 |
-| `manufacturing` | pubs.aws.org | 4 |
-| `manufacturing` | www.hypertherm.com | 4 |
-| `manufacturing` | www.lincolnelectric.com | 4 |
-| `manufacturing` | www.hobartbrothers.com | 3 |
+| `manufacturing` | www.ssab.com | 52 |
+| `manufacturing` | store.astm.org | 20 |
+| `manufacturing` | www.hypertherm.com | 12 |
+| `manufacturing` | www.uddeholm.com | 11 |
+| `manufacturing` | www.mate.com | 9 |
+| `manufacturing` | www.iso.org | 8 |
+| `manufacturing` | crucible.com | 7 |
+| `manufacturing` | pubs.aws.org | 6 |
+| `manufacturing` | www.hobartbrothers.com | 6 |
+| `manufacturing` | www.lincolnelectric.com | 6 |
+| `manufacturing` | www.twi-global.com | 6 |
+| `manufacturing` | www.wilatooling.com | 6 |
+| `manufacturing` | www.imoa.info | 5 |
+| `manufacturing` | www.osha.gov | 5 |
+| `manufacturing` | esab.com | 4 |
+| `manufacturing` | www.algoma.com | 4 |
+| `manufacturing` | www.simona.de | 4 |
+| `manufacturing` | blog-oh.haverboecker.com | 3 |
+| `manufacturing` | d2mw1gqvnic7hf.cloudfront.net | 3 |
+| `manufacturing` | galvanizeit.org | 3 |
+| `manufacturing` | www.buildusingsteel.org | 3 |
+| `manufacturing` | www.davi.com | 3 |
+| `manufacturing` | www.galvinfo.com | 3 |
+| `manufacturing` | www.iperf.org | 3 |
+| `manufacturing` | www.ssina.com | 3 |
 | `manufacturing` | wwwassets.e-ci.com | 3 |
+| `manufacturing` | xnet.hypertherm.com | 3 |
+| `manufacturing` | account.aisc.org | 2 |
+| `manufacturing` | help.solidworks.com | 2 |
 | `manufacturing` | wdmrolls.com | 2 |
-| `manufacturing` | www.algoma.com | 2 |
 | `manufacturing` | www.aws.org | 2 |
-| `manufacturing` | www.buildusingsteel.org | 2 |
+| `manufacturing` | www.bisalloy.com | 2 |
+| `manufacturing` | www.cmc.com | 2 |
 | `manufacturing` | www.deistermachine.com | 2 |
-| `manufacturing` | www.galvinfo.com | 2 |
-| `manufacturing` | www.iperf.org | 2 |
+| `manufacturing` | www.jfe-steel.co.jp | 2 |
+| `manufacturing` | www.jstage.jst.go.jp | 2 |
+| `manufacturing` | www.komasheets.com | 2 |
+| `manufacturing` | www.law.cornell.edu | 2 |
 | `manufacturing` | www.majorflexmat.com | 2 |
 | `manufacturing` | www.metso.com | 2 |
-| `manufacturing` | www.osha.gov | 2 |
-| `manufacturing` | account.aisc.org | 1 |
 | `manufacturing` | amiresources.arcelormittal.com | 1 |
-| `manufacturing` | blog-oh.haverboecker.com | 1 |
+| `manufacturing` | bssa.org.uk | 1 |
+| `manufacturing` | carellcorp.com | 1 |
+| `manufacturing` | ch-delivery.lincolnelectric.com | 1 |
+| `manufacturing` | contenthub.itwwelding.com | 1 |
 | `manufacturing` | cssbi.ca | 1 |
-| `manufacturing` | galvanizeit.org | 1 |
-| `manufacturing` | help.solidworks.com | 1 |
+| `manufacturing` | doi.org | 1 |
+| `manufacturing` | gallaghercorp.com | 1 |
+| `manufacturing` | garlandmfg.com | 1 |
+| `manufacturing` | help.autodesk.com | 1 |
 | `manufacturing` | hypertherm.com | 1 |
+| `manufacturing` | library.ctr.utexas.edu | 1 |
+| `manufacturing` | mgsrl.com | 1 |
 | `manufacturing` | nucor.com | 1 |
 | `manufacturing` | nvlpubs.nist.gov | 1 |
+| `manufacturing` | piranhafab.com | 1 |
+| `manufacturing` | plaskolite.com | 1 |
+| `manufacturing` | preview.sist.si | 1 |
+| `manufacturing` | ras-systems.com | 1 |
 | `manufacturing` | rules.dnv.com | 1 |
 | `manufacturing` | std.samr.gov.cn | 1 |
+| `manufacturing` | support.ptc.com | 1 |
+| `manufacturing` | swisssteel-group.com | 1 |
+| `manufacturing` | www.alro.com | 1 |
 | `manufacturing` | www.astm.org | 1 |
-| `manufacturing` | www.bisalloy.com | 1 |
+| `manufacturing` | www.clevelandcliffs.com | 1 |
+| `manufacturing` | www.clevelandsteeltool.com | 1 |
+| `manufacturing` | www.conic.co.jp | 1 |
+| `manufacturing` | www.creusabro.com | 1 |
 | `manufacturing` | www.ecfr.gov | 1 |
-| `manufacturing` | www.law.cornell.edu | 1 |
-| `manufacturing` | www.mate.com | 1 |
+| `manufacturing` | www.kohler-germany.com | 1 |
+| `manufacturing` | www.lvdgroup.com | 1 |
+| `manufacturing` | www.millerwelds.com | 1 |
+| `manufacturing` | www.palram.com | 1 |
+| `manufacturing` | www.polyvantis.com | 1 |
 | `manufacturing` | www.rockprocessing.sandvik | 1 |
+| `manufacturing` | www.roechling.com | 1 |
+| `manufacturing` | www.streckerusa.com | 1 |
+| `manufacturing` | www.tokaibane.com | 1 |
+| `manufacturing` | www.uni-bell.org | 1 |
+| `manufacturing` | www.voestalpine.com | 1 |
 | `operations` | learn.microsoft.com | 29 |
 | `operations` | kubernetes.io | 16 |
 | `operations` | docs.docker.com | 12 |
