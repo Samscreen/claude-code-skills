@@ -20,7 +20,7 @@ to `plate-rolling`, and punching to `punching-and-perforating`.
 2. **Size the die by gauge, and know who allows smaller.** Start from Wilson's rule and chart
    (fact `sheet-wilson-chart`): 6t to 12 ga, 8t above. Mate stops at 6t; LVD allows 5t (fact
    `sheet-lvd-force`), and Wilson's metric chart lists a 4 mm (0.157 in) die for 20 ga. A smaller
-   die raises force and shrinks the radius and flange.
+   die raises force and shrinks the radius and the shortest flange.
 3. **Rate force on the higher chart.** For 16 ga in a die near 1/2 in (12.7 mm), Wilson's
    imperial chart gives 3.6 tons/ft, LVD's formula about 4.1 at 450 MPa, Wilson's metric chart
    5.0 (read and computed). Rate brake and tools on the highest, scaled by the certificate's
@@ -33,16 +33,16 @@ to `plate-rolling`, and punching to `punching-and-perforating`.
    A1011's radius; galvanized its coating's (facts `a653-current`, `form-galv-adherence`).
 5. **Start K from a table, then measure.** Published K near R = t runs 0.35 to 0.45 (fact
    `sheet-ptc-k`): on 16 ga in its 0.375 in (9.5 mm) die, about 0.010 in (0.25 mm) of bend
-   deduction per 90° bend (computed). Bend strips as `plate-and-sheet-forming` says, at every angle the part
-   uses, since CAD interpolates between cells (fact `sheet-adsk-table`), with a table per
-   material, coating and supplier.
+   deduction per 90° bend (computed). Bend strips as `plate-and-sheet-forming` says, at every
+   angle the part uses, since CAD interpolates between cells (fact `sheet-adsk-table`), with a
+   table per material, coating and supplier.
 6. **Overbend by material and check the first part.** Mild and stainless steel spring back
    about 2° to 4° at 90° (fact `sheet-wila-springback`); 304 springs back more as R/t grows (fact
    `sheet-imoa-springback`). Use a die angle under 90°. Galvanized follows its base steel.
 7. **Choose the hem by the material's radius.** A brake hems in two hits, a 30° prebend then a
    flatten (fact `sheet-wila-hem`). A closed hem is a 180° bend at about 0t: commercial steel,
-   and galvanized within its coating's limit. HSLA, 304 past its floor and heavy coatings take a
-   teardrop or open hem; galvanneal an open hem, and it still powders. A crushed hem takes
+   and galvanized within its coating's limit. HSLA, 304 (its floor is above 0t) and heavy
+   coatings take a teardrop or open hem; galvanneal an open hem, and it still powders. A crushed hem takes
    several times the air bend's force (fact `sheet-wilson-shapes`).
 8. **Make a 90° offset at least 4t high, or bend it open** (fact `sheet-wila-offset`). Both angles
    end obtuse, so Wilson warns the height comes out short: run a trial part.
@@ -66,9 +66,9 @@ to `plate-rolling`, and punching to `punching-and-perforating`.
     heavy gauges, small parts, acute bends and offsets. A folder is rated for one steel strength:
     read the maker's chart for length and stainless, and test its radius.
 14. **Design oil canning out; nobody can promise it away.** Waviness in wide flats comes from
-    coil, painting, forming and installation. Use leveled coil, heavier gauge, narrower flats, ribs or
-    cross-breaks, and low gloss. Where commercial steel shows stretcher strain, order drawing
-    steel Type B (fact `sheet-cc-cs`).
+    coil, painting, forming and installation. Use leveled coil, heavier gauge, narrower flats,
+    ribs or cross-breaks, and low gloss. Where commercial steel shows stretcher strain, order
+    drawing steel Type B (fact `sheet-cc-cs`).
 
 ## Mistakes
 

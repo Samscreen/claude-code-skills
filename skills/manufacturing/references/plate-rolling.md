@@ -12,84 +12,76 @@ module takes the press brake, `structural-and-wear-plate` grade choice and heat 
 ## Rules
 
 1. **Know what the machine leaves flat.** A pyramid 3-roll can't prebend: bump the ends on a
-   press brake or add stock and trim. An initial-pinch 3-roll suits lighter work, and the plate
-   comes out and goes back in to prebend its second end. A double-pinch 3-roll prebends the
-   leading end, runs through, prebends the trailing end, then reverses (fact
-   `roll-carell-pinch-types`). A
-   variable-geometry 3-roll prebends both edges without removing the plate (fact
-   `roll-faccin-variable-prebend`); a 4-roll keeps it pinched throughout. Fact `form-roll-flats`
-   gives the light-duty flat. Near prebend capacity the flat runs larger, since the short lever
-   arm at the edge needs the most force (fact `roll-davi-prebend-limit`): take it from the
-   machine's chart or a trial, and leave trim stock.
-2. **Read the chart's footnote before its table.** Each chart rates one yield and one diameter:
-   about 355 N/mm² (51.5 ksi) for one maker (fact `roll-davi-yield-scaling`), 260 N/mm²
-   (37.7 ksi) at 3 times the top roll for another (fact `roll-mg-chart-basis`). Prebending is
-   rated below rolling, cones lower still. Prebend on the roll, and the prebend column governs.
-3. **Derate by yield and thickness squared, from the plate's real yield.** Force scales with
-   yield and t² (fact `roll-davi-yield-scaling`), so t_max = t_chart × √(Y_chart / Y_plate). Use
-   the mill certificate's yield, not the grade's minimum: A36 often certifies well above 36 ksi.
-   Use the maker's own derating factors where it publishes them. Width columns differ by maker:
-   read them, never extrapolate, and center narrow plate. Plate a roll rated 1/2 in (12.7 mm)
-   takes (computed; AR yields typical, fact `roll-cmc-yield`):
+   press brake, or add stock and trim. An initial-pinch 3-roll, for lighter work, is reloaded to
+   prebend its second end; a double-pinch 3-roll prebends both ends, then reverses (fact
+   `roll-carell-pinch-types`). A variable-geometry 3-roll prebends both edges in place, and a
+   4-roll keeps the plate pinched throughout. Fact `form-roll-flats` gives the light-duty flat;
+   near prebend capacity flats run larger, as the edge's short lever arm needs the most force
+   (fact `roll-davi-prebend-limit`). Take the flat from the chart or a trial; leave trim stock.
+2. **Read the chart's footnote first.** Each chart rates one yield and one diameter: about
+   355 N/mm² (51.5 ksi) for one maker (fact `roll-davi-yield-scaling`), 260 N/mm² (37.7 ksi) at
+   3 times the top roll for another (fact `roll-mg-chart-basis`). Prebending is rated below
+   rolling, cones lower still: prebend on the roll, and the prebend column governs.
+3. **Derate from the plate's real yield.** Force scales with yield and t² (fact
+   `roll-davi-yield-scaling`): t_max = t_chart × √(Y_chart / Y_plate). Use the certificate's
+   yield, not the grade minimum, and the maker's own factors where published. Read the width
+   columns, never extrapolate, and center narrow plate. A roll rated 1/2 in (12.7 mm) takes
+   (computed; AR yields typical, fact `roll-cmc-yield`):
 
-   | Chart basis | A36 (36 ksi) | A572-50 | A514 (100) | AR400F (175) | AR450F (181) | AR500F (220) |
-   |---|---|---|---|---|---|---|
-   | 355 N/mm² | 0.598 in | 0.507 in | 0.359 in | 0.271 in | 0.267 in | 0.242 in |
-   | 260 N/mm² | 0.512 in | 0.434 in | 0.307 in | 0.232 in | 0.228 in | 0.207 in |
+   | Chart basis | A572-50 | A514 (100 ksi) | AR400F (175) | AR450F (181) | AR500F (220) |
+   |---|---|---|---|---|---|
+   | 355 N/mm² | 0.507 in | 0.359 in | 0.271 in | 0.267 in | 0.242 in |
+   | 260 N/mm² | 0.434 in | 0.307 in | 0.232 in | 0.228 in | 0.207 in |
 
-   One maker of a 370 HB wear grade puts its rolling force at about twice S355's (fact
-   `roll-creusabro-rolling`).
-4. **Size the top roll for the loaded diameter, not the finished one.** The best 4-roll reaches
-   1.1 times the top roll at reduced load (fact `roll-davi-4roll-min-dia`); fact
-   `form-roll-min-dia` gives mild steel 1.2 times and AR and A514 2 times or more, because the
-   plate must be bent far tighter than it ends up.
-5. **Set the first pass from the springback relation, then log the result.** With radii to
-   mid-thickness and x = R_loaded·Y/(E·t), R_loaded/R_final = 4x³ − 3x + 1 (E = 29,000 ksi,
-   elastic-perfectly-plastic). The plate takes no set until the loaded diameter is below E·t/Y:
-   about 97 in (2.46 m) for 1/2 in AR400F at 150 ksi. Loaded inside diameter, computed:
+   One 370 HB grade takes about twice S355's force (fact `roll-creusabro-rolling`).
+4. **Size the top roll for the loaded diameter.** The best 4-roll reaches 1.1 times the top roll
+   at reduced load (fact `roll-davi-4roll-min-dia`); fact `form-roll-min-dia` gives mild steel
+   1.2 times and AR and A514 2 times or more, since they must be bent far tighter than they end.
+5. **Set the first pass from springback, then log it.** Radii to mid-thickness, x =
+   R_loaded·Y/(E·t): R_loaded/R_final = 4x³ − 3x + 1 (E = 29,000 ksi, elastic-perfectly-plastic).
+   No set until the loaded diameter is under E·t/Y: about 83 in (2.1 m) for 1/2 in at 175 ksi.
+   Loaded inside diameter, computed:
 
-   | Plate, 1/2 in (12.7 mm) | Target 24 in (610 mm) | Target 48 in | Target 96 in |
+   | 1/2 in (12.7 mm) plate | Target 24 in (610 mm) | 48 in (1219 mm) | 96 in (2438 mm) |
    |---|---|---|---|
    | A572-50 (50 ksi) | 21.2 in | 38.3 in | 64.2 in |
    | A514 (100 ksi) | 19.1 in | 32.0 in | 48.7 in |
-   | AR400F (150 ksi) | 17.3 in | 27.5 in | 39.5 in |
+   | AR400F (175 ksi) | 16.5 in | 25.7 in | 36.1 in |
    | AR500F (220 ksi) | 15.3 in | 23.1 in | 31.4 in |
 
-   A hardness band spans a wide yield range, so plates of one grade finish differently. Record
+   A hardness band spans a wide yield range, so plates of one grade finish differently: record
    loaded and finished diameters per grade and thickness.
-6. **Close AR shells from the open side, never past and back.** Roll in passes in one direction,
-   each a little tighter. Rebending loses bendability (fact `roll-ssab-no-rebend`), and one mill
-   raises its radii by half for single-pass pressing (fact `roll-bisalloy-rolling-radii`).
-   Mild-steel shops roll a little tight because shells open in handling; on AR plate, don't.
-7. **Keep the loaded radius above the mill's minimum, and roll with the grain.** The tightest
-   strain is at the loaded radius, and mill radii cover rolling (facts
+6. **Close AR shells from the open side.** Roll passes in one direction, each a little tighter;
+   never roll tight and open it back. Rebending cuts bendability (fact `roll-ssab-no-rebend`),
+   and one mill adds half to its radii for single-pass pressing (fact
+   `roll-bisalloy-rolling-radii`). Mild-steel shops roll a little tight, as shells open in
+   handling; not on AR plate.
+7. **Keep the loaded radius above the mill's minimum, with the grain round the shell.** The
+   loaded radius is the tightest strain, and mill radii cover rolling (facts
    `roll-bisalloy-rolling-radii`, `roll-creusabro-rolling`). Set the bending roll's axis across
-   the plate's rolling direction, so the rolling direction runs round the shell (fact
-   `roll-jfe-direction`): the across column below. Shells are wide, and wide plate cracks
-   sooner at one radius (fact `roll-jfe-width`): treat minimums as floors.
-8. **Grind the rims before rolling AR or hardenable plate.** The edges transverse to the bend
-   line, the shell's two rims, carry the strain (fact `roll-aisi-edges`). Grind off thermal-cut
-   hard edges and burrs full length, round corners, grind out nicks. Leading and trailing edges
-   get weld preparation. No mill gives a rule for perforated AR plate: roll a perforated coupon
-   to the loaded radius first.
-9. **Roll AR plate warm.** SSAB AR235 at 68 °F (20 °C) or warmer (fact `form-ar235-radius`),
-   one AR maker 20 to 100 °C (68 to 212 °F) (fact `roll-bisalloy-rolling-radii`), another above
-   10 °C (50 °F) (fact `roll-creusabro-rolling`). Let yard plate warm up in winter. Heat to ease rolling only within the `structural-and-wear-plate` module's limits.
-10. **Develop cones on mean diameters, and derate.** With mean end diameters D and d and height
-    H: slant s = √(H² + ((D − d)/2)²), outer radius R = s·D/(D − d), inner R − s, sweep
-    180°·D/R. Tilt the rolls within the machine's limit (fact `roll-davi-cone-tilt`), push the
-    small end against a hardened cone shoe, allow trim at the small end, and read the cone rating.
-11. **Measure stopped, and support big shells.** Gauge only with the rolls stopped. Inside
-    diameter = measured outside circumference / π − 2t. A barrel or hourglass is uneven pressure
-    across the width: crown or shims. Re-roll after welding to take out flats and peaking. Take
-    roundness and peaking from the governing code (ASME VIII, API 650) where one applies;
-    otherwise put a tolerance on the drawing. Large thin shells sag under their own weight:
-    support them overhead.
+   the plate's rolling direction (fact `roll-jfe-direction`): the across column below. Wide
+   plate cracks sooner at one radius (fact `roll-jfe-width`), so minimums are floors.
+8. **Grind the rims before rolling AR or hardenable plate.** The edges transverse to the bend,
+   the shell's rims, carry the strain (fact `roll-aisi-edges`): grind off thermal-cut hard edges
+   and burrs full length, round corners, grind out nicks. No mill gives a rule for perforated AR
+   plate: roll a perforated coupon to the loaded radius first.
+9. **Roll AR plate warm:** 68 °F (20 °C) for SSAB AR235 (fact `form-ar235-radius`), 20 to 100 °C
+   (68 to 212 °F) for one mill (fact `roll-bisalloy-rolling-radii`), above 10 °C (50 °F) for
+   another (fact `roll-creusabro-rolling`). Heat only within the `structural-and-wear-plate`
+   module's limits.
+10. **Develop cones on mean diameters, and derate.** Mean end diameters D and d, height H: slant
+    s = √(H² + ((D − d)/2)²), outer radius R = s·D/(D − d), inner R − s, sweep 180°·D/R. Tilt
+    within the machine's limit, push the small end on a hardened cone shoe, allow trim there,
+    and use the chart's cone rating.
+11. **Measure stopped, and support big shells.** Inside diameter = outside circumference / π −
+    2t. A barrel or hourglass is uneven pressure across the width: adjust crown or shims.
+    Re-roll after welding to take out flats and peaking. A governing code (ASME VIII, API 650)
+    sets roundness and peaking; otherwise the drawing must. Support large thin shells overhead.
 12. **Guard the nip, and stand to the side.** OSHA lists forming rolls for point-of-operation
-    guarding (fact `roll-osha-forming-rolls`); in-running nips are the most common amputation
-    hazard (fact `roll-osha-3170-nip`). Use infeed guards, a trip bar or cable, reachable stops, jog feeding,
-    one control station live, lockout to clear, and no gloves at the nip. AR plate stores
-    energy: nobody in front of, behind or under it.
+    guarding (fact `roll-osha-forming-rolls`); in-running nips are their most common amputation
+    hazard (fact `roll-osha-3170-nip`). Use infeed guards, a trip bar or cable, reachable stops,
+    jog feeding, one live control station, lockout to clear, and no gloves at the nip. AR plate
+    stores energy: nobody in front of, behind or under it.
 
 ### Minimum inside radius by grade
 
@@ -181,9 +173,7 @@ Values from makers, mills and OSHA, named above by ID. Checked 2026-12-09.
 | `roll-mg-chart-basis` | MG rates at 3 times the top roll and 260 N/mm² (37.7 ksi) yield | [MG](https://mgsrl.com/wp-content/uploads/2022/05/2022-WHO-WE-ARE-ENG.pdf) | "3 times the diameter of their top roll" | 2026-12-09 | 2027-12-09 |
 | `roll-davi-prebend-limit` | Prebending needs more force than rolling and caps the thickness rating | [Davi](https://www.davi.com/en/resources/glossary/pre-bending) | "pre-bending limits a machine's maximum nominal thickness rating" | 2026-12-09 | 2027-12-09 |
 | `roll-davi-4roll-min-dia` | A 4-roll prebends to 1.1 times the top roll diameter | [Davi](https://www.davi.com/en/resources/glossary/pre-bending) | "reaching 1.1 times the top roll diameter" | 2026-12-09 | 2027-12-09 |
-| `roll-faccin-variable-prebend` | A variable-geometry 3-roll prebends both edges without removing the plate | [Faccin](https://www.faccingroup.com/wp-content/uploads/2026/02/HAV-Faccin-3-Roll-Variable-Axis-Plate-Roll.pdf) | "Pre-bend both edges" | 2026-12-09 | 2027-12-09 |
 | `roll-carell-pinch-types` | Initial-pinch rolls suit lighter work; 3-roll double-pinch prebends both ends, then reverses | [Carell](https://carellcorp.com/PlateRolls.html) | "switching roll rotation direction to roll the cylinder body" | 2026-12-09 | 2027-12-09 |
-| `roll-davi-cone-tilt` | Rolls tilt up to 100 mm per 3 m (4 in per 10 ft) for cones | [Davi](https://www.davi.com/en/resources/glossary/cone-bending) | "up to 100mm per 3m (4in per 10ft)" | 2026-12-09 | 2027-12-09 |
 | `roll-creusabro-rolling` | Creusabro 4800 (370 HB): roll to inside diameter 30t or more, plate above 10 °C (50 °F), about twice S355's force | [Industeel](https://www.creusabro.com/sites/default/files/2025-07/DS-WRS-Creusabro-4800-11-2022.pdf) | "about double that of a S355 type" | 2026-12-09 | 2027-12-09 |
 | `roll-bisalloy-rolling-radii` | Bisalloy radii cover rolling; plate 20 to 100 °C (68 to 212 °F); 50 % larger for single-pass pressing | [Bisalloy](https://www.bisalloy.com/app/uploads/sites/6/2023/10/200723-C1L2P1-Technical-Guide-Bending-Rolling-Shearing-Punching-WEB-SINGLES.pdf) | "minimum former radii for cold rolling or bending" | 2026-12-09 | 2027-12-09 |
 | `roll-ssab-no-rebend` | Rebending reduces bendability | [SSAB](https://www.ssab.com/-/media/files/en/hardox/bending-hardox-wear-plate-105-en-v3-2024.pdf) | "Avoid rebending to correct the profile angle" | 2026-12-09 | 2027-12-09 |
@@ -204,7 +194,7 @@ stated in our own words with a link.
 
 | Source | Used for | License |
 |---|---|---|
-| Davi, MG, Faccin and Carell pages, each linked under Facts | Machine types, chart basis, prebending, cones | Copyright of each maker; own words, short quotes |
+| Davi, MG and Carell pages, each linked under Facts | Machine types, chart basis, prebending | Copyright of each maker; own words, short quotes |
 | SSAB, CMC, Algoma, Industeel, Bisalloy, JFE pages, each linked under Facts | Radii, yields, rolling limits, temperature, direction | Copyright of each mill; own words, short quotes |
 | AISI RP98-1 | Structural radii, edges | Copyright AISI; own words, short quotes |
 | OSHA 29 CFR 1910.212 and OSHA 3170 | Guarding | US federal works, public domain |

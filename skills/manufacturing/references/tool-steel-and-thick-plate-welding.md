@@ -25,7 +25,7 @@ hardfacing, `wear-surfacing`; choosing and heat treating tool steel, `tool-steel
    `tsw-uddeholm-finish-hot`). Weld short stringers, peen them, and cool slowly under insulation.
 4. **Temper at once, below the last temper** (fact `tsw-uddeholm-temper`). A prehard tool's
    post-heat stays below its own temper (fact `tsw-swiss-prehard-postheat`), so the hotter
-   structural 4140 stress relief softens it. Hobart anneals or normalizes quenched-and-tempered
+   structural 4140 stress relief softens it. Hobart says to anneal or normalize quenched-and-tempered
    4140 before welding (fact `tsw-hobart-4140-qt`); a prehard tool that must stay hard follows
    its steel maker's route and a trial piece.
 5. **Matching tool-steel filler goes on the working face; soft filler only beneath it.** A 312,
@@ -42,7 +42,7 @@ hardfacing, `wear-surfacing`; choosing and heat treating tool steel, `tool-steel
    input of 1.0 to 1.69 kJ/mm (fact `weld-hardox-heat-input-band`), humidity or steel below 5 °C
    (41 °F), and severe restraint (SSAB's handbook). Compare with the maximum (fact
    `weld-hardox-interpass`). Hardox 500 and 550 over 30 mm (1.18 in) sit one raise below it: weld
-   at 1.7 kJ/mm or more without restraint, use 307 or 309 (fact `weld-austenitic-no-preheat`),
+   so no raise applies, use 307 or 309 (fact `weld-austenitic-no-preheat`),
    or get SSAB's written answer.
 8. **Keep thick Hardox in its heat-input band:** 1.7 kJ/mm up to SSAB's maximum (fact
    `tsw-hardox-max-heat-input`), both with k (fact `weld-ssab-k`). For GMAW that is about 54 to
@@ -54,8 +54,8 @@ hardfacing, `wear-surfacing`; choosing and heat treating tool steel, `tool-steel
     with two tables, and North American mills publish little for thick joints. Use the mill on
     the certificate; with no table, calculate from its chemistry (facts `tsw-algoma-mtr-ce`,
     `weld-ssab-cet`) and qualify by test. Hydrogen follows the mill: SSAB 5 ml/100 g (fact
-    `weld-ar400f-preheat`), Algoma H8 with more preheat above it; on thick restrained joints take
-    the lower.
+    `weld-ar400f-preheat`), Algoma H8 with more preheat above it; on thick restrained joints use
+    the lower limit.
 11. **Grind a thermal-cut joint face to bright metal.** Hardox cuts carry an oxide or nitride skin
     (fact `cut-weld-oxide`); some mills grind deeper (fact `cut-weld-grind`). Air and nitrogen
     plasma nitride causes porosity (fact `tsw-air-plasma-nitride`). Hypertherm calls oxygen
