@@ -109,14 +109,12 @@ AR500 at 1/2 in runs from 4t to 10t by mill: take the radius from the mill on th
 
 ## Mistakes
 
-- **Taking a chart's thickness as the plate's.** A chart rated at 36 ksi overloads on A36 that
-  certifies at 50 ksi, and AR plate needs under half the chart's thickness.
-- **Sizing the top roll to the finished diameter.** AR plate springs back far; the roll can't
-  bend it tight enough, and the shell stays open.
+- **Taking the chart's thickness as the plate's.** The chart's yield is a basis, not the plate's:
+  a stronger plate overloads the prebend, and AR plate takes about half the chart's thickness.
+- **Sizing the top roll to the finished diameter.** AR plate springs back so far that the shell
+  stays open.
 - **Rolling AR tight and opening it back.** The reversed bend cracks plate that took the first.
-- **Rolling with the grain the wrong way.** A rolling direction along the shell's axis puts every
-  bend on the along column.
-- **Rolling thermal-cut AR rims as cut.** The hard, notched edge starts a crack along the rim.
+- **Grain along the shell's axis, or rims as cut.** Either puts a crack where the strain is.
 
 ## Audit
 
@@ -124,44 +122,40 @@ Severity uses the standard's status words.
 
 | Check | What to look for | Severity | Fix |
 |---|---|---|---|
-| Capacity | Thickness over the chart after yield derating, or prebend over the prebend column | `BLOCKER` | Bigger roll, prebend on a brake, or thinner plate |
-| Chart basis | Capacity read without the chart's yield and diameter basis | `GAP` | Read the footnote; derate from the certificate's yield |
-| Diameter | Loaded diameter under the machine's minimum for the grade | `BLOCKER` | Larger diameter, smaller top roll, or another process |
-| Loaded radius | Loaded R/t under the mill's minimum | `BLOCKER` | Larger diameter or a more formable grade |
-| Grain | No rolling-direction note on a rolled AR part | `GAP` | Note the rolling direction round the shell |
-| Rims | No grinding note on AR or A514 rims | `GAP` | Grind and round the rims full length |
-| Over-rolling | AR rolled tight and opened back | `GAP` | Close from the open side in passes |
-| Flats | No trim stock or prebend for the flat ends | `DRIFT` | Prebend, or add stock and trim |
+| Capacity | Over the chart once derated from the certificate's yield, or over the prebend column | `BLOCKER` | Bigger roll, brake prebend or thinner plate |
+| Diameter | Loaded diameter under the machine's minimum | `BLOCKER` | Larger diameter or smaller top roll |
+| Loaded radius | Loaded R/t under the mill's minimum | `BLOCKER` | Larger diameter or another grade |
+| Drawing | No rolling-direction or rim-grinding note on rolled AR | `GAP` | Add both notes |
+| Over-rolling | AR rolled tight, then opened | `GAP` | Close from the open side |
+| Flats | No trim stock or prebend for flat ends | `DRIFT` | Prebend, or add stock and trim |
 | Guarding | Unguarded infeed nip or no trip device | `BLOCKER` | Guard, trip bar, jog feeding |
 
 ## Why
 
 ### Derate from the real yield
 
-- **The advice:** derate the chart by √(Y_chart / Y_plate) from the certificate's yield.
-- **The reason:** force scales with yield, so a plate stronger than the chart's basis loads the
-  roll past its rating, and the prebend fails first.
-- **What others do, and why:** some shops use the grade's minimum yield because it's on the
-  drawing; makers publish their own factors.
-- **What it costs:** a look at each certificate, and a lower usable thickness.
+- **The advice:** derate by √(Y_chart / Y_plate), from the certificate's yield.
+- **The reason:** force scales with yield, so stronger plate loads the roll past its rating,
+  and the prebend fails first.
+- **What others do, and why:** some use the grade minimum, as it's on the drawing.
+- **What it costs:** a look at each certificate, and a thinner usable plate.
 - **When to choose differently:** where the maker publishes a chart for the grade, use it.
 
 ### Close AR from the open side
 
-- **The advice:** close in passes in one direction; never past and back.
-- **The reason:** every reversal adds strain, and mills warn previous forming cuts bendability.
-- **What others do, and why:** mild-steel shops roll slightly tight, as the shell opens later.
+- **The advice:** close in passes in one direction, never past and back.
+- **The reason:** each reversal adds strain, and prior forming cuts bendability.
+- **What others do, and why:** mild-steel shops roll slightly tight, as shells open later.
 - **What it costs:** more passes and more measuring.
 - **When to choose differently:** mild steel, where a reversal costs little.
 
 ### Loaded radius, grain and rims
 
-- **The advice:** check the loaded radius against the mill, roll with the grain round the shell,
-  and grind the rims.
+- **The advice:** check the loaded radius, run the grain round the shell, grind the rims.
 - **The reason:** the loaded radius is the tightest strain; the rims are the bend's free edges.
 - **What others do, and why:** some check only the finished radius, which flatters AR plate.
-- **What it costs:** a nesting rule on grain and grinding time per rim.
-- **When to choose differently:** large diameters, where the loaded R/t is far above the table.
+- **What it costs:** a nesting rule on grain, and grinding per rim.
+- **When to choose differently:** large diameters, where loaded R/t is far above the table.
 
 ## Facts
 

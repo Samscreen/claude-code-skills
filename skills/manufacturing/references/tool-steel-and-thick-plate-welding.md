@@ -17,17 +17,17 @@ hardfacing, `wear-surfacing`; choosing and heat treating tool steel, `tool-steel
 2. **For a hardened cold-work tool, choose a maker's route on purpose.** Crucible stays below
    the last temper and keeps hardness (fact `tsw-crucible-d2-hardened`). Uddeholm preheats above
    low tempers and accepts the softening (facts `tsw-uddeholm-d2-preheat`,
-   `tsw-uddeholm-hardness-drop`). Böhler preheats low for one or two layers and high for build-up
-   (fact `tsw-bohler-d2-ranges`). A die tempered low softens under the higher preheats: repair it
+   `tsw-uddeholm-hardness-drop`). Böhler preheats low for a one- or two-layer repair and high
+   otherwise (fact `tsw-bohler-d2-ranges`). A die tempered low softens under the higher preheats: repair it
    within Crucible's limits or plan to reharden.
 3. **Hold the interpass and finish hot.** Keep the whole tool at preheat, keep the weld zone
    within Uddeholm's rise above it (fact `tsw-uddeholm-interpass`), and finish in one heat (fact
    `tsw-uddeholm-finish-hot`). Weld short stringers, peen them, and cool slowly under insulation.
 4. **Temper at once, below the last temper** (fact `tsw-uddeholm-temper`). A prehard tool's
    post-heat stays below its own temper (fact `tsw-swiss-prehard-postheat`), so the hotter
-   structural 4140 stress relief softens it. Hobart says to anneal or normalize quenched-and-tempered
-   4140 before welding (fact `tsw-hobart-4140-qt`); a prehard tool that must stay hard follows
-   its steel maker's route and a trial piece.
+   structural 4140 stress relief softens it. Hobart says to anneal or normalize
+   quenched-and-tempered 4140 before welding (fact `tsw-hobart-4140-qt`); a prehard tool that
+   must stay hard follows its steel maker's route and a trial piece.
 5. **Matching tool-steel filler goes on the working face; soft filler only beneath it.** A 312,
    ERNiCrMo-3 or soft-deposit buffer takes shrinkage under thick build-up, capped with hard
    layers. 312 has a service limit (fact `tsw-312-800f`), so under hot-work tools use a nickel
@@ -100,7 +100,7 @@ Severity uses the standard's status words.
 - **The reason:** a cold tool cracks as each pass turns to martensite; a preheat over the temper
   softens it. Uddeholm holds the tool above the weld metal's martensite start and accepts that.
 - **What others do, and why:** Crucible and Swiss Steel stay below the temper to keep hardness;
-  Böhler preheats low for a quick repair.
+  Böhler preheats low only for a one- or two-layer repair.
 - **What it costs:** below the temper, more crack risk; above it, a softer die or a reharden.
 - **When to choose differently:** a die tempered high, or being rehardened, takes the hot route.
 

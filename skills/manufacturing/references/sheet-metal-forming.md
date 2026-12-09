@@ -42,8 +42,8 @@ to `plate-rolling`, and punching to `punching-and-perforating`.
 7. **Choose the hem by the material's radius.** A brake hems in two hits, a 30° prebend then a
    flatten (fact `sheet-wila-hem`). A closed hem is a 180° bend at about 0t: commercial steel,
    and galvanized within its coating's limit. HSLA, 304 (its floor is above 0t) and heavy
-   coatings take a teardrop or open hem; galvanneal an open hem, and it still powders. A crushed hem takes
-   several times the air bend's force (fact `sheet-wilson-shapes`).
+   coatings take a teardrop or open hem; galvanneal an open hem, and it still powders. A crushed
+   hem takes several times the air bend's force (fact `sheet-wilson-shapes`).
 8. **Make a 90° offset at least 4t high, or bend it open** (fact `sheet-wila-offset`). Both angles
    end obtuse, so Wilson warns the height comes out short: run a trial part.
 9. **Keep flanges and holes clear of the bend, and relieve its ends.** Minimum flange: the
