@@ -57,7 +57,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`plastics-forming`](references/plastics-forming.md) | Cold and hot bending of rigid PVC: strain limits, cold weather, temperatures, heat times, radii, memory, whitening, a bend test plan; HDPE, UHMW-PE, urethane and polycarbonate |
 | [`cutting-process-settings`](references/cutting-process-settings.md) | Setting plasma and oxyfuel by thickness: reading cut charts, gas and amperage, pierce limits, kerf, True Hole, bevel, consumable life, oxyfuel tips and fuel gas, preheat and postheat for thick AR |
 | [`wire-welding`](references/wire-welding.md) | Welding 0.030 to 0.250 in wire to steel by TIG: wire-to-plate joints and pull tests, tungsten, current, pulse, filler (309L, never 308, to carbon), spring wire, 304 HAZ, stainless care, which code |
-| [`tool-steel-and-thick-plate-welding`](references/tool-steel-and-thick-plate-welding.md) | TODO(new-skill) the requests it answers |
+| [`tool-steel-and-thick-plate-welding`](references/tool-steel-and-thick-plate-welding.md) | Repair and build-up welding of hardened or annealed tool steel (D2, A2, H13, prehard), thick AR and Hardox preheat windows and austenitic-only grades, and welding plasma- or oxyfuel-cut edges |
 
 ## When something here is wrong
 
