@@ -1,14 +1,46 @@
 [
   {
-    "query": "TODO(new-skill) a request this module should answer",
+    "query": "What tungsten size and amperage should I start with to TIG a 1/16 inch steel wire onto 3/16 inch A36 plate without melting the wire off?",
     "should_trigger": true
   },
   {
-    "query": "TODO(new-skill) another one, worded differently",
+    "query": "Can we TIG tack music wire to a hook strip, or will it snap next to the weld once the panel starts vibrating?",
     "should_trigger": true
   },
   {
-    "query": "TODO(new-skill) a near miss another module takes",
+    "query": "Which filler rod for welding 304 stainless wire to a mild steel bracket, and is 308L okay there?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I prove a fillet weld along a 0.120 inch round wire on 10 gauge sheet is strong enough, since there's no throat for it in the tables?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our customer didn't name a welding code for small wire-to-sheet guards. Should the procedure be D1.3, D9.1 or B2.1?",
+    "should_trigger": true
+  },
+  {
+    "query": "The back side of our 304 wire-to-sheet welds comes out gray and crusty. Do we need a purge, and how do we get rid of the heat tint?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is there any way to join oil-tempered A229 wire to a plate without ruining the temper, like capacitor discharge or laser?",
+    "should_trigger": true
+  },
+  {
+    "query": "What preheat and interpass do I need fillet-welding 1 inch AR400 wear liners to an A572 frame?",
+    "should_trigger": false
+  },
+  {
+    "query": "How tight should we tension a side-tension woven wire screen deck, and when do we retension the bolts?",
+    "should_trigger": false
+  },
+  {
+    "query": "What is the minimum tensile strength of 0.148 inch ASTM A228 music wire, and how does it compare with A229?",
+    "should_trigger": false
+  },
+  {
+    "query": "How should I preheat and temper a cracked D2 blanking die before TIG repair?",
     "should_trigger": false
   }
 ]

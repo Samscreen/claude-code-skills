@@ -1,14 +1,50 @@
 [
   {
-    "query": "TODO(new-skill) a request this module should answer",
+    "query": "We need 0.375 inch music wire for some heavy hooks. Is that still ASTM A228, or what should we order instead?",
     "should_trigger": true
   },
   {
-    "query": "TODO(new-skill) another one, worded differently",
+    "query": "What's the smallest inside radius I can bend a hook in 0.250 hard drawn A227 Class II wire that sees constant vibration?",
     "should_trigger": true
   },
   {
-    "query": "TODO(new-skill) a near miss another module takes",
+    "query": "What does the wrap test on a spring wire mill cert actually prove, and why does music wire get a torsion test too?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can we hot dip galvanize formed spring steel clips after bending, or will they get brittle?",
+    "should_trigger": true
+  },
+  {
+    "query": "Stainless 304 spring wire or carbon spring wire for tensioning wires on a wet sand plant: which holds up better?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our bent spring wire parts come out at different angles from coil to coil. How do we set overbend for springback?",
+    "should_trigger": true
+  },
+  {
+    "query": "Write a purchase order line for A313 Type 302 stainless spring wire and tell me what the mill test report should show.",
+    "should_trigger": true
+  },
+  {
+    "query": "What temperature should I stress relieve music wire hooks at after forming, and does the shape change?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I call out 1/2 inch opening double crimp woven wire cloth for a vibrating screen deck?",
+    "should_trigger": false
+  },
+  {
+    "query": "Should side-tension screen section hooks open at 45 degrees, and how much clearance to the side plate?",
+    "should_trigger": false
+  },
+  {
+    "query": "Which ER70S-6 wire diameter and shielding gas should I run in my MIG welder on 3/16 plate?",
+    "should_trigger": false
+  },
+  {
+    "query": "What tool steel should the bending dies be made from, D2 or A2, and how hard?",
     "should_trigger": false
   }
 ]

@@ -1,14 +1,50 @@
 [
   {
-    "query": "TODO(new-skill) a request this module should answer",
+    "query": "Our plasma table is rated to sever 3 in mild steel. Can we run 1-1/2 in AR400 parts on it every day, or should those go to the torch?",
     "should_trigger": true
   },
   {
-    "query": "TODO(new-skill) another one, worded differently",
+    "query": "How do I read a Hypertherm cut chart? I don't know which process category to pick or why the kerf compensation keeps getting wrong.",
     "should_trigger": true
   },
   {
-    "query": "TODO(new-skill) a near miss another module takes",
+    "query": "Air plasma or oxygen plasma for 3/8 in A36 brackets that get MIG welded right after cutting? We're seeing porosity.",
+    "should_trigger": true
+  },
+  {
+    "query": "What tip size, oxygen pressure and travel speed should I start with to flame cut 4 in plate with propane?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is acetylene worth the cost over natural gas on our two-torch burn table cutting 2 to 5 inch plate?",
+    "should_trigger": true
+  },
+  {
+    "query": "We plasma cut 1 in Hardox 500 with oxygen. Do we need to preheat it like we do on the oxyfuel table?",
+    "should_trigger": true
+  },
+  {
+    "query": "Flame cut edges on 3 in plate have a rounded top and slag welded to the bottom. Which setting is off?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our electrodes are only lasting a shift on the plasma. Could the way the program ends cuts and drops holes be wearing them out?",
+    "should_trigger": true
+  },
+  {
+    "query": "Do we have to grind the hard plasma-cut edge on AR450 before it is bent on the press brake?",
+    "should_trigger": false
+  },
+  {
+    "query": "What drill and tap should we use for M12 holes in 450 Brinell wear plate?",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a WPS for flux-cored welding 1-1/2 in AR400 to A572 Grade 50, with preheat and interpass limits.",
+    "should_trigger": false
+  },
+  {
+    "query": "Which is the better chute liner, AR500 or Hardox 450, and what should the purchase order say?",
     "should_trigger": false
   }
 ]
