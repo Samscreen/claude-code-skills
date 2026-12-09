@@ -6,6 +6,12 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- `manufacturing`' nine modules from R39: `spring-wire`, `tool-steel-tooling`, `plate-rolling`,
+  `sheet-metal-forming`, `punching-and-perforating`, `plastics-forming`,
+  `cutting-process-settings`, `wire-welding` and `tool-steel-and-thick-plate-welding`.
+
 ## [0.1.53] - 2026-12-09
 
 ### Added
