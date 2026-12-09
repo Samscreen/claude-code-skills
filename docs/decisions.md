@@ -6,6 +6,41 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-09 — `manufacturing`: nine modules from R39
+
+- **Asked, by the owner (2026-12-09):** "keep going on the R39 modules".
+- **Built:** nine modules, each drafted from its R39 report with every fact read again at its
+  primary source on 2026-12-09, then reviewed here: `spring-wire` (17 facts), `tool-steel-tooling`
+  (19), `plate-rolling` (17), `sheet-metal-forming` (20), `punching-and-perforating` (17),
+  `plastics-forming` (17), `cutting-process-settings` (19), `wire-welding` (17) and
+  `tool-steel-and-thick-plate-welding` (18). Figures R39 marked secondary, inferred or in a paid
+  standard are stated in words or left out; ASTM figures come only from ASTM's free pages.
+  `plate-and-sheet-forming`'s rolling rule now points to `plate-rolling`, and its rolling trigger
+  is a near miss.
+- **R39 corrected by its sources** (the run stays as written):
+  - ISO 4042:2018 is withdrawn; the current edition is ISO 4042:2022 with Amendment 1:2026.
+  - A227 at 0.438 in: the A227-24 preview gives 161-186 ksi (Class I), not a distributor's
+    165-190. A313's table covers "Types 302 Class 1 and 304". A227's certificates are an option
+    the buyer must name.
+  - Kömmerling's PVC floor reads "below 90 °C"; polycarbonate's 100t cold curve is for uncoated
+    sheet only.
+  - Hypertherm's MAXPRO200 page and its data sheet disagree on bevel; TWI gives acetylene's
+    oxygen-to-fuel ratio as 1.2:1; the XPR300 outruns oxyfuel at 2 in.
+  - S7's Charpy value is 165 J, not 169 J.
+  - Micro-TIG's "5 mm x 5" is the part, not the weld; "no filler thicker than the base metal" is
+    MIG-wire advice.
+  - Piranha's ironworker clearance doesn't match the other makers for thin stock; too much
+    clearance enlarges the burr as well as too little.
+  - Stainless 10 and 22 gauge decimals are in Alro's catalog; one maker's two force charts differ
+    by about 39 % at 16 gauge.
+  - Hobart's 4130 and 4140 page now says not to weld quenched-and-tempered 4140; the prehard
+    brake-die steel R39 called 4140-class is 1.2312; SSAB prints 2.5 kJ/mm as 62.5 kJ/in.
+  - The Carell flat-end range isn't on the page R39 cites; OSHA 3170 calls in-running nips the
+    "most common" amputation hazard.
+- **Review, against `docs/authoring-a-skill.md`:** facts in our own words with short quotes and
+  each source's license; no company detail; 15,131 to 15,687 characters each; `skillcheck .`
+  found nothing; 930 tests pass; Vale passed every changed file.
+
 ## 2026-12-09 — `session-reports`: one report format for every session
 
 - **Asked, by the owner (2026-12-09):** after six sessions answered the same three questions
