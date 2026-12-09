@@ -19,6 +19,8 @@ Notable changes to this repository. The format follows
 - `manufacturing`' `plate-and-sheet-forming` limits "never rebend" to plate, and says folding
   machines and hooks bent in wire cloth are outside it; `screen-media` says the same, so the
   plate rule no longer reads as applying to wire hooks.
+- `screen-media` puts the loss of spring temper on the weld's heat and the anneal that follows it,
+  not on the preheat, which spring makers' own stress relief matches.
 
 ## [0.1.52] - 2026-12-07
 
