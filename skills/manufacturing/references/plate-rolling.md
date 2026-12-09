@@ -4,10 +4,10 @@ Read this for rolling plate into cylinders and cones on 3-roll and 4-roll machin
 sequences, capacity charts and derating, minimum diameter, springback, AR and Hardox, edges,
 temperature, measuring and safety, with minimum bend radii by grade.
 
-It covers pyramid, initial-pinch, double-pinch and variable-geometry 3-roll machines and 4-roll
-machines, rolling A36, A572-50, A514, AR235 to AR500 and Hardox. The `plate-and-sheet-forming`
-module takes the press brake, `structural-and-wear-plate` grade choice and heat limits,
-`plate-cutting-and-machining` the cut edge, and `welding-procedures` the seam.
+It covers every 3-roll type and 4-roll machines, rolling A36, A572-50, A514, AR235 to AR500 and
+Hardox. The `plate-and-sheet-forming` module takes the press brake, `structural-and-wear-plate`
+grade choice and heat limits, `plate-cutting-and-machining` the cut edge, `welding-procedures`
+the seam.
 
 ## Rules
 
@@ -15,9 +15,9 @@ module takes the press brake, `structural-and-wear-plate` grade choice and heat 
    press brake, or add stock and trim. An initial-pinch 3-roll, for lighter work, is reloaded to
    prebend its second end; a double-pinch 3-roll prebends both ends, then reverses (fact
    `roll-carell-pinch-types`). A variable-geometry 3-roll prebends both edges in place, and a
-   4-roll keeps the plate pinched throughout. Fact `form-roll-flats` gives the light-duty flat;
-   near prebend capacity flats run larger, as the edge's short lever arm needs the most force
-   (fact `roll-davi-prebend-limit`). Take the flat from the chart or a trial; leave trim stock.
+   4-roll keeps it pinched. Fact `form-roll-flats` gives the light-duty flat; near prebend
+   capacity flats run larger, as the edge's short lever arm needs the most force (fact
+   `roll-davi-prebend-limit`). Take the flat from the chart or a trial; leave trim stock.
 2. **Read the chart's footnote first.** Each chart rates one yield and one diameter: about
    355 N/mm² (51.5 ksi) for one maker (fact `roll-davi-yield-scaling`), 260 N/mm² (37.7 ksi) at
    3 times the top roll for another (fact `roll-mg-chart-basis`). Prebending is rated below
@@ -49,13 +49,11 @@ module takes the press brake, `structural-and-wear-plate` grade choice and heat 
    | AR400F (175 ksi) | 16.5 in | 25.7 in | 36.1 in |
    | AR500F (220 ksi) | 15.3 in | 23.1 in | 31.4 in |
 
-   A hardness band spans a wide yield range, so plates of one grade finish differently: record
-   loaded and finished diameters per grade and thickness.
+   Plates of one hardness band differ in yield, so log loaded and finished diameters.
 6. **Close AR shells from the open side.** Roll passes in one direction, each a little tighter;
    never roll tight and open it back. Rebending cuts bendability (fact `roll-ssab-no-rebend`),
    and one mill adds half to its radii for single-pass pressing (fact
-   `roll-bisalloy-rolling-radii`). Mild-steel shops roll a little tight, as shells open in
-   handling; not on AR plate.
+   `roll-bisalloy-rolling-radii`).
 7. **Keep the loaded radius above the mill's minimum, with the grain round the shell.** The
    loaded radius is the tightest strain, and mill radii cover rolling (facts
    `roll-bisalloy-rolling-radii`, `roll-creusabro-rolling`). Set the bending roll's axis across
@@ -63,8 +61,8 @@ module takes the press brake, `structural-and-wear-plate` grade choice and heat 
    plate cracks sooner at one radius (fact `roll-jfe-width`), so minimums are floors.
 8. **Grind the rims before rolling AR or hardenable plate.** The edges transverse to the bend,
    the shell's rims, carry the strain (fact `roll-aisi-edges`): grind off thermal-cut hard edges
-   and burrs full length, round corners, grind out nicks. No mill gives a rule for perforated AR
-   plate: roll a perforated coupon to the loaded radius first.
+   and burrs full length, round corners, grind out nicks. For perforated AR plate no mill gives
+   a rule: roll a coupon first.
 9. **Roll AR plate warm:** 68 °F (20 °C) for SSAB AR235 (fact `form-ar235-radius`), 20 to 100 °C
    (68 to 212 °F) for one mill (fact `roll-bisalloy-rolling-radii`), above 10 °C (50 °F) for
    another (fact `roll-creusabro-rolling`). Heat only within the `structural-and-wear-plate`
@@ -75,8 +73,8 @@ module takes the press brake, `structural-and-wear-plate` grade choice and heat 
     and use the chart's cone rating.
 11. **Measure stopped, and support big shells.** Inside diameter = outside circumference / π −
     2t. A barrel or hourglass is uneven pressure across the width: adjust crown or shims.
-    Re-roll after welding to take out flats and peaking. A governing code (ASME VIII, API 650)
-    sets roundness and peaking; otherwise the drawing must. Support large thin shells overhead.
+    Re-roll after welding to remove flats and peaking. A code (ASME VIII, API 650) or the drawing
+    sets roundness. Support large thin shells overhead.
 12. **Guard the nip, and stand to the side.** OSHA lists forming rolls for point-of-operation
     guarding (fact `roll-osha-forming-rolls`); in-running nips are their most common amputation
     hazard (fact `roll-osha-3170-nip`). Use infeed guards, a trip bar or cable, reachable stops,
@@ -168,18 +166,18 @@ Values from makers, mills and OSHA, named above by ID. Checked 2026-12-09.
 | `roll-davi-prebend-limit` | Prebending needs more force than rolling and caps the thickness rating | [Davi](https://www.davi.com/en/resources/glossary/pre-bending) | "pre-bending limits a machine's maximum nominal thickness rating" | 2026-12-09 | 2027-12-09 |
 | `roll-davi-4roll-min-dia` | A 4-roll prebends to 1.1 times the top roll diameter | [Davi](https://www.davi.com/en/resources/glossary/pre-bending) | "reaching 1.1 times the top roll diameter" | 2026-12-09 | 2027-12-09 |
 | `roll-carell-pinch-types` | Initial-pinch rolls suit lighter work; 3-roll double-pinch prebends both ends, then reverses | [Carell](https://carellcorp.com/PlateRolls.html) | "switching roll rotation direction to roll the cylinder body" | 2026-12-09 | 2027-12-09 |
-| `roll-creusabro-rolling` | Creusabro 4800 (370 HB): roll to inside diameter 30t or more, plate above 10 °C (50 °F), about twice S355's force | [Industeel](https://www.creusabro.com/sites/default/files/2025-07/DS-WRS-Creusabro-4800-11-2022.pdf) | "about double that of a S355 type" | 2026-12-09 | 2027-12-09 |
-| `roll-bisalloy-rolling-radii` | Bisalloy radii cover rolling; plate 20 to 100 °C (68 to 212 °F); 50 % larger for single-pass pressing | [Bisalloy](https://www.bisalloy.com/app/uploads/sites/6/2023/10/200723-C1L2P1-Technical-Guide-Bending-Rolling-Shearing-Punching-WEB-SINGLES.pdf) | "minimum former radii for cold rolling or bending" | 2026-12-09 | 2027-12-09 |
+| `roll-creusabro-rolling` | Creusabro 4800 (370 HB): inside diameter 30t or more, above 10 °C (50 °F), twice S355's force | [Industeel](https://www.creusabro.com/sites/default/files/2025-07/DS-WRS-Creusabro-4800-11-2022.pdf) | "about double that of a S355 type" | 2026-12-09 | 2027-12-09 |
+| `roll-bisalloy-rolling-radii` | Radii cover rolling; plate 20 to 100 °C (68 to 212 °F); 50 % larger for single-pass pressing | [Bisalloy](https://www.bisalloy.com/app/uploads/sites/6/2023/10/200723-C1L2P1-Technical-Guide-Bending-Rolling-Shearing-Punching-WEB-SINGLES.pdf) | "minimum former radii for cold rolling or bending" | 2026-12-09 | 2027-12-09 |
 | `roll-ssab-no-rebend` | Rebending reduces bendability | [SSAB](https://www.ssab.com/-/media/files/en/hardox/bending-hardox-wear-plate-105-en-v3-2024.pdf) | "Avoid rebending to correct the profile angle" | 2026-12-09 | 2027-12-09 |
-| `roll-jfe-direction` | The bending roll's axis goes perpendicular to the plate's rolling direction | [JFE](https://www.jfe-steel.co.jp/en/products/plate/catalog/c1e-014.pdf) | "axe of bending roll should be placed in the direction perpendicular to the" | 2026-12-09 | 2027-12-09 |
+| `roll-jfe-direction` | Bending roll axis perpendicular to the plate's rolling direction | [JFE](https://www.jfe-steel.co.jp/en/products/plate/catalog/c1e-014.pdf) | "axe of bending roll should be placed" | 2026-12-09 | 2027-12-09 |
 | `roll-jfe-width` | Wider plate cracks sooner at one radius, from about 7 to 10t wide | [JFE](https://www.jfe-steel.co.jp/en/products/plate/catalog/c1e-014.pdf) | "cracks may occur easily in wider plates" | 2026-12-09 | 2027-12-09 |
-| `roll-aisi-edges` | Edges transverse to the bend need care; flame-cut hardenable edges machined or softened | [AISI RP98-1](https://www.buildusingsteel.org/wp-content/uploads/2022/05/AISI-RP98-1-Fabrication-Guidelines-for-Cold-Bending-republished-May-2022.pdf) | "Flame-cut edges of hardenable steels should be machined or softened" | 2026-12-09 | 2027-12-09 |
-| `roll-cmc-radius` | CMC AR400F, AR450F, AR500F radii; its "transverse" is along rolling; made to 0.500 in (12.7 mm) | [CMC](https://www.cmc.com/steel-products/impact-metals/truwear/ar450-plate) | "Transverse radius is the bend line parallel to rolling direction." | 2026-12-09 | 2027-12-09 |
-| `roll-cmc-yield` | CMC typical yields: AR400F 175, AR450F 181, AR500F 220 ksi; not tested unless ordered | [CMC](https://www.cmc.com/steel-products/impact-metals/truwear/ar500-plate) | "listed for information only" | 2026-12-09 | 2027-12-09 |
-| `roll-algoma-radius` | AlgoTuf 400F 3t across, 4t along to 0.787 in (20 mm), 6t over; 450F 6t, 8t over; 500 at least 10t to 0.787 in | [Algoma](https://www.algoma.com/wp-content/uploads/2025/09/Heat-Treated-Steel-Plate-6-1.pdf) | "forming of AlgoTuf 500 is not recommended" | 2026-12-09 | 2027-12-09 |
+| `roll-aisi-edges` | Watch edges transverse to the bend; machine or soften flame-cut hardenable edges | [AISI RP98-1](https://www.buildusingsteel.org/wp-content/uploads/2022/05/AISI-RP98-1-Fabrication-Guidelines-for-Cold-Bending-republished-May-2022.pdf) | "Flame-cut edges of hardenable steels should be machined or softened" | 2026-12-09 | 2027-12-09 |
+| `roll-cmc-radius` | CMC AR400F to AR500F radii, "transverse" meaning along rolling; made to 0.500 in (12.7 mm) | [CMC](https://www.cmc.com/steel-products/impact-metals/truwear/ar450-plate) | "Transverse radius is the bend line parallel to rolling direction." | 2026-12-09 | 2027-12-09 |
+| `roll-cmc-yield` | Typical yields: AR400F 175, AR450F 181, AR500F 220 ksi; untested unless ordered | [CMC](https://www.cmc.com/steel-products/impact-metals/truwear/ar500-plate) | "listed for information only" | 2026-12-09 | 2027-12-09 |
+| `roll-algoma-radius` | AlgoTuf 400F 3t / 4t to 0.787 in (20 mm), 6t over; 450F 6t, 8t over; 500 10t or more | [Algoma](https://www.algoma.com/wp-content/uploads/2025/09/Heat-Treated-Steel-Plate-6-1.pdf) | "forming of AlgoTuf 500 is not recommended" | 2026-12-09 | 2027-12-09 |
 | `roll-hardox450-radius` | Hardox 450 punch R/t across / along: 3.0 / 3.5 under 8 mm, 3.5 / 4.5 to 20 mm, 4.5 / 5.0 over | [SSAB](https://www.ssab.com/-/media/files/en/hardox/bending-hardox-wear-plate-105-en-v3-2024.pdf) | "R/t stands for punch radius (R) divided by sheet thickness (t)." | 2026-12-09 | 2027-12-09 |
 | `roll-osha-forming-rolls` | 29 CFR 1910.212 lists forming rolls for point-of-operation guarding | [OSHA](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.212/) | "Forming rolls and calenders" | 2026-12-09 | 2027-12-09 |
-| `roll-osha-3170-nip` | In-running nips are the most common amputation hazard on roll-bending machines | [OSHA 3170](https://www.osha.gov/sites/default/files/publications/OSHA3170.pdf) | "point of operation hazards created by in-running nip points" | 2026-12-09 | 2027-12-09 |
+| `roll-osha-3170-nip` | In-running nips: the most common amputation hazard on roll benders | [OSHA 3170](https://www.osha.gov/sites/default/files/publications/OSHA3170.pdf) | "point of operation hazards created by in-running nip points" | 2026-12-09 | 2027-12-09 |
 
 ## Sources
 

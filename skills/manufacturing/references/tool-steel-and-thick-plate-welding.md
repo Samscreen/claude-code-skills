@@ -18,8 +18,8 @@ hardfacing, `wear-surfacing`; choosing and heat treating tool steel, `tool-steel
    the last temper and keeps hardness (fact `tsw-crucible-d2-hardened`). Uddeholm preheats above
    low tempers and accepts the softening (facts `tsw-uddeholm-d2-preheat`,
    `tsw-uddeholm-hardness-drop`). Böhler preheats low for a one- or two-layer repair and high
-   otherwise (fact `tsw-bohler-d2-ranges`). A die tempered low softens under the higher preheats: repair it
-   within Crucible's limits or plan to reharden.
+   otherwise (fact `tsw-bohler-d2-ranges`). A die tempered low softens under the higher
+   preheats: repair it within Crucible's limits or plan to reharden.
 3. **Hold the interpass and finish hot.** Keep the whole tool at preheat, keep the weld zone
    within Uddeholm's rise above it (fact `tsw-uddeholm-interpass`), and finish in one heat (fact
    `tsw-uddeholm-finish-hot`). Weld short stringers, peen them, and cool slowly under insulation.
