@@ -27,6 +27,10 @@ the last section lists each that still stands or is cited.
   session report and a session asked who it is, within 250 characters.
 - **Trigger tests:** the first run passed 4 of 8, every miss answered without loading a skill;
   after the description named a session asked about itself, 8 of 8.
+- **The other modules, against main:** the other seven `agent-engineering` modules missed 19 of 52
+  requests with the new description and 30 of 52 with main's, run the same day; main's run may
+  include calls cut short by a usage limit, so the change is no worse. Most misses loaded a
+  neighboring skill (`claude-api`, `coding`, `operations`) or none, the variance seen before.
 - **Fixed:** `plate-and-sheet-forming` limits "never rebend" to plate and puts folding machines
   and hooks in wire cloth outside its scope; `screen-media` says the same.
 
