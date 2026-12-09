@@ -40,6 +40,11 @@ the last section lists each that still stands or is cited.
 - **Review, against `docs/authoring-a-skill.md`:** facts in our own words with short quotes and
   each source's license; no company detail; 15,131 to 15,687 characters each; `skillcheck .`
   found nothing; 930 tests pass; Vale passed every changed file.
+- **Trigger tests,** 114 requests over the nine modules and `plate-and-sheet-forming`: 95 passed.
+  Every miss loaded `manufacturing` and read a neighboring module or none; most sit where two
+  modules overlap, such as zinc on dies (sheet forming or tool steel) and plasma porosity (cutting
+  settings or welding cut edges). One near miss, a seam weld on a rolled shell, reached
+  `plate-rolling`.
 
 ## 2026-12-09 — `session-reports`: one report format for every session
 
