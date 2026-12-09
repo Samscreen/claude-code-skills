@@ -53,10 +53,10 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`tool-steel-tooling`](references/tool-steel-tooling.md) | Choosing steel for a shop's own press tooling: grade by failure mode, tough body with hard edge, buying to ASTM A681, heat treatment, decarb, EDM and grinding damage, zinc galling, struck tools |
 | [`plate-rolling`](references/plate-rolling.md) | TODO(new-skill) the requests it answers |
 | [`sheet-metal-forming`](references/sheet-metal-forming.md) | TODO(new-skill) the requests it answers |
-| [`punching-and-perforating`](references/punching-and-perforating.md) | TODO(new-skill) the requests it answers |
+| [`punching-and-perforating`](references/punching-and-perforating.md) | Punching force and press share, die clearance, minimum hole and spacing, nibbling, perforating hit order and warp, galling, stainless, burr, sharpening, punched-hole fatigue, when to cut instead |
 | [`plastics-forming`](references/plastics-forming.md) | Cold and hot bending of rigid PVC: strain limits, cold weather, temperatures, heat times, radii, memory, whitening, a bend test plan; HDPE, UHMW-PE, urethane and polycarbonate |
 | [`cutting-process-settings`](references/cutting-process-settings.md) | Setting plasma and oxyfuel by thickness: reading cut charts, gas and amperage, pierce limits, kerf, True Hole, bevel, consumable life, oxyfuel tips and fuel gas, preheat and postheat for thick AR |
-| [`wire-welding`](references/wire-welding.md) | TODO(new-skill) the requests it answers |
+| [`wire-welding`](references/wire-welding.md) | Welding 0.030 to 0.250 in wire to steel by TIG: wire-to-plate joints and pull tests, tungsten, current, pulse, filler (309L, never 308, to carbon), spring wire, 304 HAZ, stainless care, which code |
 | [`tool-steel-and-thick-plate-welding`](references/tool-steel-and-thick-plate-welding.md) | TODO(new-skill) the requests it answers |
 
 ## When something here is wrong
