@@ -49,7 +49,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`welding-procedures`](references/welding-procedures.md) | Which code governs (D1.1, D14.0, ISO), prequalified WPS or PQR, WPS and welder qualification, preheat, interpass and heat input on AR plate, filler and hydrogen, dissimilar joints, fatigue, visual acceptance |
 | [`wear-surfacing`](references/wear-surfacing.md) | Choosing a wear surface by mechanism (AR plate, carbide overlay, hardfacing, rubber, polyurethane, ceramic), hardfacing alloys and AWS classes, check cracks, layers, buffers, G65 and buying overlay |
 | [`screen-media`](references/screen-media.md) | Woven wire cloth and wire callouts, weaves, open area, self-cleaning and piano-wire screens, perforated plate, hooks, deck tension, rubber and polyurethane panels, and paired media trials |
-| [`spring-wire`](references/spring-wire.md) | TODO(new-skill) the requests it answers |
+| [`spring-wire`](references/spring-wire.md) | Grade choice (A227, A228, A313 302/304), tensile by diameter, wrap and torsion tests, hook radius and first-article bends, springback, stress relief, galvanizing and hydrogen, tool marks, callouts and certificates |
 | [`tool-steel-tooling`](references/tool-steel-tooling.md) | TODO(new-skill) the requests it answers |
 | [`plate-rolling`](references/plate-rolling.md) | TODO(new-skill) the requests it answers |
 | [`sheet-metal-forming`](references/sheet-metal-forming.md) | TODO(new-skill) the requests it answers |
