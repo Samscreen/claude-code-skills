@@ -17,7 +17,7 @@ freshness run and the release workflow both run it.
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
 | `standards` | 0.1.52 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
-| `engineering` | 0.1.52 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-01 |
+| `engineering` | 0.1.52 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-09 |
 | `engineering` | 0.1.52 | Apache-2.0 | `architecture` | reviewed 2026-12-03 |
 | `engineering` | 0.1.52 | Apache-2.0 | `business-apps` | reviewed 2026-12-03 |
 | `engineering` | 0.1.52 | Apache-2.0 | `coding` | reviewed 2026-12-03 |
@@ -38,8 +38,8 @@ freshness run and the release workflow both run it.
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 314 |
-| JSON | 127 |
+| Markdown | 315 |
+| JSON | 128 |
 | Python | 68 |
 | YAML | 25 |
 | Shell | 4 |
@@ -133,7 +133,7 @@ again.
 | Skill | Source | Facts |
 |---|---|---|
 | `project-bootstrap-and-audit` | no dated facts | — |
-| `agent-engineering` | code.claude.com | 30 |
+| `agent-engineering` | code.claude.com | 34 |
 | `agent-engineering` | arxiv.org | 14 |
 | `agent-engineering` | raw.githubusercontent.com | 11 |
 | `agent-engineering` | platform.claude.com | 7 |

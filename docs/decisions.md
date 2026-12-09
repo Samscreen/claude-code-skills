@@ -6,6 +6,30 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-09 — `session-reports`: one report format for every session
+
+- **Asked, by the owner (2026-12-09):** after six sessions answered the same three questions
+  (which skill versions they could use, who and where they were, and all of it as one block to
+  paste) in six formats: "i want everything to give the same output, the same data, and in the
+  same format ... the skill should probably define how, what, and etc this is done and the end
+  format for a user." The owner chose, when asked: the phrase "session report" starts it; identity
+  and skill sets always, work only where there is some; no private identifiers; and the module
+  lives here, in `agent-engineering`, so every surface gets it.
+- **Found in those reports:** skill sets labeled by guess, three different harness versions from
+  three sources, organization and account IDs and an email address in blocks meant for any
+  repository, a report pasted three times, and two real defects: a company catalog that listed 14
+  of the 15 `engineering` skills, so `manufacturing` shipped to claude.ai and never loaded, and
+  `manufacturing`'s "never rebend" rule reading as if it applied to wire hooks.
+- **Built:** `session-reports`, with the block, where each value is read from on each surface,
+  and four facts from Claude Code's documentation, read 2026-12-09: a plugin's version is computed
+  from its source where none is set, a set version pins it, the skill listing cuts descriptions
+  past a budget, and `/skills` omits bundled skills. The `agent-engineering` description names a
+  session report and a session asked who it is, within 250 characters.
+- **Trigger tests:** the first run passed 4 of 8, every miss answered without loading a skill;
+  after the description named a session asked about itself, 8 of 8.
+- **Fixed:** `plate-and-sheet-forming` limits "never rebend" to plate and puts folding machines
+  and hooks in wire cloth outside its scope; `screen-media` says the same.
+
 ## 2026-12-07 — `manufacturing`: six practice modules from R33 to R38
 
 - **Asked, by the owner (2026-12-04):** AR steel "fully built out for later structure, such as

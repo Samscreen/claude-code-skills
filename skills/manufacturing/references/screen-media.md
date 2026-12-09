@@ -7,7 +7,8 @@ tension, rubber and polyurethane panels, and paired field trials of media.
 It covers aggregate, mining and recycling screens: the drawing and purchase order, the hook
 against the deck, and proof that one media outlasts another. The `structural-and-wear-plate`
 module chooses plate grades, `welding-procedures` writes the hook strip's weld procedure, and
-`plate-and-sheet-forming` bends the hook.
+`plate-and-sheet-forming` bends a hook in plate or sheet. A hook bent in wire cloth follows the
+wire's own specification and the folding machine's maker, which no module here covers yet.
 
 ## Rules
 
