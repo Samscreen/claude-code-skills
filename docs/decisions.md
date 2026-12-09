@@ -33,6 +33,25 @@ the last section lists each that still stands or is cited.
   neighboring skill (`claude-api`, `coding`, `operations`) or none, the variance seen before.
 - **Fixed:** `plate-and-sheet-forming` limits "never rebend" to plate and puts folding machines
   and hooks in wire cloth outside its scope; `screen-media` says the same.
+## 2026-12-09 — R39: wire, tool steel, rolling, cutting, sheet, punching, plastics and welding research
+
+- **Asked, by the owner (2026-12-09):** for future research on A227 Class I and II, A228 and 304
+  spring wire from 0.03 to 0.5 in; tool steel for press tooling; bend radii for wire and steel;
+  3-roll and 4-roll rolling; plasma on a Hypertherm XPR300 and MAXPRO200 from 0.125 to 1.25 in and
+  oxyfuel from 1.25 to 5 in on A36, the AR grades and Hardox; welding for all of them; then
+  forming 10 to 22 gauge sheet, forming plastics, punching, and TIG welding small wire to 3/16 in
+  steel. Nine general reports are filed as R39 under `research/runs/`.
+- **What they correct in earlier runs,** reported by R39 and to be checked when a module uses it:
+  R33's postheat window after cutting (60 minutes in SSAB's 2025 brochure, not 30), its
+  plasma-needs-no-preheat wording (SSAB's 2016 edition), two MAXPRO200 and XPR300 figures, its roll
+  ratings (3 to 5 times the top roll, not 1.2 to 1.5) and its music wire limits (A228 runs to
+  0.283 in; manganese 0.20 to 0.70 %); R34's claim that no AR mill gives a minimum roll diameter;
+  and that the forming module's flat-end figure is a light-duty rule.
+- **Already applied:** `screen-media` now puts the loss of spring temper on the weld's heat, not the
+  preheat, in the `session-reports` pull request.
+- **Sourcing:** ASTM's store says its standards may not be used with AI, so the runs take ASTM
+  figures only from free previews and short quotes. One link to a copy of a handbook was removed;
+  sources hosted by dealers or forums are marked secondary.
 
 ## 2026-12-07 — `manufacturing`: six practice modules from R33 to R38
 
