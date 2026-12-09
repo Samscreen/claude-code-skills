@@ -21,7 +21,7 @@
   },
   {
     "query": "What's the smallest diameter I can roll 1/2 in A514 plate to, and how long will the flat ends be on a 4-roll machine?",
-    "should_trigger": true
+    "should_trigger": false
   },
   {
     "query": "Should we coin or bottom 14 gauge mild steel brackets instead of air bending them?",

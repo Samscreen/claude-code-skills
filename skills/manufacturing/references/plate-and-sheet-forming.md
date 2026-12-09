@@ -54,10 +54,10 @@ whether a hook may be bent further come from the wire's specification and the ma
     requires a bend test on the coated sheet; take its diameters from the current edition, as
     only unofficial copies are public. Zinc (GI) takes tight bends (fact `form-galv-adherence`);
     galvanneal can powder or flake. Parts bent before batch galvanizing take fact `form-aga-3t`.
-11. **Roll plate within the roll's minimum diameter, and plan the flat ends.** The smallest
-    diameter is a multiple of the top roll's, larger for AR plate and A514 (fact
-    `form-roll-min-dia`). Shells keep unbent flat ends (fact `form-roll-flats`): prebend, press
-    them out, or add stock and trim. The mill's minimum R/t still applies.
+11. **Rolling plate is the `plate-rolling` module's.** In short: the smallest diameter is a
+    multiple of the top roll's, larger for AR plate and A514 (fact `form-roll-min-dia`); shells
+    keep flat ends, light-duty figures in fact `form-roll-flats` and longer near capacity; the
+    mill's minimum R/t still applies.
 12. **Form A514 and quenched-and-tempered AR plate cold.** Any heat, even for straightening,
     stays within the limits the `structural-and-wear-plate` module gives.
 13. **Treat every AR bend as able to crack and release suddenly.** SSAB: nobody stands in front of

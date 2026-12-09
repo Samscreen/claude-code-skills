@@ -36,11 +36,12 @@ the seam.
    One 370 HB grade takes about twice S355's force (fact `roll-creusabro-rolling`).
 4. **Size the top roll for the loaded diameter.** The best 4-roll reaches 1.1 times the top roll
    at reduced load (fact `roll-davi-4roll-min-dia`); fact `form-roll-min-dia` gives mild steel
-   1.2 times and AR and A514 2 times or more, since they must be bent far tighter than they end.
-5. **Set the first pass from springback, then log it.** Radii to mid-thickness, x =
-   R_loaded·Y/(E·t): R_loaded/R_final = 4x³ − 3x + 1 (E = 29,000 ksi, elastic-perfectly-plastic).
-   No set until the loaded diameter is under E·t/Y: about 83 in (2.1 m) for 1/2 in at 175 ksi.
-   Loaded inside diameter, computed:
+   1.2 times and AR and A514 2 times or more, since they must be bent far tighter than they
+   finish.
+5. **Set the first pass from springback, then log it.** With radii to mid-thickness and
+   x = R_loaded·Y/(E·t), R_loaded/R_final = 4x³ − 3x + 1 (E = 29,000 ksi; elastic, then
+   perfectly plastic). No set until the loaded diameter is under E·t/Y: about 83 in (2.1 m) for
+   1/2 in at 175 ksi. Loaded inside diameter, computed:
 
    | 1/2 in (12.7 mm) plate | Target 24 in (610 mm) | 48 in (1219 mm) | 96 in (2438 mm) |
    |---|---|---|---|
@@ -67,10 +68,10 @@ the seam.
    (68 to 212 °F) for one mill (fact `roll-bisalloy-rolling-radii`), above 10 °C (50 °F) for
    another (fact `roll-creusabro-rolling`). Heat only within the `structural-and-wear-plate`
    module's limits.
-10. **Develop cones on mean diameters, and derate.** Mean end diameters D and d, height H: slant
-    s = √(H² + ((D − d)/2)²), outer radius R = s·D/(D − d), inner R − s, sweep 180°·D/R. Tilt
-    within the machine's limit, push the small end on a hardened cone shoe, allow trim there,
-    and use the chart's cone rating.
+10. **Develop cones on mean diameters, and derate.** Mean end diameters D and d, height H:
+    slant s = √(H² + ((D − d)/2)²), outer radius R = s·D/(D − d), inner R − s, sweep
+    180°·D/R. Tilt within the machine's limit, push the small end on a hardened cone shoe, allow
+    trim there, and use the chart's cone rating.
 11. **Measure stopped, and support big shells.** Inside diameter = outside circumference / π −
     2t. A barrel or hourglass is uneven pressure across the width: adjust crown or shims.
     Re-roll after welding to remove flats and peaking. A code (ASME VIII, API 650) or the drawing
