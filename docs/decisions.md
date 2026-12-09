@@ -33,6 +33,7 @@ the last section lists each that still stands or is cited.
   neighboring skill (`claude-api`, `coding`, `operations`) or none, the variance seen before.
 - **Fixed:** `plate-and-sheet-forming` limits "never rebend" to plate and puts folding machines
   and hooks in wire cloth outside its scope; `screen-media` says the same.
+
 ## 2026-12-09 — R39: wire, tool steel, rolling, cutting, sheet, punching, plastics and welding research
 
 - **Asked, by the owner (2026-12-09):** for future research on A227 Class I and II, A228 and 304
