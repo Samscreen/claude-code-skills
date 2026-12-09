@@ -1,14 +1,46 @@
 [
   {
-    "query": "TODO(new-skill) a request this module should answer",
+    "query": "Our plate roll is rated 1/2 inch at full width. How thick an AR400 plate can it roll into a 30 inch cylinder?",
     "should_trigger": true
   },
   {
-    "query": "TODO(new-skill) another one, worded differently",
+    "query": "Why do we get long flat spots at the seam on our 3-roll pyramid machine, and how do the pinch-type rolls avoid them?",
     "should_trigger": true
   },
   {
-    "query": "TODO(new-skill) a near miss another module takes",
+    "query": "We keep cracking AR500 shells on the plate roll near the edges. What are we doing wrong?",
+    "should_trigger": true
+  },
+  {
+    "query": "How much tighter than the finished size do I have to roll 3/8 Hardox 450 to allow for springback, and is it okay to roll it small and open it back up?",
+    "should_trigger": true
+  },
+  {
+    "query": "Walk me through rolling a cone on a 4-roll machine: how do I lay out the blank and set the roll tilt?",
+    "should_trigger": true
+  },
+  {
+    "query": "What's the smallest diameter a 4-roll bender with a 12 inch top roll can roll 1 inch A572-50 to?",
+    "should_trigger": true
+  },
+  {
+    "query": "What guarding does OSHA expect on the infeed of an initial-pinch slip roll?",
+    "should_trigger": true
+  },
+  {
+    "query": "What V-die opening and punch radius should I use to air bend 1/2 in AR400 on the press brake?",
+    "should_trigger": false
+  },
+  {
+    "query": "Should our chute liners be AR400 or AR500, and what hardness range goes on the purchase order?",
+    "should_trigger": false
+  },
+  {
+    "query": "What preheat and filler do I need for the longitudinal seam weld on a rolled AR400 shell?",
+    "should_trigger": false
+  },
+  {
+    "query": "Which plasma settings leave the least hardened edge on 1/2 in AR500 blanks?",
     "should_trigger": false
   }
 ]
