@@ -7,7 +7,8 @@ tension, rubber and polyurethane panels, and paired field trials of media.
 It covers aggregate, mining and recycling screens: the drawing and purchase order, the hook
 against the deck, and proof that one media outlasts another. The `structural-and-wear-plate`
 module chooses plate grades, `welding-procedures` writes the hook strip's weld procedure, and
-`plate-and-sheet-forming` bends the hook.
+`plate-and-sheet-forming` bends a hook in plate or sheet. A hook bent in wire cloth follows the
+wire's own specification and the folding machine's maker, which no module here covers yet.
 
 ## Rules
 
@@ -80,7 +81,8 @@ module chooses plate grades, `welding-procedures` writes the hook strip's weld p
 
 - **"Wire cloth, 1 in, 1/4 in wire, high carbon".** Two suppliers ship different cloth to it.
 - **A plate shop's fillet weld on wire.** Screen wire runs 0.5 to 1 % carbon: an arc weld
-  cracks cold or, preheated enough, softens the temper. Assistants suggest a "small tack" to
+  leaves hard martensite beside a softened band, and the anneal that cures it removes the spring
+  temper. Assistants suggest a "small tack" to
   hold cloth in a hook; makers fold it.
 - **Bending a hook in thick AR plate.** The minimum bend radius exceeds the hook. Weld a
   mild-steel strip.
@@ -111,8 +113,9 @@ Severity uses the standard's status words.
 
 - **The advice:** shroud or fold cloth into its hook; form heavy wire hot.
 - **The reason:** screen wire's carbon equivalent needs high preheat and slow cooling to weld,
-  and that preheat tempers spring wire soft. A hard weld beside softer wire cracks at its edge,
-  where vibration stresses the wire most.
+  and even then the weld's heat leaves hard martensite beside a band softened past its temper;
+  annealing the martensite away takes the temper with it. That edge is where the wire cracks,
+  and where vibration stresses it most.
 - **What others do, and why:** makers spot-weld only the sheet, at the hook's edge.
 - **What it costs:** a press brake, sheet stock and forming steps.
 - **When to choose differently:** a weld qualified by test, macroetch and hook pull, kept out of

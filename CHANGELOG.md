@@ -6,6 +6,22 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- `agent-engineering`' `session-reports`: what a session prints for "session report". One fixed
+  block, the same on claude.ai and in Claude Code: the session, model, harness and repository;
+  each skill set named by its source, with its declared version, what loaded and what shipped
+  but didn't; findings; and the work, if any. Values are read, never inferred, and no private
+  identifiers are printed.
+
+### Fixed
+
+- `manufacturing`' `plate-and-sheet-forming` limits "never rebend" to plate, and says folding
+  machines and hooks bent in wire cloth are outside it; `screen-media` says the same, so the
+  plate rule no longer reads as applying to wire hooks.
+- `screen-media` puts the loss of spring temper on the weld's heat and the anneal that follows it,
+  not on the preheat, which spring makers' own stress relief matches.
+
 ## [0.1.52] - 2026-12-07
 
 ### Added

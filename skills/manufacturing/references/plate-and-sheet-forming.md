@@ -7,6 +7,8 @@ strips, gauge against decimal thickness, galvanized bends and safety.
 It covers sheet of about 22 to 10 gauge, bare and galvanized; A36, A572-50 and A514 plate; and AR
 plate from AR235 to AR500, branded families included. The `structural-and-wear-plate` module takes
 grade choice and heat limits, `plate-cutting-and-machining` the blank, `welding-procedures` welds.
+It doesn't cover folding (leaf) machines or hooks bent in wire cloth: their springback, radii and
+whether a hook may be bent further come from the wire's specification and the machine's maker.
 
 ## Rules
 
@@ -38,7 +40,7 @@ grade choice and heat limits, `plate-cutting-and-machining` the blank, `welding-
    load per foot. At minimum tooling, 1/2 in Hardox 400 takes about 52 US tons a foot (computed).
 7. **Overbend for springback, far more on AR plate:** several times mild steel's (fact
    `form-hardox-springback`). A 90° die can't make 90° in high-strength steel: use an acute die.
-   Never rebend to correct an angle.
+   Never rebend a plate bend to correct its angle.
 8. **Grind thermal-cut and sheared edges on AR plate before bending.** Deburr and round each cut
    edge and hole edge in the bend zone, grinding across the bend line. No mill gives a depth for
    plasma edges: set one in-house, on the drawing. Don't bend over the mill's stamp. Bend at

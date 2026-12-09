@@ -1,0 +1,10 @@
+[
+  {"query": "session report", "should_trigger": true},
+  {"query": "Can you tell me what version, if any, of the plugin skills, public and private, you can use, so I can let that repo know?", "should_trigger": true},
+  {"query": "Who are you exactly: which conversation, session, repo, date and time, so this can be identified later?", "should_trigger": true},
+  {"query": "Give me one copy-and-paste block with your session, model, Claude Code version and every skill set you have loaded.", "should_trigger": true},
+  {"query": "Which skills and plugins did this chat load, and which shipped but didn't load?", "should_trigger": true},
+  {"query": "Write the handoff for the other repository's session: whose turn is it, and what should they read next?", "should_trigger": false},
+  {"query": "My new skill doesn't trigger on half the test prompts. How do I rewrite its description?", "should_trigger": false},
+  {"query": "Write a weekly status report on the scheduling project for my manager.", "should_trigger": false}
+]
