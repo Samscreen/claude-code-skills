@@ -54,7 +54,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`plate-rolling`](references/plate-rolling.md) | TODO(new-skill) the requests it answers |
 | [`sheet-metal-forming`](references/sheet-metal-forming.md) | TODO(new-skill) the requests it answers |
 | [`punching-and-perforating`](references/punching-and-perforating.md) | TODO(new-skill) the requests it answers |
-| [`plastics-forming`](references/plastics-forming.md) | TODO(new-skill) the requests it answers |
+| [`plastics-forming`](references/plastics-forming.md) | Cold and hot bending of rigid PVC: strain limits, cold weather, temperatures, heat times, radii, memory, whitening, a bend test plan; HDPE, UHMW-PE, urethane and polycarbonate |
 | [`cutting-process-settings`](references/cutting-process-settings.md) | TODO(new-skill) the requests it answers |
 | [`wire-welding`](references/wire-welding.md) | TODO(new-skill) the requests it answers |
 | [`tool-steel-and-thick-plate-welding`](references/tool-steel-and-thick-plate-welding.md) | TODO(new-skill) the requests it answers |
