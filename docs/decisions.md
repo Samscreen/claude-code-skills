@@ -45,6 +45,8 @@ the last section lists each that still stands or is cited.
   modules overlap, such as zinc on dies (sheet forming or tool steel) and plasma porosity (cutting
   settings or welding cut edges). One near miss, a seam weld on a rolled shell, reached
   `plate-rolling`.
+- **Released as 0.1.54** (#283). `src/skillcheck/core/` is unchanged since 0.1.50, so that
+  release's mutation run stands.
 
 ## 2026-12-09 — `session-reports`: one report format for every session
 
