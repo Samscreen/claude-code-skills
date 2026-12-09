@@ -50,7 +50,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`wear-surfacing`](references/wear-surfacing.md) | Choosing a wear surface by mechanism (AR plate, carbide overlay, hardfacing, rubber, polyurethane, ceramic), hardfacing alloys and AWS classes, check cracks, layers, buffers, G65 and buying overlay |
 | [`screen-media`](references/screen-media.md) | Woven wire cloth and wire callouts, weaves, open area, self-cleaning and piano-wire screens, perforated plate, hooks, deck tension, rubber and polyurethane panels, and paired media trials |
 | [`spring-wire`](references/spring-wire.md) | Grade choice (A227, A228, A313 302/304), tensile by diameter, wrap and torsion tests, hook radius and first-article bends, springback, stress relief, galvanizing and hydrogen, tool marks, callouts and certificates |
-| [`tool-steel-tooling`](references/tool-steel-tooling.md) | TODO(new-skill) the requests it answers |
+| [`tool-steel-tooling`](references/tool-steel-tooling.md) | Choosing steel for a shop's own press tooling: grade by failure mode, tough body with hard edge, buying to ASTM A681, heat treatment, decarb, EDM and grinding damage, zinc galling, struck tools |
 | [`plate-rolling`](references/plate-rolling.md) | TODO(new-skill) the requests it answers |
 | [`sheet-metal-forming`](references/sheet-metal-forming.md) | TODO(new-skill) the requests it answers |
 | [`punching-and-perforating`](references/punching-and-perforating.md) | TODO(new-skill) the requests it answers |
