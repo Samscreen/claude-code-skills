@@ -1,9 +1,9 @@
 ---
 name: manufacturing
-description: "Metal fabrication: plate steels (A36, A572, A514, AR, Hardox), cutting, bending, welding codes, WPS and preheat, hardfacing, screen media, and standard terms with foreign names. Read it before such work, and before any question about it."
+description: "Metal fabrication: plate (A36, A514, AR, Hardox), spring wire, tool steel, plastics; cutting, punching, bending, rolling, welding; hardfacing; screen media; standard terms. Read it before such work, and before any question about it."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-07"
+  reviewed: "2026-12-09"
 ---
 
 # Manufacturing
@@ -13,10 +13,11 @@ metadata:
 Load this for the engineering side of making metal parts: what a shop, a drawing, a weld
 procedure, a mill certificate, a nesting program or an ERP screen calls a thing, what that
 means, and what it's called in a metric or foreign file. It holds the glossary and the shop's
-practice for plate: choosing it, cutting, forming and welding it, protecting it from wear, and
-the screen media made from wire and plate. `business-apps` takes the code that automates
-SOLIDWORKS, Excel and Epicor; `data` takes the databases behind them. A company's own words for
-these terms belong in its own repository, as a map onto this glossary's IDs.
+practice for plate, sheet, spring wire, tool steel and plastics: choosing them, cutting,
+punching, forming, rolling and welding them, protecting them from wear, and the screen media
+made from wire and plate. `business-apps` takes the code that automates SOLIDWORKS, Excel and
+Epicor; `data` takes the databases behind them. A company's own words for these terms belong in
+its own repository, as a map onto this glossary's IDs.
 
 ## What applies to every module
 
@@ -48,6 +49,15 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`welding-procedures`](references/welding-procedures.md) | Which code governs (D1.1, D14.0, ISO), prequalified WPS or PQR, WPS and welder qualification, preheat, interpass and heat input on AR plate, filler and hydrogen, dissimilar joints, fatigue, visual acceptance |
 | [`wear-surfacing`](references/wear-surfacing.md) | Choosing a wear surface by mechanism (AR plate, carbide overlay, hardfacing, rubber, polyurethane, ceramic), hardfacing alloys and AWS classes, check cracks, layers, buffers, G65 and buying overlay |
 | [`screen-media`](references/screen-media.md) | Woven wire cloth and wire callouts, weaves, open area, self-cleaning and piano-wire screens, perforated plate, hooks, deck tension, rubber and polyurethane panels, and paired media trials |
+| [`spring-wire`](references/spring-wire.md) | TODO(new-skill) the requests it answers |
+| [`tool-steel-tooling`](references/tool-steel-tooling.md) | TODO(new-skill) the requests it answers |
+| [`plate-rolling`](references/plate-rolling.md) | TODO(new-skill) the requests it answers |
+| [`sheet-metal-forming`](references/sheet-metal-forming.md) | TODO(new-skill) the requests it answers |
+| [`punching-and-perforating`](references/punching-and-perforating.md) | TODO(new-skill) the requests it answers |
+| [`plastics-forming`](references/plastics-forming.md) | TODO(new-skill) the requests it answers |
+| [`cutting-process-settings`](references/cutting-process-settings.md) | TODO(new-skill) the requests it answers |
+| [`wire-welding`](references/wire-welding.md) | TODO(new-skill) the requests it answers |
+| [`tool-steel-and-thick-plate-welding`](references/tool-steel-and-thick-plate-welding.md) | TODO(new-skill) the requests it answers |
 
 ## When something here is wrong
 

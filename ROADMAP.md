@@ -216,6 +216,15 @@ Grouped by subject; the Skill column is each module's one home.
 | `welding-procedures` | `manufacturing` | Codes, WPS and PQR, preheat, heat input, filler and hydrogen control for structural and wear plate, dissimilar joints and welds under fatigue | shipped | standard | R35, R36, R37 |
 | `wear-surfacing` | `manufacturing` | Hardfacing, chromium carbide overlay plate and liners: choosing by wear mechanism, buffer layers, check-cracking, abrasion tests and specifying an overlay | shipped | standard | R38 |
 | `screen-media` | `manufacturing` | Woven wire, perforated plate and modular screen media: specifications, open area, hooks and deck tension, and field trials | shipped | standard | R33, R36, R37, R38 |
+| `spring-wire` | `manufacturing` | Spring wire A227, A228 and A313 304: editions, strength by size, wrap and torsion tests, hook radii, stress relief, coatings and buying | shipped | standard | R39 |
+| `tool-steel-tooling` | `manufacturing` | Steel for a shop's own press tooling: tool steel grades, hard surface on a tough body, heat treatment, buying, grinding and wear | shipped | standard | R39 |
+| `plate-rolling` | `manufacturing` | 3-roll and 4-roll plate rolling: machine types, flats, cylinders and cones, capacity by grade, minimum diameter, AR plate, bend radius table | shipped | standard | R39 |
+| `sheet-metal-forming` | `manufacturing` | Forming 10 to 22 gauge sheet: gauge tables, dies and radii, force, K-factor starting values, hems, flanges, holes near bends, coatings, folders | shipped | standard | R39 |
+| `punching-and-perforating` | `manufacturing` | Punching and perforating sheet and thin plate: force, clearance, minimum holes, perforating distortion, galvanized and stainless, punched against drilled holes | shipped | standard | R39 |
+| `plastics-forming` | `manufacturing` | Forming plastics, rigid PVC first: cold-bend limits, hot bending, memory and heat reversion, whitening, bend test plans, other plastics | shipped | standard | R39 |
+| `cutting-process-settings` | `manufacturing` | Plasma and oxyfuel settings by thickness: reading cut charts, gases, pierce and edge-start limits, hole quality, thick AR preheat and postheat | shipped | standard | R39 |
+| `wire-welding` | `manufacturing` | Welding small wire to plate: joints, GTAW settings, filler, spring wire and why not to weld it, stainless care, tests and which code | shipped | standard | R39 |
+| `tool-steel-and-thick-plate-welding` | `manufacturing` | Repair welding of tool steel, welding thick AR and Hardox to 5 in, and preparing thermal-cut edges for welding | shipped | standard | R39 |
 | `linux` | `operations` | Administration and troubleshooting across distributions | shipped | standard | R15 |
 | `networking-security` | `operations` | Firewalls, segmentation, IDS, VPN, Wi-Fi, DNS | shipped | standard | R15 |
 | `docker-containers` | `operations` | Dockerfiles, Compose, hardening, registries | shipped | standard | R15 |
