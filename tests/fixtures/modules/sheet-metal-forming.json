@@ -1,14 +1,46 @@
 [
   {
-    "query": "TODO(new-skill) a request this module should answer",
+    "query": "Our supplier's 16 gauge 304 stainless measures 0.0595 but the CAD gauge table says 0.0625. Which one should the flat patterns use?",
     "should_trigger": true
   },
   {
-    "query": "TODO(new-skill) another one, worded differently",
+    "query": "Can I put a closed hem on 14 gauge galvannealed, or should it be a teardrop? And how many tons per foot will the flattening take?",
     "should_trigger": true
   },
   {
-    "query": "TODO(new-skill) a near miss another module takes",
+    "query": "How close to a bend line can I put a 3/8 hole in 12 ga cold rolled before it goes oval on the brake?",
+    "should_trigger": true
+  },
+  {
+    "query": "We're getting zinc flaking and a gray buildup on the dies when we bend G90 in a narrow vee. What should we change?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is it worth buying a folding machine instead of a second press brake for long 18 gauge stainless panels with protective film?",
+    "should_trigger": true
+  },
+  {
+    "query": "What die opening and tonnage per foot for 20 gauge mild steel on the brake, and what's the smallest flange I can bend?",
+    "should_trigger": true
+  },
+  {
+    "query": "Large flat 22 ga panels on our enclosure doors look wavy after forming. How do we stop the oil canning?",
+    "should_trigger": true
+  },
+  {
+    "query": "What's the minimum inside radius for bending 3/4 inch A572-50 plate parallel to the rolling direction?",
+    "should_trigger": false
+  },
+  {
+    "query": "What's the smallest diameter our 3-roll machine can roll 10 gauge into a cylinder, and how long are the flat ends?",
+    "should_trigger": false
+  },
+  {
+    "query": "How much tonnage does the turret need to punch 1/2 inch holes in 10 gauge stainless, and what die clearance?",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a SOLIDWORKS macro that exports every sheet metal flat pattern in an assembly to DXF.",
     "should_trigger": false
   }
 ]

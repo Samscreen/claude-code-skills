@@ -1,8 +1,8 @@
 # Sheet metal forming
 
-Read this for forming 10 to 22 gauge sheet on a press brake or folding machine: stainless and
-aluminum gauges, die and radius by gauge, force per foot, K-factor starting values, springback,
-hems, offsets, flanges, holes and reliefs, coating and finish damage, and oil canning.
+Read this for forming 10 to 22 gauge sheet on a press brake or folder: stainless and aluminum
+gauges, die, radius and force by gauge, K-factor, springback, hems, offsets, flanges, holes,
+reliefs, coating and finish damage, and oil canning.
 
 It covers cold-rolled and hot-rolled steel, G60 and G90 galvanized, galvannealed and 304
 stainless, about 0.135 in (3.4 mm) to 0.030 in (0.76 mm). The `plate-and-sheet-forming` module
@@ -20,12 +20,12 @@ to `plate-rolling`, and punching to `punching-and-perforating`.
 2. **Size the die by gauge, and know who allows smaller.** Start from Wilson's rule and chart
    (fact `sheet-wilson-chart`): 6t to 12 ga, 8t above. Mate stops at 6t; LVD allows 5t (fact
    `sheet-lvd-force`), and Wilson's metric chart lists a 4 mm (0.157 in) die for 20 ga. A smaller
-   die raises force and tightens the radius and the minimum flange.
+   die raises force and shrinks the radius and flange.
 3. **Rate force on the higher chart.** For 16 ga in a die near 1/2 in (12.7 mm), Wilson's
    imperial chart gives 3.6 tons/ft, LVD's formula about 4.1 at 450 MPa, Wilson's metric chart
    5.0 (read and computed). Rate brake and tools on the highest, scaled by the certificate's
-   tensile strength over the chart's basis, the square of the real decimal, and the material's
-   factor (fact `sheet-wilson-chart`): stainless takes half again as much.
+   tensile strength, the square of the real decimal and the material's factor (fact
+   `sheet-wilson-chart`).
 4. **Take the larger of the die's radius and the material's floor.** Air bending leaves about a
    sixth of V (facts `sheet-wilson-chart`, `sheet-conic-hole`). Cold-rolled commercial steel
    Type B bends flat on itself (fact `sheet-cc-cs`); annealed 304 has its own floor (fact
@@ -43,7 +43,7 @@ to `plate-rolling`, and punching to `punching-and-perforating`.
    flatten (fact `sheet-wila-hem`). A closed hem is a 180° bend at about 0t: commercial steel,
    and galvanized within its coating's limit. HSLA, 304 past its floor and heavy coatings take a
    teardrop or open hem; galvanneal an open hem, and it still powders. A crushed hem takes
-   several times the air bend's force (fact `sheet-wilson-shapes`): check the tool's thickness.
+   several times the air bend's force (fact `sheet-wilson-shapes`).
 8. **Make a 90° offset at least 4t high, or bend it open** (fact `sheet-wila-offset`). Both angles
    end obtuse, so Wilson warns the height comes out short: run a trial part.
 9. **Keep flanges and holes clear of the bend, and relieve its ends.** Minimum flange: the
@@ -57,8 +57,7 @@ to `plate-rolling`, and punching to `punching-and-perforating`.
 11. **Protect zinc from galling and powdering.** Zinc (GI) galls and flakes on die shoulders;
     galvanneal always powders a little, more with heavy coats or high iron (fact
     `sheet-gi-galvanneal`); zinc built up on the tools changes later bends. Use the widest die the
-    flange allows, polished shoulders, oiled sheet or film, and clean the dies on a schedule.
-    Inspect painted parts along the die line.
+    flange allows, polished shoulders, oiled sheet or film, and dies cleaned on a schedule.
 12. **Keep stainless off carbon steel, and its film in date.** Dedicate or clean the tools; iron
     left on the face rusts. Film lasts months (fact `sheet-imoa-film`): log its age. Urethane die
     film, a drape or a rotating die stops marking; a hem always marks (fact `sheet-wila-hem`).
@@ -78,7 +77,6 @@ to `plate-rolling`, and punching to `punching-and-perforating`.
 - **One tonnage chart, believed.** Charts differ by over a third for one die; tools rated on the low
   one break.
 - **A closed hem on HSLA, hard stainless or galvanneal.** It cracks or powders.
-- **A hole drawn 1t from the bend.** It pulls oval, and the blank is already cut.
 - **A K-factor from an AI answer or a CAD sample table.** Only strips from the shop's die settle it.
 
 ## Audit
@@ -101,8 +99,8 @@ Severity uses the standard's status words.
 
 - **The advice:** order stainless and aluminum by decimal, and model the certificate's.
 - **The reason:** two stainless tables are in use, and aluminum's gauge is another series.
-- **What others do, and why:** shops keep gauge names because buyers and the floor use them.
-- **What it costs:** a table per supplier, and a question on every quote.
+- **What others do, and why:** shops keep gauge names; buyers and the floor use them.
+- **What it costs:** a table per supplier.
 - **When to choose differently:** never on a purchase order or in CAD; on the floor, beside it.
 
 ### Force on the higher chart
@@ -120,14 +118,6 @@ Severity uses the standard's status words.
 - **What others do, and why:** shops close every hem because it looks finished.
 - **What it costs:** a teardrop or open hem, slightly thicker at the edge.
 - **When to choose differently:** commercial or drawing steel, and galvanized within its limit.
-
-### A folder for panels
-
-- **The advice:** fold long, thin, coated or finished panels; brake the rest.
-- **The reason:** a folder holds the part flat, ignores thickness and doesn't scratch.
-- **What others do, and why:** shops without one brake everything, with drapes and film.
-- **What it costs:** a second machine and its own radius tests.
-- **When to choose differently:** heavy gauges, small parts, acute bends and offsets.
 
 ## Facts
 
@@ -166,4 +156,3 @@ stated in our own words with a link.
 | 15 U.S.C. 206 | The US standard gauge | US federal law, public domain |
 | Wilson Tool, Wila, LVD, Mate, CONIC, RAS; IMOA, Cleveland-Cliffs, Alro, GalvInfo; SOLIDWORKS, PTC and Autodesk help, each linked under Facts | Dies, force, radii, hems, holes, folders; stainless, steel, gauges, zinc; reliefs and K | Copyright of each; own words, short quotes |
 | [Colorado School of Mines thesis](https://repository.mines.edu/server/api/core/bitstreams/96e47f69-4af9-4e91-bf48-4fe0eca37af3/content); [MCA](https://www.metalconstruction.org/index.php/online-education/oil-canning-in-metal-roof-and-metal-wall-systems); [U.S. Steel](https://www.ussteel.com/documents/40705/43746/Buckle+Resistant+Steel.pdf/8ef405f3-9360-ea31-1ce1-f67935df21e6) | Zinc on tools; oil canning and its remedies | Copyright of each; own words |
-| [ASTM A1011](https://store.astm.org/a1011_a1011m-25.html) | Named for hot-rolled radii; not read | Copyright ASTM; named only |

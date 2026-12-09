@@ -12,9 +12,10 @@ module takes the press brake, `structural-and-wear-plate` grade choice and heat 
 ## Rules
 
 1. **Know what the machine leaves flat.** A pyramid 3-roll can't prebend: bump the ends on a
-   press brake or add stock and trim. An initial-pinch 3-roll, for lighter work, prebends one end,
-   then the plate comes out to prebend the other; a double-pinch 3-roll prebends the leading end,
-   runs through, prebends the trailing end, then reverses (fact `roll-carell-pinch-types`). A
+   press brake or add stock and trim. An initial-pinch 3-roll suits lighter work, and the plate
+   comes out and goes back in to prebend its second end. A double-pinch 3-roll prebends the
+   leading end, runs through, prebends the trailing end, then reverses (fact
+   `roll-carell-pinch-types`). A
    variable-geometry 3-roll prebends both edges without removing the plate (fact
    `roll-faccin-variable-prebend`); a 4-roll keeps it pinched throughout. Fact `form-roll-flats`
    gives the light-duty flat. Near prebend capacity the flat runs larger, since the short lever
@@ -36,7 +37,7 @@ module takes the press brake, `structural-and-wear-plate` grade choice and heat 
    | 355 N/mm² | 0.598 in | 0.507 in | 0.359 in | 0.271 in | 0.267 in | 0.242 in |
    | 260 N/mm² | 0.512 in | 0.434 in | 0.307 in | 0.232 in | 0.228 in | 0.207 in |
 
-   One quench-and-tempered 370 HB grade's maker puts its force at about twice S355's (fact
+   One maker of a 370 HB wear grade puts its rolling force at about twice S355's (fact
    `roll-creusabro-rolling`).
 4. **Size the top roll for the loaded diameter, not the finished one.** The best 4-roll reaches
    1.1 times the top roll at reduced load (fact `roll-davi-4roll-min-dia`); fact
@@ -44,7 +45,7 @@ module takes the press brake, `structural-and-wear-plate` grade choice and heat 
    plate must be bent far tighter than it ends up.
 5. **Set the first pass from the springback relation, then log the result.** With radii to
    mid-thickness and x = R_loaded·Y/(E·t), R_loaded/R_final = 4x³ − 3x + 1 (E = 29,000 ksi,
-   elastic-perfectly-plastic). No set at all stays until the loaded diameter is below E·t/Y:
+   elastic-perfectly-plastic). The plate takes no set until the loaded diameter is below E·t/Y:
    about 97 in (2.46 m) for 1/2 in AR400F at 150 ksi. Loaded inside diameter, computed:
 
    | Plate, 1/2 in (12.7 mm) | Target 24 in (610 mm) | Target 48 in | Target 96 in |
@@ -58,7 +59,7 @@ module takes the press brake, `structural-and-wear-plate` grade choice and heat 
    loaded and finished diameters per grade and thickness.
 6. **Close AR shells from the open side, never past and back.** Roll in passes in one direction,
    each a little tighter. Rebending loses bendability (fact `roll-ssab-no-rebend`), and one mill
-   raises its radii by half for single-pass forming (fact `roll-bisalloy-rolling-radii`).
+   raises its radii by half for single-pass pressing (fact `roll-bisalloy-rolling-radii`).
    Mild-steel shops roll a little tight because shells open in handling; on AR plate, don't.
 7. **Keep the loaded radius above the mill's minimum, and roll with the grain.** The tightest
    strain is at the loaded radius, and mill radii cover rolling (facts
@@ -72,8 +73,8 @@ module takes the press brake, `structural-and-wear-plate` grade choice and heat 
    get weld preparation. No mill gives a rule for perforated AR plate: roll a perforated coupon
    to the loaded radius first.
 9. **Roll AR plate warm.** SSAB AR235 at 68 °F (20 °C) or warmer (fact `form-ar235-radius`),
-   one AR maker 20 to 100 °C (68 to 212 °F), another above 10 °C (50 °F). Let yard plate warm up
-   in winter. Heat to ease rolling only within the `structural-and-wear-plate` module's limits.
+   one AR maker 20 to 100 °C (68 to 212 °F) (fact `roll-bisalloy-rolling-radii`), another above
+   10 °C (50 °F) (fact `roll-creusabro-rolling`). Let yard plate warm up in winter. Heat to ease rolling only within the `structural-and-wear-plate` module's limits.
 10. **Develop cones on mean diameters, and derate.** With mean end diameters D and d and height
     H: slant s = √(H² + ((D − d)/2)²), outer radius R = s·D/(D − d), inner R − s, sweep
     180°·D/R. Tilt the rolls within the machine's limit (fact `roll-davi-cone-tilt`), push the
@@ -85,15 +86,15 @@ module takes the press brake, `structural-and-wear-plate` grade choice and heat 
     otherwise put a tolerance on the drawing. Large thin shells sag under their own weight:
     support them overhead.
 12. **Guard the nip, and stand to the side.** OSHA lists forming rolls for point-of-operation
-    guarding (fact `roll-osha-forming-rolls`); in-running nips cause the amputations (fact
-    `roll-osha-3170-nip`). Use infeed guards, a trip bar or cable, reachable stops, jog feeding,
+    guarding (fact `roll-osha-forming-rolls`); in-running nips are the most common amputation
+    hazard (fact `roll-osha-3170-nip`). Use infeed guards, a trip bar or cable, reachable stops, jog feeding,
     one control station live, lockout to clear, and no gloves at the nip. AR plate stores
     energy: nobody in front of, behind or under it.
 
 ### Minimum inside radius by grade
 
 R/t across / along rolling (across: bend line perpendicular to rolling). Mill pages only; Hardox
-values are punch radii, and the bend can end tighter. Blank: not published.
+values are punch radii, and the bend can end tighter. Blank: not published or not made.
 
 | Grade (fact) | 1/4 in (6.4 mm) | 1/2 in (12.7 mm) | 3/4 in (19 mm) | 1 in (25.4 mm) |
 |---|---|---|---|---|
@@ -112,7 +113,7 @@ values are punch radii, and the bend can end tighter. Blank: not published.
 | AlgoTuf 500 (`roll-algoma-radius`) | 10 / | 10 / | 10 / | |
 | Hardox 500 (`form-hardox-radius`) | 3.5 / 4.5 | 4 / 4.5 | 4.5 / 5 | 5.5 / 6 |
 
-One class spans 3t to 10t at 1/2 in, so take the radius from the mill on the certificate.
+AR500 at 1/2 in runs from 4t to 10t by mill: take the radius from the mill on the certificate.
 
 ## Mistakes
 
@@ -137,7 +138,7 @@ Severity uses the standard's status words.
 | Loaded radius | Loaded R/t under the mill's minimum | `BLOCKER` | Larger diameter or a more formable grade |
 | Grain | No rolling-direction note on a rolled AR part | `GAP` | Note the rolling direction round the shell |
 | Rims | No grinding note on AR or A514 rims | `GAP` | Grind and round the rims full length |
-| Over-rolling | AR rolled tight and opened back | `RISK` | Close from the open side in passes |
+| Over-rolling | AR rolled tight and opened back | `GAP` | Close from the open side in passes |
 | Flats | No trim stock or prebend for the flat ends | `DRIFT` | Prebend, or add stock and trim |
 | Guarding | Unguarded infeed nip or no trip device | `BLOCKER` | Guard, trip bar, jog feeding |
 
@@ -194,7 +195,7 @@ Values from makers, mills and OSHA, named above by ID. Checked 2026-12-09.
 | `roll-algoma-radius` | AlgoTuf 400F 3t across, 4t along to 0.787 in (20 mm), 6t over; 450F 6t, 8t over; 500 at least 10t to 0.787 in | [Algoma](https://www.algoma.com/wp-content/uploads/2025/09/Heat-Treated-Steel-Plate-6-1.pdf) | "forming of AlgoTuf 500 is not recommended" | 2026-12-09 | 2027-12-09 |
 | `roll-hardox450-radius` | Hardox 450 punch R/t across / along: 3.0 / 3.5 under 8 mm, 3.5 / 4.5 to 20 mm, 4.5 / 5.0 over | [SSAB](https://www.ssab.com/-/media/files/en/hardox/bending-hardox-wear-plate-105-en-v3-2024.pdf) | "R/t stands for punch radius (R) divided by sheet thickness (t)." | 2026-12-09 | 2027-12-09 |
 | `roll-osha-forming-rolls` | 29 CFR 1910.212 lists forming rolls for point-of-operation guarding | [OSHA](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.212/) | "Forming rolls and calenders" | 2026-12-09 | 2027-12-09 |
-| `roll-osha-3170-nip` | In-running nips are the main amputation hazard on roll-bending machines | [OSHA 3170](https://www.osha.gov/sites/default/files/publications/OSHA3170.pdf) | "point of operation hazards created by in-running nip points" | 2026-12-09 | 2027-12-09 |
+| `roll-osha-3170-nip` | In-running nips are the most common amputation hazard on roll-bending machines | [OSHA 3170](https://www.osha.gov/sites/default/files/publications/OSHA3170.pdf) | "point of operation hazards created by in-running nip points" | 2026-12-09 | 2027-12-09 |
 
 ## Sources
 

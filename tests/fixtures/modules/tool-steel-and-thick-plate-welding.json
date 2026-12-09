@@ -1,14 +1,46 @@
 [
   {
-    "query": "TODO(new-skill) a request this module should answer",
+    "query": "We need to weld up a chipped corner on a hardened D2 blanking die. What preheat keeps it from cracking without softening the die?",
     "should_trigger": true
   },
   {
-    "query": "TODO(new-skill) another one, worded differently",
+    "query": "Is 312 rod OK as a buffer layer under a build-up on an H13 forging die, or should I use something else?",
     "should_trigger": true
   },
   {
-    "query": "TODO(new-skill) a near miss another module takes",
+    "query": "What preheat and max interpass do I need to butt weld 3 inch Hardox 500, and is there even room between them?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can Hardox 600 at 40 mm be welded with E7018, or does it need stainless filler?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our prehard 4140 press brake die cracked. Can we weld it and stress relieve at 1200 F like we do on structural parts?",
+    "should_trigger": true
+  },
+  {
+    "query": "We get porosity welding bevels cut on the air plasma table from 1-1/2 inch AR plate. How much do we grind off first?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should we wait and check oxyfuel-cut bevels on 2.5 inch AR450 for cracks before we weld them?",
+    "should_trigger": true
+  },
+  {
+    "query": "Do I need a PQR to weld 1/2 inch AR400 liners to an A36 frame under D1.1?",
+    "should_trigger": false
+  },
+  {
+    "query": "Which tool steel should we buy for a shear blade, A2 or D2, and what hardness should we temper it to?",
+    "should_trigger": false
+  },
+  {
+    "query": "What chromium carbide hardfacing wire should we run on a bucket lip, and how many layers?",
+    "should_trigger": false
+  },
+  {
+    "query": "What oxyfuel preheat and cut speed should we use on 3 inch Hardox 450 to avoid edge cracks?",
     "should_trigger": false
   }
 ]
