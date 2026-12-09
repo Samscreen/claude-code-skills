@@ -6,6 +6,8 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.54] - 2026-12-09
+
 ### Added
 
 - `manufacturing`' nine modules from R39: `spring-wire`, `tool-steel-tooling`, `plate-rolling`,

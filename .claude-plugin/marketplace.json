@@ -10,7 +10,7 @@
       "source": "./skills",
       "strict": false,
       "description": "Repository setup and audit: the PROJECT-BOOTSTRAP-AND-AUDIT standard as a skill.",
-      "version": "0.1.53",
+      "version": "0.1.54",
       "author": {
         "name": "Samscreen"
       },
@@ -25,7 +25,7 @@
       "source": "./skills",
       "strict": false,
       "description": "Engineering practice: writing, testing and securing code, laying out projects, SQL and databases, Git, pull requests, CI and releases, running systems and reading their logs, interfaces people use, how interfaces and charts look, business documents written from code, the people in a plan and its solver, agents that review each other, metal fabrication from plate to weld, and the house style for prose and Markdown.",
-      "version": "0.1.53",
+      "version": "0.1.54",
       "author": {
         "name": "Samscreen"
       },
@@ -54,7 +54,7 @@
       "source": "./skills",
       "strict": false,
       "description": "The owner's own skills, outside work: running Windows games on Linux with Proton, Steam and handheld PCs.",
-      "version": "0.1.53",
+      "version": "0.1.54",
       "author": {
         "name": "Samscreen"
       },
