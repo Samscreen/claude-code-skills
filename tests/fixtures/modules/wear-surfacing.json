@@ -1,0 +1,46 @@
+[
+  {
+    "query": "Our chute liners keep wearing through. Should we switch to chromium carbide overlay plate, hardface the AR400, or go to rubber? The material is wet sand and gravel under 1 inch.",
+    "should_trigger": true
+  },
+  {
+    "query": "The CCO plate we received is covered in cracks across the weld beads. Is that a reject, or is it normal?",
+    "should_trigger": true
+  },
+  {
+    "query": "One vendor quotes 600 BHN overlay and another 58-62 HRC. How do I compare them, and what should the G65 number be?",
+    "should_trigger": true
+  },
+  {
+    "query": "What do I put on a purchase order for chromium carbide overlay plate so we get what we paid for?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I hardface a manganese crusher hammer without cracking it, and how many layers of chromium carbide wire can I put on?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can we bend 3/8 on 3/8 overlay plate in the press brake, and which side should we plasma cut it from?",
+    "should_trigger": true
+  },
+  {
+    "query": "Do I need a buffer layer before running open-arc hardfacing wire on AR plate, and what AWS class should the wire be?",
+    "should_trigger": true
+  },
+  {
+    "query": "What's the difference between AR400 and AR500 plate, and which one should we stock for truck bed liners?",
+    "should_trigger": false
+  },
+  {
+    "query": "What preheat do I need for a full-penetration butt weld on 2 inch A572 Grade 50 with E7018?",
+    "should_trigger": false
+  },
+  {
+    "query": "What open area does a woven wire screen with 1/2 inch openings and 0.148 inch wire have?",
+    "should_trigger": false
+  },
+  {
+    "query": "What plasma cutting speed should we use on 1/2 inch mild steel at 200 A?",
+    "should_trigger": false
+  }
+]

@@ -1,6 +1,6 @@
 ---
 name: user-experience
-description: "How a desktop, web or command-line program behaves for its user: platform patterns, status, dialogs, settings, GUI tests, what users report. Read it before building, reviewing or testing an interface, and before answering any question about one."
+description: "How a desktop, web or command-line program behaves for its user: platform patterns, status, dialogs, settings, help, wall displays, GUI tests, feedback. Read it before building, reviewing or testing an interface, and before any question about one."
 license: Apache-2.0
 metadata:
   reviewed: "2026-11-16"
@@ -13,11 +13,12 @@ metadata:
 How a program behaves for the person using it: what a current interface on its platform is
 built from, whether its status is current, whether its windows and dialogs appear when they
 should and nowhere else, whether its settings are easy to find and mean one thing each, how a
-command-line program serves people and scripts, how to test all of that, and how to learn what's
-wrong once people use it. It serves power-user programs as well
+command-line program serves people and scripts, how people learn it and find help, how a screen
+nobody touches stays readable and true, how to test all of that, and how to learn what's wrong
+once people use it. It serves power-user programs as well
 as simple ones: it never trades away a useful option to make a screen shorter. How the interface
-looks (themes, palettes, charts) belongs to `visual-design`, the accessibility basics to
-`coding`'s `html-coding` (a full module is planned in `visual-design`), and what people do
+looks (themes, palettes, charts) belongs to `visual-design`, accessibility to its `accessibility`
+module, with the HTML basics in `coding`'s `html-coding`, and what people do
 at work around a program to `human-factors`; the code itself to `coding`, and general test
 design to `testing`.
 
@@ -38,6 +39,8 @@ the one that fits before answering.
 5. **Prefer undo to a confirmation dialog** for anything that can be undone.
 6. **Check behavior by running the program,** or with a test that drives it. Reading the code
    finds candidates; it can't show timing, stacking or focus.
+7. **Easy to use comes first, with help where people need it.** How to build that help is
+   `user-help`'s; read it for any question on labels, hints, tooltips, onboarding or help files.
 
 ## Modules
 
@@ -53,6 +56,8 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`feedback-loop`](references/feedback-loop.md) | Learning what's wrong once people use a program, and fixing it safely: in-app reports, GitHub issue forms filled from the app, crash reports and symbols, usage data only with consent, severity apart from priority, views apart from state, screenshot tests, and internal tools on a local network |
 | [`interface-patterns`](references/interface-patterns.md) | What a current interface is built from: each platform's design language and toolkit at a supported release, stock components first, one component per pattern, layout by window width, dense power-user screens, forms, their errors and values the program corrects, and loading, empty and failed states |
 | [`command-line-interfaces`](references/command-line-interfaces.md) | Command-line programs for people and scripts: POSIX and GNU option syntax, help and version, stdout against stderr, machine-readable output, color and NO_COLOR, prompts only on a terminal, dry runs and quiet mode, secrets kept off flags, and argument parsers per language |
+| [`user-help`](references/user-help.md) | Help that makes a program easy to learn: labels and hint text first, placeholders, tooltips and info buttons and their accessibility limits, errors that link to the exact help topic, first-run tours against help in context, empty states that teach, task-based help topics, F1 and Help menus on Windows, macOS, GNOME and KDE, help versioned with the release, and measuring whether help works |
+| [`wall-displays`](references/wall-displays.md) | Screens read from across a room and never touched, such as a status board on a TV: text sized by viewing distance, fitting every likely resolution and scaling without scrolling, no hover-only meaning, a key for every color and mark, calm status and alarms, data age and what to show when the source is down, and kiosk mode that comes back after a reboot (Windows Assigned Access, ChromeOS, Raspberry Pi OS) |
 
 ## When something here is wrong
 

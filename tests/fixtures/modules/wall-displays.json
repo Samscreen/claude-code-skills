@@ -1,0 +1,45 @@
+[
+  {
+    "query": "We're putting our production status page on a 55-inch TV at the end of the shop floor. How big does the text need to be for people to read it from about 8 meters away?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our office dashboard on the wall TV only shows half the rows on some screens and the units are in tooltips. How should a board nobody touches be laid out?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I set up a Windows PC so it boots straight into Edge full screen on our status board and comes back by itself after a power cut?",
+    "should_trigger": true
+  },
+  {
+    "query": "When the database goes down, our wall display keeps showing the last numbers like nothing happened. What should a status board show when its data is stale?",
+    "should_trigger": true
+  },
+  {
+    "query": "Review this control room dashboard: it flashes red for every warning, has a seconds countdown in the corner and color dots with no key.",
+    "should_trigger": true
+  },
+  {
+    "query": "Raspberry Pi or ChromeOS for a kiosk that shows a web dashboard on a TV all day? Worried about burn-in and auto-login.",
+    "should_trigger": true
+  },
+  {
+    "query": "The orders board on the TV in our front office reloads every minute and goes white for a second. How do I refresh it without the flicker?",
+    "should_trigger": true
+  },
+  {
+    "query": "My desktop app's status bar says Passed while the next job is running. What else should a usability review look for?",
+    "should_trigger": false,
+    "note": "usability-review"
+  },
+  {
+    "query": "Pick a color palette for the charts on our dashboard that works in dark mode and for color-blind users.",
+    "should_trigger": false,
+    "note": "data-visualization"
+  },
+  {
+    "query": "Our web app shows a blank page while the table loads and when the API fails. Skeleton or spinner, and what should the empty state say?",
+    "should_trigger": false,
+    "note": "interface-patterns"
+  }
+]

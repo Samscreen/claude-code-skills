@@ -1,9 +1,9 @@
 ---
 name: agent-engineering
-description: "AI agents and models: AGENTS.md and CLAUDE.md, hooks, Agent Skills, prompt injection and permissions, local or hosted models, agents reviewing each other. Read it before setting up, securing or choosing them, and before any question about them."
+description: "AI agents: AGENTS.md and CLAUDE.md, hooks, Agent Skills, prompt injection, local or hosted models, agents reviewing each other. Read it before setting them up, before any question about them, and for a session report: who you are and your skills."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-01"
+  reviewed: "2026-12-09"
 ---
 
 # Agent engineering
@@ -46,6 +46,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`model-choice`](references/model-choice.md) | Choosing a local or hosted model for a task, what each provider keeps and for how long, health data and BAAs, open-weight licenses, sizing GPU memory for a local model, running Ollama, llama.cpp or vLLM safely, and routing between local and hosted models |
 | [`agent-harness`](references/agent-harness.md) | Building an agent on LangGraph, the Claude Agent SDK or the OpenAI Agents SDK: step and spending limits, a verifier gating the loop and how many repairs help, durable state, a person approving a step, and several agents working at once |
 | [`multimodal-pipelines`](references/multimodal-pipelines.md) | Speech, images, documents or video into a model, or a reply spoken aloud: transcription, vision limits and image tokens, OCR, frames and timestamps from video, text to speech, and the licenses and privacy of each |
+| [`session-reports`](references/session-reports.md) | A "session report": one copy-and-paste block naming the session, model, harness and repository, each skill set with its version, what loaded and didn't, findings and work, the same on every surface |
 
 ## When something here is wrong
 

@@ -1,0 +1,26 @@
+[
+  {
+    "query": "A German vendor's drawing calls a weld 'a5 Kehlnaht'. What leg size is that in our terms?",
+    "should_trigger": true
+  },
+  {
+    "query": "What's the difference between G60 and G90 galvanized, and what does galvannealed mean?",
+    "should_trigger": true
+  },
+  {
+    "query": "Define open area, pitch and bar for perforated plate, and what IPA means on a spec sheet.",
+    "should_trigger": true
+  },
+  {
+    "query": "Our shop says 'burn file' and 'AR400'; map those onto the standard terms for our glossary.",
+    "should_trigger": true
+  },
+  {
+    "query": "Write a SOLIDWORKS macro that exports every flat pattern to DXF.",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a BPM in Epicor Kinetic that blocks a part revision approval without a drawing attachment.",
+    "should_trigger": false
+  }
+]

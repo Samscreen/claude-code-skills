@@ -1,0 +1,46 @@
+[
+  {
+    "query": "How many tons does it take to punch a 1/4 inch hole in 10 gauge 304 stainless on our turret, and how much margin should I leave on the press?",
+    "should_trigger": true
+  },
+  {
+    "query": "What die clearance should I order for punching 3/16 galvanized sheet, and is it total or per side?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our perforated screen panels come off the turret bowed like a potato chip. What hit order or setup stops that?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can we punch 1/4 inch AR235 on the ironworker, and how small a hole can I go?",
+    "should_trigger": true
+  },
+  {
+    "query": "The punch keeps galling up on galvanized sheet and the burrs are getting big. What do I change?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is it OK to punch the bolt holes in a vibrating screen frame plate and then hot-dip galvanize it, or should they be drilled?",
+    "should_trigger": true
+  },
+  {
+    "query": "How close to the edge and to each other can I put punched holes in 12 gauge cold-rolled?",
+    "should_trigger": true
+  },
+  {
+    "query": "What open area do 1/2 inch round holes on 11/16 inch staggered centers give in perforated plate?",
+    "should_trigger": false
+  },
+  {
+    "query": "Which tool steel should we buy for new punches and dies, D2 or A2?",
+    "should_trigger": false
+  },
+  {
+    "query": "What amperage and cut speed should I run on the plasma for 1/4 inch mild steel?",
+    "should_trigger": false
+  },
+  {
+    "query": "What inside bend radius and V-die opening do I need for 10 gauge 304 on the press brake?",
+    "should_trigger": false
+  }
+]

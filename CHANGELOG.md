@@ -12,6 +12,80 @@ Notable changes to this repository. The format follows
   `AGENTS.md`, `CLAUDE.md` and workflows included; only a change to the merge rules themselves
   stays the owner's.
 
+## [0.1.54] - 2026-12-09
+
+### Added
+
+- `manufacturing`' nine modules from R39: `spring-wire`, `tool-steel-tooling`, `plate-rolling`,
+  `sheet-metal-forming`, `punching-and-perforating`, `plastics-forming`,
+  `cutting-process-settings`, `wire-welding` and `tool-steel-and-thick-plate-welding`.
+
+## [0.1.53] - 2026-12-09
+
+### Added
+
+- `agent-engineering`' `session-reports`: what a session prints for "session report". One fixed
+  block, the same on claude.ai and in Claude Code: the session, model, harness and repository;
+  each skill set named by its source, with its declared version, what loaded and what shipped
+  but didn't; findings; and the work, if any. Values are read, never inferred, and no private
+  identifiers are printed.
+
+### Fixed
+
+- `manufacturing`' `plate-and-sheet-forming` limits "never rebend" to plate, and says folding
+  machines and hooks bent in wire cloth are outside it; `screen-media` says the same, so the
+  plate rule no longer reads as applying to wire hooks.
+- `screen-media` puts the loss of spring temper on the weld's heat and the anneal that follows it,
+  not on the preheat, which spring makers' own stress relief matches.
+
+## [0.1.52] - 2026-12-07
+
+### Added
+
+- `manufacturing`, a new skill, with its first module, `manufacturing-terms`: a glossary of
+  fabrication and manufacturing terms in thirteen domains, each entry with its US and
+  international standard, metric and foreign names, traps and a free source, and
+  `scripts/glossary.py` to find, show and check terms and to check a company's map onto them.
+- `manufacturing`' six practice modules: `structural-and-wear-plate` (choosing and specifying
+  A36, A572-50, A514 and abrasion-resistant plate and its brands), `plate-cutting-and-machining`
+  (thermal cutting, the heat-affected edge, cut quality, drilling and machining hard plate),
+  `plate-and-sheet-forming` (bending and rolling, radii and die openings, force, springback, K-factor
+  tests and galvanized gauges), `welding-procedures` (codes, WPS and PQR, preheat, heat input,
+  filler and hydrogen, dissimilar joints and fatigue), `wear-surfacing` (hardfacing, overlay plate
+  and liners) and `screen-media` (woven wire, perforated plate, hooks, deck tension and field
+  trials).
+
+### Changed
+
+- `git-workflows`' `tests.yml` template pins `astral-sh/setup-uv` v10.4.2 by its commit, up from
+  v10.4.0.
+
+## [0.1.51] - 2026-12-05
+
+### Added
+
+- `user-experience`' `user-help`: help that makes a program easy to learn. The interface explains
+  itself first and a label that needs a tooltip is the wrong label; hint text, placeholders,
+  tooltips and info buttons and their accessibility limits; errors that link to the one help
+  topic; teaching in context over first-run tours; empty states that teach; task-based help
+  topics; each platform's F1 and Help menu; help versioned and shipped with the release; and
+  measuring whether help works.
+- `user-experience`' `wall-displays`: screens read from across a room and never touched. Text
+  sized by viewing distance, fitting every likely resolution and scaling without scrolling, no
+  hover-only meaning, a key for every coded mark, calm status and alarms, data age and what to
+  show when the source is down, and kiosk mode that comes back after a reboot.
+- `visual-design`' `accessibility`: WCAG 2.2 AA as the target, WCAG 3.0's draft status, the ADA
+  Title II rule's extended dates, the European Accessibility Act with EN 301 549, Section 508,
+  ARIA's first rule and the APG patterns, keyboard, focus, contrast themes, motion and reflow,
+  desktop accessibility APIs, screen readers, automated checkers and what they miss, and
+  accessible documents.
+
+### Changed
+
+- `user-experience` adds a seventh rule for every module: easy to use comes first, with help where
+  people need it. `visual-design` adds one: every interface is built to be usable by everyone. Both descriptions name the new coverage, and five modules that
+  called accessibility planned now name the module.
+
 ## [0.1.50] - 2026-12-03
 
 ### Added

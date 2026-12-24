@@ -676,7 +676,7 @@ All read 2026-12-04.
 |---|---|---|
 | P-UG10 | Epicor, *Epicor ERP User Guide, Application Part One*, 10.0.700 (2014): Engineering chapter (third-party copy) | https://www.ssh.com.mx/ftp_fiel/EPICOR%20Manuales/EpicorApplication_UserGuide_Part1of2_100700.pdf |
 | P-RG600 | Epicor, *Epicor ERP 10.2.600 Release Guide* (October 2019), "Cloud Storage for Documents" (partner copy) | https://encompass-inc.com/wp-content/uploads/2020/11/Epicor-ERP-10.2.600-Release-Guide.pdf |
-| P-RESTG | Epicor, *Kinetic REST Services Guide v.1*, 2022.2 (January 2023): License and SessionInfo headers (third-party copy) | https://www.scribd.com/document/648378599/REST-Services-Version-1-2022-2 |
+| P-RESTG | Epicor, *Kinetic REST Services Guide v.1*, 2022.2 (January 2023): License and SessionInfo headers (third-party copy) | copy of an Epicor REST services guide on a document-sharing site, read but not linked |
 | P-CLOUDFAQ | Epicor, *Kinetic in the Public Cloud Buyer Guide FAQ* (2021-07-03), documentation and EpicWeb sections (partner copy) | https://content.encompass-inc.com/hubfs/Epicor-ERP-Cloud-Buyer-QA-ENS%20(1).pdf?hsLang=en |
 | P-PDM | Epicor, Kinetic Product Management (document control, CAD and PLM, configuration) | https://www.epicor.com/en-us/products/enterprise-resource-planning-erp/kinetic/product-data-management/ |
 | P-REST | Epicor, Open REST API | https://www.epicor.com/en-us/products/enterprise-resource-planning-erp/kinetic/tools-and-technology/open-rest-api/ |

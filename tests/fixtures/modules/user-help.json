@@ -1,0 +1,49 @@
+[
+  {
+    "query": "Our desktop app has no help at all. Where should help live: tooltips, an F1 help file, a website? What do people actually use?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is it OK to put the date format in the placeholder of the input box instead of under the label?",
+    "should_trigger": true
+  },
+  {
+    "query": "Half our toolbar buttons explain themselves only in tooltips. Is that a problem for keyboard users, and what should go in a tooltip anyway?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should my app show a walkthrough tour the first time it opens, or is there a better way to teach new users?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our error dialog says 'Learn more' and opens the help home page. How should errors link to help?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I wire up F1 and the Help menu so they open the user guide on Windows, macOS and GNOME?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our user guide screenshots are three versions old and describe menus that were renamed. How do we keep the help in step with each release?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I tell whether our help center is actually working for users? We have search logs and support tickets.",
+    "should_trigger": true
+  },
+  {
+    "query": "What should my CLI print for --help, and should it go to stdout or stderr?",
+    "should_trigger": false,
+    "note": "command-line-interfaces"
+  },
+  {
+    "query": "The form shows only the first error per save. Where should validation messages go, and should I validate on blur?",
+    "should_trigger": false,
+    "note": "interface-patterns"
+  },
+  {
+    "query": "Should our project's developer docs use MkDocs or Sphinx, and how do I check the links in CI?",
+    "should_trigger": false,
+    "note": "documentation"
+  }
+]

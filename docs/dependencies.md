@@ -1,6 +1,6 @@
 # Dependency map
 
-What `claude-code-skills` 0.1.50 is built from, runs on and relies on: the
+What `claude-code-skills` 0.1.54 is built from, runs on and relies on: the
 plugins it ships, the languages it's written in, its runtimes and tools, every package
 at its exact version, the GitHub Actions it pins, the services it uses, and the sources
 its skills' facts cite.
@@ -16,30 +16,31 @@ freshness run and the release workflow both run it.
 
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
-| `standards` | 0.1.50 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
-| `engineering` | 0.1.50 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-01 |
-| `engineering` | 0.1.50 | Apache-2.0 | `architecture` | reviewed 2026-12-03 |
-| `engineering` | 0.1.50 | Apache-2.0 | `business-apps` | reviewed 2026-12-03 |
-| `engineering` | 0.1.50 | Apache-2.0 | `coding` | reviewed 2026-12-03 |
-| `engineering` | 0.1.50 | Apache-2.0 | `data` | reviewed 2026-12-03 |
-| `engineering` | 0.1.50 | Apache-2.0 | `git-workflows` | reviewed 2026-11-30 |
-| `engineering` | 0.1.50 | Apache-2.0 | `house-style` | reviewed 2026-11-30 |
-| `engineering` | 0.1.50 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
-| `engineering` | 0.1.50 | Apache-2.0 | `operations` | reviewed 2026-12-03 |
-| `engineering` | 0.1.50 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-11-16 |
-| `engineering` | 0.1.50 | Apache-2.0 | `security` | reviewed 2026-11-30 |
-| `engineering` | 0.1.50 | Apache-2.0 | `testing` | reviewed 2026-11-30 |
-| `engineering` | 0.1.50 | Apache-2.0 | `user-experience` | reviewed 2026-11-16 |
-| `engineering` | 0.1.50 | Apache-2.0 | `visual-design` | reviewed 2026-11-16 |
-| `personal` | 0.1.50 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
+| `standards` | 0.1.54 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
+| `engineering` | 0.1.54 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-09 |
+| `engineering` | 0.1.54 | Apache-2.0 | `architecture` | reviewed 2026-12-03 |
+| `engineering` | 0.1.54 | Apache-2.0 | `business-apps` | reviewed 2026-12-03 |
+| `engineering` | 0.1.54 | Apache-2.0 | `coding` | reviewed 2026-12-03 |
+| `engineering` | 0.1.54 | Apache-2.0 | `data` | reviewed 2026-12-03 |
+| `engineering` | 0.1.54 | Apache-2.0 | `git-workflows` | reviewed 2026-11-30 |
+| `engineering` | 0.1.54 | Apache-2.0 | `house-style` | reviewed 2026-11-30 |
+| `engineering` | 0.1.54 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
+| `engineering` | 0.1.54 | Apache-2.0 | `manufacturing` | reviewed 2026-12-09 |
+| `engineering` | 0.1.54 | Apache-2.0 | `operations` | reviewed 2026-12-03 |
+| `engineering` | 0.1.54 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-11-16 |
+| `engineering` | 0.1.54 | Apache-2.0 | `security` | reviewed 2026-11-30 |
+| `engineering` | 0.1.54 | Apache-2.0 | `testing` | reviewed 2026-11-30 |
+| `engineering` | 0.1.54 | Apache-2.0 | `user-experience` | reviewed 2026-11-16 |
+| `engineering` | 0.1.54 | Apache-2.0 | `visual-design` | reviewed 2026-11-16 |
+| `personal` | 0.1.54 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
 
 ## Languages
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 281 |
-| JSON | 116 |
-| Python | 66 |
+| Markdown | 333 |
+| JSON | 137 |
+| Python | 68 |
 | YAML | 25 |
 | Shell | 4 |
 | TOML | 2 |
@@ -54,7 +55,7 @@ freshness run and the release workflow both run it.
 | Go | 1.27 | `.github/workflows/ci.yml`, `.github/workflows/prose.yml` | — |
 | Node.js | 26 | `.github/workflows/ci.yml` | — |
 | gitleaks | v8.30.1 | `.github/workflows/ci.yml` | — |
-| uv | 0.13.10 | `.github/workflows/ci.yml`, `.github/workflows/freshness.yml`, `.github/workflows/release.yml` | — |
+| uv | 0.13.12 | `.github/workflows/ci.yml`, `.github/workflows/freshness.yml`, `.github/workflows/release.yml` | — |
 | vale | v3.29.0 | `.github/workflows/prose.yml` | — |
 
 ## Python packages
@@ -108,7 +109,7 @@ package.json
 | `actions/setup-go` | v7.1.0 | `d8cbb8045d7f43706b9177cceb36c1f91a6644d5` | `.github/workflows/ci.yml`, `.github/workflows/prose.yml` |
 | `actions/setup-node` | v7.1.0 | `949feb2413d6458794dcd2491c4babbbce0c15c1` | `.github/workflows/ci.yml` |
 | `actions/upload-artifact` | v7.0.2 | `cf430e030ddbb5b0abf93d22962f4752f3646cd9` | `.github/workflows/release.yml` |
-| `astral-sh/setup-uv` | v10.4.0 | `1db35dd8eee11c5894872e0b383ae6c406cf738d` | `.github/workflows/ci.yml`, `.github/workflows/freshness.yml`, `.github/workflows/release.yml` |
+| `astral-sh/setup-uv` | v10.4.2 | `36300bab3f61b84e19f32b6bd26b7897f3c7e951` | `.github/workflows/ci.yml`, `.github/workflows/freshness.yml`, `.github/workflows/release.yml` |
 
 ## Services
 
@@ -132,7 +133,7 @@ again.
 | Skill | Source | Facts |
 |---|---|---|
 | `project-bootstrap-and-audit` | no dated facts | — |
-| `agent-engineering` | code.claude.com | 30 |
+| `agent-engineering` | code.claude.com | 34 |
 | `agent-engineering` | arxiv.org | 14 |
 | `agent-engineering` | raw.githubusercontent.com | 11 |
 | `agent-engineering` | platform.claude.com | 7 |
@@ -493,6 +494,87 @@ again.
 | `human-factors` | www.ri.cmu.edu | 1 |
 | `human-factors` | www.scielo.br | 1 |
 | `human-factors` | www.sciencedirect.com | 1 |
+| `manufacturing` | www.ssab.com | 52 |
+| `manufacturing` | store.astm.org | 20 |
+| `manufacturing` | www.hypertherm.com | 12 |
+| `manufacturing` | www.uddeholm.com | 11 |
+| `manufacturing` | www.mate.com | 9 |
+| `manufacturing` | www.iso.org | 8 |
+| `manufacturing` | crucible.com | 7 |
+| `manufacturing` | pubs.aws.org | 6 |
+| `manufacturing` | www.hobartbrothers.com | 6 |
+| `manufacturing` | www.lincolnelectric.com | 6 |
+| `manufacturing` | www.twi-global.com | 6 |
+| `manufacturing` | www.wilatooling.com | 6 |
+| `manufacturing` | www.imoa.info | 5 |
+| `manufacturing` | www.osha.gov | 5 |
+| `manufacturing` | esab.com | 4 |
+| `manufacturing` | www.algoma.com | 4 |
+| `manufacturing` | www.simona.de | 4 |
+| `manufacturing` | blog-oh.haverboecker.com | 3 |
+| `manufacturing` | d2mw1gqvnic7hf.cloudfront.net | 3 |
+| `manufacturing` | galvanizeit.org | 3 |
+| `manufacturing` | www.buildusingsteel.org | 3 |
+| `manufacturing` | www.davi.com | 3 |
+| `manufacturing` | www.galvinfo.com | 3 |
+| `manufacturing` | www.iperf.org | 3 |
+| `manufacturing` | www.ssina.com | 3 |
+| `manufacturing` | wwwassets.e-ci.com | 3 |
+| `manufacturing` | xnet.hypertherm.com | 3 |
+| `manufacturing` | account.aisc.org | 2 |
+| `manufacturing` | help.solidworks.com | 2 |
+| `manufacturing` | wdmrolls.com | 2 |
+| `manufacturing` | www.aws.org | 2 |
+| `manufacturing` | www.bisalloy.com | 2 |
+| `manufacturing` | www.cmc.com | 2 |
+| `manufacturing` | www.deistermachine.com | 2 |
+| `manufacturing` | www.jfe-steel.co.jp | 2 |
+| `manufacturing` | www.jstage.jst.go.jp | 2 |
+| `manufacturing` | www.komasheets.com | 2 |
+| `manufacturing` | www.law.cornell.edu | 2 |
+| `manufacturing` | www.majorflexmat.com | 2 |
+| `manufacturing` | www.metso.com | 2 |
+| `manufacturing` | amiresources.arcelormittal.com | 1 |
+| `manufacturing` | bssa.org.uk | 1 |
+| `manufacturing` | carellcorp.com | 1 |
+| `manufacturing` | ch-delivery.lincolnelectric.com | 1 |
+| `manufacturing` | contenthub.itwwelding.com | 1 |
+| `manufacturing` | cssbi.ca | 1 |
+| `manufacturing` | doi.org | 1 |
+| `manufacturing` | gallaghercorp.com | 1 |
+| `manufacturing` | garlandmfg.com | 1 |
+| `manufacturing` | help.autodesk.com | 1 |
+| `manufacturing` | hypertherm.com | 1 |
+| `manufacturing` | library.ctr.utexas.edu | 1 |
+| `manufacturing` | mgsrl.com | 1 |
+| `manufacturing` | nucor.com | 1 |
+| `manufacturing` | nvlpubs.nist.gov | 1 |
+| `manufacturing` | piranhafab.com | 1 |
+| `manufacturing` | plaskolite.com | 1 |
+| `manufacturing` | preview.sist.si | 1 |
+| `manufacturing` | ras-systems.com | 1 |
+| `manufacturing` | rules.dnv.com | 1 |
+| `manufacturing` | std.samr.gov.cn | 1 |
+| `manufacturing` | support.ptc.com | 1 |
+| `manufacturing` | swisssteel-group.com | 1 |
+| `manufacturing` | www.alro.com | 1 |
+| `manufacturing` | www.astm.org | 1 |
+| `manufacturing` | www.clevelandcliffs.com | 1 |
+| `manufacturing` | www.clevelandsteeltool.com | 1 |
+| `manufacturing` | www.conic.co.jp | 1 |
+| `manufacturing` | www.creusabro.com | 1 |
+| `manufacturing` | www.ecfr.gov | 1 |
+| `manufacturing` | www.kohler-germany.com | 1 |
+| `manufacturing` | www.lvdgroup.com | 1 |
+| `manufacturing` | www.millerwelds.com | 1 |
+| `manufacturing` | www.palram.com | 1 |
+| `manufacturing` | www.polyvantis.com | 1 |
+| `manufacturing` | www.rockprocessing.sandvik | 1 |
+| `manufacturing` | www.roechling.com | 1 |
+| `manufacturing` | www.streckerusa.com | 1 |
+| `manufacturing` | www.tokaibane.com | 1 |
+| `manufacturing` | www.uni-bell.org | 1 |
+| `manufacturing` | www.voestalpine.com | 1 |
 | `operations` | learn.microsoft.com | 29 |
 | `operations` | kubernetes.io | 16 |
 | `operations` | docs.docker.com | 12 |
@@ -626,33 +708,41 @@ again.
 | `testing` | testcontainers.com | 1 |
 | `testing` | users.cs.utah.edu | 1 |
 | `testing` | www.pantsbuild.org | 1 |
-| `user-experience` | www.nngroup.com | 19 |
-| `user-experience` | developer.apple.com | 7 |
+| `user-experience` | www.nngroup.com | 21 |
+| `user-experience` | learn.microsoft.com | 12 |
+| `user-experience` | developer.apple.com | 10 |
+| `user-experience` | developer.gnome.org | 8 |
+| `user-experience` | raw.githubusercontent.com | 8 |
+| `user-experience` | develop.kde.org | 7 |
 | `user-experience` | pypi.org | 7 |
-| `user-experience` | raw.githubusercontent.com | 7 |
-| `user-experience` | developer.gnome.org | 6 |
 | `user-experience` | clig.dev | 5 |
-| `user-experience` | develop.kde.org | 5 |
-| `user-experience` | learn.microsoft.com | 5 |
+| `user-experience` | www.w3.org | 5 |
+| `user-experience` | design-system.service.gov.uk | 4 |
+| `user-experience` | developer.android.com | 3 |
 | `user-experience` | doc.qt.io | 3 |
 | `user-experience` | docs.gtk.org | 3 |
 | `user-experience` | docs.sentry.io | 3 |
 | `user-experience` | m3.material.io | 3 |
 | `user-experience` | playwright.dev | 3 |
 | `user-experience` | registry.npmjs.org | 3 |
+| `user-experience` | rosap.ntl.bts.gov | 3 |
 | `user-experience` | api.nuget.org | 2 |
 | `user-experience` | chernev.com | 2 |
-| `user-experience` | design-system.service.gov.uk | 2 |
-| `user-experience` | developer.android.com | 2 |
 | `user-experience` | docs.python.org | 2 |
 | `user-experience` | release.gnome.org | 2 |
+| `user-experience` | apps.gnome.org | 1 |
+| `user-experience` | apps.kde.org | 1 |
 | `user-experience` | bixense.com | 1 |
 | `user-experience` | blogs.gnome.org | 1 |
 | `user-experience` | code.visualstudio.com | 1 |
 | `user-experience` | community.kde.org | 1 |
+| `user-experience` | developer.mozilla.org | 1 |
 | `user-experience` | docs.github.com | 1 |
+| `user-experience` | docs.readthedocs.com | 1 |
 | `user-experience` | download.gnome.org | 1 |
 | `user-experience` | eur-lex.europa.eu | 1 |
+| `user-experience` | fluent2.microsoft.design | 1 |
+| `user-experience` | github.com | 1 |
 | `user-experience` | guide.elm-lang.org | 1 |
 | `user-experience` | kde.org | 1 |
 | `user-experience` | measuringu.com | 1 |
@@ -662,27 +752,45 @@ again.
 | `user-experience` | react.dev | 1 |
 | `user-experience` | scheibehenne.com | 1 |
 | `user-experience` | services.nvd.nist.gov | 1 |
+| `user-experience` | support.google.com | 1 |
+| `user-experience` | www.access-board.gov | 1 |
 | `user-experience` | www.cs.umd.edu | 1 |
 | `user-experience` | www.edpb.europa.eu | 1 |
+| `user-experience` | www.gov.uk | 1 |
 | `user-experience` | www.mozilla.org | 1 |
+| `user-experience` | www.raspberrypi.com | 1 |
+| `user-experience` | www.samsung.com | 1 |
 | `user-experience` | www.viget.com | 1 |
-| `visual-design` | www.w3.org | 8 |
-| `visual-design` | raw.githubusercontent.com | 6 |
-| `visual-design` | registry.npmjs.org | 6 |
+| `visual-design` | www.w3.org | 18 |
+| `visual-design` | raw.githubusercontent.com | 7 |
+| `visual-design` | registry.npmjs.org | 7 |
 | `visual-design` | www.designtokens.org | 6 |
+| `visual-design` | learn.microsoft.com | 4 |
 | `visual-design` | pypi.org | 4 |
 | `visual-design` | developer.mozilla.org | 2 |
-| `visual-design` | learn.microsoft.com | 2 |
+| `visual-design` | doc.qt.io | 2 |
 | `visual-design` | matplotlib.org | 2 |
+| `visual-design` | accessibilityinsights.io | 1 |
 | `visual-design` | bids.github.io | 1 |
-| `visual-design` | doc.qt.io | 1 |
+| `visual-design` | developer.apple.com | 1 |
+| `visual-design` | developer.gnome.org | 1 |
 | `visual-design` | echarts.apache.org | 1 |
+| `visual-design` | eur-lex.europa.eu | 1 |
 | `visual-design` | gnome.pages.gitlab.gnome.org | 1 |
 | `visual-design` | medium.com | 1 |
+| `visual-design` | orca.gnome.org | 1 |
+| `visual-design` | pdfa.org | 1 |
 | `visual-design` | quarto.org | 1 |
 | `visual-design` | recharts.github.io | 1 |
 | `visual-design` | styledictionary.com | 1 |
+| `visual-design` | support.microsoft.com | 1 |
+| `visual-design` | wave.webaim.org | 1 |
+| `visual-design` | webaim.org | 1 |
+| `visual-design` | www.ada.gov | 1 |
+| `visual-design` | www.etsi.org | 1 |
+| `visual-design` | www.iso.org | 1 |
 | `visual-design` | www.nature.com | 1 |
+| `visual-design` | www.section508.gov | 1 |
 | `linux-gaming` | docs.bazzite.gg | 8 |
 | `linux-gaming` | github.com | 5 |
 | `linux-gaming` | raw.githubusercontent.com | 5 |

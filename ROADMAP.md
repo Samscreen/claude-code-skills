@@ -73,10 +73,11 @@ research. These rules are that structure.
 | `agent-engineering` | `engineering` | Building skills and agent context files, agents reviewing each other, and defending agents against injection, choosing and running models, building agents, and speech, image and video pipelines | shipped |
 | `operations` | `engineering` | Running, troubleshooting or hardening Windows Server, Linux, containers, Kubernetes, cloud accounts, infrastructure as code and networks, and reading their logs and crash dumps | shipped |
 | `business-apps` | `engineering` | Automating or extending Excel, Word, Google Sheets, Epicor Kinetic and SOLIDWORKS (shipped: Word, Excel from code, Excel workbook modeling, Power Query and DAX, Google Sheets and Apps Script, Office Scripts and add-ins, Epicor Kinetic, SOLIDWORKS) | shipped |
-| `visual-design` | `engineering` | Themes, palettes, contrast and charts (planned: accessibility) | shipped |
-| `user-experience` | `engineering` | Reviewing, designing or testing how a program behaves for the person using it: status and feedback, windows and dialogs, settings and options, and whether it's easy to learn and to use | shipped |
+| `visual-design` | `engineering` | Themes, palettes, contrast, charts and accessibility | shipped |
+| `user-experience` | `engineering` | Reviewing, designing or testing how a program behaves for the person using it: status and feedback, windows and dialogs, settings and options, whether it's easy to learn and to use, help files and in-app help, and wall displays | shipped |
 | `optimization-and-scheduling` | `engineering` | Solvers, schedules and plans, with the people in them | shipped |
 | `human-factors` | `engineering` | Designing or changing what people do: the habits that look wasteful and serve a purpose. It never bends a factual finding | shipped |
+| `manufacturing` | `engineering` | Metal fabrication and manufacturing terms and practice: the standard terms with their metric and foreign names, plate selection, cutting, forming, welding, wear surfacing and screen media | shipped |
 | `linux-gaming` | `personal` | Proton, Steam and handheld PCs | shipped |
 
 ## Modules
@@ -91,6 +92,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `skill-builder` | `agent-engineering` | Design, write, test and tune a skill | shipped | core | done |
 | `agent-context-files` | `agent-engineering` | AGENTS.md, CLAUDE.md, rules, settings, hooks, subagents, MCP, other agents' files | shipped | core | R01, R01b |
 | `review-loops` | `agent-engineering` | Agent sessions in two repositories reviewing each other's work: the few rules that end rounds, the ones that cost more than they caught, and where agents have to stop for a person | shipped | core | R26, R01b |
+| `session-reports` | `agent-engineering` | One fixed copy-and-paste block identifying a session and every skill set it can use, with versions, what loaded and didn't, findings and work | shipped | core | session reports of 2026-12-08 |
 | `agent-harness` | `agent-engineering` | Building an agent of your own on a framework or SDK: the tool loop and its step and spending limits, state and checkpoints, a person approving a step, a verifier that feeds failures back, several agents at once | shipped | standard | R31, R31b; leads in `research/runs/2026-11-30-compendium-intake.md` |
 | `model-choice` | `agent-engineering` | Choosing a local or a hosted model for each task, what data may leave the machine and each provider's terms, open-weight licenses, sizing hardware, running local model servers safely, and routing between local and hosted | shipped | core | R31, R31b |
 | `multimodal-pipelines` | `agent-engineering` | Turning speech, images, documents and video into input a model can use, and speaking its reply: transcription, vision models and OCR, frames and audio from video, text to speech, licenses and media privacy | shipped | standard | R32 |
@@ -151,10 +153,11 @@ Grouped by subject; the Skill column is each module's one home.
 | `settings-and-options` | `user-experience` | Defaults, presets, progressive disclosure, each setting in one place, and how many choices is too many | shipped | standard | R27, R27b |
 | `gui-testing` | `user-experience` | Testing a GUI by machine, through accessibility interfaces and toolkit helpers, and with people, by task-based tests | shipped | standard | R27, R27b |
 | `interface-patterns` | `user-experience` | What a current interface is built from on each platform: design languages, stock components, one component per pattern, layout and window sizes, dense screens, forms, and loading, empty and failed states | shipped | standard | R29, R29b |
-| `wall-displays` | `user-experience` | Screens nobody touches: text sized by viewing distance, fitting every likely resolution without scrolling, no hover-only meaning, calm status, a key for every coded mark, coming back after a reboot | planned | core | R29b |
+| `wall-displays` | `user-experience` | Screens nobody touches: text sized by viewing distance, fitting every likely resolution without scrolling, no hover-only meaning, calm status, a key for every coded mark, coming back after a reboot | shipped | core | R29b |
 | `command-line-interfaces` | `user-experience` | Command-line programs for people and scripts: option syntax and help, output for people against scripts, color, prompts, dry runs, secrets off flags, and argument parsers; exit codes are `error-handling`'s | shipped | standard | R29, R29b |
 | `feedback-loop` | `user-experience` | From user issues to fixes: feedback in the product, crash reports and consented usage data, triage, interfaces built to change, visual regression tests | shipped | standard | R30, R30b |
-| `accessibility` | `visual-design` | WCAG 2.2, ARIA, contrast, testing tools | planned | standard | R18 |
+| `user-help` | `user-experience` | Help that makes a program easy to learn: the interface explaining itself first, hint text and placeholders, tooltips and info buttons, errors linking to help topics, onboarding against help in context, empty states that teach, task-based and versioned help, each platform's F1 and Help menu, and measuring help; `--help` is `command-line-interfaces`', docs sites `documentation`'s | shipped | standard | none |
+| `accessibility` | `visual-design` | WCAG 2.2 AA, the laws behind it and their dates, ARIA and the APG, keyboard, focus, contrast themes, motion and reflow, desktop accessibility APIs, screen readers, automated checkers and their limits, accessible documents | shipped | standard | R18 |
 | `internationalization` | `coding` | Unicode, locales, time zones, formats, right-to-left text | planned | standard | R18 |
 | `privacy-and-compliance` | `security` | Personal data, retention, licenses and notices, obligations on software publishers | planned | standard | R18 |
 
@@ -206,6 +209,22 @@ Grouped by subject; the Skill column is each module's one home.
 | `word-documents` | `business-apps` | Generating and filling Word templates | shipped | core | R16, R16b |
 | `epicor-kinetic` | `business-apps` | BPM, BAQ, REST API v2, Functions, from public knowledge only | shipped | core | R16 |
 | `solidworks-automation` | `business-apps` | VBA and C# macros, documents, drawings, sheet metal, exports | shipped | core | R16 |
+| `manufacturing-terms` | `manufacturing` | The glossary of fabrication and manufacturing terms: thirteen domains in JSON Lines, a lookup and check script, and company maps onto its IDs | shipped | standard | R33 |
+| `structural-and-wear-plate` | `manufacturing` | Choosing and specifying A36, A572-50, A514 and abrasion-resistant plate and its brands: strength against hardness, what a purchase order states, ISO equivalents, melt origin | shipped | standard | R34, R35 |
+| `plate-cutting-and-machining` | `manufacturing` | Plasma, oxyfuel, laser and waterjet cutting of structural and wear plate, the heat-affected edge, cut quality, and drilling and machining hard plate | shipped | standard | R33, R34 |
+| `plate-and-sheet-forming` | `manufacturing` | Press brake bending and rolling of sheet, structural and wear plate: radii and die openings, force, springback, K-factor tests, gauge thickness and galvanized coatings | shipped | standard | R33, R34, R38 |
+| `welding-procedures` | `manufacturing` | Codes, WPS and PQR, preheat, heat input, filler and hydrogen control for structural and wear plate, dissimilar joints and welds under fatigue | shipped | standard | R35, R36, R37 |
+| `wear-surfacing` | `manufacturing` | Hardfacing, chromium carbide overlay plate and liners: choosing by wear mechanism, buffer layers, check-cracking, abrasion tests and specifying an overlay | shipped | standard | R38 |
+| `screen-media` | `manufacturing` | Woven wire, perforated plate and modular screen media: specifications, open area, hooks and deck tension, and field trials | shipped | standard | R33, R36, R37, R38 |
+| `spring-wire` | `manufacturing` | Spring wire A227, A228 and A313 304: editions, strength by size, wrap and torsion tests, hook radii, stress relief, coatings and buying | shipped | standard | R39 |
+| `tool-steel-tooling` | `manufacturing` | Steel for a shop's own press tooling: tool steel grades, hard surface on a tough body, heat treatment, buying, grinding and wear | shipped | standard | R39 |
+| `plate-rolling` | `manufacturing` | 3-roll and 4-roll plate rolling: machine types, flats, cylinders and cones, capacity by grade, minimum diameter, AR plate, bend radius table | shipped | standard | R39 |
+| `sheet-metal-forming` | `manufacturing` | Forming 10 to 22 gauge sheet: gauge tables, dies and radii, force, K-factor starting values, hems, flanges, holes near bends, coatings, folders | shipped | standard | R39 |
+| `punching-and-perforating` | `manufacturing` | Punching and perforating sheet and thin plate: force, clearance, minimum holes, perforating distortion, galvanized and stainless, punched against drilled holes | shipped | standard | R39 |
+| `plastics-forming` | `manufacturing` | Forming plastics, rigid PVC first: cold-bend limits, hot bending, memory and heat reversion, whitening, bend test plans, other plastics | shipped | standard | R39 |
+| `cutting-process-settings` | `manufacturing` | Plasma and oxyfuel settings by thickness: reading cut charts, gases, pierce and edge-start limits, hole quality, thick AR preheat and postheat | shipped | standard | R39 |
+| `wire-welding` | `manufacturing` | Welding small wire to plate: joints, GTAW settings, filler, spring wire and why not to weld it, stainless care, tests and which code | shipped | standard | R39 |
+| `tool-steel-and-thick-plate-welding` | `manufacturing` | Repair welding of tool steel, welding thick AR and Hardox to 5 in, and preparing thermal-cut edges for welding | shipped | standard | R39 |
 | `linux` | `operations` | Administration and troubleshooting across distributions | shipped | standard | R15 |
 | `networking-security` | `operations` | Firewalls, segmentation, IDS, VPN, Wi-Fi, DNS | shipped | standard | R15 |
 | `docker-containers` | `operations` | Dockerfiles, Compose, hardening, registries | shipped | standard | R15 |
@@ -353,7 +372,7 @@ number still resolves: the 52 of L1 to L57 taken in by 2026-11-16 are on the `ar
 branch at `archive:2026-11-16/roadmap-lessons-taken-in.md`, and the 26 taken in by 2026-12-03,
 L21, L22, L33, L34, L51 and L59 to L79, at `archive:2026-12-03/roadmap-lessons-taken-in.md`.
 
-- **L58, `wall-displays`:** a screen nobody touches sizes every element that changes a decision
+- **L58, `wall-displays`, taken in 2026-12-05 (moves to the archive with the next batch):** a screen nobody touches sizes every element that changes a decision
   by viewing distance, not only the headline number; fits without scrolling at 1280x720,
   1366x768, 1920x1080 and 3840x2160, operating-system scaling included; carries no meaning in a
   hover tooltip; shows no seconds or countdowns in the periphery; keys every coded mark on the

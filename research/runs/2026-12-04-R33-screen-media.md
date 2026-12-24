@@ -896,4 +896,4 @@ All read 2026-12-04. `[S]` = secondary or commercial.
   https://practicalmaintenance.net/wp-content/uploads/Construction-Working-and-Maintenance-of-Vibrators-and-Vibrating-Screens.pdf
 - [R70] [S] SOLIDWORKS general notes, decals: https://www.esierra.me/_SW_gen_notes.html
 - [R71] Hypertherm, ProNest 2017 coursework: https://xnet.hypertherm.com/Xnet/library/download/?file=HYP169701
-- [R72] [S] ProNest 2019 manual (third-party copy): https://pdfcoffee.com/pronest-2019-manual-2-pdf-free.html
+- [R72] [S] ProNest 2019 manual (third-party copy): copy of the ProNest 2019 manual on a document-sharing site, read but not linked

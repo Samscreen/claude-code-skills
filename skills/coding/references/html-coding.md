@@ -5,8 +5,8 @@ every page needs, forms and their bounds, focus kept through a re-render, sticky
 modern CSS with dark mode and reduced motion.
 
 Browser-side security, from escaping output to CSP and Subresource Integrity, is
-`web-security`'s; JavaScript `javascript-coding`'s; a full accessibility audit a planned
-module's; design tokens and forced colors the visual-design skill's; pinning and CI the
+`web-security`'s; JavaScript `javascript-coding`'s; a full accessibility audit
+`accessibility`'s; design tokens and forced colors the visual-design skill's; pinning and CI the
 project-bootstrap-and-audit standard's *Language toolchains*. HTML email isn't covered.
 
 ## Rules

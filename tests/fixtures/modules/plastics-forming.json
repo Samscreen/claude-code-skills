@@ -1,0 +1,50 @@
+[
+  {
+    "query": "What's the tightest radius I can cold bend 1/8 inch rigid PVC strip around without it cracking later?",
+    "should_trigger": true
+  },
+  {
+    "query": "We heat-bend PVC sheet on a strip heater. What temperature should the sheet reach, and how many seconds per mm should it sit on the heater?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our extruded PVC edging goes white along the bend. Is that a crack, and should we scrap those parts?",
+    "should_trigger": true
+  },
+  {
+    "query": "Help me design a bend test for extruded PVC-U profiles: which variables, how many samples, how to measure the angle, and which ASTM tests apply.",
+    "should_trigger": true
+  },
+  {
+    "query": "PVC strips keep snapping when we bend them in the unheated shop in January. What's going on?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I heat form a UHMW polyethylene liner to fit a curved chute, and what temperature do I need?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can I brake bend 3 mm polycarbonate sheet cold, or does it need a line heater?",
+    "should_trigger": true
+  },
+  {
+    "query": "The PVC strip shortens and bows after we hot-bend it. How do we check if the extrusion lot is the problem?",
+    "should_trigger": true
+  },
+  {
+    "query": "What minimum inside radius should we use to air bend 3/8 inch AR400 plate on the press brake?",
+    "should_trigger": false
+  },
+  {
+    "query": "Should we line the transfer chute with UHMW, polyurethane or AR plate for sticky wet ore?",
+    "should_trigger": false
+  },
+  {
+    "query": "What open area and aperture tolerance should we specify for polyurethane modular screen panels?",
+    "should_trigger": false
+  },
+  {
+    "query": "How do I work out the K-factor for 16 gauge stainless sheet bent on our brake?",
+    "should_trigger": false
+  }
+]

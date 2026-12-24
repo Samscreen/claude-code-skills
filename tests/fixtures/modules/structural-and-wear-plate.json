@@ -1,0 +1,42 @@
+[
+  {
+    "query": "Is Hardox 400 just AR400 with a brand name, or can I swap one for the other on a liner drawing?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our PO only says 'AR500 plate 1/2 in'. What else should it specify so we can reject bad material?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can we use A514 for a chute wear liner since it's 100 ksi yield, or does it have to be AR plate?",
+    "should_trigger": true
+  },
+  {
+    "query": "A European drawing calls for S355J2 plate 90 mm thick. Is A572 Grade 50 an acceptable equivalent?",
+    "should_trigger": true
+  },
+  {
+    "query": "The mill cert for our A36 plate shows a US mill address. How do we confirm the steel was actually melted in North America?",
+    "should_trigger": true
+  },
+  {
+    "query": "Does 2.5 in thick AR400 stay hard all the way through, or should we specify core hardness for a machined pocket?",
+    "should_trigger": true
+  },
+  {
+    "query": "What punch radius and die opening do I need to bend 3/8 in AR450 to 90 degrees on our press brake?",
+    "should_trigger": false
+  },
+  {
+    "query": "What preheat and filler metal should we use to weld AR400 liners to an A572 Grade 50 frame?",
+    "should_trigger": false
+  },
+  {
+    "query": "Should we hardface this bucket lip with chromium carbide overlay or switch to a CCO plate?",
+    "should_trigger": false
+  },
+  {
+    "query": "What plasma amperage and cut speed should we run on 1 in Hardox 500?",
+    "should_trigger": false
+  }
+]

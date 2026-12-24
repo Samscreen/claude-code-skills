@@ -1,0 +1,14 @@
+# Findings reviewed and accepted. Each line is a gitleaks fingerprint: commit:file:rule:line.
+#
+# 2026-12-04: commit 3594b3c, on the branch of closed pull request 265, cited SSAB's public
+# Strenx 100 data-sheet download link, whose query string carries a document ID after "key=".
+# It's a document identifier, not a credential. Pull request 266 replaced the link with SSAB's
+# product page, but the old branch stays fetchable and CI scans every branch. See
+# docs/decisions.md, R35.
+3594b3c720e7a55640f1bd1ca734b53ce42ade1f:research/runs/2026-12-04-R35-a514.md:generic-api-key:440
+3594b3c720e7a55640f1bd1ca734b53ce42ade1f:research/runs/2026-12-04-R35-plate-and-welding-data.jsonl:generic-api-key:126
+3594b3c720e7a55640f1bd1ca734b53ce42ade1f:research/runs/2026-12-04-R35-plate-and-welding-data.jsonl:generic-api-key:127
+3594b3c720e7a55640f1bd1ca734b53ce42ade1f:research/runs/2026-12-04-R35-plate-and-welding-data.jsonl:generic-api-key:128
+3594b3c720e7a55640f1bd1ca734b53ce42ade1f:research/runs/2026-12-04-R35-plate-and-welding-data.jsonl:generic-api-key:129
+3594b3c720e7a55640f1bd1ca734b53ce42ade1f:research/runs/2026-12-04-R35-plate-and-welding-data.jsonl:generic-api-key:130
+3594b3c720e7a55640f1bd1ca734b53ce42ade1f:research/runs/2026-12-04-R35-plate-and-welding-data.jsonl:generic-api-key:131

@@ -6,6 +6,314 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-09 — `manufacturing`: nine modules from R39
+
+- **Asked, by the owner (2026-12-09):** "keep going on the R39 modules".
+- **Built:** nine modules, each drafted from its R39 report with every fact read again at its
+  primary source on 2026-12-09, then reviewed here: `spring-wire` (17 facts), `tool-steel-tooling`
+  (19), `plate-rolling` (17), `sheet-metal-forming` (20), `punching-and-perforating` (17),
+  `plastics-forming` (17), `cutting-process-settings` (19), `wire-welding` (17) and
+  `tool-steel-and-thick-plate-welding` (18). Figures R39 marked secondary, inferred or in a paid
+  standard are stated in words or left out; ASTM figures come only from ASTM's free pages.
+  `plate-and-sheet-forming`'s rolling rule now points to `plate-rolling`, and its rolling trigger
+  is a near miss.
+- **R39 corrected by its sources** (the run stays as written):
+  - ISO 4042:2018 is withdrawn; the current edition is ISO 4042:2022 with Amendment 1:2026.
+  - A227 at 0.438 in: the A227-24 preview gives 161-186 ksi (Class I), not a distributor's
+    165-190. A313's table covers "Types 302 Class 1 and 304". A227's certificates are an option
+    the buyer must name.
+  - Kömmerling's PVC floor reads "below 90 °C"; polycarbonate's 100t cold curve is for uncoated
+    sheet only.
+  - Hypertherm's MAXPRO200 page and its data sheet disagree on bevel; TWI gives acetylene's
+    oxygen-to-fuel ratio as 1.2:1; the XPR300 outruns oxyfuel at 2 in.
+  - S7's Charpy value is 165 J, not 169 J.
+  - Micro-TIG's "5 mm x 5" is the part, not the weld; "no filler thicker than the base metal" is
+    MIG-wire advice.
+  - Piranha's ironworker clearance doesn't match the other makers for thin stock; too much
+    clearance enlarges the burr as well as too little.
+  - Stainless 10 and 22 gauge decimals are in Alro's catalog; one maker's two force charts differ
+    by about 39 % at 16 gauge.
+  - Hobart's 4130 and 4140 page now says not to weld quenched-and-tempered 4140; the prehard
+    brake-die steel R39 called 4140-class is 1.2312; SSAB prints 2.5 kJ/mm as 62.5 kJ/in.
+  - The Carell flat-end range isn't on the page R39 cites; OSHA 3170 calls in-running nips the
+    "most common" amputation hazard.
+- **Review, against `docs/authoring-a-skill.md`:** facts in our own words with short quotes and
+  each source's license; no company detail; 15,131 to 15,687 characters each; `skillcheck .`
+  found nothing; 930 tests pass; Vale passed every changed file.
+- **Trigger tests,** 114 requests over the nine modules and `plate-and-sheet-forming`: 95 passed.
+  Every miss loaded `manufacturing` and read a neighboring module or none; most sit where two
+  modules overlap, such as zinc on dies (sheet forming or tool steel) and plasma porosity (cutting
+  settings or welding cut edges). One near miss, a seam weld on a rolled shell, reached
+  `plate-rolling`.
+- **Released as 0.1.54** (#283). `src/skillcheck/core/` is unchanged since 0.1.50, so that
+  release's mutation run stands.
+
+## 2026-12-09 — `session-reports`: one report format for every session
+
+- **Asked, by the owner (2026-12-09):** after six sessions answered the same three questions
+  (which skill versions they could use, who and where they were, and all of it as one block to
+  paste) in six formats: "i want everything to give the same output, the same data, and in the
+  same format ... the skill should probably define how, what, and etc this is done and the end
+  format for a user." The owner chose, when asked: the phrase "session report" starts it; identity
+  and skill sets always, work only where there is some; no private identifiers; and the module
+  lives here, in `agent-engineering`, so every surface gets it.
+- **Found in those reports:** skill sets labeled by guess, three different harness versions from
+  three sources, organization and account IDs and an email address in blocks meant for any
+  repository, a report pasted three times, and two real defects: a company catalog that listed 14
+  of the 15 `engineering` skills, so `manufacturing` shipped to claude.ai and never loaded, and
+  `manufacturing`'s "never rebend" rule reading as if it applied to wire hooks.
+- **Built:** `session-reports`, with the block, where each value is read from on each surface,
+  and four facts from Claude Code's documentation, read 2026-12-09: a plugin's version is computed
+  from its source where none is set, a set version pins it, the skill listing cuts descriptions
+  past a budget, and `/skills` omits bundled skills. The `agent-engineering` description names a
+  session report and a session asked who it is, within 250 characters.
+- **Trigger tests:** the first run passed 4 of 8, every miss answered without loading a skill;
+  after the description named a session asked about itself, 8 of 8.
+- **The other modules, against main:** the other seven `agent-engineering` modules missed 19 of 52
+  requests with the new description and 30 of 52 with main's, run the same day; main's run may
+  include calls cut short by a usage limit, so the change is no worse. Most misses loaded a
+  neighboring skill (`claude-api`, `coding`, `operations`) or none, the variance seen before.
+- **Fixed:** `plate-and-sheet-forming` limits "never rebend" to plate and puts folding machines
+  and hooks in wire cloth outside its scope; `screen-media` says the same.
+- **Released as 0.1.53,** with R39 (#277). `src/skillcheck/core/` is unchanged since 0.1.50, so
+  that release's mutation run stands.
+
+## 2026-12-09 — R39: wire, tool steel, rolling, cutting, sheet, punching, plastics and welding research
+
+- **Asked, by the owner (2026-12-09):** for future research on A227 Class I and II, A228 and 304
+  spring wire from 0.03 to 0.5 in; tool steel for press tooling; bend radii for wire and steel;
+  3-roll and 4-roll rolling; plasma on a Hypertherm XPR300 and MAXPRO200 from 0.125 to 1.25 in and
+  oxyfuel from 1.25 to 5 in on A36, the AR grades and Hardox; welding for all of them; then
+  forming 10 to 22 gauge sheet, forming plastics, punching, and TIG welding small wire to 3/16 in
+  steel. Nine general reports are filed as R39 under `research/runs/`.
+- **What they correct in earlier runs,** reported by R39 and to be checked when a module uses it:
+  R33's postheat window after cutting (60 minutes in SSAB's 2025 brochure, not 30), its
+  plasma-needs-no-preheat wording (SSAB's 2016 edition), two MAXPRO200 and XPR300 figures, its roll
+  ratings (3 to 5 times the top roll, not 1.2 to 1.5) and its music wire limits (A228 runs to
+  0.283 in; manganese 0.20 to 0.70 %); R34's claim that no AR mill gives a minimum roll diameter;
+  and that the forming module's flat-end figure is a light-duty rule.
+- **Already applied:** `screen-media` now puts the loss of spring temper on the weld's heat, not the
+  preheat, in the `session-reports` pull request.
+- **Sourcing:** ASTM's store says its standards may not be used with AI, so the runs take ASTM
+  figures only from free previews and short quotes. One link to a copy of a handbook was removed;
+  sources hosted by dealers or forums are marked secondary.
+
+## 2026-12-07 — `manufacturing`: six practice modules from R33 to R38
+
+- **Asked, by the owner (2026-12-04):** AR steel "fully built out for later structure, such as
+  forming, rolling, machining, plasma cutting, etc.", then "keep going" (2026-12-07). R33 to R38
+  were filed as research, which no skill read.
+- **Built:** six modules in the draft `manufacturing` skill, each drafted from those runs with
+  every fact read again at its primary source on 2026-12-07, then reviewed here:
+  `structural-and-wear-plate` (17 facts), `plate-cutting-and-machining` (16),
+  `plate-and-sheet-forming` (19), `welding-procedures` (18), `wear-surfacing` (17) and
+  `screen-media` (17). Each names its siblings for what it leaves to them. A figure with no
+  primary source a reader can open, such as a table in a paid standard, a colored chart, or a
+  standard read only from an unofficial copy, is stated in words or left to the mill's own
+  table. The router gains two rules: take a setting from its maker, and say what a shop must
+  test.
+- **Research corrected by the sources** (the runs stay as written, being dated records):
+  - R33's postheat after thermal cutting starts "within 30 minutes"; SSAB's current cutting
+    brochure says within 60.
+  - R34's Hardox 400 plate from 2 mm: SSAB's dimension table gives plate from 4.0 mm and sheet
+    2.0 to 8.0 mm. AlgoTuf 400F's 360 to 440 HBW holds only under 2.25 in (57 mm).
+  - R35's SSAB A514 grades B, H and S at 3/16 to 2 in: grade H starts at 1.251 in, and E, F
+    and Q are offered too. AWS C4.6M adopts ISO 9013:2002, not the 2017 edition.
+  - R36's shroud wire limit of 0.362 in: the maker's pocket guide says 0.375 in (9.5 mm) or less.
+  - R38's hardfacing run: slower travel lowers dilution, not faster; the 309L and 600 °F rule
+    is for cobalt hardfacing, and an old overlay takes one similar layer or is gouged out; the
+    open-arc chromium carbide wire's US page gives 18.5 to 22.9 % Cr.
+  - Two makers' misprints, checked: SSAB's Hardox welding brochure gives a 25 °C step as 77 °F
+    (it is 45 °F), and its cutting brochure prints 900 °C as 482 °F.
+- **Review, against `docs/authoring-a-skill.md`:** facts in our own words with short quotes and
+  each source's license; no company detail, trade names of one fabricator, or document-sharing
+  links; 15,301 to 15,901 characters each; `skillcheck .` found nothing; 930 tests pass; Vale
+  3.30.0 passed every changed file. One unsourced claim, that D1.1's visual table changed in a
+  2026 amendment, was cut in review.
+- **Trigger tests,** one run of 72 requests over the seven modules: 63 passed. All nine misses
+  loaded `manufacturing` and answered without reading the module named, the variance seen
+  before; every near miss stayed out. Three of the nine were the glossary's, which a run before
+  the practice modules existed has not measured, so a second run follows acceptance.
+- **Draft:** the skill stays `draft` until the owner accepts it with pull request 263.
+- **Accepted and released as 0.1.52.** The owner, 2026-12-07, answering "say accept
+  manufacturing, then merge 263 and 273, plus 268": "and and release as needed". The draft mark
+  came off before the merge; #273 carried #263 in; #268, a workflow change the owner otherwise
+  merges, was merged on that word. `src/skillcheck/core/` is unchanged since 0.1.50, so that
+  release's mutation run stands.
+
+## 2026-12-05 — R38: gauge, wire, trials, ISO and hardfacing research; document-sharing links swept
+
+- **Asked, by the owner (2026-12-05):** "prepare to do more to fill in gaps or research", then
+  choosing all the proposed topics. Four general reports are filed as R38 under `research/runs/`:
+  galvanized sheet gauge with a gauge table in CSV, screen wire specifications and callouts, paired
+  field trials of screen media and ISO 9001 for a small fabricator, and hardfacing and overlay. A
+  fifth, on mill letters and held market research, is private. Public by the owner's word recorded
+  under R33 below; the files name no company.
+- **Removed before filing:** the trials report cited two files of the private companion by path;
+  those citations were taken out and the paragraph kept its point without them.
+- **Checked:** NBS Circular 391's galvanized gauge definition and ASTM E2016-22's currency, in each
+  file's verification table; ISO 9001:2026's publication is the researcher's reading, since iso.org
+  refuses scripts.
+- **Swept:** links to copies on document-sharing sites were left in earlier runs. They are now
+  plain notes naming each document, as R35 and R37 did for theirs: R33's epicor-engineering,
+  pronest and screen-media (an Epicor REST guide and two ProNest manuals), R34's
+  north-american-producers and its data file (a plate specification guide and the Astralloy
+  guide), R06b (a book copy) and R23c (a 1952 paper and an article). Those runs are otherwise
+  unchanged. Links to papers on academia.edu stay, as authors' own uploads.
+
+## 2026-12-05 — `user-help`, `wall-displays` and `accessibility`: easy to use, with help, for everyone
+
+- **Asked, by the owner (2026-12-05):** "if you have gaps, ui, ux, help files, documentation,
+  procedures, readme, anything, get this done and on a list to keep updated", then "i want us to
+  be recommending builds for mordern, easy to use, ui/ux and to stay current. most importantly,
+  easy to use, help files, etc".
+- **Found:** `user-experience` had no module on help files, in-app help or onboarding;
+  `visual-design`'s `accessibility` and `user-experience`'s `wall-displays` were planned, from
+  R18 and R29b. No UX or design fact was due, so the existing modules were current.
+- **Built:** three modules, each drafted from primary sources read on 2026-12-05, then reviewed
+  here:
+  - `user-help` (25 facts): the interface explains itself first, hint text over placeholders,
+    tooltips that add and never carry, errors that link to the one help topic, teaching in
+    context over tours, each platform's F1 and Help menu, and help shipped with the release.
+    Microsoft's only F1 and Help-menu guidance is the Windows 7 guide, which the fact says;
+    Material 3's pages couldn't be read, so its tooltip guidance comes through Android's docs.
+  - `wall-displays` (13 facts, prefix `wall-` because `wd-` is `word-documents`'): character
+    height from FAA HF-STD-001B, fitting Windows' default scalings, calm status, data age and
+    stale data, kiosk recovery on Windows, ChromeOS and Raspberry Pi. Raspberry Pi's site refuses
+    scripts, so its auto-login fact cites Raspberry Pi's documentation repository on GitHub and
+    the tutorial's row is checked by hand. Lesson L58 is taken in and marked for the next archive
+    batch, since this session pushes to no branch but its own.
+  - `accessibility` (24 facts): WCAG 2.2 AA, WCAG 3.0 as a draft, the European Accessibility Act
+    with EN 301 549, Section 508, and the ADA Title II rule's extended dates, checked here at the
+    Federal Register (interim final rule 2026-07663, effective 2026-04-20: 2027-04-26 and
+    2028-04-26). It names `html-coding` and builds on it.
+- **Routers:** each skill gains a seventh rule that points at its new module; both descriptions
+  name the new coverage within 250 characters; five modules that called accessibility planned
+  now name it, each kept within 16,000 characters.
+- **Review, against `docs/authoring-a-skill.md`:** facts in our own words with short quotes and
+  each source's license; no code examples; 15,540, 15,773 and 15,877 characters; `skillcheck .`
+  found nothing; 924 tests pass; Vale 3.30.0 passed all 13 changed files.
+- **Trigger tests,** three runs of 32 requests: the first failed in the harness as this session's
+  worker restarted; then 26 and 24 passed. Every miss loaded the right skill and answered without
+  reading the module, the variance seen before; every near miss stayed out in both runs. Between
+  the runs, the seventh rules were cut to pointers, since a rule that answers on the index page
+  lets the model skip the module.
+- **Released as 0.1.51** (#270). `src/skillcheck/core/` is unchanged since 0.1.50, so that
+  release's mutation run stands.
+
+## 2026-12-05 — R37: the remaining hook-weld and AR welding research, and two corrections
+
+- **Asked, by the owner (2026-12-05):** "any additional research for now?", answered by choosing all
+  four proposed topics: AR mill welding data, deck tensioning, fatigue tests of welds on AR plate,
+  and Hardox at low heat input. Filed as R37 under `research/runs/`, four reports and a 165-row data
+  file, public by the owner's word recorded under R33 below. They name no company. Links to copies
+  on document-sharing sites, 13 of them, were removed before filing.
+- **Checked:** SSAB Americas' current AR list, WeldCalc's lack-of-fusion note, DNV's 10 mm weld
+  termination rule and Deister's torque chart, in each file's verification table. The researcher
+  ran WeldCalc without an account; the script it wrote to reproduce the tool's arithmetic isn't
+  filed.
+- **Correction to the R35 entry below:** it said R34's Astralloy heat input "divided by 2.54" by
+  mistake. The 3.94-11.81 kJ/in figure is printed in the Astralloy 2013 guide itself; R34 copied it
+  as published. The corrected range, about 25-76 kJ/in, stays as an inference, and R34's data note
+  now says so.
+- **Correction to R35's welding-practice verification table:** its Algoma row quotes "210 °F" as a
+  welding preheat; that line of Algoma's brochure is the gas-cutting preheat. Algoma's welding table
+  gives 210 °F at combined thickness to 1.50 in at low restraint, so R35's worked example stands.
+  R35 stays as filed; this entry is the correction.
+
+## 2026-12-04 — `manufacturing`, a new skill, with its glossary module `manufacturing-terms`
+
+- **Asked, by the owner (2026-12-04):** "if we are going to do it, make it exhaustive, and also,
+  prepare for me to introduce a lot more in this area. i would like the general terminology to
+  live in the public repo, and our translation/terminology to live in the private." That is the
+  permission to publish the general terms; the company's own words stay in its repository.
+- **Why a new skill:** no skill covered the engineering of making metal parts, and the owner
+  plans much more in this area; `manufacturing` is its home, starting with one module.
+  `business-apps` keeps the code that automates SOLIDWORKS, Excel and Epicor.
+- **Built from:** R33 (2026-12-04) and a session's domain-by-domain compilation the same day:
+  thirteen domains in JSON Lines under `assets/glossary/`, each entry with a definition in our
+  own words, its US and international standard, synonyms, traps, confident translations and a
+  free https source, or a note saying why there is none. `scripts/glossary.py` finds, shows and
+  checks terms and checks a company map's references; `tests/test_manufacturing_glossary.py`
+  tests it and holds the shipped glossary to its own check.
+- **Sources and licenses:** the 851 distinct source links were each fetched on 2026-12-04; four
+  that had moved or died were replaced, and the rest answered, or refused automated requests
+  (403, 429) while serving browsers. No standard's definition is copied; ASME, AWS, ASTM and ISO
+  are named, not quoted. Values that came from memory carry a note to check them before use
+  (ISO 9013 ranges, two ISO 4063 sub-numbers).
+- **Size and speed:** the glossary is several hundred kilobytes, far past a module's 16,000
+  characters, so it lives in `assets/` as data and is looked up a few lines at a time; only the
+  skill's description loads until a term is asked for. A company map in another repository
+  costs nothing at run time: it names glossary IDs, and IDs never change.
+- **Trigger tests, 2026-12-04:** four runs of `--triggers manufacturing-terms`. Every run loaded
+  the skill for all four requests meant for it and none of the two near misses; the module itself
+  was read for one to three of the four, varying run to run. The index page lost a sentence that
+  answered for the module, as other skills' index pages don't.
+- **Draft until the owner accepts it,** by `docs/authoring-a-skill.md` item 14: the owner's word
+  comes off with the mark.
+
+## 2026-12-04 — R36: screen hooks and hook-weld research, public by the same word
+
+- **Asked, by the owner (2026-12-04):** "any research you want to start based on this?", answered
+  by choosing all four proposed topics. Three are general and filed here as R36 under
+  `research/runs/`: how hooks are attached to wire screens, the fatigue of hook-strip welds on
+  vibrating perforated plate, and the hook designs that avoid welding AR plate. The fourth, weld
+  testing near the company, names places and stays in the private companion.
+- **Public by the owner's word recorded under R33 below.** The files name no company; one report
+  notes that the company's pages came up in search results unasked, and cites nothing from them.
+- **Checked:** D1.1:2000's prohibition of intermittent and undersized fillets on cyclically loaded
+  joints, and the Durex quote on formed and welded edges, in each file's verification table.
+  Nothing in a skill changes yet.
+
+## 2026-12-04 — R35: structural plate and welding research, public by the same word
+
+- **Asked, by the owner (2026-12-04):** a "really deep dive on the materials? AR steel vs Hardox,
+  vs A36, vs A572 Grade 50 and ASTM A514. in all commonly available thicknesses"; then "look astm,
+  asme, ansi, iso, etc steel charts, metallurgy, but most the mechanical and material
+  specifications so we can look at apples to apples"; then the AWS codes, "D1.0, D1.1, and
+  anything else relevent"; then "best practices and wps and others for welding specs between
+  all".
+- **So:** seven files and one data file are filed as R35 under `research/runs/`, dated 2026-12-04:
+  A36 and A572-50, A514, a five-family comparison, a cross-standard crosswalk with metallurgy, the
+  welding codes, welding practice for every pair of the ten steels, and a blank WPS template with
+  two examples marked as not qualified. The data file holds 1,703 rows, each with its test basis.
+  It's public by the owner's word recorded under R33 below, and names no company.
+- **Links to unofficial copies of standards were removed** before filing, 336 of them: a public
+  repository shouldn't point readers at pirated text. Where a figure was read from such a copy, the
+  text says so and names the standard. Public-domain copies stay linked: D1.1:2000, incorporated by
+  reference in federal regulation, at law.resource.org, and a US Army bulletin.
+- **Checked:** editions at ASTM's store, the D1.1:2025 and D14.0:2024 previews, the galvanizers'
+  statement, the G65 figures, and SSAB's and Algoma's welding guides, in each file's verification
+  table. One error in R34's data was confirmed and corrected there: Astralloy's heat input read
+  3.94-11.81 kJ/in, which is 10-30 kJ/cm divided by 2.54; it now reads about 25-76 kJ/in. Nothing in
+  a skill changes yet.
+- **A false secret-scan finding is accepted** in a new `.gitleaksignore`, the repository's first:
+  the seven fingerprints of an SSAB data-sheet link whose document ID follows "key=". The link sat
+  in a commit on the branch of closed pull request 265, named in that file; this branch cites SSAB's product page
+  instead. CI scans every fetched branch, and a session can't delete one, so only the fingerprints
+  clear it.
+
+## 2026-12-04 — R34: abrasion-resistant plate research, public by the same word
+
+- **Asked, by the owner (2026-12-04):** "do full research on all actual grades of this material,
+  ar steel. also look at hardox and if there is a difference ... look at metallurgy, data sheets,
+  physical and engineering specification of all AR steel for all thicknesses. we will need this
+  fully built out for later structure, such as forming, rolling, machining, plasma cutting, etc."
+  And: "we need to be able to read standards from everywhere in the world", with steel bought
+  only from North American melt and slab.
+- **So:** four reports and one data file are filed as R34 under `research/runs/`, dated
+  2026-12-04: North American producers and where they melt, branded grades and Hardox, fabrication
+  by grade and thickness, and the standards, names and buying. The data file holds 307 rows in
+  JSON Lines, one per producer, grade and thickness band. It's public by the owner's word recorded
+  under R33 below. The files name no company, person or customer; the one requirement of the
+  team's they carry, North American melt, is stated without whose it is, as R33 carried the team's
+  answers. Which grades the company buys and sells stays in the private companion.
+- **Checked:** spot-checks at the sources, in each file's verification table. SSAB's 2026
+  guarantee and 2024 bending brochure disagree for Hardox 400 under 8 mm (R/t 2.5 against 3.0); the
+  rows keep the guarantee and name the brochure's figure. Nothing in a skill changes yet.
+- **Next:** a materials or fabrication module may use it, checking each fact again by
+  `research/README.md`.
+
 ## 2026-12-04 — R33: CAD, CAM and fabrication research, public by the owner's word
 
 - **The owner's word (2026-12-04):** "this is all private of course" and then "or at least the
