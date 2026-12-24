@@ -1,0 +1,34 @@
+[
+  {
+    "query": "We've inherited a VB6 program that prices orders and it runs fine on Windows 11. Is it still supported, and what do I have to keep so we can rebuild it?",
+    "should_trigger": true
+  },
+  {
+    "query": "I rewrote a VB6 invoice calculation in C# and about one invoice in fifty is off by a cent. What am I missing?",
+    "should_trigger": true
+  },
+  {
+    "query": "This batch file uses wmic to read the serial number and stopped working on a new Windows 11 PC. What replaced it?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our mainframe sent an extract with COMP-3 fields and a PIC S9(7)V99 layout. How do I read it in Python?",
+    "should_trigger": true
+  },
+  {
+    "query": "When does VBScript actually go away? We have logon scripts and a classic ASP intranet page that use it.",
+    "should_trigger": true
+  },
+  {
+    "query": "This Python 2 script divides two integers and I need to know what will change if I run it under Python 3.",
+    "should_trigger": true
+  },
+  {
+    "query": "We have a 400,000-line COBOL system. Should we rewrite it all at once or replace it bit by bit, and how do we switch over safely?",
+    "should_trigger": false
+  },
+  {
+    "query": "My Excel macro throws a compile error about PtrSafe on 64-bit Office. How do I fix the Declare statements?",
+    "should_trigger": false
+  }
+]

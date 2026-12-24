@@ -1,6 +1,6 @@
 # Dependency map
 
-What `claude-code-skills` 0.1.58 is built from, runs on and relies on: the
+What `claude-code-skills` 0.1.59 is built from, runs on and relies on: the
 plugins it ships, the languages it's written in, its runtimes and tools, every package
 at its exact version, the GitHub Actions it pins, the services it uses, and the sources
 its skills' facts cite.
@@ -16,30 +16,30 @@ freshness run and the release workflow both run it.
 
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
-| `standards` | 0.1.58 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
-| `engineering` | 0.1.58 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-09 |
-| `engineering` | 0.1.58 | Apache-2.0 | `architecture` | reviewed 2026-12-03 |
-| `engineering` | 0.1.58 | Apache-2.0 | `business-apps` | reviewed 2026-12-03 |
-| `engineering` | 0.1.58 | Apache-2.0 | `coding` | reviewed 2026-12-03 |
-| `engineering` | 0.1.58 | Apache-2.0 | `data` | reviewed 2026-12-03 |
-| `engineering` | 0.1.58 | Apache-2.0 | `git-workflows` | reviewed 2026-12-24 |
-| `engineering` | 0.1.58 | Apache-2.0 | `house-style` | reviewed 2026-11-30 |
-| `engineering` | 0.1.58 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
-| `engineering` | 0.1.58 | Apache-2.0 | `manufacturing` | reviewed 2026-12-09 |
-| `engineering` | 0.1.58 | Apache-2.0 | `operations` | reviewed 2026-12-03 |
-| `engineering` | 0.1.58 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-11-16 |
-| `engineering` | 0.1.58 | Apache-2.0 | `security` | reviewed 2026-11-30 |
-| `engineering` | 0.1.58 | Apache-2.0 | `testing` | reviewed 2026-11-30 |
-| `engineering` | 0.1.58 | Apache-2.0 | `user-experience` | reviewed 2026-11-16 |
-| `engineering` | 0.1.58 | Apache-2.0 | `visual-design` | reviewed 2026-11-16 |
-| `personal` | 0.1.58 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
+| `standards` | 0.1.59 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
+| `engineering` | 0.1.59 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-09 |
+| `engineering` | 0.1.59 | Apache-2.0 | `architecture` | reviewed 2026-12-24 |
+| `engineering` | 0.1.59 | Apache-2.0 | `business-apps` | reviewed 2026-12-03 |
+| `engineering` | 0.1.59 | Apache-2.0 | `coding` | reviewed 2026-12-24 |
+| `engineering` | 0.1.59 | Apache-2.0 | `data` | reviewed 2026-12-03 |
+| `engineering` | 0.1.59 | Apache-2.0 | `git-workflows` | reviewed 2026-12-24 |
+| `engineering` | 0.1.59 | Apache-2.0 | `house-style` | reviewed 2026-11-30 |
+| `engineering` | 0.1.59 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
+| `engineering` | 0.1.59 | Apache-2.0 | `manufacturing` | reviewed 2026-12-09 |
+| `engineering` | 0.1.59 | Apache-2.0 | `operations` | reviewed 2026-12-03 |
+| `engineering` | 0.1.59 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-11-16 |
+| `engineering` | 0.1.59 | Apache-2.0 | `security` | reviewed 2026-12-24 |
+| `engineering` | 0.1.59 | Apache-2.0 | `testing` | reviewed 2026-11-30 |
+| `engineering` | 0.1.59 | Apache-2.0 | `user-experience` | reviewed 2026-11-16 |
+| `engineering` | 0.1.59 | Apache-2.0 | `visual-design` | reviewed 2026-11-16 |
+| `personal` | 0.1.59 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
 
 ## Languages
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 334 |
-| JSON | 137 |
+| Markdown | 341 |
+| JSON | 142 |
 | Python | 68 |
 | YAML | 25 |
 | Shell | 4 |
@@ -172,23 +172,26 @@ again.
 | `agent-engineering` | support.claude.com | 1 |
 | `agent-engineering` | www.anthropic.com | 1 |
 | `agent-engineering` | www.legislation.gov.uk | 1 |
-| `architecture` | raw.githubusercontent.com | 6 |
+| `architecture` | learn.microsoft.com | 10 |
+| `architecture` | raw.githubusercontent.com | 9 |
+| `architecture` | martinfowler.com | 6 |
 | `architecture` | www.rfc-editor.org | 6 |
 | `architecture` | datatracker.ietf.org | 4 |
-| `architecture` | learn.microsoft.com | 4 |
-| `architecture` | martinfowler.com | 3 |
-| `architecture` | arxiv.org | 2 |
+| `architecture` | arxiv.org | 3 |
 | `architecture` | git-scm.com | 2 |
 | `architecture` | go.dev | 2 |
+| `architecture` | pypi.org | 2 |
 | `architecture` | abseil.io | 1 |
 | `architecture` | adr.github.io | 1 |
 | `architecture` | angular.dev | 1 |
+| `architecture` | api.nuget.org | 1 |
 | `architecture` | arc42.org | 1 |
 | `architecture` | buf.build | 1 |
 | `architecture` | c4model.com | 1 |
 | `architecture` | cheatsheetseries.owasp.org | 1 |
 | `architecture` | cloud.google.com | 1 |
 | `architecture` | code.claude.com | 1 |
+| `architecture` | discovery.ucl.ac.uk | 1 |
 | `architecture` | doc.rust-lang.org | 1 |
 | `architecture` | docs.npmjs.com | 1 |
 | `architecture` | docs.pact.io | 1 |
@@ -201,6 +204,7 @@ again.
 | `architecture` | json-schema.org | 1 |
 | `architecture` | kiro.dev | 1 |
 | `architecture` | learn.openapis.org | 1 |
+| `architecture` | michaelfeathers.silvrback.com | 1 |
 | `architecture` | nodejs.org | 1 |
 | `architecture` | opensource.zalando.com | 1 |
 | `architecture` | owasp.org | 1 |
@@ -210,7 +214,6 @@ again.
 | `architecture` | pkg.go.dev | 1 |
 | `architecture` | pnpm.io | 1 |
 | `architecture` | protobuf.dev | 1 |
-| `architecture` | pypi.org | 1 |
 | `architecture` | redocly.com | 1 |
 | `architecture` | shopify.engineering | 1 |
 | `architecture` | spec.graphql.org | 1 |
@@ -220,6 +223,8 @@ again.
 | `architecture` | www.asyncapi.com | 1 |
 | `architecture` | www.cognitect.com | 1 |
 | `architecture` | www.domainlanguage.com | 1 |
+| `architecture` | www.fca.org.uk | 1 |
+| `architecture` | www.joelonsoftware.com | 1 |
 | `architecture` | www.thoughtworks.com | 1 |
 | `business-apps` | learn.microsoft.com | 52 |
 | `business-apps` | support.microsoft.com | 20 |
@@ -245,19 +250,19 @@ again.
 | `business-apps` | techcommunity.microsoft.com | 1 |
 | `business-apps` | workspaceupdates.googleblog.com | 1 |
 | `business-apps` | www.microsoft.com | 1 |
-| `coding` | learn.microsoft.com | 99 |
-| `coding` | raw.githubusercontent.com | 41 |
-| `coding` | docs.python.org | 38 |
+| `coding` | learn.microsoft.com | 109 |
+| `coding` | raw.githubusercontent.com | 42 |
+| `coding` | docs.python.org | 41 |
 | `coding` | go.dev | 27 |
-| `coding` | nodejs.org | 19 |
+| `coding` | www.w3.org | 22 |
+| `coding` | nodejs.org | 20 |
 | `coding` | cheatsheetseries.owasp.org | 18 |
-| `coding` | www.w3.org | 17 |
+| `coding` | developer.mozilla.org | 16 |
 | `coding` | tiswww.case.edu | 16 |
-| `coding` | developer.mozilla.org | 15 |
 | `coding` | kotlinlang.org | 15 |
 | `coding` | man7.org | 15 |
-| `coding` | pypi.org | 13 |
-| `coding` | www.php.net | 13 |
+| `coding` | www.php.net | 15 |
+| `coding` | pypi.org | 14 |
 | `coding` | gcc.gnu.org | 12 |
 | `coding` | mesonbuild.com | 12 |
 | `coding` | doc.rust-lang.org | 11 |
@@ -265,9 +270,10 @@ again.
 | `coding` | docs.astral.sh | 9 |
 | `coding` | pkg.go.dev | 9 |
 | `coding` | repo1.maven.org | 9 |
+| `coding` | www.rfc-editor.org | 8 |
 | `coding` | clang.llvm.org | 7 |
 | `coding` | devblogs.microsoft.com | 7 |
-| `coding` | www.rfc-editor.org | 7 |
+| `coding` | registry.npmjs.org | 7 |
 | `coding` | crates.io | 6 |
 | `coding` | docs.ruby-lang.org | 6 |
 | `coding` | github.com | 6 |
@@ -278,6 +284,7 @@ again.
 | `coding` | docs.rs | 5 |
 | `coding` | html.spec.whatwg.org | 5 |
 | `coding` | opentelemetry.io | 5 |
+| `coding` | www.ibm.com | 5 |
 | `coding` | www.typescriptlang.org | 5 |
 | `coding` | cmake.org | 4 |
 | `coding` | curl.se | 4 |
@@ -285,12 +292,15 @@ again.
 | `coding` | google.github.io | 4 |
 | `coding` | mypy.readthedocs.io | 4 |
 | `coding` | packaging.python.org | 4 |
-| `coding` | registry.npmjs.org | 4 |
 | `coding` | rubygems.org | 4 |
 | `coding` | typescript-eslint.io | 4 |
+| `coding` | www.iana.org | 4 |
+| `coding` | www.unicode.org | 4 |
+| `coding` | cldr.unicode.org | 3 |
 | `coding` | docs.spring.io | 3 |
 | `coding` | git-scm.com | 3 |
 | `coding` | openjdk.org | 3 |
+| `coding` | peps.python.org | 3 |
 | `coding` | rust-lang.github.io | 3 |
 | `coding` | web.dev | 3 |
 | `coding` | www.nuget.org | 3 |
@@ -309,7 +319,6 @@ again.
 | `coding` | logging.apache.org | 2 |
 | `coding` | man.freebsd.org | 2 |
 | `coding` | maven.apache.org | 2 |
-| `coding` | peps.python.org | 2 |
 | `coding` | prometheus.io | 2 |
 | `coding` | pyyaml.org | 2 |
 | `coding` | rubyonrails.org | 2 |
@@ -321,6 +330,7 @@ again.
 | `coding` | yaml.org | 2 |
 | `coding` | 12factor.net | 1 |
 | `coding` | adoptium.net | 1 |
+| `coding` | angularjs.org | 1 |
 | `coding` | api.spring.io | 1 |
 | `coding` | arxiv.org | 1 |
 | `coding` | bheisler.github.io | 1 |
@@ -354,10 +364,12 @@ again.
 | `coding` | gmplib.org | 1 |
 | `coding` | grafana.com | 1 |
 | `coding` | guides.rubygems.org | 1 |
+| `coding` | helpx.adobe.com | 1 |
 | `coding` | ico.org.uk | 1 |
 | `coding` | isaacs.github.io | 1 |
 | `coding` | jakarta.ee | 1 |
 | `coding` | jinja.palletsprojects.com | 1 |
+| `coding` | jquery.com | 1 |
 | `coding` | json-schema.org | 1 |
 | `coding` | junit.org | 1 |
 | `coding` | laravel.com | 1 |
@@ -372,6 +384,7 @@ again.
 | `coding` | oxc.rs | 1 |
 | `coding` | packages.debian.org | 1 |
 | `coding` | pandas.pydata.org | 1 |
+| `coding` | perldoc.perl.org | 1 |
 | `coding` | pester.dev | 1 |
 | `coding` | pestphp.com | 1 |
 | `coding` | phpstan.org | 1 |
@@ -390,6 +403,7 @@ again.
 | `coding` | support.microsoft.com | 1 |
 | `coding` | symfony.com | 1 |
 | `coding` | tc39.es | 1 |
+| `coding` | techcommunity.microsoft.com | 1 |
 | `coding` | toml.io | 1 |
 | `coding` | train-it.eu | 1 |
 | `coding` | valgrind.org | 1 |
@@ -400,9 +414,9 @@ again.
 | `coding` | www.nngroup.com | 1 |
 | `coding` | www.open-std.org | 1 |
 | `coding` | www.php-fig.org | 1 |
+| `coding` | www.postgresql.org | 1 |
 | `coding` | www.powershellgallery.com | 1 |
 | `coding` | www.structlog.org | 1 |
-| `coding` | www.unicode.org | 1 |
 | `coding` | www.vldb.org | 1 |
 | `coding` | yamllint.readthedocs.io | 1 |
 | `coding` | zod.dev | 1 |
@@ -644,30 +658,53 @@ again.
 | `optimization-and-scheduling` | www.schedulingbenchmarks.org | 1 |
 | `optimization-and-scheduling` | www.sciencedirect.com | 1 |
 | `optimization-and-scheduling` | www.tandfonline.com | 1 |
+| `security` | eur-lex.europa.eu | 11 |
 | `security` | cheatsheetseries.owasp.org | 7 |
 | `security` | owasp.org | 6 |
-| `security` | docs.npmjs.com | 3 |
+| `security` | raw.githubusercontent.com | 6 |
+| `security` | digital-strategy.ec.europa.eu | 4 |
+| `security` | docs.npmjs.com | 4 |
+| `security` | docs.github.com | 2 |
 | `security` | go.dev | 2 |
 | `security` | pnpm.io | 2 |
+| `security` | www.apache.org | 2 |
 | `security` | api.osv.dev | 1 |
 | `security` | arxiv.org | 1 |
 | `security` | best.openssf.org | 1 |
 | `security` | blog.trailofbits.com | 1 |
 | `security` | cli.github.com | 1 |
+| `security` | cppa.ca.gov | 1 |
+| `security` | creativecommons.org | 1 |
 | `security` | cwe.mitre.org | 1 |
 | `security` | cyclonedx.org | 1 |
+| `security` | developercertificate.org | 1 |
 | `security` | doc.rust-lang.org | 1 |
+| `security` | ec.europa.eu | 1 |
 | `security` | git-scm.com | 1 |
 | `security` | guides.rubygems.org | 1 |
+| `security` | infra.apache.org | 1 |
+| `security` | law.lis.virginia.gov | 1 |
 | `security` | learn.microsoft.com | 1 |
 | `security` | modelcontextprotocol.io | 1 |
+| `security` | oag.ca.gov | 1 |
+| `security` | oeil.secure.europarl.europa.eu | 1 |
+| `security` | openchainproject.org | 1 |
+| `security` | opensource.org | 1 |
 | `security` | pages.nist.gov | 1 |
 | `security` | pip.pypa.io | 1 |
 | `security` | pkg.go.dev | 1 |
-| `security` | raw.githubusercontent.com | 1 |
+| `security` | pypi.org | 1 |
 | `security` | research.swtch.com | 1 |
+| `security` | reuse.software | 1 |
+| `security` | spdx.github.io | 1 |
+| `security` | spdx.org | 1 |
 | `security` | tanstack.com | 1 |
 | `security` | www.cisa.gov | 1 |
+| `security` | www.cnil.fr | 1 |
+| `security` | www.copyright.gov | 1 |
+| `security` | www.edpb.europa.eu | 1 |
+| `security` | www.mozilla.org | 1 |
+| `security` | www.rfc-editor.org | 1 |
 | `security` | www.threatmodelingmanifesto.org | 1 |
 | `security` | yarnpkg.com | 1 |
 | `testing` | arxiv.org | 10 |

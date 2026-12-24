@@ -1,9 +1,9 @@
 ---
 name: architecture
-description: "Layout, design and APIs: where files go, monorepos, boundaries, decision records, C4, plans, refactoring; REST, OpenAPI, GraphQL, gRPC, versioning, OAuth. Read it before designing or reorganizing code or an API, and before any question on one."
+description: "Layout, design and APIs: where files go, monorepos, boundaries, decision records, C4, plans, refactoring, legacy systems; REST, GraphQL, gRPC, versioning, OAuth. Read before designing or reorganizing code or an API, and for any question on one."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-03"
+  reviewed: "2026-12-24"
 ---
 
 # Architecture
@@ -14,8 +14,8 @@ How a codebase is arranged so the next person can find things and change them: i
 where each kind of file goes, when to split or merge repositories, the APIs its parts and other
 programs call, and its design: boundaries, decisions, diagrams, plans and refactoring. The
 standard rules on a repository's root files and layouts by project shape (*Project shapes and
-layout*); this skill cites it and covers the choices it leaves. Legacy modernization is a
-planned module (`legacy-modernization`), waiting for research.
+layout*); this skill cites it and covers the choices it leaves. What a legacy
+language does is `coding`'s `legacy-languages`.
 
 ## What applies to every module
 
@@ -35,6 +35,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`repo-structure`](references/repo-structure.md) | Layouts by project type and ecosystem, where tests and each kind of file go, feature or layer folders, naming files and folders, monorepo or several repositories, and moving files without losing history |
 | [`api-patterns`](references/api-patterns.md) | Designing or reviewing an API: resource names, idempotency and QUERY, status codes, pagination, versioning, long-running operations, ETags, rate limits, webhooks, OpenAPI, AsyncAPI, GraphQL, gRPC, OAuth and JWTs, and changing a contract two programs share |
 | [`architecture-and-design`](references/architecture-and-design.md) | Choosing an architecture, a modular monolith or services, module boundaries and checks that enforce them, decision records, C4, arc42 and diagrams as code, planning work for an AI agent, contract tests, expand and contract, and refactoring |
+| [`legacy-modernization`](references/legacy-modernization.md) | Old code nobody understands: tests that pin what it does, retire, keep, wrap, upgrade or rewrite, the strangler fig, running old and new side by side, cutting over and rolling back, and judging a tool or model that translates code |
 
 ## When something here is wrong
 

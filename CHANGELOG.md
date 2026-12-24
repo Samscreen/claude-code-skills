@@ -6,6 +6,21 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.59] - 2026-12-24
+
+### Added
+
+- `coding`'s `legacy-languages`: what still has support among VB6, VBScript, classic ASP, .NET
+  Framework, COBOL, RPG, Python 2, old PHP and others, and the traps that change a result.
+- `coding`'s `internationalization`: text length, locales, time zones and future events, plurals
+  and right-to-left layouts, with the 2026 clock changes in Canada.
+- `architecture`'s `legacy-modernization`: pinning what old code does, replacing it a piece at a
+  time, comparing old and new, cutting over, and judging a translation tool or model.
+- `security`'s `privacy-and-compliance`: personal data, telemetry and consent, and what the GDPR,
+  CCPA, Cyber Resilience Act and AI Act ask of a software project.
+- `security`'s `software-licenses`: what each license asks, notices, SPDX, sign-off, and who owns
+  code an AI wrote.
+
 ## [0.1.58] - 2026-12-24
 
 ### Added

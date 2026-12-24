@@ -1,0 +1,34 @@
+[
+  {
+    "query": "I want my desktop app to send crash reports and usage counts home. What do I have to ask the user first?",
+    "should_trigger": true
+  },
+  {
+    "query": "A former customer in France asked us to delete everything we have on them. What does our system need to be able to do?",
+    "should_trigger": true
+  },
+  {
+    "query": "Does the EU Cyber Resilience Act apply to my free open source tool if I take donations?",
+    "should_trigger": true
+  },
+  {
+    "query": "We hash email addresses before storing them, so it's anonymous and GDPR doesn't apply, right?",
+    "should_trigger": true
+  },
+  {
+    "query": "Review this sign-up form and database table for personal data we shouldn't be collecting.",
+    "should_trigger": true
+  },
+  {
+    "query": "What should go in SECURITY.md and security.txt for a small project?",
+    "should_trigger": true
+  },
+  {
+    "query": "How long should we keep our web server's access logs?",
+    "should_trigger": false
+  },
+  {
+    "query": "I accidentally pushed a file with customers' names to GitHub. What do I do now?",
+    "should_trigger": false
+  }
+]

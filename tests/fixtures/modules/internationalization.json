@@ -1,0 +1,34 @@
+[
+  {
+    "query": "We store meeting times in UTC and since British Columbia stopped changing its clocks our Vancouver appointments are an hour off. How should we store them?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I cut a display name to 20 characters without breaking emoji or accents?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our app shows '1 items' and '2 item' in some languages after translation. How should plurals be done?",
+    "should_trigger": true
+  },
+  {
+    "query": "We're adding Arabic to our web app. What changes in the CSS and in how we insert user names into sentences?",
+    "should_trigger": true
+  },
+  {
+    "query": "A German customer typed 1.234,56 in the quantity box and we saved 1.23. How should number input work across countries?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should I use Temporal or a library for time zones in a Node.js service?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I get the current UTC time in Python without the deprecation warning about utcnow?",
+    "should_trigger": false
+  },
+  {
+    "query": "Someone registered a user name that looks identical to an admin's but uses Cyrillic letters. How do I block that?",
+    "should_trigger": false
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "query": "Can I use a GPL library in the program we ship to customers?",
+    "should_trigger": true
+  },
+  {
+    "query": "Which license should I put on my open source library, MIT or Apache 2.0?",
+    "should_trigger": true
+  },
+  {
+    "query": "What do I need to include in our installer for the 80 npm packages it bundles?",
+    "should_trigger": true
+  },
+  {
+    "query": "I found a useful function in a GitHub repository with no license file. Can I copy it into our product?",
+    "should_trigger": true
+  },
+  {
+    "query": "Who owns the code Claude wrote for me, and can I put a copyright notice on it?",
+    "should_trigger": true
+  },
+  {
+    "query": "A dependency we use just changed to the Business Source License. Does that affect us?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is this npm package safe to add? It has 200 downloads and was published yesterday.",
+    "should_trigger": false
+  },
+  {
+    "query": "How do I produce an SBOM from our lockfile in CI?",
+    "should_trigger": false
+  }
+]

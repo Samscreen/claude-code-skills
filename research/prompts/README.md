@@ -1,7 +1,7 @@
 # Research runs
 
-Sixty-three prompts, one file each. Of those, 17 are still to run and are marked `not run`; the
-other 46 link their filed result in the Result column. R24 and R21b, which unblocked
+Sixty-three prompts, one file each. Of those, 15 are still to run and are marked `not run`; the
+other 48 link their filed result in the Result column. R24 and R21b, which unblocked
 `supply-chain-security`, are in, and so are R31, R31b and R32, which unblock `model-choice`,
 `agent-harness` and `multimodal-pipelines` (the owner, 2026-12-01). Then the rest of priority 1,
 several at a time in separate chats (the owner, 2026-11-16). Each file is the whole prompt:
@@ -47,8 +47,8 @@ How to save a report and send it back is in [Taking in a result](../README.md#ta
 | R16 | 2 | [R16-office-epicor-solidworks.md](R16-office-epicor-solidworks.md) | Office (Excel, Word, VBA), Epicor Kinetic and SOLIDWORKS | excel-master, vba-coding, word-documents, epicor-kinetic, solidworks-automation, legacy-languages (VBA, VBScript) | [2026-11-24](../runs/2026-11-24-R16-office-epicor-solidworks.md) |
 | R16b | 2 | [R16b-word-documents.md](R16b-word-documents.md) | Word templates and generated documents, what R16 didn't reach | word-documents | [2026-11-24](../runs/2026-11-24-R16b-word-documents.md) |
 | R16c | 1 | [R16c-spreadsheets-and-office-scripting-follow-up.md](R16c-spreadsheets-and-office-scripting-follow-up.md) | Spreadsheets and office scripting, what R16 didn't reach: Google Sheets and Apps Script first, then workbook design, Excel, Power Query and DAX, Office Scripts and add-ins | google-sheets-and-apps-script, excel-modeling, power-query-and-dax, office-scripts-and-add-ins | [2026-12-03](../runs/2026-12-03-R16c-spreadsheets-and-office-scripting.md) |
-| R17 | 3 | [R17-legacy-modernization.md](R17-legacy-modernization.md) | Legacy languages and modernization | legacy-languages, legacy-modernization | not run |
-| R18 | 2 | [R18-accessibility-i18n-privacy-licensing.md](R18-accessibility-i18n-privacy-licensing.md) | Accessibility, internationalization, privacy and licensing compliance | accessibility, internationalization, privacy-and-compliance, documentation (licenses and notices) | not run |
+| R17 | 3 | [R17-legacy-modernization.md](R17-legacy-modernization.md) | Legacy languages and modernization | legacy-languages, legacy-modernization | [2026-12-24](../runs/2026-12-24-R17-legacy.md) |
+| R18 | 2 | [R18-accessibility-i18n-privacy-licensing.md](R18-accessibility-i18n-privacy-licensing.md) | Internationalization, privacy and licensing compliance (accessibility came from another run) | internationalization, privacy-and-compliance, software-licenses | [2026-12-24](../runs/2026-12-24-R18-i18n-privacy.md) |
 | R19 | 3 | [R19-architecture-api-planning-optimization.md](R19-architecture-api-planning-optimization.md) | Architecture, API design and planning (optimization and scheduling moved to R28) | architecture-and-design, api-patterns | [2026-12-02](../runs/2026-12-02-R19-architecture-api-planning-optimization.md) |
 | R19b | 1 | [R19b-architecture-planning-and-contracts-follow-up.md](R19b-architecture-planning-and-contracts-follow-up.md) | Architecture, planning and contracts, what R19 didn't reach: architecture choices, describing an architecture, planning with AI agents, contracts, refactoring | architecture-and-design, api-patterns | [2026-12-03](../runs/2026-12-03-R19b-architecture-planning-and-contracts.md) |
 | R20 | 2 | [R20-design-dataviz-documents.md](R20-design-dataviz-documents.md) | Visual design, data visualization, documents and output formats | visual-theme, data-visualization, documentation (output), word-documents (styling) | [2026-11-16](../runs/2026-11-16-R20-visual-design.md) |
