@@ -38,7 +38,7 @@ freshness run and the release workflow both run it.
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 333 |
+| Markdown | 334 |
 | JSON | 137 |
 | Python | 68 |
 | YAML | 25 |
@@ -540,6 +540,7 @@ again.
 | `manufacturing` | bssa.org.uk | 1 |
 | `manufacturing` | carellcorp.com | 1 |
 | `manufacturing` | ch-delivery.lincolnelectric.com | 1 |
+| `manufacturing` | cloud.aisc.org | 1 |
 | `manufacturing` | contenthub.itwwelding.com | 1 |
 | `manufacturing` | cssbi.ca | 1 |
 | `manufacturing` | doi.org | 1 |
