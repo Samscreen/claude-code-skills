@@ -6,6 +6,11 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- `git-workflows`' `git-hooks` copies the hooks with `cp -R` in its test example, since `cp -r` isn't
+  in POSIX; ShellCheck 0.12 reports it (SC2336).
+
 ## [0.1.54] - 2026-12-09
 
 ### Added
