@@ -6,6 +6,10 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- `house-style`'s shipped prose workflow installs Vale v3.32.0, up from v3.29.0.
+
 ### Fixed
 
 - `git-workflows`' `git-hooks` copies the hooks with `cp -R` in its test example, since `cp -r` isn't
