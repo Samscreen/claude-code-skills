@@ -33,14 +33,13 @@ and either disagree, stop and ask the owner, because one of them is wrong.
   has passed on the head commit, no thread waits on it, there's no conflict, and no hold covers
   it. That's the owner's answer 4 of 2026-10-05, "Do the recommended. And do the recommended
   yes.", listed at the end of `docs/decisions.md`; its entry is on the `archive` branch.
-- **Only the owner merges a pull request that changes** this file, `AGENTS.md`, `CLAUDE.md`,
-  anything under `.claude/`, a workflow in `.github/workflows/`, or a ruleset (the owner's word
-  of 2026-11-03, in `docs/decisions.md`). One exception, the owner's standing word of
-  2026-11-11: a session may merge, once CI is green, a pull request whose only change under
-  `.claude/` is `skillOverrides` lines turning off a new skill's installed copy. `AGENTS.md`'s
-  *Conventions* states the same rule; change both together. The account is one person's, so
-  GitHub can't enforce this: a session's merge carries the owner's name. It holds by a session's
-  conduct alone. Open the pull request, say it's the owner's to merge, and stop.
+- **That includes a pull request that changes** `AGENTS.md`, `CLAUDE.md`, anything under
+  `.claude/` or a workflow in `.github/workflows/`: the owner's word of 2026-12-03, "i shouldnt
+  have to unless absolutely necessary", in `docs/decisions.md`, replaced the word of 2026-11-03
+  that reserved them. **Only the owner merges a change to these merge rules,** in this section
+  or `AGENTS.md`'s *Conventions*, or to a ruleset. Change both files together. The account is
+  one person's, so GitHub can't enforce this: a session's merge carries the owner's name. It
+  holds by a session's conduct alone.
 - **Auto-merge** is allowed in the settings, and waits for required checks and nothing else. A
   session turns it on only for a pull request it may merge itself, and only once the ruleset
   requires `hold` and `subjects`.
@@ -49,8 +48,7 @@ and either disagree, stop and ask the owner, because one of them is wrong.
   fixed, or the merge reverted, at once.
 - **Dependabot's pull requests** are never merged one by one. Bring the open ones in together on
   one branch, regenerate the dependency map with `uv run skillcheck --bom`, and merge that once
-  it passes, as #58 did. A single Dependabot pull request fails `--bom-check` by design. A batch
-  that changes `.github/workflows/` is the owner's to merge.
+  it passes, as #58 did. A single Dependabot pull request fails `--bom-check` by design.
 - **Drafts are never merged,** and only the owner marks one ready.
 - **A pull request the session didn't open:** comment, and push only with its author's word.
 

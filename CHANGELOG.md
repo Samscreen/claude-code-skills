@@ -9,6 +9,9 @@ Notable changes to this repository. The format follows
 ### Changed
 
 - `house-style`'s shipped prose workflow installs Vale v3.32.0, up from v3.29.0.
+- Sessions merge their own pull requests once every check passes, changes to `.claude/`,
+  `AGENTS.md`, `CLAUDE.md` and workflows included; only a change to the merge rules themselves
+  stays the owner's.
 
 ## [0.1.56] - 2026-12-24
 
