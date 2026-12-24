@@ -135,7 +135,7 @@ and the asset follows.
 ### Running it locally
 
 ```sh
-go install github.com/vale-cli/vale/v3/cmd/vale@v3.29.0
+go install github.com/vale-cli/vale/v3/cmd/vale@v3.32.0
 vale sync
 git ls-files -z '*.md' | xargs -0 vale
 ```
@@ -239,9 +239,9 @@ Vale's version and behavior, and how awk counts a line, each named by its ID.
 
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|
-| `vale-current` | Vale's newest release is v3.29.0 | `git ls-remote --tags https://github.com/vale-cli/vale` | `refs/tags/v3.29.0` | 2026-11-30 | 2027-02-28 |
-| `vale-module` | Vale installs with `go install`, from the module `github.com/vale-cli/vale/v3` | [go.mod at v3.29.0](https://raw.githubusercontent.com/vale-cli/vale/v3.29.0/go.mod) | "module github.com/vale-cli/vale/v3" | 2026-11-30 | 2027-05-30 |
-| `vale-license` | Vale is under the MIT license | [LICENSE at v3.29.0](https://raw.githubusercontent.com/vale-cli/vale/v3.29.0/LICENSE) | "MIT License" | 2026-11-30 | 2027-05-30 |
+| `vale-current` | This module pins Vale v3.32.0; the newest release, v3.33.1, followed on 2026-12-22 | `git ls-remote --tags https://github.com/vale-cli/vale`, [v3.33.1](https://github.com/vale-cli/vale/releases/tag/v3.33.1) | `refs/tags/v3.32.0` | 2026-12-24 | 2027-03-24 |
+| `vale-module` | Vale installs with `go install`, from the module `github.com/vale-cli/vale/v3` | [go.mod at v3.32.0](https://raw.githubusercontent.com/vale-cli/vale/v3.32.0/go.mod) | "module github.com/vale-cli/vale/v3" | 2026-12-24 | 2027-06-24 |
+| `vale-license` | Vale is under the MIT license | [LICENSE at v3.32.0](https://raw.githubusercontent.com/vale-cli/vale/v3.32.0/LICENSE) | "MIT License" | 2026-12-24 | 2027-06-24 |
 | `vale-packages` | A package is a ZIP holding one folder named for it. `.vale.ini` lists it by URL under `Packages`, and `vale sync` installs it | [Packages](https://vale.sh/docs/keys/packages) | "A URL to a .zip archive." and "the archive has to contain one folder with that name" and "Packages lists what vale sync installs into the StylesPath" | 2026-12-02 | 2027-06-02 |
 | `vale-layers` | A package's configuration is overridden by later packages, and by the project's own | [Packages](https://vale.sh/docs/keys/packages) | "the first package is overridden by the second, and local configuration overrides both" | 2026-10-05 | 2027-04-05 |
 | `vale-sections` | In `.vale.ini`, a later section matching the same files replaces the earlier list of styles | [.vale.ini](https://vale.sh/docs/vale-ini) | "A later matching section replaces the list rather than adding to it." | 2026-10-05 | 2027-04-05 |
