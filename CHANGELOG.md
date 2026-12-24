@@ -6,6 +6,14 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.58] - 2026-12-24
+
+### Added
+
+- `git-workflows`' `versioning-and-releases` says how to keep a version to go back to: a
+  pre-release when it mostly works, a release when it works, "known good" once it's proven, locked
+  by release immutability, with data and settings backed up apart.
+
 ## [0.1.57] - 2026-12-24
 
 ### Changed

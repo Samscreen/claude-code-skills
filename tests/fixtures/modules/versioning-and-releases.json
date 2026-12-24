@@ -24,6 +24,10 @@
     "should_trigger": true
   },
   {
+    "query": "The app finally works. How do we keep this version so we can go back if a later change breaks it?",
+    "should_trigger": true
+  },
+  {
     "query": "Backport this fix to the release/2.x branch with cherry-pick.",
     "should_trigger": false,
     "note": "releases-and-versions"

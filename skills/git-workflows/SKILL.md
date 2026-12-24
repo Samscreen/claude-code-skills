@@ -3,7 +3,7 @@ name: git-workflows
 description: "Git and GitHub: commits, branches, pull requests and agents tending them, merges, conflicts, CI and deploys, hooks, leaked secrets, releases, tags, changelogs, versions. Read it before doing or fixing any, and before answering a question about them."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-11-30"
+  reviewed: "2026-12-24"
 ---
 
 # Git workflows
@@ -36,8 +36,8 @@ run the commands; on claude.ai, give them to the person to run.
    answer. `releases-and-versions`: cutting, tagging or publishing a release, a release
    workflow that misbehaves, a changelog entry, a version number, a release branch or a
    backport. `versioning-and-releases`: release notes, support windows, whether to keep a
-   long-term support line, advisories, deprecations, and which release shows as latest. Both
-   hold steps and traps a general answer misses.
+   long-term support line, advisories, deprecations, which release shows as latest, and a
+   version to go back to. Both hold steps and traps a general answer misses.
 8. **Read Git's output whole,** and never read an exit status through a pipe
    (`rebasing-and-recovery`, `ci-workflows`).
 
@@ -67,7 +67,7 @@ as fact `node20`, and the fact's row is in whichever module holds it.
 | [`gitignore`](references/gitignore.md) | writing or debugging `.gitignore`, ignoring secrets, committing lockfiles, or untracking a file |
 | [`pr-stewardship`](references/pr-stewardship.md) | writing or auditing a repository's steward skill, the file that tells agent sessions when to merge or hold a pull request, what to do about red or stalled CI, how to answer review, and what an owner's hold covers; a session reading whether a commit's checks are green, and why not |
 | [`ci-cd`](references/ci-cd.md) | Deploying from GitHub Actions: environments and their gates, which refs may deploy, required reviewers, OIDC instead of cloud keys, one artifact promoted, one deploy at a time, smoke tests and rollback |
-| [`versioning-and-releases`](references/versioning-and-releases.md) | release notes for people upgrading, a published support window, whether to keep a long-term support line, security advisories and CVEs, deprecation timelines, and which release is marked latest; not tags, changelog entries or backports |
+| [`versioning-and-releases`](references/versioning-and-releases.md) | release notes for people upgrading, a published support window, whether to keep a long-term support line, security advisories and CVEs, deprecation timelines, which release is marked latest, and keeping a known-good version to go back to; not tags, changelog entries or backports |
 
 Tested examples to copy, each described in its module:
 

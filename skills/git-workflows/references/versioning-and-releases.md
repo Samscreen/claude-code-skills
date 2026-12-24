@@ -2,8 +2,8 @@
 
 Read this for writing a release's notes for the people upgrading, publishing which versions get
 fixes and until when, deciding whether to keep a long-term support line, shipping a security fix
-with an advisory and a CVE, announcing a deprecation's timeline, or marking which release is the
-latest when version numbers don't sort.
+with an advisory and a CVE, announcing a deprecation's timeline, marking which release is the
+latest when version numbers don't sort, or keeping a working version to go back to.
 
 Tags, the release workflow, changelog entries, version numbers, and keeping and backporting to a
 release line are `releases-and-versions`. The version scheme and deprecating before removing
@@ -26,6 +26,8 @@ are project-bootstrap-and-audit's rules (dimension 10). A leaked secret is `leak
    `vr-pep387-message`).
 7. **Say which release is latest** when you release an older line, and order releases whose
    versions don't sort by a sequence of their own (L24).
+8. **Keep a version to go back to:** a tagged release of what works, never moved or deleted, made
+   before any risky change.
 
 ### Release notes
 
@@ -54,15 +56,13 @@ One table in `SECURITY.md`, changed in the release that changes support:
   after a release (fact `vr-python-phases`), .NET gives an LTS three years and an STS two (fact
   `cs-support-policy`), and from 27 every Node release gets 36 months (fact
   `vr-node-schedule`).
-- **"The latest release only" is a window.** Say it.
 - **Extend a window freely; shorten one only as a breaking change,** announced like one.
 
 ### Long-term support lines
 
 A line costs, for its whole life, every security fix backported to drifted code, CI that still
 builds it as toolchains move on, and a release per fix. Node cut its lines for this (fact
-`vr-node-lines`). LTS names a length, not a later end: .NET 8, an LTS, ended the same day as
-.NET 9, an STS (fact `cs-dotnet8-9-end`).
+`vr-node-lines`). LTS names a length, not a later end (fact `cs-dotnet8-9-end`).
 
 ### Security releases
 
@@ -87,8 +87,8 @@ vulnerability reporting (its settings table). Once a report arrives, in a public
 - **The warning, the `Deprecated` entry and the notes** each name the replacement and the
   removing version (facts `vr-kac-removal`, `vr-pep387-message`).
 - **Repeat it in each release's notes** until the removal, which goes under "Who must act".
-- **Remove the old way only once every supported line has the new one,** so users on any
-  supported line can move without a jump (fact `vr-pep387-support`).
+- **Remove the old way only once every supported line has the new one**
+  (fact `vr-pep387-support`).
 
 ### Which release is latest
 
@@ -100,15 +100,24 @@ vulnerability reporting (its settings table). Once a report arrives, in a public
   `1.4.0+fork.3` tie. Give the fork a sequence of its own in the version, a counter or a date,
   and name upstream's version in the notes.
 
+### A version to go back to
+
+- **Mostly working:** a pre-release, such as `v0.3.0-beta.1`. **Working:** a release whose notes
+  say what was tested. **Proven in real use:** "known good" and the date, in the changelog.
+- **Lock it:** turn on release immutability (fact `immutable`), once the release job attaches its
+  files to a draft.
+- **To go back,** install or deploy that release (`ci-cd`). **To repair it,** branch from its tag,
+  `git switch -c fix/2.4 v2.4.0`, and ship a new version.
+- **Back up data and settings first.** A tag holds code alone, and the older code may not read
+  what the newer one wrote.
+
 ## Mistakes
 
 - **Notes pasted from the generated pull request list,** with the breaking change halfway down
   under its pull request's title. Put it first, with its upgrade step.
-- **An end of life announced in the release that ends the line.** Users learn it when fixes
-  stop. Announce it in the releases before.
 - **A reported vulnerability fixed in a public pull request,** disclosing it before any release
   exists. Use the advisory's private fork.
-- **Merging the private fix, then releasing days later,** with the fix readable in history.
+- **An archive branch as the only snapshot.** Any push moves it. Tag the commit.
 - **A backport release marked latest,** sending new users to an old line.
 - **What AI assistants get wrong:** notes rewritten from commits, a support period nobody
   promised, and "removed in a future release".
@@ -124,6 +133,7 @@ Severity uses the standard's status words.
 | Breaking changes lead the notes | `gh release view vX.0.0`, the last major release | `GAP` | Rewrite them from the changelog |
 | A shipped security fix has an advisory | Security changelog entries against `gh api repos/OWNER/REPO/security-advisories --jq '.[].ghsa_id'` | `GAP` in a public repository; `UNVERIFIABLE-HERE` for a private one without access | Publish one with the fixed versions |
 | The latest release is on the newest line | `gh release view --json tagName` against the highest version | `DRIFT` | `gh release edit <tag> --latest` |
+| There's a version to go back to | `gh release list` against what's in use | `GAP` where people use it | Release the commit in use |
 | Deprecations name their removal | `Deprecated` entries in `CHANGELOG.md` | `GAP` | Add the replacement and the version |
 
 ## Why
@@ -131,8 +141,8 @@ Severity uses the standard's status words.
 ### Release notes from the changelog
 
 Keep a Changelog 2.0.0 draws release notes from the changelog (fact `vr-kac-notes`); two
-documents kept by hand drift. Many projects publish GitHub's generated notes as they come (fact
-`vr-generated-notes`): free, but sorted by pull request, not by what a reader must do. An app
+documents kept by hand drift. GitHub's generated notes (fact
+`vr-generated-notes`) are free, but sorted by pull request, not by what a reader must do. An app
 whose users never see a changelog may need notes only.
 
 ### Support periods and long-term lines
@@ -142,7 +152,7 @@ others with no warning. Python's end falls five years after each release (fact
 `vr-python-phases`), so users plan from the day it ships. A window is a promise kept in public,
 so a small project's is often the latest release only. Each extra line multiplies every security
 fix (fact `vr-node-lines`). Keep one for users who can't upgrade on your schedule, such as
-embedded, regulated or pinned installs; where upgrading is cheap, make upgrades safe instead.
+embedded or regulated installs; elsewhere, make upgrades safe instead.
 
 ### The security release order
 
@@ -157,13 +167,19 @@ steps users can take (fact `vr-ghsa-flow`).
 A warning without a version gives no deadline, and a removal before the last line without the
 replacement ends forces a jump. Python's policy rules out both (facts `vr-pep387-message`,
 `vr-pep387-support`), at the cost of two code paths for the period. Before 1.0.0, or for a
-security fix, removal may come sooner; say so in the notes.
+security fix, removal may come sooner.
 
 ### Which release is latest
 
 The API marks each new release latest (fact `vr-make-latest`). An audited fork's releases
-advanced only in build metadata, which SemVer can't order (fact `vr-semver-build`). Its own
+advanced only in build metadata, which SemVer can't order. Its own
 sequence costs a version that no longer mirrors upstream's alone.
+
+### A version to go back to
+
+A tag names one commit, and an immutable release locks it (fact `immutable`); a branch moves
+unless a ruleset stops it. The cost is a release each time something works. A repository of
+records, with nothing to install, needs only its history.
 
 ## Facts
 

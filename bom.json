@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:a9f93713-7584-5f3e-ba9f-301077e19126",
+  "serialNumber": "urn:uuid:59527b0f-5eb0-5749-be43-25829c9ed31f",
   "version": 1,
   "metadata": {
     "tools": {
@@ -18,7 +18,7 @@
       "type": "application",
       "bom-ref": "claude-code-skills",
       "name": "claude-code-skills",
-      "version": "0.1.57",
+      "version": "0.1.58",
       "licenses": [
         {
           "expression": "Apache-2.0"
@@ -466,9 +466,9 @@
     },
     {
       "type": "application",
-      "bom-ref": "plugin:engineering@0.1.57",
+      "bom-ref": "plugin:engineering@0.1.58",
       "name": "engineering",
-      "version": "0.1.57",
+      "version": "0.1.58",
       "description": "A Claude Code plugin from this repository's catalog.",
       "licenses": [
         {
@@ -1665,7 +1665,7 @@
           "type": "data",
           "bom-ref": "skill:git-workflows",
           "name": "git-workflows",
-          "description": "reviewed 2026-11-30",
+          "description": "reviewed 2026-12-24",
           "licenses": [
             {
               "expression": "Apache-2.0"
@@ -3327,9 +3327,9 @@
     },
     {
       "type": "application",
-      "bom-ref": "plugin:personal@0.1.57",
+      "bom-ref": "plugin:personal@0.1.58",
       "name": "personal",
-      "version": "0.1.57",
+      "version": "0.1.58",
       "description": "A Claude Code plugin from this repository's catalog.",
       "licenses": [
         {
@@ -3386,9 +3386,9 @@
     },
     {
       "type": "application",
-      "bom-ref": "plugin:standards@0.1.57",
+      "bom-ref": "plugin:standards@0.1.58",
       "name": "standards",
-      "version": "0.1.57",
+      "version": "0.1.58",
       "description": "A Claude Code plugin from this repository's catalog.",
       "licenses": [
         {
@@ -3609,9 +3609,9 @@
         "pkg:golang/github.com/vale-cli/vale/v3/cmd/vale@v3.32.0",
         "pkg:golang/github.com/zricethezav/gitleaks/v8@v8.30.1",
         "pkg:npm/%40anthropic-ai/claude-code@2.1.353",
-        "plugin:engineering@0.1.57",
-        "plugin:personal@0.1.57",
-        "plugin:standards@0.1.57",
+        "plugin:engineering@0.1.58",
+        "plugin:personal@0.1.58",
+        "plugin:standards@0.1.58",
         "project:skillcheck@0.0.0",
         "tool:GitHub-hosted runner@ubuntu-latest",
         "tool:Go@1.27",
