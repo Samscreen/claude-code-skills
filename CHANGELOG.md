@@ -6,6 +6,21 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.60] - 2026-12-24
+
+### Added
+
+- `coding`'s `legacy-languages` covers VB6's `Currency`, `CInt`, `CLng` and `Format`, and says that
+  C#'s `Math.Round` already treats halves as VB6 does. `csharp-coding` says a cast cuts the
+  fraction off.
+- `security`'s `software-licenses` says what to do about a GPL library in a closed program: linking
+  exceptions, a separate program beside yours, a commercial license, dynamic linking, and GPLv3 in
+  consumer products.
+
+### Fixed
+
+- `python-coding` and `python-security` no longer call `supply-chain-security` planned.
+
 ## [0.1.59] - 2026-12-24
 
 ### Added

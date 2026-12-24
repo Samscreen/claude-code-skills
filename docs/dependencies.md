@@ -1,6 +1,6 @@
 # Dependency map
 
-What `claude-code-skills` 0.1.59 is built from, runs on and relies on: the
+What `claude-code-skills` 0.1.60 is built from, runs on and relies on: the
 plugins it ships, the languages it's written in, its runtimes and tools, every package
 at its exact version, the GitHub Actions it pins, the services it uses, and the sources
 its skills' facts cite.
@@ -16,23 +16,23 @@ freshness run and the release workflow both run it.
 
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
-| `standards` | 0.1.59 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
-| `engineering` | 0.1.59 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-09 |
-| `engineering` | 0.1.59 | Apache-2.0 | `architecture` | reviewed 2026-12-24 |
-| `engineering` | 0.1.59 | Apache-2.0 | `business-apps` | reviewed 2026-12-03 |
-| `engineering` | 0.1.59 | Apache-2.0 | `coding` | reviewed 2026-12-24 |
-| `engineering` | 0.1.59 | Apache-2.0 | `data` | reviewed 2026-12-03 |
-| `engineering` | 0.1.59 | Apache-2.0 | `git-workflows` | reviewed 2026-12-24 |
-| `engineering` | 0.1.59 | Apache-2.0 | `house-style` | reviewed 2026-11-30 |
-| `engineering` | 0.1.59 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
-| `engineering` | 0.1.59 | Apache-2.0 | `manufacturing` | reviewed 2026-12-09 |
-| `engineering` | 0.1.59 | Apache-2.0 | `operations` | reviewed 2026-12-03 |
-| `engineering` | 0.1.59 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-11-16 |
-| `engineering` | 0.1.59 | Apache-2.0 | `security` | reviewed 2026-12-24 |
-| `engineering` | 0.1.59 | Apache-2.0 | `testing` | reviewed 2026-11-30 |
-| `engineering` | 0.1.59 | Apache-2.0 | `user-experience` | reviewed 2026-11-16 |
-| `engineering` | 0.1.59 | Apache-2.0 | `visual-design` | reviewed 2026-11-16 |
-| `personal` | 0.1.59 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
+| `standards` | 0.1.60 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
+| `engineering` | 0.1.60 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-09 |
+| `engineering` | 0.1.60 | Apache-2.0 | `architecture` | reviewed 2026-12-24 |
+| `engineering` | 0.1.60 | Apache-2.0 | `business-apps` | reviewed 2026-12-03 |
+| `engineering` | 0.1.60 | Apache-2.0 | `coding` | reviewed 2026-12-24 |
+| `engineering` | 0.1.60 | Apache-2.0 | `data` | reviewed 2026-12-03 |
+| `engineering` | 0.1.60 | Apache-2.0 | `git-workflows` | reviewed 2026-12-24 |
+| `engineering` | 0.1.60 | Apache-2.0 | `house-style` | reviewed 2026-11-30 |
+| `engineering` | 0.1.60 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
+| `engineering` | 0.1.60 | Apache-2.0 | `manufacturing` | reviewed 2026-12-09 |
+| `engineering` | 0.1.60 | Apache-2.0 | `operations` | reviewed 2026-12-03 |
+| `engineering` | 0.1.60 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-11-16 |
+| `engineering` | 0.1.60 | Apache-2.0 | `security` | reviewed 2026-12-24 |
+| `engineering` | 0.1.60 | Apache-2.0 | `testing` | reviewed 2026-11-30 |
+| `engineering` | 0.1.60 | Apache-2.0 | `user-experience` | reviewed 2026-11-16 |
+| `engineering` | 0.1.60 | Apache-2.0 | `visual-design` | reviewed 2026-11-16 |
+| `personal` | 0.1.60 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
 
 ## Languages
 
@@ -250,7 +250,7 @@ again.
 | `business-apps` | techcommunity.microsoft.com | 1 |
 | `business-apps` | workspaceupdates.googleblog.com | 1 |
 | `business-apps` | www.microsoft.com | 1 |
-| `coding` | learn.microsoft.com | 109 |
+| `coding` | learn.microsoft.com | 113 |
 | `coding` | raw.githubusercontent.com | 42 |
 | `coding` | docs.python.org | 41 |
 | `coding` | go.dev | 27 |
@@ -659,9 +659,9 @@ again.
 | `optimization-and-scheduling` | www.sciencedirect.com | 1 |
 | `optimization-and-scheduling` | www.tandfonline.com | 1 |
 | `security` | eur-lex.europa.eu | 11 |
+| `security` | raw.githubusercontent.com | 9 |
 | `security` | cheatsheetseries.owasp.org | 7 |
 | `security` | owasp.org | 6 |
-| `security` | raw.githubusercontent.com | 6 |
 | `security` | digital-strategy.ec.europa.eu | 4 |
 | `security` | docs.npmjs.com | 4 |
 | `security` | docs.github.com | 2 |

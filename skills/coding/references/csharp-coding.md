@@ -108,6 +108,9 @@ if (module == 0)
 
 ## Mistakes
 
+- **A cast to round a number.** `(int)2.9m` is 2: a cast cuts the fraction off (fact `cs-cast`).
+  `Math.Round` sends an exact half to the even digit (fact `cs-round`), so money that rounds
+  halves up needs `MidpointRounding.AwayFromZero`, in `decimal`.
 - **`net8.0` from old examples, or `net9.0` "for support":** both end together. Use `net10.0`.
 - **`async void` on a helper, or `.Result` in a sync wrapper:** exceptions escape, or the thread
   deadlocks. Return `Task` and await.
@@ -198,6 +201,8 @@ platform. **Choose differently:** a long-running service gains little from AOT, 
 | `cs-pinvoke-error` | Error first; `SafeHandle` | [Learn](https://learn.microsoft.com/dotnet/standard/native-interop/best-practices) | "get the error before making other calls" and "use SafeHandle handles" | 2026-10-26 | 2027-10-26 |
 | `cs-getlastpinvokeerror` | Prefer it | [Learn](https://learn.microsoft.com/dotnet/api/system.runtime.interopservices.marshal.getlastpinvokeerror) | "GetLastPInvokeError should be preferred" | 2026-10-26 | 2027-10-26 |
 | `cs-commandline-api` | It broke after beta4 | [Learn](https://learn.microsoft.com/dotnet/standard/commandline/migration-guide-2.0.0-beta5) | "made in 2.0.0-beta5" and "Command.SetAction method" | 2026-10-26 | 2027-04-26 |
+| `cs-round` | `Math.Round`'s default | [Learn](https://learn.microsoft.com/dotnet/api/system.math.round) | "rounds midpoint values to the nearest even number" | 2026-12-24 | 2027-12-24 |
+| `cs-cast` | A cast drops the fraction | [Learn](https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/numeric-conversions) | "this value is rounded toward zero to the nearest integral value" | 2026-12-24 | 2027-12-24 |
 
 ## Sources
 

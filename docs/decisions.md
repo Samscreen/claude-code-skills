@@ -6,6 +6,20 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-24 — 0.1.59's three requests passed on claude.ai, and showed two gaps
+
+- **The owner tried them (2026-12-24)** and pasted each answer. The GPL question read
+  `software-licenses`, the old add-on question read `legacy-modernization`, and also
+  `epicor-kinetic`, which nobody asked for and which fit. The rounding question loaded `coding`, but
+  the screen doesn't show which module it read.
+- **The pass written for the rounding question was wrong.** It expected banker's rounding as the
+  cause, but C#'s `Math.Round` has the same default as VB6's `Round`. The answer said so.
+- **Two answers leaned on general knowledge our pages lacked,** so another chat could miss it:
+  VB6's `Currency` and conversions, and the ways to use a GPL library in a closed program. Both are
+  added with sources. How VB6's `Format` treats a half isn't on its page, so the module says to test.
+- **Released as 0.1.60.** `src/skillcheck/core/` is unchanged since 0.1.50, so that release's
+  mutation run stands.
+
 ## 2026-12-24 — R17 and R18 taken in: five modules, the last of the planned ones researched
 
 - **Asked, by the owner (2026-12-24):** they asked for open research to run, ran R17 and R18 on
