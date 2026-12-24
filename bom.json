@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:42deb8e4-911d-5938-b603-093f6bedf2a0",
+  "serialNumber": "urn:uuid:65423cd6-068b-5c3f-be2e-0e04f9d36300",
   "version": 1,
   "metadata": {
     "tools": {
@@ -2732,7 +2732,7 @@
           "properties": [
             {
               "name": "claude-code-skills:fact-source",
-              "value": "eur-lex.europa.eu: 10 fact(s)"
+              "value": "eur-lex.europa.eu: 11 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",

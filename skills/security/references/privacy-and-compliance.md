@@ -6,8 +6,9 @@ Act ask of a software project; and publishing a security contact.
 
 Personal data in logs, and how long to keep them, is `coding`'s `logging-and-observability`.
 SBOM formats and scanning are `supply-chain-security`; a leak that happened is `git-workflows`'
-`leaked-data`; what licenses ask is `software-licenses`. **This is engineering guidance, not legal advice:** it finds the
-question, and a lawyer answers it where money, health, children or employees are involved.
+`leaked-data`; what licenses ask is `software-licenses`. **This is engineering guidance, not
+legal advice:** it finds the question, and a lawyer answers it where money, health, children or
+employees are involved.
 
 ## Rules
 
@@ -72,7 +73,8 @@ is sent, and no names, paths or addresses in it.
   security updates, a list of components covering at least the top-level dependencies, a way to
   report flaws, and reports of exploited ones in 24 hours (facts `pc-cra-report`, `pc-cra-sbom`).
 - **Free, open software that its maker doesn't monetize is outside,** and so is contributing to
-  somebody else's project (fact `pc-cra-oss`).
+  somebody else's project (fact `pc-cra-oss`). Donations beyond what the work costs can count as
+  monetizing; donations without a wish for profit don't (fact `pc-cra-donations`).
 - **A foundation or company that sustains open source** for commercial use is a "steward", with
   lighter duties; reporting starts for it on 2027-12-11 (fact `pc-cra-steward`).
 - **A chatbot says it's a machine, and generated media is marked,** under Article 50 of the AI
@@ -150,6 +152,7 @@ Publications Office, since EUR-Lex refuses scripts.
 | `pc-cra-dates` | CRA Art. 71: applies in full from 2027-12-11 | [Regulation 2024/2847](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2847) | "This Regulation shall apply from 11 December 2027." | 2026-12-24 | 2027-06-24 |
 | `pc-cra-sbom` | CRA Annex I: a bill of materials | [Regulation 2024/2847](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2847) | "covering at the very least the top-level dependencies of the products" | 2026-12-24 | 2027-12-24 |
 | `pc-cra-oss` | CRA and open source | [Commission](https://digital-strategy.ec.europa.eu/en/policies/cra-open-source) | "not monetised by their manufacturers should not be considered to be a commercial activity" and "does not apply to developers who contribute with source code to free and open-source software that are not under their responsibility" | 2026-12-24 | 2027-06-24 |
+| `pc-cra-donations` | CRA recitals: when donations are commercial | [Regulation 2024/2847](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2847) | "accepting donations exceeding the costs" and "Accepting donations without the intention of making a profit should not be considered to be a commercial activity." | 2026-12-24 | 2027-12-24 |
 | `pc-cra-steward` | CRA: stewards report from 2027-12-11 | [Commission](https://digital-strategy.ec.europa.eu/en/policies/cra-reporting) | "open-source software stewards are subject to reporting obligations (Article 24(3)) from 11 December 2027" | 2026-12-24 | 2027-06-24 |
 | `pc-ai-dates` | AI Act: applicable since 2026-08-02; high-risk uses from 2027-12-02 | [Commission](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) | "became applicable on 2 August 2026" and "Starting on 2 December 2027, high-risk AI systems will be subject to strict obligations" | 2026-12-24 | 2027-06-24 |
 | `pc-ai-marking` | Marking was due by 2026-12-02 on older systems | [Regulation 2026/1744](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026R1744) | "by 2 December 2026" | 2026-12-24 | 2027-06-24 |
