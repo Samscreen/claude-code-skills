@@ -6,6 +6,23 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-24 — R40: the plate fabrication gaps free sources can settle
+
+- **Asked, by the owner (2026-12-24):** what's missing "that we can get maybe, and what we can get
+  for sure from research". One report is filed as R40 under `research/runs/`.
+- **Settled, from official sources:** AISC 360-22's limits for cut edges and holes and its fatigue
+  categories; press brake tooling load ratings from six makers; H4 cored wires that meet SSAB's
+  5 ml/100 g limit; M-numbers for A36, A572 and A514; and where each paid standard can be read.
+- **Not settled:** ISO 9013's roughness ranges 1 to 3 from a maker, load ratings for American
+  planer tooling, a wire maker naming a gas-shielded mild-steel cored wire for AR plate, and the
+  paid tables of AWS D1.1 and D14.0.
+- **Applied now:** `punching-and-perforating` told readers to cut or drill a fatigue-critical hole.
+  A thermally cut open hole falls in the same case as a punched one, so only drilling or reaming
+  helps. The rest waits for a module that needs it.
+- **Homes considered for the report:** none but `research/runs/`, where every run goes.
+- **Released as 0.1.56** (#294). `src/skillcheck/core/` is unchanged since 0.1.50, so that
+  release's mutation run stands.
+
 ## 2026-12-24 — Every fact read again, and the ones that moved corrected
 
 - **Asked, by the owner (2026-12-24):** "do all you can", on merging and closing what's open in the

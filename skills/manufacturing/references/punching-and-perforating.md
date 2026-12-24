@@ -61,13 +61,14 @@ crown; `tool-steel-tooling` chooses punch and die steels; `cutting-process-setti
 14. **Put the burr side on the drawing and hold its height** (fact `punch-burr-height`). The
     drawing's top face is the punch side and the burr is underneath; measure it with a
     micrometer at the hole rim against the plain sheet beside it.
-15. **Treat a punched hole as a fatigue notch** (fact `punch-fatigue-galv`), worst when
-    galvanized after punching. In a vibrating panel's highly stressed bars or near a weld toe,
-    drill, or punch undersize and ream.
+15. **Treat a punched or thermally cut hole as a fatigue notch** (facts `punch-fatigue-galv`,
+    `punch-aisc-open-hole`), worst when galvanized after punching. In a vibrating panel's highly
+    stressed bars or near a weld toe, drill, or punch undersize and ream.
 16. **Cut or drill where punching can't do the job:** holes under the ratio, AR beyond the
-    mill's limit (fact `cut-shear-limit`), a fatigue-critical hole, a short run of an odd
-    pattern. Plasma holes stay at or above the thickness (fact `cut-hole-ratio`). No primary
-    cost per hole was found; time a panel both ways.
+    mill's limit (fact `cut-shear-limit`), a short run of an odd pattern. Drill a
+    fatigue-critical hole; a cut one rates no better than a punched one. Plasma holes stay at or
+    above the thickness (fact `cut-hole-ratio`). No primary cost per hole was found; time a panel
+    both ways.
 
 ## Mistakes
 
@@ -93,7 +94,7 @@ Severity uses the standard's status words.
 | Small holes | Holes under the maker's ratio on standard tools | `GAP` | Guided tool, laser or drill |
 | Hit order | A perforating program punching adjacent holes in one hit or in sequence | `DRIFT` | Spread the hits; every other hole first |
 | Burr | No burr side on a perforated drawing, or burr over the commercial limit | `GAP` | State the side; sharpen or fix clearance |
-| Fatigue | Punched, then galvanized holes in stressed bars of a vibrating panel | `GAP` | Drill or ream those holes |
+| Fatigue | Punched or thermally cut holes in stressed bars of a vibrating panel | `GAP` | Drill or ream those holes |
 
 ## Why
 
@@ -125,7 +126,9 @@ Severity uses the standard's status words.
 - **The advice:** drill or ream the holes that carry cyclic stress, above all before
   galvanizing.
 - **The reason:** a University of Texas study found punched holes cut strength, ductility and
-  fatigue life against drilled ones, and galvanizing cut fatigue strength further.
+  fatigue life against drilled ones, and galvanizing cut fatigue strength further. AISC 360-22
+  gives an open drilled hole a 7 ksi threshold; one left punched or thermally cut falls to the
+  2.6 ksi case (our reading of cases 1.3 and 1.5).
 - **What others do, and why:** most screen panels are punched throughout, since thin sheet and
   low stress keep the risk small.
 - **What it costs:** a drilling or reaming step on the holes that matter.
@@ -155,6 +158,7 @@ Makers' figures, each named elsewhere in this module by its ID. Checked 2026-12-
 | `punch-sharpen` | Sharpen at a 0.010 in (0.25 mm) edge radius, removing 0.005 to 0.010 in (0.13 to 0.25 mm) in passes of 0.001 to 0.002 in | [Mate](https://www.mate.com/wp-content/uploads/2021/03/LIT00682_TechSolutionsGuide_RevE_LR.pdf) | "TIME TO SHARPEN!" | 2026-12-09 | 2027-12-09 |
 | `punch-burr-height` | Commercial / superior burr maximum: 0.008 / 0.006 in over 16 ga to 1/8 in; 0.012 / 0.008 in over 1/8 to 1/4 in | [IPA](https://www.iperf.org/IPRF_DES.pdf) | "Acceptable burr heights at normal perforating & shearing conditions." | 2026-12-09 | 2027-12-09 |
 | `punch-fatigue-galv` | Punched holes lower strength, ductility and fatigue life against drilled; galvanizing lowers fatigue further | [UT Austin CTR](https://library.ctr.utexas.edu/ctr-publications/0-4624-1.pdf) | "Galvanizing further reduced the fatigue strength of plates with punched holes." | 2026-12-09 | 2027-12-09 |
+| `punch-aisc-open-hole` | AISC 360-22 Table A-3.1: open drilled or reamed hole, category D, 7 ksi (48 MPa); hole left punched or thermally cut, radius 3/8 in (10 mm) or more, E′, 2.6 ksi (18 MPa) | [AISC](https://cloud.aisc.org/ecom/A360-22W-ewr.pdf) | "Are open holes without bolts" and "formed by drilling, punching, water-jet cutting, or thermal cutting" | 2026-12-24 | 2027-12-24 |
 
 ## Sources
 
@@ -169,3 +173,4 @@ stated in our own words with a link.
 | [SSINA](https://www.ssina.com/), [BSSA](https://bssa.org.uk/), [SSAB](https://www.ssab.com/) | Stainless practice; AR235 | Copyright each; short quotes |
 | [KOHLER](https://www.kohler-germany.com/), [IPA](https://www.iperf.org/IPRF_DES.pdf) | Perforated sheet warp; burr | Copyright each; short quotes |
 | [UT Austin CTR report 0-4624-1](https://library.ctr.utexas.edu/ctr-publications/0-4624-1.pdf) | Punched holes in fatigue | Public report; quoted briefly |
+| [AISC 360-22](https://www.aisc.org/aisc/publications/current-standards/) | Fatigue categories of holes | Copyright AISC; short quotes |
