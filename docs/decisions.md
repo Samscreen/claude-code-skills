@@ -6,6 +6,13 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-24 — The owner merged #261, and 0.1.57 ships the newer Vale
+
+- **The owner merged #261** and said "you can merge 291 now" (2026-12-24), so a session merged #291:
+  uv 0.14, Vale 3.32 and setup-node 7.2. That closes #281 and issue #275.
+- **Released as 0.1.57:** `house-style`'s shipped prose workflow installs Vale 3.32.0.
+  `src/skillcheck/core/` is unchanged since 0.1.50, so that release's mutation run stands.
+
 ## 2026-12-24 — R40: the plate fabrication gaps free sources can settle
 
 - **Asked, by the owner (2026-12-24):** what's missing "that we can get maybe, and what we can get

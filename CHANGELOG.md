@@ -6,6 +6,8 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.57] - 2026-12-24
+
 ### Changed
 
 - `house-style`'s shipped prose workflow installs Vale v3.32.0, up from v3.29.0.
