@@ -6,6 +6,28 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-24 — Every fact read again, and the ones that moved corrected
+
+- **Asked, by the owner (2026-12-24):** "do all you can", on merging and closing what's open in the
+  public and private repositories. Issue #276 listed facts whose quotes had moved.
+- **Checked:** all 2,006 facts, against 1,902 sources. None was due by its date. About 70 no longer
+  matched their quote; each was read again at its source, then corrected, reworded, moved to a
+  better address or confirmed.
+- **Advice that changed:** the Bash sandbox isn't a security boundary (`ai-agent-security`); Claude
+  Opus 5.6 keeps data for 30 days (`model-choice`); `ty` is stable (`types`, `python-coding`); Power
+  BI Desktop's new editor shows folding (`power-query-and-dax`); `light-dark()` needs a fallback
+  only for older browsers; Rails and Kubernetes support dates; and the 2026 CWE Top 25, where
+  out-of-bounds writes fell from fifth to twelfth (`c-security`, `secure-coding`).
+- **Renamed:** the fact `py-ty-beta` is `py-ty-stable`, since its old name was false.
+- **Left as they were:** `plastic-strip-time`, whose maker sends US readers to a page without the
+  text, and whose US guide gives other figures; `net-nft-atomic` and `ip-m3-panes`, whose pages a
+  script can't read. Facts whose sites refuse every script keep their dates.
+- **Known gap:** `--verify` still reports some quotes that are there: it doesn't unpack a gzipped
+  reply, reads a PDF served under another type as text, and sees a site's robot check as the page.
+  Fixing it changes `src/skillcheck/core/`, so it waits for a change with its own mutation run.
+- **Review:** no skill, module or description was added or renamed, so no trigger test was run.
+  `src/skillcheck/core/` is unchanged since 0.1.50, so that release's mutation run stands.
+
 ## 2026-12-09 — `manufacturing`: nine modules from R39
 
 - **Asked, by the owner (2026-12-09):** "keep going on the R39 modules".

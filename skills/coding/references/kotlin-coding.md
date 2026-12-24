@@ -82,7 +82,7 @@ default style, `ktlint_official`, takes over formatting from the IDE (fact `kt-k
   `kt-runcatching`), `CancellationException` included, so a canceled coroutine runs on as if
   it had failed. Rethrow it, or catch narrower types.
 - **Blocking calls,** such as JDBC, run on `Dispatchers.IO`, never on the main dispatcher.
-- **kotlinx.coroutines 1.11.0** is current (fact `kt-current`).
+- **kotlinx.coroutines 1.11.0** is the newest stable (fact `kt-current`).
 
 ```kotlin
 suspend fun <T> loadAll(ids: List<Long>, load: suspend (Long) -> T): List<T> =
@@ -190,7 +190,7 @@ Each named here by its ID; `java-coding` holds `java-spring-boot`, and the testi
 
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|
-| `kt-current` | Kotlin 2.5.0 on 2026-12-02; 2.5.20 March 2027, 2.6.0 June 2027; kotlinx.coroutines 1.11.0 | [Releases](https://kotlinlang.org/docs/releases.html), [coroutines](https://repo1.maven.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core/maven-metadata.xml) | "2.5.0 Released: December 2, 2026" and "2.5.20: Planned for March 2027 2.6.0: Planned for June 2027" and "<release>1.11.0</release>" | 2026-12-03 | 2027-03-03 |
+| `kt-current` | Kotlin 2.5.0 on 2026-12-02; 2.5.20 March 2027, 2.6.0 June 2027; kotlinx.coroutines 1.11.0, 1.12.0 at rc01 | [Releases](https://kotlinlang.org/docs/releases.html), [coroutines](https://repo1.maven.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core/maven-metadata.xml) | "2.5.0 Released: December 2, 2026" and "2.5.20: Planned for March 2027 2.6.0: Planned for June 2027" and "<version>1.11.0</version>" and "<version>1.12.0-rc01</version>" | 2026-12-24 | 2027-02-24 |
 | `kt-cadence` | A language release every six months, a tooling release three months later | [Releases](https://kotlinlang.org/docs/releases.html) | "Released once in 6 months." and "Released in 3 months after corresponding language release." | 2026-12-03 | 2027-12-03 |
 | `kt-stdlib-support` | From 2.4.0, 18 months per line: 2.5 supported until 2028-06-02, 2.4 until 2027-12-03 | [Releases](https://kotlinlang.org/docs/releases.html) | "Starting with Kotlin 2.4.0, the Kotlin standard library for the JVM has an 18" and "2.5 December 2, 2026 June 2, 2028" and "2.4 June 3, 2026 December 3, 2027" | 2026-12-03 | 2027-06-03 |
 | `kt-k2` | K2 is the default from 2.0.0 | [K2 migration](https://kotlinlang.org/docs/k2-compiler-migration-guide.html) | "Starting with Kotlin 2.0.0, the Kotlin K2 compiler is enabled by default." | 2026-12-03 | 2027-12-03 |

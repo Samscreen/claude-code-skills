@@ -57,7 +57,7 @@ strict session IDs, HttpOnly cookies and `SameSite=Lax` by default (fact `php-86
     "require-dev": {
         "friendsofphp/php-cs-fixer": "^3.95",
         "phpstan/phpstan": "^2.3",
-        "phpunit/phpunit": "^13.4"
+        "phpunit/phpunit": "^13.5"
     },
     "autoload": {"psr-4": {"Example\\Tool\\": "src/"}},
     "autoload-dev": {"psr-4": {"Example\\Tool\\Tests\\": "tests/"}},
@@ -194,7 +194,7 @@ SQL is injection; the manual says so of both, and the safe form costs a line.
 | `php-phpstan-levels` | PHPStan: levels 0 to 10, default 0 | [Rule levels](https://phpstan.org/user-guide/rule-levels) | "0 is the loosest and 10 is the strictest" and "The default level is 0." | 2026-12-03 | 2027-06-03 |
 | `php-tool-versions` | PHPStan 2.3.7, Psalm 7.24.1, Rector 2.9.2, Composer 2.11.3 | [phpstan](https://repo.packagist.org/p2/phpstan/phpstan.json), [psalm](https://repo.packagist.org/p2/vimeo/psalm.json), [rector](https://repo.packagist.org/p2/rector/rector.json), [composer](https://repo.packagist.org/p2/composer/composer.json) | "2.3.7" and "7.24.1" and "2.9.2" and "2.11.3" | 2026-12-03 | 2027-03-03 |
 | `php-rector-level` | Rector: raise the level a step at a time | [Set lists](https://getrector.com/documentation/set-lists) | "raise it one step at a time" | 2026-12-03 | 2027-06-03 |
-| `php-phpunit` | PHPUnit 13 needs 8.4; 14 is due 2027-02-05, when 12's bug fixes end | [Supported versions](https://phpunit.de/supported-versions.html) | "PHPUnit 13 bugfix support 13.4 >= PHP 8.4" and "PHPUnit 14 is planned for February 5, 2027" | 2026-12-03 | 2027-03-03 |
+| `php-phpunit` | PHPUnit 13 needs 8.4; 14 is due 2027-02-05, when 12's bug fixes end | [Supported versions](https://phpunit.de/supported-versions.html) | "PHPUnit 13 Bugfix Support 13.5 >= PHP 8.4" and "PHPUnit 14 is planned for February 5, 2027" | 2026-12-24 | 2027-02-12 |
 | `php-pest` | Pest 5 is current, needing 8.4 | [Installation](https://pestphp.com/docs/installation) | "Pest 5 now available" and "Pest requires PHP 8.4+ to run." | 2026-12-03 | 2027-06-03 |
 | `php-composer-blocking` | Blocking: advisories from 2.9, malware from 2.10, a cooldown from 2.11 | [2.9](https://blog.packagist.com/composer-2-9/), [2.10](https://blog.packagist.com/composer-2-10-release/), [2.11](https://blog.packagist.com/composer-2-11-release/) | "automatically blocks updates to packages with known security advisories" and "native malware filtering" and "is not enabled by default" | 2026-12-03 | 2027-06-03 |
 | `php-composer-policy` | Advisory and malware blocks default on, cooldown off; `audit.block-insecure` deprecated; `--no-blocking` drops all | [Config](https://getcomposer.org/doc/06-config.md), [CLI](https://getcomposer.org/doc/03-cli.md) | "Defaults to true. When true, package versions flagged as malware are blocked." and "Defaults to null (no cooldown period)." and "Use config.policy.advisories.block instead." and "disables all policy based dependency blocking" | 2026-12-03 | 2027-06-03 |
@@ -204,7 +204,7 @@ SQL is injection; the manual says so of both, and the safe form costs a line.
 | `php-proc-open` | `proc_open()` with an array skips the shell, from 7.4 | [proc_open](https://www.php.net/manual/en/function.proc-open.php) | "As of PHP 7.4.0, command may be passed as array" and "without going through a shell" | 2026-12-03 | 2027-12-03 |
 | `php-mysql-removed` | `mysql_*` removed in 7.0 | [mysql_query](https://www.php.net/manual/en/function.mysql-query.php) | "it was removed in PHP 7.0.0" | 2026-12-03 | 2027-12-03 |
 | `php-laravel` | Laravel: 18 months' fixes, 2 years' security; 13 on 8.3 to 8.5 | [Releases](https://laravel.com/docs/master/releases) | "bug fixes are provided for 18 months and security fixes are provided for 2 years" and "13 8.3 - 8.5" | 2026-12-03 | 2027-06-03 |
-| `php-symfony` | Symfony 8.2 needs 8.4; 7.4 LTS security to 2029-11 | [Releases](https://symfony.com/releases) | "8.2.0 requires PHP 8.4.0 or higher" and "security fixes until the end of November 2029" | 2026-12-03 | 2027-06-03 |
+| `php-symfony` | Symfony 8.2 needs 8.4; 7.4 LTS security to 2029-11 | [Releases](https://symfony.com/releases) | "Stable Release 8.2...Requires PHP 8.4.0 or higher" and "security fixes until the end of November 2029" | 2026-12-24 | 2027-06-24 |
 
 ## Sources
 

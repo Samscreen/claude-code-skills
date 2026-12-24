@@ -18,10 +18,10 @@ records it here.
    with `CROSSFILTER`, not on the relationship (fact `dax-bidi`).
 2. **Push work to the source.** Filter rows and remove columns first, against a source that
    folds (fact `pq-fold-sources`). Where a step won't fold, move the work into a view.
-3. **Check folding where you are.** Indicators exist only in Power Query Online, and their state
-   isn't sequential (fact `pq-fold-state`). In Power BI Desktop or Excel, use **View Native
-   Query** where the connector offers it (fact `pq-fold-sources`), Query Diagnostics, or the
-   source's own trace (fact `pbi-incremental`).
+3. **Check folding where you are.** Power Query Online shows indicators, and so does Desktop's new
+   editor, a preview (fact `pq-fold-desktop`); their state isn't sequential (fact
+   `pq-fold-state`). In Desktop's older editor or Excel, use **View Native Query** where offered
+   (fact `pq-fold-sources`), Query Diagnostics, or a trace (fact `pbi-incremental`).
 4. **A DirectQuery or Dual table must fold;** an Import table should (fact `pq-guidance`).
 5. **Pass values to a native query as parameters** through `Value.NativeQuery`, as an account
    that can only read: a native query runs any statement (fact `pq-guidance`). Set
@@ -117,13 +117,13 @@ since June 2026 (fact `dax-udf`).
 
 ### What's changing
 
-- **Power BI Desktop** 2.160.1151.0 was published 2026-11-23 (fact `pbi-desktop-version`).
+- **Power BI Desktop** 2.161.851.0 was published 2026-12-17 (fact `pbi-desktop-version`).
 - **Copilot:** standalone and app-scoped Copilot in Power BI end in January 2027; Copilot inside
   reports stays (fact `pbi-copilot`).
 
 ## Mistakes
 
-- **Pointing Excel or Desktop users at folding indicators,** or treating one non-folding step as
+- **Pointing Excel users at folding indicators,** or treating one non-folding step as
   the end of folding.
 - **SQL built by joining text into a native query,** or run as an account that can write.
 - **A calculated column for a ratio,** which sums wrongly and swells the model.
@@ -151,14 +151,14 @@ Severity uses the standard's status words.
 
 ### The star, and work at the source
 
-- **The reason:** Microsoft's modeling guidance assumes a star, and one-way filters stay
-  predictable. Work the source does, the refresh doesn't. **Cost:** a view, and its owner.
-- **When to choose differently:** a small model from files, where nothing folds anyway.
+- **The reason:** Microsoft's guidance assumes a star, and one-way filters stay predictable. Work
+  the source does, the refresh doesn't. **Cost:** a view.
+- **When to choose differently:** a small model from files, where nothing folds.
 
 ### Checking folding where you are
 
-- **The reason:** the state isn't sequential and steps may be reordered, so a rule about "the
-  first step" misleads, and Desktop and Excel show no indicators. **Cost:** a trace.
+- **The reason:** steps may be reordered, so a rule about "the first step" misleads.
+  **Cost:** a trace.
 
 ### Privacy levels kept on
 
@@ -167,24 +167,24 @@ Severity uses the standard's status words.
 
 ### Measures, `VAR` and `DIVIDE`
 
-- **The reason:** measures follow the report's filters and take no storage; a stored column
-  answers one question. `VAR` evaluates once; `DIVIDE` returns blank, which visuals hide.
+- **The reason:** measures follow the report's filters and take no storage. `VAR` evaluates once; `DIVIDE` returns blank, which visuals hide.
 - **When to choose differently:** a column you slice by, ideally computed in the source.
 
 ### Saying which time intelligence
 
 - **The reason:** classic functions fail on gaps; calendar-based ones handle fiscal and week
-  calendars but are a preview, which can change before release. **Cost:** a date table, and a
-  preview switch in each Desktop.
+  calendars but are a preview, which can change. **Cost:** a date table, and a preview switch in
+  each Desktop.
 
 ## Facts
 
-Versions, dates and defaults, each named elsewhere in this module by its ID. Checked 2026-12-03.
+Versions, dates and defaults, each named elsewhere in this module by its ID.
 
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|
 | `pq-fold-sources` | Files don't fold; steps reorder; View Native Query | [Folding](https://learn.microsoft.com/en-us/power-query/query-folding-basics) | "CSV and Excel files, don't support query folding" and "might reorder query steps" and "use View Native Query or View data source query" | 2026-12-03 | 2027-06-03 |
-| `pq-fold-state` | Indicators aren't sequential; Online only | [Indicators](https://learn.microsoft.com/en-us/power-query/step-folding-indicators) | "The diagnostic state isn't sequential." and "available only for Power Query Online" | 2026-12-03 | 2027-06-03 |
+| `pq-fold-state` | Indicators aren't sequential; Learn still says Online only | [Indicators](https://learn.microsoft.com/en-us/power-query/step-folding-indicators) | "The diagnostic state isn't sequential." and "available only for Power Query Online" | 2026-12-03 | 2027-06-03 |
+| `pq-fold-desktop` | Desktop's new editor, a preview, shows them | [September 2026](https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/power-bi-september-2026-feature-summary/5325831) | "Step folding indicators mark each step as folding or not" | 2026-12-24 | 2027-03-24 |
 | `pq-guidance` | DirectQuery must fold; native SQL can write | [Guidance](https://learn.microsoft.com/en-us/power-bi/guidance/power-query-folding) | "must achieve query folding" and "can potentially do more than retrieve data" | 2026-12-03 | 2027-06-03 |
 | `pbi-incremental-native` | No native SQL for incremental refresh | [Guidance](https://learn.microsoft.com/en-us/power-bi/guidance/power-query-folding) | "Incremental refresh can't use a native SQL query." | 2026-12-03 | 2027-06-03 |
 | `pq-native-fold` | `EnableFolding` keeps later steps folding | [Native queries](https://learn.microsoft.com/en-us/power-query/native-query-folding) | "EnableFolding record field set to true" | 2026-12-03 | 2027-06-03 |
@@ -202,7 +202,7 @@ Versions, dates and defaults, each named elsewhere in this module by its ID. Che
 | `dax-udf` | DAX UDFs GA from June 2026 | [UDFs](https://learn.microsoft.com/en-us/dax/best-practices/dax-user-defined-functions) | "generally available in Power BI Desktop and Power BI Service as of the June 2026 release" | 2026-12-03 | 2027-06-03 |
 | `dax-bidi` | Minimize two-way relationships; use `CROSSFILTER` | [Bi-directional](https://learn.microsoft.com/en-us/power-bi/guidance/relationships-bidirectional-filtering) | "minimize the use of bi-directional relationships" and "by using the CROSSFILTER DAX function instead" | 2026-12-03 | 2027-06-03 |
 | `pbi-pbip` | A project saves the model as text files | [Projects](https://learn.microsoft.com/en-us/power-bi/developer/projects/projects-overview) | "saved as individual plain text files" | 2026-12-03 | 2027-06-03 |
-| `pbi-desktop-version` | Desktop 2.160.1151.0, 2026-11-23 | [Download](https://www.microsoft.com/en-us/download/details.aspx?id=58494) | "Version: 2.160.1151.0" and "Date Published: 11/23/2026" | 2026-12-03 | 2027-03-03 |
+| `pbi-desktop-version` | Desktop 2.161.851.0, 2026-12-17 | [Download](https://www.microsoft.com/en-us/download/details.aspx?id=58494) | "Version: 2.161.851.0" and "Date Published: 12/17/2026" | 2026-12-24 | 2027-03-24 |
 | `pbi-copilot` | Standalone Copilot ends 2027-01-31; app-scoped removed in 2027-01 | [November 2026](https://learn.microsoft.com/en-us/power-bi/fundamentals/desktop-latest-update) | "planned to end by the end of January 2027" and "scheduled for removal in January 2027" | 2026-12-03 | 2027-03-03 |
 
 ## Sources

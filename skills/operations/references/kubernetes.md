@@ -32,8 +32,9 @@ from CI is `git-workflows`' `ci-cd`.
 
 ### Versions and managed clusters
 
-The project patches the newest three minors, 1.37, 1.36 and 1.35 (fact `k8s-supported`); 1.35
-ends 2027-02-28 and 1.37 on 2027-10-28 (fact `k8s-eol-dates`). Managed services run longer:
+The project keeps release branches for the newest three minors, 1.38, 1.37 and 1.36 (fact
+`k8s-supported`). 1.35 ends 2027-02-28 and 1.37 on 2027-10-28 (fact `k8s-eol-dates`). Managed
+services run longer:
 
 | Service | Standard support | After it |
 |---|---|---|
@@ -212,7 +213,7 @@ Versions, dates and defaults, each named elsewhere by its ID. Checked 2026-12-03
 
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|
-| `k8s-supported` | Supported minors: 1.37, 1.36, 1.35 | [Releases](https://kubernetes.io/releases/) | "the most recent three minor releases (1.37, 1.36, 1.35)" | 2026-12-03 | 2027-03-03 |
+| `k8s-supported` | Newest three minors: 1.38, 1.37, 1.36 | [Releases](https://kubernetes.io/releases/) | "the most recent three minor releases (1.38, 1.37, 1.36)" | 2026-12-24 | 2027-03-24 |
 | `k8s-134-eol` | 1.34 ended 2026-10-27 | [Releases](https://kubernetes.io/releases/) | "1.34 1.34.13 2026-10-27" | 2026-12-03 | 2027-06-03 |
 | `k8s-eol-dates` | 1.35 ends 2027-02-28; 1.37 ends 2027-10-28 | [Patch releases](https://kubernetes.io/releases/patch-releases/) | "the End of Life date for Kubernetes 1.35 is Feb 28, 2027" and "the End of Life date for Kubernetes 1.37 is Oct 28, 2027" | 2026-12-03 | 2027-03-03 |
 | `k8s-pss-levels` | Baseline admits a default Pod; Restricted hardens | [Pod Security Standards](https://kubernetes.io/docs/concepts/security/pod-security-standards/) | "Allows the default (minimally specified) Pod configuration." and "Heavily restricted policy" | 2026-12-03 | 2027-06-03 |
