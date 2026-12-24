@@ -42,10 +42,31 @@ involved.
   (fact `sl-gpl-private`). A copy sent to a customer, or a program inside a machine you sell, is
   conveyed.
 - **Direction matters.** Apache-2.0 code can go into a GPLv3 program. It doesn't fit GPLv2, and
-  neither GPL fits inside an Apache-2.0 project (fact `sl-apache-gpl`).
+  neither GPL fits inside an Apache-2.0 project (fact `sl-apache-gpl`). A program released under the
+  GPL needs every library in it to fit.
 - **`OR` is your choice; `AND` means both** (fact `sl-spdx`).
 - **Creative Commons licenses aren't for software,** by Creative Commons' own word (fact
   `sl-cc-software`). They suit documents and pictures.
+
+### A GPL library in a program that stays closed
+
+In order of cost:
+
+1. **Read its exact license.** It may be LGPL, or GPL with a linking exception, written
+   `GPL-2.0-only WITH Classpath-exception-2.0`, which lets your program keep its own terms (fact
+   `sl-gpl-linking`). Exceptions differ, so read the words.
+2. **Use a permissive library instead.**
+3. **Ask its author for a commercial license.** Only whoever holds all the copyright can sell one.
+4. **Ship a separate GPL program beside yours,** started as a command. The GPL doesn't reach the
+   other works in such an aggregate (fact `sl-gpl-aggregate`), but that program still comes with its
+   license and source. The license draws no exact line for "separate": two programs that share data
+   structures or can't run apart are a lawyer's question.
+
+**Dynamic linking isn't a way around it.** The GNU Classpath authors' own words count linking
+"statically or dynamically" as a combined work (fact `sl-gpl-linking`).
+
+**GPLv3 inside a consumer product** also asks for what a buyer needs to install a changed version
+(fact `sl-gpl-userproduct`).
 
 ### Writing it down
 
@@ -153,6 +174,9 @@ SPDX's published copies.
 | `sl-mpl` | MPL-2.0 works per file | [Mozilla](https://www.mozilla.org/en-US/MPL/2.0/FAQ/) | "\"file-level\" copyleft is designed to encourage contributors to share modifications they make to your code" | 2026-12-24 | 2027-12-24 |
 | `sl-gpl` | GPLv3 section 5(c): the whole work | [GPL-3.0](https://raw.githubusercontent.com/spdx/license-list-data/main/text/GPL-3.0-only.txt) | "You must license the entire work, as a whole, under this License to anyone who comes into possession of a copy." | 2026-12-24 | 2027-12-24 |
 | `sl-gpl-private` | GPLv3 section 2: no conveying, no conditions | [GPL-3.0](https://raw.githubusercontent.com/spdx/license-list-data/main/text/GPL-3.0-only.txt) | "You may make, run and propagate covered works that you do not convey, without conditions" | 2026-12-24 | 2027-12-24 |
+| `sl-gpl-linking` | Linking combines works; an exception can allow it | [Classpath exception](https://raw.githubusercontent.com/spdx/license-list-data/main/text/Classpath-exception-2.0.txt) | "Linking this library statically or dynamically with other modules is making a combined work based on this library." and "regardless of the license terms of these independent modules" | 2026-12-24 | 2027-12-24 |
+| `sl-gpl-aggregate` | GPLv3 section 5: works shipped side by side | [GPL-3.0](https://raw.githubusercontent.com/spdx/license-list-data/main/text/GPL-3.0-only.txt) | "Inclusion of a covered work in an aggregate does not cause this License to apply to the other parts of the aggregate." | 2026-12-24 | 2027-12-24 |
+| `sl-gpl-userproduct` | GPLv3 section 6: consumer products | [GPL-3.0](https://raw.githubusercontent.com/spdx/license-list-data/main/text/GPL-3.0-only.txt) | "must be accompanied by the Installation Information" | 2026-12-24 | 2027-12-24 |
 | `sl-agpl` | AGPLv3 section 13: remote users | [AGPL-3.0](https://raw.githubusercontent.com/spdx/license-list-data/main/text/AGPL-3.0-only.txt) | "must prominently offer all users interacting with it remotely through a computer network" | 2026-12-24 | 2027-12-24 |
 | `sl-busl` | BUSL-1.1: non-production use, then a change date | [BUSL-1.1](https://raw.githubusercontent.com/spdx/license-list-data/main/text/BUSL-1.1.txt) | "make non-production use of the Licensed Work" and "the fourth anniversary of the first publicly available distribution" | 2026-12-24 | 2027-12-24 |
 | `sl-osd` | Open source can't bar a field of use | [OSI](https://opensource.org/osd) | "must not restrict anyone from making use of the program in a specific field of endeavor" | 2026-12-24 | 2027-12-24 |

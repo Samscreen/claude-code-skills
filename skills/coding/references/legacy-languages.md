@@ -2,13 +2,12 @@
 
 Read this for reading, fixing or judging code in VB6, VBScript, classic ASP, .NET Framework,
 Web Forms, batch files, Python 2, old PHP, Perl, AngularJS, old jQuery, COBOL, RPG on IBM i,
-Visual FoxPro or ColdFusion: what still has support, what still runs, and
-the traps that change a result.
+Visual FoxPro or ColdFusion: what still has support, and the traps that change a result.
 
 Moving off one of them, in steps, is `architecture`'s `legacy-modernization`. VBA in Office is
 `vba-coding`, Windows PowerShell 5.1 is `powershell-scripts`, current PHP, Python, Java and C#
-have modules of their own. Delphi, classic ASP's
-support terms and Fortran weren't verified: ask the maker.
+have modules of their own. Delphi, Fortran and classic ASP's support weren't verified: ask the
+maker.
 
 ## Rules
 
@@ -29,8 +28,6 @@ support terms and Fortran weren't verified: ask the maker.
    down who accepted the risk and until when.
 
 ### What still has support
-
-Dates checked 2026-12-24.
 
 | Language or platform | Status | Fact |
 |---|---|---|
@@ -53,7 +50,9 @@ Dates checked 2026-12-24.
 
 | Language | Trap | What to do |
 |---|---|---|
-| VB6, VBA | `Round` rounds halves to even: `Round(2.5)` is 2 (fact `ll-vb-round`) | Name the rounding mode in the port, and test halves |
+| VB6, VBA | `Round`, `CInt` and `CLng` send an exact half to the even digit: `Round(2.5)` is 2 (facts `ll-vb-round`, `ll-vb-cint`). C#'s `Math.Round` does too, but its casts cut the fraction off (facts `cs-round`, `cs-cast`) | Name the mode, and test halves |
+| VB6, VBA | `Currency` keeps four decimals of every value stored in it (fact `ll-vb-currency`); C#'s `decimal` keeps more | Round to four places wherever the old code stored one |
+| VB6, VBA | `Format` rounds, and its page doesn't say where a half goes | Test it: it needn't match `Round` |
 | VB6, VBA | `Integer` is 16 bits and overflows past 32,767 | Port it to a 16-bit type, or prove the range |
 | VB6, VBA, VBScript | `Empty` is 0 beside a number and `""` beside a string; `Null` isn't `Empty` (fact `ll-vb-empty`) | Keep the three states apart |
 | VB6, VBA, VBScript | After `On Error Resume Next`, a failed line is skipped and the rest runs on (fact `ll-vb-resume`) | Find what the skipped line left unset |
@@ -63,7 +62,7 @@ Dates checked 2026-12-24.
 | COBOL | `TRUNC(STD)`, the default, cuts a `BINARY` field to its `PICTURE` digits (fact `ll-cobol-trunc`) | Record the option, and copy the cut |
 | COBOL | A result cuts extra decimals unless `ROUNDED` is there (fact `ll-cobol-round`) | Truncate, don't round, in the port |
 | COBOL | `REDEFINES` lays two descriptions over the same bytes (fact `ll-cobol-redefines`) | Find the field that says which one applies |
-| COBOL files | EBCDIC text and packed decimals: a text transfer corrupts the numbers | Transfer in binary, convert per field |
+| COBOL files | EBCDIC text and packed decimals: a text transfer ruins the numbers | Transfer in binary, convert per field |
 | Batch | `if errorlevel 1` means 1 **or more** (fact `ll-batch-errorlevel`) | Test from the highest down |
 | Batch | `%VAR%` inside a `( )` block is read before the block runs | `!VAR!` with `setlocal enabledelayedexpansion` |
 
@@ -87,15 +86,14 @@ assert unpack_comp3(b"\x01\x23\x4d", 2) == Decimal("-12.34")
 name = b"\xc1\xc4\xc1".decode("cp037")  # EBCDIC, US and Canada: "ADA"
 ```
 
-Ask which EBCDIC code page the file uses: `cp037` is only one of several.
+EBCDIC has many code pages: ask which one the file uses.
 
 ## Mistakes
 
-- **A date from memory.** A model repeats the date it learned; lifecycle pages move.
-- **"`Round` is `Round`".** Halves differ between VB, SQL, Excel and COBOL. Invoices show it first.
+- **"`Round` is `Round`".** Halves differ between VB, SQL, Excel and COBOL. An invoice a cent
+  off can also be `Currency`, a cast, or rounding each line where the other rounds the total.
 - **Porting `On Error Resume Next` as an empty `catch`,** or dropping it. Either one changes which
   lines run.
-- **Reading EBCDIC data as text and "cleaning" it.** The packed fields are already lost.
 - **Installing VBScript back as the plan.** It buys time until the removal, and an empty
   deprecation log doesn't rule a script out (fact `ll-vbscript`).
 - **Inventing syntax.** Assistants know less of RPG, Natural or FoxPro than of Python. Compile
@@ -114,7 +112,6 @@ Severity uses the standard's status words.
 | .NET Framework at 4.6.2 or older | `TargetFrameworkVersion`, `supportedRuntime` | `DRIFT` | Install 4.8 or later, retarget and test |
 | Can't be rebuilt | No compiler, license, control or build steps kept | `BLOCKER` | Rebuild the shipped version once, and keep the image (rule 7) |
 | Compiler options unknown | COBOL with no recorded `TRUNC` | `GAP` | Record them from the build job |
-| No test on a rule being changed | A fix with no before and after output | `GAP` | Capture today's output first (rule 4) |
 
 ## Why
 
@@ -122,7 +119,6 @@ Severity uses the standard's status words.
 
 - **The reason:** options change arithmetic, with no error. `TRUNC(STD)` cuts digits where another
   setting keeps them (fact `ll-cobol-trunc`).
-- **What it costs:** time finding build listings nobody kept.
 - **When to choose differently:** never for a number, a date or a file layout.
 
 ### Supported and running are two facts
@@ -130,14 +126,13 @@ Severity uses the standard's status words.
 - **The reason:** old code keeps running long after fixes stop. Microsoft keeps the VB6 runtime
   compatible, fixing only "serious regressions and critical security issues" (fact `ll-vb6`), so
   "it still works" says nothing about the next flaw.
-- **What others do:** Microsoft tells VB6 owners to replace their applications (fact `ll-vb6`).
 - **When to choose differently:** a machine with no network, or a tool with one user and an export
   that works, can wait. Write the reason down.
 
 ### The least change, and today's behavior pinned
 
 - **The reason:** other programs and people depend on results nobody wrote down, wrong ones
-  included. This is our practice, resting on characterization testing.
+  included.
 - **What it costs:** ugly code stays ugly, and known bugs stay until somebody decides on them.
 - **When to choose differently:** the code is being retired and only one path matters.
 
@@ -154,35 +149,37 @@ Lifecycle pages print an end as the next morning in UTC; the dates here are the 
 
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|
-| `ll-vb6` | VB6 IDE unsupported since 2008; runtime 32-bit, limited fixes | [Support statement](https://learn.microsoft.com/en-us/previous-versions/visualstudio/visual-basic-6/visual-basic-6-support-policy) | "no longer supported as of April 8, 2008" and "serious regressions and critical security issues for existing applications" and "replace your applications" | 2026-12-24 | 2027-06-24 |
-| `ll-vbscript` | Phase 1 from 2024-10-01; phase 2, off by default, planned for 2027 and Server 2028; phase 3 removes it | [FAQ](https://techcommunity.microsoft.com/blog/windows-itpro-blog/vbscript-deprecation-frequently-asked-questions/4581478) | "planned for release in 2027, and Windows Server 2028" and "completely removed from the next major release after Windows Server 2028" and "rule out a VBScript dependency" | 2026-12-24 | 2027-03-24 |
-| `ll-asp` | IIS leaves classic ASP uninstalled | [IIS](https://learn.microsoft.com/en-us/iis/application-frameworks/running-classic-asp-applications-on-iis-7-and-iis-8/classic-asp-not-installed-by-default-on-iis) | "the classic version of ASP is not installed by default" | 2026-12-24 | 2027-12-24 |
-| `ll-netfx` | .NET Framework 4.6.2 ends 2027-01-12 and 3.5 SP1 2029-01-09; later ones show no end | [Lifecycle](https://learn.microsoft.com/en-us/lifecycle/products/microsoft-net-framework) | "1/13/2027" and "1/10/2029" | 2026-12-24 | 2027-01-24 |
-| `ll-wmic` | WMIC left Windows 11 24H2 and 25H2 in August 2026 | [WMIC](https://learn.microsoft.com/en-us/windows/win32/wmisdk/wmic) | "no longer include the Windows Management Instrumentation Command-line (WMIC) utility" | 2026-12-24 | 2027-06-24 |
+| `ll-vb6` | VB6 IDE unsupported since 2008; runtime 32-bit, limited fixes | [Support statement](https://learn.microsoft.com/previous-versions/visualstudio/visual-basic-6/visual-basic-6-support-policy) | "no longer supported as of April 8, 2008" and "serious regressions and critical security issues for existing applications" | 2026-12-24 | 2027-06-24 |
+| `ll-vbscript` | Off by default from 2027 and Server 2028, then removed | [FAQ](https://techcommunity.microsoft.com/blog/windows-itpro-blog/vbscript-deprecation-frequently-asked-questions/4581478) | "planned for release in 2027, and Windows Server 2028" and "completely removed from the next major release after Windows Server 2028" and "rule out a VBScript dependency" | 2026-12-24 | 2027-03-24 |
+| `ll-asp` | IIS leaves classic ASP uninstalled | [IIS](https://learn.microsoft.com/iis/application-frameworks/running-classic-asp-applications-on-iis-7-and-iis-8/classic-asp-not-installed-by-default-on-iis) | "the classic version of ASP is not installed by default" | 2026-12-24 | 2027-12-24 |
+| `ll-netfx` | .NET Framework 4.6.2 ends 2027-01-12 and 3.5 SP1 2029-01-09; later ones show no end | [Lifecycle](https://learn.microsoft.com/lifecycle/products/microsoft-net-framework) | "1/13/2027" and "1/10/2029" | 2026-12-24 | 2027-01-24 |
+| `ll-wmic` | WMIC left Windows 11 24H2 and 25H2 in August 2026 | [WMIC](https://learn.microsoft.com/windows/win32/wmisdk/wmic) | "no longer include the Windows Management Instrumentation Command-line (WMIC) utility" | 2026-12-24 | 2027-06-24 |
 | `ll-py2` | Python 2.7 ended 2020-01-01 | [PEP 373](https://peps.python.org/pep-0373/) | "Support officially stopped January 1 2020" | 2026-12-24 | 2027-12-24 |
 | `ll-py3` | Python 3's `/` returns a float | [What's new in 3.0](https://docs.python.org/3/whatsnew/3.0.html) | "An expression like 1/2 returns a float." | 2026-12-24 | 2027-12-24 |
 | `ll-php-eol` | PHP 7.4 ended 2022-11-28 and 5.6 ended 2018-12-31 | [Unsupported branches](https://www.php.net/eol.php) | "28 Nov 2022" and "31 Dec 2018" | 2026-12-24 | 2027-12-24 |
 | `ll-php-compare` | PHP 8 changed number to string comparison | [Migrating to 8.0](https://www.php.net/manual/en/migration80.incompatible.php) | "0 == \"foo\" true false" | 2026-12-24 | 2027-12-24 |
-| `ll-perl` | Perl fixes its two newest stable series | [perlpolicy](https://perldoc.perl.org/perlpolicy) | "in the two most recent stable 5.x release series" and "5.44.x 2026-Jul-15 Full support" | 2026-12-24 | 2027-06-24 |
-| `ll-angularjs` | AngularJS support ended January 2022 | [AngularJS](https://angularjs.org/) | "AngularJS support has officially ended as of January 2022." | 2026-12-24 | 2027-12-24 |
-| `ll-jquery` | Only the newest jQuery has full support | [Support](https://jquery.com/support/) | "We support only the latest version of jQuery." and "jQuery 3.x will only receive critical security patches and bug fixes." | 2026-12-24 | 2027-06-24 |
-| `ll-ibmi` | IBM i 7.4 went to a paid extension that ends 2029-09-30 | [IBM](https://www.ibm.com/support/pages/release-life-cycle) | "IBM i 7.4 Service Extension Offering will start on October 1, 2026 and will end on September 30, 2029." | 2026-12-24 | 2027-06-24 |
-| `ll-vfp` | Visual FoxPro 9.0 ended 2015-01-13 | [Lifecycle](https://learn.microsoft.com/en-us/lifecycle/products/microsoft-visual-foxpro-90) | "1/14/2015" | 2026-12-24 | 2027-12-24 |
+| `ll-perl` | Perl fixes its two newest stable series | [perlpolicy](https://perldoc.perl.org/perlpolicy) | "in the two most recent stable 5.x release series" | 2026-12-24 | 2027-06-24 |
+| `ll-angularjs` | AngularJS support ended January 2022 | [AngularJS](https://angularjs.org/) | "officially ended as of January 2022" | 2026-12-24 | 2027-12-24 |
+| `ll-jquery` | Only the newest jQuery has full support | [Support](https://jquery.com/support/) | "We support only the latest version of jQuery." and "jQuery 3.x will only receive critical security patches" | 2026-12-24 | 2027-06-24 |
+| `ll-ibmi` | IBM i 7.4 went to a paid extension that ends 2029-09-30 | [IBM](https://www.ibm.com/support/pages/release-life-cycle) | "will start on October 1, 2026 and will end on September 30, 2029" | 2026-12-24 | 2027-06-24 |
+| `ll-vfp` | Visual FoxPro 9.0 ended 2015-01-13 | [Lifecycle](https://learn.microsoft.com/lifecycle/products/microsoft-visual-foxpro-90) | "1/14/2015" | 2026-12-24 | 2027-12-24 |
 | `ll-coldfusion` | ColdFusion 2021 ended 2026-11-10; 2023 core support is to 2028-05-16 | [Adobe](https://helpx.adobe.com/support/programs/eol-matrix.html) | "11/11/2020 11/10/2025 11/10/2026" and "05/17/2023 05/16/2028 05/16/2029" | 2026-12-24 | 2027-06-24 |
-| `ll-vb-round` | VBA's `Round` is banker's rounding | [Round](https://learn.microsoft.com/en-us/office/vba/language/reference/user-interface-help/round-function) | "commonly referred to as bankers rounding" | 2026-12-24 | 2027-12-24 |
-| `ll-vb-empty` | `Empty` is 0 or `""` by context | [Variant](https://learn.microsoft.com/en-us/office/vba/language/reference/user-interface-help/variant-data-type) | "A Variant containing Empty is 0 if it is used in a numeric context" and "Don't confuse Empty with Null." | 2026-12-24 | 2027-12-24 |
-| `ll-vb-resume` | `Resume Next` goes on to the next statement | [On Error](https://learn.microsoft.com/en-us/office/vba/language/reference/user-interface-help/on-error-statement) | "execution to continue with the statement immediately following" | 2026-12-24 | 2027-12-24 |
+| `ll-vb-round` | VBA's `Round` is banker's rounding | [Round](https://learn.microsoft.com/office/vba/language/reference/user-interface-help/round-function) | "commonly referred to as bankers rounding" | 2026-12-24 | 2027-12-24 |
+| `ll-vb-cint` | `CInt` and `CLng` round halves to even | [Conversion](https://learn.microsoft.com/office/vba/language/concepts/getting-started/type-conversion-functions) | "always round it to the nearest even number" | 2026-12-24 | 2027-12-24 |
+| `ll-vb-currency` | `Currency` has four decimals | [Currency](https://learn.microsoft.com/office/vba/language/reference/user-interface-help/currency-data-type) | "4 digits to the right" | 2026-12-24 | 2027-12-24 |
+| `ll-vb-empty` | `Empty` is 0 or `""` by context | [Variant](https://learn.microsoft.com/office/vba/language/reference/user-interface-help/variant-data-type) | "A Variant containing Empty is 0 if it is used in a numeric context" and "Don't confuse Empty with Null." | 2026-12-24 | 2027-12-24 |
+| `ll-vb-resume` | `Resume Next` goes on to the next statement | [On Error](https://learn.microsoft.com/office/vba/language/reference/user-interface-help/on-error-statement) | "execution to continue with the statement immediately following" | 2026-12-24 | 2027-12-24 |
 | `ll-cobol-trunc` | `TRUNC(STD)` is the default and cuts to `PICTURE` digits | [TRUNC, 6.5](https://www.ibm.com/docs/en/cobol-zos/6.5.0?topic=options-trunc) | "Default is: TRUNC(STD)" and "is truncated to the number of digits in the PICTURE clause" | 2026-12-24 | 2027-12-24 |
 | `ll-cobol-round` | No `ROUNDED`, no rounding | [ROUNDED, 6.5](https://www.ibm.com/docs/en/cobol-zos/6.5.0?topic=operations-rounded-phrase) | "truncation occurs unless ROUNDED is specified" | 2026-12-24 | 2027-12-24 |
 | `ll-cobol-redefines` | `REDEFINES` shares storage | [REDEFINES, 6.5](https://www.ibm.com/docs/en/cobol-zos/6.5.0?topic=entry-redefines-clause) | "to describe the same computer storage area" | 2026-12-24 | 2027-12-24 |
 | `ll-cobol-packed` | How `COMP-3` stores digits and sign | [Numeric data, 6.5](https://www.ibm.com/docs/en/cobol-zos/6.5.0?topic=data-examples-numeric-internal-representation) | "PACKED-DECIMAL PIC S9999 COMP-3 + 1234 01 23 4C - 1234 01 23 4D" | 2026-12-24 | 2027-12-24 |
-| `ll-batch-errorlevel` | `if errorlevel` means equal or greater | [if](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/if) | "returned an exit code equal to or greater than number" | 2026-12-24 | 2027-12-24 |
+| `ll-batch-errorlevel` | `if errorlevel` means equal or greater | [if](https://learn.microsoft.com/windows-server/administration/windows-commands/if) | "returned an exit code equal to or greater than number" | 2026-12-24 | 2027-12-24 |
 
 ## Sources
 
 | Source | Used for | License |
 |---|---|---|
-| Microsoft Learn and Tech Community, linked in Facts | Support dates, VB and batch behavior | CC BY 4.0 for Learn; Microsoft terms elsewhere: short quotes |
+| Microsoft Learn and Tech Community, linked in Facts | Support dates, VB and batch behavior | CC BY 4.0; Microsoft terms: short quotes |
 | IBM Documentation and support pages | COBOL behavior, IBM i dates | IBM terms: short quotes, our own words |
 | Python, PHP, Perl, AngularJS and jQuery sites | Support status, changed behavior | PSF; CC BY 3.0 or later; Artistic or GPL; CC BY 4.0; MIT: short quotes |
 | Adobe | ColdFusion dates | Adobe terms: dates only |
