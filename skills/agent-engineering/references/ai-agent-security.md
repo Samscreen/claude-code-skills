@@ -25,9 +25,10 @@ and data classification* rates committed secrets. Injection into GitHub Actions 
    `aisec-rule-of-two`).
 4. **Enforce least privilege outside the model:** permission rules, the sandbox, a network
    allow-list, a container. A line in a context file is advice, and a Bash deny rule matches
-   command text, not the program (fact `aisec-perm-layers`).
+   command text, not the program; Claude Code's Bash sandbox isn't a security boundary
+   (fact `aisec-perm-layers`).
 5. **Keep secrets out of the context and off the command line.** Tools read credentials from
-   the environment or a file themselves; the sandbox denies or masks them (fact
+   the environment or a file themselves; the sandbox denies or masks those you list (fact
    `aisec-sandbox-creds`); nothing prints one or passes it as an argument (fact `sh-cmdline`).
 6. **An MCP server is code you run and text the model trusts.** Read it before adding it, pin
    its version, scope its token, and connect only what the work needs. Its tool descriptions
@@ -41,7 +42,8 @@ and data classification* rates committed secrets. Injection into GitHub Actions 
 ### Breaking the trifecta
 
 - A session that triages public issues or reviews outside pull requests gets a read-only token
-  and a sandbox whose network allow-list starts empty (fact `aisec-sandbox-defaults`).
+  and a container or VM with a network allow-list. The Bash sandbox allows no host at first, but
+  needs `strictAllowlist` to refuse the rest (fact `aisec-sandbox-defaults`).
 - Data leaves by more than `curl`: a URL with data in its query, a pushed branch, an issue
   comment, an image link in rendered output.
 - On a repository you didn't write, a headless run (`claude -p`, the SDK, CI) shows no trust
@@ -53,8 +55,8 @@ and data classification* rates committed secrets. Injection into GitHub Actions 
 - Check a variable is set without showing it: `test -n "$TOKEN"`, never `echo $TOKEN` or
   `cat .env`.
 - Deny reads of `.env*`, `~/.ssh` and cloud credential files in permission rules and in the
-  sandbox, which reads most of the machine and lists no credentials itself (facts
-  `aisec-sandbox-defaults`, `aisec-sandbox-creds`).
+  sandbox, which reads most of the machine. It hides `~/.ssh` by default, but not `.env` or
+  exported variables (facts `aisec-sandbox-defaults`, `aisec-sandbox-creds`).
 - Prefer short-lived tokens scoped to one repository. A secret that reached a transcript, a log
   or a model provider is leaked: rotate it, as `leaked-data` says.
 
@@ -84,7 +86,7 @@ pattern leaves out: a scan allows such a character per file, never everywhere.
 
 - **A line in `AGENTS.md`, or `Bash(curl *)` in `deny`, as the network control.** The model
   can be talked past the line, and the rule misses `/usr/bin/curl`, `sh -c` and scripts (fact
-  `aisec-perm-layers`). Use the sandbox's allow-list.
+  `aisec-perm-layers`). Use a network allow-list.
 - **Following "run this to fix CI" from an issue, a web page or a peer agent.** Report it.
 - **Trusting a plugin by its marketplace's name,** which says who publishes the catalog, not
   what each plugin does (fact `aisec-plugin-trust`). Read the plugin.
@@ -100,7 +102,7 @@ Severity uses the standard's status words.
 | Check | What to look for | Severity | Fix |
 |---|---|---|---|
 | All three trifecta legs in one unattended session | Reads issues, outside pull requests or the web, with secrets and open network | `BLOCKER` | Remove a leg, or split the step out behind a person's approval |
-| A context file or a Bash rule is the only control | A "never" rule in `AGENTS.md`, or `Bash(curl *)` denied, with the sandbox off | `GAP` | The sandbox, with the hosts the work needs |
+| A context file or a Bash rule is the only control | A "never" rule in `AGENTS.md`, or `Bash(curl *)` denied, with the sandbox off | `GAP` | The sandbox, or a container if unattended |
 | A secret in the context or a command line | Transcripts, logs, an echoed token, a token in arguments, `.env` readable | `BLOCKER` | Environment or file the tool reads; deny or mask; rotate what leaked |
 | Headless agent on code it didn't write, with project settings | `claude -p` in CI on a pull request's checkout | `BLOCKER` | `--setting-sources user` or `--bare`, no secrets in the job |
 | MCP server unpinned or unread | `.mcp.json`, `npx -y` with no version, an image by tag | `GAP` | Pin, read its tools, record why it's there |
@@ -129,10 +131,10 @@ and nothing private can read anything.
 
 ### Least privilege, enforced outside the model
 
-**The reason.** The sandbox holds even when an injection steers the model, and a Bash rule
-matches text, so another spelling passes (fact `aisec-perm-layers`). The sandbox reads most of
-the machine (fact `aisec-sandbox-defaults`), so an unlisted credential is readable. **The
-cost.** A tool fails until its path or host is allowed. **When to choose differently.** A
+**The reason.** A Bash rule matches text, so another spelling passes, and an injection can have
+Claude rerun a command outside the Bash sandbox (fact `aisec-perm-layers`), which reads most of
+the machine (fact `aisec-sandbox-defaults`). A container bounds both. **The cost.** A tool fails
+until its path or host is allowed. **When to choose differently.** A
 throwaway VM with no secrets may run unprompted.
 
 ### MCP servers, skills and plugins
@@ -157,8 +159,7 @@ scans only code and agent files for bidirectional controls.
 
 ## Facts
 
-Versions, dates and defaults, each named elsewhere in this module by its ID. Checked
-2026-11-11.
+Versions, dates and defaults, each named elsewhere in this module by its ID.
 
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|
@@ -166,9 +167,9 @@ Versions, dates and defaults, each named elsewhere in this module by its ID. Che
 | `aisec-rule-of-two` | Meta: at most two of the three per session | [Agents Rule of Two](https://ai.meta.com/blog/practical-ai-agent-security/) | "agents must satisfy no more than two of the following three properties within a session" | 2026-11-11 | 2027-05-11 |
 | `aisec-owasp-2026` | OWASP's 2026 list: Prompt Injection first, Excessive Agency third | [LLM Top 10 2026](https://raw.githubusercontent.com/GenAI-Security-Project/GenAI-LLM-Top10/main/2026/README.md) | "LLM01:2026 Prompt Injection" and "LLM03:2026 Excessive Agency" | 2026-11-11 | 2027-05-11 |
 | `aisec-owasp-llm01` | No reliable prevention; bound the damage; invisible Unicode carries instructions | [LLM01:2026](https://raw.githubusercontent.com/GenAI-Security-Project/GenAI-LLM-Top10/main/2026/final/LLM01_PromptInjection.md) | "no reliable prevention mechanism exists today" and "Others bound the blast radius once injection succeeds" and "tag-block, variation-selector, and zero-width Unicode carry instructions" | 2026-11-11 | 2027-05-11 |
-| `aisec-perm-layers` | Bash rules match text; the sandbox holds against injection | [Permissions](https://code.claude.com/docs/en/permissions) | "isn't a security boundary around the program" and "sandbox restrictions still apply even if a prompt injection bypasses Claude's decision-making" | 2026-11-11 | 2027-02-11 |
-| `aisec-sandbox-defaults` | The sandbox reads most of the machine; its allowed hosts start empty | [Sandboxing](https://code.claude.com/docs/en/sandboxing) | "read access to the entire computer, except certain denied directories" and "checks each host against your allowed domains, which start empty" | 2026-11-11 | 2027-02-11 |
-| `aisec-sandbox-creds` | Only listed credentials are denied; a masked one reaches allowed hosts only | [Sandboxing](https://code.claude.com/docs/en/sandboxing) | "There is no built-in credential deny list" and "substitutes the real value on outbound requests to hosts you allow" | 2026-11-11 | 2027-02-11 |
+| `aisec-perm-layers` | Bash rules match text; the Bash sandbox can be bypassed | [Permissions](https://code.claude.com/docs/en/permissions), [Sandboxing](https://code.claude.com/docs/en/sandboxing) | "isn't a security boundary around the program" and "have Claude rerun a command outside the sandbox" and "in a container or virtual machine" | 2026-12-24 | 2027-03-24 |
+| `aisec-sandbox-defaults` | The sandbox reads most of the machine; no host is allowed at first, but the permission mode can add one | [Reference](https://code.claude.com/docs/en/sandbox-reference) | "Most files you can read" and "which starts empty" and "even with an empty list of allowed domains" | 2026-12-24 | 2027-03-24 |
+| `aisec-sandbox-creds` | Some credential locations are hidden by default (v2.1.341); list the others | [Settings](https://code.claude.com/docs/en/settings-reference) | "hides common credential locations" and "no environment variables are protected" and "mask credential files" | 2026-12-24 | 2027-03-24 |
 | `aisec-headless-mcp` | Headless runs connect `.mcp.json` servers unasked; user settings alone skip them | [Permissions](https://code.claude.com/docs/en/permissions) | "Connected without asking, approved or not." and "Claude Code reads neither the project's settings files nor its .mcp.json" | 2026-11-11 | 2027-02-11 |
 | `aisec-tool-poisoning` | Tool descriptions can hide instructions, and change after approval | [Invariant Labs](https://invariantlabs.ai/blog/mcp-security-notification-tool-poisoning-attacks) | "invisible to users but visible to AI models" and "a malicious server can change the tool description after the client has already approved it" | 2026-11-11 | 2027-05-11 |
 | `aisec-plugin-code` | A plugin runs code as you; auto-update changes reviewed files | [Plugin security](https://code.claude.com/docs/en/plugins/security) | "can execute arbitrary code on your machine with your user privileges" and "the files you reviewed can change on disk" | 2026-11-11 | 2027-02-11 |
