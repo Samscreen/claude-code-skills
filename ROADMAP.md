@@ -67,9 +67,9 @@ research. These rules are that structure.
 | `house-style` | `engineering` | Writing prose, Markdown, READMEs and documentation | shipped |
 | `coding` | `engineering` | Writing, reviewing or fixing code in any language: the contract every change meets, then the language and the practice at hand | shipped |
 | `testing` | `engineering` | Writing, reviewing or fixing tests, and choosing a test strategy | shipped |
-| `architecture` | `engineering` | Laying out a repository: where each file and folder goes, designing APIs, and designing systems and plans (planned: modernizing old code) | shipped |
+| `architecture` | `engineering` | Laying out a repository: where each file and folder goes, designing APIs, designing systems and plans, and modernizing old code | shipped |
 | `data` | `engineering` | SQL, schemas, migrations, indexes and transactions | shipped |
-| `security` | `engineering` | Threat models, authentication, authorization, cryptography, dependencies and the supply chain (planned: privacy and licenses) | shipped |
+| `security` | `engineering` | Threat models, authentication, authorization, cryptography, dependencies and the supply chain, privacy and licenses | shipped |
 | `agent-engineering` | `engineering` | Building skills and agent context files, agents reviewing each other, and defending agents against injection, choosing and running models, building agents, and speech, image and video pipelines | shipped |
 | `operations` | `engineering` | Running, troubleshooting or hardening Windows Server, Linux, containers, Kubernetes, cloud accounts, infrastructure as code and networks, and reading their logs and crash dumps | shipped |
 | `business-apps` | `engineering` | Automating or extending Excel, Word, Google Sheets, Epicor Kinetic and SOLIDWORKS (shipped: Word, Excel from code, Excel workbook modeling, Power Query and DAX, Google Sheets and Apps Script, Office Scripts and add-ins, Epicor Kinetic, SOLIDWORKS) | shipped |
@@ -137,7 +137,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `gitignore` | `git-workflows` | `.gitignore` rules, secret files, lockfiles, untracking a file | shipped | core | R08, R08b |
 | `ci-cd` | `git-workflows` | Environments and deployment, beyond the CI that `ci-workflows` and `ci-speed` cover | shipped | core | R08, R21, R08b, R21b |
 | `versioning-and-releases` | `git-workflows` | Release notes, support windows, advisories, deprecation timelines and a version to go back to, beyond the tags, changelogs and versions that `releases-and-versions` covers | shipped | core | R05, R24, R21b |
-| `legacy-modernization` | `architecture` | Reading legacy code, characterization tests, the strangler fig pattern, migration playbooks | planned | core | R17 |
+| `legacy-modernization` | `architecture` | Reading legacy code, characterization tests, the strangler fig pattern, migration playbooks | shipped | core | R17 |
 | `logging-and-observability` | `coding` | Structured logs, OpenTelemetry, metrics, tracing, what never to log | shipped | standard | R07, R07b, R07d |
 | `logging-libraries` | `coding` | Logging libraries per language: versions, trace IDs, redaction and OpenTelemetry severity | shipped | standard | R07b, R07d, R07f |
 | `performance-and-concurrency` | `coding` | Profiling, flame graphs, data structures, async and threads | shipped | standard | R07, R07c, R07e |
@@ -158,8 +158,9 @@ Grouped by subject; the Skill column is each module's one home.
 | `feedback-loop` | `user-experience` | From user issues to fixes: feedback in the product, crash reports and consented usage data, triage, interfaces built to change, visual regression tests | shipped | standard | R30, R30b |
 | `user-help` | `user-experience` | Help that makes a program easy to learn: the interface explaining itself first, hint text and placeholders, tooltips and info buttons, errors linking to help topics, onboarding against help in context, empty states that teach, task-based and versioned help, each platform's F1 and Help menu, and measuring help; `--help` is `command-line-interfaces`', docs sites `documentation`'s | shipped | standard | none |
 | `accessibility` | `visual-design` | WCAG 2.2 AA, the laws behind it and their dates, ARIA and the APG, keyboard, focus, contrast themes, motion and reflow, desktop accessibility APIs, screen readers, automated checkers and their limits, accessible documents | shipped | standard | R18 |
-| `internationalization` | `coding` | Unicode, locales, time zones, formats, right-to-left text | planned | standard | R18 |
-| `privacy-and-compliance` | `security` | Personal data, retention, licenses and notices, obligations on software publishers | planned | standard | R18 |
+| `internationalization` | `coding` | Unicode, locales, time zones, formats, right-to-left text | shipped | standard | R18 |
+| `privacy-and-compliance` | `security` | Personal data, retention, telemetry, obligations on software publishers, security contacts | shipped | standard | R18 |
+| `software-licenses` | `security` | What each license asks, mixing them, notices, SPDX and REUSE, contributor sign-off, AI-written code | shipped | standard | R18 |
 
 ### C. Languages in current use
 
@@ -194,7 +195,7 @@ Grouped by subject; the Skill column is each module's one home.
 
 | Module | Skill | Covers | Status | Coverage | Research |
 |---|---|---|---|---|---|
-| `legacy-languages` | `coding` | One reference per language, for example VB6, VBScript, classic ASP, .NET Framework, COBOL and Python 2 | planned | core | R17 |
+| `legacy-languages` | `coding` | VB6, VBScript, classic ASP, .NET Framework, COBOL, RPG, Python 2, old PHP and batch files: support dates and the traps that change a result | shipped | core | R17 |
 
 ### E. Platforms and domains
 

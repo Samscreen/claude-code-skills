@@ -1,9 +1,9 @@
 ---
 name: coding
-description: "Code in Python, TypeScript, HTML/CSS, C#, PowerShell, Bash, C, Go, Rust, PHP, Ruby, VBA; errors, logging, caching, performance, config, naming. Read it before writing, reviewing or debugging code, and before any question about code, even a quick one."
+description: "Code in Python, TypeScript, HTML/CSS, C#, PowerShell, Bash, C, Go, Rust, PHP, Ruby, VBA, COBOL; errors, logging, performance, time zones, locales. Read it before writing, reviewing or debugging code, and before any question on code, even a quick one."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-03"
+  reviewed: "2026-12-24"
 ---
 
 # Coding
@@ -102,6 +102,8 @@ the fact's row is in whichever module holds it.
 | [`ruby-coding`](references/ruby-coding.md) | Ruby 3.3 to 4.0: branches and their end dates, Bundler, frozen string literals, RuboCop and Standard, RBS, Steep and Sorbet, YJIT against ZJIT, `Marshal.load` and safe YAML loading, commands without a shell, and Rails 8.1, its support dates, Strong Parameters and Brakeman |
 | [`java-coding`](references/java-coding.md) | Java: LTS releases and their support dates, Oracle JDK 21's license change, `--release` and toolchains, Maven 3.10 against Maven 4, Gradle 9, Error Prone, NullAway and SpotBugs, JUnit 6, deserialization, XML, SQL and process calls, Spring Boot's support dates, `jakarta.*`, and OpenRewrite's license |
 | [`kotlin-coding`](references/kotlin-coding.md) | Kotlin on the JVM: release lines and the standard library's support window, K2, `compilerOptions` and `jvmToolchain`, explicit API mode, ktlint and detekt, coroutine scopes and swallowed cancellation, nulls from Java and JSpecify, SQL in string templates, Spring's compiler plugin, and Kotlin/Wasm's status |
+| [`legacy-languages`](references/legacy-languages.md) | VB6, VBScript, classic ASP, .NET Framework, batch files, Python 2, old PHP, Perl, AngularJS, old jQuery, COBOL, RPG, Visual FoxPro and ColdFusion: what still has support, and the traps that change a result |
+| [`internationalization`](references/internationalization.md) | Text in any script and its length, sorting, names, numbers, dates and currencies per locale, time zones and future events, translated messages and plurals, and right-to-left layouts |
 
 ## Check before you act
 
@@ -149,8 +151,8 @@ status words are the standard's:
   research results of 2026-10-26.
 - Research runs R03 (style and types), R04 (input and configuration), R07 to R07e (errors,
   logging, performance, caching and benchmarks), R09 (Python), R10 (TypeScript and the web), R11
-  (.NET and PowerShell), R12 (C and Meson), R13 (Java, Kotlin, PHP and Ruby), R15 (shell) and
-  R25 (Go, Rust and C++), filed in this skill's repository. They were leads until each claim
+  (.NET and PowerShell), R12 (C and Meson), R13 (Java, Kotlin, PHP and Ruby), R15 (shell), R17
+  (legacy languages), R18 (internationalization) and R25 (Go, Rust and C++), filed in this skill's repository. They were leads until each claim
   was checked at its source.
 
 ## When something here is wrong

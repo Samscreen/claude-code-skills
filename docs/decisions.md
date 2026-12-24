@@ -6,6 +6,29 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-24 — R17 and R18 taken in: five modules, the last of the planned ones researched
+
+- **Asked, by the owner (2026-12-24):** they asked for open research to run, ran R17 and R18 on
+  claude.ai, and attached both reports. Both are filed under `research/runs/`, each with a table of
+  what was verified, contradicted or couldn't be checked, and both saved prompts are the versions run.
+- **Built:** `legacy-languages` and `internationalization` in `coding`, `legacy-modernization` in
+  `architecture`, `privacy-and-compliance` and `software-licenses` in `security`.
+- **`software-licenses` is a module the plan didn't name.** Licenses and privacy together passed the
+  16,000-character limit, and people ask about them apart. No shipped module had room or fit:
+  `supply-chain-security` is full, and the standard's dimension 8 rules on which license, not on
+  what each asks.
+- **Contradicted by the sources:** Copilot's modernization agent works on the free tier;
+  `messageformat` is 4.1.0 under Apache-2.0; `reuse` is 6.3.0 and approvaltests 21.1.3; Canada's
+  changed zones keep summer time, not standard time; and W3C doesn't recommend normalizing all text.
+- **Read by hand,** since `--verify` can't: EUR-Lex answers a script with an empty page, so the laws
+  were read at the EU Publications Office; Microsoft's VBScript FAQ holds its text in a script; and
+  three PDFs. Unread, and said so in the modules or the records: Delphi's and classic ASP's support
+  terms, the UK regulator's pages, and ISO's catalog.
+- **Reviewed** against `docs/authoring-a-skill.md`: each quote matched its source, each example ran,
+  and each module has trigger evaluations of both kinds. The trigger runs themselves are by hand.
+- **Released as 0.1.59.** `src/skillcheck/core/` is unchanged since 0.1.50, so that release's
+  mutation run stands.
+
 ## 2026-12-24 — Keep a working version to go back to, as a release and not a branch
 
 - **Asked, by the owner (2026-12-24):** whether a rule keeps "archival branches as a snapshot of

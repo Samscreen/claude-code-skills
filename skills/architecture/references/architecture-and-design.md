@@ -6,7 +6,7 @@ agent, contract tests, tolerant readers, expand and contract, and refactoring.
 
 Where files go is `repo-structure`; an API's shape and versioning are `api-patterns`; Pact in a
 test suite is `testing`'s testing-patterns; the agent loop is `agent-engineering`'s
-agent-harness; old code is the planned `legacy-modernization`. The standard rules on one
+agent-harness; old code is `legacy-modernization`. The standard rules on one
 deployable unit and the logic and I/O boundary (*The decisions inside the shape*), C4 views
 (*Project shapes and layout*) and MADR (dimension 10); this module covers what it leaves.
 

@@ -1,9 +1,9 @@
 ---
 name: security
-description: "Software security: threat models, authentication, authorization, cryptography, secrets, security events, the supply chain, OWASP, CWE. Read it before building or reviewing code handling users, data, keys or packages, and before any question about it."
+description: "Software security, privacy and licenses: threat models, authentication, cryptography, secrets, the supply chain, OWASP; GDPR, telemetry; MIT, GPL, NOTICE. Read it before handling users, data, keys or packages, and before any question about it."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-11-30"
+  reviewed: "2026-12-24"
 ---
 
 # Security
@@ -12,7 +12,8 @@ metadata:
 
 How to design and review software so that it holds up against someone trying to break it:
 modeling threats, authenticating people, checking what each may do, using cryptography
-correctly, and recording security events. Each language's dangerous calls are `coding`'s
+correctly, and recording security events. It also covers what a project owes people and authors:
+personal data, and software licenses. Each language's dangerous calls are `coding`'s
 language security modules, and validating input and encoding output is `coding`'s
 `input-handling`; prompt injection and agent permissions are `agent-engineering`'s
 `ai-agent-security`. The standard rules on secrets (dimension 7) and dependencies
@@ -37,6 +38,8 @@ mistakes, audit checks, reasons, dated facts and sources.
 |---|---|
 | [`secure-coding`](references/secure-coding.md) | Threat modeling a change, authentication, sessions and passwords, authorization, cryptography and randomness, security logging, and a security review, against the OWASP Top 10, ASVS and the CWE Top 25 |
 | [`supply-chain-security`](references/supply-chain-security.md) | Adding a dependency and choosing its version, frozen installs, install scripts, building from source, verifying an update's provenance, publishing, scanning, SBOMs, and a malicious package already installed |
+| [`privacy-and-compliance`](references/privacy-and-compliance.md) | Personal data: collecting, storing, exporting and erasing it, cookies, analytics and telemetry; what the GDPR, CCPA, the Cyber Resilience Act and the AI Act ask of a software project; and publishing a security contact |
+| [`software-licenses`](references/software-licenses.md) | Choosing a license, what MIT, Apache-2.0, MPL, LGPL, GPL, AGPL or BUSL asks, mixing licenses, notices, SPDX and REUSE, contributor sign-off, and who owns code an AI wrote |
 
 ## When something here is wrong
 
