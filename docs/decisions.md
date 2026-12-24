@@ -16,6 +16,8 @@ the last section lists each that still stands or is cited.
 - **Homes considered:** `releases-and-versions` is at its size limit; `ci-cd` covers rolling back a
   deploy. The rule is a section of `versioning-and-releases`, and no new file.
 - **Reviewed** against `docs/authoring-a-skill.md`: one existing fact cited, no new one.
+- **Released as 0.1.58.** `src/skillcheck/core/` is unchanged since 0.1.50, so that release's
+  mutation run stands.
 
 ## 2026-12-24 — The owner merged #261, and 0.1.57 ships the newer Vale
 
