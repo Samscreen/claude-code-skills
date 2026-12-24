@@ -173,7 +173,7 @@ Each named above by its ID. Checked 2026-12-07.
 | `screen-retension-day` | Check bolts after about a day of running | [Deister](https://www.deistermachine.com/files/page/General%20Screen%20Information.pdf) | "visually checked for tightness after approximately one day of operation" | 2026-12-07 | 2027-12-07 |
 | `screen-weld-category` | AISC 360-16: continuous fillets fatigue category B, intermittent E | [AISC](https://account.aisc.org/Common/Uploaded%20files/Products/A360-16W.pdf) | "Continuous longitudinal fillet welds are stress category B; intermittent fillet welds are stress category E." | 2026-12-07 | 2027-12-07 |
 | `screen-thick-panel-aperture` | Thicker panels need larger openings for the same cut | [Sandvik](https://www.rockprocessing.sandvik/en/the-knowledge-hub/screening-solutions/selecting-the-right-screening-media/how-to-select-the-right-screening-media-for-the-job/) | "thicker panels need larger apertures to achieve the same separation" | 2026-12-07 | 2027-12-07 |
-| `screen-mine-lockout` | MSHA: maintain only with power off and motion blocked | [eCFR](https://www.ecfr.gov/current/title-30/section-56.14105) | "performed only after the power is off, and the machinery or equipment blocked against hazardous motion" | 2026-12-07 | 2027-12-07 |
+| `screen-mine-lockout` | MSHA: maintain only with power off and motion blocked | [eCFR](https://www.ecfr.gov/current/title-30/section-56.14105), [its text](https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-30?section=56.14105) | "performed only after the power is off, and the machinery or equipment blocked against hazardous motion" | 2026-12-24 | 2027-12-24 |
 
 ## Sources
 

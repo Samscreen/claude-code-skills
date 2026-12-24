@@ -1,6 +1,6 @@
 # Dependency map
 
-What `claude-code-skills` 0.1.54 is built from, runs on and relies on: the
+What `claude-code-skills` 0.1.55 is built from, runs on and relies on: the
 plugins it ships, the languages it's written in, its runtimes and tools, every package
 at its exact version, the GitHub Actions it pins, the services it uses, and the sources
 its skills' facts cite.
@@ -16,23 +16,23 @@ freshness run and the release workflow both run it.
 
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
-| `standards` | 0.1.54 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
-| `engineering` | 0.1.54 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-09 |
-| `engineering` | 0.1.54 | Apache-2.0 | `architecture` | reviewed 2026-12-03 |
-| `engineering` | 0.1.54 | Apache-2.0 | `business-apps` | reviewed 2026-12-03 |
-| `engineering` | 0.1.54 | Apache-2.0 | `coding` | reviewed 2026-12-03 |
-| `engineering` | 0.1.54 | Apache-2.0 | `data` | reviewed 2026-12-03 |
-| `engineering` | 0.1.54 | Apache-2.0 | `git-workflows` | reviewed 2026-11-30 |
-| `engineering` | 0.1.54 | Apache-2.0 | `house-style` | reviewed 2026-11-30 |
-| `engineering` | 0.1.54 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
-| `engineering` | 0.1.54 | Apache-2.0 | `manufacturing` | reviewed 2026-12-09 |
-| `engineering` | 0.1.54 | Apache-2.0 | `operations` | reviewed 2026-12-03 |
-| `engineering` | 0.1.54 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-11-16 |
-| `engineering` | 0.1.54 | Apache-2.0 | `security` | reviewed 2026-11-30 |
-| `engineering` | 0.1.54 | Apache-2.0 | `testing` | reviewed 2026-11-30 |
-| `engineering` | 0.1.54 | Apache-2.0 | `user-experience` | reviewed 2026-11-16 |
-| `engineering` | 0.1.54 | Apache-2.0 | `visual-design` | reviewed 2026-11-16 |
-| `personal` | 0.1.54 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
+| `standards` | 0.1.55 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
+| `engineering` | 0.1.55 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-09 |
+| `engineering` | 0.1.55 | Apache-2.0 | `architecture` | reviewed 2026-12-03 |
+| `engineering` | 0.1.55 | Apache-2.0 | `business-apps` | reviewed 2026-12-03 |
+| `engineering` | 0.1.55 | Apache-2.0 | `coding` | reviewed 2026-12-03 |
+| `engineering` | 0.1.55 | Apache-2.0 | `data` | reviewed 2026-12-03 |
+| `engineering` | 0.1.55 | Apache-2.0 | `git-workflows` | reviewed 2026-11-30 |
+| `engineering` | 0.1.55 | Apache-2.0 | `house-style` | reviewed 2026-11-30 |
+| `engineering` | 0.1.55 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
+| `engineering` | 0.1.55 | Apache-2.0 | `manufacturing` | reviewed 2026-12-09 |
+| `engineering` | 0.1.55 | Apache-2.0 | `operations` | reviewed 2026-12-03 |
+| `engineering` | 0.1.55 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-11-16 |
+| `engineering` | 0.1.55 | Apache-2.0 | `security` | reviewed 2026-11-30 |
+| `engineering` | 0.1.55 | Apache-2.0 | `testing` | reviewed 2026-11-30 |
+| `engineering` | 0.1.55 | Apache-2.0 | `user-experience` | reviewed 2026-11-16 |
+| `engineering` | 0.1.55 | Apache-2.0 | `visual-design` | reviewed 2026-11-16 |
+| `personal` | 0.1.55 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
 
 ## Languages
 
@@ -235,6 +235,7 @@ again.
 | `business-apps` | www.icaew.com | 2 |
 | `business-apps` | api.libreoffice.org | 1 |
 | `business-apps` | committee.iso.org | 1 |
+| `business-apps` | community.fabric.microsoft.com | 1 |
 | `business-apps` | help.libreoffice.org | 1 |
 | `business-apps` | knowledge.workspace.google.com | 1 |
 | `business-apps` | openpyxl.readthedocs.io | 1 |
@@ -312,6 +313,7 @@ again.
 | `coding` | prometheus.io | 2 |
 | `coding` | pyyaml.org | 2 |
 | `coding` | rubyonrails.org | 2 |
+| `coding` | sourceware.org | 2 |
 | `coding` | sre.google | 2 |
 | `coding` | www.brendangregg.com | 2 |
 | `coding` | www.cisa.gov | 2 |
@@ -360,7 +362,6 @@ again.
 | `coding` | junit.org | 1 |
 | `coding` | laravel.com | 1 |
 | `coding` | libcxx.llvm.org | 1 |
-| `coding` | lists.gnu.org | 1 |
 | `coding` | llvm.org | 1 |
 | `coding` | logback.qos.ch | 1 |
 | `coding` | manpages.debian.org | 1 |
@@ -382,7 +383,6 @@ again.
 | `coding` | services.gradle.org | 1 |
 | `coding` | services.nvd.nist.gov | 1 |
 | `coding` | sorbet.org | 1 |
-| `coding` | sourceware.org | 1 |
 | `coding` | specifications.freedesktop.org | 1 |
 | `coding` | src.fedoraproject.org | 1 |
 | `coding` | starlette.dev | 1 |
@@ -459,6 +459,7 @@ again.
 | `house-style` | docs.djangoproject.com | 1 |
 | `house-style` | docs.github.com | 1 |
 | `house-style` | docs.python.org | 1 |
+| `house-style` | mermaid.js.org | 1 |
 | `house-style` | platform.claude.com | 1 |
 | `house-style` | pubs.opengroup.org | 1 |
 | `house-style` | squidfunk.github.io | 1 |
@@ -466,8 +467,8 @@ again.
 | `house-style` | www.mkdocs.org | 1 |
 | `house-style` | zensical.org | 1 |
 | `human-factors` | www.thefreelibrary.com | 6 |
-| `human-factors` | pmc.ncbi.nlm.nih.gov | 5 |
 | `human-factors` | books.hse.gov.uk | 4 |
+| `human-factors` | pmc.ncbi.nlm.nih.gov | 4 |
 | `human-factors` | doi.org | 3 |
 | `human-factors` | eutils.ncbi.nlm.nih.gov | 3 |
 | `human-factors` | ixdf.org | 3 |
@@ -489,6 +490,7 @@ again.
 | `human-factors` | repositorio.ispa.pt | 1 |
 | `human-factors` | www.chesterton.org | 1 |
 | `human-factors` | www.csse.canterbury.ac.nz | 1 |
+| `human-factors` | www.ebi.ac.uk | 1 |
 | `human-factors` | www.england.nhs.uk | 1 |
 | `human-factors` | www.konsortswd.de | 1 |
 | `human-factors` | www.ri.cmu.edu | 1 |
@@ -542,7 +544,6 @@ again.
 | `manufacturing` | cssbi.ca | 1 |
 | `manufacturing` | doi.org | 1 |
 | `manufacturing` | gallaghercorp.com | 1 |
-| `manufacturing` | garlandmfg.com | 1 |
 | `manufacturing` | help.autodesk.com | 1 |
 | `manufacturing` | hypertherm.com | 1 |
 | `manufacturing` | library.ctr.utexas.edu | 1 |
@@ -564,6 +565,7 @@ again.
 | `manufacturing` | www.conic.co.jp | 1 |
 | `manufacturing` | www.creusabro.com | 1 |
 | `manufacturing` | www.ecfr.gov | 1 |
+| `manufacturing` | www.emcoplastics.com | 1 |
 | `manufacturing` | www.kohler-germany.com | 1 |
 | `manufacturing` | www.lvdgroup.com | 1 |
 | `manufacturing` | www.millerwelds.com | 1 |
@@ -594,9 +596,9 @@ again.
 | `operations` | man7.org | 2 |
 | `operations` | pypi.org | 2 |
 | `operations` | suricata.io | 2 |
-| `operations` | wiki.nftables.org | 2 |
 | `operations` | www.cisa.gov | 2 |
 | `operations` | www.debian.org | 2 |
+| `operations` | www.netfilter.org | 2 |
 | `operations` | access.redhat.com | 1 |
 | `operations` | blog.snort.org | 1 |
 | `operations` | cloud.google.com | 1 |
@@ -611,13 +613,13 @@ again.
 | `operations` | netfilter.org | 1 |
 | `operations` | techcommunity.microsoft.com | 1 |
 | `operations` | wiki.almalinux.org | 1 |
-| `operations` | www.netfilter.org | 1 |
+| `operations` | wiki.nftables.org | 1 |
 | `operations` | www.wi-fi.org | 1 |
 | `operations` | www.wireguard.com | 1 |
 | `operations` | yamato-security.github.io | 1 |
 | `operations` | zeek.org | 1 |
-| `optimization-and-scheduling` | github.com | 20 |
-| `optimization-and-scheduling` | doi.org | 8 |
+| `optimization-and-scheduling` | github.com | 19 |
+| `optimization-and-scheduling` | doi.org | 7 |
 | `optimization-and-scheduling` | docs.timefold.ai | 3 |
 | `optimization-and-scheduling` | arxiv.org | 2 |
 | `optimization-and-scheduling` | docs.gurobi.com | 2 |
@@ -632,12 +634,14 @@ again.
 | `optimization-and-scheduling` | plato.asu.edu | 1 |
 | `optimization-and-scheduling` | pubsonline.informs.org | 1 |
 | `optimization-and-scheduling` | pypi.org | 1 |
+| `optimization-and-scheduling` | raw.githubusercontent.com | 1 |
 | `optimization-and-scheduling` | scipopt.org | 1 |
 | `optimization-and-scheduling` | support.gurobi.com | 1 |
 | `optimization-and-scheduling` | www.coin-or.org | 1 |
 | `optimization-and-scheduling` | www.ibm.com | 1 |
 | `optimization-and-scheduling` | www.om-db.wi.tum.de | 1 |
 | `optimization-and-scheduling` | www.schedulingbenchmarks.org | 1 |
+| `optimization-and-scheduling` | www.sciencedirect.com | 1 |
 | `optimization-and-scheduling` | www.tandfonline.com | 1 |
 | `security` | cheatsheetseries.owasp.org | 7 |
 | `security` | owasp.org | 6 |
@@ -711,8 +715,8 @@ again.
 | `user-experience` | www.nngroup.com | 21 |
 | `user-experience` | learn.microsoft.com | 12 |
 | `user-experience` | developer.apple.com | 10 |
+| `user-experience` | raw.githubusercontent.com | 9 |
 | `user-experience` | developer.gnome.org | 8 |
-| `user-experience` | raw.githubusercontent.com | 8 |
 | `user-experience` | develop.kde.org | 7 |
 | `user-experience` | pypi.org | 7 |
 | `user-experience` | clig.dev | 5 |
@@ -722,7 +726,6 @@ again.
 | `user-experience` | doc.qt.io | 3 |
 | `user-experience` | docs.gtk.org | 3 |
 | `user-experience` | docs.sentry.io | 3 |
-| `user-experience` | m3.material.io | 3 |
 | `user-experience` | playwright.dev | 3 |
 | `user-experience` | registry.npmjs.org | 3 |
 | `user-experience` | rosap.ntl.bts.gov | 3 |
@@ -745,6 +748,7 @@ again.
 | `user-experience` | github.com | 1 |
 | `user-experience` | guide.elm-lang.org | 1 |
 | `user-experience` | kde.org | 1 |
+| `user-experience` | m3.material.io | 1 |
 | `user-experience` | measuringu.com | 1 |
 | `user-experience` | no-color.org | 1 |
 | `user-experience` | proxy.golang.org | 1 |
@@ -777,7 +781,7 @@ again.
 | `visual-design` | echarts.apache.org | 1 |
 | `visual-design` | eur-lex.europa.eu | 1 |
 | `visual-design` | gnome.pages.gitlab.gnome.org | 1 |
-| `visual-design` | medium.com | 1 |
+| `visual-design` | microsoft.design | 1 |
 | `visual-design` | orca.gnome.org | 1 |
 | `visual-design` | pdfa.org | 1 |
 | `visual-design` | quarto.org | 1 |

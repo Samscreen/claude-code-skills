@@ -15,7 +15,7 @@ project-bootstrap-and-audit standard's dimension 7, *Secrets, security and data 
 ## Rules
 
 1. **Cite the current editions, with the edition beside each number:** OWASP Top 10:2025 (fact
-   `sec-top10`), ASVS 5.0.0 (fact `sec-asvs`), the 2025 CWE Top 25 (fact `sec-cwe-top25`).
+   `sec-top10`), ASVS 5.0.0 (fact `sec-asvs`), the 2026 CWE Top 25 (fact `sec-cwe-top25`).
 2. **Threat-model each change that moves a trust boundary** with four questions (fact
    `sec-four-questions`), answered in the pull request.
 3. **Use the platform's authentication, never your own** (fact `sec-premade-auth`).
@@ -166,7 +166,7 @@ holds the keys. A09:2025 names both. The cost is storage, and a review of each l
 |---|---|---|---|---|---|
 | `sec-top10` | The current Top 10 is 2025's | [OWASP](https://owasp.org/www-project-top-ten/) | "The most current released version is the OWASP Top 10 2025" | 2026-11-11 | 2027-02-11 |
 | `sec-asvs` | The latest ASVS is 5.0.0 | [OWASP](https://owasp.org/www-project-application-security-verification-standard/) | "Get the latest stable version of the ASVS (5.0.0)" | 2026-11-11 | 2027-02-11 |
-| `sec-cwe-top25` | The current CWE Top 25 is 2025's | [MITRE](https://cwe.mitre.org/top25/) | "Welcome to the 2025 Common Weakness Enumeration" | 2026-11-11 | 2027-02-11 |
+| `sec-cwe-top25` | The current CWE Top 25 is 2026's | [MITRE](https://cwe.mitre.org/top25/) | "Welcome to the 2026 Common Weakness Enumeration" | 2026-12-24 | 2027-03-24 |
 | `sec-four-questions` | The four questions | [Manifesto](https://www.threatmodelingmanifesto.org/) | "What are we working on?" and "What can go wrong?" and "What are we going to do about it?" and "Did we do a good enough job?" | 2026-11-11 | 2027-05-11 |
 | `sec-premade-auth` | Use a premade authentication system | [A07:2025](https://owasp.org/Top10/2025/A07_2025-Authentication_Failures/) | "Ideally, use a premade, well-trusted system to handle authentication, identity, and session management." | 2026-11-11 | 2027-05-11 |
 | `sec-pw-hash` | Argon2id: 19 MiB, t=2, p=1; PBKDF2: 600,000 | [OWASP](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html) | "Use Argon2id with a minimum configuration of 19 MiB of memory, an iteration count of 2, and 1 degree of parallelism." and "use PBKDF2 with a work factor of 600,000 or more" | 2026-11-11 | 2027-05-11 |
