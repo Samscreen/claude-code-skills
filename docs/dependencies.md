@@ -22,7 +22,7 @@ freshness run and the release workflow both run it.
 | `engineering` | 0.1.57 | Apache-2.0 | `business-apps` | reviewed 2026-12-03 |
 | `engineering` | 0.1.57 | Apache-2.0 | `coding` | reviewed 2026-12-03 |
 | `engineering` | 0.1.57 | Apache-2.0 | `data` | reviewed 2026-12-03 |
-| `engineering` | 0.1.57 | Apache-2.0 | `git-workflows` | reviewed 2026-11-30 |
+| `engineering` | 0.1.57 | Apache-2.0 | `git-workflows` | reviewed 2026-12-24 |
 | `engineering` | 0.1.57 | Apache-2.0 | `house-style` | reviewed 2026-11-30 |
 | `engineering` | 0.1.57 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
 | `engineering` | 0.1.57 | Apache-2.0 | `manufacturing` | reviewed 2026-12-09 |

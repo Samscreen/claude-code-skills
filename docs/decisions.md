@@ -6,6 +6,17 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-24 — Keep a working version to go back to, as a release and not a branch
+
+- **Asked, by the owner (2026-12-24):** whether a rule keeps "archival branches as a snapshot of
+  major releases". Only one project had one. The owner approved a general rule the same day.
+- **Decided:** a tagged release, because a tag names one commit and an immutable release locks it,
+  where a branch moves with any push. A project that already freezes checkpoint branches under a
+  ruleset keeps them.
+- **Homes considered:** `releases-and-versions` is at its size limit; `ci-cd` covers rolling back a
+  deploy. The rule is a section of `versioning-and-releases`, and no new file.
+- **Reviewed** against `docs/authoring-a-skill.md`: one existing fact cited, no new one.
+
 ## 2026-12-24 — The owner merged #261, and 0.1.57 ships the newer Vale
 
 - **The owner merged #261** and said "you can merge 291 now" (2026-12-24), so a session merged #291:

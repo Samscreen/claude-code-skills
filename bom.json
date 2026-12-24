@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:a9f93713-7584-5f3e-ba9f-301077e19126",
+  "serialNumber": "urn:uuid:faa46020-7ef6-5ef1-8f58-b9534dbb9d98",
   "version": 1,
   "metadata": {
     "tools": {
@@ -1665,7 +1665,7 @@
           "type": "data",
           "bom-ref": "skill:git-workflows",
           "name": "git-workflows",
-          "description": "reviewed 2026-11-30",
+          "description": "reviewed 2026-12-24",
           "licenses": [
             {
               "expression": "Apache-2.0"
