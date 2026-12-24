@@ -9,7 +9,7 @@ Writing the account's resources as code, and keeping that code's state safe, is
 `infrastructure-as-code`; clusters on EKS, AKS or GKE are `kubernetes`. Signing in from GitHub
 Actions with OIDC is `git-workflows`' `ci-cd`. Reading the logs once they're kept is
 `log-analysis`; firewalls and VPNs are `networking-security`; secrets in application code are
-`security`'s `secure-coding`.
+`coding`'s `configuration`.
 
 ## Rules
 

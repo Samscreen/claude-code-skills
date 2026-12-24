@@ -1,9 +1,5 @@
 [
   {
-    "query": "I'm adding a password login to our Flask app. How should I hash and store the passwords, and what password rules should I enforce?",
-    "should_trigger": true
-  },
-  {
     "query": "Can you do a security review of this pull request? It adds a new endpoint that returns a customer's invoices by ID.",
     "should_trigger": true
   },
@@ -12,15 +8,23 @@
     "should_trigger": true
   },
   {
-    "query": "Is it fine to generate password reset tokens with Math.random(), and should I encrypt them with AES in ECB mode before storing?",
-    "should_trigger": true
-  },
-  {
     "query": "Which version of the OWASP Top 10 and ASVS should our security checklist reference now?",
     "should_trigger": true
   },
   {
-    "query": "How long should user sessions last before they time out, and what should our audit log record when someone fails to sign in?",
+    "query": "Most of this feature was written by an AI agent and the tests pass. What should I check for security before we ship it?",
+    "should_trigger": true
+  },
+  {
+    "query": "Any signed-in user can open another customer's order by changing the number in the URL. How do I find every place like that?",
+    "should_trigger": true
+  },
+  {
+    "query": "What should our audit log record when someone fails to sign in or is refused access?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should we run Semgrep or Bandit in CI, and what will they miss?",
     "should_trigger": true
   },
   {
@@ -30,5 +34,10 @@
   {
     "query": "An AI assistant suggested an npm package I've never heard of. How do I check it's real before I install it?",
     "should_trigger": false
+  },
+  {
+    "query": "What password hashing should I use, and how many sign-in attempts should I allow?",
+    "should_trigger": false,
+    "note": "sign-in-and-recovery"
   }
 ]

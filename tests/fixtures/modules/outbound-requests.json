@@ -1,0 +1,36 @@
+[
+  {
+    "query": "Our app lets customers enter a webhook address and we POST to it. How do I stop them pointing it at our internal servers?",
+    "should_trigger": true
+  },
+  {
+    "query": "Write a Python function that downloads an image from a URL the user gives us, safely.",
+    "should_trigger": true
+  },
+  {
+    "query": "We check the hostname against the cloud metadata address before fetching. Is that enough to stop SSRF?",
+    "should_trigger": true
+  },
+  {
+    "query": "What is DNS rebinding, and does our link preview service in Node have that problem?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our PDF generator renders customer HTML on a server in AWS. Could it read the machine's credentials?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I check the IP address an HttpClient really connects to in .NET?",
+    "should_trigger": true
+  },
+  {
+    "query": "Set up the firewall between our office network and the servers.",
+    "should_trigger": false,
+    "note": "networking-security, in operations"
+  },
+  {
+    "query": "Our API client times out sometimes. Add retries with backoff.",
+    "should_trigger": false,
+    "note": "error-handling, in coding"
+  }
+]

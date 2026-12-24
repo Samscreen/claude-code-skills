@@ -1,7 +1,7 @@
 # Research runs
 
-Sixty-three prompts, one file each. Of those, 15 are still to run and are marked `not run`; the
-other 48 link their filed result in the Result column. R24 and R21b, which unblocked
+Sixty-three prompts, one file each. Of those, 13 are still to run and are marked `not run`; the
+other 50 link their filed result in the Result column. R24 and R21b, which unblocked
 `supply-chain-security`, are in, and so are R31, R31b and R32, which unblock `model-choice`,
 `agent-harness` and `multimodal-pipelines` (the owner, 2026-12-01). Then the rest of priority 1,
 several at a time in separate chats (the owner, 2026-11-16). Each file is the whole prompt:
@@ -13,13 +13,13 @@ How to save a report and send it back is in [Taking in a result](../README.md#ta
 | Run | Priority | File | Covers | Categories | Result |
 |---|---|---|---|---|---|
 | R01 | 1 | [R01-agents-and-ai-security.md](R01-agents-and-ai-security.md) | Agent context files, Claude Code configuration, and AI agent security | agent-context-files, ai-agent-security, project-bootstrap-and-audit, skill-builder | [2026-09-23](../runs/2026-09-23-R01-agents-and-ai-security.md) |
-| R01b | 1 | [R01b-agents-claude-code-and-review-loops-follow-up.md](R01b-agents-claude-code-and-review-loops-follow-up.md) | Agents, Claude Code and review loops, what R01 and R26 didn't reach | agent-context-files, ai-agent-security, review-loops, skill-builder | not run |
+| R01b | 1 | [R01b-agents-claude-code-and-review-loops-follow-up.md](R01b-agents-claude-code-and-review-loops-follow-up.md) | Agents, Claude Code and review loops, what R01 and R26 didn't reach | agent-context-files, ai-agent-security, review-loops, skill-builder | [2026-12-24](../runs/2026-12-24-R01b-agent-security-and-ai-review.md) |
 | R02 | 1 | [R02-structure-docs-file-size.md](R02-structure-docs-file-size.md) | Repository structure, documentation, Markdown, file size and splitting | repo-structure, documentation, markdown, code-style (file and function size) | [2026-09-23](../runs/2026-09-23-R02-structure-docs-file-size.md) |
 | R02b | 1 | [R02b-documentation-and-markdown-follow-up.md](R02b-documentation-and-markdown-follow-up.md) | Documentation and Markdown, what R02 didn't reach | writing-style, prose-check, documentation | not run |
 | R03 | 1 | [R03-style-naming-comments-types.md](R03-style-naming-comments-types.md) | Code style, naming, comments and docstrings, formatting, and types | code-style, types, and the style section of every language skill | [2026-09-23](../runs/2026-09-23-R03-style-naming-comments-types.md) |
 | R03b | 1 | [R03b-code-style-and-types-follow-up.md](R03b-code-style-and-types-follow-up.md) | Code style and types, what R03 didn't reach | code-style, types | not run |
 | R04 | 1 | [R04-secure-coding.md](R04-secure-coding.md) | Secure coding, input handling, threat modelling, authentication and cryptography | secure-coding, input-handling, configuration, and the security file of every skill | [2026-09-23](../runs/2026-09-23-R04-secure-coding.md) |
-| R04b | 1 | [R04b-secure-coding-follow-up.md](R04b-secure-coding-follow-up.md) | Secure coding, what R04 didn't reach | secure-coding, input-handling | not run |
+| R04b | 1 | [R04b-secure-coding-follow-up.md](R04b-secure-coding-follow-up.md) | Secure coding, what R04 didn't reach | secure-coding, input-handling | [2026-12-24](../runs/2026-12-24-R04b-secure-coding.md) |
 | R05 | 1 | [R05-supply-chain-versioning-releases.md](R05-supply-chain-versioning-releases.md) | Supply chain, dependencies, versioning, changelogs, releases, deprecation, and keeping current | supply-chain-security, versioning-and-releases, keeping-current, ci-cd | [2026-09-23](../runs/2026-09-23-R05-supply-chain-versioning-releases.md) |
 | R06 | 2 | [R06-testing.md](R06-testing.md) | Testing | testing, and the testing file of every language skill | [2026-11-10](../runs/2026-11-10-R06-testing.md) |
 | R06b | 2 | [R06b-testing-follow-up.md](R06b-testing-follow-up.md) | Testing, the questions R06 didn't reach: checks that can't fail, test oracles, the worst case, what's missing, hardware acceptance runs, fault injection, tests agents write, strategy, doubles, coverage, property and mutation testing, end-to-end, shell, test data, Kotlin, Ruby and Bash | testing, and the testing file of every language skill | [2026-11-11](../runs/2026-11-11-R06b-testing.md) |

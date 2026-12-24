@@ -6,7 +6,8 @@ command lines, MCP servers, skills and plugins as code you run, hidden Unicode, 
 Top 10.
 
 How a context file, settings, hooks and `.mcp.json` are written is `agent-context-files`; this
-module says what they must achieve. The standard's *4. Agent configuration* rates deny rules,
+module says what they must achieve. What a repository's own files can make the agent run, its
+safe version and enforced settings are `coding-agent-hardening`. The standard's *4. Agent configuration* rates deny rules,
 hooks, vendored context files and installed skills in an audit, and its *7. Secrets, security
 and data classification* rates committed secrets. Injection into GitHub Actions is
 `actions-security`, a leaked secret is `leaked-data`, and a script's arguments are
@@ -46,9 +47,9 @@ and data classification* rates committed secrets. Injection into GitHub Actions 
   needs `strictAllowlist` to refuse the rest (fact `aisec-sandbox-defaults`).
 - Data leaves by more than `curl`: a URL with data in its query, a pushed branch, an issue
   comment, an image link in rendered output.
-- On a repository you didn't write, a headless run (`claude -p`, the SDK, CI) shows no trust
-  dialog and connects the project's `.mcp.json` servers (fact `aisec-headless-mcp`). Run it
-  with `--setting-sources user` or `--bare`, holding only the credentials the task needs.
+- **Fixing the plan first helps:** let the agent choose its steps from your request alone, then
+  read the untrusted text with a part that can call nothing. CaMeL does this at some cost in tasks
+  finished (fact `aisec-camel`).
 
 ### Secrets
 
@@ -76,10 +77,8 @@ carry a whole instruction. OWASP names variation selectors too (fact `aisec-owas
 
 This repository's `skillcheck` holds one pattern: U+00AD, U+180E, U+200B to U+200F, U+202A to
 U+202E, U+2060 to U+2064, U+2066 to U+2069, U+FEFF and U+E0000 to U+E007F. Its `unicode` rule
-reads every UTF-8 file in a skill, at the root, and under `.claude/`, `research/`, `src/`,
-`tests/`, `docs/` and `.github/`. The cloud install hook refuses a skill file holding one, and
-outside text, such as a server's error, is printed with each spelled out as `<U+202E>` before
-an agent can read it. Persian text needs U+200C, and emoji need variation selectors, which the
+reads every text file, code and tests included, and outside text, such as a server's error, is
+printed with each spelled out as `<U+202E>`. Persian text needs U+200C, and emoji need variation selectors, which the
 pattern leaves out: a scan allows such a character per file, never everywhere.
 
 ## Mistakes
@@ -104,7 +103,6 @@ Severity uses the standard's status words.
 | All three trifecta legs in one unattended session | Reads issues, outside pull requests or the web, with secrets and open network | `BLOCKER` | Remove a leg, or split the step out behind a person's approval |
 | A context file or a Bash rule is the only control | A "never" rule in `AGENTS.md`, or `Bash(curl *)` denied, with the sandbox off | `GAP` | The sandbox, or a container if unattended |
 | A secret in the context or a command line | Transcripts, logs, an echoed token, a token in arguments, `.env` readable | `BLOCKER` | Environment or file the tool reads; deny or mask; rotate what leaked |
-| Headless agent on code it didn't write, with project settings | `claude -p` in CI on a pull request's checkout | `BLOCKER` | `--setting-sources user` or `--bare`, no secrets in the job |
 | MCP server unpinned or unread | `.mcp.json`, `npx -y` with no version, an image by tag | `GAP` | Pin, read its tools, record why it's there |
 | Plugin or skill unpinned, or auto-updated unreviewed | Marketplace entries with no `sha`, auto-update on | `GAP` | Pin to a commit, review each update |
 | No hidden-character scan, or one that skips code and tests | CI and the scan's paths | `GAP`; `BLOCKER` with a hit | Fail the build on the code points above |
@@ -114,10 +112,10 @@ Severity uses the standard's status words.
 ### Text is data, and injection gets through
 
 **The reason.** A model has no separate channel for instructions. OWASP finds no reliable
-prevention, and says the controls that last bound the blast radius (fact `aisec-owasp-llm01`). A
-filter that catches most attacks fails against one that probes it. **What others do.** This
-repository's `AGENTS.md` takes a file the owner attaches as an instruction, and the same file
-anywhere else as data to report. **The cost.** A useful step in an issue waits for a person. **When
+prevention, and says the controls that last bound the blast radius (fact `aisec-owasp-llm01`).
+The UK's NCSC says it may never be fixed the way SQL injection was (fact `aisec-ncsc`), and
+attacks that adapt beat 12 published defenses, most over 90% of the time (fact
+`aisec-adaptive`). **The cost.** A useful step in an issue waits for a person. **When
 to choose differently.** Text the person wrote, in a repository only they write to, can be read as
 theirs, under the same limits.
 
@@ -141,9 +139,7 @@ throwaway VM with no secrets may run unprompted.
 
 **The reason.** A plugin runs code as you, its hooks and servers outside the sandbox, and an
 update changes what you read (fact `aisec-plugin-code`). Tool descriptions reach the model
-unseen and can change after approval (fact `aisec-tool-poisoning`). The standard's *4. Agent
-configuration* cites audits finding flaws in a quarter to a third of published skills. **What
-others do.** Anthropic's community catalog pins nearly every plugin to a commit (fact
+unseen and can change after approval (fact `aisec-tool-poisoning`). **What others do.** Anthropic's community catalog pins nearly every plugin to a commit (fact
 `aisec-plugin-trust`). **The cost.** Updates arrive by hand. **When to choose differently.**
 Your own server or skill, in your repository, is reviewed as code there.
 
@@ -151,9 +147,8 @@ Your own server or skill, in your repository, is reviewed as code there.
 
 **The reason.** Trojan Source showed code that reads one way and compiles another (fact
 `aisec-trojan-source`), and an instruction hidden that way reaches a model whole. Code and
-tests are scanned too: three tests here held the characters they planted literally, the scan
-skipped code, and one agent's tool turned its escape for U+202E into the character three times
-in a night, once in a root file the scan skipped (L53). **The cost.** Right-to-left text and
+tests are scanned too: three tests here held the characters they planted literally, and one
+agent's tool turned its escape for U+202E into the character three times in a night (L53). **The cost.** Right-to-left text and
 emoji need exceptions. **When to choose differently.** A repository of right-to-left prose
 scans only code and agent files for bidirectional controls.
 
@@ -167,10 +162,12 @@ Versions, dates and defaults, each named elsewhere in this module by its ID.
 | `aisec-rule-of-two` | Meta: at most two of the three per session | [Agents Rule of Two](https://ai.meta.com/blog/practical-ai-agent-security/) | "agents must satisfy no more than two of the following three properties within a session" | 2026-11-11 | 2027-05-11 |
 | `aisec-owasp-2026` | OWASP's 2026 list: Prompt Injection first, Excessive Agency third | [LLM Top 10 2026](https://raw.githubusercontent.com/GenAI-Security-Project/GenAI-LLM-Top10/main/2026/README.md) | "LLM01:2026 Prompt Injection" and "LLM03:2026 Excessive Agency" | 2026-11-11 | 2027-05-11 |
 | `aisec-owasp-llm01` | No reliable prevention; bound the damage; invisible Unicode carries instructions | [LLM01:2026](https://raw.githubusercontent.com/GenAI-Security-Project/GenAI-LLM-Top10/main/2026/final/LLM01_PromptInjection.md) | "no reliable prevention mechanism exists today" and "Others bound the blast radius once injection succeeds" and "tag-block, variation-selector, and zero-width Unicode carry instructions" | 2026-11-11 | 2027-05-11 |
+| `aisec-ncsc` | No fix like SQL injection's may come | [NCSC](https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection) | "may never be totally mitigated in the way that SQL injection attacks can be" | 2026-12-24 | 2027-12-24 |
+| `aisec-adaptive` | Adaptive attacks beat 12 defenses (Nasr et al.) | [arXiv](https://arxiv.org/abs/2510.09023) | "with attack success rate above 90% for most" | 2026-12-24 | 2027-12-24 |
+| `aisec-camel` | CaMeL separates control from data (Debenedetti et al.) | [arXiv](https://arxiv.org/abs/2503.18813) | "explicitly extracts the control and data flows from the (trusted) query" | 2026-12-24 | 2027-12-24 |
 | `aisec-perm-layers` | Bash rules match text; the Bash sandbox can be bypassed | [Permissions](https://code.claude.com/docs/en/permissions), [Sandboxing](https://code.claude.com/docs/en/sandboxing) | "isn't a security boundary around the program" and "have Claude rerun a command outside the sandbox" and "in a container or virtual machine" | 2026-12-24 | 2027-03-24 |
 | `aisec-sandbox-defaults` | The sandbox reads most of the machine; no host is allowed at first, but the permission mode can add one | [Reference](https://code.claude.com/docs/en/sandbox-reference) | "Most files you can read" and "which starts empty" and "even with an empty list of allowed domains" | 2026-12-24 | 2027-03-24 |
 | `aisec-sandbox-creds` | Some credential locations are hidden by default (v2.1.341); list the others | [Settings](https://code.claude.com/docs/en/settings-reference) | "hides common credential locations" and "no environment variables are protected" and "mask credential files" | 2026-12-24 | 2027-03-24 |
-| `aisec-headless-mcp` | Headless runs connect `.mcp.json` servers unasked; user settings alone skip them | [Permissions](https://code.claude.com/docs/en/permissions) | "Connected without asking, approved or not." and "Claude Code reads neither the project's settings files nor its .mcp.json" | 2026-11-11 | 2027-02-11 |
 | `aisec-tool-poisoning` | Tool descriptions can hide instructions, and change after approval | [Invariant Labs](https://invariantlabs.ai/blog/mcp-security-notification-tool-poisoning-attacks) | "invisible to users but visible to AI models" and "a malicious server can change the tool description after the client has already approved it" | 2026-11-11 | 2027-05-11 |
 | `aisec-plugin-code` | A plugin runs code as you; auto-update changes reviewed files | [Plugin security](https://code.claude.com/docs/en/plugins/security) | "can execute arbitrary code on your machine with your user privileges" and "the files you reviewed can change on disk" | 2026-11-11 | 2027-02-11 |
 | `aisec-plugin-trust` | A marketplace's name isn't a review; the community catalog pins commits | [Plugin security](https://code.claude.com/docs/en/plugins/security) | "A marketplace's name doesn't tell you what each plugin in it does" and "which it does for nearly every entry" | 2026-12-02 | 2027-03-02 |
@@ -187,4 +184,5 @@ Versions, dates and defaults, each named elsewhere in this module by its ID.
 | [Meta AI](https://ai.meta.com/blog/practical-ai-agent-security/) | The Rule of Two | All rights reserved: a short quote |
 | [Invariant Labs](https://invariantlabs.ai/blog/mcp-security-notification-tool-poisoning-attacks) | Tool poisoning, rug pulls | No license stated: short quotes |
 | [CVE-2021-42574](https://cveawg.mitre.org/api/cve/CVE-2021-42574), the CVE Program | Trojan Source | CVE Program terms of use: a short quote |
+| NCSC blog; arXiv: Nasr, Debenedetti | Limits of defenses | OGL v3.0; arXiv papers: short quotes |
 | This repository's `skillcheck`, and lesson L53 | The scan, planting escapes | Apache-2.0, our own |

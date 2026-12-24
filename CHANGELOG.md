@@ -6,6 +6,29 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.61] - 2026-12-24
+
+### Added
+
+- `security`'s `sign-in-and-recovery`: passwords, two-factor codes, passkeys, guess limits,
+  sessions, resets, and getting back into a lost or stolen account.
+- `security`'s `outbound-requests`: fetching an address a user gave you without reaching your own
+  network, with tested Python and Node.js code.
+- `security`'s `cryptography`: which algorithms to choose, NSA's and the browsers' December 2026
+  moves away from P-256, post-quantum key exchange, and nonces.
+- `agent-engineering`'s `ai-code-review`: which AI reviewers' approvals can count toward a merge,
+  whose rules they read, and how good their findings measured.
+- `agent-engineering`'s `coding-agent-hardening`: what a cloned repository can make a coding agent
+  run, the oldest safe Claude Code version, hooks that block when they break, and managed settings.
+- `secure-coding` covers code an AI wrote and what scanners miss. `ai-agent-security` adds the
+  evidence that no filter stops an adaptive attack. `agent-context-files` adds that a stale file
+  beats the code.
+
+### Changed
+
+- Password, session and cryptography advice moved out of `secure-coding`, and AI reviewers out of
+  `review-loops`, into the new modules.
+
 ## [0.1.60] - 2026-12-24
 
 ### Added

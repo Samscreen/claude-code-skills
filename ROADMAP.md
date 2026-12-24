@@ -10,7 +10,7 @@ behind it, fails CI.
   full coverage. `on request` is named now and built when a repository needs it.
 - **Research:** the prompts in `research/prompts/` whose results the module is built from,
   then any follow-up prompts still to run. A prompt with no result in `research/runs/`, such
-  as R01b or R13, hasn't been run yet, so a shipped module that cites one waits on it for more.
+  as R02b or R08b, hasn't been run yet, so a shipped module that cites one waits on it for more.
 
 The PROJECT-BOOTSTRAP-AND-AUDIT standard covers configuration and process, and says it doesn't
 judge code. The other skills cover the code and the work itself, beside the standard rather
@@ -91,6 +91,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `keeping-current` | `project-bootstrap-and-audit` | Sweep a repository for versions behind, end-of-life dates, deprecated APIs and stale facts; propose the updates | planned | core | R05, R21, R24, R21b |
 | `skill-builder` | `agent-engineering` | Design, write, test and tune a skill | shipped | core | done |
 | `agent-context-files` | `agent-engineering` | AGENTS.md, CLAUDE.md, rules, settings, hooks, subagents, MCP, other agents' files | shipped | core | R01, R01b |
+| `ai-code-review` | `agent-engineering` | AI reviewers on pull requests: which can approve, whether it counts, whose rules they read, what was measured, and where a person stays | shipped | core | R01b |
 | `review-loops` | `agent-engineering` | Agent sessions in two repositories reviewing each other's work: the few rules that end rounds, the ones that cost more than they caught, and where agents have to stop for a person | shipped | core | R26, R01b |
 | `session-reports` | `agent-engineering` | One fixed copy-and-paste block identifying a session and every skill set it can use, with versions, what loaded and didn't, findings and work | shipped | core | session reports of 2026-12-08 |
 | `agent-harness` | `agent-engineering` | Building an agent of your own on a framework or SDK: the tool loop and its step and spending limits, state and checkpoints, a person approving a step, a verifier that feeds failures back, several agents at once | shipped | standard | R31, R31b; leads in `research/runs/2026-11-30-compendium-intake.md` |
@@ -109,9 +110,13 @@ Grouped by subject; the Skill column is each module's one home.
 | `code-style` | `coding` | Naming, formatting, structure, comments and docstrings | shipped | core | R03, R03b |
 | `types` | `coding` | Static and gradual typing, strictness, type checkers, types at trust boundaries | shipped | core | R03, R03b |
 | `input-handling` | `coding` | Validation, sanitization and output encoding by context | shipped | core | R04, R04b |
-| `secure-coding` | `security` | OWASP Top 10, ASVS, CWE Top 25, authentication, cryptography, threat modeling | shipped | core | R04, R04b |
+| `secure-coding` | `security` | OWASP Top 10, ASVS, CWE Top 25, authorization, threat modeling, code an AI wrote, scanners | shipped | core | R04, R04b |
+| `sign-in-and-recovery` | `security` | Passwords, sessions, two-factor codes, passkeys, guess limits, resets and account recovery | shipped | core | R04, R04b |
+| `outbound-requests` | `security` | Server-side request forgery: allow-lists, DNS rebinding, redirects, cloud metadata, tested clients | shipped | core | R04b |
+| `cryptography` | `security` | Algorithms to choose and to retire, post-quantum key exchange, nonces, keys and randomness | shipped | core | R04, R04b |
 | `supply-chain-security` | `security` | Dependencies, lockfiles, pinning, SBOMs, provenance, malicious and hallucinated packages | shipped | core | R05, R21, R24, R21b |
 | `ai-agent-security` | `agent-engineering` | Prompt injection, permission design, secret exposure, MCP, skills as a supply chain, hidden Unicode | shipped | core | R01, R01b |
+| `coding-agent-hardening` | `agent-engineering` | A coding agent's own attack surface: config files in a repository, versions, unattended runs, sandbox, hooks and managed settings | shipped | core | R01b |
 | `error-handling` | `coding` | Failure classes, retries, timeouts, circuit breakers, causes per language, bulkheads | shipped | core | R07, R07b, R07d |
 | `error-responses` | `coding` | Errors that reach a person or a client: RFC 9457 problem details and each framework's defaults, honest status codes, and messages that say what happened and what to do | shipped | core | R07, R07d, R07f |
 | `testing-patterns` | `testing` | Test doubles and contract tests, coverage, each framework's settings that fail open, frameworks per language, property-based and mutation tools | shipped | core | R06, R06b |
