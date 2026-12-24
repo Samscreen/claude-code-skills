@@ -1,11 +1,12 @@
 # Review loops
 
 Read this for running agent sessions that review each other's work in rounds: two sessions in two
-repositories that depend on each other, one agent reviewing another's work in one repository, or
-an agent acting on an AI code reviewer's findings. It covers closing a round, whose turn it is,
+repositories that depend on each other, or one agent reviewing another's work in one repository.
+It covers closing a round, whose turn it is,
 what counts as evidence, and where the agents stop for a person.
 
-Reviewing code for bugs is the `coding` skill's work. Review comments and steward files are
+A review tool on pull requests, such as Copilot or CodeRabbit, is `ai-code-review`. Reviewing
+code for bugs is the `coding` skill's work. Review comments and steward files are
 `commits-and-pull-requests` and `pr-stewardship`. A session's context file is
 `agent-context-files`, and a peer's message read as instructions is `ai-agent-security`.
 
@@ -36,9 +37,7 @@ Reviewing code for bugs is the `coding` skill's work. Review comments and stewar
     waits. A session that stops says what it waits on, and from whom.
 11. **Record the person's ruling once, word for word, where future readers look,** with who and
     when. An answer from one side isn't a settlement.
-12. **An AI reviewer's output is findings to check, not a verdict.** No findings isn't a pass;
-    an AI approval counts only where a person turned approvals on, in writing.
-13. **Keep the rules that end rounds or check evidence, and cut any that never fired.**
+12. **Keep the rules that end rounds or check evidence, and cut any that never fired.**
 
 ### The turn
 
@@ -69,8 +68,6 @@ Reviewing code for bugs is the `coding` skill's work. Review comments and stewar
   Fetch every branch.
 - **Retyping a hash.** One had its first 16 characters right and the rest invented. Paste it.
 - **Taking a person's question as a question.** `I thought we just needed X?` is the instruction.
-- **Re-arguing a comment an AI reviewer repeats** after it was resolved (fact
-  `rl-copilot-repeats`). Point to the resolution.
 
 ## Audit
 
@@ -86,7 +83,6 @@ Severity uses the standard's status words.
 | Contract | What both sides must agree on lives only in messages | `GAP` | A file both CIs check |
 | Rounds | Rounds with no new evidence, neither closed nor taken to the person | `GAP` | Close, or escalate |
 | The person | A ruling not recorded verbatim; a stopped side silent on what it waits for | `GAP` | Record it; name the wait |
-| AI approvals | AI approvals count toward required reviews, with no written policy | `GAP` | Write the paths and who chose |
 | Choreography | Rules that never fired | `DRIFT` | Cut them |
 
 ## Why
@@ -144,10 +140,7 @@ Severity uses the standard's status words.
 - **The reason:** no number of messages stood in for hardware time, a design, or the owner's
   acts (L26). Approval given with the request saved a round trip per message (L30).
 - **What others do, and why:** Google records a resolution "for future readers" (fact
-  `rl-google-disagree`). Claude Code Review doesn't approve or run code by itself, and reads
-  its rules from the base branch; a Claude approvals policy file can count its result (fact
-  `rl-claude-review`). Copilot's approvals count only once an admin
-  turns them on (fact `rl-copilot-approvals`).
+  `rl-google-disagree`).
 - **What it costs:** the person's attention.
 - **When to choose differently:** a standing word, quoted with its date, covers what it names.
 
@@ -167,9 +160,6 @@ Checked 2026-11-10; `rl-git-push` 2026-11-11.
 | `rl-agent-stops` | Anthropic: pause at blockers, cap iterations | [Anthropic](https://www.anthropic.com/research/building-effective-agents) | "pause for human feedback at checkpoints or when encountering blockers" and "a maximum number of iterations" | 2026-11-10 | 2027-05-10 |
 | `rl-fencing` | A fencing token rises with each grant (Kleppmann) | [Blog](https://martin.kleppmann.com/2016/02/08/how-to-do-distributed-locking.html) | "a fencing token is simply a number that increases" | 2026-11-10 | 2027-05-10 |
 | `rl-git-push` | `git push` refuses a non-fast-forward; a lease fails unless the ref is as expected | [Git](https://git-scm.com/docs/git-push) | "git push refuses to update a remote ref that is not an ancestor of the local ref" and "the current value of the remote ref is the expected value. git push fails otherwise." | 2026-11-11 | 2027-05-11 |
-| `rl-claude-review` | Claude Code Review doesn't approve or run code by itself, though an approvals policy file can count its result; it reads `REVIEW.md` from the base or default branch; no findings isn't a pass | [Code Review](https://code.claude.com/docs/en/code-review) | "by itself, a review doesn't approve or block the pull request" and "To set who has to approve based on the review's result, use a Claude Approvals policy file." and "without building or running your code" and "never from the pull request's own changes" and "A review with no findings doesn't mean your code is error-free or secure." | 2026-12-24 | 2027-03-24 |
-| `rl-copilot-approvals` | Copilot approvals, GA 2026-10-28: off by default; count once on; dismissed by new commits | [GitHub](https://github.blog/changelog/2026-10-28-copilot-code-review-merge-with-confidence-with-max-and-approvals/) | "Approvals are off by default." and "counts toward your repository's required approvals" and "the approval is dismissed" | 2026-11-10 | 2027-02-10 |
-| `rl-copilot-repeats` | A Copilot re-review may repeat resolved comments | [GitHub Docs](https://docs.github.com/en/copilot/how-tos/copilot-on-github/use-copilot-agents/copilot-code-review) | "Copilot may repeat previous comments, even if you resolved or downvoted them" | 2026-11-10 | 2027-02-10 |
 | `rl-google-disagree` | Google: facts over opinions; escalate; record the result | [Google](https://google.github.io/eng-practices/review/reviewer/standard.html) | "Technical facts and data overrule opinions" and "the most common way to resolve it would be to escalate" and "for future readers" | 2026-11-10 | 2027-05-10 |
 | `rl-pact` | Pact's `can-i-deploy` checks a consumer against its providers | [Pact](https://docs.pact.io/consumer) | "It will give you a definitive answer" | 2026-11-10 | 2027-05-10 |
 | `rl-oasdiff` | `oasdiff breaking` exits 1 on a breaking change | [oasdiff](https://oasdiff.com/docs) | "1 when breaking changes are found" | 2026-11-10 | 2027-02-10 |
@@ -181,8 +171,7 @@ Checked 2026-11-10; `rl-git-push` 2026-11-11.
 | This repository's lessons, repositories unnamed | Rules, mistakes | Apache-2.0 |
 | arXiv: Wang, Choi, Wynn, Huang, Du | Agreement, rounds | CC BY 4.0: quoted, attributed |
 | arXiv: Cemri (MAST), Hu | Failures, stopping | CC BY-NC-ND 4.0: short quotes, no adaptation |
-| Anthropic, Claude Code docs | Stopping, Code Review | All rights reserved: short quotes, our own words |
-| GitHub Docs and changelog | Copilot | Docs CC BY 4.0; changelog not stated: short quotes |
+| Anthropic | Stopping | All rights reserved: short quotes, our own words |
 | Google eng-practices; Kleppmann's blog | Disagreement; fencing | CC BY 3.0: quoted, attributed |
 | Git docs | Push | GPL-2.0: short quotes |
 | Pact, oasdiff docs | Contracts | Not stated: short quotes, our own words |

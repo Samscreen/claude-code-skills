@@ -1,6 +1,6 @@
 # Dependency map
 
-What `claude-code-skills` 0.1.60 is built from, runs on and relies on: the
+What `claude-code-skills` 0.1.61 is built from, runs on and relies on: the
 plugins it ships, the languages it's written in, its runtimes and tools, every package
 at its exact version, the GitHub Actions it pins, the services it uses, and the sources
 its skills' facts cite.
@@ -16,30 +16,30 @@ freshness run and the release workflow both run it.
 
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
-| `standards` | 0.1.60 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
-| `engineering` | 0.1.60 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-09 |
-| `engineering` | 0.1.60 | Apache-2.0 | `architecture` | reviewed 2026-12-24 |
-| `engineering` | 0.1.60 | Apache-2.0 | `business-apps` | reviewed 2026-12-03 |
-| `engineering` | 0.1.60 | Apache-2.0 | `coding` | reviewed 2026-12-24 |
-| `engineering` | 0.1.60 | Apache-2.0 | `data` | reviewed 2026-12-03 |
-| `engineering` | 0.1.60 | Apache-2.0 | `git-workflows` | reviewed 2026-12-24 |
-| `engineering` | 0.1.60 | Apache-2.0 | `house-style` | reviewed 2026-11-30 |
-| `engineering` | 0.1.60 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
-| `engineering` | 0.1.60 | Apache-2.0 | `manufacturing` | reviewed 2026-12-09 |
-| `engineering` | 0.1.60 | Apache-2.0 | `operations` | reviewed 2026-12-03 |
-| `engineering` | 0.1.60 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-11-16 |
-| `engineering` | 0.1.60 | Apache-2.0 | `security` | reviewed 2026-12-24 |
-| `engineering` | 0.1.60 | Apache-2.0 | `testing` | reviewed 2026-11-30 |
-| `engineering` | 0.1.60 | Apache-2.0 | `user-experience` | reviewed 2026-11-16 |
-| `engineering` | 0.1.60 | Apache-2.0 | `visual-design` | reviewed 2026-11-16 |
-| `personal` | 0.1.60 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
+| `standards` | 0.1.61 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
+| `engineering` | 0.1.61 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-24 |
+| `engineering` | 0.1.61 | Apache-2.0 | `architecture` | reviewed 2026-12-24 |
+| `engineering` | 0.1.61 | Apache-2.0 | `business-apps` | reviewed 2026-12-03 |
+| `engineering` | 0.1.61 | Apache-2.0 | `coding` | reviewed 2026-12-24 |
+| `engineering` | 0.1.61 | Apache-2.0 | `data` | reviewed 2026-12-03 |
+| `engineering` | 0.1.61 | Apache-2.0 | `git-workflows` | reviewed 2026-12-24 |
+| `engineering` | 0.1.61 | Apache-2.0 | `house-style` | reviewed 2026-11-30 |
+| `engineering` | 0.1.61 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
+| `engineering` | 0.1.61 | Apache-2.0 | `manufacturing` | reviewed 2026-12-09 |
+| `engineering` | 0.1.61 | Apache-2.0 | `operations` | reviewed 2026-12-03 |
+| `engineering` | 0.1.61 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-11-16 |
+| `engineering` | 0.1.61 | Apache-2.0 | `security` | reviewed 2026-12-24 |
+| `engineering` | 0.1.61 | Apache-2.0 | `testing` | reviewed 2026-11-30 |
+| `engineering` | 0.1.61 | Apache-2.0 | `user-experience` | reviewed 2026-11-16 |
+| `engineering` | 0.1.61 | Apache-2.0 | `visual-design` | reviewed 2026-11-16 |
+| `personal` | 0.1.61 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
 
 ## Languages
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 341 |
-| JSON | 142 |
+| Markdown | 348 |
+| JSON | 147 |
 | Python | 68 |
 | YAML | 25 |
 | Shell | 4 |
@@ -133,22 +133,23 @@ again.
 | Skill | Source | Facts |
 |---|---|---|
 | `project-bootstrap-and-audit` | no dated facts | — |
-| `agent-engineering` | code.claude.com | 34 |
-| `agent-engineering` | arxiv.org | 14 |
-| `agent-engineering` | raw.githubusercontent.com | 11 |
+| `agent-engineering` | code.claude.com | 40 |
+| `agent-engineering` | arxiv.org | 21 |
+| `agent-engineering` | raw.githubusercontent.com | 12 |
 | `agent-engineering` | platform.claude.com | 7 |
 | `agent-engineering` | agentskills.io | 5 |
+| `agent-engineering` | cveawg.mitre.org | 5 |
+| `agent-engineering` | developers.openai.com | 5 |
 | `agent-engineering` | ai.google.dev | 4 |
-| `agent-engineering` | developers.openai.com | 4 |
 | `agent-engineering` | docs.langchain.com | 4 |
 | `agent-engineering` | huggingface.co | 4 |
-| `agent-engineering` | docs.github.com | 2 |
+| `agent-engineering` | cursor.com | 3 |
+| `agent-engineering` | docs.github.com | 3 |
+| `agent-engineering` | docs.coderabbit.ai | 2 |
 | `agent-engineering` | openai.com | 2 |
 | `agent-engineering` | agents.md | 1 |
 | `agent-engineering` | ai.meta.com | 1 |
 | `agent-engineering` | blog.google | 1 |
-| `agent-engineering` | cursor.com | 1 |
-| `agent-engineering` | cveawg.mitre.org | 1 |
 | `agent-engineering` | docs.aws.amazon.com | 1 |
 | `agent-engineering` | docs.litellm.ai | 1 |
 | `agent-engineering` | docs.ollama.com | 1 |
@@ -172,6 +173,7 @@ again.
 | `agent-engineering` | support.claude.com | 1 |
 | `agent-engineering` | www.anthropic.com | 1 |
 | `agent-engineering` | www.legislation.gov.uk | 1 |
+| `agent-engineering` | www.ncsc.gov.uk | 1 |
 | `architecture` | learn.microsoft.com | 10 |
 | `architecture` | raw.githubusercontent.com | 9 |
 | `architecture` | martinfowler.com | 6 |
@@ -658,54 +660,67 @@ again.
 | `optimization-and-scheduling` | www.schedulingbenchmarks.org | 1 |
 | `optimization-and-scheduling` | www.sciencedirect.com | 1 |
 | `optimization-and-scheduling` | www.tandfonline.com | 1 |
+| `security` | cheatsheetseries.owasp.org | 15 |
 | `security` | eur-lex.europa.eu | 11 |
-| `security` | raw.githubusercontent.com | 9 |
-| `security` | cheatsheetseries.owasp.org | 7 |
+| `security` | raw.githubusercontent.com | 10 |
+| `security` | pages.nist.gov | 8 |
 | `security` | owasp.org | 6 |
 | `security` | digital-strategy.ec.europa.eu | 4 |
 | `security` | docs.npmjs.com | 4 |
+| `security` | www.rfc-editor.org | 4 |
+| `security` | arxiv.org | 3 |
+| `security` | learn.microsoft.com | 3 |
 | `security` | docs.github.com | 2 |
 | `security` | go.dev | 2 |
+| `security` | nvlpubs.nist.gov | 2 |
 | `security` | pnpm.io | 2 |
 | `security` | www.apache.org | 2 |
 | `security` | api.osv.dev | 1 |
-| `security` | arxiv.org | 1 |
 | `security` | best.openssf.org | 1 |
+| `security` | blog.google | 1 |
 | `security` | blog.trailofbits.com | 1 |
+| `security` | blogs.windows.com | 1 |
 | `security` | cli.github.com | 1 |
 | `security` | cppa.ca.gov | 1 |
 | `security` | creativecommons.org | 1 |
 | `security` | cwe.mitre.org | 1 |
 | `security` | cyclonedx.org | 1 |
+| `security` | developer.mozilla.org | 1 |
 | `security` | developercertificate.org | 1 |
 | `security` | doc.rust-lang.org | 1 |
+| `security` | docs.aws.amazon.com | 1 |
+| `security` | docs.semgrep.dev | 1 |
 | `security` | ec.europa.eu | 1 |
 | `security` | git-scm.com | 1 |
 | `security` | guides.rubygems.org | 1 |
 | `security` | infra.apache.org | 1 |
 | `security` | law.lis.virginia.gov | 1 |
-| `security` | learn.microsoft.com | 1 |
 | `security` | modelcontextprotocol.io | 1 |
 | `security` | oag.ca.gov | 1 |
 | `security` | oeil.secure.europarl.europa.eu | 1 |
 | `security` | openchainproject.org | 1 |
 | `security` | opensource.org | 1 |
-| `security` | pages.nist.gov | 1 |
 | `security` | pip.pypa.io | 1 |
 | `security` | pkg.go.dev | 1 |
 | `security` | pypi.org | 1 |
+| `security` | requests.readthedocs.io | 1 |
 | `security` | research.swtch.com | 1 |
 | `security` | reuse.software | 1 |
 | `security` | spdx.github.io | 1 |
 | `security` | spdx.org | 1 |
 | `security` | tanstack.com | 1 |
+| `security` | www.aha.org | 1 |
+| `security` | www.anthropic.com | 1 |
 | `security` | www.cisa.gov | 1 |
 | `security` | www.cnil.fr | 1 |
 | `security` | www.copyright.gov | 1 |
 | `security` | www.edpb.europa.eu | 1 |
+| `security` | www.insideprivacy.com | 1 |
 | `security` | www.mozilla.org | 1 |
-| `security` | www.rfc-editor.org | 1 |
+| `security` | www.nist.gov | 1 |
+| `security` | www.openssh.org | 1 |
 | `security` | www.threatmodelingmanifesto.org | 1 |
+| `security` | www.w3.org | 1 |
 | `security` | yarnpkg.com | 1 |
 | `testing` | arxiv.org | 10 |
 | `testing` | code.claude.com | 8 |

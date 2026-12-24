@@ -1,0 +1,36 @@
+[
+  {
+    "query": "Copilot's review left twelve comments on my pull request and re-raised two we already resolved. How should I work through them, and can Copilot's approval count?",
+    "should_trigger": true
+  },
+  {
+    "query": "We turned on CodeRabbit. Can its approval let someone merge without a person looking?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should we make Cursor Bugbot a required check? Will that stop a merge when it finds a bug?",
+    "should_trigger": true
+  },
+  {
+    "query": "How good are AI code reviewers really? Is a second model worth paying for?",
+    "should_trigger": true
+  },
+  {
+    "query": "Set up Claude Code Review on our repository so it comments first and can't approve payments code.",
+    "should_trigger": true
+  },
+  {
+    "query": "Can someone change the review instructions in the same pull request that's being reviewed?",
+    "should_trigger": true
+  },
+  {
+    "query": "Review this pull request for bugs.",
+    "should_trigger": false,
+    "note": "reviewing code itself: the coding skill"
+  },
+  {
+    "query": "Our two repos' Claude sessions keep answering each other forever. How do rounds end?",
+    "should_trigger": false,
+    "note": "review-loops"
+  }
+]

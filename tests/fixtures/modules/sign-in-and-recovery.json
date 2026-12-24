@@ -1,0 +1,40 @@
+[
+  {
+    "query": "I'm adding a password login to our Flask app. How should I hash and store the passwords, and what password rules should I enforce?",
+    "should_trigger": true
+  },
+  {
+    "query": "How long should user sessions last before they time out, and what do I do with them when someone changes their password?",
+    "should_trigger": true
+  },
+  {
+    "query": "We want passkeys on our customer portal. Which ones count as two factors, and what does the server have to check?",
+    "should_trigger": true
+  },
+  {
+    "query": "Users keep locking themselves out. Can support just email them a code to get back in?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is SMS still OK for two-factor codes, or do we have to stop?",
+    "should_trigger": true
+  },
+  {
+    "query": "How many wrong guesses should we allow before we lock a login, and is it per account?",
+    "should_trigger": true
+  },
+  {
+    "query": "Design the forgot-password flow for our site so it doesn't tell a stranger who has an account.",
+    "should_trigger": true
+  },
+  {
+    "query": "Add Sign in with Google to our app with OAuth and PKCE.",
+    "should_trigger": false,
+    "note": "api-patterns, in architecture"
+  },
+  {
+    "query": "A signed-in user can open someone else's invoice by changing the ID in the address. How do I fix it?",
+    "should_trigger": false,
+    "note": "authorization: secure-coding"
+  }
+]

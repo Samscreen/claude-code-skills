@@ -16,7 +16,7 @@
     "should_trigger": true
   },
   {
-    "query": "Copilot's review left twelve comments on my agent's pull request and it re-raised two we already resolved. How should the agent work through them, and can Copilot's approval count?",
+    "query": "Agent A says the fix is done, agent B wants another round, and nothing new has turned up since yesterday. Do they keep going?",
     "should_trigger": true
   },
   {
@@ -32,5 +32,10 @@
     "query": "Write the CLAUDE.md for this repository.",
     "should_trigger": false,
     "note": "agent-context-files"
+  },
+  {
+    "query": "Can CodeRabbit's approval count as our one required review?",
+    "should_trigger": false,
+    "note": "ai-code-review"
   }
 ]

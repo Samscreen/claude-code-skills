@@ -20,7 +20,8 @@ Injected instructions, vetting MCP servers, skills and plugins, and how far deny
 2. **Make each line checkable:** a command, a path or a named check, as the standard's *Starter
    file contents* asks. "Run `uv run pytest` before committing", not "test your changes".
 3. **Add a line the second time a session makes a mistake, and cut it when its cause goes.**
-   Of two lines that contradict, a session picks either (fact `acf-upkeep`).
+   Of two lines that contradict, a session picks either (fact `acf-upkeep`), and a stale file
+   beats the code: one sentence to trust the code instead mostly fixes it (fact `acf-stale`).
 4. **What must always happen goes in a hook; what must never happen, in a deny rule with CI or
    branch protection behind it; only judgment goes in prose** (facts `acf-not-enforced`,
    `acf-hooks-always`). A blocking hook exits 2 and sets `"onFailure": "block"` (fact
@@ -47,14 +48,13 @@ Injected instructions, vetting MCP servers, skills and plugins, and how far deny
 ### Parallel helpers
 
 - Each helper owns named files, and a range for anything numbered: tasks, rows, decisions.
-- Helpers run the tests for what they touched. One integrator runs the suite and the gate on
-  the combined tree, and cherry-picks with `-x`, so each commit's citation survives.
+- Helpers run the tests for what they touched. One integrator cherry-picks with `-x` and runs
+  the gate on the combined tree.
 
 ## Mistakes
 
 - **A directory tree, a dependency list or an overview in `AGENTS.md`.** Sessions read them
   from the code, and the copy drifts (fact `acf-derivable`).
-- **Style rules a formatter enforces.** Put them in its config (fact `acf-cursor`).
 - **A hook that exits 1 to block.** The call goes ahead (fact `acf-hook-exit`).
 - **Cursor's `globs` or `alwaysApply` in a `.claude/rules/` file.** Claude Code ignores them, and
   YAML that doesn't parse loads the rule everywhere (fact `acf-rule-paths`).
@@ -65,6 +65,8 @@ Injected instructions, vetting MCP servers, skills and plugins, and how far deny
   `acf-agents-workarounds`).
 - **Shared rules in `AGENTS.override.md`.** Codex reads it in place of that directory's
   `AGENTS.md`; Claude Code never reads it (fact `acf-override-files`).
+- **`CLAUDE_CONFIG_DIR` set, and `~/.claude` instructions expected.** They stop loading (fact
+  `acf-config-dir`).
 - **A "read-only" subagent that keeps Bash.** A shell writes files.
 - **`syncClaudeAiSkills: false` in the committed settings,** where it's ignored (fact
   `acf-sync-project`). Hide a synced skill with `skillOverrides`, and a plugin's skill by
@@ -97,9 +99,10 @@ Severity uses the standard's status words.
   repository overviews didn't help, and non-standard practices were worth stating (fact
   `acf-gloaguen`). Anthropic's trim cuts what Claude can derive (fact `acf-derivable`), and
   Cursor says to use a linter (fact `acf-cursor`).
-- **What others do, and why:** Anthropic's list of what to include names project layout, for
-  layouts the code doesn't explain.
-- **What it costs:** a session explores more, in reads it often makes anyway.
+- **What isn't shown:** that size, position or split changes how well a file is followed. One
+  controlled test found none of them did, while each step into a session cost compliance (fact
+  `acf-structure`).
+- **What it costs:** a session explores more.
 - **When to choose differently:** a generated or unusual layout two files don't explain.
 
 ### Hooks and rules over prose
@@ -109,9 +112,9 @@ Severity uses the standard's status words.
   time (fact `acf-hooks-always`), but blocks only when written to (fact `acf-hook-exit`).
 - **What others do, and why:** Cursor and Copilot have no enforced layer, so the standard's
   *Any agent, any tool* moves the guarantee to CI and the server.
-- **What it costs:** a hook is code to test and audit, and one that misfires blocks work.
+- **What it costs:** a hook is code to test, and one that misfires blocks work.
 - **When to choose differently:** where no hook runs, such as a session holding several
-  repositories, which the standard's *Facts with an expiry date* records.
+  repositories.
 
 ### Scope, imports and settings
 
@@ -120,23 +123,17 @@ Severity uses the standard's status words.
   `acf-rule-paths`); an import loads at launch (fact `acf-imports`). Approvals and the `/skills`
   menu write the local file (facts `acf-local-writes`, `acf-skill-overrides`), which never
   reaches a colleague. A clone can't approve its own MCP servers (fact `acf-mcp-project`).
-- **What it costs:** a scoped rule is unseen until its file is read, so a rule needed before
-  that, such as where a new file goes, stays unscoped.
-- **A working example:** this skill's repository. Each convention in its `AGENTS.md` names its
-  check or says nothing checks it; `CLAUDE.md` imports it and adds only lines about synced
-  skills; `.claude/rules/python.md` scopes four lines to `src/` and `tests/`; and its settings
-  turn off, by name, each skill its cloud hook installs.
+- **What it costs:** a scoped rule is unseen until its file is read, so one needed earlier
+  stays unscoped.
 
 ### Subagents and parallel helpers
 
 - **The advice:** narrow tools, rules in the prompt, files and numbers split, one integrator.
 - **The reason:** Explore and Plan start without `CLAUDE.md` (fact `acf-subagent-tools`), so a
-  rule they must keep goes in the prompt. Parallel helpers' read-only audits found real
-  defects, but seven full suites on four cores pushed one past its limit (L39). Helpers on one
-  record took the same task number and duplicated rows, and a failure showed only on the
-  combined tree (L57). A worktree each keeps their edits apart (fact `acf-worktree`).
-- **What it costs:** the final gate runs once, through one integrator.
-- **When to choose differently:** one helper on a machine with room can run its own suite.
+  rule they must keep goes in the prompt. Seven helpers' full suites on four cores pushed one
+  past its limit (L39), and helpers on one record took the same task number (L57). A worktree
+  each keeps their edits apart (fact `acf-worktree`).
+- **When to choose differently:** one helper can run its own suite.
 
 ### One source across tools
 
@@ -144,9 +141,7 @@ Severity uses the standard's status words.
 - **The reason:** Copilot (fact `acf-copilot-agents`), Cursor (fact `acf-cursor`) and Gemini
   CLI (fact `acf-gemini-filename`) read it, and Codex reads an override first (fact
   `acf-override-files`). A copy drifts from its source.
-- **What it costs:** a tool's own feature, such as Copilot's `applyTo`, keeps its own file.
-- **When to choose differently:** check Gemini CLI's successor before relying on it there
-  (fact `acf-gemini-filename`).
+- **When to choose differently:** check a new tool's own page first.
 
 ## Facts
 
@@ -173,6 +168,9 @@ Severity uses the standard's status words.
 | `acf-cursor` | Cursor: rules are `.mdc`, `AGENTS.md` at any depth, a linter for style | [Cursor](https://cursor.com/docs/context/rules) | "Project rules must use the .mdc extension." and "You can place AGENTS.md files in any subdirectory of your project" and "Use a linter instead." | 2026-12-02 | 2027-03-02 |
 | `acf-gemini-filename` | Gemini CLI reads other names by setting; Antigravity CLI replaced it for some users | [Gemini CLI](https://geminicli.com/docs/cli/gemini-md/) | "use the context.fileName property" and "Gemini CLI was replaced by Antigravity CLI on June 18th, 2026." | 2026-11-11 | 2027-02-11 |
 | `acf-gloaguen` | Context files: no general gain, over 20% cost, overviews unhelpful (Gloaguen et al.) | [arXiv](https://arxiv.org/abs/2602.11988) | "increasing inference cost by over 20% on average" and "repository overviews, although popular and recommended by model providers, are not helpful" and "useful for specifying non-standard coding practices" | 2026-11-11 | 2027-05-11 |
+| `acf-structure` | File size, position and split: no measured effect (McMillan) | [arXiv](https://arxiv.org/abs/2605.10039) | "None of the four structural variables or three two-way interactions produces a detectable contrast" and "approximately 5.6% lower odds of compliance per step" | 2026-12-24 | 2027-06-24 |
+| `acf-stale` | Agents followed a stale file 90.1% of the time | [arXiv](https://arxiv.org/abs/2610.30571) | "Without the sentence, 90.1% of the agents' choices followed the stale file." | 2026-12-24 | 2027-06-24 |
+| `acf-config-dir` | Since 2.1.347 | [Changelog](https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md) | "instructions stop loading" | 2026-12-24 | 2027-03-24 |
 
 ## Sources
 
@@ -181,5 +179,5 @@ Severity uses the standard's status words.
 | Anthropic, Claude Code docs | Loading, rules, hooks, settings, subagents, MCP | All rights reserved: short quotes, our own words |
 | AGENTS.md; OpenAI, Cursor, Gemini CLI docs | Other tools' files | Not stated: short quotes, our own words |
 | GitHub Docs | Copilot | CC BY 4.0: short quotes, attributed |
-| arXiv: Gloaguen et al. | What helps | CC BY 4.0: quoted, attributed |
-| This repository's lessons and files, other repositories unnamed | Helpers, the example | Apache-2.0 |
+| arXiv: Gloaguen (CC BY 4.0), McMillan, the stale-file study | What helps | Short quotes, attributed |
+| This repository's lessons, other repositories unnamed | Helpers | Apache-2.0 |

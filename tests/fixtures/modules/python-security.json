@@ -37,6 +37,6 @@
   {
     "query": "Design the login flow for our Django app: password hashing, sessions and multi-factor sign-in.",
     "should_trigger": false,
-    "note": "secure-coding (planned): authentication and cryptography"
+    "note": "sign-in-and-recovery"
   }
 ]

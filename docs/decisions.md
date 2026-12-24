@@ -6,6 +6,31 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-24 — R01b and R04b taken in: five modules, and one recommendation not followed
+
+- **Asked, by the owner (2026-12-24):** they ran both prompts on claude.ai and attached the reports.
+  Both are filed under `research/runs/`, each with a table of what was verified, contradicted or
+  couldn't be checked, and both saved prompts are the versions run.
+- **Built:** `sign-in-and-recovery`, `outbound-requests` and `cryptography` in `security`, and
+  `ai-code-review` and `coding-agent-hardening` in `agent-engineering`.
+- **Homes considered:** the sections belong to `secure-coding`, `review-loops` and
+  `ai-agent-security`, and each of those was within a few hundred characters of the 16,000 limit.
+  `web-security` and `networking-security` hold a browser's and a firewall's side, not a server
+  fetching an address. Each new module takes over what the older one held, so nothing is said twice.
+- **Not followed:** the report's advice to use P-256 and Ed25519 for now. NSA's December
+  2026 advisory lists both among what to look for and replace, NIST promises a faster timeline, and
+  Chrome and Edge stop trusting P-256 authorities in March 2027. No official source says P-256 is
+  broken, and the module says that too.
+- **Contradicted by the sources:** Claude Code 2.1.179 isn't new enough; 2.1.260 is the highest fix
+  found. Copilot reads its instructions from the change itself. NIST's faster timeline is on its site.
+- **Tested here:** the Python and Node.js fetch examples, and a .NET one described in words, each
+  against loopback, private, metadata, wrapped and rebinding addresses, a redirect, an oversized
+  reply and a wrong certificate.
+- **Unread:** CISA's page and NSA's own copies refuse scripts, so an Australian and two republished
+  copies were read. The trigger evaluations weren't run; they're by hand only.
+- **Released as 0.1.61.** `src/skillcheck/core/` is unchanged since 0.1.50, so that release's
+  mutation run stands.
+
 ## 2026-12-24 — 0.1.59's three requests passed on claude.ai, and showed two gaps
 
 - **The owner tried them (2026-12-24)** and pasted each answer. The GPL question read

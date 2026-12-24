@@ -1,0 +1,40 @@
+[
+  {
+    "query": "I cloned a stranger's repository and Claude Code is asking me to trust the folder. What could it run if I say yes?",
+    "should_trigger": true
+  },
+  {
+    "query": "Roll out Claude Code to twelve developers with settings they can't loosen. What goes in managed-settings.json?",
+    "should_trigger": true
+  },
+  {
+    "query": "Which version of Claude Code is new enough to be safe?",
+    "should_trigger": true
+  },
+  {
+    "query": "We run claude -p on every pull request in GitHub Actions. Is that dangerous for pull requests from outside?",
+    "should_trigger": true
+  },
+  {
+    "query": "My hook that blocks deletes crashed and the command ran anyway. How do I make it block instead?",
+    "should_trigger": true
+  },
+  {
+    "query": "Does Claude Code's sandbox work on Windows, and how do I make it mandatory?",
+    "should_trigger": true
+  },
+  {
+    "query": "Could a .cursor or .codex folder in a repo I download run something on my laptop?",
+    "should_trigger": true
+  },
+  {
+    "query": "Someone opened an issue telling AI assistants to run a script. Should my agent act on it?",
+    "should_trigger": false,
+    "note": "ai-agent-security"
+  },
+  {
+    "query": "Trim our CLAUDE.md, it's 400 lines long.",
+    "should_trigger": false,
+    "note": "agent-context-files"
+  }
+]

@@ -11,12 +11,12 @@ metadata:
 **This page is an index. Before you answer, use the Read tool on the module file below that fits the request** (`references/<module>.md`, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
 
 How to design and review software so that it holds up against someone trying to break it:
-modeling threats, authenticating people, checking what each may do, using cryptography
-correctly, and recording security events. It also covers what a project owes people and authors:
+modeling threats, signing people in, checking what each may do, fetching what they point at,
+using cryptography correctly, and recording security events. It also covers what a project owes people and authors:
 personal data, and software licenses. Each language's dangerous calls are `coding`'s
 language security modules, and validating input and encoding output is `coding`'s
-`input-handling`; prompt injection and agent permissions are `agent-engineering`'s
-`ai-agent-security`. The standard rules on secrets (dimension 7) and dependencies
+`input-handling`; prompt injection is `agent-engineering`'s `ai-agent-security`, and locking down
+a coding agent its `coding-agent-hardening`. The standard rules on secrets (dimension 7) and dependencies
 (dimension 8); this skill cites those. What code and agents do with dependencies is
 `supply-chain-security`.
 
@@ -36,7 +36,10 @@ mistakes, audit checks, reasons, dated facts and sources.
 
 | Module | Read it for |
 |---|---|
-| [`secure-coding`](references/secure-coding.md) | Threat modeling a change, authentication, sessions and passwords, authorization, cryptography and randomness, security logging, and a security review, against the OWASP Top 10, ASVS and the CWE Top 25 |
+| [`secure-coding`](references/secure-coding.md) | Threat modeling a change, authorization, security logging, a security review against the OWASP Top 10, ASVS and the CWE Top 25, code an AI wrote, and what scanners catch and miss |
+| [`sign-in-and-recovery`](references/sign-in-and-recovery.md) | Passwords and hashing, two-factor codes, passkeys, limits on wrong guesses, sessions and timeouts, changing a factor, forgotten passwords, and getting back into a lost or stolen account |
+| [`outbound-requests`](references/outbound-requests.md) | Fetching an address a user gave you: webhooks, previews, imports and image downloads, SSRF, DNS rebinding, redirects and cloud metadata, with tested Python and Node.js code |
+| [`cryptography`](references/cryptography.md) | Which algorithms to use now and which to stop choosing, the December 2026 news on P-256 and Ed25519, post-quantum key exchange, certificates, AES-GCM nonces, keys and random values |
 | [`supply-chain-security`](references/supply-chain-security.md) | Adding a dependency and choosing its version, frozen installs, install scripts, building from source, verifying an update's provenance, publishing, scanning, SBOMs, and a malicious package already installed |
 | [`privacy-and-compliance`](references/privacy-and-compliance.md) | Personal data: collecting, storing, exporting and erasing it, cookies, analytics and telemetry; what the GDPR, CCPA, the Cyber Resilience Act and the AI Act ask of a software project; and publishing a security contact |
 | [`software-licenses`](references/software-licenses.md) | Choosing a license, what MIT, Apache-2.0, MPL, LGPL, GPL, AGPL or BUSL asks, mixing licenses, notices, SPDX and REUSE, contributor sign-off, and who owns code an AI wrote |

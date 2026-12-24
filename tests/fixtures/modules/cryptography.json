@@ -1,0 +1,40 @@
+[
+  {
+    "query": "Is it fine to generate password reset tokens with Math.random(), and should I encrypt them with AES in ECB mode before storing?",
+    "should_trigger": true
+  },
+  {
+    "query": "I heard something about P-256 being phased out by browsers. Do our TLS certificates need to change?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should we still use Ed25519 for new SSH keys and signatures, or something else?",
+    "should_trigger": true
+  },
+  {
+    "query": "What does post-quantum mean for a small company's web servers, and what should we turn on now?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I encrypt a column of bank details in the database, and where does the key go?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can I reuse the same nonce with AES-GCM if the messages are different?",
+    "should_trigger": true
+  },
+  {
+    "query": "What replaces RSA-2048 and by when, according to NIST?",
+    "should_trigger": true
+  },
+  {
+    "query": "Which algorithm should I use to store user passwords?",
+    "should_trigger": false,
+    "note": "sign-in-and-recovery"
+  },
+  {
+    "query": "Someone committed a private key to our repo. What now?",
+    "should_trigger": false,
+    "note": "leaked-data, in git-workflows"
+  }
+]
