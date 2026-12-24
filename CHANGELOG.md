@@ -6,6 +6,12 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- Sessions merge their own pull requests once every check passes, changes to `.claude/`,
+  `AGENTS.md`, `CLAUDE.md` and workflows included; only a change to the merge rules themselves
+  stays the owner's.
+
 ## [0.1.56] - 2026-12-24
 
 ### Fixed
@@ -373,7 +379,6 @@ Notable changes to this repository. The format follows
 
 - `house-style`'s shipped prose workflow and `prose-check` pin Vale v3.29.0, which finds nothing
   new in this repository's Markdown.
-
 
 - A source on a host whose pages a script can't read, starting with the SOLIDWORKS API help,
   is checked by hand like a PDF, instead of failing every week.
