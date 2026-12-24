@@ -6,6 +6,11 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- `manufacturing`' `punching-and-perforating` said to cut or drill a fatigue-critical hole. AISC
+  360-22 rates a thermally cut hole no better than a punched one, so it now says to drill it.
+
 ## [0.1.55] - 2026-12-24
 
 ### Changed
