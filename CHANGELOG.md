@@ -10,6 +10,13 @@ Notable changes to this repository. The format follows
 
 - `house-style`'s shipped prose workflow installs Vale v3.32.0, up from v3.29.0.
 
+## [0.1.56] - 2026-12-24
+
+### Fixed
+
+- `manufacturing`' `punching-and-perforating` said to cut or drill a fatigue-critical hole. AISC
+  360-22 rates a thermally cut hole no better than a punched one, so it now says to drill it.
+
 ## [0.1.55] - 2026-12-24
 
 ### Changed
@@ -370,7 +377,6 @@ Notable changes to this repository. The format follows
 
 - `house-style`'s shipped prose workflow and `prose-check` pin Vale v3.29.0, which finds nothing
   new in this repository's Markdown.
-
 
 - A source on a host whose pages a script can't read, starting with the SOLIDWORKS API help,
   is checked by hand like a PDF, instead of failing every week.
