@@ -26,7 +26,8 @@ the last section lists each that still stands or is cited.
   reply, reads a PDF served under another type as text, and sees a site's robot check as the page.
   Fixing it changes `src/skillcheck/core/`, so it waits for a change with its own mutation run.
 - **Review:** no skill, module or description was added or renamed, so no trigger test was run.
-  `src/skillcheck/core/` is unchanged since 0.1.50, so that release's mutation run stands.
+- **Released as 0.1.55** (#292). `src/skillcheck/core/` is unchanged since 0.1.50, so that
+  release's mutation run stands.
 
 ## 2026-12-09 — `manufacturing`: nine modules from R39
 

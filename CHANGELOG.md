@@ -6,6 +6,8 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.55] - 2026-12-24
+
 ### Changed
 
 - `coding`: `ty` left beta on 2026-12-01, so it can be a project's only Python type checker. The C
