@@ -33,8 +33,8 @@ and escaping it on the way out, is `input-handling`'s; a configuration file's sc
 | pyright | `"typeCheckingMode": "strict"`, or `strict` paths (fact `types-pyright-modes`) | The default is `standard` |
 | C# | `<Nullable>enable</Nullable>`, nullable warnings as errors (fact `cs-warnaserror`) | Compile-time only (fact `types-cs-nullable`) |
 
-ty is in beta (fact `py-ty-beta`): run it beside a stable checker, such as mypy or Pyrefly
-(fact `py-pyrefly-stable`), never alone.
+Pyrefly and ty are stable too (facts `py-pyrefly-stable`, `py-ty-stable`), so either can be a
+project's only checker.
 
 ### The ratchet
 
@@ -119,7 +119,7 @@ Severity uses the standard's status words.
 | Blanket ignores | `type: ignore` without `[code]`, `@ts-ignore`, `@ts-nocheck`, `#nullable disable` in new files | `DRIFT` | Narrow, with a reason |
 | Explicit `any` | `: any`, `Any` in signatures, `dynamic`, and no lint rule on them | `GAP` | `no-unsafe-*`, `ANN401` (facts `types-tseslint-any`, `types-ruff-any`) |
 | Checker version | The checker unpinned, or upgraded in a feature change | `DRIFT` | Pin it by the standard's *Language toolchains* |
-| Sole gate in beta | ty, or another pre-1.0 checker, alone | `DRIFT` | Add a stable checker |
+| Sole gate in beta | A pre-1.0 checker, alone | `DRIFT` | Add a stable checker |
 
 ## Why
 
@@ -177,7 +177,7 @@ Versions, dates and defaults, each named elsewhere in this module by its ID. Che
 
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|
-| `types-ts-strict` | `strict` turns on a family; later releases add to it | [TSConfig](https://www.typescriptlang.org/tsconfig/) | "equivalent to enabling all of the strict mode family options" and "Future versions of TypeScript may introduce additional stricter checking" | 2026-11-11 | 2027-02-11 |
+| `types-ts-strict` | `strict` turns on a family; later releases add to it | [TSConfig](https://www.typescriptlang.org/tsconfig/) | "it turns on all of the strict mode family options" and "Future versions of TypeScript may introduce additional stricter checking" | 2026-12-24 | 2027-03-24 |
 | `types-ts-unknown` | `unknown` is the checked `any` | [TypeScript 3.0](https://www.typescriptlang.org/docs/handbook/release-notes/typescript-3-0.html) | "unknown is the type-safe counterpart of any" | 2026-11-11 | 2027-05-11 |
 | `types-ts-assertion` | An `as` assertion has no run-time check | [Everyday types](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html) | "there is no runtime checking associated with a type assertion" | 2026-11-11 | 2027-05-11 |
 | `types-mypy-existing` | mypy: a subset first, CI early, finished modules strict | [Existing codebase](https://mypy.readthedocs.io/en/stable/existing_code.html) | "get mypy to run successfully only on this subset at first" and "run mypy as part of your Continuous Integration (CI) system" and "enable disallow_untyped_defs for modules which you've completed annotations for" | 2026-11-11 | 2027-05-11 |

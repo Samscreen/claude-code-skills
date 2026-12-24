@@ -199,7 +199,7 @@ Checked 2026-11-11, each named above by its ID.
 | `net-nftables` | nftables replaces iptables | [nftables](https://netfilter.org/projects/nftables/) | "nftables replaces the popular {ip,ip6,arp,eb}tables." | 2026-11-11 | 2027-05-11 |
 | `net-nft-check` | `nft -c` checks without applying | [nft(8)](https://www.netfilter.org/projects/nftables/manpage.html) | "Check commands validity without actually applying the changes." | 2026-11-11 | 2027-05-11 |
 | `net-nft-atomic` | `nft -f` swaps the rule set in one step | [Atomic rule replacement](https://wiki.nftables.org/wiki-nftables/index.php/Atomic_rule_replacement) | "there is no moment when the firewall is partially configured" | 2026-11-11 | 2027-05-11 |
-| `net-nft-inet` | An `inet` table filters IPv4 and IPv6 | [Nftables families](https://wiki.nftables.org/wiki-nftables/index.php/Nftables_families) | "Tables of this family see both IPv4 and IPv6 traffic/packets" | 2026-11-11 | 2027-05-11 |
+| `net-nft-inet` | An `inet` table filters IPv4 and IPv6 | [nft(8)](https://www.netfilter.org/projects/nftables/manpage.html) | "The IPv4/IPv6/Inet address families handle IPv4, IPv6 or both types of packets." | 2026-12-24 | 2027-06-24 |
 | `net-icmpv6` | Some ICMPv6 must never be dropped | [RFC 4890](https://www.rfc-editor.org/rfc/rfc4890.txt) | "Messages that must not be dropped" | 2026-11-11 | 2027-05-11 |
 | `net-firewalld-timeout` | firewalld removes a `--timeout` rule itself | [firewall-cmd](https://firewalld.org/documentation/man-pages/firewall-cmd.html) | "will be removed automatically afterwards" | 2026-11-11 | 2027-05-11 |
 | `net-windows-default` | Windows Firewall blocks unsolicited inbound, allows outbound | [Windows Firewall](https://learn.microsoft.com/en-us/windows/security/operating-system-security/network-security/windows-firewall/) | "block all incoming traffic, unless solicited or matching a rule" and "allow all outgoing traffic, unless matching a rule" | 2026-11-11 | 2027-05-11 |
@@ -210,9 +210,9 @@ Checked 2026-11-11, each named above by its ID.
 | `net-wpa3` | WPA3 requires PMF | [Wi-Fi Alliance](https://www.wi-fi.org/discover-wi-fi/security) | "Require use of Protected Management Frames (PMF)" | 2026-11-11 | 2027-05-11 |
 | `net-cisa-home` | CISA: turn off WPS, and UPnP when not needed | [CISA: Home network security](https://www.cisa.gov/news-events/news/home-network-security) | "Disable Wi-Fi Protected Setup (WPS)." and "Disable Universal Plug and Play (UPnP) when not needed." | 2026-11-11 | 2027-05-11 |
 | `net-sp800-81` | NIST SP 800-81r3 (March 2026) is the DNS guide | [SP 800-81r3](https://csrc.nist.gov/pubs/sp/800/81/r3/final) | "an additional layer of network security" | 2026-11-11 | 2027-05-11 |
-| `net-suricata` | Suricata 8.0.8 is current | [Suricata](https://suricata.io/download/) | "Suricata (Stable) version 8.0.8 was released October 29, 2026" | 2026-11-11 | 2027-02-11 |
+| `net-suricata` | Suricata 8.0.9 is current | [Suricata](https://suricata.io/download/) | "Suricata (Stable) version 8.0.9 was released December 15, 2026" | 2026-12-24 | 2027-03-24 |
 | `net-suricata7-eol` | Suricata 7 is end of life | [Suricata 7.0.17](https://suricata.io/2026/07/09/suricata-8-0-6-and-7-0-17-released/) | "Suricata 7 has reached EOL." | 2026-11-11 | 2027-05-11 |
-| `net-zeek-lts` | Zeek 9.0.1 is the current LTS | [Get Zeek](https://zeek.org/get-zeek/) | "Zeek 9.0.1" | 2026-11-11 | 2027-02-11 |
+| `net-zeek-lts` | Zeek 9.0.2 is the current LTS | [Get Zeek](https://zeek.org/get-zeek/) | "Zeek 9.0.2" | 2026-12-24 | 2027-03-24 |
 | `net-snort2-eol` | Open-source Snort 2 is end of life | [Snort blog](https://blog.snort.org/2026/10/end-of-life-announcement-for-open.html) | "open-source Snort2 engine have now formally reached its end-of-life" | 2026-11-11 | 2027-05-11 |
 
 ## Sources

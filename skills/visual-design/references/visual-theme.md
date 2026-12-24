@@ -57,8 +57,8 @@ templates live in its own repository.
 - **Light and dark files define the same semantic tokens,** as DTCG Resolver contexts (fact
   `vt-dtcg-resolver`).
 - **In CSS,** set `color-scheme: light dark` (fact `web-color-scheme`), with the dark values
-  under `@media (prefers-color-scheme: dark)` (fact `web-media-prefs`). `light-dark()` is Newly
-  available and needs `color-scheme` (fact `vt-light-dark`): keep the media query as fallback.
+  under `@media (prefers-color-scheme: dark)` (fact `web-media-prefs`). `light-dark()` is Widely
+  available and needs `color-scheme` (fact `vt-light-dark`); older browsers need the media query.
 - **On the desktop,** colors chosen at start-up are chosen again on a live theme change: Qt's
   `PaletteChange`, libadwaita's `notify::dark` (fact `vt-theme-change`). A test flips it.
 
@@ -111,7 +111,7 @@ Severity uses the standard's status words.
 | Pre-2025.10 shapes | String colors or dimensions, units other than `px` or `rem` | `DRIFT` | Facts `vt-dtcg-color`, `vt-dtcg-dimension` |
 | Builder old or unpinned | `style-dictionary` below 5; no lockfile | `DRIFT` | Fact `vt-sd-version` |
 | Dark mode as other names | Tokens or classes named for a scheme | `DRIFT` | One name, two values |
-| `light-dark()` unguarded | No `color-scheme`, or no media-query fallback for a Widely available target | `GAP` | Fact `vt-light-dark` |
+| `light-dark()` unguarded | No `color-scheme`, or no media-query fallback where older browsers count | `GAP` | Fact `vt-light-dark` |
 | Contrast | Below the thresholds above, in either scheme | `GAP` | A step darker or lighter |
 | A rounded ratio | A check that rounds before it compares | `BLOCKER` | Fact `vt-contrast-threshold` |
 | Color alone | Status, errors or links told apart only by color, fill or shadow, or by a mark too small to see; categories by hue alone | `GAP` | Text, icon, shape, border style or underline, seen at reading distance; lightness apart |
@@ -172,7 +172,7 @@ Each named elsewhere by its ID.
 | `vt-sd-dtcg` | 5.3.0: 2025.10 colors; 5.4.0: dimension objects | [CHANGELOG](https://raw.githubusercontent.com/style-dictionary/style-dictionary/main/CHANGELOG.md) | "structured color format in color transformers" and "dimension token type object value" | 2026-11-16 | 2027-02-16 |
 | `vt-sd-partial` | 2025.10 support unfinished | [DTCG page](https://styledictionary.com/info/dtcg/) | "the latest format 2025.10 does not have full support yet in Style Dictionary" | 2026-11-16 | 2027-02-16 |
 | `vt-oklch` | `oklch()` Widely available since 2025-11-09 | [web-features](https://raw.githubusercontent.com/web-platform-dx/web-features/main/features/oklab.yml.dist) | "baseline_high_date: 2025-11-09" | 2026-11-16 | 2027-02-16 |
-| `vt-light-dark` | `light-dark()` Newly available since 2024-05-13; needs `color-scheme` | [web-features](https://raw.githubusercontent.com/web-platform-dx/web-features/main/features/light-dark.yml.dist), [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/light-dark) | "baseline: low" and "baseline_low_date: 2024-05-13" and "the color-scheme must have a value of light dark" | 2026-11-16 | 2027-02-16 |
+| `vt-light-dark` | `light-dark()` Widely available since 2026-11-13; needs `color-scheme` | [web-features](https://raw.githubusercontent.com/web-platform-dx/web-features/main/features/light-dark.yml.dist), [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/light-dark) | "baseline: high" and "baseline_high_date: 2026-11-13" and "the color-scheme must have a value of light dark" | 2026-12-24 | 2027-03-24 |
 | `vt-wcag-luminance` | Contrast uses sRGB luminance | [WCAG 2.2](https://www.w3.org/TR/WCAG22/) | "For the sRGB colorspace, the relative luminance" | 2026-11-16 | 2027-05-16 |
 | `vt-wcag-color` | 1.4.1 Use of Color | [WCAG 2.2](https://www.w3.org/TR/WCAG22/) | "Color is not used as the only visual means of conveying information" | 2026-11-16 | 2027-05-16 |
 | `vt-wcag-graphics` | 1.4.11 covers graphics | [WCAG 2.2](https://www.w3.org/TR/WCAG22/) | "Parts of graphics required to understand the content" | 2026-11-16 | 2027-05-16 |
@@ -181,7 +181,7 @@ Each named elsewhere by its ID.
 | `vt-forced-colors` | Forced colors override authored colors and drop shadows | [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/forced-colors), [CSS Color Adjustment](https://www.w3.org/TR/css-color-adjust-1/) | "Windows High Contrast mode" and "box-shadow is forced to 'none'" and "overriding the author's chosen colors" and "only use this value when they are themselves adjusting the colors" | 2026-11-24 | 2027-05-24 |
 | `vt-theme-change` | Qt's and libadwaita's theme signals | [QEvent](https://doc.qt.io/qt-6/qevent.html), [StyleManager:dark](https://gnome.pages.gitlab.gnome.org/libadwaita/doc/1-latest/property.StyleManager.dark.html) | "Palette of the widget changed." and "Whether the application is using dark appearance." | 2026-12-03 | 2027-06-03 |
 | `vt-office-clrscheme` | An Office theme holds twelve colors | [ColorScheme](https://learn.microsoft.com/en-us/dotnet/api/documentformat.openxml.drawing.colorscheme?view=openxml-3.0.1) | "six accent colors, two dark colors, two light colors and a color for each of a hyperlink" | 2026-11-16 | 2027-05-16 |
-| `vt-aptos` | Aptos replaces Calibri (announced 2023-07-13); a download exists | [Aptos](https://learn.microsoft.com/typography/font-list/aptos), [Microsoft Design](https://medium.com/microsoft-design/a-change-of-typeface-microsofts-new-default-font-has-arrived-f200eb16718d) | "to replace Calibri" and "Download Microsoft Aptos Fonts" and "will start appearing as the new default font" | 2026-11-16 | 2027-05-16 |
+| `vt-aptos` | Aptos replaces Calibri (announced 2023-07-13); a download exists | [Aptos](https://learn.microsoft.com/typography/font-list/aptos), [Microsoft Design](https://microsoft.design/articles/a-change-of-typeface-microsofts-new-default-font-has-arrived/) | "to replace Calibri" and "Download Microsoft Aptos Fonts" and "will start appearing as the new default font" | 2026-12-24 | 2027-06-24 |
 
 ## Sources
 

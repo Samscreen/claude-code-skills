@@ -93,8 +93,8 @@ possible (fact `ad-fitness`). Others hold a latency budget or forbid import cycl
   Keep it short, check it against the code, and restate it when work resumes.
 - **Small batches amplify AI's benefit** (fact `ad-small-batches`); Anthropic's long-running
   agents worked one feature at a time.
-- **A pass-or-fail check** lets an agent close its own loop; plan mode proposes without editing
-  until you approve (fact `ad-cc-plan`).
+- **A pass-or-fail check** lets an agent close its own loop; plan mode usually blocks edits
+  until you approve, though a shell command can still change files (fact `ad-cc-plan`).
 - **Spec-driven tools,** such as Spec Kit, Kiro and OpenSpec, write a spec, a plan and tasks
   (fact `ad-sdd-tools`). No controlled study of any was found, and Thoughtworks warns of specs
   that are hard to review. Try one on a real task before adopting it.
@@ -187,7 +187,7 @@ Quotes from a PDF were checked by hand.
 | `ad-plan-harness` | Planning helps weak models | [arXiv:2609.20804](https://arxiv.org/abs/2609.20804) | "an accuracy scaffold for weaker models to a cost saver for stronger models" | 2026-12-03 | 2027-06-03 |
 | `ad-plan-follow` | A bad plan hurts | [arXiv:2604.12147](https://arxiv.org/abs/2604.12147) | "A subpar plan hurts performance even more than no plan at all." and "periodic plan reminders" | 2026-12-03 | 2027-06-03 |
 | `ad-small-batches` | Small batches; one feature | [DORA](https://cloud.google.com/blog/products/ai-machine-learning/introducing-doras-inaugural-ai-capabilities-model), [Anthropic](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents) | "especially powerful in an AI-assisted environment" and "work on only one feature at a time" | 2026-12-03 | 2027-06-03 |
-| `ad-cc-plan` | A check; plan mode | [Claude Code](https://code.claude.com/docs/en/best-practices), [Claude Code](https://code.claude.com/docs/en/common-workflows) | "comes back pass or fail" and "makes no edits until you approve" | 2026-12-03 | 2027-03-03 |
+| `ad-cc-plan` | A check; plan mode | [Claude Code](https://code.claude.com/docs/en/best-practices), [Claude Code](https://code.claude.com/docs/en/permission-modes) | "comes back pass or fail" and "usually blocked until you approve" and "runs during planning can change your files" | 2026-12-24 | 2027-03-24 |
 | `ad-sdd-tools` | Spec-driven tools; Thoughtworks' caution | [Spec Kit](https://raw.githubusercontent.com/github/spec-kit/main/README.md), [Kiro](https://kiro.dev/docs/specs/), [OpenSpec](https://raw.githubusercontent.com/Fission-AI/OpenSpec/main/README.md), [Radar](https://www.thoughtworks.com/radar/techniques/spec-driven-development) | "a plan, tasks, and working code" and "trackable tasks" and "specs, design, and tasks" and "hard to review" | 2026-12-03 | 2027-03-03 |
 | `ad-pact-scope` | Not for public APIs; pending pacts | [Pact](https://docs.pact.io/getting_started/what_is_pact_good_for), [Pact](https://docs.pact.io/pact_broker/advanced_topics/pending_pacts) | "cannot be individually identified" and "previously supported pact" | 2026-12-03 | 2027-06-03 |
 | `ad-tolerant` | Tolerant reader; RFC 9413 | [Fowler](https://martinfowler.com/bliki/TolerantReader.html), [RFC 9413](https://www.rfc-editor.org/rfc/rfc9413.html) | "ignore anything you don't" and "can negatively affect interoperability over time" | 2026-12-03 | 2027-12-03 |

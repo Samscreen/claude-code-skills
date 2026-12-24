@@ -181,8 +181,8 @@ Law, guidance and versions, each named elsewhere by its ID.
 | `lo-use` | USE: utilization, saturation, errors | [The USE Method](https://www.brendangregg.com/usemethod.html) | "For every resource, check utilization, saturation, and errors." | 2026-11-11 | 2027-05-11 |
 | `lo-golden` | Four golden signals; symptoms over causes | [SRE book, ch. 6](https://sre.google/sre-book/monitoring-distributed-systems/) | "The four golden signals of monitoring are latency, traffic, errors, and saturation." and "much more effort on catching symptoms than causes" | 2026-11-11 | 2027-05-11 |
 | `lo-slo-budget` | Budget is 100% minus the SLO; page at 2% in 1 h or 5% in 6 h | [Implementing SLOs](https://sre.google/workbook/implementing-slos/), [Alerting on SLOs](https://sre.google/workbook/alerting-on-slos/) | "the error budget is 100% minus the SLO." and "We recommend 2% budget consumption in one hour and 5% budget consumption in six hours" | 2026-11-11 | 2027-05-11 |
-| `lo-prometheus` | Prometheus 3.16.0 (2026-11-04) current; 3.13 the LTS to 2027-07-31 | [Download](https://prometheus.io/download/), [Release cycle](https://prometheus.io/docs/introduction/release-cycle/) | "3.16.0 / 2026-11-04" and "Prometheus 3.13 2026-07-01 2027-07-31 Supported" | 2026-11-11 | 2027-02-11 |
-| `lo-openmetrics2` | OpenMetrics 2.0 is an experimental release candidate | [OpenMetrics 2.0](https://prometheus.io/docs/specs/om/open_metrics_spec_2_0/) | "Version: 2.0.0-rc1" and "Status: Experimental" | 2026-11-11 | 2027-02-11 |
+| `lo-prometheus` | Prometheus 3.17.0 (2026-12-10) current; 3.13 the LTS to 2027-07-31 | [Download](https://prometheus.io/download/), [Release cycle](https://prometheus.io/docs/introduction/release-cycle/) | "3.17.0 / 2026-12-10" and "Prometheus 3.13 2026-07-01 2027-07-31 Supported" | 2026-12-24 | 2027-03-24 |
+| `lo-openmetrics2` | OpenMetrics 2.0 is an experimental release candidate | [OpenMetrics 2.0](https://prometheus.io/docs/specs/om/open_metrics_spec_2_0/) | "Version: 2.0.0-rc2" and "Status: Experimental" | 2026-12-24 | 2027-03-24 |
 
 ## Sources
 

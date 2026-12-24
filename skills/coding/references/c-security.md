@@ -142,14 +142,14 @@ without setting `errno` (fact `csec-system`).
 
 ## Why
 
-**1 and 3. Bounds and counts.** Out-of-bounds writes are fifth in the 2025 CWE Top 25 (fact
+**1 and 3. Bounds and counts.** Out-of-bounds writes are twelfth in the 2026 CWE Top 25 (fact
 `csec-top25`); an entry check misses a later write. Others: Annex K, proposed for removal (fact
 `csec-annex-k`). Cost: a size with every buffer.
 
 **2. Literal formats.** An outside format reads and writes memory through `%s` and `%n`.
 Cost: none. A wrapper taking a format needs `__attribute__((format(printf, …)))`.
 
-**4. One component, in a directory.** Path traversal is sixth (fact `csec-top25`). A reject is
+**4. One component, in a directory.** Path traversal is seventh (fact `csec-top25`). A reject is
 easier to prove than a cleanup. Cost: other names fail. Otherwise: `openat2`.
 
 **5 and 6. No shell, no guessable names.** A shell runs input as code, which CISA and the FBI
@@ -185,7 +185,7 @@ to a memory-safe language, dated.
 | `csec-wipe` | Wiping: `explicit_bzero`, `memset_explicit` | [memset(3)](https://man7.org/linux/man-pages/man3/memset.3.html), [explicit_bzero(3)](https://man7.org/linux/man-pages/man3/explicit_bzero.3.html), [memset_explicit(3)](https://man7.org/linux/man-pages/man3/memset_explicit.3.html) | "may totally or partially remove the call" and "glibc 2.25." and "C23." | 2026-10-27 | 2027-10-27 |
 | `csec-cmdline` | `/proc/<pid>` is readable by all | [proc(5)](https://man7.org/linux/man-pages/man5/proc.5.html) | "Everybody may access all /proc/pid directories." | 2026-10-27 | 2027-10-27 |
 | `csec-curl` | libcurl's protocols; 7.85.0 | [PROTOCOLS_STR](https://curl.se/libcurl/c/CURLOPT_PROTOCOLS_STR.html) | "accepts all protocols it was built with support for" and "Added in curl 7.85.0" | 2026-10-27 | 2027-04-27 |
-| `csec-top25` | 2025 CWE Top 25 | [Top 25](https://cwe.mitre.org/top25/archive/2025/2025_cwe_top25.html) | "5 CWE-787" and "6 CWE-22" and "9 CWE-78" | 2026-10-27 | 2027-04-27 |
+| `csec-top25` | 2026 CWE Top 25 | [Top 25](https://cwe.mitre.org/top25/archive/2026/2026_cwe_top25.html) | "Rank: 12 ID: CWE-787" and "Rank: 7 ID: CWE-22" and "Rank: 2 ID: CWE-78" | 2026-12-24 | 2027-06-24 |
 
 ## Sources
 

@@ -69,8 +69,8 @@ profile's supplier and a shop trial settle them.
 13. **HDPE:** cold curve at 50t or more. Oven times disagree by about 2× (facts
     `plastic-oven-time`, `plastic-hdpe-time`): measure the core. Natural HDPE turns clear when
     hot enough, and it shrinks and moves with heat far more than PVC.
-14. **UHMW-PE:** form above its crystalline melt, in the maker's band; colder leaves residual
-    stress (fact `plastic-uhmw-form`). Use wood forms, clamp until fully cool, blanket thick parts.
+14. **UHMW-PE:** form above its melt point, near 300 °F (149 °C), and keep it fastened until cool
+    (fact `plastic-uhmw-form`). Use wood forms, which draw less heat, and cool thick parts slowly.
 15. **Polyurethane:** cast urethane can't be reshaped by heat (fact `plastic-cast-pu`); it bends
     only elastically, held by clamps or fasteners. TPU remelts, but no maker publishes a hot-bend
     figure: ask the grade's maker, and test.
@@ -149,7 +149,7 @@ Values from makers' guides, standards pages and papers, named above by ID. Check
 | `plastic-d790-strain` | ASTM D790-25 flexural stress is valid to 5 % outer fiber strain | [ASTM](https://store.astm.org/standards/d790) | "only up to a maximum fiber strain of 5 %" | 2026-12-09 | 2027-12-09 |
 | `plastic-d4226-flat` | ASTM D4226-25 impact results hold only for the flat section tested; Procedure B finds brittle failure | [ASTM](https://store.astm.org/d4226-25.html) | "relevant only to the flat section that has been tested" | 2026-12-09 | 2027-12-09 |
 | `plastic-hdpe-time` | HDPE thermoforms at 285 to 300 °F (141 to 149 °C), about 10 min per 1/8 in (3.2 mm) | [Röchling](https://www.roechling.com/fileadmin/downloads/Roechling_Industrial/Brochures/EN/Polystone/Rochling_Polystone_G_and_P.pdf) | "Typical heat time is 10 minutes per 1/8" | 2026-12-09 | 2027-12-09 |
-| `plastic-uhmw-form` | UHMW-PE forms best at 280 to 300 °F (138 to 149 °C), above its 265 °F (129 °C) crystalline melt | [Garland](https://garlandmfg.com/uhmw-plastics/heatformingparts/) | "this causes residual stress in the part" | 2026-12-09 | 2027-12-09 |
+| `plastic-uhmw-form` | UHMW-PE bends or folds above its melt point, at 300 °F (149 °C), held until cool | [Emco](https://www.emcoplastics.com/uhmw-faqs/) | "it must be fastened in the bent or folded position until cooled" | 2026-12-24 | 2027-12-24 |
 | `plastic-cast-pu` | Cast (thermoset) urethane can't be remelted or reshaped once cured | [Gallagher](https://gallaghercorp.com/white-papers/thermoplastic-urethane/) | "Once hardened, thermoset urethanes cannot be melted and reformed." | 2026-12-09 | 2027-12-09 |
 | `plastic-pc-cold` | Uncoated PC sheet cold curves to 100t; hot line bending at 155 to 165 °C (311 to 329 °F) | [Polyvantis](https://www.polyvantis.com/files/polyvantis-content/dokumente/LEXAN%E2%84%A2%20SHEET%20%28technical%20guides%29/LEXAN%E2%84%A2%20Sheet%20-%20Processing%2C%20Forming%20and%20Fabricating%20Guide%202025.pdf) | "the minimum radii is 100 times sheet thickness" | 2026-12-09 | 2027-12-09 |
 | `plastic-pc-brake` | PC sheet to 0.177 in (4.5 mm) brake bends to 90°; thicker or flame-retardant sheet is strip heated | [Plaskolite](https://plaskolite.com/docs/default-source/fab/fab015%5Ftuf%5Fen.pdf) | "can be brake bent up to 90° angles" | 2026-12-09 | 2027-12-09 |

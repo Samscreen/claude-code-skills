@@ -58,8 +58,8 @@ strict = true
 ### Types
 
 - **Annotate every new function,** since mypy skips an unannotated body, and set `strict = true`
-  under `[tool.mypy]`, or each flag it sets, a list that can change (fact `py-mypy-untyped`). Pyrefly is stable (fact `py-pyrefly-stable`); ty is in
-  beta (fact `py-ty-beta`), so not a project's only gate.
+  under `[tool.mypy]`, or each flag it sets, a list that can change (fact
+  `py-mypy-untyped`). Pyrefly and ty are stable too (facts `py-pyrefly-stable`, `py-ty-stable`).
 - **Write current syntax:** `list[str]`, `X | None`, and the `type` statement for an alias from
   3.12 (fact `py-type-stmt`). Ruff's `UP` rules rewrite the old forms.
 
@@ -200,7 +200,7 @@ facts.
 | `py-requires-upper` | The guide warns against an upper bound | [pyproject](https://packaging.python.org/en/latest/guides/writing-pyproject-toml/) | "Think twice before applying an upper bound" | 2026-10-26 | 2027-10-26 |
 | `py-mypy-untyped` | mypy skips unannotated bodies; `--strict`'s flags may change | [mypy](https://mypy.readthedocs.io/en/stable/command_line.html) | "the bodies of functions without annotations are not type checked" and "the exact list of flags enabled by running --strict may change over time" | 2026-10-27 | 2027-04-27 |
 | `py-pyrefly-stable` | Pyrefly: stable on PyPI | [pyrefly](https://pypi.org/pypi/pyrefly/json) | "Development Status :: 5 - Production/Stable" | 2026-10-26 | 2027-04-26 |
-| `py-ty-beta` | ty: beta on PyPI | [ty](https://pypi.org/pypi/ty/json) | "Development Status :: 4 - Beta" | 2026-10-26 | 2027-04-26 |
+| `py-ty-stable` | ty: stable on PyPI | [ty](https://pypi.org/pypi/ty/json) | "Development Status :: 5 - Production/Stable" | 2026-12-24 | 2027-06-24 |
 | `py-type-stmt` | The `type` statement arrived in 3.12 | [statements](https://docs.python.org/3/reference/simple_stmts.html) | "type is a soft keyword." and "Added in version 3.12." | 2026-10-26 | 2027-10-26 |
 | `py-mutable-default` | A default argument is evaluated once | [tutorial](https://docs.python.org/3/tutorial/controlflow.html) | "evaluated only once" | 2026-10-26 | 2027-10-26 |
 | `py-utf8-default` | 3.15 defaults to UTF-8, and still asks for an explicit one | [3.15](https://docs.python.org/3/whatsnew/3.15.html) | "Python now uses UTF-8 as the default encoding" and "an explicit encoding argument is always provided" | 2026-10-26 | 2027-04-26 |
