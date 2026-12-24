@@ -58,7 +58,7 @@ CRLF line endings.
   set -eu
   work=$(mktemp -d)
   git init -q -b main "$work/repo"
-  cp -r .githooks "$work/repo/"
+  cp -R .githooks "$work/repo/"
   cd "$work/repo"
   git config core.hooksPath .githooks
   git config user.name test

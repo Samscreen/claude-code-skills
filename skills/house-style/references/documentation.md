@@ -64,8 +64,9 @@ repositories. Where a site is needed, for search, versions or API reference:
 - **No image without its source.** An exported picture can't be diffed, and nobody updates it.
 - **Use a notation readers know,** such as the C4 model's views, as the standard's *Choosing
   the shape* says; it also bars a diagram that must be hand-updated when the code moves.
-- **Mermaid 12 re-lays out existing diagrams** (fact `docs-mermaid-12`). Review each before
-  upgrading a site, or pin the old layout in its config.
+- **Mermaid 12 and 13 each redraw existing diagrams** (fact `docs-mermaid-12`): 12 with a new
+  default layout, 13 with a new theme and curve, and ELK, math, icons and HTML labels moved to
+  plugins. Review each before upgrading a site, or set the old defaults in its config.
 
 ### Size and splitting
 
@@ -178,7 +179,7 @@ Versions, dates and practices, each named elsewhere by its ID.
 |---|---|---|---|---|---|
 | `docs-diataxis` | Diátaxis sorts documentation into four kinds: tutorials, how-to guides, reference and explanation | [Diátaxis](https://diataxis.fr/) | "Diátaxis identifies four distinct needs, and four corresponding forms of documentation" | 2026-11-11 | 2027-05-11 |
 | `docs-github-diagrams` | GitHub renders four diagram syntaxes, Mermaid among them, at a Mermaid version of its own | [Creating diagrams](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams) | "You can create diagrams in Markdown using four different syntaxes: mermaid, geoJSON, topoJSON, and ASCII STL." and "Diagram rendering is available in GitHub Issues, GitHub Discussions, pull requests, wikis, and Markdown files." and "check the Mermaid version currently in use" | 2026-11-11 | 2027-02-11 |
-| `docs-mermaid-12` | Mermaid is at 12.3.0; 12.0.0 changed the default layout of existing diagrams | [Mermaid changelog](https://raw.githubusercontent.com/mermaid-js/mermaid/develop/packages/mermaid/CHANGELOG.md) | "## 12.3.0" and "This changes how existing diagrams look." and "are now laid out by ELK instead of dagre" | 2026-11-11 | 2027-02-11 |
+| `docs-mermaid-12` | Mermaid is at 13.0.0: new default theme and curve, some features now plugins; 12.0.0 changed the default layout | [Changelog](https://raw.githubusercontent.com/mermaid-js/mermaid/develop/packages/mermaid/CHANGELOG.md), [Migrating to 13](https://mermaid.js.org/config/migration.html), [12.3.0](https://raw.githubusercontent.com/mermaid-js/mermaid/mermaid@12.3.0/packages/mermaid/CHANGELOG.md) | "## 13.0.0" and "Default changes from basis to rounded" and "default and dark are new themes in v13" and "whose plugin is not registered" and "are now laid out by ELK instead of dagre" | 2026-12-24 | 2027-03-24 |
 | `docs-mkdocs` | MkDocs' latest release is 1.6.1, of 2024-08-30 | [MkDocs release notes](https://www.mkdocs.org/about/release-notes/) | "Version 1.6.1 (2024-08-30)" | 2026-11-11 | 2027-02-11 |
 | `docs-material-eol` | Material for MkDocs, at 9.8.1, is in maintenance and reaches end of life on 2027-05-05 | [Material changelog](https://squidfunk.github.io/mkdocs-material/changelog/) | "Material for MkDocs reaches end of life on May 5, 2027" and "9.8.1 November 7, 2026" | 2026-11-11 | 2027-02-11 |
 | `docs-zensical` | Zensical is at 0.1.1 | `git ls-remote --tags https://github.com/zensical/zensical` | `ef9e91968fa6442839efe9087e777133c4c76117 refs/tags/v0.1.1` | 2026-11-11 | 2027-02-11 |

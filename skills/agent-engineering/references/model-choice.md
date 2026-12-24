@@ -26,11 +26,11 @@ are `ai-agent-security`; installing the packages safely is `security`'s `supply-
 
 | Service | Default | Zero retention | Health data (BAA) |
 |---|---|---|---|
-| Anthropic API | Not kept, except Covered Models: Claude Fable 5 to 5.2 and Mythos 5 to 5.2 keep 30 days, everywhere they're offered (fact `anth-retention`) | Legacy zero retention excludes Covered Models unless Anthropic authorizes it | Self-serve in the Console; Claude Code isn't covered (fact `anth-hipaa`) |
+| Anthropic API | Not kept, except Covered Models: Claude Fable 5 to 5.2, Mythos 5 to 5.2 and Opus 5.6 keep 30 days, everywhere they're offered (fact `anth-retention`) | Legacy zero retention excludes Covered Models unless Anthropic authorizes it; for Opus 5.6, check eligibility | Self-serve in the Console; Claude Code isn't covered (fact `anth-hipaa`) |
 | OpenAI API | Abuse-monitoring logs up to 30 days (fact `openai-logs`) | Approved customers only | Needs Modified Retention (fact `openai-baa`) |
 | Gemini API, paid | Abuse data 55 days (fact `gemini-55`); new paid projects store requests by default from 2026-10-26 (fact `gemini-store`) | Not offered: Google points to Vertex AI | Not on Google Cloud's BAA list |
 | Gemini API, unpaid | Used to improve Google's products (fact `gemini-unpaid`) | No | No |
-| Amazon Bedrock | Depends on the retention mode; `aws_review`, required for Fable models, keeps up to 30 days inside AWS (fact `bedrock-retention`) | Mode `none`, which blocks models that require retention | Bedrock is HIPAA eligible |
+| Amazon Bedrock | Depends on the retention mode; `aws_review`, required for Fable models and Opus 5.6, keeps up to 30 days inside AWS (fact `bedrock-retention`) | Mode `none`, which blocks models that require retention | Bedrock is HIPAA eligible |
 
 - **`store=false` or a short log setting isn't zero retention.** Abuse monitoring keeps its own
   copy.
@@ -116,7 +116,7 @@ Severity uses the standard's status words.
 
 ### The provider's own page
 
-- **The reason:** in 2026 Anthropic added retention to six models, Google began storing paid
+- **The reason:** in 2026 Anthropic added retention to seven models, Google began storing paid
   requests by default, and Bedrock added retention modes; summaries lag all three. **Cost:**
   reading one page per provider and plan.
 
@@ -132,18 +132,18 @@ Severity uses the standard's status words.
 
 ## Facts
 
-Versions, dates and defaults, each named elsewhere in this module by its ID. Checked 2026-12-01.
+Versions, dates and defaults, each named elsewhere in this module by its ID.
 
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|
-| `anth-retention` | Not kept by default, except Covered Models | [API and data retention](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention) | "is not retained by default; the exception is Covered Models, which require 30-day retention" | 2026-12-01 | 2027-03-01 |
+| `anth-retention` | Not kept by default, except Covered Models, which include Claude Opus 5.6 | [API and data retention](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention) | "The exception is Covered Models, which require 30-day retention unless your organization qualifies" and "For Claude Opus 5.6, check whether your organization is eligible." | 2026-12-24 | 2027-03-24 |
 | `anth-hipaa` | Claude Code isn't covered by HIPAA readiness | [API and data retention](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention) | "Claude Code is not covered under HIPAA readiness" | 2026-12-01 | 2027-03-01 |
 | `openai-logs` | Abuse logs up to 30 days | [Data controls](https://developers.openai.com/api/docs/guides/your-data) | "By default, abuse monitoring logs are retained for up to 30 days." | 2026-12-01 | 2027-03-01 |
 | `openai-baa` | BAA needs Modified Retention | [HIPAA eligible](https://help.openai.com/en/articles/20001069-hipaa-eligible-products-and-functionality) | "Your organization must also be provisioned with Modified Retention" | 2026-12-01 | 2027-03-01 |
 | `gemini-55` | Abuse data kept 55 days | [Usage policies](https://ai.google.dev/gemini-api/docs/usage-policies) | "fifty-five (55) days" | 2026-12-01 | 2027-03-01 |
 | `gemini-store` | Paid projects store requests by default | [Changelog](https://ai.google.dev/gemini-api/docs/changelog) | "store requests by default" | 2026-12-01 | 2027-03-01 |
 | `gemini-unpaid` | Unpaid use improves Google's products | [Terms](https://ai.google.dev/gemini-api/terms) | "to provide, improve, and develop Google products and services" | 2026-12-01 | 2027-03-01 |
-| `bedrock-retention` | `aws_review` keeps content in AWS | [Data retention](https://docs.aws.amazon.com/bedrock/latest/userguide/data-retention.html) | "the model provider does not review your content" | 2026-12-01 | 2027-03-01 |
+| `bedrock-retention` | `aws_review` keeps content in AWS up to 30 days; Fable models and Opus 5.6 require it | [Data retention](https://docs.aws.amazon.com/bedrock/latest/userguide/data-retention.html) | "The model provider doesn't review your content" and "Claude Fable 5.2, and Claude Opus 5.6 require human review" and "within the AWS boundary for up to 30 days" | 2026-12-24 | 2027-03-24 |
 | `llama4-mau` | Llama 4 above 700M users needs Meta's license | [LICENSE](https://raw.githubusercontent.com/meta-llama/llama-models/main/models/llama4/LICENSE) | "greater than 700 million monthly active users in the preceding calendar month" | 2026-12-01 | 2027-06-01 |
 | `gemma4-license` | Gemma 4 is Apache 2.0 | [Google blog](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/) | "under an Apache 2.0 license" | 2026-12-01 | 2027-06-01 |
 | `mistral3-license` | Mistral 3 is Apache 2.0 | [Mistral 3](https://mistral.ai/news/mistral-3/) | "All models are released under the Apache 2.0 license." | 2026-12-01 | 2027-06-01 |

@@ -178,7 +178,7 @@ Checked 2026-12-09.
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|
 | `report-plugin-version-computed` | Claude Code gives every installed plugin a version, its own or one computed from the source, and detects updates by it | [Claude Code: plugin loading](https://code.claude.com/docs/en/plugins/loading) | "Claude Code computes a version for every plugin it installs, and that version is how it detects an update." | 2026-12-09 | 2027-06-09 |
-| `report-plugin-version-pins` | A plugin's `version` pins it to that version until changed | [Claude Code: plugins reference](https://code.claude.com/docs/en/plugins-reference) | "Setting it pins the plugin to that version until you change it." | 2026-12-09 | 2027-06-09 |
+| `report-plugin-version-pins` | A plugin's `version` pins it to that version until changed, except from a claude.ai marketplace, a `command` source or a local path | [Claude Code: plugins reference](https://code.claude.com/docs/en/plugins-reference) | "Setting it pins the plugin to that version until you change it" and "aren't pinned by this field" | 2026-12-24 | 2027-06-24 |
 | `report-listing-budget` | A skill's description in the listing is cut at 1,536 characters, and the whole listing has a budget | [Claude Code: skills](https://code.claude.com/docs/en/skills) | "is truncated at 1,536 characters in the skill listing" | 2026-12-09 | 2027-06-09 |
 | `report-skills-command` | `/skills` lists the skills loaded, without the bundled ones | [Claude Code: skills](https://code.claude.com/docs/en/skills) | "which omits bundled skills" | 2026-12-09 | 2027-06-09 |
 

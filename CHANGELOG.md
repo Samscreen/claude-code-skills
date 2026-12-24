@@ -12,6 +12,32 @@ Notable changes to this repository. The format follows
   `AGENTS.md`, `CLAUDE.md` and workflows included; only a change to the merge rules themselves
   stays the owner's.
 
+## [0.1.55] - 2026-12-24
+
+### Changed
+
+- `coding`: `ty` left beta on 2026-12-01, so it can be a project's only Python type checker. The C
+  security module ranks weaknesses by the 2026 CWE Top 25, and `security` names that list.
+- `business-apps`' `power-query-and-dax`: Power BI Desktop's new Power Query editor, a preview,
+  shows folding indicators.
+- `visual-design`: `light-dark()` is widely available, so the media-query fallback is only for
+  older browsers.
+- `operations`' `kubernetes`: 1.38, 1.37 and 1.36 are the supported releases.
+- About 70 facts read again at their sources, with new versions, quotes or addresses.
+
+### Fixed
+
+- `agent-engineering`' `ai-agent-security` said Claude Code's Bash sandbox holds against prompt
+  injection. Anthropic says it isn't a security boundary; unattended work on untrusted content goes
+  in a container or virtual machine.
+- `agent-engineering`' `model-choice` lists Claude Opus 5.6 among the models that keep prompts and
+  answers for 30 days.
+- `coding`' `ruby-coding` gives Rails 8.0's and 8.1's current support dates.
+- `manufacturing`' `plastics-forming` cites another maker for UHMW-PE, since the first one's page
+  carries injected spam.
+- `git-workflows`' `git-hooks` copies the hooks with `cp -R` in its test example, since `cp -r` isn't
+  in POSIX; ShellCheck 0.12 reports it (SC2336).
+
 ## [0.1.54] - 2026-12-09
 
 ### Added

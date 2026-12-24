@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:2b680cf2-bdc7-5b40-9aae-af07c685c029",
+  "serialNumber": "urn:uuid:512de46a-d4a7-5fb5-8caa-a8c8e5ae4ddc",
   "version": 1,
   "metadata": {
     "tools": {
@@ -18,7 +18,7 @@
       "type": "application",
       "bom-ref": "claude-code-skills",
       "name": "claude-code-skills",
-      "version": "0.1.54",
+      "version": "0.1.55",
       "licenses": [
         {
           "expression": "Apache-2.0"
@@ -206,11 +206,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40anthropic-ai/claude-code-darwin-arm64@2.1.332",
+      "bom-ref": "pkg:npm/%40anthropic-ai/claude-code-darwin-arm64@2.1.353",
       "name": "@anthropic-ai/claude-code-darwin-arm64",
-      "version": "2.1.332",
+      "version": "2.1.353",
       "scope": "excluded",
-      "purl": "pkg:npm/%40anthropic-ai/claude-code-darwin-arm64@2.1.332",
+      "purl": "pkg:npm/%40anthropic-ai/claude-code-darwin-arm64@2.1.353",
       "properties": [
         {
           "name": "cdx:npm:package:development",
@@ -224,11 +224,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40anthropic-ai/claude-code-darwin-x64@2.1.332",
+      "bom-ref": "pkg:npm/%40anthropic-ai/claude-code-darwin-x64@2.1.353",
       "name": "@anthropic-ai/claude-code-darwin-x64",
-      "version": "2.1.332",
+      "version": "2.1.353",
       "scope": "excluded",
-      "purl": "pkg:npm/%40anthropic-ai/claude-code-darwin-x64@2.1.332",
+      "purl": "pkg:npm/%40anthropic-ai/claude-code-darwin-x64@2.1.353",
       "properties": [
         {
           "name": "cdx:npm:package:development",
@@ -242,11 +242,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40anthropic-ai/claude-code-linux-arm64-musl@2.1.332",
+      "bom-ref": "pkg:npm/%40anthropic-ai/claude-code-linux-arm64-musl@2.1.353",
       "name": "@anthropic-ai/claude-code-linux-arm64-musl",
-      "version": "2.1.332",
+      "version": "2.1.353",
       "scope": "excluded",
-      "purl": "pkg:npm/%40anthropic-ai/claude-code-linux-arm64-musl@2.1.332",
+      "purl": "pkg:npm/%40anthropic-ai/claude-code-linux-arm64-musl@2.1.353",
       "properties": [
         {
           "name": "cdx:npm:package:development",
@@ -260,11 +260,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40anthropic-ai/claude-code-linux-arm64@2.1.332",
+      "bom-ref": "pkg:npm/%40anthropic-ai/claude-code-linux-arm64@2.1.353",
       "name": "@anthropic-ai/claude-code-linux-arm64",
-      "version": "2.1.332",
+      "version": "2.1.353",
       "scope": "excluded",
-      "purl": "pkg:npm/%40anthropic-ai/claude-code-linux-arm64@2.1.332",
+      "purl": "pkg:npm/%40anthropic-ai/claude-code-linux-arm64@2.1.353",
       "properties": [
         {
           "name": "cdx:npm:package:development",
@@ -278,11 +278,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40anthropic-ai/claude-code-linux-x64-musl@2.1.332",
+      "bom-ref": "pkg:npm/%40anthropic-ai/claude-code-linux-x64-musl@2.1.353",
       "name": "@anthropic-ai/claude-code-linux-x64-musl",
-      "version": "2.1.332",
+      "version": "2.1.353",
       "scope": "excluded",
-      "purl": "pkg:npm/%40anthropic-ai/claude-code-linux-x64-musl@2.1.332",
+      "purl": "pkg:npm/%40anthropic-ai/claude-code-linux-x64-musl@2.1.353",
       "properties": [
         {
           "name": "cdx:npm:package:development",
@@ -296,11 +296,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40anthropic-ai/claude-code-linux-x64@2.1.332",
+      "bom-ref": "pkg:npm/%40anthropic-ai/claude-code-linux-x64@2.1.353",
       "name": "@anthropic-ai/claude-code-linux-x64",
-      "version": "2.1.332",
+      "version": "2.1.353",
       "scope": "excluded",
-      "purl": "pkg:npm/%40anthropic-ai/claude-code-linux-x64@2.1.332",
+      "purl": "pkg:npm/%40anthropic-ai/claude-code-linux-x64@2.1.353",
       "properties": [
         {
           "name": "cdx:npm:package:development",
@@ -314,11 +314,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40anthropic-ai/claude-code-win32-arm64@2.1.332",
+      "bom-ref": "pkg:npm/%40anthropic-ai/claude-code-win32-arm64@2.1.353",
       "name": "@anthropic-ai/claude-code-win32-arm64",
-      "version": "2.1.332",
+      "version": "2.1.353",
       "scope": "excluded",
-      "purl": "pkg:npm/%40anthropic-ai/claude-code-win32-arm64@2.1.332",
+      "purl": "pkg:npm/%40anthropic-ai/claude-code-win32-arm64@2.1.353",
       "properties": [
         {
           "name": "cdx:npm:package:development",
@@ -332,11 +332,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40anthropic-ai/claude-code-win32-x64@2.1.332",
+      "bom-ref": "pkg:npm/%40anthropic-ai/claude-code-win32-x64@2.1.353",
       "name": "@anthropic-ai/claude-code-win32-x64",
-      "version": "2.1.332",
+      "version": "2.1.353",
       "scope": "excluded",
-      "purl": "pkg:npm/%40anthropic-ai/claude-code-win32-x64@2.1.332",
+      "purl": "pkg:npm/%40anthropic-ai/claude-code-win32-x64@2.1.353",
       "properties": [
         {
           "name": "cdx:npm:package:development",
@@ -350,11 +350,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40anthropic-ai/claude-code@2.1.332",
+      "bom-ref": "pkg:npm/%40anthropic-ai/claude-code@2.1.353",
       "name": "@anthropic-ai/claude-code",
-      "version": "2.1.332",
+      "version": "2.1.353",
       "scope": "excluded",
-      "purl": "pkg:npm/%40anthropic-ai/claude-code@2.1.332",
+      "purl": "pkg:npm/%40anthropic-ai/claude-code@2.1.353",
       "properties": [
         {
           "name": "cdx:npm:package:development",
@@ -378,11 +378,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:pypi/coverage@7.17.3",
+      "bom-ref": "pkg:pypi/coverage@7.18.0",
       "name": "coverage",
-      "version": "7.17.3",
+      "version": "7.18.0",
       "scope": "excluded",
-      "purl": "pkg:pypi/coverage@7.17.3"
+      "purl": "pkg:pypi/coverage@7.18.0"
     },
     {
       "type": "library",
@@ -434,27 +434,27 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:pypi/pyyaml@6.0.4",
+      "bom-ref": "pkg:pypi/pyyaml@6.0.5",
       "name": "pyyaml",
-      "version": "6.0.4",
+      "version": "6.0.5",
       "scope": "required",
-      "purl": "pkg:pypi/pyyaml@6.0.4"
+      "purl": "pkg:pypi/pyyaml@6.0.5"
     },
     {
       "type": "library",
-      "bom-ref": "pkg:pypi/ruff@0.17.6",
+      "bom-ref": "pkg:pypi/ruff@0.17.8",
       "name": "ruff",
-      "version": "0.17.6",
+      "version": "0.17.8",
       "scope": "excluded",
-      "purl": "pkg:pypi/ruff@0.17.6"
+      "purl": "pkg:pypi/ruff@0.17.8"
     },
     {
       "type": "library",
-      "bom-ref": "pkg:pypi/shellcheck-py@0.11.0.1",
+      "bom-ref": "pkg:pypi/shellcheck-py@0.12.0.1",
       "name": "shellcheck-py",
-      "version": "0.11.0.1",
+      "version": "0.12.0.1",
       "scope": "excluded",
-      "purl": "pkg:pypi/shellcheck-py@0.11.0.1"
+      "purl": "pkg:pypi/shellcheck-py@0.12.0.1"
     },
     {
       "type": "library",
@@ -466,9 +466,9 @@
     },
     {
       "type": "application",
-      "bom-ref": "plugin:engineering@0.1.54",
+      "bom-ref": "plugin:engineering@0.1.55",
       "name": "engineering",
-      "version": "0.1.54",
+      "version": "0.1.55",
       "description": "A Claude Code plugin from this repository's catalog.",
       "licenses": [
         {
@@ -923,6 +923,10 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "community.fabric.microsoft.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "help.libreoffice.org: 1 fact(s)"
             },
             {
@@ -1244,6 +1248,10 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "sourceware.org: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "sre.google: 2 fact(s)"
             },
             {
@@ -1436,10 +1444,6 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "lists.gnu.org: 1 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
               "value": "llvm.org: 1 fact(s)"
             },
             {
@@ -1521,10 +1525,6 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "sorbet.org: 1 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "sourceware.org: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1871,6 +1871,10 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "mermaid.js.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "platform.claude.com: 1 fact(s)"
             },
             {
@@ -1912,11 +1916,11 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "pmc.ncbi.nlm.nih.gov: 5 fact(s)"
+              "value": "books.hse.gov.uk: 4 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "books.hse.gov.uk: 4 fact(s)"
+              "value": "pmc.ncbi.nlm.nih.gov: 4 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -2001,6 +2005,10 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "www.csse.canterbury.ac.nz: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.ebi.ac.uk: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -2229,10 +2237,6 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "garlandmfg.com: 1 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
               "value": "help.autodesk.com: 1 fact(s)"
             },
             {
@@ -2314,6 +2318,10 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "www.ecfr.gov: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.emcoplastics.com: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -2450,15 +2458,15 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "wiki.nftables.org: 2 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
               "value": "www.cisa.gov: 2 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
               "value": "www.debian.org: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.netfilter.org: 2 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -2518,7 +2526,7 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "www.netfilter.org: 1 fact(s)"
+              "value": "wiki.nftables.org: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -2551,11 +2559,11 @@
           "properties": [
             {
               "name": "claude-code-skills:fact-source",
-              "value": "github.com: 20 fact(s)"
+              "value": "github.com: 19 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "doi.org: 8 fact(s)"
+              "value": "doi.org: 7 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -2615,6 +2623,10 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "raw.githubusercontent.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "scipopt.org: 1 fact(s)"
             },
             {
@@ -2636,6 +2648,10 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "www.schedulingbenchmarks.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.sciencedirect.com: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -2970,11 +2986,11 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "developer.gnome.org: 8 fact(s)"
+              "value": "raw.githubusercontent.com: 9 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "raw.githubusercontent.com: 8 fact(s)"
+              "value": "developer.gnome.org: 8 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -3011,10 +3027,6 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "docs.sentry.io: 3 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "m3.material.io: 3 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -3103,6 +3115,10 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "kde.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "m3.material.io: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -3247,7 +3263,7 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "medium.com: 1 fact(s)"
+              "value": "microsoft.design: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -3307,9 +3323,9 @@
     },
     {
       "type": "application",
-      "bom-ref": "plugin:personal@0.1.54",
+      "bom-ref": "plugin:personal@0.1.55",
       "name": "personal",
-      "version": "0.1.54",
+      "version": "0.1.55",
       "description": "A Claude Code plugin from this repository's catalog.",
       "licenses": [
         {
@@ -3366,9 +3382,9 @@
     },
     {
       "type": "application",
-      "bom-ref": "plugin:standards@0.1.54",
+      "bom-ref": "plugin:standards@0.1.55",
       "name": "standards",
-      "version": "0.1.54",
+      "version": "0.1.55",
       "description": "A Claude Code plugin from this repository's catalog.",
       "licenses": [
         {
@@ -3463,9 +3479,9 @@
     },
     {
       "type": "library",
-      "bom-ref": "tool:uv_build@>=0.13.10,<0.14",
+      "bom-ref": "tool:uv_build@>=0.14.0,<0.15",
       "name": "uv_build",
-      "version": ">=0.13.10,<0.14",
+      "version": ">=0.14.0,<0.15",
       "properties": [
         {
           "name": "claude-code-skills:set-in",
@@ -3588,62 +3604,62 @@
         "pkg:github/astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951",
         "pkg:golang/github.com/vale-cli/vale/v3/cmd/vale@v3.29.0",
         "pkg:golang/github.com/zricethezav/gitleaks/v8@v8.30.1",
-        "pkg:npm/%40anthropic-ai/claude-code@2.1.332",
-        "plugin:engineering@0.1.54",
-        "plugin:personal@0.1.54",
-        "plugin:standards@0.1.54",
+        "pkg:npm/%40anthropic-ai/claude-code@2.1.353",
+        "plugin:engineering@0.1.55",
+        "plugin:personal@0.1.55",
+        "plugin:standards@0.1.55",
         "project:skillcheck@0.0.0",
         "tool:GitHub-hosted runner@ubuntu-latest",
         "tool:Go@1.27",
         "tool:Node.js@26",
         "tool:Python@3.15",
         "tool:uv@0.13.12",
-        "tool:uv_build@>=0.13.10,<0.14"
+        "tool:uv_build@>=0.14.0,<0.15"
       ]
     },
     {
-      "ref": "pkg:npm/%40anthropic-ai/claude-code-darwin-arm64@2.1.332",
+      "ref": "pkg:npm/%40anthropic-ai/claude-code-darwin-arm64@2.1.353",
       "dependsOn": []
     },
     {
-      "ref": "pkg:npm/%40anthropic-ai/claude-code-darwin-x64@2.1.332",
+      "ref": "pkg:npm/%40anthropic-ai/claude-code-darwin-x64@2.1.353",
       "dependsOn": []
     },
     {
-      "ref": "pkg:npm/%40anthropic-ai/claude-code-linux-arm64-musl@2.1.332",
+      "ref": "pkg:npm/%40anthropic-ai/claude-code-linux-arm64-musl@2.1.353",
       "dependsOn": []
     },
     {
-      "ref": "pkg:npm/%40anthropic-ai/claude-code-linux-arm64@2.1.332",
+      "ref": "pkg:npm/%40anthropic-ai/claude-code-linux-arm64@2.1.353",
       "dependsOn": []
     },
     {
-      "ref": "pkg:npm/%40anthropic-ai/claude-code-linux-x64-musl@2.1.332",
+      "ref": "pkg:npm/%40anthropic-ai/claude-code-linux-x64-musl@2.1.353",
       "dependsOn": []
     },
     {
-      "ref": "pkg:npm/%40anthropic-ai/claude-code-linux-x64@2.1.332",
+      "ref": "pkg:npm/%40anthropic-ai/claude-code-linux-x64@2.1.353",
       "dependsOn": []
     },
     {
-      "ref": "pkg:npm/%40anthropic-ai/claude-code-win32-arm64@2.1.332",
+      "ref": "pkg:npm/%40anthropic-ai/claude-code-win32-arm64@2.1.353",
       "dependsOn": []
     },
     {
-      "ref": "pkg:npm/%40anthropic-ai/claude-code-win32-x64@2.1.332",
+      "ref": "pkg:npm/%40anthropic-ai/claude-code-win32-x64@2.1.353",
       "dependsOn": []
     },
     {
-      "ref": "pkg:npm/%40anthropic-ai/claude-code@2.1.332",
+      "ref": "pkg:npm/%40anthropic-ai/claude-code@2.1.353",
       "dependsOn": [
-        "pkg:npm/%40anthropic-ai/claude-code-darwin-arm64@2.1.332",
-        "pkg:npm/%40anthropic-ai/claude-code-darwin-x64@2.1.332",
-        "pkg:npm/%40anthropic-ai/claude-code-linux-arm64-musl@2.1.332",
-        "pkg:npm/%40anthropic-ai/claude-code-linux-arm64@2.1.332",
-        "pkg:npm/%40anthropic-ai/claude-code-linux-x64-musl@2.1.332",
-        "pkg:npm/%40anthropic-ai/claude-code-linux-x64@2.1.332",
-        "pkg:npm/%40anthropic-ai/claude-code-win32-arm64@2.1.332",
-        "pkg:npm/%40anthropic-ai/claude-code-win32-x64@2.1.332"
+        "pkg:npm/%40anthropic-ai/claude-code-darwin-arm64@2.1.353",
+        "pkg:npm/%40anthropic-ai/claude-code-darwin-x64@2.1.353",
+        "pkg:npm/%40anthropic-ai/claude-code-linux-arm64-musl@2.1.353",
+        "pkg:npm/%40anthropic-ai/claude-code-linux-arm64@2.1.353",
+        "pkg:npm/%40anthropic-ai/claude-code-linux-x64-musl@2.1.353",
+        "pkg:npm/%40anthropic-ai/claude-code-linux-x64@2.1.353",
+        "pkg:npm/%40anthropic-ai/claude-code-win32-arm64@2.1.353",
+        "pkg:npm/%40anthropic-ai/claude-code-win32-x64@2.1.353"
       ]
     },
     {
@@ -3651,7 +3667,7 @@
       "dependsOn": []
     },
     {
-      "ref": "pkg:pypi/coverage@7.17.3",
+      "ref": "pkg:pypi/coverage@7.18.0",
       "dependsOn": []
     },
     {
@@ -3673,7 +3689,7 @@
     {
       "ref": "pkg:pypi/pytest-cov@7.1.0",
       "dependsOn": [
-        "pkg:pypi/coverage@7.17.3",
+        "pkg:pypi/coverage@7.18.0",
         "pkg:pypi/pluggy@1.7.0",
         "pkg:pypi/pytest@9.2.0"
       ]
@@ -3689,15 +3705,15 @@
       ]
     },
     {
-      "ref": "pkg:pypi/pyyaml@6.0.4",
+      "ref": "pkg:pypi/pyyaml@6.0.5",
       "dependsOn": []
     },
     {
-      "ref": "pkg:pypi/ruff@0.17.6",
+      "ref": "pkg:pypi/ruff@0.17.8",
       "dependsOn": []
     },
     {
-      "ref": "pkg:pypi/shellcheck-py@0.11.0.1",
+      "ref": "pkg:pypi/shellcheck-py@0.12.0.1",
       "dependsOn": []
     },
     {
@@ -3709,9 +3725,9 @@
       "dependsOn": [
         "pkg:pypi/pytest-cov@7.1.0",
         "pkg:pypi/pytest@9.2.0",
-        "pkg:pypi/pyyaml@6.0.4",
-        "pkg:pypi/ruff@0.17.6",
-        "pkg:pypi/shellcheck-py@0.11.0.1",
+        "pkg:pypi/pyyaml@6.0.5",
+        "pkg:pypi/ruff@0.17.8",
+        "pkg:pypi/shellcheck-py@0.12.0.1",
         "pkg:pypi/zizmor@1.33.1"
       ]
     }

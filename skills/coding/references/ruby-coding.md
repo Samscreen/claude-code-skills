@@ -110,12 +110,11 @@ end
 ### Rails
 
 Rails 8.1 is the newest series, released last on 2026-11-04, and needs Ruby 3.2 or later (fact
-`rb-rails-version`). The maintenance page lists 8.1's bug fixes until 2026-10-10 and its security
-fixes until 2027-10-10, and 8.0's security fixes until 2026-11-07 (fact `rb-rails-maintenance`).
+`rb-rails-version`). The maintenance page lists 8.1's bug fixes until 2027-07-01 and its security
+fixes until 2027-10-10, and both for 8.0 until 2027-01-31 (fact `rb-rails-maintenance`).
 The same policy extends the previous series' support when no feature release comes for a year (fact
-`rb-rails-extension`), and no new series has come since 8.1.0, so whether 8.1 still gets bug fixes
-isn't settled: be on 8.1 either way. Upgrade one minor version at a time, Ruby first (fact
-`rb-rails-upgrade`).
+`rb-rails-extension`), so read the page for the dates. Be on 8.1. Upgrade one minor version at a
+time, Ruby first (fact `rb-rails-upgrade`).
 
 - **Strong Parameters:** request parameters can't be mass-assigned until permitted (fact
   `rb-strong-params`). `params.expect` requires and permits in one call.
@@ -219,7 +218,7 @@ command. Cost: none; it's also clearer.
 | `rb-command-injection` | These methods take a shell command | [Command injection](https://docs.ruby-lang.org/en/master/security/command_injection_rdoc.html) | "should not be called with unknown or unsanitized commands" and "Kernel.system" | 2026-12-03 | 2027-12-03 |
 | `rb-system` | `system` takes a path and arguments, and raises on request | [Kernel](https://docs.ruby-lang.org/en/master/Kernel.html) | "system([env, ] exe_path, *args" and "if keyword argument exception is set to true" | 2026-12-03 | 2027-12-03 |
 | `rb-rails-version` | The newest Rails, of 2026-11-04, is in the 8.1 series, needing Ruby 3.2 | [rails](https://rubygems.org/api/v1/versions/rails.json) | "8.1.4" and "2026-11-04" and ">= 3.2.0" | 2026-12-03 | 2027-03-03 |
-| `rb-rails-maintenance` | 8.1: bug fixes listed until 2026-10-10, security until 2027-10-10; 8.0's security ended 2026-11-07 | [Maintenance](https://rubyonrails.org/maintenance) | "8.1.x - supported until October 10, 2026" and "8.1.x - supported until October 10, 2027" and "8.0.x - supported until November 7, 2026" | 2026-12-03 | 2027-03-03 |
+| `rb-rails-maintenance` | 8.1: bug fixes until 2027-07-01, security until 2027-10-10; 8.0: both until 2027-01-31 | [Maintenance](https://rubyonrails.org/maintenance) | "8.1.x - Supported until July 1, 2027" and "8.1.x - Supported until October 10, 2027" and "8.0.x - Supported until January 31, 2027" | 2026-12-24 | 2027-03-24 |
 | `rb-rails-extension` | No release in a year extends the previous one | [Maintenance](https://rubyonrails.org/maintenance) | "we will extend the support period for the previous release until the next release is made" | 2026-12-03 | 2027-03-03 |
 | `rb-rails-upgrade` | Upgrade one minor at a time, Ruby first | [Upgrading](https://guides.rubyonrails.org/upgrading_ruby_on_rails.html) | "one minor version at a time" and "upgrade to the latest Ruby you can first" | 2026-12-03 | 2027-12-03 |
 | `rb-strong-params` | Parameters must be permitted before mass assignment | [Action Controller](https://guides.rubyonrails.org/action_controller_overview.html) | "until they have been explicitly permitted" and "concise and safe way to require and permit parameters" | 2026-12-03 | 2027-12-03 |

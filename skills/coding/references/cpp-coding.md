@@ -92,7 +92,7 @@ add_test(NAME names COMMAND names_test)
 - **vcpkg** 2026.10.16 is the newest (fact `cpp-vcpkg-tag`). A manifest without
   `builtin-baseline` ignores its version constraints (fact `cpp-vcpkg-baseline`): add one with
   `vcpkg x-update-baseline --add-initial-baseline`.
-- **Conan** 2.35.0: commit its lockfile, and update it on purpose (fact `cpp-conan`).
+- **Conan** 2.36.0: commit its lockfile, and update it on purpose (fact `cpp-conan`).
 - **clang-format:** CI runs `clang-format --dry-run --Werror` at the pinned version.
 - **Warnings:** the example's, plus c-build's `-Werror=` flags.
 - **clang-tidy:** start with `bugprone-*`, which has `bugprone-use-after-move`, and name the
@@ -221,7 +221,7 @@ c-build holds the `cb-` facts named here; c-security `csec-cisa`.
 | `cpp-cmake-import-std` | `import std`: 4.5, Ninja | [Modules](https://cmake.org/cmake/help/latest/manual/cmake-cxxmodules.7.html), [4.5](https://cmake.org/cmake/help/latest/release/4.5.html) | "Only the Ninja Generators currently support import std" and "Ubuntu prior to 26.04" and "import std is now available" | 2026-12-03 | 2027-06-03 |
 | `cpp-vcpkg-tag` | vcpkg 2026.10.16 | `git ls-remote --tags https://github.com/microsoft/vcpkg` | `refs/tags/2026.10.16` | 2026-12-03 | 2027-03-03 |
 | `cpp-vcpkg-baseline` | No baseline, no versions | [vcpkg](https://learn.microsoft.com/en-us/vcpkg/users/versioning) | "ignores all versioning information" | 2026-12-03 | 2027-06-03 |
-| `cpp-conan` | Conan 2.35.0; lockfiles | [PyPI](https://pypi.org/pypi/conan/json), [Conan](https://docs.conan.io/2/tutorial/versioning/lockfiles.html) | "\"version\":\"2.35.0\"" and "achieve reproducible dependencies" | 2026-12-03 | 2027-03-03 |
+| `cpp-conan` | Conan 2.36.0; lockfiles | [PyPI](https://pypi.org/pypi/conan/json), [Conan](https://docs.conan.io/2/tutorial/versioning/lockfiles.html) | "\"version\":\"2.36.0\"" and "achieve reproducible dependencies" | 2026-12-24 | 2027-03-24 |
 | `cpp-glibcxx-assertions` | Off when optimizing | [libstdc++](https://gcc.gnu.org/onlinedocs/libstdc++/manual/using_macros.html) | "undefined by default when compiling with optimization" | 2026-12-03 | 2027-06-03 |
 | `cpp-libcxx-hardening` | Fast mode advised | [libc++](https://libcxx.llvm.org/Hardening.html) | "We recommend most projects adopt this." | 2026-12-03 | 2027-06-03 |
 | `cpp-cfi` | CFI needs LTO | [CFI](https://clang.llvm.org/docs/ControlFlowIntegrity.html) | "it is required to specify -flto or -flto=thin" | 2026-12-03 | 2027-12-03 |
