@@ -20,6 +20,8 @@ the last section lists each that still stands or is cited.
   A thermally cut open hole falls in the same case as a punched one, so only drilling or reaming
   helps. The rest waits for a module that needs it.
 - **Homes considered for the report:** none but `research/runs/`, where every run goes.
+- **Released as 0.1.56** (#294). `src/skillcheck/core/` is unchanged since 0.1.50, so that
+  release's mutation run stands.
 
 ## 2026-12-24 — Every fact read again, and the ones that moved corrected
 

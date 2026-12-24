@@ -6,6 +6,8 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.56] - 2026-12-24
+
 ### Fixed
 
 - `manufacturing`' `punching-and-perforating` said to cut or drill a fatigue-critical hole. AISC
