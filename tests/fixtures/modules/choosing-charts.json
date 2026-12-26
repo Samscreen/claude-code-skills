@@ -1,0 +1,46 @@
+[
+  {
+    "query": "I have monthly scrap rates for five machines over two years. What kind of chart should I use?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is it OK to put revenue and headcount on one chart with a left and a right axis?",
+    "should_trigger": true
+  },
+  {
+    "query": "My boss wants a pie chart of expenses across nine departments. Is there something better?",
+    "should_trigger": true
+  },
+  {
+    "query": "Does the y-axis on this line chart have to start at zero? The values run from 96 to 99.",
+    "should_trigger": true
+  },
+  {
+    "query": "What chart shows which few defect types cause most of our rework?",
+    "should_trigger": true
+  },
+  {
+    "query": "We had no readings for March. How should the line chart show that?",
+    "should_trigger": true
+  },
+  {
+    "query": "Table or chart for comparing price, weight and lead time across six suppliers?",
+    "should_trigger": true
+  },
+  {
+    "query": "Draw a Mermaid flowchart of our order approval process",
+    "should_trigger": false
+  },
+  {
+    "query": "Which React charting library is best maintained right now?",
+    "should_trigger": false
+  },
+  {
+    "query": "How big should the text be on a status board TV that people read from 20 feet away?",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a pivot table formula that totals sales by region in Excel",
+    "should_trigger": false
+  }
+]

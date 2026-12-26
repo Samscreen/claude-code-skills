@@ -4,7 +4,8 @@ Read this for a screen read from across a room and never touched: a dashboard or
 on a TV in a shop, office or control room, its text size, fit, status, data age, and running it
 as a kiosk that comes back by itself.
 
-Contrast maths and palettes are the `visual-design` skill's; charts its `data-visualization`;
+Contrast maths and palettes are the `visual-design` skill's; which chart, its
+`choosing-charts`; charts its `data-visualization`;
 status wording `usability-review`'s; loading and failed states `interface-patterns`'.
 
 ## Rules
