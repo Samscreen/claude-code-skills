@@ -4,10 +4,10 @@ Read this for writing, reviewing or fixing C: the standard and compilers, undefi
 ownership and copying a library's structs, bounds at every write, checking every write and
 close, test exit codes, and moving old code to C17 or C23.
 
-Meson, warnings, hardening, sanitizers, static analysis and fuzzing are c-build's. Outside data
-is c-security's: strings, format strings, integer overflow, paths, temporary files, running
-programs and escaping output. Test design is the testing skill's. The standard's
-*Language toolchains* names no C compiler, so take versions from the project's own pins.
+Meson, warnings, hardening, sanitizers and static analysis are c-build's; Microsoft's compiler,
+c-msvc's; writing tests, coverage and fuzzing, c-testing's. Outside data is c-security's: strings,
+format strings, integer overflow, paths, temporary files, running programs and escaping output.
+Take compiler versions from the project's own pins.
 
 ## Rules
 
@@ -32,6 +32,7 @@ programs and escaping output. Test design is the testing skill's. The standard's
   `_POSIX_C_SOURCE` is defined before the first `#include`, and GCC 14 and Clang 18 fail the
   call (fact `c-gcc14-errors`).
 - **MSVC has no variable-length arrays and plans none** (fact `c-msvc-default`).
+- **C2y, the next standard, is a draft** (fact `c-c2y`).
 - **A newer header compiles under an older standard:** GCC 13 and Clang 18 at `-std=c99
   -pedantic` take C11's `<stdatomic.h>` silently (tried 2026-10-27). Search for `<stdatomic.h>`,
   `<threads.h>` and `<stdckdint.h>`.
@@ -221,8 +222,8 @@ an arena, which frees everything at once.
 
 **5. Every call, and the first failure.** Buffering moves a full disk's error to `fclose`, so a
 program checking only `fwrite` reports success for data it lost. The first failure is the
-cause. Cost: an error path to test. Otherwise: a write whose
-loss doesn't matter, said in a comment.
+cause. Cost: an error path to test. Otherwise: a write whose loss doesn't matter, said in
+a comment.
 
 **6. Test exit codes.** A test that exits 0 unprobed is a pass that measured nothing. Meson
 reads 77, or `1..0 # SKIP` from a TAP test, as a skip (fact `c-meson-exit-codes`).
@@ -236,12 +237,13 @@ changes meanings. Cost: a CI job per standard. Otherwise: pin `gnu17` for code n
 |---|---|---|---|---|---|
 | `c-gcc-default` | GCC's default C mode | [GCC](https://gcc.gnu.org/onlinedocs/gcc/Standards.html) | "The default, if no C language dialect options are given, is -std=gnu23." | 2026-10-27 | 2027-04-27 |
 | `c-clang-default` | Clang's default C mode | [Clang](https://clang.llvm.org/docs/UsersManual.html) | "If no -std option is specified, clang defaults to gnu17 mode." | 2026-10-27 | 2027-04-27 |
-| `c-msvc-default` | MSVC's C modes; no VLAs | [/std](https://learn.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-170) | "implements ANSI C89, but includes several Microsoft extensions" and "/std:c17 Enables ISO C17 conformance" and "Variable length array (VLA) support isn't planned." | 2026-10-27 | 2027-04-27 |
+| `c-msvc-default` | MSVC's C modes; no VLAs | [/std](https://learn.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version) | "implements ANSI C89, but includes several Microsoft extensions" and "/std:c17 Enables ISO C17 conformance" and "Variable length array (VLA) support isn't planned." | 2026-10-27 | 2027-04-27 |
 | `c-gcc15-c23` | GCC 15 moved to C23 | [GCC 15](https://gcc.gnu.org/gcc-15/porting_to.html) | "from -std=gnu17 to -std=gnu23" and "In C23 such declarations mean (void)" and "including bool, true, false, nullptr, and thread_local" and "the bool type is not the same as int at ABI level" | 2026-10-27 | 2027-10-27 |
 | `c-gcc14-errors` | GCC 14's errors; strict modes | [GCC 14](https://gcc.gnu.org/gcc-14/porting_to.html) | "In GCC 14, these issues are now reported as errors" and "The GNU C library automatically suppresses these extensions in standard C mode" | 2026-10-27 | 2027-10-27 |
 | `c-clang-knr` | C23 drops K&R | [Clang](https://clang.llvm.org/c_status.html) | "Remove support for function definitions with identifier lists N2432 Clang 15" | 2026-10-27 | 2027-10-27 |
 | `c-gcc-ub-opts` | Null tests after use; aliasing | [GCC](https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html) | "if a pointer is checked after it has already been dereferenced, it cannot be null" and "The -fstrict-aliasing option is enabled at levels -O2, -O3, -Os." | 2026-10-27 | 2027-10-27 |
 | `c-kernel-flags` | Linux's standard and flags | [Makefile](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/plain/Makefile) | "-std=gnu11" and "-fno-strict-aliasing" and "-fno-delete-null-pointer-checks" | 2026-10-27 | 2027-04-27 |
+| `c-c2y` | C2y is a draft | [WG14](https://www.open-std.org/jtc1/sc22/wg14/www/projects) | "N3998 [2026-10-25]" | 2026-12-26 | 2027-06-26 |
 | `c-gmp-copy` | GMP: don't copy | [GMP](https://gmplib.org/manual/Variable-Conventions.html) | "it is discouraged to make copies of the GMP object itself" | 2026-10-27 | 2027-10-27 |
 | `c-posix-stdio` | `fclose` flushes; `errno` | [fclose](https://pubs.opengroup.org/onlinepubs/9799919799/functions/fclose.html), [fwrite](https://pubs.opengroup.org/onlinepubs/9799919799/functions/fwrite.html), [errno](https://pubs.opengroup.org/onlinepubs/9799919799/functions/errno.html) | "Any unwritten buffered data for the stream shall be written to the file" and "Whether or not the call succeeds, the stream shall be disassociated from the file" and "[CX] and errno shall be set" and "until it is changed by the next function call" | 2026-10-27 | 2027-10-27 |
 | `c-realloc` | A failed `realloc` keeps the block | [malloc(3)](https://man7.org/linux/man-pages/man3/realloc.3.html) | "If these functions fail, the original block is left untouched" | 2026-10-27 | 2027-10-27 |
@@ -252,9 +254,9 @@ changes meanings. Cost: a CI job per standard. Otherwise: pin `gnu17` for code n
 
 | Source | Used for | License |
 |---|---|---|
-| [GCC](https://gcc.gnu.org/onlinedocs/gcc/), [GMP](https://gmplib.org/manual/) | Defaults, C23, copies | GFDL 1.3; GCC's release notes, verbatim only: short quotes |
+| [GCC](https://gcc.gnu.org/onlinedocs/gcc/), [GMP](https://gmplib.org/manual/) | Defaults, C23, copies | GFDL 1.3; release notes, verbatim only: short quotes |
 | [Clang](https://clang.llvm.org/docs/) | Defaults, K&R | Apache-2.0 with LLVM exception: short quotes |
-| [Microsoft Learn](https://learn.microsoft.com/en-us/cpp/) | MSVC | CC BY 4.0: short quotes, attributed |
+| [Microsoft Learn](https://learn.microsoft.com/en-us/cpp/) | MSVC | CC BY 4.0: short quotes |
 | [POSIX.1-2024](https://pubs.opengroup.org/onlinepubs/9799919799/), [man7.org](https://man7.org/linux/man-pages/) | Files, `errno`, `realloc` | All rights reserved; each page's own: short quotes |
-| [Meson](https://mesonbuild.com/Unit-tests.html) | Test exit codes | CC BY-SA 4.0: short quotes, attributed |
+| [Meson](https://mesonbuild.com/Unit-tests.html) | Test exit codes | CC BY-SA 4.0: short quotes |
 | [Linux](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/plain/Makefile), [GLib](https://docs.gtk.org/glib/struct.String.html) | What others do | GPL-2.0, LGPL-2.1-or-later: pointed to |

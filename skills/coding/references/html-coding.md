@@ -84,8 +84,8 @@ WCAG 2.2 is the current W3C Recommendation, and W3C advises it (fact `web-wcag22
 - **`prefers-color-scheme` and `prefers-reduced-motion`** are Baseline widely available (fact
   `web-media-prefs`). Put motion inside `prefers-reduced-motion: no-preference`, so it's opt-in.
 - **Style `:focus-visible`** (fact `web-focus-visible`) rather than removing outlines.
-- **Check a newer feature's Baseline status** on its MDN page. "Widely available" means 30 months
-  across the core browsers (fact `web-baseline`); anything newer needs a fallback or a test.
+- **Check a newer feature's Baseline state** (`web-platform-features`). "Widely available" means
+  30 months across the core browsers (fact `web-baseline`); anything newer needs a fallback.
 
 ```css
 :root { color-scheme: light dark; --surface: #ffffff; --text: #1a1a1a; --focus: #0b57d0; }

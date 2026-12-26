@@ -1,13 +1,13 @@
 # JavaScript and TypeScript coding
 
 Read this for TypeScript or JavaScript on Node.js: tsconfig, ES modules, Node versions and
-built-ins, type stripping, promises, and lint and format.
+built-ins, type stripping, Temporal and `using`, promises, and lint and format.
 
 Untrusted input (`eval`, shells, prototype pollution, paths, ReDoS, SQL) is the
 javascript-security module's; HTML and CSS the html-coding module's; browser and DOM security the
-web-security module's; tests the testing skill's; packages and lockfiles the planned
-supply-chain-security module's and the project-bootstrap-and-audit standard's. React isn't
-covered.
+web-security module's, and what browsers support the web-platform-features module's; tests the
+testing skill's; packages and lockfiles the security skill's supply-chain-security module's.
+React isn't covered.
 
 ## Rules
 
@@ -24,9 +24,9 @@ covered.
 
 TypeScript 6.0 made `strict` the default and stopped loading every `@types` package (fact
 `js-ts6-defaults`); set both anyway. Add `noUncheckedIndexedAccess` (fact
-`js-ts-unchecked-index`). Options 6.0 deprecated (fact `js-ts6-deprecations`) are errors in 7.0
-(fact `js-ts7-errors`): use `nodenext`, or `bundler` under a bundler. For code Node runs, Node's
-config (fact `js-strip-types`) plus strict checks:
+`js-ts-unchecked-index`). Options 6.0 deprecated are errors in 7.0 (fact `js-ts7-errors`): use
+`nodenext`, or `bundler` under a bundler. For code Node runs, Node's config (fact
+`js-strip-types`) plus strict checks:
 
 ```json
 {
@@ -48,14 +48,19 @@ config (fact `js-strip-types`) plus strict checks:
 ### Modules
 
 State `"type": "module"` in every `package.json` (fact `js-type-field`). Relative imports carry
-their extension, `./http.ts` (fact `js-esm-extensions`), and built-ins the `node:` prefix.
+their extension, `./http.ts` (fact `js-esm`), and built-ins the `node:` prefix.
 CommonJS can `require()` an ES module with no top-level `await` (fact `js-require-esm`), so a
 library can ship ES modules only.
 
 ### Node versions and built-ins
 
 The standard's *Language toolchains* names the Node line; Node advises LTS only in production
-(fact `js-node-lts-only`). Set `engines` to the lowest version the code needs, and test on it.
+(fact `js-node-lts-only`). Node 22 ends 2027-04-30, 24 ends 2028-04-30, and 26, in LTS since
+2026-10-28, ends 2029-04-30 (fact `js-node-lines`). Set `engines` to the lowest version the code
+needs, and test on it.
+
+**Patch now:** all three lines had security releases on 2026-12-09, and before 26.15.1 a
+request's JSON can run code on Node 26 (fact `js-node-december`).
 
 | Instead of | Use | Fact |
 |---|---|---|
@@ -96,11 +101,19 @@ export async function getJson(url: string, timeoutMs = 10_000): Promise<unknown>
 }
 ```
 
+### Temporal and `using`
+
+- **`Temporal` replaces `Date` arithmetic.** Node 26 has it and Node 24 doesn't (fact
+  `i18-temporal-node`): there, start with `node --import temporal-polyfill/global`. TypeScript 6.0
+  has its types under `esnext` (fact `js-ts-temporal`), not under `es2026`.
+- **`using` closes a resource at the end of its block,** errors included, the last opened first
+  (fact `js-using`): `await using file = await open(path);`. Node 24 and 26 run both forms.
+
 ### Promises and async code
 
 - **Mark a deliberate fire-and-forget** with `void` and a `.catch`.
-- **`Promise.all` rejects on the first failure** (fact `js-promise-all`), and the rest keeps
-  running; `Promise.allSettled` returns every result.
+- **`Promise.all` rejects on the first failure,** and the rest keeps running;
+  `Promise.allSettled` returns every result.
 - **`return await` inside `try`:** without it, a rejection skips the `catch` (fact
   `js-return-await`).
 - **Lint for floating promises** with types: typescript-eslint's or oxlint's
@@ -111,9 +124,9 @@ export async function getJson(url: string, timeoutMs = 10_000): Promise<unknown>
 
 The standard's *Language toolchains* picks Biome, or ESLint with Prettier where plugins exist.
 ESLint 10 reads only `eslint.config.*`; ESLint 9 is past its end of life (fact `js-eslint9-eol`).
-TypeScript 7 has no compiler API and typescript-eslint stops below 6.1 (facts `js-ts7-api`,
-`js-tseslint-ts-range`), so keep 6.0 beside 7.0 through Microsoft's `@typescript/typescript6`
-alias. oxlint builds on TypeScript 7.
+TypeScript 7.1 has an API, a new one (fact `js-ts7-api`), and typescript-eslint still stops below
+6.1 (fact `js-tseslint-ts-range`), so keep 6.0 beside 7 through Microsoft's
+`@typescript/typescript6` alias. oxlint builds on TypeScript 7.
 
 ## Mistakes
 
@@ -123,17 +136,16 @@ alias. oxlint builds on TypeScript 7.
 - **`Cannot find name 'process'` after an upgrade.** Add `"types": ["node"]` (fact
   `js-ts6-defaults`), not `any`.
 - **`require`, `module.exports` or `__dirname` in an ES module,** which throw. Use `import`,
-  `export` and `import.meta.dirname` (fact `js-esm-dirname`).
+  `export` and `import.meta.dirname` (fact `js-esm`).
 - **Enums, `namespace` with values, or parameter properties in code Node runs,** which type
   stripping rejects: set `erasableSyntaxOnly`, and use string-literal unions or `as const`.
-- **`items.forEach(async (item) => { await save(item); })`,** which returns before any save ends
-  (fact `js-foreach-async`). Use `for...of`, or `Promise.all(items.map(save))`.
+- **`items.forEach(async (item) => { await save(item); })`,** which returns before any save ends.
+  Use `for...of`, or `Promise.all(items.map(save))`.
 - **An `async` call with no `await`,** often a logger or cache write: its rejection ends the
   process (fact `js-unhandled-rejections`).
 - **`as User` on parsed JSON or a caught error,** a guess. Type it `unknown`, then narrow or
   validate it.
-- **Targeting Node 20 or older because an example does.** It ended 2026-04-30 (fact
-  `js-node20-eol`).
+- **Targeting Node 20 because an example does.** It ended 2026-04-30 (fact `js-node-lines`).
 
 ## Audit
 
@@ -157,15 +169,14 @@ Severity uses the standard's status words.
 
 - **The advice:** strict mode and `noUncheckedIndexedAccess`, in CI.
 - **The reason:** otherwise `null` and missed lookups pass, then throw at runtime.
-- **What others do, and why:** JSDoc types with `checkJs`, to skip a build step.
+- **What others do, and why:** JSDoc types, to skip a build step.
 - **What it costs:** annotations, narrowing, a gradual migration.
 - **When to choose differently:** a short script that never grows.
 
 ### The module format
 
 - **The advice:** ES modules, with `"type"` and extensions.
-- **The reason:** without `"type"`, Node guesses each file's format, which costs time.
-  Browsers run ES modules too.
+- **The reason:** without `"type"`, Node guesses each file's format. Browsers run them too.
 - **What others do, and why:** many libraries ship both formats; `require(esm)` makes one enough.
 - **What it costs:** ES module forms of `__dirname`; CommonJS-only tools go.
 - **When to choose differently:** a library whose users run Node without `require(esm)`.
@@ -176,15 +187,15 @@ Severity uses the standard's status words.
 - **The reason:** a package is code to review and trust, and a way in for a compromised
   release.
 - **What others do, and why:** larger projects keep frameworks for snapshots or subcommands.
-- **What it costs:** the built-ins do less: no enums, no help text from `util.parseArgs`.
+- **What it costs:** the built-ins do less, such as no help text from `util.parseArgs`.
 - **When to choose differently:** when a built-in lacks what the project needs.
 
 ### Promises
 
 - **The advice:** every promise handled, proved by a type-aware lint rule.
 - **The reason:** a floating rejection ends the process, on a failure path tests rarely take.
-- **What others do, and why:** typescript-eslint leads; oxlint has 59 of its 61 typed rules, and
-  Biome's rule is experimental.
+- **What others do, and why:** oxlint has 59 of typescript-eslint's 61 typed rules, and Biome's
+  is experimental.
 - **What it costs:** slower linting, to build types.
 - **When to choose differently:** untyped JavaScript, where review is what's left.
 
@@ -193,17 +204,18 @@ Severity uses the standard's status words.
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|
 | `js-node-lts-only` | Production on LTS only | [Node](https://nodejs.org/en/about/previous-releases) | "should only use Active LTS or Maintenance LTS releases" | 2026-10-26 | 2027-10-26 |
-| `js-node20-eol` | Node 20 ended 2026-04-30 | [schedule](https://raw.githubusercontent.com/nodejs/Release/main/schedule.json) | "\"end\": \"2026-04-30\"" | 2026-10-26 | 2027-10-26 |
+| `js-node-lines` | Ends of 20, 22, 24 and 26 | [schedule](https://raw.githubusercontent.com/nodejs/Release/main/schedule.json) | "\"end\": \"2026-04-30\"" and "\"end\": \"2027-04-30\"" and "\"end\": \"2028-04-30\"" and "\"end\": \"2029-04-30\"" and "\"lts\": \"2026-10-28\"" | 2026-12-26 | 2027-06-26 |
+| `js-node-december` | Security releases for all three; then CVE-2026-143945 in 26 alone | [Dec 9](https://nodejs.org/en/blog/vulnerability/december-2026-security-releases), [Dec 17](https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability) | "Updates are now available for the Node.js 26.x, 24.x, and 22.x release lines" and "Node.js 26.15.1 fixes a critical memory corruption vulnerability" | 2026-12-26 | 2027-03-26 |
+| `js-ts-temporal` | Types under `esnext` | [TS 6.0](https://devblogs.microsoft.com/typescript/announcing-typescript-6-0/) | "TypeScript 6.0 now includes built-in types for the Temporal API" | 2026-12-26 | 2027-12-26 |
+| `js-using` | Disposed in reverse | [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/using) | "all disposers are run in the reverse order of declaration" | 2026-12-26 | 2027-12-26 |
 | `js-ts6-defaults` | 6.0: `strict` on, `types` empty | [TS 6.0](https://devblogs.microsoft.com/typescript/announcing-typescript-6-0/) | "strict is now true by default" and "the default types value will be []" | 2026-10-26 | 2027-10-26 |
-| `js-ts6-deprecations` | Deprecated in 6.0 | [TS 6.0](https://devblogs.microsoft.com/typescript/announcing-typescript-6-0/) | "node10) is deprecated" and "baseUrl is deprecated" and "target: es5 option is deprecated" | 2026-10-26 | 2027-10-26 |
-| `js-ts7-errors` | 7.0 errors on those | [TS 7.0](https://devblogs.microsoft.com/typescript/announcing-typescript-7-0/) | "hard errors in the face of any flags and constructs deprecated" | 2026-10-26 | 2027-10-26 |
-| `js-ts7-api` | 7.0 has no API | [TS 7.0](https://devblogs.microsoft.com/typescript/announcing-typescript-7-0/) | "it does not ship with an API" | 2026-10-26 | 2027-04-26 |
+| `js-ts7-errors` | Deprecated in 6.0, errors in 7.0 | [TS 6.0](https://devblogs.microsoft.com/typescript/announcing-typescript-6-0/), [TS 7.0](https://devblogs.microsoft.com/typescript/announcing-typescript-7-0/) | "node10) is deprecated" and "baseUrl is deprecated" and "hard errors in the face of any flags and constructs deprecated" | 2026-10-26 | 2027-10-26 |
+| `js-ts7-api` | None in 7.0; a new one in 7.1 (2026-12-17) | [TS 7.1](https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/) | "TypeScript 7.1 ships a new API" | 2026-12-26 | 2027-06-26 |
 | `js-tseslint-ts-range` | Below 6.1.0 | [typescript-eslint](https://typescript-eslint.io/users/dependency-versions/) | "The version range of TypeScript currently supported is" | 2026-10-26 | 2027-04-26 |
 | `js-ts-unchecked-index` | Lookups gain `undefined` | [TSConfig](https://www.typescriptlang.org/tsconfig/) | "will add undefined to any un-declared field" | 2026-10-26 | 2027-10-26 |
-| `js-strip-types` | Stable in v24.12.0; the limits above | [Node](https://nodejs.org/api/typescript.html) | "Type stripping is now stable." and "no type checking is performed" and "Node.js ignores tsconfig.json files" and "the type keyword is necessary" and "refuses to handle TypeScript files inside folders under a node_modules" | 2026-10-26 | 2027-04-26 |
+| `js-strip-types` | Stable in v24.12.0; the limits above | [Node](https://nodejs.org/api/typescript.html) | "Type stripping is now stable." and "no type checking is performed" and "Node.js ignores tsconfig.json files" and "the type keyword is necessary" and "inside folders under a node_modules" | 2026-10-26 | 2027-04-26 |
 | `js-type-field` | State `"type"` | [Node](https://nodejs.org/api/packages.html) | "should always include the \"type\" field" | 2026-10-26 | 2027-10-26 |
-| `js-esm-extensions` | Imports need extensions | [Node](https://nodejs.org/api/esm.html) | "A file extension must be provided" | 2026-10-26 | 2027-10-26 |
-| `js-esm-dirname` | `import.meta.dirname` | [Node](https://nodejs.org/api/esm.html) | "can be replicated via import.meta.filename and import.meta.dirname" | 2026-10-26 | 2027-10-26 |
+| `js-esm` | Imports need extensions; `import.meta.dirname` | [Node](https://nodejs.org/api/esm.html) | "A file extension must be provided" and "can be replicated via import.meta.filename and import.meta.dirname" | 2026-10-26 | 2027-10-26 |
 | `js-require-esm` | `require(esm)` unflagged in v22.12.0 | [Node](https://nodejs.org/api/modules.html) | "contains no top-level await" | 2026-10-26 | 2027-04-26 |
 | `js-node-test` | Stable since v20.0.0 | [Node](https://nodejs.org/api/test.html) | "The test runner is now stable." | 2026-10-26 | 2027-10-26 |
 | `js-fetch` | Stable since v21.0.0 | [Node](https://nodejs.org/api/globals.html) | "A browser-compatible implementation of the fetch() function." | 2026-10-26 | 2027-10-26 |
@@ -211,18 +223,14 @@ Severity uses the standard's status words.
 | `js-env-file` | Stable from v22.21.0; the environment wins | [Node](https://nodejs.org/api/cli.html) | "The --env-file flag is no longer experimental." and "the value from the environment takes precedence." | 2026-10-26 | 2027-04-26 |
 | `js-parseargs` | Stable since v20.0.0 | [Node](https://nodejs.org/api/util.html) | "The API is no longer experimental." | 2026-10-26 | 2027-10-26 |
 | `js-unhandled-rejections` | Throws since v15.0.0 | [Node](https://nodejs.org/api/cli.html) | "Changed default mode to throw." | 2026-10-26 | 2027-10-26 |
-| `js-foreach-async` | `forEach` doesn't wait | [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach) | "it does not wait for promises." | 2026-10-26 | 2027-10-26 |
-| `js-promise-all` | First rejection rejects | [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/all) | "rejects when any of the input's promises rejects" | 2026-10-26 | 2027-10-26 |
 | `js-return-await` | `catch` sees it | [typescript-eslint](https://typescript-eslint.io/rules/return-await/) | "allows the promise's rejection to be caught" | 2026-10-26 | 2027-10-26 |
 | `js-floating-tseslint` | Needs types | [typescript-eslint](https://typescript-eslint.io/rules/no-floating-promises/) | "This rule requires type information to run" | 2026-10-26 | 2027-10-26 |
 | `js-floating-biome` | In Biome's nursery | [Biome](https://biomejs.dev/linter/rules/no-floating-promises/) | "This rule is part of the nursery group." | 2026-10-26 | 2027-04-26 |
 | `js-oxlint-type-aware` | TypeScript 7; 59 of 61 | [Oxc](https://oxc.rs/blog/2026-07-22-type-aware-linting-stable) | "tracks TypeScript v7.0.2" and "59 of typescript-eslint's 61 type-aware rules" | 2026-10-26 | 2027-04-26 |
 | `js-eslint10-eslintrc` | ESLint 10 removed eslintrc | [ESLint](https://eslint.org/blog/2026/02/eslint-v10.0.0-released/) | "the eslintrc config system has been completely removed" | 2026-10-26 | 2027-10-26 |
-| `js-eslint9-eol` | ESLint 9 ended 2026-08-06: the page's release-line table lists v9 as EOL from that date, and v10 as current | [ESLint](https://eslint.org/version-support/) | "six months of limited support for the previous version" | 2026-11-10 | 2027-11-10 |
+| `js-eslint9-eol` | ESLint 9 ended 2026-08-06, by the page's table | [ESLint](https://eslint.org/version-support/) | "six months of limited support for the previous version" | 2026-11-10 | 2027-11-10 |
 
 ## Sources
-
-Our own words, with brief, attributed quotes.
 
 | Source | Used for | License |
 |---|---|---|
@@ -232,4 +240,4 @@ Our own words, with brief, attributed quotes.
 | [ESLint](https://eslint.org/blog/) | ESLint | Apache-2.0 |
 | [typescript-eslint](https://typescript-eslint.io/), [Biome](https://biomejs.dev/) | Lint rules | MIT |
 | [Oxc](https://oxc.rs/blog/) | oxlint | None found |
-| [MDN](https://developer.mozilla.org/) | Promises, `fetch` | CC BY-SA 2.5+, Mozilla Contributors |
+| [MDN](https://developer.mozilla.org/) | `using`, `fetch` | CC BY-SA 2.5+, Mozilla Contributors |

@@ -1,9 +1,11 @@
 # C build
 
-Read this for building and checking C: Meson's `project()`, options, tests and wraps, warnings
-and the CI gate, hardening, sanitizers and Valgrind, static analysis, and fuzzing.
+Read this for building and checking C: Meson's `project()`, options, versions and wraps, warnings
+and the CI gate, hardening and what distributions already add, sanitizers and Valgrind, and static
+analysis.
 
-The language, memory, errors and test exit codes: c-coding. Outside data: c-security. Layout
+The language, memory, errors and test exit codes: c-coding. Tests, coverage and fuzzing:
+c-testing. Microsoft's compiler: c-msvc. Outside data: c-security. Layout
 and the options file's name: project-bootstrap-and-audit (*Language toolchains*). CI files:
 git-workflows.
 
@@ -19,9 +21,7 @@ git-workflows.
    instrumented.
 6. **Make every checker fail on a finding.** Most exit 0 by default.
 7. **Run a static analyzer in CI.**
-8. **Fuzz every parser of outside data,** the code under test instrumented too; probe argument
-   shapes.
-9. **Pin each wrap.**
+8. **Pin each wrap.**
 
 ### The project
 
@@ -55,9 +55,7 @@ add_test_setup('valgrind', timeout_multiplier : 10,
 
 subdir('src')    # parse = static_library('parse', 'parse.c'); the executable
 subdir('tests')  # test('parse', exe, suite : 'unit', timeout : 30)
-if get_option('fuzzing')
-  subdir('fuzz')  # executable('fuzz-parse', ..., link_args : '-fsanitize=fuzzer')
-endif
+subdir('fuzz')   # the corpus replay always, the targets with -Dfuzzing=true: c-testing
 ```
 
 - **The root** holds `project()`, the flags (before any target) and `subdir()`; each
@@ -70,8 +68,15 @@ endif
   `NDEBUG` out (fact `cb-meson-defaults`). `default_options` reach new build directories only;
   `c_args` there drops the packager's `CFLAGS` (fact `cb-default-options`), which otherwise come
   last and win: `-D_FORTIFY_SOURCE=2` there lowers the level.
-- **Tests:** `timeout` defaults to 30 s (fact `cb-test-env`); `meson test --suite unit` runs a
-  suite, `--setup valgrind` the setup above.
+- **Tests:** `meson test --setup valgrind` uses the setup above.
+
+### Newer versions
+
+- **1.12 needs Python 3.10** (fact `cb-meson-python`): on an older system, pin `meson<1.12`.
+- **1.13: `compiled()` on a `cc.run()` result is false when the program fails,** where it was true
+  (fact `cb-meson-run`), so a configure check that read it alone can change its answer.
+- **1.13: arguments set for one subproject,** `-Dreader:c_args=...`, take effect, and replace the
+  global ones (fact `cb-meson-subargs`). Before, Meson ignored them: look for forgotten ones.
 
 ### Warnings and the CI gate
 
@@ -93,17 +98,25 @@ fi
 ```
 
 Ninja shows warnings only for files it compiles; color breaks the pattern. A gate under
-`meson test` takes `meson.project_build_root()` as an argument, never a fixed `build/` (fact
-`cb-build-root`).
+`meson test` takes `meson.project_build_root()` as an argument, never a fixed `build/`.
 
 ### Hardening
 
-Ubuntu builds hardening into its GCC (fact `cb-ubuntu`); Debian and Fedora into package build
-flags (facts `cb-debian`, `cb-fedora`), which a developer's `gcc` never sees. On Ubuntu
-24.04, GCC 13.3 at `-O2` set `_FORTIFY_SOURCE` to 3 and Clang 18.1 not at all (checked
-2026-10-27), so ask: `echo | gcc -O2 -dM -E - | grep FORTIFY`. Level 3 needs GCC 12 and glibc
-2.35, or Clang 9 and glibc 2.33 (fact `cb-fortify3`). Check the binary: `readelf -h` shows
-`DYN`, `readelf -d` `BIND_NOW`, `readelf -l` `GNU_RELRO`.
+What a distribution adds, and to which builds:
+
+| Distribution | Its compilers, for anyone | Its packages |
+|---|---|---|
+| Ubuntu 26.04 | GCC 15.2: FORTIFY at 3, stack protector, clash, CET, PIE, `now`; Clang 21: PIE | FORTIFY at 3 |
+| Debian 13 | GCC 14.2: PIE | FORTIFY at 2; no `now` |
+| Fedora 45, RHEL 10 | Not checked | FORTIFY at 3, `now` |
+
+Ubuntu and Debian were measured on 2026-12-26 (facts `cb-ubuntu`, `cb-debian`); the others are
+from their build macros, RHEL's by CentOS Stream 10 (facts `cb-fedora`, `cb-rhel`). So a program
+built outside a package on Debian has only PIE.
+
+Ask any compiler: `echo | gcc -O2 -dM -E - | grep FORTIFY`. Level 3 needs GCC 12 and glibc 2.35,
+or Clang 9 and glibc 2.33 (fact `cb-fortify3`). Check the binary: `readelf -h` shows `DYN`,
+`readelf -d` `BIND_NOW`, `readelf -l` `GNU_RELRO`.
 
 ### Run-time checks
 
@@ -111,7 +124,7 @@ flags (facts `cb-debian`, `cb-fedora`), which a developer's `gcc` never sees. On
   `meson test` makes ASan and UBSan abort (fact `cb-test-env`). Run alone, a UBSan binary
   reports and exits 0 (fact `cb-sanitizers`): set `UBSAN_OPTIONS=halt_on_error=1`.
 - **Ask the binary, not the log:** `nm build/tests/test-parse | grep -c __asan_init`, or
-  `__ubsan_handle_`; `grep -q` stops early, and `pipefail` fails on the broken pipe.
+  `__ubsan_handle_`; `grep -q` stops early, which `pipefail` fails.
 - **Threaded code** gets a `-Db_sanitize=thread` job; TSan can't join ASan (fact `cb-sanitizers`).
 - **Valgrind returns the program's status** without `--error-exitcode` (fact `cb-valgrind`),
   so a leaking test passes. On an ASan build it stops at once.
@@ -126,27 +139,6 @@ flags (facts `cb-debian`, `cb-fedora`), which a developer's `gcc` never sees. On
 - **cppcheck** needs `--error-exitcode=1`, with `--project=build/compile_commands.json` (fact
   `cb-cppcheck`).
 
-### Fuzzing
-
-A target hands any bytes to the parser and never calls `exit()` (fact `cb-libfuzzer`). Build it
-with Clang and `-Dfuzzing=true`; `build/fuzz/fuzz-parse corpus/*` replays a corpus.
-**Argument shape is its own axis:** run each command under the sanitizers with arguments
-missing, empty, repeated and overlong, values after `=` and apart.
-
-```c
-#include <stddef.h>
-#include <stdint.h>
-
-int parse_record(const uint8_t *data, size_t size, char *name, size_t name_size);
-int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size);
-
-int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size) {
-    char name[64];
-    (void)parse_record(data, size, name, sizeof name);
-    return 0;
-}
-```
-
 ### Wraps
 
 `revision = HEAD` in a `wrap-git` follows upstream: name a tag or commit, or use a `wrap-file`
@@ -158,7 +150,6 @@ with `source_hash`. Given `subprojects/wrapdb.json`, Meson downloads missing dep
 - **`werror=true` in shipped `default_options`:** a newer compiler fails the user's build, and
   since Meson 1.12 a linker warning (fact `cb-werror-linker`).
 - **`-D_FORTIFY_SOURCE=2` in project flags:** silently lowers Ubuntu's GCC from 3.
-- **`-fsanitize=fuzzer` on the fuzz target alone:** the library lacks coverage; `cov:` stays flat.
 
 ## Audit
 
@@ -174,7 +165,6 @@ Severity uses the standard's status words.
 | Valgrind, threads | No Valgrind setup; threads with no TSan job | `GAP` | The setup above; `b_sanitize=thread` |
 | Static analysis | No analyzer in CI | `GAP` | A job above |
 | Silent checkers | A checker that can't fail | `BLOCKER` | The flags above |
-| Fuzzing | An outside-data parser unfuzzed; arguments in one shape | `GAP` | A target; a shape probe |
 | Wraps | `revision = HEAD`; no `source_hash` | `DRIFT` | Pin |
 
 ## Why
@@ -182,12 +172,12 @@ Severity uses the standard's status words.
 **The count gate.** OpenSSF keeps blanket `-Werror` to development: in shipped source it ties
 the build to one compiler (fact `cb-openssf`). Counting under the release's flags is this
 repository's own lesson (L23): a CI-only `-Werror` job at `-O0` misses warnings GCC gives only
-when optimizing (fact `cb-gcc-opt-warnings`), and a limit lets old code ratchet down. Cost: the
-pattern fits GCC and Clang, not MSVC. Otherwise: OpenSSF's `-Dwerror=true` in CI, on a pinned
-compiler.
+when optimizing (fact `cb-gcc-opt-warnings`), and a limit lets old code ratchet down. Cost: a
+pattern per compiler family (c-msvc has MSVC's). Otherwise: OpenSSF's `-Dwerror=true` in CI, on a
+pinned compiler.
 
-**Hardening.** Distribution defaults vary and reach only their packages; a build's flags reach
-every user, at a cost in speed.
+**Hardening.** Distribution defaults vary, as above; a build's flags reach every user, at a cost
+in speed.
 
 **Sanitizers, and asking the binary.** They catch what tests pass over, when built in: a test
 log once looked sanitized while the binary wasn't (L23). Cost: tests run 2 to 4 times slower,
@@ -195,46 +185,46 @@ log once looked sanitized while the binary wasn't (L23). Cost: tests run 2 to 4 
 
 **Checkers that fail.** Exiting 0 on a finding reports success, measuring nothing.
 
-**Fuzzing** finds inputs nobody tested; an argument-shape probe found an overread both
-sanitizers missed (L23). Cost: Clang and CI time. libFuzzer gets fixes, not features (fact
-`cb-libfuzzer`); AFL++ runs the same target. **Pinned wraps** build the same code each day, at
-the cost of updating by hand.
+**Pinned wraps** build the same code each day. Cost: updating by hand.
 
 ## Facts
 
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|
-| `cb-build-root` | Build root | [meson](https://mesonbuild.com/Reference-manual_builtin_meson.html) | "or meson.project_build_root()" | 2026-10-27 | 2027-10-27 |
 | `cb-feature-new` | Newer features warn | [0.47](https://mesonbuild.com/Release-notes-for-0-47-0.html) | "newer than the version specified inside project()" | 2026-10-27 | 2027-10-27 |
 | `cb-c-std` | `c_std` lists, 1.3; `gnuXX` on MSVC | [Options](https://mesonbuild.com/Builtin-options.html) | "Since 1.3.0 c_std and cpp_std options now accept a list of values." and "will become an hard error" | 2026-10-27 | 2027-04-27 |
+| `cb-meson-python` | 1.12 drops Python 3.7 to 3.9 | [1.12](https://mesonbuild.com/Release-notes-for-1-12-0.html) | "Support for Python 3.7, 3.8, and 3.9 dropped" | 2026-12-26 | 2027-12-26 |
+| `cb-meson-run` | `compiled()`, 1.13 | [1.13](https://mesonbuild.com/Release-notes-for-1-13-0.html) | "It now returns false" | 2026-12-26 | 2027-12-26 |
+| `cb-meson-subargs` | Per-subproject arguments | [1.13](https://mesonbuild.com/Release-notes-for-1-13-0.html) | "Per-subproject language arguments are now applied" | 2026-12-26 | 2027-12-26 |
 | `cb-meson-defaults` | Defaults | [Options](https://mesonbuild.com/Builtin-options.html) | "werror false" and "b_pie false" and "does not cause the compiler preprocessor macro NDEBUG to be defined" | 2026-10-27 | 2027-04-27 |
 | `cb-default-options` | First run; `c_args` | [project()](https://mesonbuild.com/Reference-manual_functions.html) | "only used when running Meson for the first time" and "the CFLAGS environment variable is not used" | 2026-10-27 | 2027-10-27 |
 | `cb-werror-linker` | 1.12: linker too | [1.12](https://mesonbuild.com/Release-notes-for-1-12-0.html) | "fatal-warnings flag to the linker" | 2026-10-27 | 2027-10-27 |
 | `cb-sanitize` | `b_lundef`, Clang ASan | [Options](https://mesonbuild.com/Builtin-options.html) | "incompatible with the address sanitizer when building shared libraries with clang" | 2026-10-27 | 2027-04-27 |
-| `cb-test-env` | Aborts; 30 s | [test()](https://mesonbuild.com/Reference-manual_functions.html) | "set to enable aborting on detected violations" and "defaults to 30 seconds" | 2026-10-27 | 2027-04-27 |
+| `cb-test-env` | Aborts | [test()](https://mesonbuild.com/Reference-manual_functions.html) | "set to enable aborting on detected violations" | 2026-10-27 | 2027-04-27 |
 | `cb-sanitizers` | UBSan continues; TSan alone | [GCC](https://gcc.gnu.org/onlinedocs/gcc/Instrumentation-Options.html) | "may indicate success even when errors have been reported" and "cannot be combined with -fsanitize=address" | 2026-10-27 | 2027-10-27 |
 | `cb-fortify3` | Level 3 floors | [2.33](https://sourceware.org/pipermail/libc-announce/2021/000030.html), [2.35](https://savannah.gnu.org/news/?id=10075) | "available only on LLVM 9 and later" and "compiling with glibc and gcc 12 and later" | 2026-12-24 | 2027-12-24 |
 | `cb-valgrind` | Passes status on | [Valgrind](https://valgrind.org/docs/manual/manual-core.html) | "the return value of the process being simulated" | 2026-10-27 | 2027-10-27 |
 | `cb-openssf` | Guide of 2026-08-20 | [OpenSSF](https://best.openssf.org/Compiler-Hardening-Guides/Compiler-Options-Hardening-Guide-for-C-and-C++.html) | "2026-08-20" and "should not be used in this blanket form when distributing source code" and "treating obsolete C constructs as errors" and "Requires -O1 or higher" and "2× to 4× slowdown" and "20× to 50×" and "CC BY 4.0" | 2026-10-27 | 2027-04-27 |
 | `cb-gcc-opt-warnings` | Warnings need `-O` | [GCC](https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html) | "may not be issued at all unless optimization is enabled" | 2026-10-27 | 2027-10-27 |
 | `cb-ubuntu` | Ubuntu patches GCC | [Ubuntu](https://documentation.ubuntu.com/security/docs/security-features/security-features-overview/) | "Built with Fortify Source gcc patch" | 2026-10-27 | 2027-04-27 |
-| `cb-debian` | Debian | [dpkg-buildflags](https://manpages.debian.org/testing/dpkg-dev/dpkg-buildflags.1.en.html) | "during build of Debian packages" and "adds -D_FORTIFY_SOURCE=2" and "if relro is not enabled. Disabled by default." | 2026-10-27 | 2027-04-27 |
-| `cb-fedora` | Fedora | [buildflags](https://src.fedoraproject.org/rpms/redhat-rpm-config/raw/rawhide/f/buildflags.md) | "By default, the build flags include -Wp,-D_FORTIFY_SOURCE=3" | 2026-10-27 | 2027-04-27 |
+| `cb-debian` | Debian 13 | [dpkg-buildflags](https://manpages.debian.org/trixie/dpkg-dev/dpkg-buildflags.1.en.html) | "during build of Debian packages" and "adds -D_FORTIFY_SOURCE=2" and "since dpkg 1.16.1; disabled by default" | 2026-12-26 | 2027-06-26 |
+| `cb-fedora` | Fedora 45 | [Macros](https://src.fedoraproject.org/rpms/redhat-rpm-config/raw/f45/f/macros) | "%_fortify_level 3" | 2026-12-26 | 2027-06-26 |
+| `cb-rhel` | RHEL 10, by CentOS Stream 10 | [Macros](https://gitlab.com/redhat/centos-stream/rpms/redhat-rpm-config/-/raw/c10s/macros) | "%_fortify_level 3" | 2026-12-26 | 2027-06-26 |
 | `cb-analyzer` | `-fanalyzer`: C, costly | [GCC](https://gcc.gnu.org/onlinedocs/gcc/Static-Analyzer-Options.html) | "much more expensive than other GCC warnings" and "only suitable for use on C code" | 2026-10-27 | 2027-04-27 |
 | `cb-clang-tidy` | Target; errors | [0.52](https://mesonbuild.com/Release-notes-for-0-52-0.html), [clang-tidy](https://clang.llvm.org/extra/clang-tidy/) | "automatically define a clang-tidy target" and "Upgrades warnings to errors" | 2026-10-27 | 2027-10-27 |
 | `cb-scan-build` | `SCANBUILD`; `--status-bugs` | [Meson](https://mesonbuild.com/howtox.html), [man](https://raw.githubusercontent.com/llvm/llvm-project/main/clang/tools/scan-build/man/scan-build.1) | "use the SCANBUILD environment variable" and "Set exit status to 1 if it found potential bugs" | 2026-10-27 | 2027-10-27 |
 | `cb-cppcheck` | Exits 0 by default | [cppcheck](https://raw.githubusercontent.com/danmar/cppcheck/main/cli/cmdlineparser.cpp) | "If errors are found, integer [n] is returned instead of" | 2026-10-27 | 2027-10-27 |
-| `cb-libfuzzer` | Targets; status | [libFuzzer](https://llvm.org/docs/LibFuzzer.html) | "It must not exit() on any input." and "have stopped active work on it" | 2026-10-27 | 2027-04-27 |
 | `cb-wrap` | `HEAD`; WrapDB fetch | [Wrap](https://mesonbuild.com/Wrap-dependency-system-manual.html), [wraptool](https://mesonbuild.com/Using-wraptool.html) | "HEAD to track upstream's default branch" and "available in WrapDB will automatically be downloaded" | 2026-10-27 | 2027-10-27 |
 
 ## Sources
 
-The rules and examples are this module's own, run on 2026-10-27.
+The rules and examples are this module's own, run on 2026-10-27; the distributions' compilers on
+2026-12-26.
 
 | Source | Used for | License |
 |---|---|---|
 | [Meson](https://mesonbuild.com/) | Meson | CC BY-SA 4.0: short quotes |
 | [OpenSSF](https://best.openssf.org/) | Flags | CC BY 4.0 (fact `cb-openssf`): attributed |
 | [GCC](https://gcc.gnu.org/onlinedocs/gcc/), Valgrind, glibc | Sanitizers, FORTIFY | GFDL: short quotes |
-| [LLVM](https://llvm.org/docs/LibFuzzer.html), cppcheck | Fuzzing, analysis | Apache-2.0 with LLVM exceptions; GPL: short quotes |
-| [Ubuntu](https://documentation.ubuntu.com/security/), Debian, Fedora | Distribution flags | CC BY-SA 3.0; site terms: short quotes |
+| [LLVM](https://clang.llvm.org/extra/clang-tidy/), cppcheck | Analysis | Apache-2.0 with LLVM exceptions; GPL: short quotes |
+| [Ubuntu](https://documentation.ubuntu.com/security/), Debian, Fedora, CentOS | Distribution flags | CC BY-SA 3.0; site terms: short quotes |

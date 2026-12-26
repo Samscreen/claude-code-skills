@@ -1,0 +1,46 @@
+[
+  {
+    "query": "I want to turn my PySide6 app into something coworkers can install on Windows. PyInstaller or Nuitka, and one file or a folder?",
+    "should_trigger": true
+  },
+  {
+    "query": "People who download our setup.exe get 'Windows protected your PC'. Will an EV certificate make that go away?",
+    "should_trigger": true
+  },
+  {
+    "query": "Set up a GitHub Actions job that signs our WPF app's installer with Azure Artifact Signing and no stored password.",
+    "should_trigger": true
+  },
+  {
+    "query": "Inno Setup, WiX or MSIX for a small internal .NET tool? And do we owe WiX money?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our PyInstaller exe is flagged as a trojan by antivirus. What can we do about it?",
+    "should_trigger": true
+  },
+  {
+    "query": "I published my WinForms app with PublishSingleFile and self-contained. What do I need to do when .NET gets a security patch?",
+    "should_trigger": true
+  },
+  {
+    "query": "Publish our Python library to PyPI from CI with trusted publishing.",
+    "should_trigger": false,
+    "note": "python-packaging"
+  },
+  {
+    "query": "Our NativeAOT console tool fails when System.Text.Json deserializes. What's wrong in the csproj?",
+    "should_trigger": false,
+    "note": "csharp-coding"
+  },
+  {
+    "query": "Where should my installed Windows program save its settings and log files?",
+    "should_trigger": false,
+    "note": "windows-desktop-apps"
+  },
+  {
+    "query": "Is this breaking change a major version, and how do I tag the release and write the changelog?",
+    "should_trigger": false,
+    "note": "releases-and-versions"
+  }
+]

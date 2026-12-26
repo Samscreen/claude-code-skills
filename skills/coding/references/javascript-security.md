@@ -7,8 +7,8 @@ parameters.
 The javascript-coding module takes the rest of the language: tsconfig, ES modules, Node versions
 and built-ins, type stripping, promises, and lint and format. Browser and DOM security, such as
 `innerHTML` and CSP, is the web-security module's, and HTML and CSS the html-coding module's.
-Which packages to trust, lockfiles and secrets are the planned supply-chain-security module's, in
-the security skill, and the project-bootstrap-and-audit standard's.
+Which packages to trust, lockfiles and secrets are the supply-chain-security module's, in the
+security skill, and the project-bootstrap-and-audit standard's.
 
 ## Rules
 
@@ -21,6 +21,9 @@ the security skill, and the project-bootstrap-and-audit standard's.
 5. **Keep regular expressions that see input free of nested quantifiers,** and cap the input's
    length.
 6. **Pass SQL values as parameters,** never in the query's text.
+7. **Don't run code you don't trust in Node, whatever flags it has.** Use a container or a
+   virtual machine.
+8. **Fail the build on hidden characters,** which make code read as something it isn't.
 
 ### Code from strings
 
@@ -89,6 +92,38 @@ Pass values through the driver's placeholders, such as
 (fact `js-sql-params`). Pick table and column names from a fixed set, since placeholders take
 values only.
 
+### Node's permission model
+
+`node --permission` refuses files, child processes and more unless a flag allows them, such as
+`--allow-fs-read=/srv/app`. It's stable, and it limits what a bug in your own code can reach. It
+doesn't hold back malicious code, by Node's own word (fact `js-permission`), so it doesn't make a
+suspect package safe to install or run. `--permission-audit` reports what would be refused.
+
+### Hidden characters
+
+A bidirectional control makes source show in an order it doesn't run in (fact
+`aisec-trojan-source`), and a zero-width character makes two names look alike. The usual linters
+miss most of it. Tested 2026-12-26 on planted files: ESLint 10.17's `no-irregular-whitespace` and
+oxlint 1.99 caught a zero-width space alone, and Biome 2.6.12 nothing. `eslint-plugin-security`
+4.2.1 has a rule for bidirectional controls (fact `js-bidi-rule`), and it too read only
+JavaScript. A script in CI covers every file:
+
+```javascript
+import { execFileSync } from "node:child_process";
+import { readFileSync } from "node:fs";
+
+const hidden = /[\u061C\u200B-\u200F\u202A-\u202E\u2060-\u2069\u{E0000}-\u{E007F}]/u;
+const files = execFileSync("git", ["ls-files", "-z"], { encoding: "utf8" }).split("\0");
+const bad = files.filter((file) => file !== "" && hidden.test(readFileSync(file, "utf8")));
+if (bad.length > 0) {
+  console.error(`Hidden characters in:\n${bad.join("\n")}`);
+  process.exitCode = 1;
+}
+```
+
+Allow by name a file that needs one, such as a translation: joined emoji and right-to-left text
+use them.
+
 ## Mistakes
 
 - **`` exec(`convert ${file} out.png`) ``,** which runs a shell on a file name. Use `execFile`
@@ -103,6 +138,8 @@ values only.
   `Object.prototype` (fact `js-proto-node`). Validate the body, then copy the known fields.
 - **`target.startsWith(base)` with no separator,** which lets `/srv/data-old` pass for
   `/srv/data`. Compare against `base + path.sep`, as `resolveInside` does.
+- **`node --permission` to try out a package that may be hostile.** It's no sandbox (fact
+  `js-permission`).
 
 ## Audit
 
@@ -116,6 +153,8 @@ Severity uses the standard's status words: `BLOCKER`, `DRIFT`, `GAP`, `OVER`, `M
 | Prototype pollution | Deep merges or `Object.assign` of parsed input; `obj[key]` lookups with input keys | `BLOCKER` where request input reaches it, else `GAP` | `Map`, `Object.hasOwn`, schema validation (facts `js-proto-node`, `js-hasown`) |
 | Path traversal | `path.join` or `path.resolve` on input with no containment check | `BLOCKER` | `resolveInside` above (fact `js-cwe22`) |
 | SQL from strings | Template strings or `+` building a query passed to a database call | `BLOCKER` where input reaches it, else `GAP` | Placeholders (fact `js-sql-params`) |
+| Untrusted code | Plugins, or code a user or model wrote, run in Node behind `--permission` or `node:vm` alone | `BLOCKER` | A container or a virtual machine (fact `js-permission`) |
+| Hidden characters | No check in CI, or a linter's defaults relied on | `GAP` | The script above |
 | ReDoS | Regular expressions with nested quantifiers run on input | `GAP` | Rewrite the pattern, cap the input length (fact `js-redos`) |
 
 ## Why
@@ -145,6 +184,17 @@ Severity uses the standard's status words: `BLOCKER`, `DRIFT`, `GAP`, `OVER`, `M
 - **When to choose differently:** objects built only from the program's own constants can stay
   plain objects.
 
+### Permissions and hidden characters
+
+- **The advice:** the permission model as a second layer over your own code, isolation outside
+  the process for anyone else's, and a scan for hidden characters.
+- **The reason:** code in the process can bypass the model, and a reviewer can't see a character
+  the editor doesn't show.
+- **What others do, and why:** some run plugins in `node:vm`, which starts fast; Node says it
+  isn't a security boundary (fact `js-vm`).
+- **What it costs:** a container per run, and a list of files allowed the characters.
+- **When to choose differently:** code only your own team writes and reviews needs no isolation.
+
 ### SQL parameters
 
 - **The advice:** every value through a placeholder, and identifiers from a fixed set.
@@ -158,7 +208,7 @@ Severity uses the standard's status words: `BLOCKER`, `DRIFT`, `GAP`, `OVER`, `M
 
 ## Facts
 
-Versions, dates and defaults, each named elsewhere in this module by its ID. Checked 2026-10-26.
+Versions, dates and defaults, each named elsewhere in this module by its ID.
 
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|
@@ -169,6 +219,9 @@ Versions, dates and defaults, each named elsewhere in this module by its ID. Che
 | `js-proto-owasp` | OWASP: use `Map` or `Set` instead of object literals | [OWASP Prototype Pollution Prevention](https://cheatsheetseries.owasp.org/cheatsheets/Prototype_Pollution_Prevention_Cheat_Sheet.html) | "Developers should use new Set() or new Map() instead of using object literals" | 2026-10-26 | 2027-10-26 |
 | `js-hasown` | `Object.hasOwn` works on null-prototype objects and overridden `hasOwnProperty` | [MDN: Object.hasOwn()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/hasOwn) | "It is recommended over Object.prototype.hasOwnProperty()" | 2026-10-26 | 2027-10-26 |
 | `js-disable-proto` | `--disable-proto=delete` removes `Object.prototype.__proto__` | [Command-line options](https://nodejs.org/api/cli.html) | "Disable the Object.prototype.__proto__ property." | 2026-10-26 | 2027-10-26 |
+| `js-permission` | Node's permission model is stable, and no defense against malicious code | [Permissions](https://nodejs.org/api/permissions.html) | "This feature does not protect against malicious code." and "This feature is no longer experimental." | 2026-12-26 | 2027-06-26 |
+| `js-vm` | `node:vm` isn't a security mechanism | [VM](https://nodejs.org/api/vm.html) | "The node:vm module is not a security mechanism." | 2026-12-26 | 2027-12-26 |
+| `js-bidi-rule` | `eslint-plugin-security` has `detect-bidi-characters` | [README](https://raw.githubusercontent.com/eslint-community/eslint-plugin-security/main/README.md) | "detect-bidi-characters" | 2026-12-26 | 2027-06-26 |
 | `js-redos` | Node's guide: nested quantifiers make a regular expression vulnerable | [Don't block the event loop](https://nodejs.org/en/learn/asynchronous-work/dont-block-the-event-loop) | "Avoid nested quantifiers like (a+)*." | 2026-10-26 | 2027-10-26 |
 | `js-sql-params` | OWASP: parameterized queries for data values, and a fixed allow-list for table and column names | [OWASP SQL Injection Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html) | "use parameterized queries for dynamic data values" | 2026-11-10 | 2027-11-10 |
 | `js-cwe22` | CWE-22: canonicalize a path before checking it | [CWE-22](https://cwe.mitre.org/data/definitions/22.html) | "produces the canonical version of the pathname" | 2026-10-26 | 2027-10-26 |
@@ -180,7 +233,7 @@ attribution, and each quote is a dated fact above.
 
 | Source | Used for | License |
 |---|---|---|
-| [Node.js API documentation](https://nodejs.org/api/) | `child_process`, deprecations, `--disable-proto` | MIT (the nodejs/node repository): facts in our own words, with short quotes |
+| [Node.js API documentation](https://nodejs.org/api/) | `child_process`, deprecations, `--disable-proto`, permissions, `vm` | MIT (the nodejs/node repository): facts in our own words, with short quotes |
 | [Node.js website](https://nodejs.org/en/learn/) (security best practices, the event loop guide) | Prototype pollution, ReDoS | MIT (the nodejs/nodejs.org repository): facts in our own words, with short quotes |
 | [MDN Web Docs](https://developer.mozilla.org/) | `eval`, `Object.hasOwn` | Prose CC BY-SA 2.5 or later, by Mozilla Contributors: short quotes, with attribution |
 | [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) | Prototype pollution, SQL parameters | CC BY-SA 4.0: short quotes, with attribution |

@@ -1,0 +1,46 @@
+[
+  {
+    "query": "My tkinter program looks blurry on a 4K monitor at 150% scaling. How do I fix it?",
+    "should_trigger": true
+  },
+  {
+    "query": "We're starting a new Windows desktop tool in C#. WinForms, WPF, WinUI 3 or Avalonia?",
+    "should_trigger": true
+  },
+  {
+    "query": "Add dark mode that follows the system setting to our WinForms app on .NET 10.",
+    "should_trigger": true
+  },
+  {
+    "query": "Our program writes its config next to the exe and fails for users without admin rights. Where should it go?",
+    "should_trigger": true
+  },
+  {
+    "query": "If the app is already running, launching it again should bring the existing window to the front instead of opening a second copy.",
+    "should_trigger": true
+  },
+  {
+    "query": "Show a Windows toast notification from an unpackaged .NET app when an export finishes, and add a start with Windows option.",
+    "should_trigger": true
+  },
+  {
+    "query": "Which button should be the default in a delete confirmation dialog, and how should I word it?",
+    "should_trigger": false,
+    "note": "windows-and-dialogs"
+  },
+  {
+    "query": "Sign our installer so SmartScreen stops warning people.",
+    "should_trigger": false,
+    "note": "windows-app-shipping"
+  },
+  {
+    "query": "My C# method blocks on .Result and the window freezes. How do I make it async?",
+    "should_trigger": false,
+    "note": "csharp-coding"
+  },
+  {
+    "query": "Pick colors for our app's dark theme that meet WCAG contrast.",
+    "should_trigger": false,
+    "note": "visual-theme"
+  }
+]
