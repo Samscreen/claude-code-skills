@@ -1,6 +1,6 @@
 # Dependency map
 
-What `claude-code-skills` 0.1.65 is built from, runs on and relies on: the
+What `claude-code-skills` 0.1.66 is built from, runs on and relies on: the
 plugins it ships, the languages it's written in, its runtimes and tools, every package
 at its exact version, the GitHub Actions it pins, the services it uses, and the sources
 its skills' facts cite.
@@ -16,23 +16,23 @@ freshness run and the release workflow both run it.
 
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
-| `standards` | 0.1.65 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
-| `engineering` | 0.1.65 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-24 |
-| `engineering` | 0.1.65 | Apache-2.0 | `architecture` | reviewed 2026-12-24 |
-| `engineering` | 0.1.65 | Apache-2.0 | `business-apps` | reviewed 2026-12-03 |
-| `engineering` | 0.1.65 | Apache-2.0 | `coding` | reviewed 2026-12-26 |
-| `engineering` | 0.1.65 | Apache-2.0 | `data` | reviewed 2026-12-03 |
-| `engineering` | 0.1.65 | Apache-2.0 | `git-workflows` | reviewed 2026-12-26 |
-| `engineering` | 0.1.65 | Apache-2.0 | `house-style` | reviewed 2026-12-26 |
-| `engineering` | 0.1.65 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
-| `engineering` | 0.1.65 | Apache-2.0 | `manufacturing` | reviewed 2026-12-09 |
-| `engineering` | 0.1.65 | Apache-2.0 | `operations` | reviewed 2026-12-26 |
-| `engineering` | 0.1.65 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-11-16 |
-| `engineering` | 0.1.65 | Apache-2.0 | `security` | reviewed 2026-12-24 |
-| `engineering` | 0.1.65 | Apache-2.0 | `testing` | reviewed 2026-12-26 |
-| `engineering` | 0.1.65 | Apache-2.0 | `user-experience` | reviewed 2026-12-26 |
-| `engineering` | 0.1.65 | Apache-2.0 | `visual-design` | reviewed 2026-12-26 |
-| `personal` | 0.1.65 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
+| `standards` | 0.1.66 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
+| `engineering` | 0.1.66 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-24 |
+| `engineering` | 0.1.66 | Apache-2.0 | `architecture` | reviewed 2026-12-24 |
+| `engineering` | 0.1.66 | Apache-2.0 | `business-apps` | reviewed 2026-12-03 |
+| `engineering` | 0.1.66 | Apache-2.0 | `coding` | reviewed 2026-12-26 |
+| `engineering` | 0.1.66 | Apache-2.0 | `data` | reviewed 2026-12-03 |
+| `engineering` | 0.1.66 | Apache-2.0 | `git-workflows` | reviewed 2026-12-26 |
+| `engineering` | 0.1.66 | Apache-2.0 | `house-style` | reviewed 2026-12-26 |
+| `engineering` | 0.1.66 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
+| `engineering` | 0.1.66 | Apache-2.0 | `manufacturing` | reviewed 2026-12-26 |
+| `engineering` | 0.1.66 | Apache-2.0 | `operations` | reviewed 2026-12-26 |
+| `engineering` | 0.1.66 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-11-16 |
+| `engineering` | 0.1.66 | Apache-2.0 | `security` | reviewed 2026-12-24 |
+| `engineering` | 0.1.66 | Apache-2.0 | `testing` | reviewed 2026-12-26 |
+| `engineering` | 0.1.66 | Apache-2.0 | `user-experience` | reviewed 2026-12-26 |
+| `engineering` | 0.1.66 | Apache-2.0 | `visual-design` | reviewed 2026-12-26 |
+| `personal` | 0.1.66 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
 
 ## Languages
 
@@ -562,9 +562,9 @@ again.
 | `manufacturing` | www.wilatooling.com | 6 |
 | `manufacturing` | www.imoa.info | 5 |
 | `manufacturing` | www.osha.gov | 5 |
+| `manufacturing` | www.simona.de | 5 |
 | `manufacturing` | esab.com | 4 |
 | `manufacturing` | www.algoma.com | 4 |
-| `manufacturing` | www.simona.de | 4 |
 | `manufacturing` | blog-oh.haverboecker.com | 3 |
 | `manufacturing` | d2mw1gqvnic7hf.cloudfront.net | 3 |
 | `manufacturing` | galvanizeit.org | 3 |
@@ -572,6 +572,7 @@ again.
 | `manufacturing` | www.davi.com | 3 |
 | `manufacturing` | www.galvinfo.com | 3 |
 | `manufacturing` | www.iperf.org | 3 |
+| `manufacturing` | www.komasheets.com | 3 |
 | `manufacturing` | www.ssina.com | 3 |
 | `manufacturing` | wwwassets.e-ci.com | 3 |
 | `manufacturing` | xnet.hypertherm.com | 3 |
@@ -584,13 +585,11 @@ again.
 | `manufacturing` | www.deistermachine.com | 2 |
 | `manufacturing` | www.jfe-steel.co.jp | 2 |
 | `manufacturing` | www.jstage.jst.go.jp | 2 |
-| `manufacturing` | www.komasheets.com | 2 |
 | `manufacturing` | www.law.cornell.edu | 2 |
 | `manufacturing` | www.majorflexmat.com | 2 |
 | `manufacturing` | www.metso.com | 2 |
 | `manufacturing` | amiresources.arcelormittal.com | 1 |
 | `manufacturing` | bssa.org.uk | 1 |
-| `manufacturing` | carellcorp.com | 1 |
 | `manufacturing` | ch-delivery.lincolnelectric.com | 1 |
 | `manufacturing` | cloud.aisc.org | 1 |
 | `manufacturing` | contenthub.itwwelding.com | 1 |
@@ -607,6 +606,7 @@ again.
 | `manufacturing` | plaskolite.com | 1 |
 | `manufacturing` | preview.sist.si | 1 |
 | `manufacturing` | ras-systems.com | 1 |
+| `manufacturing` | rmtus.com | 1 |
 | `manufacturing` | rules.dnv.com | 1 |
 | `manufacturing` | std.samr.gov.cn | 1 |
 | `manufacturing` | support.ptc.com | 1 |
@@ -619,6 +619,7 @@ again.
 | `manufacturing` | www.creusabro.com | 1 |
 | `manufacturing` | www.ecfr.gov | 1 |
 | `manufacturing` | www.emcoplastics.com | 1 |
+| `manufacturing` | www.emplastic.com | 1 |
 | `manufacturing` | www.kohler-germany.com | 1 |
 | `manufacturing` | www.lvdgroup.com | 1 |
 | `manufacturing` | www.millerwelds.com | 1 |

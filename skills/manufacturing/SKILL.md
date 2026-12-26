@@ -3,7 +3,7 @@ name: manufacturing
 description: "Metal fabrication: plate (A36, A514, AR, Hardox), spring wire, tool steel, plastics; cutting, punching, bending, rolling, welding; hardfacing; screen media; standard terms. Read it before such work, and before any question about it."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-09"
+  reviewed: "2026-12-26"
 ---
 
 # Manufacturing

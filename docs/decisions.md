@@ -6,6 +6,21 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-26 — PVC heating and plate roll types get sources that still stand
+
+- **From** the weekly re-check, which left two facts whose pages had gone (entry below).
+- **`plastic-strip-time`, corrected:** its 30 to 40 seconds per millimeter survives only in Palram's
+  guides for foam-core sheet. Simona gives about 25 for solid PVC, under a vacuum former's heaters.
+  No maker was found giving a strip-heater time for solid sheet, so the rule is a starting range,
+  confirmed by the sheet's measured temperature.
+- **Both sides from 3 mm, not 4:** Kömmerling and Simona say so for PVC, and Palram for its clear
+  sheet. The 4 mm figure was for foam-core sheet. New fact, `plastic-both-sides`.
+- **`roll-carell-pinch-types` is now `roll-pinch-types`,** from RMT. "For lighter work" is gone,
+  since RMT also sells the type for thicker plate.
+- **Read, not tested:** nobody here has bent a sheet to these figures.
+- **Released as 0.1.66.** `src/skillcheck/core/` is unchanged since 0.1.50, so that release's
+  mutation run stands.
+
 ## 2026-12-26 — Weekly re-check: three versions moved, and two sources no longer back their facts
 
 - **Asked, by the owner (2026-12-25):** a weekly run checks the dated facts again and opens one pull

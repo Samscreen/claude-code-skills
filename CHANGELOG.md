@@ -6,6 +6,16 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.66] - 2026-12-26
+
+### Changed
+
+- `plastics-forming`: heat rigid PVC from both sides from 3 mm (0.12 in), not 4 mm, and start a strip
+  or radiant heater at 25 to 40 seconds per millimeter, not 30 to 40. Palram's page with the old
+  figures is gone, and its own guide for solid clear sheet says 3 mm.
+- `plate-rolling`: the facts on initial-pinch and double-pinch rolls rest on a maker's page that's
+  still online.
+
 ## [0.1.65] - 2026-12-26
 
 ### Changed
