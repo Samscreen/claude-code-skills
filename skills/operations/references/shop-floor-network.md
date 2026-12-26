@@ -2,7 +2,7 @@
 
 Read this for CNC machines, cutting tables and other equipment run by an old Windows PC that nobody
 may patch: what it runs, how to fence it off, how programs reach it, and how to back it up and
-replace it. A short section covers 911 duties for the phones on the same network.
+replace it. A short section covers 911 on the same network; `business-phones` holds the rest.
 
 General segmentation and VPNs are `networking-security`'s. Ordinary Windows machines are
 `windows-admin`'s, NTLM signing `active-directory-security`'s, and backup schedules

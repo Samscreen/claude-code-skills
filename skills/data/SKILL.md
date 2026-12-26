@@ -1,6 +1,6 @@
 ---
 name: data
-description: "SQL and databases: schemas, migrations, indexes, transactions, row-level security, SQL Server first; searching a company's documents, with cited answers. Read it before changing a database or building such a search, and for any question on one."
+description: "SQL and databases: schemas, migrations, indexes, transactions, row-level security, SQL Server first; a reporting copy of an ERP's data; searching a company's documents. Read it before changing or building any of these, and for a question on one."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-26"
@@ -10,7 +10,8 @@ metadata:
 
 **This page is an index. Before you answer, use the Read tool on the module file below that fits the request** (`references/<module>.md`, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
 
-Relational databases and the SQL that runs on them, and searching documents: designing tables and keys, migrations,
+Relational databases and the SQL that runs on them, a reporting copy of a cloud ERP's data, and
+searching documents: designing tables and keys, migrations,
 SQL style and linting, indexes, window functions, transactions and retries, tenant filters, and
 connecting safely. SQL Server's T-SQL comes first and PostgreSQL second, with SQLite and DuckDB
 where they differ. Injection in each language belongs to `coding`'s security modules, secrets in
@@ -40,6 +41,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 |---|---|
 | [`sql-craftsman`](references/sql-craftsman.md) | Designing tables, keys and constraints; writing or reviewing T-SQL or PostgreSQL; parameterized queries in each language; migrations and their tools; SQLFluff; indexes; window frames; compatibility levels; isolation and retries; row-level security; driver encryption |
 | [`document-search`](references/document-search.md) | Searching a company's own documents and answering from them with sources: full-text search with SQLite's FTS5, part numbers, old revisions, PDF text and tables, embeddings and rerankers, checking citations, permissions, test questions |
+| [`reporting-copy`](references/reporting-copy.md) | A second copy of a cloud ERP's data for reports, dashboards and small tools, with Epicor Kinetic as the example: ways out, licenses, paging, deletes, a bad load that never replaces a good one, the data's age, daily snapshots, where to keep it, and who may read costs and pay |
 
 ## When something here is wrong
 

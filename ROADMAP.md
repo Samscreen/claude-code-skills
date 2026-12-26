@@ -136,6 +136,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `api-patterns` | `architecture` | REST, OpenAPI, GraphQL, gRPC, auth flows, pagination, versioning, webhooks | shipped | core | R19 |
 | `sql-craftsman` | `data` | Schema design, migrations, SQL style, indexing, transactions | shipped | core | R14 |
 | `document-search` | `data` | Searching a company's documents and answering from them: FTS5, part numbers, revisions, extraction, citations checked by code, permissions, testing | shipped | standard | R48 |
+| `reporting-copy` | `data` | A second copy of a cloud ERP's data for reports: ways out, licenses, key paging, deletes, checked loads, data age, snapshots, the store, and who reads pay | shipped | standard | R52 |
 | `commits-and-pull-requests` | `git-workflows` | Commit grammar and messages, trailers, the author's address, branch names, pull requests and review comments | shipped | core | R08, R08b |
 | `commit-signing` | `git-workflows` | SSH and GPG signatures, GitHub's badge, bots, requiring signatures | shipped | core | R08b |
 | `branches-and-merging` | `git-workflows` | Branching models, protecting the default branch, merge strategies | shipped | core | R08, R08b |
@@ -248,6 +249,8 @@ Grouped by subject; the Skill column is each module's one home.
 | `email-authentication` | `operations` | SPF, DKIM and DMARC under the 2026 standard, moving to reject, what Gmail, Yahoo and Outlook.com require, scanners and apps, reports and headers, DNS and mail-host moves | shipped | core | R44 |
 | `payment-fraud-and-insurance` | `operations` | The first hour after a fraudulent payment, what a US bank can recover, a payment-change rule to adopt, cyber insurance applications and claims, and the lists to keep | shipped | core | R44 |
 | `shop-floor-network` | `operations` | Old Windows machine controllers: edition and end dates, isolation, program transfer, scanning, vendor access, imaging and restore, and 911 duties for shop phones | shipped | core | R44 |
+| `staying-up` | `operations` | Outage sheets, a second internet line and its failover test, UPS and shutdown, generators, a cloud vendor's outage and its credits, testing the plan, security questionnaires | shipped | core | R53 |
+| `business-phones` | `operations` | 911 duties by role, locations for desk, wireless and remote phones, Teams and its survivable mode, copper retirement, porting, and fire alarm, elevator and burglar alarm lines | shipped | core | R53 |
 | `excel-master` | `business-apps` | Workbooks from code: choosing openpyxl or XlsxWriter, formulas from code, cached values, validation, tables, dates, large files, checking the output | shipped | core | R16 |
 | `excel-modeling` | `business-apps` | Workbooks people use: inputs, calculations and outputs apart, named inputs, check cells and review, accessibility, formulas written by hand (XLOOKUP, LET, LAMBDA, GROUPBY, TRIMRANGE, regex), whole columns, Python in Excel's limits, and moving to and from Sheets | shipped | core | R16, R16c, R20c |
 | `office-themes-and-charts` | `business-apps` | Themes, themed charts and dark mode in Office files from code | shipped | core | R20c |

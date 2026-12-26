@@ -6,6 +6,24 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.80] - 2026-12-26
+
+### Added
+
+- `data`'s `reporting-copy`: a second copy of a cloud ERP's data for reports and small tools, with Epicor Kinetic as the
+  example. It covers the ways out, licenses, reading pages without losing rows, checks that keep a bad load from replacing a
+  good one, the age of the data, daily snapshots, and keeping pay out. Its load code was run against a made-up ERP.
+- `operations`' `staying-up`: working through an outage, with a paper sheet for each kind, what a second internet line's
+  failover really tests, UPS sizing and shutdown, generators, a cloud vendor that's down, and a test calendar.
+- `operations`' `business-phones`: 911 duties by role, the location 911 receives, Teams phones, calls with no power or
+  internet, copper lines being withdrawn, and moving a fire alarm, elevator or burglar alarm line.
+- Research runs R52 and R53, filed with what was checked.
+
+### Changed
+
+- `epicor-kinetic`: paging needs a unique sort key and can still miss rows, and an integration's scope goes on its user as
+  well as its key.
+
 ## [0.1.79] - 2026-12-26
 
 ### Security

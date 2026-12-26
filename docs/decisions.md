@@ -6,6 +6,31 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-26 — R52 and R53 taken in: a reporting copy, staying up, and business phones
+
+- **Asked, by the owner (2026-12-26):** "give me the research prompts", then both results attached. `research/README.md` says
+  how a result is taken in.
+- **Built:** in `data`, `reporting-copy` from R52; in `operations`, `staying-up` and `business-phones` from R53. Each passed
+  the authoring review and was read whole, before it landed, by a session that hadn't drafted it.
+- **R53 made two modules, not one,** because 911, alarm and elevator lines are asked about on their own, by people with no
+  outage, and a wrong answer there can cost a life.
+- **Homes considered:** `epicor-kinetic`, `epicor-data-and-reports`, `sql-craftsman`, `networking-security`, `shop-floor-network` and
+  `backup-and-recovery`. Each is near its size limit or answers another kind of request; `shop-floor-network` keeps its short
+  911 section and points to the new one. The runs have one place, `research/runs/`.
+- **What the reports had wrong** is in each run's table. The main ones:
+  - A Teams phone system in survivable mode doesn't reach 911 unless its voice routing has a pattern for it. R53 said only
+    that the location is missing.
+  - 933 isn't a test number for Teams on Direct Routing.
+  - Retiring copper wire needs no notice to customers, but ending the phone service on it does.
+  - An older phone system comes under the 911 rules once its core is upgraded.
+  - Epicor's 100-row limit is on business objects, not on saved queries.
+  - A row count alone doesn't prove a read is complete: in our test a lost row and a kept deleted one left the count equal.
+- **Not verified,** and said in the modules or tables: nothing in `reporting-copy` ran against Kinetic or SQL Server, and its
+  license, paging and scope facts rest on a users' forum; the current fire alarm and elevator codes are behind a paywall, so
+  those rows come from states' pages and one free amendment; and carriers' prices, which change, aren't quoted.
+- **No mutation run:** `src/skillcheck/core/` hasn't changed since 0.1.79. **Trigger tests** are run by hand only, and weren't.
+- **Released as 0.1.80.**
+
 ## 2026-12-26 — The library checked against its own rules, by five reviewers
 
 - **Asked, by the owner (2026-12-26):** "do another recursive check on youself and make sure you and all modules, skills,

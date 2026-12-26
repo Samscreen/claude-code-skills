@@ -43,7 +43,8 @@ Epicor's help is for customers: check each pattern against the help on the relea
    `callContextBpmData` field another directive may use.
 10. **REST v2 takes an API key and a login on every call,** with the company in the path (facts
     `ek-v2-key`, `ek-rest-page`). Each integration gets its own key, an access scope listing only
-    what it calls, and its own user. The key goes in the `x-api-key` header, never in a URL.
+    what it calls, and its own user with the same scope, since an Epicor v2 session skips the key's
+    (fact `rc-scope`). The key goes in the `x-api-key` header, never in a URL.
 11. **Read through a BAQ; write through a Function or a business object.** A BAQ is at
     `/api/v2/odata/{Company}/BaqSvc/{BaqID}/Data`, a Function a `POST` to
     `/api/v2/efx/{Company}/{Library}/{Function}` (facts `ek-rest-shape`, `ek-rest-v2`). Nothing
@@ -102,7 +103,9 @@ this.CallService<Erp.Contracts.SalesOrderSvcContract>(svc =>
 
 ### Reading a BAQ over REST v2
 
-Compiled, not yet run against a server. Paging needs an `$orderby`, or rows move between pages.
+Compiled, not yet run against a server. Paging needs a unique `$orderby`, or rows move
+between pages. Rows added or deleted during the read can still repeat or go missing, so a copy for
+reports pages by key (`reporting-copy`).
 
 ```python
 import os
