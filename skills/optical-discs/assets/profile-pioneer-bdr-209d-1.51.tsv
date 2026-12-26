@@ -14,8 +14,11 @@ read speed, outer edge, disc loaded in quiet mode	8.6x	measured	timed reads	audi
 read speed, outer edge, disc loaded in performance or standard	13.0x	measured	timed reads	audio CD	6 loads	it declared 14x
 rip speed, disc loaded in persistent quiet	2.0x to 2.3x	measured	cyanrip, paranoia at its maximum	audio CD, damaged	12	it declared 16.4x to 40.0x
 rip speed, disc loaded in performance	2.9x to 3.2x	measured	cyanrip, paranoia at its maximum	audio CD, damaged	12	it declared 5.7x to 14.0x
+rip speed, disc loaded in quiet, declaring 40x	6.9x and 7.8x	measured	older rips that recorded the mode	audio CD, damaged	2	so a declared 40x covers two behaviors
+quiet mode speeds up some time after a load		unknown			0	test: drive_baseline.py --watch 5, just after a load in each mode
 damaged track A, right by AccurateRip	3 of 12 in performance, 0 of 12 in persistent quiet	measured	cyanrip against AccurateRip	audio CD, damaged	24	the errors sat in four separate seconds
 damaged track B, right by AccurateRip	0 of 12 in performance, 12 of 12 in persistent quiet	measured	cyanrip against AccurateRip	audio CD, damaged	24	the errors sat in one second
+right copy mixed from wrong reads	1 of 16 mixes matched	measured	checksums of each second, against AccurateRip	audio CD, damaged	12	track A in persistent quiet; no whole read was right
 warning when a damaged read was wrong	none	measured	cyanrip's log	audio CD, damaged	33 wrong reads	every one said no error reported; wrong data repeated
 declared speed through a rip	no change	measured	mode page 2A, before and after	audio CD	24 of 24	12 in each state
 quiet mode set by command	yes	measured	BB with byte 10 set, read back by 3C 01 F4	-	several	optical-drives has the bytes

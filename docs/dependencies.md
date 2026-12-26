@@ -1,6 +1,6 @@
 # Dependency map
 
-What `claude-code-skills` 0.1.77 is built from, runs on and relies on: the
+What `claude-code-skills` 0.1.78 is built from, runs on and relies on: the
 plugins it ships, the languages it's written in, its runtimes and tools, every package
 at its exact version, the GitHub Actions it pins, the services it uses, and the sources
 its skills' facts cite.
@@ -16,33 +16,33 @@ freshness run and the release workflow both run it.
 
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
-| `standards` | 0.1.77 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
-| `engineering` | 0.1.77 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-26 |
-| `engineering` | 0.1.77 | Apache-2.0 | `architecture` | reviewed 2026-12-24 |
-| `engineering` | 0.1.77 | Apache-2.0 | `business-apps` | reviewed 2026-12-26 |
-| `engineering` | 0.1.77 | Apache-2.0 | `coding` | reviewed 2026-12-26 |
-| `engineering` | 0.1.77 | Apache-2.0 | `data` | reviewed 2026-12-26 |
-| `engineering` | 0.1.77 | Apache-2.0 | `git-workflows` | reviewed 2026-12-26 |
-| `engineering` | 0.1.77 | Apache-2.0 | `house-style` | reviewed 2026-12-26 |
-| `engineering` | 0.1.77 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
-| `engineering` | 0.1.77 | Apache-2.0 | `manufacturing` | reviewed 2026-12-26 |
-| `engineering` | 0.1.77 | Apache-2.0 | `operations` | reviewed 2026-12-26 |
-| `engineering` | 0.1.77 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-26 |
-| `engineering` | 0.1.77 | Apache-2.0 | `research-and-decisions` | reviewed 2026-12-26 |
-| `engineering` | 0.1.77 | Apache-2.0 | `security` | reviewed 2026-12-26 |
-| `engineering` | 0.1.77 | Apache-2.0 | `testing` | reviewed 2026-12-26 |
-| `engineering` | 0.1.77 | Apache-2.0 | `user-experience` | reviewed 2026-12-26 |
-| `engineering` | 0.1.77 | Apache-2.0 | `visual-design` | reviewed 2026-12-26 |
-| `personal` | 0.1.77 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
-| `personal` | 0.1.77 | Apache-2.0 | `optical-discs` | reviewed 2026-12-26 |
+| `standards` | 0.1.78 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
+| `engineering` | 0.1.78 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-26 |
+| `engineering` | 0.1.78 | Apache-2.0 | `architecture` | reviewed 2026-12-24 |
+| `engineering` | 0.1.78 | Apache-2.0 | `business-apps` | reviewed 2026-12-26 |
+| `engineering` | 0.1.78 | Apache-2.0 | `coding` | reviewed 2026-12-26 |
+| `engineering` | 0.1.78 | Apache-2.0 | `data` | reviewed 2026-12-26 |
+| `engineering` | 0.1.78 | Apache-2.0 | `git-workflows` | reviewed 2026-12-26 |
+| `engineering` | 0.1.78 | Apache-2.0 | `house-style` | reviewed 2026-12-26 |
+| `engineering` | 0.1.78 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
+| `engineering` | 0.1.78 | Apache-2.0 | `manufacturing` | reviewed 2026-12-26 |
+| `engineering` | 0.1.78 | Apache-2.0 | `operations` | reviewed 2026-12-26 |
+| `engineering` | 0.1.78 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-26 |
+| `engineering` | 0.1.78 | Apache-2.0 | `research-and-decisions` | reviewed 2026-12-26 |
+| `engineering` | 0.1.78 | Apache-2.0 | `security` | reviewed 2026-12-26 |
+| `engineering` | 0.1.78 | Apache-2.0 | `testing` | reviewed 2026-12-26 |
+| `engineering` | 0.1.78 | Apache-2.0 | `user-experience` | reviewed 2026-12-26 |
+| `engineering` | 0.1.78 | Apache-2.0 | `visual-design` | reviewed 2026-12-26 |
+| `personal` | 0.1.78 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
+| `personal` | 0.1.78 | Apache-2.0 | `optical-discs` | reviewed 2026-12-26 |
 
 ## Languages
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 454 |
-| JSON | 210 |
-| Python | 72 |
+| Markdown | 455 |
+| JSON | 211 |
+| Python | 74 |
 | YAML | 26 |
 | Shell | 4 |
 | TOML | 2 |
@@ -1133,7 +1133,7 @@ again.
 | `linux-gaming` | docs.usebottles.com | 1 |
 | `linux-gaming` | kernelnewbies.org | 1 |
 | `linux-gaming` | lore.kernel.org | 1 |
-| `optical-discs` | raw.githubusercontent.com | 32 |
+| `optical-discs` | raw.githubusercontent.com | 37 |
 | `optical-discs` | forum.makemkv.com | 7 |
 | `optical-discs` | wiki.redump.info | 7 |
 | `optical-discs` | cue.tools | 4 |
@@ -1153,10 +1153,12 @@ again.
 | `optical-discs` | handbrake.fr | 1 |
 | `optical-discs` | hitachi-lg.com | 1 |
 | `optical-discs` | jellyfin.org | 1 |
+| `optical-discs` | learn.microsoft.com | 1 |
 | `optical-discs` | musicbrainz.org | 1 |
 | `optical-discs` | pioneer.jp | 1 |
 | `optical-discs` | roozster.info | 1 |
 | `optical-discs` | wiki.hydrogenaudio.org | 1 |
+| `optical-discs` | www.13thmonkey.org | 1 |
 | `optical-discs` | www.accuraterip.com | 1 |
 | `optical-discs` | www.canada.ca | 1 |
 | `optical-discs` | www.exactaudiocopy.de | 1 |

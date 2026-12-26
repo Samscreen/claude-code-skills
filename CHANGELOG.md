@@ -6,6 +6,30 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.78] - 2026-12-26
+
+### Added
+
+- `optical-discs`' `drive-study`: how to work out an undocumented drive. It has the order to work in, what every drive
+  shares and what each maker changes, which files to ask for and what each one gave, five levels of risk, what a script
+  needs before it changes a setting, and the mistakes one full study made.
+- `optical-discs`' `scripts/compare_reads.py`: compares several rips of one track, names each second that differs, and
+  says whether some mix of them reaches a trusted checksum.
+- `drive_baseline.py --watch MINUTES`: reads one part of a disc and logs the speed every ten seconds, to show a drive that
+  speeds up or slows down later. It still changes nothing.
+- `drive_baseline.py` names 13 more features, so it now names all 36 that one Blu-ray writer lists.
+
+### Changed
+
+- The steps for studying an undocumented drive moved from `drive-profiles` to `drive-study`.
+
+### Fixed
+
+- `optical-drives` treated Pioneer's quiet and persistent quiet modes as one. Both declare 40x, but persistent quiet ripped
+  at about 2x, and older rips that declared 40x ran at 6x to 8x. Equal declared speeds are no longer taken as equal modes.
+- `optical-drives` now says that QPxTool's error scan of a Pioneer drive sends `3B`, the command that also writes firmware.
+- The serial number also hides in hex in a saved features reply. The masking rule now covers both forms.
+
 ## [0.1.77] - 2026-12-26
 
 ### Added

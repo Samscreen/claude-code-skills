@@ -1,12 +1,12 @@
 # Drive profiles
 
-Read this to work out what an optical drive really does and record it: a new drive, one
-whose reviews disagree, or one nobody has documented. It covers sorting other people's claims from
-your own tests, which test settles which question, who already knows what about each maker, and what
-to keep.
+Read this to test what an optical drive really does and record it: a new drive, or one
+whose reviews disagree. It covers sorting other people's claims from your own tests, which test
+settles which question, who already knows what about each maker, and what to keep.
 
-The commands, the dangerous ones and permissions are `optical-drives`'; ripping is
-`audio-cd-ripping`'s; which drive to buy, and flashing, are `drive-firmware`'s.
+Working out an undocumented drive's commands and settings is `drive-study`'s. The commands, the
+dangerous ones and permissions are `optical-drives`'; ripping is `audio-cd-ripping`'s; which drive
+to buy, and flashing, are `drive-firmware`'s.
 
 ## Rules
 
@@ -27,6 +27,8 @@ The commands, the dangerous ones and permissions are `optical-drives`'; ripping 
 7. **Count independent sources.** Ten posts repeating one table are one source.
 8. **A blank is `unknown`, never "no".**
 9. **Leave out what names a person or a unit:** serial numbers, computer names, times of use.
+10. **Two settings are the same only when they match on the job you care about.** Equal declared
+    values aren't a match.
 
 ### Start with a baseline
 
@@ -41,7 +43,8 @@ It asks everything the drive will declare, times a disc at three places, and wri
 the tests still open. It changes nothing: its list of commands holds none that write, save, set a
 speed or move the tray. It masks the serial number, if the drive names one. Without `--disc` it
 needs no disc. It has been run against an emulated drive and simulated ones, not yet a real one, so
-compare its first results with `sg_inq` and `sg_get_config`.
+compare its first results with `sg_inq` and `sg_get_config`. One real drive's recorded replies were
+played through it, and it read them right and masked the serial.
 
 ### Then the tests, safest first
 
@@ -50,11 +53,12 @@ compare its first results with `sg_inq` and `sg_get_config`.
 | Which unit is it? | The baseline; the label for its date and maker | None | Model, firmware and controller written down |
 | What does it claim? | The baseline | None | Every line stays `reported` |
 | How fast does it read? | The baseline with `--disc`, on two discs of each kind | CD, DVD, Blu-ray | The timed speed, never the declared one |
+| Does its speed change later? | The baseline with `--watch 5`, right after loading | Any | The table: a few seconds can't show it |
 | What's its read offset? | Look it up, then rip a disc that's in AccurateRip | Popular audio CD | Every track matches (`audio-cd-ripping`) |
 | Does it cache audio? | `cd-paranoia -d /dev/sr0 -A` | Clean audio CD | Its verdict |
 | Are its C2 pointers right? | Rip a clean copy, then the damaged one, and compare | Two copies, or one marked after the first rip | Wrong samples flagged, right ones not |
 | Does it obey a speed request? | Time a read, ask for a slow speed, time it again | Any | The timing changes |
-| Does a setting do anything? | *Studying an undocumented drive*, below | Any | Timing or sound changes, after a reload |
+| Does a setting do anything? | `drive-study`: an unsaved change, a reload, a comparison | Any | Timing or sound changes, after a reload |
 | Which speed reads a damaged disc right? | Rip the same bad track several times in each mode, reloading between sets, in mixed order | A damaged disc AccurateRip knows | One mode matches more often, for that disc |
 | Does it slow down for films? | Time a film and a data disc of the same kind | Both | A gap on this drive, in the same mode |
 | Does it read outside the tracks? | `redumper drive::test`, last: it can hang a drive (fact `od-redumper`) | Mixed-mode CD | Its report |
@@ -100,21 +104,6 @@ need `--pio-nosave`, and Plextor's Silent Mode `--sm-nosave` (fact `dp-saves`).
   and `drive-firmware` says how to tell.
 - **For Blu-ray speed,** MakeMKV has a speed setting of its own; its author nearly killed a drive
   while trying settings (fact `dp-makemkv`). Treat it as a setting to test, not a default.
-
-### Studying an undocumented drive
-
-1. **Search what's already known:** your own records, then the sources above.
-2. **Collect every read-only answer in one run,** as a baseline to compare with.
-3. **Open the maker's utility only for what's still missing,** and read its license first: many
-   forbid taking it apart, and the law differs by country. Its help file is free to read.
-4. **Confirm each command in two independent sources** before it's sent.
-5. **Script it with an allow list:** each test names the exact bytes it may send, and all else is
-   refused. Open the drive exclusively, and restore after an error, Ctrl+C or a closed terminal.
-6. **Try the script on a simulated drive, then in QEMU with an emulated one,** and copy what the real
-   system does, such as udev's tray lock.
-7. **Change one thing at a time in random order,** repeat it, and compare with old records before
-   believing either.
-8. **Fill in the profile,** what wasn't tested included.
 
 ### A finished example
 

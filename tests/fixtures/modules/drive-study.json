@@ -1,0 +1,54 @@
+[
+  {
+    "query": "Nobody has documented this DVD drive's vendor commands. How do I work them out without breaking it?",
+    "should_trigger": true
+  },
+  {
+    "query": "Do all optical drives use the same SCSI commands, or does each maker have its own?",
+    "should_trigger": true
+  },
+  {
+    "query": "Do I need the driver or firmware file to reverse engineer my Blu-ray drive?",
+    "should_trigger": true
+  },
+  {
+    "query": "I ripped the same scratched track five times and got different checksums. Which second is wrong?",
+    "should_trigger": true
+  },
+  {
+    "query": "My drive says 40x in two modes but one rips far slower. Are they the same setting?",
+    "should_trigger": true
+  },
+  {
+    "query": "What must a script have before it changes a setting on someone's CD drive?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can I decompile the vendor's drive utility to find its commands?",
+    "should_trigger": true
+  },
+  {
+    "query": "Does my drive speed up a few minutes after a disc loads?",
+    "should_trigger": true
+  },
+  {
+    "query": "How should I write down what my new drive can do?",
+    "should_trigger": false,
+    "note": "drive-profiles"
+  },
+  {
+    "query": "Is it safe to flash my drive with modified firmware?",
+    "should_trigger": false,
+    "note": "drive-firmware"
+  },
+  {
+    "query": "Which Linux commands need root to talk to /dev/sr0?",
+    "should_trigger": false,
+    "note": "optical-drives"
+  },
+  {
+    "query": "What does an AccurateRip confidence of 2 mean?",
+    "should_trigger": false,
+    "note": "audio-cd-ripping"
+  }
+]

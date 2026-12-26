@@ -24,7 +24,7 @@
     "should_trigger": true
   },
   {
-    "query": "This DVD drive has no documentation at all. How do I work out its features safely?",
+    "query": "I just got a used DVD drive. Which tests should I run on it, and in what order?",
     "should_trigger": true
   },
   {

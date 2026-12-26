@@ -69,7 +69,7 @@ Work down the list, and stop at the first verified rip:
 2. **Rip again at another speed, slower first, then faster:** cyanrip's `-S`, where the drive obeys
    it, or the drive's own quiet and performance modes. Keep each track from whichever read verified.
 3. **Require agreement:** `-Z 2` repeats a track until its checksums match twice. That's consistency, so
-   the database check still decides. Don't settle it by majority either; see below.
+   the database check still decides: see below.
 4. **Raise retries with `-r`, in multiples of 5.** libcdio-paranoia tests its limit only on every
    fifth retry (fact `ac-retry5`), so 12 may never stop where you expect.
 5. **Try another drive,** of a different make. It often reads what the first couldn't.
@@ -89,7 +89,10 @@ the drive's two speed modes, reloading the disc for each set of four, and checke
 
 - **Neither speed was the safe one.** Each mode got right a track the other got wrong.
 - **The errors repeated.** The slower mode gave one wrong checksum for track A 6 times in 12. A
-  majority vote over all 24 reads would have kept wrong data.
+  majority vote over all 24 reads would have kept wrong data, and stopping at two that agree would have
+  kept a wrong copy in 8 of 12 tries.
+- **A right copy hid in wrong ones.** One mix of track A's slower reads, second by second, matched the
+  database. `drive-study` has the script that finds where reads differ.
 - **Nothing warned of them.** All 33 wrong reads ended with "no error reported", and cyanrip's repair
   counts looked the same on right and wrong ones. C2 wasn't asked for.
 - **All the damage sat in five separate seconds.** A checksum for each second of audio, not only each
