@@ -156,7 +156,7 @@ Severity uses the standard's status words.
 | SELinux or AppArmor off | `getenforce`, `aa-status` | `GAP` | Re-enable, permissive first; fix denials |
 | Disk or inodes past 90% | `df -h`, `df -i` | `GAP` | Find what grew; fix rotation |
 | Clock unsynchronized | `timedatectl` | `GAP` | One daemon, enabled |
-| Backups never restored | A dated restore record | `GAP` | Restore one and record it |
+| Backups never restored | A dated restore record | `BLOCKER` | Restore one and record it |
 
 ## Why
 

@@ -63,7 +63,6 @@ Conditional Access, Intune and Defender, so Premium is the usual choice once PCs
 Settings 4 to 10 match SCuBA's policies, with its wording softened where a small company needs guest
 sharing. Before 5 and 10, read the sign-in log for a scanner or an old app that would stop.
 
-<!-- example: unchecked, pwsh isn't installed where this was written; each cmdlet and parameter was checked on its Microsoft Learn page -->
 ```powershell
 Connect-ExchangeOnline
 
@@ -75,7 +74,7 @@ Get-Mailbox -ResultSize Unlimited |
     Format-Table UserPrincipalName, ForwardingSmtpAddress, ForwardingAddress
 
 # Then change. Remove -WhatIf once the preview is right.
-Set-AdminAuditLogConfig -UnifiedAuditLogIngestionEnabled $true
+Set-AdminAuditLogConfig -UnifiedAuditLogIngestionEnabled $true -WhatIf
 Set-HostedOutboundSpamFilterPolicy -Identity Default -AutoForwardingMode Off -WhatIf
 ```
 

@@ -6,6 +6,47 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.69] - 2026-12-26
+
+Every module and this repository were checked against their own rules, and against each other.
+
+### Security
+
+- `commit-signing` makes an RSA-3072 key, not Ed25519, and `networking-security` adds a pre-shared key to
+  WireGuard, as `cryptography` already advised.
+- `infrastructure-as-code` deletes the plaintext plan its scanners read, and says to keep an ephemeral
+  password in a secret manager.
+- `docker-containers` checks each package's hash.
+
+### Changed
+
+- `skillcheck` fails a module with an empty section, a hidden character in `.claude-plugin/`, and settings
+  that leave on an installed copy of a plugin served from the same repository.
+- The weekly fact check has 60 minutes, not 20: with 2,700 sources it was close to being cut off, which
+  opens no issue.
+- Vale moves to 3.33.1, here and in `house-style`'s `prose-check`.
+- `privacy-and-compliance`: California's revenue threshold for 2027 and 2028.
+
+### Fixed
+
+- `cutting-process-settings`: acetylene never above 15 psig, a flash arrester at each coupled cylinder,
+  and AR or Hardox ground before welding even after oxygen plasma.
+- `tool-steel-and-thick-plate-welding` and `plate-cutting-and-machining`: cracks can show from 48 hours to
+  weeks later, so one day's wait before inspection isn't enough. SSAB doesn't say that air plasma needs
+  no preheat.
+- `wear-surfacing`: the limits and controls for hexavalent chromium, which it named and didn't give.
+- `screen-media` and `spring-wire` agree on heating heavy wire: leave it to the maker.
+- `careful-rollout`: renaming a column copies the old values, twice, before anything reads the new one.
+- `people-leaving`: an unlicensed OneDrive is archived after 93 days, even while the account exists.
+- `forms`: the quantity example refused no number outside its limits. `html-coding` now agrees with it.
+- `accessible-charts` and `office-themes-and-charts`: the examples no longer read the finding out twice,
+  and swapping a theme no longer leaves a broken file behind when it fails.
+- `microsoft-365-admin`: the first change is previewed too, as the comment said.
+- `skillcheck --verify` calls an empty page unread, not a quote gone, and one page with an unknown
+  character set no longer ends the run. `--examples` fails when `pwsh` itself fails.
+- Fourteen modules named another module that doesn't exist, has moved or has since shipped.
+- `docs/withdrawing-a-skill.md` says how a withdrawal reaches an organization's claude.ai.
+
 ## [0.1.68] - 2026-12-26
 
 ### Added

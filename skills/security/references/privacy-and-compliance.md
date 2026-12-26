@@ -33,7 +33,7 @@ employees are involved.
 |---|---|---|---|
 | GDPR | Anyone handling data of people in the EU in offering them goods or services, or watching them; not purely household use | In force | `pc-minimize`, `pc-household` |
 | ePrivacy, Art. 5(3) | Anyone storing or reading on a user's device | In force | `pc-eprivacy` |
-| CCPA, California | A business past one threshold: revenue over $26.625 million, data on 100,000 residents or households, or half its revenue from selling data | In force; employees and business contacts since 2023 | `pc-ccpa`, `pc-ccpa-scope` |
+| CCPA, California | A business past one threshold: revenue over $28,488,750 ($26,625,000 until 2026-12-31), data on 100,000 residents or households, or half its revenue from selling data | In force; employees and business contacts since 2023 | `pc-ccpa`, `pc-ccpa-scope` |
 | Other US states | It varies. Virginia leaves out people acting for work | Check each | `pc-virginia` |
 | Cyber Resilience Act | Makers of products with digital elements sold in the EU | Reporting since 2026-09-11; the rest 2027-12-11 | `pc-cra-report`, `pc-cra-dates` |
 | AI Act | Providers and users of AI systems in the EU | Mostly since 2026-08-02; high-risk uses from 2027-12-02, or 2028-08-02 inside regulated products | `pc-ai-dates`, `pc-ai-high-risk` |
@@ -117,15 +117,15 @@ Severity uses the standard's status words.
 
 - **The reason:** the GDPR asks for data "limited to what is necessary" and kept no longer (fact
   `pc-minimize`); it's the cheapest defense anywhere, since what isn't there can't leak.
-- **What it costs:** questions nobody can answer later from data that wasn't kept.
+- **What it costs:** some later questions.
 - **When to choose differently:** tax, payroll, safety and quality records have legal minimums.
 
 ### Telemetry off by default
 
 - **The reason:** the device rule covers any information (fact `pc-edpb-eprivacy`), and users leave
   tools that report on them in silence.
-- **What others do:** some large tools send usage unless told not to. They have lawyers.
-- **What it costs:** little knowledge of real use. Ask people, or count downloads.
+- **What others do:** some large tools send usage unless told not to.
+- **What it costs:** little knowledge of real use. Ask people.
 - **When to choose differently:** an internal tool whose users have been told.
 
 ## Facts
@@ -144,7 +144,7 @@ Publications Office, since EUR-Lex refuses scripts.
 | `pc-edpb-eprivacy` | EDPB: that rule is wider than personal data | [Guidelines 2/2023, PDF](https://www.edpb.europa.eu/system/files/2024-10/edpb_guidelines_202302_technical_scope_art_53_eprivacydirective_v2_en_0.pdf) | "regardless of whether or not it is personal data" and "they do not analyse the application of the exemptions" | 2026-12-24 | 2027-12-24 |
 | `pc-wp194` | EU regulators: analytics needs consent | [WP194, PDF](https://ec.europa.eu/justice/article-29/documentation/opinion-recommendation/files/2012/wp194_en.pdf) | "not strictly necessary to provide a functionality explicitly requested by the user" | 2026-12-24 | 2027-12-24 |
 | `pc-cnil` | France exempts some audience measurement | [CNIL](https://www.cnil.fr/en/sheet-ndeg16-use-analytics-your-websites-and-applications) | "cookies used for audience measurement are exempt from consent" and "Most large audience measurement offerings do not fall within the scope of the exemption" | 2026-12-24 | 2027-06-24 |
-| `pc-ccpa` | CCPA thresholds | [California Privacy Protection Agency](https://cppa.ca.gov/faq.html) | "$26.625 million or more (effective January 1, 2025)" | 2026-12-24 | 2027-01-24 |
+| `pc-ccpa` | The CCPA's revenue threshold for 2027 and 2028 is $28,488,750; it changes every odd-numbered year | [California Privacy Protection Agency](https://cppa.ca.gov/regulations/cpi_adjustment.html) | "$28,488,750" | 2026-12-26 | 2028-12-26 |
 | `pc-ccpa-scope` | CCPA covers employees and business contacts | [Attorney General](https://oag.ca.gov/privacy/ccpa) | "expired on December 31, 2022" | 2026-12-24 | 2027-12-24 |
 | `pc-virginia` | Virginia leaves out people acting for work | [Code of Virginia](https://law.lis.virginia.gov/vacodefull/title59.1/chapter53/) | "does not include a natural person acting in a commercial or employment context" | 2026-12-24 | 2027-12-24 |
 | `pc-omnibus` | The digital omnibus is in committee | [Parliament, 2025/0360(COD)](https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360%28COD%29) | "Awaiting committee decision" | 2026-12-24 | 2027-02-24 |

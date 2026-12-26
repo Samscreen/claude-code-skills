@@ -9,6 +9,8 @@ Whether to retry, backoff and jitter are `error-handling`'s. The time limits of 
 clients are `python-http-clients`', serving an old value while a source is down is `caching`'s, and
 the status and body a rejected caller gets are `error-responses`'.
 
+**Contents:** Rules (steps, languages, shedding), Mistakes, Audit, Why, Facts, Sources.
+
 ## Rules
 
 1. **Give every outside call a deadline shorter than your own caller's.** Go's `http.Client` (fact
@@ -295,7 +297,7 @@ Severity uses the standard's status words.
 
 ## Sources
 
-Rules are in our own words. The code is ours, and its numbers are from runs on 2026-12-26 with
+The code is ours, and its numbers are from runs on 2026-12-26 with
 Python 3.13, Go 1.26, Node.js 22, PHP 8.3 and Ruby 3.3.
 
 | Source | Used for | License |

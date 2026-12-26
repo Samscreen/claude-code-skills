@@ -73,7 +73,7 @@ from __future__ import annotations
 
 
 def parts(version: str) -> tuple[int, ...]:
-    """Split "1.10.2" into numbers, so that 1.10 comes after 1.9."""
+    """Split "1.10.2" into numbers, so that 1.10 comes after 1.9. Raises on "1.10.0-rc1"."""
     return tuple(int(part) for part in version.split("."))
 
 

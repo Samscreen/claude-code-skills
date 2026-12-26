@@ -6,7 +6,7 @@ spacing with what the studies support, numbers that line up in tables, and shipp
 the Open Font License.
 
 Type tokens are `visual-theme`'s; dark text and backgrounds, `dark-mode`'s; reading distance on a
-wall, `wall-displays`'s; and licenses other than a font's, `security`'s licensing module's.
+wall, `wall-displays`'s; and licenses other than a font's, `security`'s `software-licenses`.
 
 ## Rules
 

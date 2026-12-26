@@ -7,8 +7,7 @@ strips, gauge against decimal thickness, galvanized bends and safety.
 It covers sheet of about 22 to 10 gauge, bare and galvanized; A36, A572-50 and A514 plate; and AR
 plate from AR235 to AR500, branded families included. The `structural-and-wear-plate` module takes
 grade choice and heat limits, `plate-cutting-and-machining` the blank, `welding-procedures` welds.
-It doesn't cover folding (leaf) machines or hooks bent in wire cloth: their springback, radii and
-whether a hook may be bent further come from the wire's specification and the machine's maker.
+Folding (leaf) machines are `sheet-metal-forming`'s, and hooks bent in wire `spring-wire`'s.
 
 ## Rules
 

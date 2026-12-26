@@ -7,7 +7,7 @@ active trace ID into logs from Python's `logging`, Go's `slog`, Monolog and sema
 
 What to log, levels, retention, SLOs and alerts are `logging-and-observability`'s. Choosing a
 logging library, redaction and severity numbers are `logging-libraries`'. Consent for telemetry from
-users' machines is the security skill's `privacy-and-telemetry`.
+users' machines is the security skill's `privacy-and-compliance`.
 
 ## Rules
 

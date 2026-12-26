@@ -229,6 +229,10 @@ def _powershell(text: str, run: Callable) -> str:
         "$errors | ForEach-Object { $_.Message }"
     )
     parsed = _tool(run, ["pwsh", "-NoProfile", "-NonInteractive", "-Command", command], text)
+    if parsed.returncode:
+        # A parse that never happened reports no errors, which reads as a pass.
+        why = " ".join((parsed.stderr or parsed.stdout).split())
+        return f"pwsh exited {parsed.returncode}: {why}"
     return " ".join(parsed.stdout.split())
 
 

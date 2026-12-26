@@ -62,7 +62,7 @@ itself. Nesting software is out of scope.
 
 - **Bending or welding over the as-cut edge.** The hard skin cracks in the bend, and the oxide
   layer contaminates the weld. Grind first.
-- **Declaring a part crack-free at the table.** Delayed cracks appear hours to weeks later.
+- **Declaring a part crack-free at the table.** Delayed cracks appear from 48 hours to weeks later.
   Inspect after the mill's delay, and keep the preheat and postheat records.
 - **Preheating laser or nitrogen-plasma cuts "to be safe".** It spoils the edge. Preheat
   belongs to oxyfuel and oxygen plasma.
@@ -110,8 +110,8 @@ Severity uses the standard's status words.
 - **What others do, and why:** shops with no furnace cut slowly instead; SSAB accepts that only
   as a substitute and does not guarantee it.
 - **What it costs:** heating time, fuel or power, and floor space for cooling.
-- **When to choose differently:** below the mill's threshold thickness, or with air or nitrogen
-  plasma, laser or waterjet.
+- **When to choose differently:** below the mill's threshold thickness, or with nitrogen plasma,
+  laser or waterjet. SSAB doesn't say for air plasma.
 
 ### Keep heat out of small parts
 

@@ -6,7 +6,7 @@ pages, cookie attributes and prefixes, CORS, and checking what a live site sends
 
 The Content Security Policy itself, Trusted Types and Subresource Integrity are the web-security
 module's. Sessions, tokens and sign-in are the security skill's sign-in-and-recovery module's,
-consent for cookies its privacy-and-compliance module's, and TLS the operations skill's.
+consent for cookies its privacy-and-compliance module's, and which TLS to use its cryptography module's.
 
 ## Rules
 

@@ -60,8 +60,8 @@ hardfacing, `wear-surfacing`; choosing and heat treating tool steel, `tool-steel
     (fact `cut-weld-oxide`); some mills grind deeper (fact `cut-weld-grind`). Air and nitrogen
     plasma nitride causes porosity (fact `tsw-air-plasma-nitride`). Hypertherm calls oxygen
     plasma weld-ready on carbon steel, but on wear plate the mill's removal rule still applies.
-12. **Inspect oxyfuel-cut bevels on thick AR plate before welding.** Edge cracks show hours to
-    weeks later (fact `cut-crack-delay`). Use the mill's cutting preheat, slow-cool cut parts
+12. **Inspect oxyfuel-cut bevels on thick AR plate before welding.** Edge cracks show from 48
+    hours to several weeks later (fact `cut-crack-delay`), so wait two days at least. Use the mill's cutting preheat, slow-cool cut parts
     stacked under a blanket, and check bevels by MT or PT before fit-up.
 
 ## Mistakes
@@ -120,7 +120,7 @@ Severity uses the standard's status words.
 - **The reason:** cut-edge cracks appear after the part leaves the table; welded over, they are
   found only in service or by volumetric testing.
 - **What others do, and why:** some shops cut and weld the same shift; on thin plate that holds.
-- **What it costs:** a day's wait and an MT or PT pass.
+- **What it costs:** at least two days' wait and an MT or PT pass; a crack can still show later.
 - **When to choose differently:** plasma, laser or waterjet cuts, and thin plate, carry less risk.
 
 ## Facts
@@ -142,7 +142,7 @@ Versions, dates and defaults, each named elsewhere in this module by its ID. Che
 | `tsw-312-800f` | Lincoln limits ER312 to 800 °F (420 °C) | [Lincoln Electric](https://www.lincolnelectric.com/en/Products/lincolner312_gtaw) | "Applications should be limited to 800°F (420°C)" | 2026-12-09 | 2027-12-09 |
 | `tsw-hardox-400-450-thick` | Hardox 400: 175 °C (347 °F) from 50.1 mm, 200 °C (392 °F) 80.1 to 100 mm (table end); Hardox 450: 150 °C (302 °F) 40.1 to 160 mm | [SSAB](https://www.ssab.com/en/support/how-to-process/how-to-weld/preheating-and-interpass-temperature/recommended-interpass-preheating-temperature) | "40.1 - 160.0 mm" | 2026-12-09 | 2027-12-09 |
 | `tsw-hardox-500-550-thick` | Hardox 500 and 550: 200 °C (392 °F) from 30.1 mm, to 103 and 65 mm | [SSAB](https://www.ssab.com/en/support/how-to-process/how-to-weld/preheating-and-interpass-temperature/recommended-interpass-preheating-temperature) | "30.1 - 103.0 mm" | 2026-12-09 | 2027-12-09 |
-| `tsw-hardox-max-heat-input` | Hardox maximum heat input: 2.5 kJ/mm at 30 and 40 mm (SSAB prints 62.5 kJ/in) | [SSAB](https://www.ssab.com/en/support/how-to-process/how-to-weld/how-to-weld-hardox/heat-input/calculations-of-heat-input) | "The recommended maximum heat input (Q) for Hardox® steel is outlined in the graph below." | 2026-12-09 | 2027-12-09 |
+| `tsw-hardox-max-heat-input` | Hardox maximum heat input: 2.5 kJ/mm at 30 and 40 mm (SSAB prints 62.5 kJ/in) | [SSAB](https://www.ssab.com/en/support/how-to-process/how-to-weld/how-to-weld-hardox/heat-input/calculations-of-heat-input) | "30 2.5 1.18 62.5 40 2.5 1.57 62.5" | 2026-12-26 | 2027-12-26 |
 | `tsw-hardox-600-austenitic` | Hardox 600: low-alloy table ends at 30 mm; austenitic filler, 100 °C (212 °F) at 10.1 to 65 mm | [SSAB](https://www.ssab.com/en/support/how-to-process/how-to-weld/preheating-and-interpass-temperature/recommended-interpass-preheating-temperature) | "10.1 - 65.0 mm" | 2026-12-09 | 2027-12-09 |
 | `tsw-hardox-extreme` | Hardox Extreme: austenitic filler only, 100 °C (212 °F) preheat and interpass, 12 to 19 mm | [SSAB](https://www.ssab.com/en/support/how-to-process/how-to-weld/preheating-and-interpass-temperature/recommended-interpass-preheating-temperature) | "12.0 - 19.0 mm" | 2026-12-09 | 2027-12-09 |
 | `tsw-algoma-mtr-ce` | Algoma uses the certificate's carbon equivalent for critical work | [Algoma](https://www.algoma.com/wp-content/uploads/2025/09/Heat-Treated-Steel-Plate-6-1.pdf) | "The carbon equivalent calculated from the mill test report should be used for critical applications." | 2026-12-09 | 2027-12-09 |

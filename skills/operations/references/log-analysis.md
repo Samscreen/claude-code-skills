@@ -42,7 +42,6 @@ you applied.
 
 ### Windows event logs
 
-<!-- example: unchecked, pwsh isn't installed where this was written; each parameter and key was checked on its Microsoft Learn page -->
 ```powershell
 Get-WinEvent -MaxEvents 500 -FilterHashtable @{
     LogName = 'System'; Id = 41, 1074, 6006, 6008

@@ -47,7 +47,6 @@ Entra ID, Intune and Windows PCs `microsoft-365-admin`. Network firewalls and se
 
 ### Read-only checks
 
-<!-- example: unchecked, pwsh isn't installed where this was written; each cmdlet and parameter was checked on its Microsoft Learn page -->
 ```powershell
 Get-SmbServerConfiguration | Format-List EnableSMB1Protocol, RequireSecuritySignature
 Get-SmbClientConfiguration | Format-List RequireSecuritySignature

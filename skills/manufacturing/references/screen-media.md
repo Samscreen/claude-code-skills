@@ -7,8 +7,8 @@ tension, rubber and polyurethane panels, and paired field trials of media.
 It covers aggregate, mining and recycling screens: the drawing and purchase order, the hook
 against the deck, and proof that one media outlasts another. The `structural-and-wear-plate`
 module chooses plate grades, `welding-procedures` writes the hook strip's weld procedure, and
-`plate-and-sheet-forming` bends a hook in plate or sheet. A hook bent in wire cloth follows the
-wire's own specification and the folding machine's maker, which no module here covers yet.
+`plate-and-sheet-forming` bends a hook in plate or sheet. A hook bent in wire follows
+`spring-wire`; a sheet shroud bent on a folder, `sheet-metal-forming`.
 
 ## Rules
 
@@ -57,8 +57,9 @@ wire's own specification and the folding machine's maker, which no module here c
    leave the maker's clearance between hook and side plate.
 8. **Make the hook to suit the media, and never arc-weld across tensioned high-carbon wire.**
    Cloth takes a folded sheet shroud spot-welded at its edge (facts `screen-hook-type-a`,
-   `screen-shroud-wire`), and fine wire a double fold that can't cut it. Heavy wire is formed
-   after its edge is annealed or induction-heated. Light perforated plate takes a formed hook,
+   `screen-shroud-wire`), and fine wire a double fold that can't cut it. Makers anneal
+   or induction-heat the edge of heavy wire, about 5/16 in and up, before bending it, which gives
+   up the temper at the hook: leave that to them, and bend lighter wire cold, by `spring-wire`. Light perforated plate takes a formed hook,
    heavy plate a welded mild-steel hook strip.
 9. **Weld a hook strip continuously, and keep the weld toe off the holes.** Stitch-weld ends are
    a far weaker fatigue detail (fact `screen-weld-category`), and a cut hole near a weld toe
@@ -111,13 +112,13 @@ Severity uses the standard's status words.
 
 ### Fold the hook; don't weld the wire
 
-- **The advice:** shroud or fold cloth into its hook; form heavy wire hot.
+- **The advice:** shroud or fold cloth into its hook; leave heavy wire's heated hooks to the maker.
 - **The reason:** screen wire's carbon equivalent needs high preheat and slow cooling to weld,
   and even then the weld's heat leaves hard martensite beside a band softened past its temper;
   annealing the martensite away takes the temper with it. That edge is where the wire cracks,
   and where vibration stresses it most.
 - **What others do, and why:** makers spot-weld only the sheet, at the hook's edge.
-- **What it costs:** a press brake, sheet stock and forming steps.
+- **What it costs:** sheet stock.
 - **When to choose differently:** a weld qualified by test, macroetch and hook pull, kept out of
   the span, by the `welding-procedures` module.
 
@@ -128,7 +129,7 @@ Severity uses the standard's status words.
   threshold. A clamped hook sees a small range; a worn or loose rail adds bending, and only a
   continuous weld keeps margin then.
 - **What others do, and why:** structural codes bar intermittent fillets under cyclic load.
-- **What it costs:** more weld metal and heat.
+- **What it costs:** more heat.
 - **When to choose differently:** a bolt-down panel with no hook.
 
 ### Even tension
@@ -138,7 +139,7 @@ Severity uses the standard's status words.
   wires fatigue; an over-tight one bends the hook strip as the rail levers it.
 - **What others do, and why:** machine makers give general torque charts and "drum tight", not
   a tension, so sequence and recheck carry the load.
-- **What it costs:** a second visit and a written sheet.
+- **What it costs:** a second visit.
 - **When to choose differently:** use the machine maker's figure where its manual gives one.
 
 ### Paired trials

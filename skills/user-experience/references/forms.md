@@ -44,7 +44,7 @@ its `html-coding`. Labels and capitals are `interface-text`'s; rows edited in a 
 |---|---|---|
 | A date they know, such as a birthday | Typed, with the format shown | No calendar needed (fact `frm-gov-date`) |
 | A date near today, such as a due date | A picker that also takes typing | The weekday matters |
-| A quantity | `inputmode="numeric"` with a pattern | The wheel changes `type="number"`: 5 became 4 in our test |
+| A quantity | `inputmode="numeric"` with a pattern that holds its limits | The wheel changes `type="number"`: 5 became 4 in our test |
 | A scanned code | Its own field, and Enter handled | A scanner that sends Enter submits the form |
 | A choice of two to five | Radio buttons | Every choice shows |
 
@@ -57,8 +57,9 @@ every current browser since 2023 (fact `frm-user-invalid`):
 ```html
 <form method="post" novalidate>
   <label for="quantity">Quantity, 1 to 500 (required)</label>
-  <input id="quantity" name="quantity" required inputmode="numeric" pattern="[0-9]+">
-  <p class="hint">Enter a whole number, such as 12.</p>
+  <input id="quantity" name="quantity" required inputmode="numeric"
+         pattern="[1-9][0-9]?|[1-4][0-9][0-9]|500">
+  <p class="hint">Enter a whole number from 1 to 500.</p>
   <button>Save line</button>
 </form>
 ```

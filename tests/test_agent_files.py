@@ -32,6 +32,7 @@ def test_clean_agent_and_research_files_pass(repo):
         "CLAUDE.md",
         ".claude/rules/python.md",
         ".claude/settings.json",
+        ".claude-plugin/notes.md",
         "research/runs/2026-01-01-R99.md",
         "research/prompts/R99.md",
         "src/tool/module.py",
