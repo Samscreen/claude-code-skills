@@ -1,7 +1,7 @@
 # Research runs
 
-Sixty-eight prompts, one file each. All have been run, and each links its filed result in the Result
-column. A new prompt is marked `not run` until its result is filed. R24 and R21b, which unblocked
+Seventy-one prompts, one file each. All but R43, R44 and R45, written on 2026-12-26, have been run,
+and each that has links its filed result in the Result column. A new prompt is marked `not run` until its result is filed. R24 and R21b, which unblocked
 `supply-chain-security`, are in, and so are R31, R31b and R32, which unblock `model-choice`,
 `agent-harness` and `multimodal-pipelines` (the owner, 2026-12-01). Each file is the whole prompt:
 paste all of it into a new claude.ai chat with Research turned on (or Web search, if Research
@@ -79,6 +79,9 @@ How to save a report and send it back is in [Taking in a result](../README.md#ta
 | R32 | 1 | [R32-multimodal-pipelines.md](R32-multimodal-pipelines.md) | Voice, image and video pipelines for models: speech to text, vision and documents, video, speech output, real-time voice, media privacy | multimodal-pipelines, and the media part of model-choice | [2026-12-01](../runs/2026-12-01-R32-multimodal-pipelines.md) |
 | R41 | 1 | [R41-windows-desktop-apps.md](R41-windows-desktop-apps.md) | Windows desktop apps: high DPI, dark mode, notifications, updates and shipping | csharp-coding, windows-app-shipping, windows-desktop-apps | [2026-12-26](../runs/2026-12-26-R41-windows-desktop-apps.md) |
 | R42 | 1 | [R42-small-company-it-and-backups.md](R42-small-company-it-and-backups.md) | Microsoft 365, Entra ID, devices, offboarding, backup and recovery for a small company | microsoft-365-admin, backup-and-recovery, windows-admin, active-directory-security | [2026-12-26](../runs/2026-12-26-R42-small-company-it.md) |
+| R43 | 1 | [R43-internal-tools-on-windows.md](R43-internal-tools-on-windows.md) | Keeping an internal web tool alive on Windows: services, sign-in, HTTPS, alerts, updates, backup, handover, and a reporting copy | windows-admin, windows-app-shipping, a new `operations` module, and `data` | not run |
+| R44 | 1 | [R44-small-company-email-fraud-and-shop-network.md](R44-small-company-email-fraud-and-shop-network.md) | Email authentication, payment fraud, cyber insurance, the lists to keep, machine controllers, phones, backup internet and power | two new `operations` modules, networking-security | not run |
+| R45 | 1 | [R45-epicor-kinetic-beyond-code.md](R45-epicor-kinetic-beyond-code.md) | Loading data, travelers and forms, quoting and job costing, monthly updates, attachments, the configurator and reporting | epicor-kinetic, and a new `business-apps` module | not run |
 
 Four topics were researched in the building session, before these prompts, so none has a prompt
 here. Their results are filed with the rest:
