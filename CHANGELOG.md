@@ -6,6 +6,31 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.62] - 2026-12-26
+
+### Added
+
+- `coding`'s `python-versions`: moving to a newer Python, what 3.15 added, and which type checkers
+  know it.
+- `coding`'s `python-packaging`: build backends, the license fields setuptools drops in February
+  2027, dependency groups, and publishing to PyPI with no stored token.
+- `coding`'s `python-http-clients`: which client to choose now that httpx has an unfixed flaw, and a
+  download whose size and time limits hold, tested.
+- `operations`' `active-directory-security`: NTLM signing before May 2027, LDAP signing, certificate
+  mapping, AD CS, and gMSA or dMSA accounts.
+- `operations`' `windows-server-upgrades`: getting off Windows Server 2016, whose free updates end on
+  2027-01-12.
+- `git-workflows`' `commit-signing`: signing with SSH, what the Verified badge means, bots, and
+  requiring signatures.
+- `gitignore` covers files too large for GitHub, and Git LFS. `ci-speed` has what Actions costs.
+  `powershell-security` covers installing modules with PSResourceGet.
+
+### Changed
+
+- `action-pinning` says that Dependabot sends no security alert for an action pinned by SHA, and
+  pauses alerts on a repository idle for a year. `rebasing-and-recovery` has the plan for Git 3.0.
+- Facts due by the end of December were checked again: zizmor 1.33.1, pre-commit 4.7.0, prek 0.6.2.
+
 ## [0.1.61] - 2026-12-24
 
 ### Added

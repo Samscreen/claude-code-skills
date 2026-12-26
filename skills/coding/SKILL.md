@@ -3,7 +3,7 @@ name: coding
 description: "Code in Python, TypeScript, HTML/CSS, C#, PowerShell, Bash, C, Go, Rust, PHP, Ruby, VBA, COBOL; errors, logging, performance, time zones, locales. Read it before writing, reviewing or debugging code, and before any question on code, even a quick one."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-24"
+  reviewed: "2026-12-26"
 ---
 
 # Coding
@@ -69,6 +69,9 @@ the fact's row is in whichever module holds it.
 |---|---|
 | [`python-coding`](references/python-coding.md) | Python 3: `pyproject.toml`, uv, Ruff and a strict type checker, type hints and idioms, explicit encodings and Windows console output, time zones with `zoneinfo`, and `requires-python` |
 | [`python-security`](references/python-security.md) | Python code that takes outside input: `subprocess` and shells, `eval`, `pickle` and `yaml.load`, SQL placeholders, archive extraction, temporary files, confining paths, `assert` as a check, and `secrets` for tokens |
+| [`python-versions`](references/python-versions.md) | Moving to a newer Python, and what 3.15 added: `lazy import`, `frozendict`, `sentinel`, closed `TypedDict`, the profilers, and which of ty, mypy, Pyrefly, pyright and Ruff know them |
+| [`python-packaging`](references/python-packaging.md) | Building and publishing a Python library or tool: `uv_build`, hatchling or setuptools, the license fields and their 2027 deadline, dependency groups, and publishing to PyPI from CI with no stored token |
+| [`python-http-clients`](references/python-http-clients.md) | Calling an HTTP service from Python: requests, httpx, httpx2, urllib3 or `urllib.request`, time limits that work, capping a download, a company's root certificate, and what a redirect passes on |
 | [`javascript-coding`](references/javascript-coding.md) | TypeScript and JavaScript on Node.js: `tsconfig` strictness, ES modules, Node versions and the built-ins that replace packages, type stripping, promise mistakes, and lint setup |
 | [`javascript-security`](references/javascript-security.md) | Untrusted input in Node.js code: `eval` and `new Function`, `exec` and `shell: true`, prototype pollution, path traversal, ReDoS, and SQL placeholders |
 | [`html-coding`](references/html-coding.md) | HTML and CSS: semantic markup and ARIA, the WCAG 2.2 basics (labels, alt text, headings, focus, contrast, target size), forms, their bounds and where they need CSRF protection, focus kept through a re-render, sticky headers, and modern CSS with dark mode and reduced motion |
@@ -150,8 +153,8 @@ status words are the standard's:
   copied from them. What each kept, dropped and why is in this skill's repository, in the
   research results of 2026-10-26.
 - Research runs R03 (style and types), R04 (input and configuration), R07 to R07e (errors,
-  logging, performance, caching and benchmarks), R09 (Python), R10 (TypeScript and the web), R11
-  (.NET and PowerShell), R12 (C and Meson), R13 (Java, Kotlin, PHP and Ruby), R15 (shell), R17
+  logging, performance, caching and benchmarks), R09 and R09b (Python), R10 (TypeScript and the web), R11
+  and R11b (.NET and PowerShell), R12 (C and Meson), R13 (Java, Kotlin, PHP and Ruby), R15 (shell), R17
   (legacy languages), R18 (internationalization) and R25 (Go, Rust and C++), filed in this skill's repository. They were leads until each claim
   was checked at its source.
 

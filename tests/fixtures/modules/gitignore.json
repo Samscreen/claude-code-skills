@@ -16,6 +16,10 @@
     "should_trigger": true
   },
   {
+    "query": "GitHub refused my push because a file is over 100 MB. Should I use LFS?",
+    "should_trigger": true
+  },
+  {
     "query": "I committed an API key and pushed it. What now?",
     "should_trigger": false,
     "note": "leaked-data"

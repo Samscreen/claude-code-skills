@@ -6,6 +6,35 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-26 — R08b, R09b and R11b taken in: six modules, and three claims contradicted
+
+- **Asked, by the owner (2026-12-26):** they ran the three prompts on claude.ai and attached the
+  reports. Each is filed under `research/runs/` with a table of what was verified, contradicted or
+  couldn't be checked, and the saved prompts are the versions run.
+- **Built:** `python-versions`, `python-packaging` and `python-http-clients` in `coding`;
+  `active-directory-security` and `windows-server-upgrades` in `operations`; and `commit-signing` in
+  `git-workflows`.
+- **Homes considered:** `python-coding` was 51 characters under the 16,000 limit. `outbound-requests`
+  holds addresses a user supplies, not choosing a client. `windows-admin` had 700 characters left.
+  `commits-and-pull-requests` and `releases-and-versions` had 1,000 and none for signing. Large files
+  fit `gitignore`, Actions prices `ci-speed`, and PSResourceGet `powershell-security`, so those got no
+  file of their own.
+- **Contradicted by the sources:** the LDAP ticket check is KB5134907, not KB5130741, and it's on by
+  default, not off. PSResourceGet's current version is 1.3.1, not 1.2.0. httpx isn't quite stalled,
+  and urllib3's four December fixes were missed.
+- **Filled in from primary sources,** since the reports said they hadn't covered them: commit signing,
+  Git LFS, and what Actions costs.
+- **Tested here:** size and time limits in three HTTP clients, where httpx used 584 MB under a 5 MB
+  cap, and a deadline checked inside `iter_content(65536)` never fired; headers across a redirect;
+  Python 3.15's features, on a beta, against five checkers; the same package built with three
+  backends; and SSH signing. The Windows commands were checked on their Learn pages and not run.
+- **Not added:** WinForms dark mode, until a module covers Windows desktop apps, and GitHub Apps
+  trusting a workflow's identity, a preview since 2026-12-18.
+- **Unread:** Microsoft's security advisory for the dMSA flaw, and github.com's own pages, refuse
+  scripts. The trigger evaluations weren't run; they're by hand only.
+- **Released as 0.1.62.** `src/skillcheck/core/` is unchanged since 0.1.50, so that release's
+  mutation run stands.
+
 ## 2026-12-24 — R01b and R04b taken in: five modules, and one recommendation not followed
 
 - **Asked, by the owner (2026-12-24):** they ran both prompts on claude.ai and attached the reports.

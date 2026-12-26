@@ -42,6 +42,10 @@ on the pins, the build script's hash and the toolchain version.
   share 20 concurrent jobs (fact `concurrent-jobs`). Narrow `push` to the default and release
   branches, and open a pull request before reading a branch's CI.
 - Put fast checks, such as lint and types, in their own job, so a failure shows in a minute.
+- **Know the bill on private repositories.** Each job rounds up to a whole minute, at $0.006 on Linux,
+  $0.010 on Windows and $0.062 on macOS, and ten ten-second jobs cost ten minutes. With no payment
+  method, runs stop once the plan's allowance is gone. Public repositories are free (fact
+  `actions-price`).
 
 ### Is the run on the default branch needed?
 
@@ -162,6 +166,7 @@ Versions, dates and practices, each named elsewhere by its ID.
 | `rust-queue` | Rust's bors runs the full suite on each approved pull request's merge commit before pushing it, and batches trivial ones into rollups | [rustc-dev-guide: CI](https://rustc-dev-guide.rust-lang.org/tests/ci.html) | "bors will create a merge commit and run the full test suite on it" and "to reduce CI costs and merge delays" | 2026-09-30 | 2027-03-31 |
 | `cancel-in-progress` | `concurrency` with `cancel-in-progress: true` cancels the run already going in its group | [Using concurrency](https://docs.github.com/en/actions/using-jobs/using-concurrency) | "specify cancel-in-progress: true" | 2026-09-30 | 2027-03-31 |
 | `rust-pr-builds` | Rust's build on each push to a pull request is a short subset of the full suite | [rustc-dev-guide: CI](https://rustc-dev-guide.rust-lang.org/tests/ci.html) | "relatively short (~40 minutes) and lightweight test suite" | 2026-09-30 | 2027-03-31 |
+| `actions-price` | Per-minute prices and rounding | [Runner pricing](https://docs.github.com/en/billing/reference/actions-runner-pricing) | "actions_linux $0.006" and "nearest whole minute" | 2026-12-26 | 2027-06-26 |
 
 ## Sources
 

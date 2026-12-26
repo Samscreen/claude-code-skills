@@ -1,0 +1,36 @@
+[
+  {
+    "query": "Microsoft will require NTLM signing in 2027. How do we find what will break?",
+    "should_trigger": true
+  },
+  {
+    "query": "Turn on LDAP signing and channel binding without locking out our printers.",
+    "should_trigger": true
+  },
+  {
+    "query": "Should this service run under a gMSA or a dMSA?",
+    "should_trigger": true
+  },
+  {
+    "query": "Smart card sign-in stopped working and the domain controller logs event 39.",
+    "should_trigger": true
+  },
+  {
+    "query": "After the October update our NetApp shares can't be reached. Do we turn the LDAP check off?",
+    "should_trigger": true
+  },
+  {
+    "query": "Check our certificate templates for ESC1 and the others.",
+    "should_trigger": true
+  },
+  {
+    "query": "Set up tiered admin accounts and Windows LAPS.",
+    "should_trigger": false,
+    "note": "windows-admin"
+  },
+  {
+    "query": "Replace our two Windows Server 2016 domain controllers with 2025.",
+    "should_trigger": false,
+    "note": "windows-server-upgrades"
+  }
+]

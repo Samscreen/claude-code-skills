@@ -5,7 +5,7 @@ async, disposal, `HttpClient`, JSON, NativeAOT, trimming and P/Invoke.
 
 Data from outside (deserialization, SQL, processes, paths) is `csharp-security`. Windows
 administration is windows-admin, PowerShell `powershell-scripts`, tests the testing
-skill, and packages the planned supply-chain-security. Each C# example compiled on 2026-10-26 with
+skill, and packages `supply-chain-security`. Each C# example compiled on 2026-10-26 with
 the .NET 10.0.403 SDK, nullable on, `latest-Recommended` analysis and warnings as errors.
 
 ## Rules
@@ -178,7 +178,7 @@ platform. **Choose differently:** a long-running service gains little from AOT, 
 | `cs-dotnet8-9-end` | .NET 8 and 9 ended on 2026-11-10, at 8.0.34 and 9.0.23 | [Policy](https://dotnet.microsoft.com/platform/support/policy/dotnet-core) | "8.0.34 November 10, 2026 November 10, 2026" and "9.0.23 November 10, 2026 November 10, 2026" | 2026-11-11 | 2027-05-11 |
 | `cs-dotnet11-sts` | .NET 11 shipped 2026-11-10 as STS, supported to 2028-11-14 | [Policy](https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core) | ".NET 11 November 10, 2026 ... STS Active November 14, 2028" | 2026-12-24 | 2027-03-24 |
 | `cs-support-policy` | LTS: 3 years, STS: 2; odd is STS; latest patch only | [Policy](https://dotnet.microsoft.com/platform/support/policy/dotnet-core) | "patches for three years" and "patches for two years" and "Odd numbered releases are STS" and "need the latest patch" | 2026-10-26 | 2027-04-26 |
-| `cs-langversion-default` | .NET 10 means C# 14 | [Learn](https://learn.microsoft.com/dotnet/csharp/language-reference/language-versioning) | ".NET 10.x C# 14" | 2026-10-26 | 2027-04-26 |
+| `cs-langversion-default` | .NET 10 means C# 14, .NET 11 C# 15 | [Learn](https://learn.microsoft.com/dotnet/csharp/language-reference/language-versioning) | ".NET 11.x C# 15 .NET 10.x C# 14" | 2026-12-26 | 2027-06-26 |
 | `cs-langversion-latest` | Not `latest` | [Learn](https://learn.microsoft.com/dotnet/csharp/language-reference/configure-language-version) | "Don't set the LangVersion element to latest" | 2026-10-26 | 2027-10-26 |
 | `cs-global-json` | It has `rollForward` | [Learn](https://learn.microsoft.com/dotnet/core/tools/global-json) | "The roll-forward policy" | 2026-10-26 | 2027-10-26 |
 | `cs-build-props` | It reaches every project | [Learn](https://learn.microsoft.com/visualstudio/msbuild/customize-by-directory) | "add a new property to every project" | 2026-10-26 | 2027-10-26 |

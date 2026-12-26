@@ -1,6 +1,6 @@
 [
   {
-    "query": "We still have three Windows Server 2016 boxes running file shares. How long are they patched, and what should the upgrade plan look like?",
+    "query": "Which Windows Server versions still get security updates, and until when?",
     "should_trigger": true
   },
   {
@@ -12,7 +12,7 @@
     "should_trigger": true
   },
   {
-    "query": "Audit our certificate templates in AD CS for the ESC1 kind of misconfiguration",
+    "query": "Set up Windows LAPS so every machine's local Administrator password is different",
     "should_trigger": true
   },
   {

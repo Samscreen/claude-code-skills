@@ -75,6 +75,28 @@ if ($LASTEXITCODE -ne 0) { throw "git clone failed with exit code $LASTEXITCODE"
   script. What enforces on Windows is App Control for Business, which Microsoft services as a
   security feature; AppLocker isn't one (fact `ps-signing`).
 
+### Installing modules
+
+- **Use PSResourceGet,** which replaces PowerShellGet and PackageManagement (fact `ps-psresource`). It
+  comes with PowerShell 7.4 and later, and installs on 5.1.
+- **Pin the exact version, from a named repository.** Anyone can publish to the PowerShell Gallery, so
+  read the author, the project page and the name's spelling first:
+
+```powershell
+$module = @{
+    Name              = 'Pester'
+    Version           = '6.3.0'
+    Repository        = 'PSGallery'
+    Scope             = 'CurrentUser'
+    AuthenticodeCheck = $true
+}
+Install-PSResource @module
+```
+
+- **`-Version '6.3.0'` means exactly that one.** A minimum is `'[6.3.0, ]'` (fact
+  `ps-psresource-range`). `Install-Module` had separate parameters, so an old script needs rewriting.
+- **Leave the Gallery untrusted,** and pass `-TrustRepository` in the one job that needs no prompt.
+
 ## Mistakes
 
 - **A password as a `[string]` parameter, or `ConvertTo-SecureString 'CHANGEME' -AsPlainText
@@ -99,6 +121,7 @@ Severity uses the standard's status words.
 | Input reaches `Invoke-Expression` | `Select-String -Pattern 'Invoke-Expression\|\biex\b'`, and where each string comes from | `BLOCKER` where outside input reaches it, else `GAP` | `&` with an argument array (fact `ps-iex`) |
 | Input reaches a batch file | Calls to `.bat`, `.cmd` or `cmd.exe` with values from input | `BLOCKER` where outside input reaches it, else `GAP` | Call the program directly, or allow only expected characters (fact `ps-legacy-args`) |
 | Wildcards in paths from input | `-Path` given a value from input | `GAP` | `-LiteralPath` (fact `ps-literalpath`) |
+| Modules installed unpinned | `Install-Module` or `Install-PSResource` with no exact version, in scripts or CI | `GAP` | Pin it (fact `ps-psresource-range`) |
 | Execution policy weakened | `Set-ExecutionPolicy Unrestricted` or `Bypass` for the machine, in install steps or docs | `DRIFT` | Sign or unblock the one script (fact `ps-execpolicy`) |
 
 ## Why
@@ -151,6 +174,8 @@ Versions, dates and defaults, each named elsewhere in this module by its ID. Che
 | `ps-literalpath` | `-LiteralPath` reads no wildcards | [Get-ChildItem](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-childitem) | "No characters are interpreted as wildcards" | 2026-10-26 | 2027-10-26 |
 | `ps-execpolicy` | Execution policy isn't a security boundary, users can bypass it, and outside Windows it's always `Unrestricted` | [about_Execution_Policies](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies) | "isn't a security boundary" and "users can easily bypass a policy" and "the default execution policy is Unrestricted and can't be changed" and "Use the Unblock-File cmdlet to unblock the scripts" | 2026-10-26 | 2027-10-26 |
 | `ps-signing` | `AllSigned` and `RemoteSigned` refuse unsigned scripts; App Control for Business is serviced as a security feature, and AppLocker isn't | [about_Signing](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_signing); [Security features](https://learn.microsoft.com/en-us/powershell/scripting/security/security-features) | "prevent PowerShell from running scripts that don't have a digital signature" and "App Control for Business is designed as a security feature" and "AppLocker isn't a security feature" | 2026-10-26 | 2027-10-26 |
+| `ps-psresource` | PSResourceGet replaces PowerShellGet and PackageManagement, and ships with PowerShell 7.4 | [Microsoft Learn](https://learn.microsoft.com/en-us/powershell/gallery/powershellget/overview) | "module replaces the PowerShellGet and PackageManagement modules" and "shipped originally in PowerShell 7.4.0" | 2026-12-26 | 2027-06-26 |
+| `ps-psresource-range` | A plain version is exact; a minimum needs brackets and a comma | [Install-PSResource](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.psresourceget/install-psresource) | "the value is considered to be the required version" | 2026-12-26 | 2027-12-26 |
 
 ## Sources
 

@@ -1,0 +1,36 @@
+[
+  {
+    "query": "We still have three Windows Server 2016 boxes. What are our options before January?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can I upgrade straight from Server 2012 R2 to 2025?",
+    "should_trigger": true
+  },
+  {
+    "query": "Replace our two Windows Server 2016 domain controllers with 2025.",
+    "should_trigger": true
+  },
+  {
+    "query": "What do Extended Security Updates for Server 2016 cost, and are they free in Azure?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should we wait for Windows Server 2028?",
+    "should_trigger": true
+  },
+  {
+    "query": "Move our print server to a new version of Windows Server.",
+    "should_trigger": true
+  },
+  {
+    "query": "Roll out a new Group Policy for screen locks safely.",
+    "should_trigger": false,
+    "note": "windows-admin"
+  },
+  {
+    "query": "Require LDAP signing on our domain controllers.",
+    "should_trigger": false,
+    "note": "active-directory-security"
+  }
+]

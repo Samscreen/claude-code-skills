@@ -1,7 +1,7 @@
 # Research runs
 
-Sixty-three prompts, one file each. Of those, 13 are still to run and are marked `not run`; the
-other 50 link their filed result in the Result column. R24 and R21b, which unblocked
+Sixty-three prompts, one file each. Of those, 10 are still to run and are marked `not run`; the
+other 53 link their filed result in the Result column. R24 and R21b, which unblocked
 `supply-chain-security`, are in, and so are R31, R31b and R32, which unblock `model-choice`,
 `agent-harness` and `multimodal-pipelines` (the owner, 2026-12-01). Then the rest of priority 1,
 several at a time in separate chats (the owner, 2026-11-16). Each file is the whole prompt:
@@ -31,13 +31,13 @@ How to save a report and send it back is in [Taking in a result](../README.md#ta
 | R07e | 2 | [R07e-performance-second-follow-up.md](R07e-performance-second-follow-up.md) | Performance, what R07c didn't reach: caching, comparing benchmark runs and catching regressions in CI, data structures, free threading in libraries, Go context, JFR and DevTools | performance-and-concurrency | [2026-11-16](../runs/2026-11-16-R07e-performance-caching-benchmarks.md) |
 | R07f | 2 | [R07f-errors-logging-and-performance-follow-up.md](R07f-errors-logging-and-performance-follow-up.md) | Errors, logging and performance, what R07d and R07e didn't reach | error-responses, error-handling, logging-libraries, benchmarking, caching, performance-and-concurrency | not run |
 | R08 | 1 | [R08-git-github-cicd.md](R08-git-github-cicd.md) | Git, GitHub, code review, and CI/CD | commits-and-pull-requests, branches-and-merging, rebasing-and-recovery, ci-workflows, ci-speed, pr-stewardship, actions-security, action-pinning, git-hooks, leaked-data, gitignore, ci-cd, and the standard's CI, dependency and security dimensions | [2026-09-23](../runs/2026-09-23-R08-git-github-cicd.md) |
-| R08b | 1 | [R08b-git-github-and-ci-cd-follow-up.md](R08b-git-github-and-ci-cd-follow-up.md) | Git, GitHub and CI/CD, what changed since R08 | ci-workflows, actions-security, action-pinning, branches-and-merging, commits-and-pull-requests | not run |
+| R08b | 1 | [R08b-git-github-and-ci-cd-follow-up.md](R08b-git-github-and-ci-cd-follow-up.md) | Git, GitHub and CI/CD, what changed since R08 | ci-workflows, actions-security, action-pinning, branches-and-merging, commits-and-pull-requests | [2026-12-26](../runs/2026-12-26-R08b-git-github-ci.md) |
 | R09 | 2 | [R09-python.md](R09-python.md) | Python and Python for data | python-coding, python-security, and the Python side of sql-craftsman and excel-master | [2026-10-26](../runs/2026-10-26-R09-python.md) |
-| R09b | 2 | [R09b-python-follow-up.md](R09b-python-follow-up.md) | Python, what R09 didn't reach | python-coding, python-security | not run |
+| R09b | 2 | [R09b-python-follow-up.md](R09b-python-follow-up.md) | Python, what R09 didn't reach | python-coding, python-security | [2026-12-26](../runs/2026-12-26-R09b-python.md) |
 | R10 | 2 | [R10-typescript-web.md](R10-typescript-web.md) | TypeScript, JavaScript, Node.js, HTML, CSS and the web front end | typescript-javascript, html-css, accessibility (web), visual-theme (CSS) | [2026-10-26](../runs/2026-10-26-R10-typescript-web.md) |
 | R10b | 2 | [R10b-typescript-and-the-web-follow-up.md](R10b-typescript-and-the-web-follow-up.md) | TypeScript and the web, what R10 didn't reach | web-security, html-coding, javascript-coding, javascript-security | not run |
 | R11 | 2 | [R11-dotnet-powershell-windows.md](R11-dotnet-powershell-windows.md) | C# and .NET, PowerShell, Windows Server and Active Directory | csharp-dotnet, powershell, windows-server, and legacy-languages (.NET Framework, Windows PowerShell 5.1, VBScript) | [2026-10-26](../runs/2026-10-26-R11-dotnet-powershell-windows.md) |
-| R11b | 2 | [R11b-csharp-powershell-and-windows-server-follow-up.md](R11b-csharp-powershell-and-windows-server-follow-up.md) | C#, PowerShell and Windows Server, what R11 didn't reach | windows-admin, powershell-scripts, csharp-coding | not run |
+| R11b | 2 | [R11b-csharp-powershell-and-windows-server-follow-up.md](R11b-csharp-powershell-and-windows-server-follow-up.md) | C#, PowerShell and Windows Server, what R11 didn't reach | windows-admin, powershell-scripts, csharp-coding | [2026-12-26](../runs/2026-12-26-R11b-windows-dotnet.md) |
 | R12 | 1 | [R12-c-and-meson.md](R12-c-and-meson.md) | C built with Meson: standards, compilers, warnings, hardening, sanitizers, static analysis, Meson itself, and C security | c (`c-coding` and `c-security`), and the standard's C with Meson rows | [2026-10-27](../runs/2026-10-27-R12-c-and-meson.md) |
 | R12b | 1 | [R12b-c-built-with-meson-follow-up.md](R12b-c-built-with-meson-follow-up.md) | C built with Meson, what R12 didn't reach | c-build, c-coding, c-security, testing-patterns | not run |
 | R13 | 3 | [R13-java-kotlin-php-ruby-perl.md](R13-java-kotlin-php-ruby-perl.md) | Java, Kotlin, PHP, Ruby and Perl | java-coding, kotlin-coding, php-coding, ruby-coding, and legacy-languages (Perl, PHP 5-7, Java 8) | [2026-12-03](../runs/2026-12-03-R13-java-kotlin-php-ruby-perl.md) |

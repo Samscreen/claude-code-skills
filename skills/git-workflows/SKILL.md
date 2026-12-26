@@ -3,7 +3,7 @@ name: git-workflows
 description: "Git and GitHub: commits, branches, pull requests and agents tending them, merges, conflicts, CI and deploys, hooks, leaked secrets, releases, tags, changelogs, versions. Read it before doing or fixing any, and before answering a question about them."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-24"
+  reviewed: "2026-12-26"
 ---
 
 # Git workflows
@@ -55,6 +55,7 @@ as fact `node20`, and the fact's row is in whichever module holds it.
 | Module | Read it for |
 |---|---|
 | [`commits-and-pull-requests`](references/commits-and-pull-requests.md) | writing a commit message, naming a branch, opening or reviewing a pull request, choosing and checking the commit grammar, or the address commits carry |
+| [`commit-signing`](references/commit-signing.md) | signing commits and tags with SSH or GPG, what GitHub's Verified badge means, checking signatures locally, commits made by bots, or requiring signatures on a branch |
 | [`branches-and-merging`](references/branches-and-merging.md) | the branching model, protecting the default branch, choosing and enforcing the merge strategy, or moving off Git Flow or `master` |
 | [`rebasing-and-recovery`](references/rebasing-and-recovery.md) | deleting a branch, rebasing and pushing your own branch, conflicts and conflict markers, recovering a lost commit, leaving shared history alone, reading Git's paths with `-z`, or 64-character commit IDs |
 | [`ci-workflows`](references/ci-workflows.md) | a GitHub Actions workflow's triggers, timeouts, installs, path filters and required checks; checking that a gate, a test job or a workflow ran |
@@ -64,7 +65,7 @@ as fact `node20`, and the fact's row is in whichever module holds it.
 | [`git-hooks`](references/git-hooks.md) | writing, installing or testing a commit or push hook, or a hook that didn't run |
 | [`releases-and-versions`](references/releases-and-versions.md) | cutting and publishing a release; release tags, annotated or lightweight, and protecting them; a release or publish workflow that didn't run; writing a changelog entry; choosing the next version number; release branches and backporting a fix to one |
 | [`leaked-data`](references/leaked-data.md) | a secret or personal information that reached a commit, and rewriting history to remove it |
-| [`gitignore`](references/gitignore.md) | writing or debugging `.gitignore`, ignoring secrets, committing lockfiles, or untracking a file |
+| [`gitignore`](references/gitignore.md) | writing or debugging `.gitignore`, ignoring secrets, committing lockfiles, untracking a file, or files too large for GitHub and Git LFS |
 | [`pr-stewardship`](references/pr-stewardship.md) | writing or auditing a repository's steward skill, the file that tells agent sessions when to merge or hold a pull request, what to do about red or stalled CI, how to answer review, and what an owner's hold covers; a session reading whether a commit's checks are green, and why not |
 | [`ci-cd`](references/ci-cd.md) | Deploying from GitHub Actions: environments and their gates, which refs may deploy, required reviewers, OIDC instead of cloud keys, one artifact promoted, one deploy at a time, smoke tests and rollback |
 | [`versioning-and-releases`](references/versioning-and-releases.md) | release notes for people upgrading, a published support window, whether to keep a long-term support line, security advisories and CVEs, deprecation timelines, which release is marked latest, and keeping a known-good version to go back to; not tags, changelog entries or backports |
@@ -147,7 +148,7 @@ Workflows may end in `.yml` or `.yaml`, so every search covers both.
   was copied from it. Where it advised against a lesson here, such as squash-merging feature
   branches, bulk-deleting merged branches, `--no-verify` or a status section in `CLAUDE.md`,
   the advice was dropped.
-- Research runs R08 (Git, GitHub, CI/CD), R05 (versioning, releases) and R21 (dependencies and
+- Research runs R08 and R08b (Git, GitHub, CI/CD), R05 (versioning, releases) and R21 (dependencies and
   versions), filed in this skill's repository. They were leads until each claim was checked.
 - A cold review by a second reader on 2026-09-30, and the split into modules on 2026-10-16,
   recorded in this skill's repository.

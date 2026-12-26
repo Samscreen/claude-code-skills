@@ -3,7 +3,7 @@ name: operations
 description: "Windows Server and Active Directory, Linux, Docker, Kubernetes, AWS, Azure and Google Cloud, Terraform, networks, logs and crash dumps. Read it before administering, fixing or securing them, and before any question about them, even a quick one."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-03"
+  reviewed: "2026-12-26"
 ---
 
 # Operations
@@ -42,6 +42,8 @@ mistakes, audit checks, reasons, dated facts and sources.
 | Module | Read it for |
 |---|---|
 | [`windows-admin`](references/windows-admin.md) | Windows Server and Active Directory: supported versions, tiered admin accounts, Protected Users, LAPS, Group Policy changes, DNS and DHCP, AD CS, file shares and SMB, updates, baselines, PowerShell Remoting and JEA |
+| [`active-directory-security`](references/active-directory-security.md) | How computers and services sign in to a Windows domain: NTLM signing before May 2027, LDAP signing and channel binding, mapping certificates to accounts, AD CS templates, and gMSA or dMSA service accounts |
+| [`windows-server-upgrades`](references/windows-server-upgrades.md) | Getting off Windows Server 2016 or older: in place, a new server or migration, which version jumps and roles are allowed, replacing domain controllers, and what Extended Security Updates cost |
 | [`linux`](references/linux.md) | Linux hosts across distributions: support windows, troubleshooting in order, systemd units and the journal, updates, SSH and sudo, SELinux and AppArmor, disk full, time sync, and backups |
 | [`docker-containers`](references/docker-containers.md) | Dockerfiles, Compose files and images: multi-stage builds, pinned bases, no secrets in layers, non-root and read-only containers, health checks, registries, signing and scanning, and debugging |
 | [`networking-security`](references/networking-security.md) | Networks for an office or home: default-deny firewalls applied safely, VLAN segmentation, IDS, WireGuard and other VPNs, WPA3 Wi-Fi, encrypted DNS, exposing services, and packet capture |
