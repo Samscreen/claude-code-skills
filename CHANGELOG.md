@@ -6,6 +6,20 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.64] - 2026-12-26
+
+### Added
+
+- `visual-design`'s `choosing-charts`: which chart fits which data, where an axis starts, pies, two
+  axes, uncertainty, missing data and process data, and where published guides disagree.
+- `visual-design`'s `readable-charts-and-dashboards`: how much data to show, titles, labels, order
+  and rounding, and whether and how to build a dashboard, with a worked example.
+
+### Changed
+
+- `data-visualization` keeps palettes, contrast, libraries and provenance. Its table of chart types,
+  which was our own practice, moved to `choosing-charts` and now rests on published guides.
+
 ## [0.1.63] - 2026-12-26
 
 ### Added

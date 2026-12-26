@@ -1,6 +1,6 @@
 # Dependency map
 
-What `claude-code-skills` 0.1.63 is built from, runs on and relies on: the
+What `claude-code-skills` 0.1.64 is built from, runs on and relies on: the
 plugins it ships, the languages it's written in, its runtimes and tools, every package
 at its exact version, the GitHub Actions it pins, the services it uses, and the sources
 its skills' facts cite.
@@ -16,30 +16,30 @@ freshness run and the release workflow both run it.
 
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
-| `standards` | 0.1.63 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
-| `engineering` | 0.1.63 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-24 |
-| `engineering` | 0.1.63 | Apache-2.0 | `architecture` | reviewed 2026-12-24 |
-| `engineering` | 0.1.63 | Apache-2.0 | `business-apps` | reviewed 2026-12-03 |
-| `engineering` | 0.1.63 | Apache-2.0 | `coding` | reviewed 2026-12-26 |
-| `engineering` | 0.1.63 | Apache-2.0 | `data` | reviewed 2026-12-03 |
-| `engineering` | 0.1.63 | Apache-2.0 | `git-workflows` | reviewed 2026-12-26 |
-| `engineering` | 0.1.63 | Apache-2.0 | `house-style` | reviewed 2026-12-26 |
-| `engineering` | 0.1.63 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
-| `engineering` | 0.1.63 | Apache-2.0 | `manufacturing` | reviewed 2026-12-09 |
-| `engineering` | 0.1.63 | Apache-2.0 | `operations` | reviewed 2026-12-26 |
-| `engineering` | 0.1.63 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-11-16 |
-| `engineering` | 0.1.63 | Apache-2.0 | `security` | reviewed 2026-12-24 |
-| `engineering` | 0.1.63 | Apache-2.0 | `testing` | reviewed 2026-12-26 |
-| `engineering` | 0.1.63 | Apache-2.0 | `user-experience` | reviewed 2026-12-26 |
-| `engineering` | 0.1.63 | Apache-2.0 | `visual-design` | reviewed 2026-12-26 |
-| `personal` | 0.1.63 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
+| `standards` | 0.1.64 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
+| `engineering` | 0.1.64 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-24 |
+| `engineering` | 0.1.64 | Apache-2.0 | `architecture` | reviewed 2026-12-24 |
+| `engineering` | 0.1.64 | Apache-2.0 | `business-apps` | reviewed 2026-12-03 |
+| `engineering` | 0.1.64 | Apache-2.0 | `coding` | reviewed 2026-12-26 |
+| `engineering` | 0.1.64 | Apache-2.0 | `data` | reviewed 2026-12-03 |
+| `engineering` | 0.1.64 | Apache-2.0 | `git-workflows` | reviewed 2026-12-26 |
+| `engineering` | 0.1.64 | Apache-2.0 | `house-style` | reviewed 2026-12-26 |
+| `engineering` | 0.1.64 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
+| `engineering` | 0.1.64 | Apache-2.0 | `manufacturing` | reviewed 2026-12-09 |
+| `engineering` | 0.1.64 | Apache-2.0 | `operations` | reviewed 2026-12-26 |
+| `engineering` | 0.1.64 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-11-16 |
+| `engineering` | 0.1.64 | Apache-2.0 | `security` | reviewed 2026-12-24 |
+| `engineering` | 0.1.64 | Apache-2.0 | `testing` | reviewed 2026-12-26 |
+| `engineering` | 0.1.64 | Apache-2.0 | `user-experience` | reviewed 2026-12-26 |
+| `engineering` | 0.1.64 | Apache-2.0 | `visual-design` | reviewed 2026-12-26 |
+| `personal` | 0.1.64 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
 
 ## Languages
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 373 |
-| JSON | 163 |
+| Markdown | 375 |
+| JSON | 165 |
 | Python | 68 |
 | YAML | 26 |
 | Shell | 4 |
@@ -864,21 +864,36 @@ again.
 | `user-experience` | www.samsung.com | 1 |
 | `user-experience` | www.viget.com | 1 |
 | `visual-design` | www.w3.org | 19 |
-| `visual-design` | raw.githubusercontent.com | 7 |
+| `visual-design` | analysisfunction.civilservice.gov.uk | 12 |
+| `visual-design` | service-manual.ons.gov.uk | 11 |
+| `visual-design` | learn.microsoft.com | 8 |
+| `visual-design` | raw.githubusercontent.com | 8 |
 | `visual-design` | registry.npmjs.org | 7 |
 | `visual-design` | www.designtokens.org | 6 |
-| `visual-design` | learn.microsoft.com | 4 |
 | `visual-design` | pypi.org | 4 |
+| `visual-design` | urbaninstitute.github.io | 4 |
+| `visual-design` | www.nngroup.com | 4 |
+| `visual-design` | arxiv.org | 2 |
+| `visual-design` | designsystem.digital.gov | 2 |
 | `visual-design` | developer.mozilla.org | 2 |
 | `visual-design` | doc.qt.io | 2 |
+| `visual-design` | doi.org | 2 |
 | `visual-design` | matplotlib.org | 2 |
+| `visual-design` | www.datawrapper.de | 2 |
+| `visual-design` | www.itl.nist.gov | 2 |
 | `visual-design` | accessibilityinsights.io | 1 |
+| `visual-design` | api.crossref.org | 1 |
 | `visual-design` | bids.github.io | 1 |
+| `visual-design` | clauswilke.com | 1 |
 | `visual-design` | developer.apple.com | 1 |
 | `visual-design` | developer.gnome.org | 1 |
 | `visual-design` | echarts.apache.org | 1 |
 | `visual-design` | eur-lex.europa.eu | 1 |
 | `visual-design` | gnome.pages.gitlab.gnome.org | 1 |
+| `visual-design` | graphics.cs.wisc.edu | 1 |
+| `visual-design` | help.tableau.com | 1 |
+| `visual-design` | idl.cs.washington.edu | 1 |
+| `visual-design` | journals.plos.org | 1 |
 | `visual-design` | microsoft.design | 1 |
 | `visual-design` | orca.gnome.org | 1 |
 | `visual-design` | pdfa.org | 1 |
@@ -892,6 +907,7 @@ again.
 | `visual-design` | www.etsi.org | 1 |
 | `visual-design` | www.iso.org | 1 |
 | `visual-design` | www.nature.com | 1 |
+| `visual-design` | www.perceptualedge.com | 1 |
 | `visual-design` | www.section508.gov | 1 |
 | `linux-gaming` | docs.bazzite.gg | 8 |
 | `linux-gaming` | github.com | 5 |
