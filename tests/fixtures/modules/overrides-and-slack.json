@@ -1,0 +1,36 @@
+[
+  {
+    "query": "Our planners override the scheduling software about half the time. Should we lock it down?",
+    "should_trigger": true
+  },
+  {
+    "query": "What should we log when a supervisor moves a job off the machine the scheduler picked?",
+    "should_trigger": true
+  },
+  {
+    "query": "How full should we load each machine per day? Somebody told me never above 85%.",
+    "should_trigger": true
+  },
+  {
+    "query": "Can the scheduler learn from the manual changes our dispatchers make to its plan?",
+    "should_trigger": true
+  },
+  {
+    "query": "Where should we put the buffer in our production schedule: in every task, or before the ship date?",
+    "should_trigger": true
+  },
+  {
+    "query": "Someone dragged a job in our Gantt chart by hand. Should the app check the new plan or trust the person?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I share weekend shifts out fairly between nurses in the roster model?",
+    "should_trigger": false,
+    "note": "rosters-and-replanning"
+  },
+  {
+    "query": "Before we replace the whiteboard the supervisors use, what is it doing for them?",
+    "should_trigger": false,
+    "note": "human-factors"
+  }
+]

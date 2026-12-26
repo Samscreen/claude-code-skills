@@ -4,10 +4,9 @@ Read this for help that makes a program easy to learn: hints, placeholders, tool
 buttons, links from an error to its topic, first-run tours, empty states that teach, help
 topics, F1 and Help menus, help that matches the release, and measuring it.
 
-Forms, and a state for every empty view, are `interface-patterns`'; error wording, `coding`'s `error-responses`;
-`--help` and man pages, `command-line-interfaces`'; a docs site, `house-style`'s
-`documentation`; release notes, `git-workflows`' `versioning-and-releases`; tests with people,
-`gui-testing`'s.
+Forms are `forms`', and a state for every empty view `interface-patterns`'; error wording, `coding`'s
+`error-responses`; `--help` and man pages, `command-line-interfaces`'; a docs site, `house-style`'s
+`documentation`; telling users what changed, `release-notes`'; tests with people, `gui-testing`'s.
 
 ## Rules
 
@@ -102,11 +101,11 @@ Severity uses the standard's status words.
 
 ### The point of need, and tooltips
 
-- **The reason:** help is best in context, at the moment it's needed (fact `uh-nng-h10`), and
-  WCAG 2.2 has context-sensitive help at level AAA (fact `uh-wcag-input`). Tooltips aren't always
-  reachable, on touch among others (fact `uh-gnome-tooltips`), `title` fails keyboard and screen-reader users (fact
-  `uh-mdn-title`), and hover content must be dismissible, hoverable and persistent (fact
-  `uh-wcag-hover`).
+- **The reason:** help is best in context, at the moment it's needed (fact `uh-nng-h10`), and WCAG
+  2.2 has context-sensitive help at level AAA (fact `uh-wcag-input`). Tooltips aren't always
+  reachable, on touch among others (fact `uh-gnome-tooltips`), `title` fails keyboard and
+  screen-reader users (fact `uh-mdn-title`), and hover content must be dismissible, hoverable and
+  persistent (fact `uh-wcag-hover`).
 - **What others do:** Material's rich tooltips may hold a link and buttons (fact
   `uh-compose-tooltip`); Microsoft bars controls in one (fact `uh-ms-tooltip`). Follow the
   platform; on the desktop and the web, put controls in a popover.

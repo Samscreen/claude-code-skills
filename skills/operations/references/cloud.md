@@ -7,8 +7,8 @@ and what a small team turns on first.
 
 Writing the account's resources as code, and keeping that code's state safe, is
 `infrastructure-as-code`; clusters on EKS, AKS or GKE are `kubernetes`. Signing in from GitHub
-Actions with OIDC is `git-workflows`' `ci-cd`. Reading the logs once they're kept is
-`log-analysis`; firewalls and VPNs are `networking-security`; secrets in application code are
+Actions with OIDC is `git-workflows`' `ci-cd`. Reading kept logs is
+`log-analysis`; firewalls and VPNs are `networking-security`; secrets in code are
 `coding`'s `configuration`.
 
 ## Rules
@@ -39,8 +39,8 @@ Actions with OIDC is `git-workflows`' `ci-cd`. Reading the logs once they're kep
 
 - **Google Cloud organizations created on or after 2024-05-03 block service account key
   creation** by default (fact `cloud-gcp-nokeys`). Lift it for one project at most, with a reason.
-- **The root user and global administrators** get MFA, no access keys, and two named
-  break-glass accounts whose use alerts someone.
+- **The root user and global administrators** get MFA, no access keys, and two emergency
+  accounts whose use alerts someone (`microsoft-365-admin`).
 
 ### What's logged by default
 

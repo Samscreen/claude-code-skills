@@ -1,0 +1,41 @@
+[
+  {
+    "query": "Our job list has 14 columns and 600 rows, and people lose track of which job they're on when they scroll sideways. What should we do?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should this orders table be role=grid or a normal table? People sort it and click links in the cells.",
+    "should_trigger": true
+  },
+  {
+    "query": "Pick a JavaScript data grid for a page where planners edit quantities all day: AG Grid, Tabulator or TanStack Table?",
+    "should_trigger": true
+  },
+  {
+    "query": "When someone types in a cell of our AG Grid and clicks Save right away, the change is lost. Why?",
+    "should_trigger": true
+  },
+  {
+    "query": "What's the replacement for the Community Toolkit DataGrid in a WinUI 3 app?",
+    "should_trigger": true
+  },
+  {
+    "query": "Do zebra stripes really make a table easier to read?",
+    "should_trigger": true
+  },
+  {
+    "query": "Shift+Tab hides the focused link behind our page's sticky header. What CSS fixes that?",
+    "should_trigger": false,
+    "note": "html-coding"
+  },
+  {
+    "query": "Should this new order form be one column or two?",
+    "should_trigger": false,
+    "note": "forms"
+  },
+  {
+    "query": "We want to move the Export button that everyone has used for six years. How do we do it?",
+    "should_trigger": false,
+    "note": "changing-a-layout"
+  }
+]

@@ -7,7 +7,7 @@ an error message a person reads, in a dialog, a page or a terminal: what it says
 
 What to catch, causes, exit codes, retries and timeouts are `error-handling`'s; each language's
 syntax its own module's; the log logging-and-observability's. Where an error shows on screen is
-`user-experience`'s interface-patterns; preventing it, its usability-review. API design beyond
+`user-experience`'s forms; preventing it, its usability-review. API design beyond
 errors is `architecture`'s `api-patterns`.
 
 ## Rules

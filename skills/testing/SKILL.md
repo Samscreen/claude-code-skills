@@ -1,6 +1,6 @@
 ---
 name: testing
-description: "Tests: strategy, test data, doubles, coverage, frameworks, checks that can fail, oracles, flaky and agent-written tests, hardware acceptance. Read it before writing or fixing tests, when output is wrong yet tests pass, and before a question on tests."
+description: "Tests: strategy, test data, doubles, coverage, frameworks, checks that can fail, oracles, screenshots, flaky and agent-written tests, hardware. Read it before writing or fixing tests, when wrong output passes, and before questions on tests."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-26"
@@ -44,6 +44,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`test-gates`](references/test-gates.md) | Proving a test, CI gate, script, checker or eval grader can fail: the parent commit, a planted defect, a script that exits 0 on missing input, a grader that passes without the plugin, tests that pass locally and fail in CI, mutating the checker |
 | [`test-oracles`](references/test-oracles.md) | What a result is checked against: golden files, independent references and their settings, recorded real samples, eval baselines with and without (every case scoring 1.0), LLM graders, and scoring by the worst case |
 | [`flaky-tests`](references/flaky-tests.md) | A test that passes and fails on the same code, on re-run: finding the cause, races in the program, retries, quarantine with an owner and a deadline, keeping a fixed flake fixed. A test that times out because CI is slow is `git-workflows`' `ci-speed` |
+| [`screenshot-tests`](references/screenshot-tests.md) | Tests that compare a picture of a screen with a saved one: Playwright's toHaveScreenshot, thresholds and maxDiffPixels, pictures that differ between a laptop and CI, clocks, fonts and animation, reviewing updated baselines, Chromatic, Percy or Argos, and Qt's grab |
 | [`testing-patterns`](references/testing-patterns.md) | Writing a test suite: coverage targets and gates, test doubles and adapters, contract tests with Pact, runner settings that let an empty or skipped run pass, property-based and mutation tools, and each language's framework and version |
 | [`agent-written-tests`](references/agent-written-tests.md) | Tests an AI coding agent writes, changes or runs: tests first and seen failing, the agent told not to touch them, test diffs reviewed as high risk, gaming by special-casing, holdout tests, a way for the agent to stop, and mutation-testing what it wrote |
 | [`acceptance-runs`](references/acceptance-runs.md) | Unattended acceptance runs on real hardware: a health check before the run, a device lost mid-run, rig failures told from product failures, retries, run tiers, the evidence a run keeps; fault injection for disk, memory and network faults on Linux, Windows and macOS |

@@ -7,7 +7,8 @@ from.
 
 Choosing the solver, rules as data, fatigue limits and lead-time quotes are the
 optimization-and-scheduling module's. Checking a plan and benchmark instances are the
-plan-checking module's. Whether to change what people do at all is the human-factors skill.
+plan-checking module's. Recording and learning from the changes people make to a plan is
+overrides-and-slack's. Whether to change what people do at all is the human-factors skill.
 
 ## Rules
 

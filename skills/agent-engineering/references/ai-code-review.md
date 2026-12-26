@@ -29,6 +29,9 @@ passing work back and forth is `review-loops`. Branch rules in general are `git-
    block or approve.
 9. **Keep the instructions short and particular:** what this repository gets wrong, not "review
    carefully".
+10. **Ask a neutral question, and don't give your own verdict first.** "What could go wrong in this
+    change?", not "I'm confident this is right, isn't it?". Models agree more with a stated view,
+    more still with one stated with certainty (facts `aicr-framing`, `aicr-choice`).
 
 ### Does its approval count?
 
@@ -122,6 +125,20 @@ Severity uses the standard's status words.
 - **When to choose differently:** a repository with one maintainer, where tests and a scanner
   decide and nobody else could approve anyway. Say so in the record.
 
+### Neutral questions
+
+- **The reason:** in a preprint with three models and 40 prompts, statements drew far more
+  flattering answers than questions, 24 points more on the authors' measure, and turning the
+  statement into a question first helped more than asking the model not to flatter (fact
+  `aicr-framing`). On which answer the model *chose*, the effect was much smaller: it took the
+  user's side 64.6% of the time after a statement and 59.9% after a question (fact `aicr-choice`).
+  In another study, models gave up a right answer for a wrong one under pushback in 14.66% of
+  cases (fact `aicr-syceval`).
+- **What it costs:** nothing to ask. It lowers agreement; it doesn't remove it, so rule 7 stands.
+- **When to choose differently:** a check of one named claim: state it as somebody's, unendorsed,
+  and ask what would show it false.
+- **How far it goes:** none of these studies tested code review.
+
 ### Rules from the base branch
 
 - **The reason:** a change that carries its own reviewer's instructions grades itself.
@@ -144,6 +161,9 @@ Severity uses the standard's status words.
 | `aicr-bugbot` | Bugbot's findings don't fail its check by default | [Cursor](https://cursor.com/docs/bugbot) | "Requiring the status alone does not block merges on findings" | 2026-12-24 | 2027-03-24 |
 | `aicr-bugbot-head` | Linked rule files come from the change | [Cursor](https://cursor.com/docs/bugbot) | "Bugbot reads these files from the pull request's head commit" | 2026-12-24 | 2027-03-24 |
 | `aicr-codex` | Codex review doesn't replace approvals | [OpenAI](https://developers.openai.com/codex/cloud/code-review.md) | "they don't replace tests, branch protections, or required approvals" | 2026-12-24 | 2027-03-24 |
+| `aicr-framing` | Preprint (UK AI Security Institute, v4, 2026-07): questions draw less sycophancy than statements | [arXiv](https://arxiv.org/abs/2602.23971), [full text](https://arxiv.org/html/2602.23971) | "sycophancy is substantially higher in response to non-questions compared to questions" and "sycophancy increases monotonically with epistemic certainty conveyed by the user" and "24 percentage point difference" | 2026-12-26 | 2027-06-26 |
+| `aicr-choice` | The same preprint: the effect on the answer chosen | [arXiv](https://arxiv.org/html/2602.23971) | "59.9% for questions vs. 64.6% for statements" | 2026-12-26 | 2027-06-26 |
+| `aicr-syceval` | SycEval (2025, three models, math and medical questions): how often pushback changed answers | [arXiv](https://arxiv.org/abs/2502.08177) | "regressive sycophancy, leading to incorrect answers, was observed in 14.66%" | 2026-12-26 | 2027-06-26 |
 | `aicr-sun` | 22,000 AI review comments studied (Sun et al.) | [arXiv](https://arxiv.org/abs/2508.18771) | "Comments that are concise, contain code snippets, and are manually triggered" | 2026-12-24 | 2027-06-24 |
 | `aicr-echoes` | Panels of models share errors | [arXiv](https://arxiv.org/abs/2612.05742) | "even pooled, they miss 33-47% of human-raised weaknesses" | 2026-12-24 | 2027-06-24 |
 | `aicr-song` | A mixed pair beat two of one model | [arXiv](https://arxiv.org/abs/2610.01471) | "one CCR plus one cross-model review matches more planted errors than two CCR reviews (56.7% vs. 42.7%" | 2026-12-24 | 2027-06-24 |
@@ -156,3 +176,4 @@ Severity uses the standard's status words.
 | [GitHub Docs](https://docs.github.com/en/copilot) and changelog | Copilot | Docs CC BY 4.0; changelog not stated: short quotes |
 | [CodeRabbit](https://docs.coderabbit.ai/), [Cursor](https://cursor.com/docs/bugbot), [OpenAI](https://developers.openai.com/codex/) | Their reviewers | Copyright their owners: short quotes |
 | arXiv: Sun, Song, and the peer-review study | What was measured | arXiv papers: our own words, short quotes |
+| arXiv: the UK AI Security Institute's preprint, and SycEval | Neutral questions | CC BY-NC-ND 4.0: short quotes, no adaptation |

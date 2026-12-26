@@ -1,0 +1,41 @@
+[
+  {
+    "query": "Write a what's new message for the people in the office who use our scheduling program. Here's the changelog.",
+    "should_trigger": true
+  },
+  {
+    "query": "Should our desktop app pop up a What's new window after each update?",
+    "should_trigger": true
+  },
+  {
+    "query": "Someone reported that the export dropped two orders and I fixed it. How do I tell them, and everyone else who used the wrong export?",
+    "should_trigger": true
+  },
+  {
+    "query": "What goes in the release description for our Flatpak's metainfo file on Flathub?",
+    "should_trigger": true
+  },
+  {
+    "query": "We're taking the system down Saturday for four hours. What do I send people and when?",
+    "should_trigger": true
+  },
+  {
+    "query": "We're removing a report that some people love. How do I announce it?",
+    "should_trigger": true
+  },
+  {
+    "query": "Draft the GitHub release notes for library version 4.0 with its breaking changes and the CVE fix.",
+    "should_trigger": false,
+    "note": "versioning-and-releases"
+  },
+  {
+    "query": "Which section of CHANGELOG.md does a deprecated option go under?",
+    "should_trigger": false,
+    "note": "releases-and-versions"
+  },
+  {
+    "query": "Where should help text for a confusing field go, a tooltip or a line under it?",
+    "should_trigger": false,
+    "note": "user-help"
+  }
+]

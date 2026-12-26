@@ -125,8 +125,9 @@ disk with space left: `df -i` tells them apart.
   Boot only once its key is enrolled with `mokutil`.
 - Time: `timedatectl` should say the clock is synchronized. Ubuntu moved to chrony in 25.10 (fact
   `linux-chrony`), and an upgraded host may still run timesyncd; never run two daemons.
-- Backups follow 3-2-1: three copies, two media, one off site. Restore one to a scratch
-  directory on a schedule, and compare it with the source.
+- Backups follow 3-2-1: three copies, two media, one off site, and one an attacker can't reach
+  (`backup-and-recovery`). Restore one to a scratch directory on a schedule, and compare it with
+  the source.
 
 ## Mistakes
 

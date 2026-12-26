@@ -2,14 +2,15 @@
 
 Read this for what a current interface is built from: each platform's design language and its
 toolkit, at which version; stock components against custom ones; one list per subject; layouts
-for narrow and wide windows; form validation and where errors go; loading, empty, failed and
-offline states; showing a change before the server confirms it; and a value the program corrects.
+for narrow and wide windows; loading, empty, failed and offline states; and showing a change before
+the server confirms it.
 
-Colors and charts are the `visual-design` skill's; a heuristic review `usability-review`'s;
-windows and dialogs `windows-and-dialogs`'; settings `settings-and-options`'; tests
-`gui-testing`'s; reports after release `feedback-loop`'s; terminal programs
-`command-line-interfaces`'; many screens kept consistent `design-systems`'; labels and capitals
-`interface-text`'s. Error wording and form markup are `error-responses`' and `html-coding`'s.
+A form's fields, checks and errors are `forms`'; a table's columns, keys and component
+`tables-and-grids`'; moving what people know `changing-a-layout`'s. Colors and charts are the
+`visual-design` skill's; a heuristic review `usability-review`'s; windows and dialogs
+`windows-and-dialogs`'; settings `settings-and-options`'; tests `gui-testing`'s; reports after
+release `feedback-loop`'s; terminal programs `command-line-interfaces`'; many screens kept
+consistent `design-systems`'; labels and capitals `interface-text`'s.
 
 ## Rules
 
@@ -28,13 +29,8 @@ windows and dialogs `windows-and-dialogs`'; settings `settings-and-options`'; te
 5. **Keep a power-user program dense.** A wider window shows more, a narrower one moves panes
    behind a button, and neither drops an option. Never trade a useful option for a shorter
    screen (this skill's stance).
-6. **Validate forms on the server, on submit, with errors beside their fields.** Turn off the
-   browser's validation and always check on the server (facts `ip-govuk-html5`,
-   `web-owasp-validation`). On submit, put a summary at the top and each message by its field
-   (fact `ip-govuk-errors`), saying how to fix it (fact `eh-govuk`). Report every error in one
-   pass: range checks run with parsing, in the person's words. Keep what they typed,
-   and never change it unseen: a value the program corrects, such as one held to a limit, goes
-   back into the field, with a message saying what changed.
+6. **Build every form by `forms`:** checked on the server, each error by its field, and nothing
+   typed ever lost or changed unseen.
 7. **Fit the loading state to the wait and the area:** nothing under a second, a skeleton for a
    whole page, a spinner for one module (fact `ip-nng-skeleton`). Don't promise that a skeleton
    feels faster: NN/g says it does and Viget's test found the opposite (fact `ip-viget-skeleton`).
@@ -64,8 +60,6 @@ windows and dialogs `windows-and-dialogs`'; settings `settings-and-options`'; te
   `ip-m3-versions`), or starting new Android screens in Views (fact `ip-m3-compose-first`).
 - **A hand-drawn sidebar on GNOME** where libadwaita has one (fact `ip-adw-gnome50`). It misses
   reduced motion and the next restyle.
-- **Saving 100 when the field still shows 500,** or dropping a value that failed to parse.
-- **One layer of errors per save,** the next shown only after the first is fixed.
 - **A row that shows "Shipped", then slips back without a word** when the server says no.
 
 ## Audit
@@ -78,11 +72,7 @@ Severity uses the standard's status words.
 | Custom control where a stock one exists | Hand-drawn sidebars, buttons, switches | `GAP` | The stock widget |
 | Layout by device | "tablet" or "phone" checks, not window width | `GAP` | Size classes |
 | Options lost at narrow widths | Resize; count the reachable options | `GAP` | Panes behind a button; every option kept |
-| Browser validation on | Forms without `novalidate` | `GAP` | Turn it off; use the error components |
-| Client-only validation | A handler trusting the form's checks | `BLOCKER` | Validate on the server |
-| Errors in one place, or one layer, only | Submit with every field wrong; count the messages | `GAP` | All of them at once: a summary, and each by its field |
 | One subject, two lists | The same items in two tables | `GAP` | One list, with columns added |
-| Input changed unseen | A handler that clamps, rounds or drops a value and doesn't show it | `GAP` | Write it back and say so |
 | An indicator for every load | Spinners on fast loads; skeletons for one module | `GAP` | Rule 7 |
 | Blank empty, failed or offline views | No data; the network off | `GAP` | A state saying which, and what to do |
 | A refused change that vanishes | Make the server refuse one; watch the screen | `BLOCKER` | Rule 9 |
@@ -115,21 +105,6 @@ Severity uses the standard's status words.
 - **When to choose differently:** a touch-first program needs larger targets, with every option
   still reachable.
 
-### Forms
-
-- **The reason:** browser messages can't match the rest, and client checks can be bypassed (fact
-  `web-owasp-validation`). Errors shown as someone tabs away interrupt an unfinished answer
-  (fact `ip-govuk-errors`), and one layer of errors per save costs a round trip per layer
-  (lesson L62). A value changed out of sight leaves the screen and the record disagreeing; the
-  first heuristic asks that nothing with consequences go unannounced (fact
-  `uxr-h1-consequences`).
-- **The evidence the other way:** in a 2009 industry test, 22 people on a sign-up form did better
-  with checks on leaving a field than on submit only, and worse with checks while typing (fact
-  `ip-inline-2009`). It's small and old.
-- **What it costs:** a round trip before a mistake shows.
-- **When to choose differently:** check live where a limit can't be guessed, such as a character
-  count or a free user name, after the field is left.
-
 ### Loading and unconfirmed states
 
 - **The reason:** NN/g's claim and Viget's test of 136 people disagree (rule 7), so choose by fit:
@@ -155,9 +130,6 @@ Severity uses the standard's status words.
 | `ip-gtk-stable` | GTK's stable release is 4.24.2 (2026-11-23) | [download.gnome.org](https://download.gnome.org/sources/gtk/4.24/) | "LATEST-IS-4.24.2" | 2026-12-24 | 2027-03-24 |
 | `ip-adw-gnome50` | libadwaita 1.9: a sidebar replacing GtkStackSidebar; widgets follow reduced motion | [GNOME 50](https://release.gnome.org/50/developers/) | "This replaces the existing GtkStackSidebar." and "automatically support the new system-wide reduced motion preference." | 2026-11-16 | 2027-05-16 |
 | `ip-kf6` | KDE Frameworks, Kirigami among them, 6.33.0 (2026-12-11), monthly | [KDE Frameworks 6.33.0](https://kde.org/announcements/frameworks/6/6.33.0/) | "KDE today announces the release of KDE Frameworks 6.33.0." and "a series of monthly releases" | 2026-12-24 | 2027-03-24 |
-| `ip-govuk-html5` | GOV.UK: HTML5 validation off, as its messages can't match; server checks always | [GOV.UK validation](https://design-system.service.gov.uk/patterns/validation/) | "Turn off HTML5 validation." and "cannot be made consistent with the GOV.UK Design System" and "You’ll always need to carry out server side validation" | 2026-11-16 | 2027-05-16 |
-| `ip-govuk-errors` | GOV.UK: on submit, a focused summary at the top and a message by each field | [GOV.UK validation](https://design-system.service.gov.uk/patterns/validation/) | "Do not validate when the user moves away from a field." and "move keyboard focus to it" and "show Error message components next to fields with errors" | 2026-11-16 | 2027-05-16 |
-| `ip-inline-2009` | Luke Wroblewski and Etre, 2009-09-01: 22 people, six versions of a form | [A List Apart](https://alistapart.com/article/inline-validation-in-web-forms/) | "a 22% increase in success rates" and "validating inputs prematurely can be harmful" | 2026-12-26 | 2027-12-26 |
 | `ip-nng-skeleton` | NN/g: no indicator under one second; skeletons for full pages, said to feel faster; spinners for a module | [Skeleton screens](https://www.nngroup.com/articles/skeleton-screens/) | "If a page takes less than 1 second to load, skeleton screens or spinners aren’t necessary" and "reduces the perceived loading time." and "Spinners are typically best used on a single module" | 2026-11-16 | 2027-05-16 |
 | `ip-viget-skeleton` | Viget (2017-10-19), 136 people: the skeleton did worst | [Viget](https://www.viget.com/articles/a-bone-to-pick-with-skeleton-screens) | "the skeleton screen performed the worst by all metrics." | 2026-11-16 | 2027-05-16 |
 | `ip-primer-loss` | Primer: a failed list isn't an empty one | [Degraded experiences](https://primer.style/product/ui-patterns/degraded-experiences/) | "We don't want users to think they've suffered data loss." | 2026-12-26 | 2027-12-26 |
@@ -168,7 +140,6 @@ Severity uses the standard's status words.
 | Source | Used for | License |
 |---|---|---|
 | Microsoft Learn; Android Developers and m3.material.io; GNOME release notes and downloads; KDE announcements | Toolkits, versions, support, size classes, panes | Not checked: facts in our own words, short quotes |
-| Apple's design pages and WWDC sessions; NN/g; Viget; A List Apart | macOS controls, loading states, the 2009 test | Not stated: facts in our own words, short quotes |
+| Apple's design pages and WWDC sessions; NN/g; Viget | macOS controls, loading states | Not stated: facts in our own words, short quotes |
 | Primer; React docs | Failed lists; optimistic changes | MIT; CC BY 4.0: short quotes |
 | [npm registry](https://registry.npmjs.org/@fluentui/react-components) | Fluent UI React's version | The package is MIT; registry data quoted |
-| [GOV.UK Design System](https://design-system.service.gov.uk/patterns/validation/) | Validation and error placement | OGL v3.0, © Crown copyright: quote with attribution |

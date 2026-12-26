@@ -1,0 +1,36 @@
+[
+  {
+    "query": "Our machine shop runs jobs in due-date order. Would a CP-SAT schedule actually do better than that?",
+    "should_trigger": true
+  },
+  {
+    "query": "What's the difference between SPT, EDD and critical ratio, and which one gives the fewest late jobs?",
+    "should_trigger": true
+  },
+  {
+    "query": "Write me an apparent tardiness cost rule in Python. What value of k should I use?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our solver makes a schedule every morning and by 10 am it's wrong because jobs run long. Should we go back to a simple priority rule?",
+    "should_trigger": true
+  },
+  {
+    "query": "When a machine frees up before the planned start of the next job, should it wait or start something else from the solver's plan?",
+    "should_trigger": true
+  },
+  {
+    "query": "How can I use a dispatching rule and an optimizer together in the same scheduler?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I keep next week's published schedule mostly the same when I rerun the solver?",
+    "should_trigger": false,
+    "note": "rosters-and-replanning"
+  },
+  {
+    "query": "CP-SAT or HiGHS for a production plan with lot sizes?",
+    "should_trigger": false,
+    "note": "optimization-and-scheduling"
+  }
+]

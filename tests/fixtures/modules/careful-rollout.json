@@ -1,0 +1,41 @@
+[
+  {
+    "query": "We have 30 people on our order entry program. How do I give the new version to a few of them first?",
+    "should_trigger": true
+  },
+  {
+    "query": "What should I watch in the first week of a pilot, and what should make us stop and go back?",
+    "should_trigger": true
+  },
+  {
+    "query": "I want to switch the new save screen on for three computers only. Do I need LaunchDarkly or is a settings file enough?",
+    "should_trigger": true
+  },
+  {
+    "query": "The new release renames a database column but half the machines still run the old version. How do I do that safely?",
+    "should_trigger": true
+  },
+  {
+    "query": "We went back to the old version and it couldn't open the files the new one wrote. How do we plan rollbacks better?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our code is full of old feature flags nobody dares to delete. How do we get rid of them and stop it happening again?",
+    "should_trigger": true
+  },
+  {
+    "query": "Write a GitHub Actions job that deploys our API container and rolls it back when the smoke test fails.",
+    "should_trigger": false,
+    "note": "ci-cd"
+  },
+  {
+    "query": "Should the timeout come from an environment variable or appsettings.json, and which one wins?",
+    "should_trigger": false,
+    "note": "configuration"
+  },
+  {
+    "query": "How long should we keep sending security fixes to version 2 after 3.0 ships?",
+    "should_trigger": false,
+    "note": "versioning-and-releases"
+  }
+]

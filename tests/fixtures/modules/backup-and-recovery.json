@@ -1,0 +1,41 @@
+[
+  {
+    "query": "Our files have all been renamed and there's a ransom note on the server. What do we do first?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is a NAS on the domain a good enough backup?",
+    "should_trigger": true
+  },
+  {
+    "query": "How often should we test restoring our backups?",
+    "should_trigger": true
+  },
+  {
+    "query": "Do we need to back up Microsoft 365, or does Microsoft do that?",
+    "should_trigger": true
+  },
+  {
+    "query": "Does RESTORE VERIFYONLY prove my SQL Server backup works?",
+    "should_trigger": true
+  },
+  {
+    "query": "How old can a domain controller backup be before it's useless?",
+    "should_trigger": true
+  },
+  {
+    "query": "Replace our Server 2016 domain controllers with 2025.",
+    "should_trigger": false,
+    "note": "windows-server-upgrades"
+  },
+  {
+    "query": "The transaction log grew to 200 GB. Why?",
+    "should_trigger": false,
+    "note": "sql-craftsman"
+  },
+  {
+    "query": "Someone who left last week may have deleted files. How do I close their access?",
+    "should_trigger": false,
+    "note": "people-leaving"
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "query": "A blind customer says our ECharts dashboard is silent in NVDA. What do we have to add to each chart?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our Chart.js canvas charts fail an accessibility review. Do we need alt text, a data table, or both?",
+    "should_trigger": true
+  },
+  {
+    "query": "What should the text description of a line chart say so a screen reader user gets the point, and how long should it be?",
+    "should_trigger": true
+  },
+  {
+    "query": "Does Recharts handle keyboard and screen reader access by itself, or do we have to build it?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should we add sonification to our charts for blind users, and is there evidence it works?",
+    "should_trigger": true
+  },
+  {
+    "query": "Write a function that generates the alt text for our monthly bar chart from the same data that draws it",
+    "should_trigger": true
+  },
+  {
+    "query": "Pick six series colors for our dashboard that people with color blindness can tell apart",
+    "should_trigger": false,
+    "note": "data-visualization"
+  },
+  {
+    "query": "Should this be a line chart or a slope chart? I'm comparing two years across eight plants",
+    "should_trigger": false,
+    "note": "choosing-charts"
+  },
+  {
+    "query": "I generate an Excel report with XlsxWriter. How do I put alt text on its charts?",
+    "should_trigger": false,
+    "note": "office-themes-and-charts"
+  },
+  {
+    "query": "Which WCAG version does our web shop have to meet in the EU?",
+    "should_trigger": false,
+    "note": "accessibility"
+  }
+]

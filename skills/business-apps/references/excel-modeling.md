@@ -5,9 +5,10 @@ accessibility, `LET`, `LAMBDA`, `XLOOKUP`, dynamic arrays, trim references, rege
 columns, circular references, review, Python in Excel's limits, and moving to and from Sheets.
 
 `.xlsx` from code is `excel-master`'s; Sheets formulas and Apps Script are
-`google-sheets-and-apps-script`'s; VBA is `coding`'s `vba-coding`; charts are `visual-design`'s.
-Power Query and DAX, and Office Scripts and add-ins, have their own modules in this skill. None
-of the formulas here has run in Excel yet; whoever runs one records the build and date here.
+`google-sheets-and-apps-script`'s; VBA is `coding`'s `vba-coding`; choosing a chart is
+`visual-design`'s, and theme colors in a file are `office-themes-and-charts`'. Power Query and DAX,
+and Office Scripts and add-ins, have their own modules in this skill. None of the formulas here has
+run in Excel yet; whoever runs one records the build and date here.
 
 ## Rules
 

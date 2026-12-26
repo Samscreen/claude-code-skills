@@ -1,0 +1,36 @@
+[
+  {
+    "query": "I want to test our new production planner on a simulated factory before go-live. How do I set that up in Python?",
+    "should_trigger": true
+  },
+  {
+    "query": "SimPy, Ciw or salabim for simulating a job shop with breakdowns?",
+    "should_trigger": true
+  },
+  {
+    "query": "I simulated two scheduling policies once each and the new one was 8% better. Is that enough?",
+    "should_trigger": true
+  },
+  {
+    "query": "How long a warm-up period does my queue simulation need, and how many replications?",
+    "should_trigger": true
+  },
+  {
+    "query": "Use Hypothesis to find bugs in my scheduling algorithm. Which properties should I test?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I generate realistic random job-shop instances with due dates to test a scheduler?",
+    "should_trigger": true
+  },
+  {
+    "query": "The solver says OPTIMAL. How do I verify the schedule it returned is valid?",
+    "should_trigger": false,
+    "note": "plan-checking"
+  },
+  {
+    "query": "Write Hypothesis tests for my date-parsing helper.",
+    "should_trigger": false,
+    "note": "testing-patterns"
+  }
+]

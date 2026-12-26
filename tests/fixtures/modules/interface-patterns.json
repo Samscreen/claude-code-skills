@@ -4,7 +4,7 @@
     "should_trigger": true
   },
   {
-    "query": "Our web app has five different error message styles across its forms. How do we make them consistent, and should we rely on the browser's required-field popups?",
+    "query": "We have two tables of the same jobs, one per screen, with different status words. Should they be one list?",
     "should_trigger": true
   },
   {
@@ -24,12 +24,13 @@
     "should_trigger": true
   },
   {
-    "query": "When someone types 500 in the quantity field our form quietly saves 100, the maximum, but the field still shows 500. What should the form do instead?",
+    "query": "We mark the order as shipped right away and save in the background. What should happen on the screen if the save fails or the Wi-Fi drops?",
     "should_trigger": true
   },
   {
-    "query": "We mark the order as shipped right away and save in the background. What should happen on the screen if the save fails or the Wi-Fi drops?",
-    "should_trigger": true
+    "query": "When someone types 500 in the quantity field our form quietly saves 100, the maximum, but the field still shows 500. What should the form do instead?",
+    "should_trigger": false,
+    "note": "forms"
   },
   {
     "query": "Pick a color palette and design tokens for our app's dark mode.",

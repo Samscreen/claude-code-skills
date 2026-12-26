@@ -6,7 +6,7 @@ accessibility APIs, screen readers, checkers and what they miss, and tagged PDFs
 
 It builds on `coding`'s `html-coding`, which holds every page's floor (labels, alt text,
 headings, visible focus, contrast, target size). Contrast math is `visual-theme`'s, charts
-`data-visualization`'s, GUI test drivers `gui-testing`'s, Word templates `word-documents`'.
+`accessible-charts`', GUI test drivers `gui-testing`'s, Word templates `word-documents`'.
 
 ## Rules
 
@@ -85,8 +85,8 @@ Qt maps its widgets onto each; a custom-painted widget is silent until it expose
   `a11y-sr-survey`): run the main tasks in each your users have. Sessions with disabled users
   run as `testing-with-people` describes.
 - **Documents:** in Word, heading styles, alt text and header rows (fact `wd-a11y`), the
-  Accessibility Checker, then a tagged PDF (fact `a11y-word-pdf`). PDF/UA-1 or PDF/UA-2 alone
-  doesn't make a PDF accessible (fact `a11y-pdfua`): read it in a screen reader.
+  Accessibility Checker, then a tagged PDF (fact `a11y-word-pdf`), by `business-apps`'
+  `pdf-from-code`. PDF/UA alone isn't enough (fact `a11y-pdfua`): listen to it.
 
 ## Mistakes
 

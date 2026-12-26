@@ -20,8 +20,8 @@ and .NET 10.0.16. Nothing here was run on Windows.
 3. **Set every hook,** since each sees one kind of failure (the table below), and test each by
    crashing the packaged program on purpose.
 4. **Send nothing by itself.** On the next start, offer the last file, shown in full.
-5. **Treat a dump as the user's data:** it holds memory, paths and environment variables (facts
-   `crash-dump-memory`, `crash-minidump-pii`). Never ask for one in a public issue.
+5. **Treat a dump as the user's data,** whatever its type (fact `crash-minidump-pii`). Never
+   ask for one in a public issue.
 6. **Before an SDK sends anything, turn its collection down** and read one captured event.
    Sentry's Python SDK sends local variables unscrubbed (fact `crash-sentry-locals`).
 7. **Upload native debug files before the release ships,** to the project that gets its crashes
@@ -122,12 +122,30 @@ stack overflow or an access violation (fact `crash-net-event`), so those need a 
 
 - **`DOTNET_DbgEnableMiniDump=1`** turns dumps on; type 2, heap, is the default (fact
   `crash-net-dump`). The runtime reads it at start, so a launcher or an administrator sets it.
-- **Type 3, triage, should leave out paths and passwords** (fact `crash-net-triage`). Ours, 7 MB
-  against 113 MB for a full dump, still held environment variables and full paths.
+- **Type 3, triage, should leave out paths and passwords** (fact `crash-net-triage`). Ours didn't.
+- **`dotnet-dump collect` takes a full dump** unless told otherwise (fact `crash-net-collect`).
 - **A single-file or Native AOT program writes only full dumps** (fact `crash-net-single`): asked
   for type 3, our self-contained single-file build wrote none.
 - **Windows' own LocalDumps** are off by default, need an administrator, and skip a program with
   its own reporter (fact `fl-wer-localdumps`): for your machines, not users'.
+
+### What a dump gives away
+
+Tested here, with .NET 10.0.0: one secret typed in, one in an environment variable, one on the
+command line, then a crash and a search of the file.
+
+| Dump | Size | Typed in | Environment | Command line |
+|---|---|---|---|---|
+| .NET full; heap | 159 MB; 74 MB | Yes | Yes | Yes |
+| .NET mini; triage | 8 MB | Yes | Yes | Yes |
+| Linux core, as set by default | 0.5 MB | Yes | Yes | Yes |
+| Linux core, `coredump_filter` at 0 | 0.05 MB | No | No | Yes |
+| Linux, after `prctl(PR_SET_DUMPABLE, 0)` | None written | | | |
+
+- **Smaller isn't cleaner.** Microsoft promises nothing even for Windows' smallest type (fact
+  `crash-win32-type`). Wiping our own copies left one in the input buffer.
+- **A filter helps, and proves nothing.** Breakpad can take strings out of stacks (fact
+  `crash-breakpad-clean`). Search a dump of your own for a planted secret before trusting one.
 
 ### What a packaged build's traceback shows
 
@@ -138,7 +156,7 @@ Tested here with 3.13. Pure Python needs no symbol files, only the tagged source
   so build in a neutral folder. In a native crash, the line of the compiled frame was wrong.
 - **Compiled extensions, C++ and Qt itself** need debug files: a PDB, a dSYM or ELF debug info.
   Sentry and Bugsink don't process earlier crashes again (facts `fl-sentry-symbols`,
-  `crash-bugsink-late`). .NET stacks read partly without them (fact `fl-sentry-dotnet`).
+  `crash-bugsink-late`).
 
 ### Native crashes, and a server to receive them
 
@@ -148,9 +166,9 @@ program beside yours. What you'd host:
 | Collector | Memory | License | Native dumps |
 |---|---|---|---|
 | A file sent by hand | None | None | Too private to post |
-| GlitchTip 7.0.3 | 512 MB, plus PostgreSQL 15 (facts `crash-glitchtip-ram`, `crash-glitchtip-7`) | MIT | Since 6.1; Windows PDBs match since 7.0 (facts `crash-glitchtip-dump`, `crash-glitchtip-7`) |
-| Bugsink 2.7.3 | No official figure found | PolyForm Shield: source available, no competing use | Always on (fact `crash-bugsink-dump`); only Linux x86-64 tested end to end (fact `crash-bugsink-late`) |
-| Sentry self-hosted | 16 GB plus 16 GB swap (fact `crash-sentry-host`); errors only, its installer asks 7,000 MB (fact `crash-sentry-errors`) | FSL | Yes |
+| GlitchTip 7.0.3 | 512 MB, plus PostgreSQL 15 (facts `crash-glitchtip-ram`, `crash-glitchtip-7`) | MIT | Yes; Windows PDBs match since 7.0 (fact `crash-glitchtip-7`) |
+| Bugsink 2.7.3 | No official figure found | PolyForm Shield: source available, no competing use | Yes; only Linux x86-64 tested end to end (fact `crash-bugsink-late`) |
+| Sentry self-hosted | 16 GB plus 16 GB swap (fact `crash-sentry-host`) | FSL | Yes |
 
 All three take Sentry's SDKs, so moving changes one address. In Python, start from:
 
@@ -180,8 +198,7 @@ strip the paths and packages in `before_send`.
 - **`with open(...) as f: faulthandler.enable(f)`:** the file closes while the handler lives on.
 - **Trusting `UnobservedTaskException`:** our program exited first, and nothing was logged.
 - **Reading a missing trace as no crash.** A file with no `end` line is the evidence.
-- **Hosting a collector and never patching it.** Bugsink 2.7.2 closed a script injection (fact
-  `crash-bugsink-sec`).
+- **Hosting a collector and never patching it.**
 
 ## Audit
 
@@ -221,21 +238,18 @@ Severity uses the standard's status words.
 | `crash-net-event` | Not for corrupted state, or Windows Forms' main thread | [.NET](https://learn.microsoft.com/dotnet/api/system.appdomain.unhandledexception) | "This event is not raised for exceptions that corrupt the state of the process" and "event is not raised" | 2026-12-26 | 2027-12-26 |
 | `crash-net-dump` | Off until set; heap by default | [Dumps](https://learn.microsoft.com/dotnet/core/diagnostics/collect-dumps-crash) | "If set to 1, enable core dump generation." | 2026-12-26 | 2027-06-26 |
 | `crash-net-triage` | Triage's claim | [Dumps](https://learn.microsoft.com/dotnet/core/diagnostics/collect-dumps-crash) | "removes personal user information, such as paths and passwords" | 2026-12-26 | 2027-06-26 |
+| `crash-net-collect` | Full unless told | [dotnet-dump](https://learn.microsoft.com/en-us/dotnet/core/diagnostics/dotnet-dump) | "is the default" | 2026-12-26 | 2027-06-26 |
+| `crash-win32-type` | No promise | [MINIDUMP_TYPE](https://learn.microsoft.com/en-us/windows/win32/api/minidumpapiset/ne-minidumpapiset-minidump_type) | "it is not a guarantee that no private information will be present" | 2026-12-26 | 2027-12-26 |
+| `crash-breakpad-clean` | A setting, off by default | [Breakpad](https://raw.githubusercontent.com/google/breakpad/main/src/client/linux/handler/minidump_descriptor.h) | "If set, stacks are sanitized to remove PII." | 2026-12-26 | 2027-06-26 |
 | `crash-net-single` | Full dumps only | [Dumps](https://learn.microsoft.com/dotnet/core/diagnostics/collect-dumps-crash) | "Only full dumps are supported by the single-file and Native AOT app models." | 2026-12-26 | 2027-06-26 |
-| `crash-dump-memory` | Memory, so secrets | [Dumps](https://learn.microsoft.com/dotnet/core/diagnostics/dumps) | "can contain the full memory of the running process" | 2026-12-26 | 2027-12-26 |
 | `crash-minidump-pii` | Even a minidump | [Sentry](https://docs.sentry.io/platforms/native/guides/minidumps/) | "such as environment variables, local pathnames" | 2026-12-26 | 2027-06-26 |
 | `crash-sentry-locals` | Local variables sent as they are | [Sentry](https://docs.sentry.io/platforms/python/data-management/sensitive-data/) | "without scrubbing them" | 2026-12-26 | 2027-03-26 |
 | `crash-native-backend` | Crashpad by default | [Sentry](https://docs.sentry.io/platforms/native/configuration/backends/) | "used as the default on Windows, macOS, and Linux" | 2026-12-26 | 2027-06-26 |
 | `crash-glitchtip-ram` | 512 MB; its page still says PostgreSQL 14 | [Install](https://glitchtip.com/documentation/install/) | "Recommended system requirements: 512 MB RAM" | 2026-12-26 | 2027-06-26 |
-| `crash-glitchtip-dump` | Minidumps since 6.1 | [6.1](https://glitchtip.com/blog/2026-03-23-glitchtip-6-1-released) | "6.1 now supports minidump" | 2026-12-26 | 2027-12-26 |
 | `crash-glitchtip-7` | PDBs matched; PostgreSQL 15 | [7.0](https://glitchtip.com/blog/2026-11-09-glitchtip-7-0-release) | "Windows crashes now match their uploaded PDBs" and "PostgreSQL 15 or newer is required" | 2026-12-26 | 2027-06-26 |
-| `crash-bugsink-dump` | Minidumps always on, 2.7.2 | [Changelog](https://raw.githubusercontent.com/bugsink/bugsink/main/CHANGELOG.md) | "Minidump ingestion, native debug-file uploads, and Cocoa symbolication are always enabled." | 2026-12-26 | 2027-03-26 |
-| `crash-bugsink-sec` | A script-injection fix in 2.7.2 | [Changelog](https://raw.githubusercontent.com/bugsink/bugsink/main/CHANGELOG.md) | "Fix cross-site scripting in stack trace highlighting." | 2026-12-26 | 2027-03-26 |
 | `crash-bugsink-late` | Tested on one platform; no second pass | [Minidumps](https://www.bugsink.com/docs/minidumps/) | "Only sentry-native with Crashpad on Linux x86-64 has been tested end to end." and "does not improve existing events" | 2026-12-26 | 2027-03-26 |
 | `crash-sentry-host` | Self-hosted Sentry's minimum | [Self-hosted](https://develop.sentry.dev/self-hosted/) | "16 GB RAM + 16 GB swap" | 2026-12-26 | 2027-06-26 |
-| `crash-sentry-errors` | Errors only: 7,000 MB | [Installer](https://raw.githubusercontent.com/getsentry/self-hosted/master/install/_min-requirements.sh) | "MIN_RAM_HARD=7000" | 2026-12-26 | 2027-03-26 |
 | `fl-sentry-symbols` | Upload before release; no reprocessing; per project | [Uploading](https://docs.sentry.io/platforms/native/data-management/debug-files/upload/) | "should be uploaded before deploying or releasing" and "Existing events and issues are not processed again." and "does not access debug files stored in other projects" | 2026-11-16 | 2027-02-16 |
-| `fl-sentry-dotnet` | .NET symbols matter most on mobile | [.NET](https://docs.sentry.io/platforms/dotnet/guides/entityframework/data-management/debug-files/upload/) | "This is especially true for mobile apps" | 2026-11-16 | 2027-02-16 |
 | `fl-apple-archive` | Keep each shipped archive | [Debug info](https://developer.apple.com/documentation/xcode/building-your-app-to-include-debugging-information.md) | "You must retain the Xcode archive for each build" | 2026-12-24 | 2027-06-24 |
 | `fl-wer-localdumps` | Off by default; admin; not with a custom reporter | [Dumps](https://learn.microsoft.com/windows/win32/wer/collecting-user-mode-dumps) | "This feature is not enabled by default." and "custom crash reporting are not supported" | 2026-11-16 | 2027-05-16 |
 
@@ -245,6 +259,7 @@ Severity uses the standard's status words.
 |---|---|---|
 | Python; PyInstaller; Qt docs | Hooks; windowed builds; handler | PSF-2.0; GPL-2.0; GFDL 1.3: short quotes |
 | Microsoft Learn | .NET events, dumps, WER | CC BY 4.0: quoted with attribution |
+| Breakpad | Clean stacks | BSD-3-Clause: a short quote |
 | Sentry docs, installer | SDK defaults, symbols, sizes | FSL: short quotes, nothing adapted |
 | GlitchTip; Apple docs | Memory, dumps; archives | Not stated: short quotes only |
 | Bugsink | Dumps, fixes | PolyForm Shield 1.0.0: short quotes, nothing adapted |

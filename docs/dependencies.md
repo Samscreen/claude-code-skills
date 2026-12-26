@@ -1,6 +1,6 @@
 # Dependency map
 
-What `claude-code-skills` 0.1.67 is built from, runs on and relies on: the
+What `claude-code-skills` 0.1.68 is built from, runs on and relies on: the
 plugins it ships, the languages it's written in, its runtimes and tools, every package
 at its exact version, the GitHub Actions it pins, the services it uses, and the sources
 its skills' facts cite.
@@ -16,30 +16,30 @@ freshness run and the release workflow both run it.
 
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
-| `standards` | 0.1.67 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
-| `engineering` | 0.1.67 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-26 |
-| `engineering` | 0.1.67 | Apache-2.0 | `architecture` | reviewed 2026-12-24 |
-| `engineering` | 0.1.67 | Apache-2.0 | `business-apps` | reviewed 2026-12-03 |
-| `engineering` | 0.1.67 | Apache-2.0 | `coding` | reviewed 2026-12-26 |
-| `engineering` | 0.1.67 | Apache-2.0 | `data` | reviewed 2026-12-03 |
-| `engineering` | 0.1.67 | Apache-2.0 | `git-workflows` | reviewed 2026-12-26 |
-| `engineering` | 0.1.67 | Apache-2.0 | `house-style` | reviewed 2026-12-26 |
-| `engineering` | 0.1.67 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
-| `engineering` | 0.1.67 | Apache-2.0 | `manufacturing` | reviewed 2026-12-26 |
-| `engineering` | 0.1.67 | Apache-2.0 | `operations` | reviewed 2026-12-26 |
-| `engineering` | 0.1.67 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-11-16 |
-| `engineering` | 0.1.67 | Apache-2.0 | `security` | reviewed 2026-12-24 |
-| `engineering` | 0.1.67 | Apache-2.0 | `testing` | reviewed 2026-12-26 |
-| `engineering` | 0.1.67 | Apache-2.0 | `user-experience` | reviewed 2026-12-26 |
-| `engineering` | 0.1.67 | Apache-2.0 | `visual-design` | reviewed 2026-12-26 |
-| `personal` | 0.1.67 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
+| `standards` | 0.1.68 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
+| `engineering` | 0.1.68 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-26 |
+| `engineering` | 0.1.68 | Apache-2.0 | `architecture` | reviewed 2026-12-24 |
+| `engineering` | 0.1.68 | Apache-2.0 | `business-apps` | reviewed 2026-12-26 |
+| `engineering` | 0.1.68 | Apache-2.0 | `coding` | reviewed 2026-12-26 |
+| `engineering` | 0.1.68 | Apache-2.0 | `data` | reviewed 2026-12-03 |
+| `engineering` | 0.1.68 | Apache-2.0 | `git-workflows` | reviewed 2026-12-26 |
+| `engineering` | 0.1.68 | Apache-2.0 | `house-style` | reviewed 2026-12-26 |
+| `engineering` | 0.1.68 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
+| `engineering` | 0.1.68 | Apache-2.0 | `manufacturing` | reviewed 2026-12-26 |
+| `engineering` | 0.1.68 | Apache-2.0 | `operations` | reviewed 2026-12-26 |
+| `engineering` | 0.1.68 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-26 |
+| `engineering` | 0.1.68 | Apache-2.0 | `security` | reviewed 2026-12-26 |
+| `engineering` | 0.1.68 | Apache-2.0 | `testing` | reviewed 2026-12-26 |
+| `engineering` | 0.1.68 | Apache-2.0 | `user-experience` | reviewed 2026-12-26 |
+| `engineering` | 0.1.68 | Apache-2.0 | `visual-design` | reviewed 2026-12-26 |
+| `personal` | 0.1.68 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
 
 ## Languages
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 394 |
-| JSON | 175 |
+| Markdown | 414 |
+| JSON | 190 |
 | Python | 68 |
 | YAML | 26 |
 | Shell | 4 |
@@ -134,7 +134,7 @@ again.
 |---|---|---|
 | `project-bootstrap-and-audit` | no dated facts | — |
 | `agent-engineering` | code.claude.com | 41 |
-| `agent-engineering` | arxiv.org | 21 |
+| `agent-engineering` | arxiv.org | 24 |
 | `agent-engineering` | raw.githubusercontent.com | 12 |
 | `agent-engineering` | platform.claude.com | 7 |
 | `agent-engineering` | developers.openai.com | 6 |
@@ -228,40 +228,46 @@ again.
 | `architecture` | www.fca.org.uk | 1 |
 | `architecture` | www.joelonsoftware.com | 1 |
 | `architecture` | www.thoughtworks.com | 1 |
-| `business-apps` | learn.microsoft.com | 52 |
-| `business-apps` | support.microsoft.com | 20 |
+| `business-apps` | learn.microsoft.com | 55 |
+| `business-apps` | support.microsoft.com | 25 |
 | `business-apps` | help.solidworks.com | 13 |
 | `business-apps` | developers.google.com | 9 |
+| `business-apps` | xlsxwriter.readthedocs.io | 9 |
 | `business-apps` | support.google.com | 8 |
 | `business-apps` | www.epiusers.help | 7 |
+| `business-apps` | raw.githubusercontent.com | 5 |
 | `business-apps` | www.epicor.com | 5 |
-| `business-apps` | xlsxwriter.readthedocs.io | 5 |
 | `business-apps` | pypi.org | 4 |
-| `business-apps` | raw.githubusercontent.com | 4 |
+| `business-apps` | help.libreoffice.org | 3 |
+| `business-apps` | doc.courtbouillon.org | 2 |
+| `business-apps` | docs.verapdf.org | 2 |
 | `business-apps` | registry.npmjs.org | 2 |
 | `business-apps` | www.icaew.com | 2 |
 | `business-apps` | api.libreoffice.org | 1 |
+| `business-apps` | blog.documentfoundation.org | 1 |
 | `business-apps` | committee.iso.org | 1 |
 | `business-apps` | community.fabric.microsoft.com | 1 |
-| `business-apps` | help.libreoffice.org | 1 |
 | `business-apps` | knowledge.workspace.google.com | 1 |
 | `business-apps` | openpyxl.readthedocs.io | 1 |
 | `business-apps` | owasp.org | 1 |
 | `business-apps` | pandas.pydata.org | 1 |
 | `business-apps` | panko.com | 1 |
+| `business-apps` | playwright.dev | 1 |
+| `business-apps` | python-docx.readthedocs.io | 1 |
 | `business-apps` | techcommunity.microsoft.com | 1 |
+| `business-apps` | typst.app | 1 |
 | `business-apps` | workspaceupdates.googleblog.com | 1 |
 | `business-apps` | www.microsoft.com | 1 |
-| `coding` | learn.microsoft.com | 165 |
+| `coding` | learn.microsoft.com | 166 |
 | `coding` | raw.githubusercontent.com | 94 |
 | `coding` | docs.python.org | 51 |
 | `coding` | developer.mozilla.org | 31 |
 | `coding` | go.dev | 27 |
 | `coding` | nodejs.org | 22 |
-| `coding` | www.w3.org | 22 |
+| `coding` | www.w3.org | 21 |
 | `coding` | cheatsheetseries.owasp.org | 20 |
 | `coding` | mesonbuild.com | 20 |
-| `coding` | pypi.org | 19 |
+| `coding` | pypi.org | 18 |
 | `coding` | tiswww.case.edu | 16 |
 | `coding` | www.php.net | 16 |
 | `coding` | kotlinlang.org | 15 |
@@ -269,12 +275,12 @@ again.
 | `coding` | docs.astral.sh | 13 |
 | `coding` | gcc.gnu.org | 13 |
 | `coding` | pkg.go.dev | 12 |
-| `coding` | registry.npmjs.org | 12 |
 | `coding` | arxiv.org | 11 |
 | `coding` | doc.rust-lang.org | 11 |
 | `coding` | pubs.opengroup.org | 11 |
+| `coding` | github.com | 9 |
+| `coding` | registry.npmjs.org | 9 |
 | `coding` | repo1.maven.org | 9 |
-| `coding` | github.com | 8 |
 | `coding` | www.rfc-editor.org | 8 |
 | `coding` | clang.llvm.org | 7 |
 | `coding` | devblogs.microsoft.com | 7 |
@@ -282,13 +288,13 @@ again.
 | `coding` | packaging.python.org | 7 |
 | `coding` | aws.amazon.com | 6 |
 | `coding` | crates.io | 6 |
+| `coding` | doc.qt.io | 6 |
 | `coding` | google.github.io | 6 |
 | `coding` | opentelemetry.io | 6 |
 | `coding` | www.ruby-lang.org | 6 |
 | `coding` | blog.rust-lang.org | 5 |
 | `coding` | curl.se | 5 |
 | `coding` | cwe.mitre.org | 5 |
-| `coding` | doc.qt.io | 5 |
 | `coding` | docs.rs | 5 |
 | `coding` | html.spec.whatwg.org | 5 |
 | `coding` | rubygems.org | 5 |
@@ -444,12 +450,14 @@ again.
 | `coding` | toml.io | 1 |
 | `coding` | train-it.eu | 1 |
 | `coding` | truststore.readthedocs.io | 1 |
+| `coding` | unicode-org.github.io | 1 |
 | `coding` | urllib3.readthedocs.io | 1 |
 | `coding` | uvicorn.dev | 1 |
 | `coding` | valgrind.org | 1 |
 | `coding` | www.cnil.fr | 1 |
 | `coding` | www.edpb.europa.eu | 1 |
 | `coding` | www.freedesktop.org | 1 |
+| `coding` | www.htmhell.dev | 1 |
 | `coding` | www.kernel.org | 1 |
 | `coding` | www.php-fig.org | 1 |
 | `coding` | www.postgresql.org | 1 |
@@ -467,18 +475,20 @@ again.
 | `data` | sqlite.org | 1 |
 | `data` | www.liquibase.com | 1 |
 | `git-workflows` | docs.github.com | 80 |
-| `git-workflows` | raw.githubusercontent.com | 19 |
+| `git-workflows` | raw.githubusercontent.com | 20 |
 | `git-workflows` | git-scm.com | 18 |
 | `git-workflows` | github.blog | 12 |
+| `git-workflows` | arxiv.org | 4 |
 | `git-workflows` | code.claude.com | 4 |
 | `git-workflows` | keepachangelog.com | 4 |
 | `git-workflows` | www.kubernetes.dev | 4 |
-| `git-workflows` | arxiv.org | 3 |
+| `git-workflows` | www.sec.gov | 4 |
 | `git-workflows` | daniel.haxx.se | 3 |
 | `git-workflows` | docs.kernel.org | 3 |
 | `git-workflows` | pypi.org | 3 |
 | `git-workflows` | cli.github.com | 2 |
 | `git-workflows` | devguide.python.org | 2 |
+| `git-workflows` | docs.velopack.io | 2 |
 | `git-workflows` | docs.zizmor.sh | 2 |
 | `git-workflows` | firefox-source-docs.mozilla.org | 2 |
 | `git-workflows` | github.com | 2 |
@@ -488,21 +498,28 @@ again.
 | `git-workflows` | peps.python.org | 2 |
 | `git-workflows` | rustc-dev-guide.rust-lang.org | 2 |
 | `git-workflows` | semver.org | 2 |
+| `git-workflows` | sre.google | 2 |
 | `git-workflows` | 12factor.net | 1 |
 | `git-workflows` | abseil.io | 1 |
 | `git-workflows` | blog.rust-lang.org | 1 |
 | `git-workflows` | chromium.googlesource.com | 1 |
 | `git-workflows` | cveawg.mitre.org | 1 |
 | `git-workflows` | docs.astral.sh | 1 |
+| `git-workflows` | docs.flagsmith.com | 1 |
+| `git-workflows` | docs.getunleash.io | 1 |
 | `git-workflows` | docs.prow.k8s.io | 1 |
 | `git-workflows` | dora.dev | 1 |
 | `git-workflows` | go.dev | 1 |
+| `git-workflows` | gofeatureflag.org | 1 |
 | `git-workflows` | invariantlabs.ai | 1 |
+| `git-workflows` | learn.microsoft.com | 1 |
 | `git-workflows` | llvm.org | 1 |
 | `git-workflows` | nvie.com | 1 |
+| `git-workflows` | openfeature.dev | 1 |
 | `git-workflows` | pip.pypa.io | 1 |
+| `git-workflows` | sec.cs.ucl.ac.uk | 1 |
 | `git-workflows` | semgrep.dev | 1 |
-| `git-workflows` | sre.google | 1 |
+| `git-workflows` | sparkle-project.org | 1 |
 | `git-workflows` | tanstack.com | 1 |
 | `git-workflows` | towncrier.readthedocs.io | 1 |
 | `git-workflows` | www.conventionalcommits.org | 1 |
@@ -653,28 +670,29 @@ again.
 | `manufacturing` | www.tokaibane.com | 1 |
 | `manufacturing` | www.uni-bell.org | 1 |
 | `manufacturing` | www.voestalpine.com | 1 |
-| `operations` | learn.microsoft.com | 53 |
+| `operations` | learn.microsoft.com | 93 |
 | `operations` | kubernetes.io | 16 |
 | `operations` | docs.docker.com | 12 |
 | `operations` | github.com | 10 |
 | `operations` | docs.aws.amazon.com | 9 |
-| `operations` | raw.githubusercontent.com | 8 |
+| `operations` | raw.githubusercontent.com | 9 |
 | `operations` | support.microsoft.com | 7 |
+| `operations` | www.ncsc.gov.uk | 7 |
 | `operations` | docs.cloud.google.com | 6 |
 | `operations` | opentofu.org | 5 |
 | `operations` | www.cisecurity.org | 5 |
 | `operations` | developer.hashicorp.com | 4 |
+| `operations` | www.cisa.gov | 4 |
+| `operations` | csrc.nist.gov | 3 |
 | `operations` | techcommunity.microsoft.com | 3 |
 | `operations` | ubuntu.com | 3 |
 | `operations` | www.freedesktop.org | 3 |
 | `operations` | www.rfc-editor.org | 3 |
-| `operations` | csrc.nist.gov | 2 |
 | `operations` | docs.fedoraproject.org | 2 |
 | `operations` | man.openbsd.org | 2 |
 | `operations` | man7.org | 2 |
 | `operations` | pypi.org | 2 |
 | `operations` | suricata.io | 2 |
-| `operations` | www.cisa.gov | 2 |
 | `operations` | www.debian.org | 2 |
 | `operations` | www.netfilter.org | 2 |
 | `operations` | access.redhat.com | 1 |
@@ -692,37 +710,56 @@ again.
 | `operations` | wiki.almalinux.org | 1 |
 | `operations` | wiki.nftables.org | 1 |
 | `operations` | www.akamai.com | 1 |
+| `operations` | www.microsoft.com | 1 |
+| `operations` | www.sophos.com | 1 |
 | `operations` | www.wi-fi.org | 1 |
 | `operations` | www.wireguard.com | 1 |
 | `operations` | yamato-security.github.io | 1 |
 | `operations` | zeek.org | 1 |
 | `optimization-and-scheduling` | github.com | 19 |
 | `optimization-and-scheduling` | doi.org | 7 |
+| `optimization-and-scheduling` | pubsonline.informs.org | 6 |
+| `optimization-and-scheduling` | akturk.bilkent.edu.tr | 4 |
+| `optimization-and-scheduling` | ciw.readthedocs.io | 3 |
 | `optimization-and-scheduling` | docs.timefold.ai | 3 |
+| `optimization-and-scheduling` | pypi.org | 3 |
 | `optimization-and-scheduling` | arxiv.org | 2 |
 | `optimization-and-scheduling` | docs.gurobi.com | 2 |
+| `optimization-and-scheduling` | www.tandfonline.com | 2 |
+| `optimization-and-scheduling` | 5hadowblad3.github.io | 1 |
 | `optimization-and-scheduling` | assets.publishing.service.gov.uk | 1 |
 | `optimization-and-scheduling` | business.columbia.edu | 1 |
 | `optimization-and-scheduling` | d-krupke.github.io | 1 |
+| `optimization-and-scheduling` | dlnext.acm.org | 1 |
+| `optimization-and-scheduling` | econpapers.repec.org | 1 |
+| `optimization-and-scheduling` | eur-lex.europa.eu | 1 |
+| `optimization-and-scheduling` | gitlab.com | 1 |
 | `optimization-and-scheduling` | groups.google.com | 1 |
 | `optimization-and-scheduling` | hub.docker.com | 1 |
+| `optimization-and-scheduling` | hypothesis.readthedocs.io | 1 |
+| `optimization-and-scheduling` | leeds-faculty.colorado.edu | 1 |
+| `optimization-and-scheduling` | link.springer.com | 1 |
 | `optimization-and-scheduling` | lirias.kuleuven.be | 1 |
 | `optimization-and-scheduling` | mistic.iict-heig-vd.ch | 1 |
+| `optimization-and-scheduling` | onlinelibrary.wiley.com | 1 |
+| `optimization-and-scheduling` | papers.ssrn.com | 1 |
 | `optimization-and-scheduling` | people.brunel.ac.uk | 1 |
 | `optimization-and-scheduling` | plato.asu.edu | 1 |
-| `optimization-and-scheduling` | pubsonline.informs.org | 1 |
-| `optimization-and-scheduling` | pypi.org | 1 |
 | `optimization-and-scheduling` | raw.githubusercontent.com | 1 |
 | `optimization-and-scheduling` | scipopt.org | 1 |
+| `optimization-and-scheduling` | simpy.readthedocs.io | 1 |
 | `optimization-and-scheduling` | support.gurobi.com | 1 |
+| `optimization-and-scheduling` | www-users.york.ac.uk | 1 |
+| `optimization-and-scheduling` | www.chapmanhall.com | 1 |
 | `optimization-and-scheduling` | www.coin-or.org | 1 |
 | `optimization-and-scheduling` | www.ibm.com | 1 |
 | `optimization-and-scheduling` | www.om-db.wi.tum.de | 1 |
+| `optimization-and-scheduling` | www.projectmanagement.ugent.be | 1 |
+| `optimization-and-scheduling` | www.salabim.org | 1 |
 | `optimization-and-scheduling` | www.schedulingbenchmarks.org | 1 |
 | `optimization-and-scheduling` | www.sciencedirect.com | 1 |
-| `optimization-and-scheduling` | www.tandfonline.com | 1 |
 | `security` | cheatsheetseries.owasp.org | 15 |
-| `security` | eur-lex.europa.eu | 11 |
+| `security` | eur-lex.europa.eu | 12 |
 | `security` | raw.githubusercontent.com | 10 |
 | `security` | pages.nist.gov | 8 |
 | `security` | owasp.org | 6 |
@@ -784,14 +821,15 @@ again.
 | `security` | www.w3.org | 1 |
 | `security` | yarnpkg.com | 1 |
 | `testing` | arxiv.org | 10 |
+| `testing` | playwright.dev | 9 |
 | `testing` | code.claude.com | 8 |
+| `testing` | raw.githubusercontent.com | 6 |
 | `testing` | abseil.io | 4 |
 | `testing` | gitlab.com | 4 |
 | `testing` | pypi.org | 4 |
 | `testing` | testing.googleblog.com | 4 |
 | `testing` | docs.pytest.org | 3 |
 | `testing` | github.blog | 3 |
-| `testing` | raw.githubusercontent.com | 3 |
 | `testing` | registry.npmjs.org | 3 |
 | `testing` | api.nuget.org | 2 |
 | `testing` | docs.kernelci.org | 2 |
@@ -801,10 +839,12 @@ again.
 | `testing` | research.google.com | 2 |
 | `testing` | www.anthropic.com | 2 |
 | `testing` | www.microsoft.com | 2 |
+| `testing` | argos-ci.com | 1 |
 | `testing` | blitiri.com.ar | 1 |
 | `testing` | coverage.readthedocs.io | 1 |
 | `testing` | crates.io | 1 |
 | `testing` | developer.apple.com | 1 |
+| `testing` | doc.qt.io | 1 |
 | `testing` | docs.cypress.io | 1 |
 | `testing` | docs.pact.io | 1 |
 | `testing` | docs.snyk.io | 1 |
@@ -825,48 +865,58 @@ again.
 | `testing` | rubygems.org | 1 |
 | `testing` | testcontainers.com | 1 |
 | `testing` | users.cs.utah.edu | 1 |
+| `testing` | www.browserstack.com | 1 |
+| `testing` | www.chromatic.com | 1 |
 | `testing` | www.pantsbuild.org | 1 |
-| `user-experience` | learn.microsoft.com | 30 |
-| `user-experience` | www.nngroup.com | 28 |
-| `user-experience` | developer.apple.com | 19 |
-| `user-experience` | raw.githubusercontent.com | 19 |
+| `user-experience` | learn.microsoft.com | 35 |
+| `user-experience` | www.nngroup.com | 32 |
+| `user-experience` | developer.apple.com | 21 |
 | `user-experience` | developer.gnome.org | 18 |
+| `user-experience` | raw.githubusercontent.com | 18 |
+| `user-experience` | www.w3.org | 16 |
 | `user-experience` | develop.kde.org | 11 |
-| `user-experience` | www.w3.org | 9 |
-| `user-experience` | registry.npmjs.org | 8 |
-| `user-experience` | design-system.service.gov.uk | 7 |
+| `user-experience` | registry.npmjs.org | 11 |
+| `user-experience` | design-system.service.gov.uk | 10 |
+| `user-experience` | doi.org | 8 |
 | `user-experience` | pypi.org | 7 |
-| `user-experience` | docs.sentry.io | 6 |
 | `user-experience` | carbondesignsystem.com | 5 |
 | `user-experience` | clig.dev | 5 |
+| `user-experience` | doc.qt.io | 5 |
+| `user-experience` | docs.sentry.io | 5 |
 | `user-experience` | www.atlassian.com | 5 |
-| `user-experience` | doc.qt.io | 4 |
+| `user-experience` | support.google.com | 4 |
+| `user-experience` | www.gov.uk | 4 |
+| `user-experience` | alistapart.com | 3 |
+| `user-experience` | api.nuget.org | 3 |
 | `user-experience` | arxiv.org | 3 |
 | `user-experience` | developer.android.com | 3 |
+| `user-experience` | docs.flathub.org | 3 |
 | `user-experience` | docs.python.org | 3 |
-| `user-experience` | glitchtip.com | 3 |
-| `user-experience` | playwright.dev | 3 |
 | `user-experience` | primer.style | 3 |
 | `user-experience` | rosap.ntl.bts.gov | 3 |
-| `user-experience` | api.nuget.org | 2 |
 | `user-experience` | chernev.com | 2 |
 | `user-experience` | code.visualstudio.com | 2 |
 | `user-experience` | designsystem.digital.gov | 2 |
-| `user-experience` | doi.org | 2 |
 | `user-experience` | github.com | 2 |
+| `user-experience` | glitchtip.com | 2 |
+| `user-experience` | handbook.gnome.org | 2 |
 | `user-experience` | m3.material.io | 2 |
 | `user-experience` | measuringu.com | 2 |
+| `user-experience` | playwright.dev | 2 |
 | `user-experience` | release.gnome.org | 2 |
-| `user-experience` | support.google.com | 2 |
-| `user-experience` | www.gov.uk | 2 |
-| `user-experience` | alistapart.com | 1 |
+| `user-experience` | www.ag-grid.com | 2 |
+| `user-experience` | www.freedesktop.org | 2 |
 | `user-experience` | api.kde.org | 1 |
 | `user-experience` | appium.github.io | 1 |
 | `user-experience` | appium.io | 1 |
 | `user-experience` | apps.gnome.org | 1 |
 | `user-experience` | apps.kde.org | 1 |
+| `user-experience` | baymard.com | 1 |
+| `user-experience` | bib.dbvis.de | 1 |
 | `user-experience` | bixense.com | 1 |
+| `user-experience` | blog.jetbrains.com | 1 |
 | `user-experience` | blogs.gnome.org | 1 |
+| `user-experience` | blogs.windows.com | 1 |
 | `user-experience` | community.kde.org | 1 |
 | `user-experience` | develop.sentry.dev | 1 |
 | `user-experience` | developer.mozilla.org | 1 |
@@ -888,12 +938,16 @@ again.
 | `user-experience` | pubs.opengroup.org | 1 |
 | `user-experience` | pyinstaller.org | 1 |
 | `user-experience` | react.dev | 1 |
+| `user-experience` | research.google.com | 1 |
 | `user-experience` | scheibehenne.com | 1 |
+| `user-experience` | scholar7-dev.uprm.edu | 1 |
 | `user-experience` | select-statistics.co.uk | 1 |
 | `user-experience` | services.nvd.nist.gov | 1 |
+| `user-experience` | speero.com | 1 |
 | `user-experience` | storybook.js.org | 1 |
 | `user-experience` | support.apple.com | 1 |
 | `user-experience` | support.microsoft.com | 1 |
+| `user-experience` | vispero.com | 1 |
 | `user-experience` | www.access-board.gov | 1 |
 | `user-experience` | www.bugsink.com | 1 |
 | `user-experience` | www.colorado.edu | 1 |
@@ -901,13 +955,16 @@ again.
 | `user-experience` | www.edpb.europa.eu | 1 |
 | `user-experience` | www.freedomscientific.com | 1 |
 | `user-experience` | www.itl.nist.gov | 1 |
+| `user-experience` | www.microsoft.com | 1 |
 | `user-experience` | www.mozilla.org | 1 |
+| `user-experience` | www.raillab.org | 1 |
 | `user-experience` | www.raspberrypi.com | 1 |
 | `user-experience` | www.samsung.com | 1 |
 | `user-experience` | www.statsmodels.org | 1 |
+| `user-experience` | www.tabulator.info | 1 |
 | `user-experience` | www.viget.com | 1 |
-| `visual-design` | www.w3.org | 23 |
-| `visual-design` | raw.githubusercontent.com | 13 |
+| `visual-design` | www.w3.org | 26 |
+| `visual-design` | raw.githubusercontent.com | 14 |
 | `visual-design` | analysisfunction.civilservice.gov.uk | 12 |
 | `visual-design` | learn.microsoft.com | 10 |
 | `visual-design` | service-manual.ons.gov.uk | 9 |
@@ -917,25 +974,28 @@ again.
 | `visual-design` | developer.mozilla.org | 4 |
 | `visual-design` | pypi.org | 4 |
 | `visual-design` | urbaninstitute.github.io | 4 |
+| `visual-design` | www.highcharts.com | 4 |
 | `visual-design` | www.nngroup.com | 4 |
 | `visual-design` | developer.apple.com | 3 |
+| `visual-design` | echarts.apache.org | 3 |
+| `visual-design` | arxiv.org | 2 |
 | `visual-design` | designsystem.digital.gov | 2 |
 | `visual-design` | developer.gnome.org | 2 |
 | `visual-design` | doc.qt.io | 2 |
 | `visual-design` | gnome.pages.gitlab.gnome.org | 2 |
 | `visual-design` | matplotlib.org | 2 |
 | `visual-design` | openfontlicense.org | 2 |
+| `visual-design` | vis.mit.edu | 2 |
 | `visual-design` | www.datawrapper.de | 2 |
 | `visual-design` | www.itl.nist.gov | 2 |
 | `visual-design` | accessibilityinsights.io | 1 |
 | `visual-design` | api.crossref.org | 1 |
-| `visual-design` | arxiv.org | 1 |
 | `visual-design` | bids.github.io | 1 |
 | `visual-design` | develop.kde.org | 1 |
 | `visual-design` | developer.chrome.com | 1 |
 | `visual-design` | doi.org | 1 |
-| `visual-design` | echarts.apache.org | 1 |
 | `visual-design` | eur-lex.europa.eu | 1 |
+| `visual-design` | faculty.washington.edu | 1 |
 | `visual-design` | fluent2.microsoft.design | 1 |
 | `visual-design` | graphics.cs.wisc.edu | 1 |
 | `visual-design` | help.tableau.com | 1 |
@@ -951,10 +1011,12 @@ again.
 | `visual-design` | recharts.github.io | 1 |
 | `visual-design` | styledictionary.com | 1 |
 | `visual-design` | support.microsoft.com | 1 |
+| `visual-design` | vega.github.io | 1 |
 | `visual-design` | w3c.github.io | 1 |
 | `visual-design` | wave.webaim.org | 1 |
 | `visual-design` | webaim.org | 1 |
 | `visual-design` | www.ada.gov | 1 |
+| `visual-design` | www.chartjs.org | 1 |
 | `visual-design` | www.cs.au.dk | 1 |
 | `visual-design` | www.etsi.org | 1 |
 | `visual-design` | www.iso.org | 1 |
@@ -962,6 +1024,7 @@ again.
 | `visual-design` | www.perceptualedge.com | 1 |
 | `visual-design` | www.sciencedirect.com | 1 |
 | `visual-design` | www.section508.gov | 1 |
+| `visual-design` | www.washington.edu | 1 |
 | `linux-gaming` | docs.bazzite.gg | 8 |
 | `linux-gaming` | github.com | 5 |
 | `linux-gaming` | raw.githubusercontent.com | 5 |

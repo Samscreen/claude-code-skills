@@ -8,7 +8,7 @@ with no display, or on a hosted Windows runner.
 Testing with people, think-aloud and the System Usability Scale are `testing-with-people`'s, and
 a heuristic review `usability-review`'s. What a window, dialog or setting should do is
 `windows-and-dialogs`' and `settings-and-options`'; this module tests that it does. A screenshot
-test guarding a fix is `feedback-loop`'s; test design in general, the testing skill's; and
+test is `screenshot-tests` in `testing`; test design in general, the testing skill's; and
 accessibility, `visual-design`'s `accessibility` module: here its interfaces are a way in.
 
 ## Rules

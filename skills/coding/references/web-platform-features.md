@@ -13,7 +13,7 @@ the internationalization module's, and how a component should look the visual-de
 
 1. **Look for a browser feature before adding a package** for a dialog, menu, tooltip, growing
    text box or date sum.
-2. **Read its Baseline state today, not from memory.** Many of these changed this year.
+2. **Read its Baseline state today, not from memory.**
 3. **Use what's widely available as it is.** For the newly available, decide what an older
    browser shows. For limited, only where its absence costs nothing.
 4. **Write the plain version first, then add the feature behind a check.**
@@ -63,8 +63,10 @@ Not ready for anything a page depends on: `hidden="until-found"` and `interestfo
   the page behind inert, closes on Esc and returns focus to the button. A popover leaves the page
   in use, and closes on Esc or a click outside.
 - **`popover` gives no role** (fact `wpf-popover-role`) and no arrow keys: use a `<dialog>`, a
-  list or a role that fits. Name a dialog with `aria-labelledby`.
+  list or a role that fits, and name a dialog.
 - **`commandfor` works on a `<button>` alone,** so keyboard use comes with it.
+- **In your own script, listen for `click`, never for the Enter key.** Enter in NVDA reached one
+  app's button as a click with no `keydown` (fact `wpf-click`).
 
 ```html
 <button type="button" commandfor="confirm" command="show-modal">Delete order</button>
@@ -85,10 +87,8 @@ For a browser with no commands:
 if (!("commandForElement" in HTMLButtonElement.prototype)) {
   document.addEventListener("click", (event) => {
     const button = event.target.closest("button[commandfor]");
-    const dialog = button && document.getElementById(button.getAttribute("commandfor"));
-    if (!dialog) return;
-    if (button.getAttribute("command") === "show-modal") dialog.showModal();
-    if (button.getAttribute("command") === "close") dialog.close();
+    const method = { "show-modal": "showModal", close: "close" }[button?.getAttribute("command")];
+    if (method) document.getElementById(button.getAttribute("commandfor"))[method]();
   });
 }
 ```
@@ -150,14 +150,13 @@ function update(change) {
 
 ## Mistakes
 
-- **Saying a feature isn't supported, from memory.** Between-page view transitions and all of
-  anchor positioning reached Firefox in version 162. Look it up.
+- **Trusting what a customized select says when closed.** Chromium gives the text shown, WebKit
+  the option's whole text (fact `wpf-select`). Try it with a screen reader.
 - **`display: grid` on `[popover]`,** which shows it while closed. Style `:popover-open`.
 - **`<dialog open>` for a modal.** It isn't one (fact `wpf-dialog-open`): the page behind stays
   in use. Call `showModal()`, or use the command.
 - **`body:has(…)` or `*:has(…)`,** which can slow every change to the page (fact
   `wpf-has-cost`). Anchor it to the smallest element.
-- **Reading a browser's name to choose.** Test for the feature.
 
 ## Audit
 
@@ -170,18 +169,15 @@ Severity uses the standard's status words.
 | Modals | `<dialog open>`, or a `<div>` with `role="dialog"` | `GAP` | `showModal()` |
 | Motion | View or scroll animation outside a reduced-motion query | `GAP` | The query above |
 | Import map | Third-party files with no `integrity` | `GAP` | Hashes, or self-host |
-| Stale fallbacks | A polyfill for what's now widely available | `OVER` | Remove it |
+| Stale fallbacks | A polyfill for a widely available feature | `OVER` | Remove it |
 
 ## Why
 
 - **The browser's feature first.** It handles focus, Esc and stacking the way people expect, and
-  it needs no updates. Others keep a library for looks that match everywhere, or for a grid or
-  combo box the browser lacks. The cost is a second path to test for a year or two. Choose a
-  library where one of those is the need, or where old browsers are most of your visitors.
+  needs no updates. The cost is a second path to test for a year or two. Choose a library for a
+  grid or combo box the browser lacks, or where old browsers are most of your visitors.
 - **Baseline rather than memory.** Six rows of the table changed in the last three months of
-  2026, so what a person or an assistant learned earlier is wrong in both directions. The cost is
-  a look-up. Choose differently for an app shipped with its own browser, where that version is
-  the only one that counts.
+  2026. The cost is a look-up. Choose differently for an app that ships its own browser.
 
 ## Facts
 
@@ -194,7 +190,8 @@ Severity uses the standard's status words.
 | `wpf-commands` | Newly available since 2025-12-12 | [invoker-commands](https://raw.githubusercontent.com/web-platform-dx/web-features/main/features/invoker-commands.yml.dist) | "baseline_low_date: 2025-12-12" | 2026-12-26 | 2027-06-26 |
 | `wpf-anchor` | Whole feature since 2026-12-08 (Firefox 162) | [anchor-positioning](https://raw.githubusercontent.com/web-platform-dx/web-features/main/features/anchor-positioning.yml.dist) | "baseline_low_date: 2026-12-08" and "firefox: \"162\"" | 2026-12-26 | 2027-06-26 |
 | `wpf-view` | Within a page since 2025-10-14; between pages since 2026-12-08 | [view-transitions](https://raw.githubusercontent.com/web-platform-dx/web-features/main/features/view-transitions.yml.dist), [cross-document-view-transitions](https://raw.githubusercontent.com/web-platform-dx/web-features/main/features/cross-document-view-transitions.yml.dist) | "baseline_low_date: 2025-10-14" and "baseline_low_date: 2026-12-08" | 2026-12-26 | 2027-06-26 |
-| `wpf-select` | Limited: not in Firefox | [customizable-select](https://raw.githubusercontent.com/web-platform-dx/web-features/main/features/customizable-select.yml.dist) | "baseline: false" | 2026-12-26 | 2027-03-26 |
+| `wpf-click` | One bug report: NVDA 2026.3.3's Enter sends pointer and click events only | [t3code 64269](https://github.com/pingdotgg/t3code/pull/64269) | Checked by hand, 2026-12-26: “with no keydown” | 2026-12-26 | 2027-06-26 |
+| `wpf-select` | Limited: not in Firefox; the closed value differs by browser | [customizable-select](https://raw.githubusercontent.com/web-platform-dx/web-features/main/features/customizable-select.yml.dist), [HTMHell](https://www.htmhell.dev/adventcalendar/2026/9/) | "baseline: false" and "browser vendors currently disagree on the closed select's value" | 2026-12-26 | 2027-03-26 |
 | `wpf-container` | Size queries widely available since 2025-08-14; style queries new on 2026-05-19 | [container-queries](https://raw.githubusercontent.com/web-platform-dx/web-features/main/features/container-queries.yml.dist), [container-style-queries](https://raw.githubusercontent.com/web-platform-dx/web-features/main/features/container-style-queries.yml.dist) | "baseline_high_date: 2025-08-14" and "baseline_low_date: 2026-05-19" | 2026-12-26 | 2027-06-26 |
 | `wpf-has` | `:has()` widely available since 2026-06-19, nesting since 2026-06-11 | [has](https://raw.githubusercontent.com/web-platform-dx/web-features/main/features/has.yml.dist), [nesting](https://raw.githubusercontent.com/web-platform-dx/web-features/main/features/nesting.yml.dist) | "baseline_high_date: 2026-06-19" and "baseline_high_date: 2026-06-11" | 2026-12-26 | 2027-12-26 |
 | `wpf-has-cost` | A broad anchor for `:has()` is slow | [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:has) | "can significantly impact page performance" | 2026-12-26 | 2027-12-26 |
@@ -202,7 +199,7 @@ Severity uses the standard's status words.
 | `wpf-scroll` | Newly available since 2026-10-27 | [scroll-driven-animations](https://raw.githubusercontent.com/web-platform-dx/web-features/main/features/scroll-driven-animations.yml.dist) | "baseline_low_date: 2026-10-27" | 2026-12-26 | 2027-06-26 |
 | `wpf-js` | Temporal and `using` since 2026-12-14 (Safari 27.3) | [temporal](https://raw.githubusercontent.com/web-platform-dx/web-features/main/features/temporal.yml.dist), [explicit-resource-management](https://raw.githubusercontent.com/web-platform-dx/web-features/main/features/explicit-resource-management.yml.dist) | "baseline_low_date: 2026-12-14" and "safari: \"27.3\"" | 2026-12-26 | 2027-06-26 |
 | `wpf-importmap` | Widely available since 2025-09-27 | [import-maps](https://raw.githubusercontent.com/web-platform-dx/web-features/main/features/import-maps.yml.dist) | "baseline_high_date: 2025-09-27" | 2026-12-26 | 2027-12-26 |
-| `wpf-importmap-inline` | No `src` on an import map | [MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/script/type/importmap) | "The src, async, nomodule, defer, crossorigin, integrity, and referrerpolicy attributes must not be specified" | 2026-12-26 | 2027-12-26 |
+| `wpf-importmap-inline` | No `src` on an import map | [MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/script/type/importmap) | "attributes must not be specified" | 2026-12-26 | 2027-12-26 |
 | `wpf-intl` | `Segmenter` widely available since 2026-10-16; `DurationFormat` new on 2025-03-04 | [intl-segmenter](https://raw.githubusercontent.com/web-platform-dx/web-features/main/features/intl-segmenter.yml.dist), [intl-duration-format](https://raw.githubusercontent.com/web-platform-dx/web-features/main/features/intl-duration-format.yml.dist) | "baseline_high_date: 2026-10-16" and "baseline_low_date: 2025-03-04" | 2026-12-26 | 2027-06-26 |
 | `wpf-details` | Newly available since 2024-09-03 | [details-name](https://raw.githubusercontent.com/web-platform-dx/web-features/main/features/details-name.yml.dist) | "baseline_low_date: 2024-09-03" | 2026-12-26 | 2027-06-26 |
 | `wpf-limited` | Limited: find-in-page hiding, hover invokers | [hidden-until-found](https://raw.githubusercontent.com/web-platform-dx/web-features/main/features/hidden-until-found.yml.dist), [interest-invokers](https://raw.githubusercontent.com/web-platform-dx/web-features/main/features/interest-invokers.yml.dist) | "baseline: false" | 2026-12-26 | 2027-06-26 |
@@ -214,4 +211,4 @@ Severity uses the standard's status words.
 |---|---|---|
 | [web-features](https://github.com/web-platform-dx/web-features) | Baseline dates | Apache-2.0 |
 | [MDN](https://developer.mozilla.org/) by Mozilla Contributors, and its compatibility data | Behavior | CC BY-SA 2.5+; data CC0 |
-| [Tailwind CSS](https://tailwindcss.com/docs) | Browser support | Not checked: a short quote |
+| Tailwind CSS docs; HTMHell; t3code | Support; selects; one bug report | Not checked: short quotes |

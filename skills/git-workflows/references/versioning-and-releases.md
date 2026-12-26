@@ -5,7 +5,8 @@ fixes and until when, deciding whether to keep a long-term support line, shippin
 with an advisory and a CVE, announcing a deprecation's timeline, marking which release is the
 latest when version numbers don't sort, or keeping a working version to go back to.
 
-Tags, the release workflow, changelog entries, version numbers, and keeping and backporting to a
+Notes for a program's users are `release-notes` in `user-experience`; a few people first,
+`careful-rollout`. Tags, changelog entries, version numbers, and keeping and backporting to a
 release line are `releases-and-versions`. The version scheme and deprecating before removing
 are project-bootstrap-and-audit's rules (dimension 10). A leaked secret is `leaked-data`.
 
@@ -119,8 +120,7 @@ vulnerability reporting (its settings table). Once a report arrives, in a public
   exists. Use the advisory's private fork.
 - **An archive branch as the only snapshot.** Any push moves it. Tag the commit.
 - **A backport release marked latest,** sending new users to an old line.
-- **What AI assistants get wrong:** notes rewritten from commits, a support period nobody
-  promised, and "removed in a future release".
+- **What AI assistants write:** a support period nobody promised.
 
 ## Audit
 

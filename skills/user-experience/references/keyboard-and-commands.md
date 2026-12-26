@@ -5,9 +5,9 @@ and KDE, picking keys for your own actions, what a web page must leave to the br
 screen readers, single-letter shortcuts, letting people change keys, showing shortcuts in menus
 and tooltips, and `aria-keyshortcuts`.
 
-Reaching every control by keyboard, and visible focus, is `accessibility`'s. Default buttons and
-Esc in dialogs are `windows-and-dialogs`', F1 and Help `user-help`'s, and terminal programs
-`command-line-interfaces`'.
+Reaching every control by keyboard, and visible focus, is `accessibility`'s. Default buttons and Esc
+in dialogs are `windows-and-dialogs`', a grid's keys `tables-and-grids`', F1 and Help `user-help`'s,
+and terminal programs `command-line-interfaces`'.
 
 ## Rules
 

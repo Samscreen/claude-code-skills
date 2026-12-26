@@ -33,8 +33,8 @@ own time zone calls are `python-coding`'s; CSS and HTML beyond direction are `cs
 ### Text and its length
 
 "Length" has four answers: bytes, code units, code points and what a reader calls a character, a
-grapheme cluster (fact `i18-grapheme`). A family-of-three emoji is one grapheme, five code points and
-eight UTF-16 units. Say which one a limit means, and never cut inside a grapheme:
+grapheme cluster (fact `i18-grapheme`). A family-of-three emoji is one grapheme, five code points
+and eight UTF-16 units. Say which one a limit means, and never cut inside a grapheme:
 
 ```javascript
 const segmenter = new Intl.Segmenter("en", { granularity: "grapheme" });
@@ -51,9 +51,8 @@ console.log(family.length, cut(`${family} trip`, 4)); // 8, and three graphemes 
 
 - **A database column has its own unit:** bytes in one engine, UTF-16 units in another. Check both
   limits, and refuse with a message; don't cut in silence.
-- **Normalization:** compare keys and identifiers in one form, and keep prose as typed. W3C's
-  matching rules for new formats don't normalize at all (fact `i18-w3c-norm`). Never apply NFKC to
-  general text: it changes meaning (fact `i18-nfkc`).
+- **Normalization:** compare keys and identifiers in one form, and keep prose as typed. Never apply
+  NFKC to general text: it changes meaning (fact `i18-nfkc`).
 - **Case:** use case folding to match and a locale to display. Turkish `i` uppercases to `İ`, so
   `"file".ToUpper()` isn't `FILE` there. German `ß` folds to `ss` (fact `i18-casefold`).
 
@@ -92,12 +91,24 @@ English has two plural forms; others have one, or up to six: `zero`, `one`, `two
 
 - **Give translators the sentence and its context.** A label used in two places needs two keys: one
   English word can be two elsewhere.
-- **MessageFormat 2 is stable in CLDR,** with three stable functions: `:string`, `:number` and
-  `:integer` (fact `i18-mf2`). Dates and currencies in it are still drafts, so pin the library.
-- **Libraries:** `Intl` in JavaScript comes first. For messages, FormatJS (fact `i18-formatjs`),
-  Fluent (fact `i18-fluent`) or `messageformat` (fact `i18-messageformat`). Python: Babel (fact
-  `i18-babel`), or PyICU for sorting. .NET: `CultureInfo` over ICU.
+- **MessageFormat 2 is stable in CLDR,** for strings, numbers and integers (fact `i18-mf2`). Dates
+  and currencies are drafts, and some of ICU 79 still a preview (fact `i18-icu79`): pin it.
+- **Libraries:** `Intl` in JavaScript comes first. For messages, FormatJS, Fluent or
+  `messageformat`. Python: Babel, or PyICU for sorting. .NET: `CultureInfo` over ICU.
 - **Expect longer text,** and let it wrap.
+
+### Messages kept outside the code
+
+Tested here with Babel 2.19.0, Qt 6.12.1, ESLint 9 and .NET 10:
+
+- **Mark a literal, and fill it in afterwards:** `_("Hello {name}").format(name=name)`. Extractors
+  read code without running it. Babel skips `_(f"Hello {name}")` with a warning; Qt's `lupdate`
+  takes it with none, as a text that never matches.
+- **A changed message must not keep its old translation.** `pybabel compile` leaves out the ones
+  marked `fuzzy`, so users see English; never add `--use-fuzzy`. Qt's `lrelease` ships them: pass
+  `-nounfinished` or, in a release, `-fail-on-unfinished` (fact `i18-lrelease`).
+- **Find unmarked text with a lint rule:** `formatjs/no-literal-string-in-jsx`, or .NET's CA1303,
+  off by default (fact `i18-ca1303`), which saw `button.Text` only with `use_naming_heuristic`.
 
 ### Direction
 
@@ -113,10 +124,8 @@ English has two plural forms; others have one, or up to six: `zero`, `one`, `two
 - **"Store everything in UTC."** Right for the past. A Vancouver meeting next January, saved in
   UTC before the rules changed, is an hour off.
 - **A three-letter zone.** `CST` is Central in America, China or Cuba. Use `America/Chicago`.
-- **`s.length`, `s[:20]` or `VARCHAR(20)` as a count of characters.**
-- **Parsing `1,234` without asking whose comma.** It's a thousand and more in the US and about one
-  in Germany. Parse with the locale that made it, and echo it back.
-- **A flag for a language.** Write the language's own name: Español.
+- **Parsing `1,234` without asking whose comma.** Parse with the locale that made it, and echo it
+  back.
 - **Snapshot tests of formatted dates.** CLDR changes twice a year (fact `i18-cldr`), spaces
   included. Test parts, or pin the data.
 - **"Permanent standard time" for Canada's changes.** British Columbia stays at its summer -07.
@@ -144,7 +153,6 @@ Severity uses the standard's status words.
 - **The reason:** CLDR covers hundreds of locales and changes twice a year (fact `i18-cldr`).
   Culture-aware calls on machine text break elsewhere: Microsoft says to pass ordinal for text
   that isn't language (fact `i18-net-ordinal`).
-- **What it costs:** output shifts with the data's version.
 - **When to choose differently:** a file or protocol with one fixed format.
 
 ### Local time and a zone for plans
@@ -171,7 +179,6 @@ Versions, dates and rules, each named elsewhere in this module by its ID. Checke
 |---|---|---|---|---|---|
 | `i18-cldr` | CLDR 49 (2026-10-22); two releases a year | [CLDR](https://cldr.unicode.org/) | "2026-10-22 CLDR 49 released" and "CLDR has a regular schedule, with two cycles per year." | 2026-12-24 | 2027-05-24 |
 | `i18-grapheme` | What a reader calls a character | [UAX #29](https://www.unicode.org/reports/tr29/) | "user-perceived characters" | 2026-12-24 | 2027-12-24 |
-| `i18-w3c-norm` | W3C: match case-sensitively without normalizing, in new formats | [Charmod-norm](https://www.w3.org/TR/charmod-norm/) | "case-sensitive matching without Unicode normalization and this is the RECOMMENDED form of matching for all new specifications" | 2026-12-24 | 2027-12-24 |
 | `i18-nfkc` | NFKC isn't for general text | [UAX #15](https://www.unicode.org/reports/tr15/) | "Normalization Forms KC and KD must not be blindly applied to arbitrary text." | 2026-12-24 | 2027-12-24 |
 | `i18-casefold` | Case folding turns `ß` into `ss` | [Python `str`](https://docs.python.org/3/library/stdtypes.html) | "lowercase letter 'ß' is equivalent to \"ss\"" | 2026-12-24 | 2027-12-24 |
 | `i18-net-ordinal` | .NET: ordinal for machine text | [Strings in .NET](https://learn.microsoft.com/en-us/dotnet/standard/base-types/best-practices-strings) | "StringComparison.Ordinal or StringComparison.OrdinalIgnoreCase for non-linguistic comparisons" | 2026-12-24 | 2027-12-24 |
@@ -186,23 +193,22 @@ Versions, dates and rules, each named elsewhere in this module by its ID. Checke
 | `i18-temporal-bcd` | First versions with `Temporal` | [Browser data](https://raw.githubusercontent.com/mdn/browser-compat-data/main/javascript/builtins/Temporal.json) | "\"version_added\": \"144\"" and "\"version_added\": \"139\"" and "\"version_added\": \"27.3\"" | 2026-12-24 | 2027-06-24 |
 | `i18-plurals` | CLDR's plural categories | [Chart](https://www.unicode.org/cldr/charts/latest/supplemental/language_plural_rules.html), [CLDR](https://cldr.unicode.org/index/cldr-spec/plural-rules) | "some languages have only a single form; and some languages have multiple forms" | 2026-12-24 | 2027-12-24 |
 | `i18-mf2` | MessageFormat 2 is stable, with three functions | [CLDR 47](https://cldr.unicode.org/downloads/cldr-47) | "MessageFormat has advanced from Final Candidate to Stable." and "Only three default functions are stable: :string, :number, and :integer." | 2026-12-24 | 2027-05-24 |
+| `i18-icu79` | Part of MessageFormat 2 | [ICU 79](https://unicode-org.github.io/icu/download/79.html) | "Some of the API remains in technology preview." | 2026-12-26 | 2027-05-26 |
+| `i18-lrelease` | Leaves out, or fails | [lrelease](https://doc.qt.io/qt-6/linguist-lrelease.html) | "Do not include unfinished translations." and "Generate an error if unfinished translations are found" | 2026-12-26 | 2027-12-26 |
+| `i18-ca1303` | Literals, off by default | [CA1303](https://learn.microsoft.com/en-us/dotnet/fundamentals/code-analysis/quality-rules/ca1303) | "Do not pass literals as localized parameters" | 2026-12-26 | 2027-12-26 |
 | `i18-composite` | Reused pieces block translation | [W3C](https://www.w3.org/International/articles/composite-messages/) | "may in some cases make a reasonable translation impossible to achieve" | 2026-12-24 | 2027-12-24 |
 | `i18-bidi` | Isolate inserted text | [W3C](https://www.w3.org/International/articles/inline-bidi-markup/) | "add dir=auto to any markup that tightly wraps the location. If there is no markup, wrap the location with a bdi element." | 2026-12-24 | 2027-12-24 |
 | `i18-bidi-plain` | Isolates in plain text | [W3C](https://www.w3.org/International/questions/qa-bidi-unicode-controls) | "isolates the content and sets the direction according to the first strongly typed directional character" | 2026-12-24 | 2027-12-24 |
 | `i18-logical` | Logical CSS properties | [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_logical_properties_and_values) | "relative to the content's writing direction, rather than a physical direction" | 2026-12-24 | 2027-12-24 |
 | `i18-py315` | Python 3.15 defaults to UTF-8 | [What's new](https://docs.python.org/3/whatsnew/3.15.html) | "Python now uses UTF-8 as the default encoding" | 2026-12-24 | 2027-12-24 |
-| `i18-messageformat` | `messageformat` 4.1.0, Apache-2.0 | [npm](https://registry.npmjs.org/messageformat/latest) | "\"version\":\"4.1.0\"" and "\"license\":\"Apache-2.0\"" | 2026-12-24 | 2027-03-24 |
-| `i18-formatjs` | `@formatjs/intl` 6.2.3, MIT | [npm](https://registry.npmjs.org/@formatjs/intl/latest) | "\"version\":\"6.2.3\"" and "\"license\":\"MIT\"" | 2026-12-24 | 2027-03-24 |
-| `i18-fluent` | `@fluent/bundle` 0.19.1, Apache-2.0 | [npm](https://registry.npmjs.org/@fluent/bundle/latest) | "\"version\":\"0.19.1\"" and "\"license\":\"Apache-2.0\"" | 2026-12-24 | 2027-03-24 |
-| `i18-babel` | Babel 2.19.0, BSD-3-Clause | [PyPI](https://pypi.org/pypi/babel/json) | "\"version\":\"2.19.0\"" | 2026-12-24 | 2027-03-24 |
 
 ## Sources
 
 | Source | Used for | License |
 |---|---|---|
 | Unicode CLDR and annexes | Plurals, graphemes, normalization, MessageFormat | Unicode Terms of Use: short quotes, facts in our words |
-| W3C Internationalization | Direction, messages, time zones, matching | W3C Document License: short quotes |
+| W3C Internationalization | Direction, messages, time zones | W3C Document License: short quotes |
 | IANA tz database | Zone changes | Public domain |
 | MDN and its compatibility data | Logical properties, `Temporal` | CC BY-SA 2.5; CC0: a short quote |
-| Python, Node.js, .NET, PostgreSQL docs; registries | Defaults, versions | PSF; MIT; CC BY 4.0; PostgreSQL License |
+| Python, Node.js, .NET, PostgreSQL, Qt docs | Defaults | PSF; MIT; CC BY 4.0; PostgreSQL; GFDL 1.3 |
 | This repository's practice | Names, settings, test locales | Our own words |
