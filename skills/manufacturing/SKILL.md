@@ -1,6 +1,6 @@
 ---
 name: manufacturing
-description: "Metal fabrication: plate, sheet, AR and Hardox, spring wire, tool steel, plastics, screen media; drawings, DXF and nesting, cutting, bending, welding, bolts, galvanizing, quality, terms. Read it before such work, and before any question about it."
+description: "Metal fabrication: plate, sheet, spring wire, tool steel, plastics; drawings, DXF, cutting, bending, welding, bolts, quality, terms; buying, guarding and upkeep of shop machines. Read it before such work, and before any question about it."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-26"
@@ -16,7 +16,8 @@ means, and what it's called in a metric or foreign file. It holds the glossary a
 practice for plate, sheet, spring wire, tool steel and plastics: drawing them, getting the file
 to the cutting table, choosing, cutting, punching, forming, rolling and welding them, bolting
 and coating what's built, protecting it from wear, checking it, and the screen media made from
-wire and plate. `business-apps` takes the code that automates SOLIDWORKS, Excel and
+wire and plate. It also covers the machines themselves: buying them, starting them safely and keeping
+them running. `business-apps` takes the code that automates SOLIDWORKS, Excel and
 Epicor; `data` takes the databases behind them. A company's own words for these terms belong in
 its own repository, as a map onto this glossary's IDs.
 
@@ -63,6 +64,9 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`tool-steel-and-thick-plate-welding`](references/tool-steel-and-thick-plate-welding.md) | Repair and build-up welding of hardened or annealed tool steel (D2, A2, H13, prehard), thick AR and Hardox preheat windows and austenitic-only grades, and welding plasma- or oxyfuel-cut edges |
 | [`fasteners-and-finishes`](references/fasteners-and-finishes.md) | Bolt grades and swaps, torque, loosening, galvanized bolts, hot-dip galvanizing, paint, powder, pickling |
 | [`shop-quality`](references/shop-quality.md) | First-piece checks, AS9102 and PPAP, gauges and calibration, mill certificates at receiving, nonconforming parts, root cause, sampling, records, ISO 9001 |
+| [`machine-upkeep`](references/machine-upkeep.md) | Faults that come and go, how many clean starts prove a fix, plasma table grounding and electrical noise, what to maintain by hours, spares and machine records |
+| [`machine-safety`](references/machine-safety.md) | Before a machine runs: guarding by machine and the rule that applies, press brake lasers, lockout, CE marks, noise, chromium, hydrogen over water, free OSHA help |
+| [`buying-machines`](references/buying-machines.md) | Buying a new or used shop machine: what the order says, power and fault current, floor and air, acceptance tests, holding back payment |
 
 ## When something here is wrong
 

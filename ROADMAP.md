@@ -68,7 +68,7 @@ research. These rules are that structure.
 | `coding` | `engineering` | Writing, reviewing or fixing code in any language: the contract every change meets, then the language and the practice at hand | shipped |
 | `testing` | `engineering` | Writing, reviewing or fixing tests, and choosing a test strategy | shipped |
 | `architecture` | `engineering` | Laying out a repository: where each file and folder goes, designing APIs, designing systems and plans, and modernizing old code | shipped |
-| `data` | `engineering` | SQL, schemas, migrations, indexes and transactions | shipped |
+| `data` | `engineering` | SQL, schemas, migrations, indexes and transactions, and searching documents | shipped |
 | `security` | `engineering` | Threat models, authentication, authorization, cryptography, dependencies and the supply chain, privacy and licenses | shipped |
 | `agent-engineering` | `engineering` | Building skills and agent context files, agents reviewing each other, and defending agents against injection, choosing and running models, building agents, and speech, image and video pipelines | shipped |
 | `operations` | `engineering` | Running, troubleshooting or hardening Windows Server, Linux, containers, Kubernetes, cloud accounts, infrastructure as code and networks, reading their logs and crash dumps, and a small company's IT: Microsoft 365, email, payment fraud, backups, in-house tools and shop machines | shipped |
@@ -78,7 +78,7 @@ research. These rules are that structure.
 | `optimization-and-scheduling` | `engineering` | Solvers, schedules and plans, with the people in them | shipped |
 | `human-factors` | `engineering` | Designing or changing what people do: the habits that look wasteful and serve a purpose. It never bends a factual finding | shipped |
 | `research-and-decisions` | `engineering` | Planning research, checking a report or a claim at its source, starting on a new subject, and choosing between options | shipped |
-| `manufacturing` | `engineering` | Metal fabrication and manufacturing terms and practice: the standard terms with their metric and foreign names, drawings, CAD to cut, plate selection, cutting, forming, welding, bolts and finishes, wear surfacing, screen media and shop quality | shipped |
+| `manufacturing` | `engineering` | Metal fabrication and manufacturing terms and practice: the standard terms with their metric and foreign names, drawings, CAD to cut, plate selection, cutting, forming, welding, bolts and finishes, wear surfacing, screen media, shop quality, and buying, guarding and keeping up shop machines | shipped |
 | `linux-gaming` | `personal` | Proton, Steam and handheld PCs | shipped |
 | `optical-discs` | `personal` | Optical drives and their firmware, ripping audio CDs, and copying, writing and keeping DVD, Blu-ray and data discs | shipped |
 
@@ -135,6 +135,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `test-strategy` | `testing` | The mix of tests by size and scope, a command-line program's tests, test data and factories, what no test covers, skipped tests, metamorphic and differential testing | shipped | core | R06c |
 | `api-patterns` | `architecture` | REST, OpenAPI, GraphQL, gRPC, auth flows, pagination, versioning, webhooks | shipped | core | R19 |
 | `sql-craftsman` | `data` | Schema design, migrations, SQL style, indexing, transactions | shipped | core | R14 |
+| `document-search` | `data` | Searching a company's documents and answering from them: FTS5, part numbers, revisions, extraction, citations checked by code, permissions, testing | shipped | standard | R48 |
 | `commits-and-pull-requests` | `git-workflows` | Commit grammar and messages, trailers, the author's address, branch names, pull requests and review comments | shipped | core | R08, R08b |
 | `commit-signing` | `git-workflows` | SSH and GPG signatures, GitHub's badge, bots, requiring signatures | shipped | core | R08b |
 | `branches-and-merging` | `git-workflows` | Branching models, protecting the default branch, merge strategies | shipped | core | R08, R08b |
@@ -279,6 +280,9 @@ Grouped by subject; the Skill column is each module's one home.
 | `tool-steel-and-thick-plate-welding` | `manufacturing` | Repair welding of tool steel, welding thick AR and Hardox to 5 in, and preparing thermal-cut edges for welding | shipped | standard | R39 |
 | `fasteners-and-finishes` | `manufacturing` | Bolt grades and substitutes, reuse, preload and vibration, galvanized and plated bolts, hot-dip galvanizing after fabrication, paint and powder, stainless pickling, mixed metals | shipped | standard | R33, R38 |
 | `shop-quality` | `manufacturing` | Quality in a small shop: first piece, AS9102 and PPAP, gauges, calibration, certificates at receiving, nonconforming parts, root cause, sampling, control charts, records, ISO 9001, and what to leave out | shipped | standard | R33, R38 |
+| `machine-upkeep` | `manufacturing` | Finding faults that come and go, proving a fix by counted starts, plasma table grounding and noise, maintenance by hours, spares and records | shipped | standard | R47 |
+| `machine-safety` | `manufacturing` | Guarding by machine type, lockout, electrical approval and CE marks, noise, hexavalent chromium, hydrogen over water tables, who to call | shipped | standard | R46 |
+| `buying-machines` | `manufacturing` | Buying new or used shop machines: order terms, power, fault current, floor and air, factory and floor acceptance, payment held back | shipped | standard | R46 |
 | `linux` | `operations` | Administration and troubleshooting across distributions | shipped | standard | R15 |
 | `networking-security` | `operations` | Firewalls, segmentation, IDS, VPN, Wi-Fi, DNS | shipped | standard | R15 |
 | `docker-containers` | `operations` | Dockerfiles, Compose, hardening, registries | shipped | standard | R15 |

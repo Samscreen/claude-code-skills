@@ -55,6 +55,7 @@ compare its first results with `sg_inq` and `sg_get_config`.
 | Are its C2 pointers right? | Rip a clean copy, then the damaged one, and compare | Two copies, or one marked after the first rip | Wrong samples flagged, right ones not |
 | Does it obey a speed request? | Time a read, ask for a slow speed, time it again | Any | The timing changes |
 | Does a setting do anything? | *Studying an undocumented drive*, below | Any | Timing or sound changes, after a reload |
+| Which speed reads a damaged disc right? | Rip the same bad track several times in each mode, reloading between sets, in mixed order | A damaged disc AccurateRip knows | One mode matches more often, for that disc |
 | Does it slow down for films? | Time a film and a data disc of the same kind | Both | A gap on this drive, in the same mode |
 | Does it read outside the tracks? | `redumper drive::test`, last: it can hang a drive (fact `od-redumper`) | Mixed-mode CD | Its report |
 

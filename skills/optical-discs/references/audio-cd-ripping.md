@@ -66,9 +66,10 @@ Compare it with AccurateRip's list before trusting it.
 Work down the list, and stop at the first verified rip:
 
 1. **Clean it,** from the inside edge straight outward (fact `ac-clean`).
-2. **Rip again slower:** cyanrip's `-S`, where the drive obeys it.
+2. **Rip again at another speed, slower first, then faster:** cyanrip's `-S`, where the drive obeys
+   it, or the drive's own quiet and performance modes. Keep each track from whichever read verified.
 3. **Require agreement:** `-Z 2` repeats a track until its checksums match twice. That's consistency, so
-   the database check still decides.
+   the database check still decides. Don't settle it by majority either; see below.
 4. **Raise retries with `-r`, in multiples of 5.** libcdio-paranoia tests its limit only on every
    fifth retry (fact `ac-retry5`), so 12 may never stop where you expect.
 5. **Try another drive,** of a different make. It often reads what the first couldn't.
@@ -77,6 +78,22 @@ Work down the list, and stop at the first verified rip:
 7. **Repair from CTDB,** if the damage is small: its record covers about half a second in all, and needs
    every track (fact `ac-repair`). Avoid a repair against a count of 1 (fact `ac-repair1`), and check
    AccurateRip afterwards.
+
+**Seen once: 24 rips of two damaged tracks, on one disc and one drive.** Twelve were made in each of
+the drive's two speed modes, reloading the disc for each set of four, and checked against AccurateRip:
+
+| Track | Slower mode | Faster mode |
+|---|---|---|
+| A | 0 of 12 right | 3 of 12 right |
+| B | 12 of 12 right | 0 of 12 right |
+
+- **Neither speed was the safe one.** Each mode got right a track the other got wrong.
+- **The errors repeated.** The slower mode gave one wrong checksum for track A 6 times in 12. A
+  majority vote over all 24 reads would have kept wrong data.
+- **Nothing warned of them.** All 33 wrong reads ended with "no error reported", and cyanrip's repair
+  counts looked the same on right and wrong ones. C2 wasn't asked for.
+- **All the damage sat in five separate seconds.** A checksum for each second of audio, not only each
+  track, shows where to aim the next read, or whether a CTDB repair could cover it.
 
 **Read the log for what was given up.** In cyanrip, `READERR` means samples it couldn't recover were
 written as zeroes (fact `ac-readerr`): a short silence in the file. A track with one isn't a finished rip.

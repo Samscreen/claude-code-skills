@@ -6,6 +6,28 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-26 — Shop machines, document search, and a damaged disc read two ways
+
+- **Asked, by the owner (2026-12-26):** take in the research results R46 to R51 and get "everything completely up to date".
+  R49 to R51 shipped earlier; this takes in R46, R47 and R48, and the owner's new test of their drive.
+- **Built:** `document-search` in `data`, with a tested script; `machine-upkeep`, `machine-safety` and `buying-machines`
+  in `manufacturing`. The three reports are filed with their verification tables.
+- **Two safety errors in R46, kept out:** it quoted a 2003 OSHA memo as the 2004 letter that withdrew it, so it had
+  laser guards on press brakes ruled out; and it gave a peak noise reading as an average.
+- **Advice of ours that a test proved wrong:** `audio-cd-ripping` said to re-read slower and to trust agreeing reads.
+  On one damaged disc in one drive, each speed was right for one track and wrong for the other, and one second
+  of audio came back the same wrong way in 11 reads of 12. It's reported as one disc and one drive, not a rule about drives.
+- **Homes considered:** for `document-search`, `agent-engineering` (about agents, and this is a search index first) and
+  `operations`; for the machines, `operations` (servers and networks) and `shop-quality` (about parts), then one
+  module for buying and safety, over the 16,000-character limit. Someone asking about a guard isn't buying, so the split
+  is by question. The new test files and research files go where every other one does.
+- **A script, not pages of code:** `document-search` was over the limit with its code inline, and running that code found
+  faults that reading it hadn't: a search that found nothing until triggers were added, and a quote check that passed
+  `55 N-m` inside `155 N-m`.
+- **Left out:** the disc's title, its identifiers and whose drive it was; a figure from a supplier document marked confidential; and
+  makers' claims seen only in unofficial copies.
+- **Released as 0.1.77.** No mutation run: nothing under `src/skillcheck/core/` changed.
+
 ## 2026-12-26 — `optical-discs` can profile any drive
 
 - **Asked, by the owner (2026-12-26):** look at what other people and software say; "if we know its wrong for our

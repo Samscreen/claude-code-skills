@@ -1,6 +1,6 @@
 ---
 name: data
-description: "SQL and databases: schemas, migrations, indexes, window functions, transactions and retries, row-level security; SQL Server first, then PostgreSQL. Read it before designing or changing a database or its SQL, and before any question about one."
+description: "SQL and databases: schemas, migrations, indexes, transactions, row-level security, SQL Server first; searching a company's documents, with cited answers. Read it before changing a database or building such a search, and for any question on one."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-26"
@@ -10,7 +10,7 @@ metadata:
 
 **This page is an index. Before you answer, use the Read tool on the module file below that fits the request** (`references/<module>.md`, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
 
-Relational databases and the SQL that runs on them: designing tables and keys, migrations,
+Relational databases and the SQL that runs on them, and searching documents: designing tables and keys, migrations,
 SQL style and linting, indexes, window functions, transactions and retries, tenant filters, and
 connecting safely. SQL Server's T-SQL comes first and PostgreSQL second, with SQLite and DuckDB
 where they differ. Injection in each language belongs to `coding`'s security modules, secrets in
@@ -20,8 +20,8 @@ yet.
 
 ## What applies to every module
 
-These summarize the module; it holds the cases, the facts and the reasons, so read it before
-answering.
+These summarize the modules, which hold the cases, the facts and the reasons, so read the one that
+fits before answering. The first three are about databases.
 
 1. **Every value is a parameter,** never text built into the SQL.
 2. **Schema changes are reviewed migrations,** run at deploy time by a login of their own.
@@ -29,6 +29,7 @@ answering.
    on syntax.
 4. **Take every version and support date from the module's Facts or its source,** never from
    memory.
+5. **An answer from a document shows where it came from:** the document, its revision and the page.
 
 ## Modules
 
@@ -38,6 +39,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 | Module | Read it for |
 |---|---|
 | [`sql-craftsman`](references/sql-craftsman.md) | Designing tables, keys and constraints; writing or reviewing T-SQL or PostgreSQL; parameterized queries in each language; migrations and their tools; SQLFluff; indexes; window frames; compatibility levels; isolation and retries; row-level security; driver encryption |
+| [`document-search`](references/document-search.md) | Searching a company's own documents and answering from them with sources: full-text search with SQLite's FTS5, part numbers, old revisions, PDF text and tables, embeddings and rerankers, checking citations, permissions, test questions |
 
 ## When something here is wrong
 

@@ -6,6 +6,27 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.77] - 2026-12-26
+
+### Added
+
+- `data`'s `document-search`: finding the right page in a pile of manuals and procedures, and answering from it with a
+  quote that's checked. Plain word search first, part numbers kept whole, old revisions kept out, and how to test it.
+- `data`'s `scripts/document_index.py`: builds and searches such an index in SQLite, and checks that a quote is on its
+  page.
+- `manufacturing`'s `machine-upkeep`: finding a fault that comes and goes, how many clean starts prove a fix, grounding
+  and noise on a plasma table, and maintenance by hours.
+- `manufacturing`'s `machine-safety`: which guarding rule fits which machine, lockout, electrical approval, noise,
+  chromium and hydrogen, before a machine runs.
+- `manufacturing`'s `buying-machines`: what the order says, what the building needs, and testing before the last payment.
+- The example drive profile has a damaged disc's results: 24 rips of two tracks at two read speeds.
+
+### Fixed
+
+- `audio-cd-ripping` told you to read a damaged track again slower, and to trust reads that agree. In the 24 rips, one
+  track came out right only at the slower speed and the other only at the faster, and the slower speed gave one second of
+  audio the same wrong way 11 times in 12. It now says to try both speeds and never settle a track by majority.
+
 ## [0.1.76] - 2026-12-26
 
 ### Added

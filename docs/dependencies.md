@@ -1,6 +1,6 @@
 # Dependency map
 
-What `claude-code-skills` 0.1.76 is built from, runs on and relies on: the
+What `claude-code-skills` 0.1.77 is built from, runs on and relies on: the
 plugins it ships, the languages it's written in, its runtimes and tools, every package
 at its exact version, the GitHub Actions it pins, the services it uses, and the sources
 its skills' facts cite.
@@ -16,33 +16,33 @@ freshness run and the release workflow both run it.
 
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
-| `standards` | 0.1.76 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
-| `engineering` | 0.1.76 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-26 |
-| `engineering` | 0.1.76 | Apache-2.0 | `architecture` | reviewed 2026-12-24 |
-| `engineering` | 0.1.76 | Apache-2.0 | `business-apps` | reviewed 2026-12-26 |
-| `engineering` | 0.1.76 | Apache-2.0 | `coding` | reviewed 2026-12-26 |
-| `engineering` | 0.1.76 | Apache-2.0 | `data` | reviewed 2026-12-26 |
-| `engineering` | 0.1.76 | Apache-2.0 | `git-workflows` | reviewed 2026-12-26 |
-| `engineering` | 0.1.76 | Apache-2.0 | `house-style` | reviewed 2026-12-26 |
-| `engineering` | 0.1.76 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
-| `engineering` | 0.1.76 | Apache-2.0 | `manufacturing` | reviewed 2026-12-26 |
-| `engineering` | 0.1.76 | Apache-2.0 | `operations` | reviewed 2026-12-26 |
-| `engineering` | 0.1.76 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-26 |
-| `engineering` | 0.1.76 | Apache-2.0 | `research-and-decisions` | reviewed 2026-12-26 |
-| `engineering` | 0.1.76 | Apache-2.0 | `security` | reviewed 2026-12-26 |
-| `engineering` | 0.1.76 | Apache-2.0 | `testing` | reviewed 2026-12-26 |
-| `engineering` | 0.1.76 | Apache-2.0 | `user-experience` | reviewed 2026-12-26 |
-| `engineering` | 0.1.76 | Apache-2.0 | `visual-design` | reviewed 2026-12-26 |
-| `personal` | 0.1.76 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
-| `personal` | 0.1.76 | Apache-2.0 | `optical-discs` | reviewed 2026-12-26 |
+| `standards` | 0.1.77 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
+| `engineering` | 0.1.77 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-26 |
+| `engineering` | 0.1.77 | Apache-2.0 | `architecture` | reviewed 2026-12-24 |
+| `engineering` | 0.1.77 | Apache-2.0 | `business-apps` | reviewed 2026-12-26 |
+| `engineering` | 0.1.77 | Apache-2.0 | `coding` | reviewed 2026-12-26 |
+| `engineering` | 0.1.77 | Apache-2.0 | `data` | reviewed 2026-12-26 |
+| `engineering` | 0.1.77 | Apache-2.0 | `git-workflows` | reviewed 2026-12-26 |
+| `engineering` | 0.1.77 | Apache-2.0 | `house-style` | reviewed 2026-12-26 |
+| `engineering` | 0.1.77 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
+| `engineering` | 0.1.77 | Apache-2.0 | `manufacturing` | reviewed 2026-12-26 |
+| `engineering` | 0.1.77 | Apache-2.0 | `operations` | reviewed 2026-12-26 |
+| `engineering` | 0.1.77 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-26 |
+| `engineering` | 0.1.77 | Apache-2.0 | `research-and-decisions` | reviewed 2026-12-26 |
+| `engineering` | 0.1.77 | Apache-2.0 | `security` | reviewed 2026-12-26 |
+| `engineering` | 0.1.77 | Apache-2.0 | `testing` | reviewed 2026-12-26 |
+| `engineering` | 0.1.77 | Apache-2.0 | `user-experience` | reviewed 2026-12-26 |
+| `engineering` | 0.1.77 | Apache-2.0 | `visual-design` | reviewed 2026-12-26 |
+| `personal` | 0.1.77 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
+| `personal` | 0.1.77 | Apache-2.0 | `optical-discs` | reviewed 2026-12-26 |
 
 ## Languages
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 447 |
-| JSON | 206 |
-| Python | 70 |
+| Markdown | 454 |
+| JSON | 210 |
+| Python | 72 |
 | YAML | 26 |
 | Shell | 4 |
 | TOML | 2 |
@@ -471,11 +471,18 @@ again.
 | `coding` | yamllint.readthedocs.io | 1 |
 | `coding` | zod.dev | 1 |
 | `data` | learn.microsoft.com | 10 |
+| `data` | arxiv.org | 6 |
+| `data` | sqlite.org | 6 |
+| `data` | www.anthropic.com | 4 |
 | `data` | www.postgresql.org | 4 |
+| `data` | pypi.org | 3 |
+| `data` | pymupdf.readthedocs.io | 2 |
+| `data` | raw.githubusercontent.com | 2 |
+| `data` | cormack.uwaterloo.ca | 1 |
 | `data` | docs.sqlfluff.com | 1 |
 | `data` | duckdb.org | 1 |
-| `data` | raw.githubusercontent.com | 1 |
-| `data` | sqlite.org | 1 |
+| `data` | huggingface.co | 1 |
+| `data` | platform.claude.com | 1 |
 | `data` | www.liquibase.com | 1 |
 | `git-workflows` | docs.github.com | 80 |
 | `git-workflows` | raw.githubusercontent.com | 20 |
@@ -591,15 +598,17 @@ again.
 | `human-factors` | www.scielo.br | 1 |
 | `human-factors` | www.sciencedirect.com | 1 |
 | `manufacturing` | www.ssab.com | 52 |
+| `manufacturing` | www.osha.gov | 26 |
 | `manufacturing` | store.astm.org | 22 |
-| `manufacturing` | www.hypertherm.com | 16 |
+| `manufacturing` | www.hypertherm.com | 20 |
+| `manufacturing` | xnet.hypertherm.com | 12 |
 | `manufacturing` | www.uddeholm.com | 11 |
 | `manufacturing` | galvanizeit.org | 9 |
 | `manufacturing` | www.mate.com | 9 |
-| `manufacturing` | www.osha.gov | 8 |
 | `manufacturing` | www.twi-global.com | 8 |
 | `manufacturing` | crucible.com | 7 |
 | `manufacturing` | pubs.aws.org | 7 |
+| `manufacturing` | www.cummins.com | 6 |
 | `manufacturing` | www.hobartbrothers.com | 6 |
 | `manufacturing` | www.lincolnelectric.com | 6 |
 | `manufacturing` | www.wilatooling.com | 6 |
@@ -609,7 +618,8 @@ again.
 | `manufacturing` | esab.com | 4 |
 | `manufacturing` | help.autodesk.com | 4 |
 | `manufacturing` | www.algoma.com | 4 |
-| `manufacturing` | xnet.hypertherm.com | 4 |
+| `manufacturing` | www.nasa.gov | 4 |
+| `manufacturing` | wwwassets.e-ci.com | 4 |
 | `manufacturing` | blog-oh.haverboecker.com | 3 |
 | `manufacturing` | d2mw1gqvnic7hf.cloudfront.net | 3 |
 | `manufacturing` | help.solidworks.com | 3 |
@@ -621,15 +631,16 @@ again.
 | `manufacturing` | www.komasheets.com | 3 |
 | `manufacturing` | www.law.cornell.edu | 3 |
 | `manufacturing` | www.ssina.com | 3 |
-| `manufacturing` | wwwassets.e-ci.com | 3 |
 | `manufacturing` | account.aisc.org | 2 |
 | `manufacturing` | bssa.org.uk | 2 |
+| `manufacturing` | haascnc.com | 2 |
 | `manufacturing` | kb.hyperthermcam.com | 2 |
 | `manufacturing` | nvlpubs.nist.gov | 2 |
 | `manufacturing` | standards.nasa.gov | 2 |
 | `manufacturing` | support.ptc.com | 2 |
 | `manufacturing` | wdmrolls.com | 2 |
 | `manufacturing` | webstore.ansi.org | 2 |
+| `manufacturing` | www.asme.org | 2 |
 | `manufacturing` | www.aws.org | 2 |
 | `manufacturing` | www.bisalloy.com | 2 |
 | `manufacturing` | www.cmc.com | 2 |
@@ -681,10 +692,10 @@ again.
 | `manufacturing` | uw.pressbooks.pub | 1 |
 | `manufacturing` | www.aisc.org | 1 |
 | `manufacturing` | www.alro.com | 1 |
-| `manufacturing` | www.asme.org | 1 |
 | `manufacturing` | www.astm.org | 1 |
 | `manufacturing` | www.atlantis-press.com | 1 |
 | `manufacturing` | www.autodesk.com | 1 |
+| `manufacturing` | www.b11standards.org | 1 |
 | `manufacturing` | www.boltscience.com | 1 |
 | `manufacturing` | www.bossard.com | 1 |
 | `manufacturing` | www.boutique.afnor.org | 1 |
@@ -694,6 +705,7 @@ again.
 | `manufacturing` | www.conic.co.jp | 1 |
 | `manufacturing` | www.creusabro.com | 1 |
 | `manufacturing` | www.dqsglobal.com | 1 |
+| `manufacturing` | www.eaton.com | 1 |
 | `manufacturing` | www.ecfr.gov | 1 |
 | `manufacturing` | www.emcoplastics.com | 1 |
 | `manufacturing` | www.emplastic.com | 1 |
@@ -701,14 +713,16 @@ again.
 | `manufacturing` | www.goengineer.com | 1 |
 | `manufacturing` | www.graco.com | 1 |
 | `manufacturing` | www.groupe-tma.com | 1 |
+| `manufacturing` | www.haascnc.com | 1 |
 | `manufacturing` | www.haverboecker.com | 1 |
+| `manufacturing` | www.igus.com | 1 |
 | `manufacturing` | www.itl.nist.gov | 1 |
 | `manufacturing` | www.kohler-germany.com | 1 |
 | `manufacturing` | www.lrqa.com | 1 |
 | `manufacturing` | www.lvdgroup.com | 1 |
+| `manufacturing` | www.mikeholt.com | 1 |
 | `manufacturing` | www.millerwelds.com | 1 |
 | `manufacturing` | www.mitutoyo.com | 1 |
-| `manufacturing` | www.nasa.gov | 1 |
 | `manufacturing` | www.nist.gov | 1 |
 | `manufacturing` | www.palram.com | 1 |
 | `manufacturing` | www.patientsafety.va.gov | 1 |
@@ -719,10 +733,12 @@ again.
 | `manufacturing` | www.sandia.gov | 1 |
 | `manufacturing` | www.steel.org.au | 1 |
 | `manufacturing` | www.streckerusa.com | 1 |
+| `manufacturing` | www.sullair.com | 1 |
 | `manufacturing` | www.tjlituo.com | 1 |
 | `manufacturing` | www.tokaibane.com | 1 |
 | `manufacturing` | www.uni-bell.org | 1 |
 | `manufacturing` | www.voestalpine.com | 1 |
+| `manufacturing` | www1.eere.energy.gov | 1 |
 | `operations` | learn.microsoft.com | 116 |
 | `operations` | kubernetes.io | 16 |
 | `operations` | docs.docker.com | 12 |
