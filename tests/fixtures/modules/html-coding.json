@@ -32,12 +32,12 @@
   {
     "query": "Run a full WCAG accessibility audit of our web app, including screen reader testing.",
     "should_trigger": false,
-    "note": "a planned accessibility module"
+    "note": "accessibility, in visual-design"
   },
   {
     "query": "Pick a color palette and design tokens for our brand.",
     "should_trigger": false,
-    "note": "a planned visual-design skill"
+    "note": "visual-theme, in visual-design"
   },
   {
     "query": "Commit our package-lock.json and set up Dependabot for npm.",

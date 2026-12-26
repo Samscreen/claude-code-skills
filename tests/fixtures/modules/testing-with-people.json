@@ -1,0 +1,50 @@
+[
+  {
+    "query": "We got a SUS score of 70 from our testers. Is that good, and how should we run sessions with real users?",
+    "should_trigger": true
+  },
+  {
+    "query": "I want to watch a few coworkers use our new scheduling app. How many do I need, and how do I write the tasks without giving away the answers?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is it true that five users find 85% of usability problems? My boss wants to quote it for our ERP screens.",
+    "should_trigger": true
+  },
+  {
+    "query": "Two of us watched the same usability recordings and came back with almost completely different problem lists. Which one is right?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can I have an AI look at screenshots of my app instead of running usability tests with real people?",
+    "should_trigger": true
+  },
+  {
+    "query": "What do I have to tell people before I record their screen and voice in a think-aloud session?",
+    "should_trigger": true
+  },
+  {
+    "query": "Nobody can come in for testing. How do we do a cognitive walkthrough of the first-time setup?",
+    "should_trigger": true
+  },
+  {
+    "query": "Do a heuristic evaluation of this settings screen and rate each problem from 0 to 4.",
+    "should_trigger": false,
+    "note": "usability-review"
+  },
+  {
+    "query": "Write a pytest-qt test that checks the device list updates after an unplug.",
+    "should_trigger": false,
+    "note": "gui-testing"
+  },
+  {
+    "query": "Before we drop the paper checklist from the shop's receiving process, how do I find out what it's really for?",
+    "should_trigger": false,
+    "note": "studying-work"
+  },
+  {
+    "query": "Users keep emailing us bug reports after the release. How do we collect them and turn them into fixes?",
+    "should_trigger": false,
+    "note": "feedback-loop"
+  }
+]

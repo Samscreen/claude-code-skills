@@ -1,6 +1,6 @@
 [
   {
-    "query": "Our docs folder is one 2,000-line guide nobody can find anything in. How should we break it up?",
+    "query": "People want to cite our tool in their papers. What file does the repository need?",
     "should_trigger": true
   },
   {
@@ -18,6 +18,11 @@
   {
     "query": "Is this page a tutorial or a how-to? It feels like it's trying to do everything at once.",
     "should_trigger": true
+  },
+  {
+    "query": "Our docs folder is one 2,000-line guide nobody can find anything in. How should we break it up?",
+    "should_trigger": false,
+    "note": "docs-for-people-and-agents"
   },
   {
     "query": "Reword this README intro so it's plainer and leads with what the tool does.",

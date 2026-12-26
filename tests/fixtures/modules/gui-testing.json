@@ -12,7 +12,11 @@
     "should_trigger": true
   },
   {
-    "query": "We got a SUS score of 70 from our testers. Is that good, and how should we run sessions with real users?",
+    "query": "We're upgrading to Appium 4 and our Windows UI tests can't start their driver anymore. What replaces it, and in what order do we move?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our WinForms UI tests pass on my PC but can't find the window on a GitHub-hosted Windows runner. How do I check the runner has a usable desktop?",
     "should_trigger": true
   },
   {
@@ -30,5 +34,10 @@
   {
     "query": "How do I mock the database in pytest and stop my integration tests from flaking?",
     "should_trigger": false
+  },
+  {
+    "query": "We got a SUS score of 70 from our testers. Is that good, and how should we run sessions with real users?",
+    "should_trigger": false,
+    "note": "testing-with-people"
   }
 ]
