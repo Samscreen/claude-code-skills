@@ -121,7 +121,7 @@ budget. Terraform's mocked providers, from 1.7, test logic without creating anyt
 | Tool | Checks | Newest | Install pinned |
 |---|---|---|---|
 | TFLint | Provider-aware lint: wrong instance types, deprecated syntax | v0.66.0 (fact `iac-tflint`) | A release binary checked against its checksum |
-| Checkov | Policy checks on code and plans | 3.4.16 (fact `iac-checkov`) | `pip install --require-hashes` from a lock file |
+| Checkov | Policy checks on code and plans | 3.4.17 (fact `iac-checkov`) | `pip install --require-hashes` from a lock file |
 | Trivy | Misconfiguration checks (`trivy config`) | v0.77.0 (fact `iac-trivy`) | Its image by digest |
 | Conftest | Your own Rego policies against a plan | v0.71.1 (fact `iac-conftest`) | Its image by digest |
 
@@ -232,7 +232,7 @@ Versions, dates and defaults, each named elsewhere in this module by its ID. Che
 | `iac-tofu-test` | `tofu test` creates real resources and destroys them | [tofu test](https://opentofu.org/docs/cli/commands/test/) | "OpenTofu destroys the resources it created" | 2026-12-03 | 2027-06-03 |
 | `iac-trivy-compromise` | Trivy v0.69.4 and `trivy-action` tags were malicious (CVE-2026-33634) | [CVE-2026-33634](https://cveawg.mitre.org/api/cve/CVE-2026-33634) | "a threat actor used compromised credentials to publish a malicious Trivy v0.69.4 release" | 2026-12-03 | 2027-12-03 |
 | `iac-tflint` | TFLint's newest tag is v0.66.0 | `git ls-remote --tags https://github.com/terraform-linters/tflint` | `refs/tags/v0.66.0` | 2026-12-03 | 2027-03-03 |
-| `iac-checkov` | Checkov 3.4.16 is on PyPI | [PyPI](https://pypi.org/pypi/checkov/json) | "\"version\":\"3.4.16\"" | 2026-12-24 | 2027-03-24 |
+| `iac-checkov` | Checkov 3.4.17 is on PyPI | [PyPI](https://pypi.org/pypi/checkov/json) | "\"version\":\"3.4.17\"" | 2026-12-26 | 2027-03-26 |
 | `iac-trivy` | Trivy's newest tag is v0.77.0 | `git ls-remote --tags https://github.com/aquasecurity/trivy` | `refs/tags/v0.77.0` | 2026-12-03 | 2027-03-03 |
 | `iac-conftest` | Conftest's newest tag is v0.71.1 | `git ls-remote --tags https://github.com/open-policy-agent/conftest` | `refs/tags/v0.71.1` | 2026-12-03 | 2027-03-03 |
 | `iac-tofu-license` | OpenTofu is MPL-2.0 | [LICENSE](https://raw.githubusercontent.com/opentofu/opentofu/main/LICENSE) | "Mozilla Public License, version 2.0" | 2026-12-03 | 2027-12-03 |
