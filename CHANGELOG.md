@@ -6,6 +6,15 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.73] - 2026-12-26
+
+### Added
+
+- `optical-discs`, a new skill in the `personal` plugin, with its module `optical-drives`: finding out what a
+  CD, DVD or Blu-ray drive is and does from Linux, its speed and noise settings, which commands need root, disc
+  quality scans, firmware and the commands that ruin a drive, and how to study an undocumented one.
+- `testing`'s `acceptance-runs`: a test that changes a device names what it may send, and puts the device back.
+
 ## [0.1.72] - 2026-12-26
 
 ### Added

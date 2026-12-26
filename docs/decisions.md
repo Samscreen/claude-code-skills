@@ -6,6 +6,29 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-26 — `optical-discs` starts with its drives module
+
+- **Asked, by the owner (2026-12-26):** a skill on optical disc hardware, firmware and software, chiefly from
+  Linux; then a long reference on one drive, with "keep my drive details private, but you can leave
+  methedology and types and testing public", and "model is probably fine for public, but nothing
+  specific to trace to me".
+- **Built:** a new skill, `optical-discs`, in the `personal` plugin, with `optical-drives`. It holds the
+  method, how to test a drive, and what one model did under one firmware version, marked "seen once". Left out:
+  the serial number, usage counters, dates and times, the computer, and its fault history.
+- **This changes** the entry below that had optical discs wait for R49 to R51. The part on drives had measured
+  data and primary sources enough; firmware advice stops at each project's own warnings until R49 returns. Ripping
+  audio CDs and copying DVD, Blu-ray and data discs still wait for R50 and R51.
+- **Homes considered:** `operations`' `linux`, about a host rather than a device, and `linux-gaming`, whose requests
+  are games. Neither would load for these requests. The method for a script that drives a device also went to
+  `testing`'s `acceptance-runs`, one rule.
+- **Checked at the source:** the kernel's command list, its capability check, udev's tray lock, sg3_utils,
+  QPxTool, `pioneer-optical` (MIT), OmniDrive, freemkv and Pioneer's page. The settings bytes are published by two
+  open projects; what was read out of a maker's program, and published nowhere else, is left out.
+- **Corrected on the way:** QPxTool's maintained fork does scan some LG drives, which R49's prompt denies.
+- **Not verified:** no command ran on a drive from here. The owner's tests ran the two Quiet Mode commands, the
+  second through a script rather than `sg_raw`.
+- **Released as 0.1.73.** No mutation run: nothing under `src/skillcheck/core/` changed.
+
 ## 2026-12-26 — A test a person runs keeps to one folder under Downloads
 
 - **Asked, by the owner (2026-12-26):** "for any tests you or any other repo want me to do, do not just dump
