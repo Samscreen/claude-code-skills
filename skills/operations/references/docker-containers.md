@@ -52,7 +52,7 @@ ENV PATH="/venv/bin:$PATH"
 COPY requirements.txt .
 RUN --mount=type=cache,target=/root/.cache/pip \
     --mount=type=secret,id=netrc,target=/root/.netrc \
-    pip install -r requirements.txt
+    pip install --require-hashes --no-deps -r requirements.txt
 COPY app/ app/
 
 FROM python:3.14-slim@sha256:<digest>

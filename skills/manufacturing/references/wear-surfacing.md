@@ -51,17 +51,19 @@ filler, preheat tables and written procedures; `plate-cutting-and-machining` and
     orientation; carbide volume or overlay chemistry where the maker states it; and the
     inspection document wanted. When a purchase order requires a melt origin, ask for the
     backing plate's own mill certificate.
-12. **Plan for hexavalent chromium before welding or cutting chromium carbide** (fact
-    `wear-cr6-pel`); `welding-procedures` takes fume controls.
+12. **Control hexavalent chromium before welding or cutting chromium carbide or stainless.**
+    Exhaust the fume at the arc and measure each job's exposure. OSHA's limit is 5 µg/m³ over
+    eight hours (fact `wear-cr6-pel`) and its action level 2.5 (fact `wear-cr6-action`). A
+    respirator adds to exhaust that can't reach the limit; it doesn't replace it.
 
 ## Mistakes
 
 - **Ranking "60 HRC overlay" against "500 HBW plate" by a conversion chart.** The scales measure
-  different structures; AI assistants convert and rank anyway. Compare G65 loss.
-- **Rejecting check cracks as defects.** Reject only cracks along the bead or into the base.
+  different structures. Compare G65 loss.
+- **Rejecting check cracks.** Reject only cracks along the bead or into the base.
 - **The hardest alloy for impact.** Carbide chips under gouging; work-hardening manganese or
   energy-absorbing rubber lasts longer there.
-- **Preheating AR plate to a hardfacing wire's figure.** It tempers the plate; buffer instead.
+- **Preheating AR plate to a hardfacing wire's figure.** It tempers the plate.
 - **G65 in grams across makers.** Deposits differ in density; the standard reports volume.
 - **Assuming a hardfacing wire has an AWS class.** Many open-arc wires carry none (fact
   `wear-open-arc-unclassified`); buy on the data sheet and a written procedure.
@@ -91,9 +93,9 @@ Severity uses the standard's status words.
 
 - **The advice:** name the wear mechanism, then the family, then compare within it.
 - **The reason:** carbide type, size and volume decide abrasion, so deposits of one hardness
-  can differ several times in life. A brittle carbide spalls under gouging that manganese takes.
-- **What others do, and why:** buyers order "the hardest", since every certificate gives it.
-- **What it costs:** a look at the failed part and the material handled.
+  can differ several times in life.
+- **What others do:** buyers order "the hardest".
+- **What it costs:** a look at the failed part.
 - **When to choose differently:** within one family, higher hardness does track abrasion.
 
 ### G65 in mm³, and Rockwell on the overlay
@@ -102,8 +104,8 @@ Severity uses the standard's status words.
 - **The reason:** G65 is the common ranking for scratching abrasion and reports volume, so
   materials of different density compare. A Brinell ball spans carbides, matrix and cracks at
   once, while plate's Brinell range describes a uniform steel.
-- **What others do, and why:** many makers print grams and HBW from habit.
-- **What it costs:** a density conversion and a ground test spot.
+- **What others do:** many makers print grams and HBW.
+- **What it costs:** a density conversion.
 - **When to choose differently:** for wet, impact or coarse-rock service, a field trial
   outranks any laboratory test.
 
@@ -114,9 +116,8 @@ Severity uses the standard's status words.
   across the bead release that stress; each extra layer adds more, and past the limit the
   deposit lifts off. A tough austenitic buffer stops cracks reaching the base and avoids a
   preheat that would temper AR plate.
-- **What others do, and why:** inspectors trained on structural welds reject every crack; some
-  shops lay extra carbide to gain thickness fast.
-- **What it costs:** an inspection note, and a pass of buffer or build-up alloy.
+- **What others do, and why:** inspectors trained on structural welds reject every crack.
+- **What it costs:** a pass of buffer or build-up alloy.
 - **When to choose differently:** where a crack-free surface is required, use a martensitic or
   cobalt alloy under that maker's procedure.
 
@@ -126,7 +127,7 @@ Severity uses the standard's status words.
 - **The reason:** oxy-fuel can't cut the high-chromium layer; an overlay-side cut puts carbon
   in the base. Bending along the beads opens cracks into the base, a press brake's point load
   spalls the overlay, and uncapped seams wear first.
-- **What others do, and why:** shops treat CCO like AR plate, since both arrive as plate.
+- **What others do:** shops treat CCO like AR plate.
 - **What it costs:** slower plasma cuts, roll forming, and a capping pass.
 - **When to choose differently:** for tight radii, order formed parts or overlay pipe.
 
@@ -164,6 +165,7 @@ Checked 2026-12-07.
 | `wear-pu-fines` | Polyurethane liners suit sliding wear by fine, wet material under 2 in (50 mm) | [Metso](https://www.metso.com/globalassets/saleshub/documents---episerver/brochure-trellex-sq300-modular-system-2842-en-low.pdf) | "particle size is smaller than 50 mm" | 2026-12-07 | 2027-12-07 |
 | `wear-rubber-impact` | Rubber liners absorb impact, best when it strikes square on | [Metso](https://www.metso.com/globalassets/saleshub/documents---episerver/brochure-trellex-sq300-modular-system-2842-en-low.pdf) | "Best available material when impact is 90° to the surface" | 2026-12-07 | 2027-12-07 |
 | `wear-cr6-pel` | OSHA limits chromium (VI) to 5 µg/m³ as an 8-hour TWA | [OSHA](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1026) | "in excess of 5 micrograms per cubic meter of air" | 2026-12-07 | 2027-12-07 |
+| `wear-cr6-action` | OSHA's chromium (VI) action level is 2.5 µg/m³ | [OSHA](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1026) | Checked by hand, 2026-12-26: “2.5 micrograms per cubic meter of air” | 2026-12-26 | 2027-12-26 |
 
 ## Sources
 

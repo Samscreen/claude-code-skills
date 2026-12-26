@@ -5,8 +5,8 @@ its reply: transcription, vision models and OCR, frames and audio from video, te
 the licenses and privacy rules that come with each.
 
 Choosing a local or hosted model, and what a provider keeps of text, is `model-choice`; the agent
-loop around a pipeline is `agent-harness`. Personal data in general is the planned
-`privacy-and-compliance`.
+loop around a pipeline is `agent-harness`. Personal data in general is the
+security skill's `privacy-and-compliance`.
 
 ## Rules
 
@@ -149,7 +149,7 @@ Versions, dates and defaults, each named elsewhere in this module by its ID. Che
 | `sr-google` | `recognize_google` sends audio to Google on a shared key | [Source](https://raw.githubusercontent.com/Uberi/speech_recognition/master/speech_recognition/recognizers/google.py) | "may be revoked by Google at any time" | 2026-12-01 | 2027-06-01 |
 | `pyannote-license` | pyannote's community diarization model is CC-BY-4.0 | [Model card](https://huggingface.co/pyannote-community/speaker-diarization-community-1/raw/main/README.md) | "released under the CC-BY-4.0 license" | 2026-12-01 | 2027-06-01 |
 | `claude-image-limit` | Claude takes images up to 8000×8000 px | [Vision](https://platform.claude.com/docs/en/build-with-claude/vision) | "The maximum dimensions for each image are 8000x8000 px." | 2026-12-01 | 2027-03-01 |
-| `claude-image-tokens` | An image costs ⌈w/28⌉ × ⌈h/28⌉ tokens | [Vision](https://platform.claude.com/docs/en/build-with-claude/vision) | "visual tokens" | 2026-12-01 | 2027-03-01 |
+| `claude-image-tokens` | An image costs ⌈w/28⌉ × ⌈h/28⌉ tokens | [Vision](https://platform.claude.com/docs/en/build-with-claude/vision) | "⌈width / 28⌉ × ⌈height / 28⌉ visual tokens" | 2026-12-26 | 2027-03-26 |
 | `openai-image-limit` | OpenAI rejects images above 30,000 patches | [Image costs](https://developers.openai.com/api/docs/guides/image-cost-calculator) | "The API rejects images above 30,000 patches after resizing." | 2026-12-01 | 2027-03-01 |
 | `gemini-frame-tokens` | Gemini: 258 tokens a frame, 32 a second of audio | [Video understanding](https://ai.google.dev/gemini-api/docs/generate-content/video-understanding) | "frames are tokenized at 258 tokens per frame" | 2026-12-01 | 2027-03-01 |
 | `paddleocr-3` | PaddleOCR 2.x code is likely incompatible with 3.x | [Docs](https://raw.githubusercontent.com/PaddlePaddle/PaddleOCR/main/docs/index.en.md) | "is likely incompatible with PaddleOCR 3.x" | 2026-12-01 | 2027-06-01 |

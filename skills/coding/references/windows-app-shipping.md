@@ -161,6 +161,8 @@ Versions are each maker's on 2026-12-26 (facts `ship-inno` and `ship-wix-fee`).
 
 ## Audit
 
+Severity uses the standard's status words.
+
 | Check | What to look for | Severity | Fix |
 |---|---|---|---|
 | A signing key can be copied | A `.pfx` in a repository, a CI secret or a share | `BLOCKER` | Revoke it; use a service or token |

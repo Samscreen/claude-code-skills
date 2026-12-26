@@ -111,6 +111,8 @@ it with your own times before choosing a figure.
 
 ## Audit
 
+Severity uses the standard's status words.
+
 | Check | What to look for | Severity | Fix |
 |---|---|---|---|
 | No way to override | People keep a second plan on paper or in a sheet | `GAP` | Rule 1 |
@@ -173,8 +175,8 @@ Findings and law, each named elsewhere in this module by its ID.
 
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|
-| `ovr-kwon` | Working paper, revised 2026-02: 500 grocery stores, 46 million shifts; managers' overrides raised productivity | [Kwon, Raman and Tamayo](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4773773) | Checked by hand, 2026-12-26: “managers override 72.9% of algorithm-generated shifts” and “raises labor productivity by 5.7%” | 2026-12-26 | 2027-12-26 |
-| `ovr-kesavan` | Field experiment at an auto parts retailer: overrides cost profit, except for growing products | [Kesavan and Kushwaha, 2020](https://pubsonline.informs.org/doi/10.1287/mnsc.2020.3743) | Checked by hand, 2026-12-26: “overrides of the DDD tool reduce profitability by 5.77%” | 2026-12-26 | 2027-12-26 |
+| `ovr-kwon` | Working paper, revised 2026-02: 500 grocery stores, 46 million shifts; managers' overrides raised productivity | [Kwon, Raman and Tamayo](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4773773) | Checked by hand, 2026-12-26: “managers override 72.9% of algorithm-generated shifts” and “raises labor productivity by 5.7%, despite reducing the alignment between scheduled labor and forecasted demand by 54%” | 2026-12-26 | 2027-12-26 |
+| `ovr-kesavan` | Field experiment at an auto parts retailer: overrides cost profit, except for growing products | [Kesavan and Kushwaha, 2020](https://pubsonline.informs.org/doi/10.1287/mnsc.2020.3743) | Checked by hand, 2026-12-26: “overrides of the DDD tool reduce profitability by 5.77%” and “increase (decrease) profitability for growth- (mature- & decline-) stage products” | 2026-12-26 | 2027-12-26 |
 | `ovr-sun` | Packing: 5.8% of packages deviate; an algorithm that expects it did better in a randomized trial | [Sun and others, 2022](https://pubsonline.informs.org/doi/10.1287/mnsc.2021.3990) | Checked by hand, 2026-12-26: “from 29.5% to 23.8% for targeted packages” | 2026-12-26 | 2027-12-26 |
 | `ovr-donselaar` | Five supermarkets, 19,417 item and store pairs: managers allowed for handling cost | [van Donselaar and others, 2010](https://pubsonline.informs.org/doi/10.1287/mnsc.1090.1141) | Checked by hand, 2026-12-26: “incorporating two ignored factors: in-store handling costs” | 2026-12-26 | 2027-12-26 |
 | `ovr-fildes` | Over 60,000 forecasts, four companies | [Fildes and others, 2009](https://econpapers.repec.org/RePEc:eee:intfor:v:25:y:2009:i:1:p:3-23) | "In three of the companies, on average, judgmental adjustments increased accuracy" and "the smaller adjustments often damaged accuracy" | 2026-12-26 | 2027-12-26 |

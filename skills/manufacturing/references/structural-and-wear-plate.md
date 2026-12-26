@@ -14,7 +14,8 @@ and `screen-media` screen panels.
 1. **Choose by what the part does.** A part that carries load is structural plate, bought on
    guaranteed yield and tensile strength. A surface that wears is abrasion-resistant (AR) plate,
    bought on guaranteed Brinell hardness. Where a part does both, make the structure from
-   structural plate and bolt or weld an AR liner to it.
+   structural plate and bolt or weld an AR liner to it. Don't hot-dip galvanize the AR (fact
+   `fin-ar-soft`).
 2. **Strength and hardness are separate guarantees.** A514 guarantees yield (fact
    `plate-a514-yield`) but is not wear plate: a mill's A514-class grade has no minimum hardness
    (fact `plate-algoma100-hardness`). AR plate guarantees hardness; its tensile strength is

@@ -16,7 +16,9 @@
     "standards@synced": false,
     "standards@claude-code-skills": false,
     "engineering@synced": false,
-    "engineering@claude-code-skills": false
+    "engineering@claude-code-skills": false,
+    "personal@synced": false,
+    "personal@claude-code-skills": false
   },
   "skillOverrides": {
     "agent-engineering": "off",
@@ -40,9 +42,11 @@
     "markdown-standards": "off",
     "morning": "off",
     "operations": "off",
+    "optical-discs": "off",
     "optimization-and-scheduling": "off",
     "procedure-generator": "off",
     "project-bootstrap-and-audit": "off",
+    "research-and-decisions": "off",
     "security": "off",
     "skill-creator": "on",
     "skill-orchestrator": "off",

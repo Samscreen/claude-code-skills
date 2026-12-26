@@ -163,9 +163,15 @@ A setting for good, such as a paid option or a permission, isn't one of these fl
 | A new required column, no default | No |
 | A new meaning for an old value | It runs, and is wrong |
 
-So a rename takes three releases: add the new column and write both; move the readers; remove the
-old one when no old copy has connected for a month. Record the program's version at sign-in, and you
-can see that. Back up before each step. Writing the migration itself is the `data` skill's.
+So a rename takes four steps, a backup before each:
+
+1. Add the new column, write both, and copy the old values into it.
+2. Once no copy that writes only the old column still connects, copy again whatever changed since.
+3. Move the readers to the new column.
+4. Remove the old one when no copy that uses it has connected for a month.
+
+Record the program's version at sign-in, and you can see who still connects. It's
+`architecture-and-design`'s expand and contract, and `ci-cd` has it for a deployed service.
 
 ## Mistakes
 

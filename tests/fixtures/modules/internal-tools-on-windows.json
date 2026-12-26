@@ -1,0 +1,59 @@
+[
+  {
+    "query": "Our order page is a Python script in a console window on a Windows box and dies when someone signs out. How should it run?",
+    "should_trigger": true
+  },
+  {
+    "query": "NSSM or WinSW to run a FastAPI app as a Windows service?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I get the signed-in Windows user name into a Flask app behind IIS?",
+    "should_trigger": true
+  },
+  {
+    "query": "The browser keeps asking for a password on our intranet tool. It should sign people in by itself.",
+    "should_trigger": true
+  },
+  {
+    "query": "My scheduled task that runs the web app stops every three days.",
+    "should_trigger": true
+  },
+  {
+    "query": "Back up the SQLite file behind our internal web tool while people are using it.",
+    "should_trigger": true
+  },
+  {
+    "query": "I built a small tool the whole office uses. What should I leave for whoever looks after it when I'm gone?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I roll out a new version of our in-house web app on the server and go back if it breaks?",
+    "should_trigger": true
+  },
+  {
+    "query": "Create a gMSA for this service and check the server can use it.",
+    "should_trigger": false,
+    "note": "active-directory-security"
+  },
+  {
+    "query": "Package my WPF program so 20 PCs update themselves.",
+    "should_trigger": false,
+    "note": "windows-app-shipping"
+  },
+  {
+    "query": "Is our 3-2-1 backup of the file server and SQL Server good enough?",
+    "should_trigger": false,
+    "note": "backup-and-recovery"
+  },
+  {
+    "query": "How big should the numbers be on a TV dashboard read from across the shop?",
+    "should_trigger": false,
+    "note": "wall-displays"
+  },
+  {
+    "query": "Our scanner's emails bounce. Which way should devices send mail through Microsoft 365?",
+    "should_trigger": false,
+    "note": "email-authentication"
+  }
+]

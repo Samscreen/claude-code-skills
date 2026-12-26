@@ -4,8 +4,8 @@ Read this to decide how much data to show and how to make it easy to read: how m
 slices and charts fit, what to leave out, order, titles, labels, gridlines and number format,
 and planning a dashboard: whether to build one, what goes on it, its layout and its comparisons.
 
-Which chart fits which data is `choosing-charts`'; color, contrast, text alternatives and
-libraries `data-visualization`'s; a screen read across a room `wall-displays`'; loading and
+Which chart fits which data is `choosing-charts`'; color, contrast and libraries
+`data-visualization`'s; text alternatives `accessible-charts`'; a screen read across a room `wall-displays`'; loading and
 failed states `interface-patterns`'.
 
 ## Rules

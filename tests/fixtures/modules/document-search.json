@@ -1,0 +1,54 @@
+[
+  {
+    "query": "We have 3,000 machine manuals as PDFs. How do I build a search that finds part number 12-3456/A and not 12-3456-A?",
+    "should_trigger": true
+  },
+  {
+    "query": "SQLite says 'no such column: 3456' when I search my FTS5 table for 12-3456. Why?",
+    "should_trigger": true
+  },
+  {
+    "query": "Do I need a vector database to let people ask questions of our work instructions?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our document chatbot keeps quoting the old revision of a procedure. How do I stop it?",
+    "should_trigger": true
+  },
+  {
+    "query": "How can code check that a quote a model gave from a manual is really on that page?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is PyMuPDF all right to use in our internal document search, or should we use pypdf or Docling?",
+    "should_trigger": true
+  },
+  {
+    "query": "How should I test a tool that answers questions from our procedures before the shop relies on it?",
+    "should_trigger": true
+  },
+  {
+    "query": "Does adding a sentence of context to each chunk really halve retrieval failures?",
+    "should_trigger": true
+  },
+  {
+    "query": "Add a missing index to speed up this slow SQL Server query on OrderDate.",
+    "should_trigger": false,
+    "note": "sql-craftsman"
+  },
+  {
+    "query": "Which local model should I run on a 12 GB card to answer questions?",
+    "should_trigger": false,
+    "note": "model-choice"
+  },
+  {
+    "query": "Pull the text out of a scanned wiring diagram with a vision model.",
+    "should_trigger": false,
+    "note": "multimodal-pipelines"
+  },
+  {
+    "query": "A PDF our agent read told it to email the file out. How do we defend against that?",
+    "should_trigger": false,
+    "note": "ai-agent-security"
+  }
+]

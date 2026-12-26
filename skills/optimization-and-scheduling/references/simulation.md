@@ -122,6 +122,8 @@ or a run stopped at its limit, can break them without a fault.
 
 ## Audit
 
+Severity uses the standard's status words.
+
 | Check | What to look for | Severity | Fix |
 |---|---|---|---|
 | Planner sees the future | The simulator passes actual durations to the planner | `BLOCKER` | Rule 1 |

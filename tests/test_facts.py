@@ -327,6 +327,35 @@ def test_a_transfer_cut_short_is_an_unreadable_source_not_a_crash():
     assert problem.startswith("https://example.com/big could not be read (IncompleteRead(")
 
 
+@pytest.mark.parametrize(
+    ("body", "content_type"),
+    [
+        (b"<html><head><title></title></head><body> </body></html>", "text/html"),
+        (b"", "text/plain"),
+    ],
+)
+def test_an_empty_page_is_an_unreadable_source_not_a_missing_quote(monkeypatch, body, content_type):
+    asked = []
+
+    def urlopen(request, timeout):
+        asked.append(request.full_url)
+        return FakeResponse(body, content_type)
+
+    monkeypatch.setattr(facts.urllib.request, "urlopen", urlopen)
+    [(_, problem)] = facts.verify([fact("blank", "https://example.com/blank")])
+    assert problem == "https://example.com/blank could not be read (the page came back empty)"
+    assert len(asked) == 2  # tried once more, as any unreadable source is
+
+
+def test_a_charset_python_does_not_know_does_not_end_the_run(monkeypatch):
+    monkeypatch.setattr(
+        facts.urllib.request,
+        "urlopen",
+        lambda request, timeout: FakeResponse(b"it holds a quote", "text/plain; charset=utf8mb4"),
+    )
+    assert facts.fetch_text("https://example.com/odd") == "it holds a quote"
+
+
 class FakeResponse:
     def __init__(self, body: bytes, content_type: str) -> None:
         self.body = body

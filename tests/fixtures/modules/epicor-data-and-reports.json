@@ -1,0 +1,59 @@
+[
+  {
+    "query": "I have 4,000 part records to fix in Epicor Kinetic cloud. Is DMT the right tool, and how do I back out if the load goes wrong?",
+    "should_trigger": true
+  },
+  {
+    "query": "In what order should I load customers, parts, revisions, operations and materials into Kinetic from spreadsheets?",
+    "should_trigger": true
+  },
+  {
+    "query": "We added a field to our copied job traveler in Epicor and it still doesn't print. What did we miss?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our custom invoice form broke after last weekend's Kinetic update with an invalid column error. How do we fix it and stop it happening again?",
+    "should_trigger": true
+  },
+  {
+    "query": "Epicor job shows labor cost far above the quote even though hours were right. Where does it get the actual labor rate from?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can Kinetic print the PDF drawings automatically along with the job traveler, and do we need Edge Agent on every computer for it?",
+    "should_trigger": true
+  },
+  {
+    "query": "Kinetic cloud goes monthly now. What should a small shop test in Pilot each month, and how long do we have before Epicor pushes the update?",
+    "should_trigger": true
+  },
+  {
+    "query": "We're moving our Epicor attachments off the file server to SharePoint. What happens to the links already on parts and jobs?",
+    "should_trigger": true
+  },
+  {
+    "query": "Write an Epicor BPM that stops a job from closing when material is still short",
+    "should_trigger": false,
+    "note": "epicor-kinetic"
+  },
+  {
+    "query": "Our Python script reads an Epicor BAQ over REST v2 and gets only the first 100 rows. How do I page through it?",
+    "should_trigger": false,
+    "note": "epicor-kinetic"
+  },
+  {
+    "query": "MRP picked the wrong revision of a part in Epicor when two were approved. How does it choose?",
+    "should_trigger": false,
+    "note": "epicor-engineering-data"
+  },
+  {
+    "query": "My Power Query refresh in Excel fails with Formula.Firewall when I combine two sources",
+    "should_trigger": false,
+    "note": "power-query-and-dax"
+  },
+  {
+    "query": "Generate a landscape PDF report with page numbers and a table from Python",
+    "should_trigger": false,
+    "note": "pdf-from-code"
+  }
+]

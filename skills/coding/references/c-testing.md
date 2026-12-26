@@ -8,6 +8,9 @@ Sanitizers, Valgrind, analyzers and flags are `c-build`'s; `/dev/full`, exit cod
 the language `c-coding`'s; Windows compilers `c-msvc`'s. What to test, doubles and flaky tests are
 the testing skill's.
 
+**Contents:** Rules (with a unit test, output, allocations, coverage, fuzzing), Mistakes, Audit,
+Why, Facts, Sources.
+
 ## Rules
 
 1. **Use cmocka 2 and TAP for unit tests,** with the format set in code. A plain program that

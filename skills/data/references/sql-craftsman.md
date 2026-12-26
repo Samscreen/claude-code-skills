@@ -7,7 +7,8 @@ PostgreSQL second, and SQLite and DuckDB where they differ.
 Injection in each language is `coding`'s `python-security`, `csharp-security` and
 `javascript-security`; Epicor Kinetic's BAQs and company filters are `business-apps`'
 `epicor-kinetic`. **Not covered yet,** for want of a primary source: deadlock diagnosis,
-statistics upkeep and zero-downtime (expand and contract) migrations. Say so; don't improvise.
+statistics upkeep and the SQL of a zero-downtime migration. Say so; don't improvise. Its steps are
+`architecture-and-design`'s expand and contract, or `careful-rollout`'s for a desktop program.
 
 ## Rules
 
@@ -66,7 +67,7 @@ EXEC sys.sp_executesql @sql, N'@customerId int', @customerId = @customerId;
   FSL-1.1-ALv2, source-available and not open source; each release turns Apache-2.0 after two
   years (fact `liquibase-fsl`). EF Core migrations and Alembic are MIT; with EF Core, run a
   script or bundle at deploy (fact `ef-migrate-deploy`).
-- **Read every generated migration:** a rename can come out as a drop and an add.
+- **Read every generated migration:** a rename can be a drop and an add.
 - **Never edit a migration that has run anywhere shared.** Where the target's state is unknown,
   use an idempotent script (`dotnet ef migrations script --idempotent`).
 - **PostgreSQL runs most DDL in a transaction,** but not `CREATE INDEX CONCURRENTLY`: give it a
@@ -74,8 +75,8 @@ EXEC sys.sp_executesql @sql, N'@customerId int', @customerId = @customerId;
 
 ### Style
 
-Set the dialect: `tsql` (fact `sqlfluff-tsql`), `postgres`, `sqlite` or `duckdb`. Keyword case
-is contested; pick one and let the linter hold it. End statements with `;`, qualify names with
+Set the dialect: `tsql` (fact `sqlfluff-tsql`), `postgres`, `sqlite` or `duckdb`. Pick a
+keyword case and let the linter hold it. End statements with `;`, qualify names with
 their schema, list columns in every `SELECT` and `INSERT`, and prefer a CTE to a nested query.
 
 ```ini
@@ -91,7 +92,7 @@ extended_capitalisation_policy = pascal
 ignore_words_regex = ^(sys|sp_\w+)$
 ```
 
-Both SQL examples here pass SQLFluff 4.5.0 with this file.
+Both examples pass SQLFluff 4.5.0 with it.
 
 ### Indexes
 
@@ -99,7 +100,7 @@ Both SQL examples here pass SQLFluff 4.5.0 with this file.
   date range), no leading `%`, and parameters of the column's type: `nvarchar` against `varchar`
   converts every row.
 - **Cover a hot query with `INCLUDE`;** index a small slice with a filtered or partial index.
-  Each index slows every write.
+  Each slows writes.
 - **Read the actual plan** before and after: Query Store, `EXPLAIN (ANALYZE, BUFFERS)`.
 
 ### Window frames
@@ -110,7 +111,7 @@ Both SQL examples here pass SQLFluff 4.5.0 with this file.
 | PostgreSQL | The same | With one `ORDER BY` column only (fact `pg-frames`) |
 
 The default takes in every row that ties: a running total jumps on ties, and `LAST_VALUE` needs
-its frame to end `UNBOUNDED FOLLOWING`. A running total:
+its frame to end `UNBOUNDED FOLLOWING`. So:
 
 ```sql
 SELECT

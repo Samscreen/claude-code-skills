@@ -3,8 +3,9 @@
 Both are built from the files that decide them: the lockfiles, the workflows, `.python-version`,
 `pyproject.toml`, the plugin catalog, the skills' frontmatter and their dated facts. Neither is
 written by hand, and `skillcheck --bom-check` names whichever no longer matches what those files
-say. Pull requests don't run that check: a Dependabot update changes a lockfile but can't rebuild
-the map, so the weekly freshness run and the release workflow run it instead.
+say. Every pull request, the weekly freshness run and the release workflow run that check. A
+Dependabot update changes a lockfile but can't rebuild the map, so its pull request fails until a
+session does.
 """
 
 import json
@@ -497,8 +498,9 @@ def _services(
             "claude.ai",
             "Anthropic",
             ("https://claude.ai",),
-            "The owner's account installs the plugins from this repository's marketplace, "
-            "which is how they reach chat; cloud sessions get them from the release instead.",
+            "An account can install the plugins from this repository's marketplace. The "
+            "organization's come from its private catalog, pinned to a release; cloud sessions "
+            "get them from the release itself.",
         )
     )
     return services

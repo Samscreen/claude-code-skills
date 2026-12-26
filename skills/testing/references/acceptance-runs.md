@@ -35,6 +35,8 @@ integration and end-to-end tests is `test-strategy`. A GUI's tests are user-expe
 9. **Inject the faults hardware can't produce on demand,** with a shim at the operating
    system's boundary, and prove the program handled each. Run the suite without injection too
    (fact `ar-appverif`).
+10. **A test that changes a device lists the exact commands it may send, and refuses the rest.** It
+    puts the device back after an error, Ctrl+C or a closed terminal, and proves it by reading back.
 
 ### Classing a result
 

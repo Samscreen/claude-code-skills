@@ -68,17 +68,19 @@ research. These rules are that structure.
 | `coding` | `engineering` | Writing, reviewing or fixing code in any language: the contract every change meets, then the language and the practice at hand | shipped |
 | `testing` | `engineering` | Writing, reviewing or fixing tests, and choosing a test strategy | shipped |
 | `architecture` | `engineering` | Laying out a repository: where each file and folder goes, designing APIs, designing systems and plans, and modernizing old code | shipped |
-| `data` | `engineering` | SQL, schemas, migrations, indexes and transactions | shipped |
+| `data` | `engineering` | SQL, schemas, migrations, indexes and transactions, and searching documents | shipped |
 | `security` | `engineering` | Threat models, authentication, authorization, cryptography, dependencies and the supply chain, privacy and licenses | shipped |
 | `agent-engineering` | `engineering` | Building skills and agent context files, agents reviewing each other, and defending agents against injection, choosing and running models, building agents, and speech, image and video pipelines | shipped |
-| `operations` | `engineering` | Running, troubleshooting or hardening Windows Server, Linux, containers, Kubernetes, cloud accounts, infrastructure as code and networks, and reading their logs and crash dumps | shipped |
-| `business-apps` | `engineering` | Automating or extending Excel, Word, Google Sheets, Epicor Kinetic and SOLIDWORKS (shipped: Word, Excel from code, Excel workbook modeling, Power Query and DAX, Google Sheets and Apps Script, Office Scripts and add-ins, Epicor Kinetic, SOLIDWORKS) | shipped |
+| `operations` | `engineering` | Running, troubleshooting or hardening Windows Server, Linux, containers, Kubernetes, cloud accounts, infrastructure as code and networks, reading their logs and crash dumps, and a small company's IT: Microsoft 365, email, payment fraud, backups, in-house tools and shop machines | shipped |
+| `business-apps` | `engineering` | Automating or extending Excel, Word, Google Sheets, Epicor Kinetic and SOLIDWORKS (shipped: Word, Excel from code, Excel workbook modeling, Power Query and DAX, Google Sheets and Apps Script, Office Scripts and add-ins, Epicor Kinetic, its engineering data, loads and reports, SOLIDWORKS) | shipped |
 | `visual-design` | `engineering` | Themes, palettes, contrast, charts and accessibility | shipped |
 | `user-experience` | `engineering` | Reviewing, designing or testing how a program behaves for the person using it: status and feedback, windows and dialogs, settings and options, whether it's easy to learn and to use, help files and in-app help, and wall displays | shipped |
 | `optimization-and-scheduling` | `engineering` | Solvers, schedules and plans, with the people in them | shipped |
 | `human-factors` | `engineering` | Designing or changing what people do: the habits that look wasteful and serve a purpose. It never bends a factual finding | shipped |
-| `manufacturing` | `engineering` | Metal fabrication and manufacturing terms and practice: the standard terms with their metric and foreign names, plate selection, cutting, forming, welding, wear surfacing and screen media | shipped |
+| `research-and-decisions` | `engineering` | Planning research, checking a report or a claim at its source, starting on a new subject, and choosing between options | shipped |
+| `manufacturing` | `engineering` | Metal fabrication and manufacturing terms and practice: the standard terms with their metric and foreign names, drawings, CAD to cut, plate selection, cutting, forming, welding, bolts and finishes, wear surfacing, screen media, shop quality, and buying, guarding and keeping up shop machines | shipped |
 | `linux-gaming` | `personal` | Proton, Steam and handheld PCs | shipped |
+| `optical-discs` | `personal` | Optical drives and their firmware, ripping audio CDs, and copying, writing and keeping DVD, Blu-ray and data discs | shipped |
 
 ## Modules
 
@@ -133,6 +135,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `test-strategy` | `testing` | The mix of tests by size and scope, a command-line program's tests, test data and factories, what no test covers, skipped tests, metamorphic and differential testing | shipped | core | R06c |
 | `api-patterns` | `architecture` | REST, OpenAPI, GraphQL, gRPC, auth flows, pagination, versioning, webhooks | shipped | core | R19 |
 | `sql-craftsman` | `data` | Schema design, migrations, SQL style, indexing, transactions | shipped | core | R14 |
+| `document-search` | `data` | Searching a company's documents and answering from them: FTS5, part numbers, revisions, extraction, citations checked by code, permissions, testing | shipped | standard | R48 |
 | `commits-and-pull-requests` | `git-workflows` | Commit grammar and messages, trailers, the author's address, branch names, pull requests and review comments | shipped | core | R08, R08b |
 | `commit-signing` | `git-workflows` | SSH and GPG signatures, GitHub's badge, bots, requiring signatures | shipped | core | R08b |
 | `branches-and-merging` | `git-workflows` | Branching models, protecting the default branch, merge strategies | shipped | core | R08, R08b |
@@ -162,6 +165,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `human-factors` | `human-factors` | The habits, notions and mindsets common to people that look odd or wasteful from outside but serve a purpose: what each is for, how to spot one before a design, an automation or an optimization removes it, and how to design with it. Loaded only by the few agents that design or change what people do; it never bends a factual finding | shipped | standard | R23, R23b, R23c |
 | `studying-work` | `human-factors` | Finding what a step is for: watching and interviewing people at their work, goals and plans, how deep to go, and the traps that bend a study | shipped | standard | R23b, R23c, R23d |
 | `cognitive-task-analysis` | `human-factors` | Finding the judgment and cues behind expert work: the Critical Decision Method, ACTA, what each produces and costs, and when it beats task analysis or a visit | shipped | standard | R23c, R23d |
+| `checking-and-deciding` | `research-and-decisions` | Research framed by its decision, who is placed to know, checking quotes, studies, vendor claims and AI reports, sources that disagree, when to stop, reversible choices, premortems, and a first week on a new subject | shipped | core | own practice |
 | `usability-review` | `user-experience` | A heuristic review of a program's interface: status that's current, consistency, error prevention and recovery, recognition over recall, severity ratings | shipped | standard | R27, R27b |
 | `windows-and-dialogs` | `user-experience` | When a window or dialog appears, modality, focus and stacking, no value shown before it's true, nothing hidden behind another, confirmation or undo | shipped | standard | R27, R27b |
 | `settings-and-options` | `user-experience` | Defaults, presets, progressive disclosure, each setting in one place, and how many choices is too many | shipped | standard | R27, R27b, R29c |
@@ -240,6 +244,10 @@ Grouped by subject; the Skill column is each module's one home.
 | `microsoft-365-admin` | `operations` | Entra ID and Microsoft 365 for a small company: the first settings to make, licenses, emergency accounts, the audit log, sharing and devices | shipped | core | R42 |
 | `people-leaving` | `operations` | When a person leaves: the order across Active Directory and Entra ID, timings, what stays signed in, mailbox, files, keys, and an administrator leaving | shipped | core | R42 |
 | `backup-and-recovery` | `operations` | Backups that restore: copies out of reach, restore tests, recovery targets, and the first day of ransomware | shipped | core | R42 |
+| `internal-tools-on-windows` | `operations` | A web tool for 5 to 50 people on one Windows PC: running as a service, sign-in, HTTPS, health and data age, alerts, updates, going back, backups and a handover | shipped | core | R43 |
+| `email-authentication` | `operations` | SPF, DKIM and DMARC under the 2026 standard, moving to reject, what Gmail, Yahoo and Outlook.com require, scanners and apps, reports and headers, DNS and mail-host moves | shipped | core | R44 |
+| `payment-fraud-and-insurance` | `operations` | The first hour after a fraudulent payment, what a US bank can recover, a payment-change rule to adopt, cyber insurance applications and claims, and the lists to keep | shipped | core | R44 |
+| `shop-floor-network` | `operations` | Old Windows machine controllers: edition and end dates, isolation, program transfer, scanning, vendor access, imaging and restore, and 911 duties for shop phones | shipped | core | R44 |
 | `excel-master` | `business-apps` | Workbooks from code: choosing openpyxl or XlsxWriter, formulas from code, cached values, validation, tables, dates, large files, checking the output | shipped | core | R16 |
 | `excel-modeling` | `business-apps` | Workbooks people use: inputs, calculations and outputs apart, named inputs, check cells and review, accessibility, formulas written by hand (XLOOKUP, LET, LAMBDA, GROUPBY, TRIMRANGE, regex), whole columns, Python in Excel's limits, and moving to and from Sheets | shipped | core | R16, R16c, R20c |
 | `office-themes-and-charts` | `business-apps` | Themes, themed charts and dark mode in Office files from code | shipped | core | R20c |
@@ -249,8 +257,12 @@ Grouped by subject; the Skill column is each module's one home.
 | `google-sheets-and-apps-script` | `business-apps` | Google Sheets workbooks people use and Apps Script: limits, named functions, `LET` and `LAMBDA`, protected ranges, Gemini in Sheets, triggers, quotas and `clasp` | shipped | core | R16c |
 | `word-documents` | `business-apps` | Generating and filling Word templates | shipped | core | R16, R16b, R20c |
 | `epicor-kinetic` | `business-apps` | BPM, BAQ, REST API v2, Functions, from public knowledge only | shipped | core | R16 |
+| `epicor-engineering-data` | `business-apps` | Epicor Kinetic as the engineering record: the method tables' key, revisions and alternates, ECO groups, `DrawNum`, attachments, jobs as snapshots, what a CAD or nesting integration writes and in what order, and how to confirm a field in your own system | shipped | core | R33 |
+| `epicor-data-and-reports` | `business-apps` | Bulk loads and their undo, report styles and data definitions, print routing, barcodes, labor and burden rates, when a job's cost is final, the monthly update test, cloud attachments, the configurator | shipped | core | R45 |
 | `solidworks-automation` | `business-apps` | VBA and C# macros, documents, drawings, sheet metal, exports | shipped | core | R16 |
 | `manufacturing-terms` | `manufacturing` | The glossary of fabrication and manufacturing terms: thirteen domains in JSON Lines, a lookup and check script, and company maps onto its IDs | shipped | standard | R33 |
+| `engineering-drawings` | `manufacturing` | Drawing standards and editions, title block and revisions, tolerances by process, ISO general tolerances, GD&T and datums, hole patterns, stack-ups, bend and weld notes, foreign prints, inch and metric, governing file, release checklist | shipped | standard | R33 |
+| `cad-to-cut` | `manufacturing` | CAD to cutting table: flat pattern, DXF units, layers and contours, file revision, nesting, ProNest settings and versions, release and first-part checks, posting back to the business system | shipped | standard | R33 |
 | `structural-and-wear-plate` | `manufacturing` | Choosing and specifying A36, A572-50, A514 and abrasion-resistant plate and its brands: strength against hardness, what a purchase order states, ISO equivalents, melt origin | shipped | standard | R34, R35 |
 | `plate-cutting-and-machining` | `manufacturing` | Plasma, oxyfuel, laser and waterjet cutting of structural and wear plate, the heat-affected edge, cut quality, and drilling and machining hard plate | shipped | standard | R33, R34 |
 | `plate-and-sheet-forming` | `manufacturing` | Press brake bending and rolling of sheet, structural and wear plate: radii and die openings, force, springback, K-factor tests, gauge thickness and galvanized coatings | shipped | standard | R33, R34, R38 |
@@ -266,6 +278,11 @@ Grouped by subject; the Skill column is each module's one home.
 | `cutting-process-settings` | `manufacturing` | Plasma and oxyfuel settings by thickness: reading cut charts, gases, pierce and edge-start limits, hole quality, thick AR preheat and postheat | shipped | standard | R39 |
 | `wire-welding` | `manufacturing` | Welding small wire to plate: joints, GTAW settings, filler, spring wire and why not to weld it, stainless care, tests and which code | shipped | standard | R39 |
 | `tool-steel-and-thick-plate-welding` | `manufacturing` | Repair welding of tool steel, welding thick AR and Hardox to 5 in, and preparing thermal-cut edges for welding | shipped | standard | R39 |
+| `fasteners-and-finishes` | `manufacturing` | Bolt grades and substitutes, reuse, preload and vibration, galvanized and plated bolts, hot-dip galvanizing after fabrication, paint and powder, stainless pickling, mixed metals | shipped | standard | R33, R38 |
+| `shop-quality` | `manufacturing` | Quality in a small shop: first piece, AS9102 and PPAP, gauges, calibration, certificates at receiving, nonconforming parts, root cause, sampling, control charts, records, ISO 9001, and what to leave out | shipped | standard | R33, R38 |
+| `machine-upkeep` | `manufacturing` | Finding faults that come and go, proving a fix by counted starts, plasma table grounding and noise, maintenance by hours, spares and records | shipped | standard | R47 |
+| `machine-safety` | `manufacturing` | Guarding by machine type, lockout, electrical approval and CE marks, noise, hexavalent chromium, hydrogen over water tables, who to call | shipped | standard | R46 |
+| `buying-machines` | `manufacturing` | Buying new or used shop machines: order terms, power, fault current, floor and air, factory and floor acceptance, payment held back | shipped | standard | R46 |
 | `linux` | `operations` | Administration and troubleshooting across distributions | shipped | standard | R15 |
 | `networking-security` | `operations` | Firewalls, segmentation, IDS, VPN, Wi-Fi, DNS | shipped | standard | R15 |
 | `docker-containers` | `operations` | Dockerfiles, Compose, hardening, registries | shipped | standard | R15 |
@@ -277,6 +294,12 @@ Grouped by subject; the Skill column is each module's one home.
 | `overrides-and-slack` | `optimization-and-scheduling` | People changing a plan, recorded and learned from; load limits, buffers and quoted dates | shipped | standard | R23d |
 | `simulation` | `optimization-and-scheduling` | Testing a planner on a simulated shop, with paired repeats and planted faults | shipped | standard | R23d |
 | `linux-gaming` | `linux-gaming` | Proton, Steam, handhelds | shipped | on request | R15, R15b |
+| `optical-drives` | `optical-discs` | Drives as hardware from Linux: identifying, settings, permissions, quality scans | shipped | on request | R49 |
+| `drive-profiles` | `optical-discs` | Testing any drive and recording what it does: a baseline script, a status for each claim, where drive data lives, and a finished example | shipped | on request | owner, R49 |
+| `drive-study` | `optical-discs` | Working out an undocumented drive: the method, risk levels, which files help, what every drive shares, and scripts that watch a speed and compare rips | shipped | on request | owner |
+| `drive-firmware` | `optical-discs` | Buying a drive, boards and rebadges, USB adapters, who can flash a drive, and the flashing programs | shipped | on request | R49 |
+| `audio-cd-ripping` | `optical-discs` | Ripping audio CDs on Linux, what each check proves, damaged discs, gaps and hidden tracks | shipped | on request | R50 |
+| `video-and-data-discs` | `optical-discs` | Imaging and rescuing discs, video tools, the law on protected ones, writing, checking and how long discs last | shipped | on request | R51 |
 | `kubernetes` | `operations` | Clusters, workloads, Pod Security, the Gateway API, Helm | shipped | on request | R15, R15b |
 | `cloud` | `operations` | Azure, AWS and Google Cloud: identity, logs, encryption, budgets, baselines | shipped | on request | R15, R15b |
 | `infrastructure-as-code` | `operations` | Terraform and OpenTofu: state, secrets, testing, scanners; Bicep not yet | shipped | on request | R15, R15b |
@@ -361,9 +384,9 @@ palettes in `visual-design`, not in `excel-master`.
    |---|---|---|---|---|
    | 1 | R15, R09, R11, R10 | `coding` with its contract, `bash-coding`, `python-coding`, `powershell-scripts`, `csharp-coding`, `javascript-coding`, `html-coding` | the six old language skills | Shipped 2026-10-26 in release 0.1.22. The six old copies are deleted |
    | 2 | R06, R06b, R07, R14, R19, R23, R28 | `testing`; `coding`'s `error-handling`; `operations`' `log-analysis`; `data`; `architecture`'s `api-patterns`; `human-factors`; `optimization-and-scheduling` | `testing-patterns`, `error-handling`, `log-parser`, `sql-craftsman`, `api-patterns`, `human-factor-audit` | Shipped 2026-11-11, except `data` and `api-patterns`, built 2026-12-03. Deleted: `testing-patterns`, `error-handling`, `log-parser` and `human-factor-audit`. `sql-craftsman` and `api-patterns` wait for the owner's word once their successors merge |
-   | 3 | R16, R11 | `coding`'s `vba-coding`; `business-apps`; `operations`' `windows-admin` | `vba-coding`, `excel-master`, `epicor-bpm`, `solidworks-automation`, `procedure-generator`, `windows-admin` | `windows-admin` shipped early, on 2026-11-11, and its old copy is deleted. `vba-coding`, `excel-master`, `epicor-kinetic` and `solidworks-automation` built on 2026-11-26, from the intake in [research/runs/2026-11-26-intake-wave-3.md](research/runs/2026-11-26-intake-wave-3.md); they merge once the owner deletes the old copies. `procedure-generator`'s successor is the private companion's `samscreen-documents` |
+   | 3 | R16, R11 | `coding`'s `vba-coding`; `business-apps`; `operations`' `windows-admin` | `vba-coding`, `excel-master`, `epicor-bpm`, `solidworks-automation`, `procedure-generator`, `windows-admin` | `windows-admin` shipped early, on 2026-11-11, and its old copy is deleted. `vba-coding`, `excel-master`, `epicor-kinetic` and `solidworks-automation` built on 2026-11-26, from the intake in [research/runs/2026-11-26-intake-wave-3.md](research/runs/2026-11-26-intake-wave-3.md); they shipped by 0.1.49. `procedure-generator`'s successor is the private companion's `samscreen-documents` |
    | 4 | R25, R13, R15, R20 | `coding`'s `go-coding`, `rust-coding`, `php-coding`, `ruby-coding`; `operations`' `docker-containers`, `linux`, `networking-security`; `visual-design` | those seven, `linux-troubleshooting`, `my-theme` once the company palette is in the private companion, and last `code-standards` | Shipped early: `docker-containers`, `linux` and `networking-security` on 2026-11-11, and `visual-design` on 2026-11-16. Deleted: `docker-containers` and `networking-security`. No deletion of `linux-troubleshooting` is recorded, and `my-theme` stays. `php-coding`, `ruby-coding`, `go-coding` and `rust-coding` shipped on 2026-12-03, from R13 and R25; the owner deletes the old `go-coding` and `rust-coding` |
-   | When needed | R15, R15b | `linux-gaming` | `linux-gaming` | Built on 2026-12-03 from R15b; merges once the owner deletes the old copy |
+   | When needed | R15, R15b | `linux-gaming` | `linux-gaming` | Shipped 2026-12-03, from R15b |
 
    The Status column is as of 2026-11-16, with each deletion as `docs/decisions.md` records it
    (2026-10-26 and 2026-11-11).
@@ -566,7 +589,7 @@ trigger.
 | `copier` template | The standard's starter files, so a new repository is set up without a session | planned | the first repository set up from this one |
 | A repository's own skills | `skillcheck --project` on a consuming repository's `.claude/skills/`, without this catalog's checks; `metadata` status `draft` as the marker for a draft, named in the summary; a warning for a skill's script no test names. Both audited repositories' steward skills asked for it (`docs/decisions.md`, 2026-11-24) | shipped | done, 2026-11-24 |
 | Sources behind a sign-in | `--verify` tells a source that wants credentials from a quote that's gone, which a repository's own skills need | planned | the next audit of either repository |
-| Reusable workflows | This repository's CI gates, callable from other repositories | planned | a second repository wants this CI: met, by the owner's answer of 2026-11-16, since the private companion runs `skillcheck` from here |
+| Reusable workflows | This repository's CI gates, callable from other repositories | planned | a third repository runs these gates. The first trigger, a second repository, was met on 2026-11-16 by the private companion, which runs `skillcheck` pinned to a release, and that has been enough (2026-12-26) |
 | `upstream-defects.md` | The standard's register of upstream defects shared across repositories | planned | the first upstream defect found |
 | Map refresh on dependency updates | Dependabot's pull requests change the lockfiles but not `bom.json` or `docs/dependencies.md`. CI's `--bom-check` fails such a pull request until a session regenerates the map in its branch before merging, as the owner chose on 2026-10-13 | shipped | done |
 | Fewest dependencies here | This repository's own dependencies and pins, in `pyproject.toml`, `package.json` and CI, held to the R21 rule | planned | the rule is in the standard |

@@ -1,0 +1,54 @@
+[
+  {
+    "query": "We released rev C of a weldment in Epicor Kinetic yesterday. Will the jobs already on the floor pick it up, and if not, how do we find and fix them?",
+    "should_trigger": true
+  },
+  {
+    "query": "What's the difference between Pull as Assembly, Plan as Assembly and a phantom BOM in Epicor, and which should I use for a welded subassembly?",
+    "should_trigger": true
+  },
+  {
+    "query": "MRP keeps making Epicor jobs with the wrong revision of a part that has three approved revisions. How does it choose?",
+    "should_trigger": true
+  },
+  {
+    "query": "I need a SOLIDWORKS add-in to push a BOM and routing into Epicor. Which business objects do I call, and in what order?",
+    "should_trigger": true
+  },
+  {
+    "query": "Which Epicor table and field holds the engineering drawing number, and how many characters fit in it?",
+    "should_trigger": true
+  },
+  {
+    "query": "We attach a PDF drawing to the part in Kinetic but it never shows up on the job. What are we doing wrong?",
+    "should_trigger": true
+  },
+  {
+    "query": "We make the same part at two plants with different routings. Should that be two revisions or alternate methods in Epicor?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can someone explain ECO groups and the Engineering Workbench? A part says it's checked out and my change isn't on new jobs",
+    "should_trigger": true
+  },
+  {
+    "query": "Write an Epicor BPM that stops a sales order from saving when the customer is on credit hold",
+    "should_trigger": false
+  },
+  {
+    "query": "Our Python script gets 401 errors from the Epicor REST API v2 even with an API key. What's missing?",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a SOLIDWORKS macro that exports the flat pattern of every sheet metal part in an assembly to DXF",
+    "should_trigger": false
+  },
+  {
+    "query": "How should I set the bend allowance for 1/4 inch AR400 on our press brake?",
+    "should_trigger": false
+  },
+  {
+    "query": "Design a SQL Server schema for parts, revisions and bills of material for a small in-house app",
+    "should_trigger": false
+  }
+]

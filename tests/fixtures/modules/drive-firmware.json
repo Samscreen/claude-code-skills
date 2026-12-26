@@ -1,0 +1,54 @@
+[
+  {
+    "query": "Which Blu-ray drive should I buy if I want to read raw sectors?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is it safe to flash OmniDrive on a BH16NS55, and how do I check the board?",
+    "should_trigger": true
+  },
+  {
+    "query": "Do I need root to flash an optical drive on Linux?",
+    "should_trigger": true
+  },
+  {
+    "query": "My USB DVD drive disappears from dmesg whenever it hits a scratched disc",
+    "should_trigger": true
+  },
+  {
+    "query": "Is Pioneer still making Blu-ray drives?",
+    "should_trigger": true
+  },
+  {
+    "query": "redumper says incompatible firmware bootstring. Can I force it?",
+    "should_trigger": true
+  },
+  {
+    "query": "The ASUS drive I ordered has a Pioneer inside. Is that normal?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I back up my drive's firmware before changing it?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I set quiet mode on my Pioneer drive from Linux?",
+    "should_trigger": false,
+    "note": "optical-drives"
+  },
+  {
+    "query": "How do we roll out a BIOS update to the office PCs?",
+    "should_trigger": false,
+    "note": "windows-admin"
+  },
+  {
+    "query": "What read offset do I use for ripping with this drive?",
+    "should_trigger": false,
+    "note": "audio-cd-ripping"
+  },
+  {
+    "query": "How do I update firmware on our network switches safely?",
+    "should_trigger": false,
+    "note": "networks"
+  }
+]

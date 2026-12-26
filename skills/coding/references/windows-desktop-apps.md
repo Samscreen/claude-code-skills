@@ -172,6 +172,8 @@ from a server needs package identity.
 
 ## Audit
 
+Severity uses the standard's status words.
+
 | Check | What to look for | Severity | Fix |
 |---|---|---|---|
 | Writes under the install folder | Paths from the `.exe`, `__file__` or the current folder | `BLOCKER` | `%LocalAppData%` |

@@ -1,0 +1,59 @@
+[
+  {
+    "query": "Our invoices keep landing in customers' junk folders. What do we need to set up for our domain?",
+    "should_trigger": true
+  },
+  {
+    "query": "Move our domain from DMARC p=none to reject without losing any invoices.",
+    "should_trigger": true
+  },
+  {
+    "query": "The copier's scan to email logs in with a password, and Microsoft says that's being turned off. What do we switch to?",
+    "should_trigger": true
+  },
+  {
+    "query": "Someone sent our staff an email that looks like it came from the boss's own address. How do we stop that?",
+    "should_trigger": true
+  },
+  {
+    "query": "We're over the SPF lookup limit with five vendors in the record. How do we fix it?",
+    "should_trigger": true
+  },
+  {
+    "query": "Do DKIM and DMARC for example.com on Microsoft 365, and give me the records and the commands to check them.",
+    "should_trigger": true
+  },
+  {
+    "query": "A customer bounced our mail with 550 5.7.515. What does it mean?",
+    "should_trigger": true
+  },
+  {
+    "query": "We're moving our DNS to another host next week. How do we keep email working?",
+    "should_trigger": true
+  },
+  {
+    "query": "Turn on MFA for everyone and stop mailboxes forwarding outside.",
+    "should_trigger": false,
+    "note": "microsoft-365-admin"
+  },
+  {
+    "query": "A supplier emailed new bank details. What do we do before we pay?",
+    "should_trigger": false,
+    "note": "payment-fraud-and-insurance"
+  },
+  {
+    "query": "Our bookkeeper quit today. What happens to their mailbox?",
+    "should_trigger": false,
+    "note": "people-leaving"
+  },
+  {
+    "query": "Put the printers and the shop machines on their own VLAN.",
+    "should_trigger": false,
+    "note": "networking-security"
+  },
+  {
+    "query": "Collect the Windows event logs from ten servers in one place.",
+    "should_trigger": false,
+    "note": "log-analysis"
+  }
+]

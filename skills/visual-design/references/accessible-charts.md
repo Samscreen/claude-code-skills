@@ -67,14 +67,14 @@ A visible heading, the chart, the finding, and the table folded under it:
 </figure>
 ```
 
-The chart takes its name from the same words. In ECharts:
+The chart takes its name from the heading, so the finding isn't heard twice. In ECharts:
 
 ```js
 const chart = echarts.init(document.getElementById("scrap-chart"), null, { renderer: "svg" });
 chart.setOption({
   aria: {
     enabled: true,
-    label: { description: document.getElementById("scrap-text").textContent.trim() },
+    label: { description: document.getElementById("scrap-title").textContent.trim() },
     decal: { show: true },
   },
   xAxis: { type: "category", data: ["January", "February", "March"] },
@@ -116,7 +116,7 @@ tree. No screen reader was run.
 - **"Bar chart showing scrap by month" as the whole alternative.** That's level 1, the kind blind
   readers ranked among the least useful.
 - **One sentence as title, alternative and caption.** It's heard three times, without numbers.
-- **Hiding the table from sighted readers.** People with low vision want it as well.
+- **Hiding the table from sighted readers.** People with low vision want it.
 
 ## Audit
 
@@ -154,8 +154,7 @@ Severity uses the standard's status words.
 - **The reason:** 30 blind and 90 sighted readers ranked descriptions at four levels. The blind
   readers put levels 2 and 3 on top. The sighted readers preferred 3 and 4, so an author's own
   taste misleads here (fact `ac-levels`).
-- **What others do, and why:** a common habit starts with the chart type and axes, which is easy
-  to check.
+- **What others do, and why:** many start with the chart type and axes, which is easy to check.
 - **What it costs:** someone, or a tested function, has to look at the data.
 - **When to choose differently:** when your own readers say so. The study ranked sentences and
   didn't measure understanding.

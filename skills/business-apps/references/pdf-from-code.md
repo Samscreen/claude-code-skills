@@ -13,8 +13,8 @@ Nothing here was opened in Word or Acrobat. The results are our own runs on 2026
 
 ## Rules
 
-1. **Decide first whether it should be a PDF.** An accessible web page reflows and needs no
-   checker of its own. Make a PDF for printing, signing, filing or sending.
+1. **Decide first whether it should be a PDF.** An accessible web page reflows, and needs no
+   second set of tags to check. Make a PDF for printing, signing, filing or sending.
 2. **Turn tags on yourself, by name, and check that they're there.** Defaults differ between
    programs that share an engine: Chrome's command line tags, and Playwright doesn't (fact
    `pdf-playwright`).

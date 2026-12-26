@@ -26,7 +26,6 @@ fixes is the project-bootstrap-and-audit standard's *Language toolchains*; Pytho
 
 ### New in 3.15
 
-<!-- example: unchecked, lazy import is a syntax error on the Python that checks these examples; this block was run on 3.15 -->
 ```python
 lazy import json
 from collections.abc import Mapping

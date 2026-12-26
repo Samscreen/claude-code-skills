@@ -1,0 +1,54 @@
+[
+  {
+    "query": "We're buying a new CNC mill. What should the purchase order say besides the price?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I run an acceptance test on a new press brake before I pay the balance?",
+    "should_trigger": true
+  },
+  {
+    "query": "What is SCCR and do I need to give our fault current to the machine builder?",
+    "should_trigger": true
+  },
+  {
+    "query": "How thick does the floor need to be for a press brake?",
+    "should_trigger": true
+  },
+  {
+    "query": "What should I check before buying a used plasma table?",
+    "should_trigger": true
+  },
+  {
+    "query": "How much of the payment should we hold back until the machine is accepted?",
+    "should_trigger": true
+  },
+  {
+    "query": "The seller wants the warranty to start at shipment. Is that normal?",
+    "should_trigger": true
+  },
+  {
+    "query": "What documents and backups should come with a new CNC machine?",
+    "should_trigger": true
+  },
+  {
+    "query": "What should a purchase order for AR400 plate say?",
+    "should_trigger": false,
+    "note": "buying-machines"
+  },
+  {
+    "query": "Should we buy or build our scheduling software?",
+    "should_trigger": false,
+    "note": "buying-machines"
+  },
+  {
+    "query": "How do I enter a purchase order in Epicor Kinetic with DMT?",
+    "should_trigger": false,
+    "note": "buying-machines"
+  },
+  {
+    "query": "Which laptop should we buy for running SOLIDWORKS?",
+    "should_trigger": false,
+    "note": "buying-machines"
+  }
+]

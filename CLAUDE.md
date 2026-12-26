@@ -6,7 +6,7 @@ sync, but `skillOverrides` in `.claude/settings.json` hides a synced skill, trie
 2026-10-15. Where one disagrees with a file under `skills/`, the file here is the one being
 worked on.
 
-`.claude/settings.json` turns off both plugins' copies of this repository's own skills, and the
+`.claude/settings.json` turns off every catalog plugin's copies of this repository's own skills, and the
 synced copies of `git-workflows` and `project-bootstrap-and-audit`. It also applies the owner's
 exclusion list in `skills/project-bootstrap-and-audit/assets/`, which turns off the retired
 `markdown-standards` (`house-style` replaces it), `skill-orchestrator`, `skill-stress-tester`

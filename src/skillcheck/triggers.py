@@ -175,7 +175,7 @@ def tries(root: Path, names: Iterable[str] = ()) -> str:
     lines = [
         "# Requests to try on claude.ai",
         "",
-        "Try each in a new chat, with this repository's skills uploaded and turned on.",
+        "Try each in a new chat, with this repository's plugins installed.",
         "",
         "| Skill or module | Request | A pass |",
         "|---|---|---|",

@@ -81,15 +81,14 @@ THEME_PART = re.compile(r"(xl|ppt|word)/theme/theme1\.xml")
 
 def replace_theme(source: str, target: str, theme: bytes) -> None:
     """Copy an .xlsx, .pptx or .docx with its first theme part swapped for theme."""
-    found = 0
-    with zipfile.ZipFile(source) as old, zipfile.ZipFile(target, "w", zipfile.ZIP_DEFLATED) as new:
-        for item in old.infolist():
-            data = old.read(item.filename)
-            if THEME_PART.fullmatch(item.filename):
-                data, found = theme, found + 1
-            new.writestr(item, data)
-    if found != 1:
-        raise ValueError(f"{source}: {found} theme parts, expected 1")
+    with zipfile.ZipFile(source) as old:
+        found = sum(bool(THEME_PART.fullmatch(name)) for name in old.namelist())
+        if found != 1:
+            raise ValueError(f"{source}: {found} theme parts, expected 1")
+        with zipfile.ZipFile(target, "w", zipfile.ZIP_DEFLATED) as new:
+            for item in old.infolist():
+                part = THEME_PART.fullmatch(item.filename)
+                new.writestr(item, theme if part else old.read(item.filename))
 ```
 
 A deck has a theme per master, notes included, so one with several masters needs each replaced.
@@ -111,8 +110,10 @@ import xlsxwriter
 from xlsxwriter.color import Color
 
 
-def scrap_report(path: str, theme_path: str, rows: list[tuple[str, int, int]], finding: str) -> None:
-    """rows: (month, made, scrapped). finding: the chart's one-sentence text alternative."""
+def scrap_report(path: str, theme_path: str, rows: list[tuple[str, int, int]], title: str,
+                 finding: str) -> None:
+    """rows: (month, made, scrapped). title: a few words. finding: the text alternative, one or two
+    sentences with the numbers."""
     book = xlsxwriter.Workbook(path, {"default_format_properties": {
         "font_name": "Verdana", "font_size": 11, "font_scheme": "minor"}})
     book.use_custom_theme(theme_path)
@@ -130,7 +131,7 @@ def scrap_report(path: str, theme_path: str, rows: list[tuple[str, int, int]], f
             "values": ["Scrap", 1, column, last, column],
             "fill": {"color": Color.theme(accent, 0)},
         })
-    chart.set_title({"name": finding})
+    chart.set_title({"name": title})
     sheet.insert_chart("E2", chart, {"description": finding})
     book.close()
 ```

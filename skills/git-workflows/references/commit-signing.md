@@ -25,7 +25,7 @@ and provenance are `releases-and-versions`', and what rewriting history does to 
 ### Setting up SSH signing
 
 ```bash
-ssh-keygen -t ed25519 -f ~/.ssh/signing -C "dev@example.com"
+ssh-keygen -t rsa -b 3072 -f ~/.ssh/signing -C "dev@example.com"
 git config --global gpg.format ssh
 git config --global user.signingkey ~/.ssh/signing.pub
 git config --global commit.gpgsign true
@@ -35,7 +35,9 @@ echo "dev@example.com $(cut -d' ' -f1,2 ~/.ssh/signing.pub)" >> ~/.ssh/allowed_s
 git config --global gpg.ssh.allowedSignersFile ~/.ssh/allowed_signers
 ```
 
-Give the key a passphrase, and let `ssh-agent` hold it. Then add `signing.pub` on GitHub, under *SSH and
+RSA-3072 is the security skill's stopgap until Git hosts take a post-quantum key; an Ed25519 key you
+already sign with can stay, listed to be replaced. Give the key a passphrase, and let `ssh-agent`
+hold it. Then add `signing.pub` on GitHub, under *SSH and
 GPG keys*, with the type *Signing key*. The address on the commit must be one GitHub has verified for
 the account.
 

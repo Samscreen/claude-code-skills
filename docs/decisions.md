@@ -6,6 +6,238 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-26 — `optical-discs` can study a drive nobody has documented
+
+- **Asked, by the owner (2026-12-26):** keep the method of a finished drive study, because "what if we need to do this
+  again on the same drive, or more importantly, on a different one. we want to know the methodology and testing and
+  what they did". They had also asked to keep how each file helped, without its name.
+- **Built:** `drive-study`, with the order to work in, the files, the risk levels and the mistakes; `compare_reads.py`; and
+  `--watch` in `drive_baseline.py`, for the study's first open question.
+- **Our own error, fixed:** two quiet modes had been filed as one, because they declared the same speed and matched in reads
+  of five seconds. Whole rips showed them apart. The new rule is to compare settings on the job that matters.
+- **Checked:** the study's figures were recomputed from its data, and each outside fact was found again at its source. The
+  baseline script read the drive's recorded replies and named all 36 features. The comparison script rebuilt a right copy
+  from three wrong FLAC files made for the test. `--watch` ran on Linux 6.8 in QEMU, as an ordinary user, but on no real
+  drive yet.
+- **Left out:** the raw logs, times of use, the disc's checksums, commands known only from the maker's program, counts from
+  older records that could be searched for, and whose drive it was. The owner keeps those privately.
+- **Homes considered:** `drive-profiles`, which would have gone over the 16,000-character limit; `optical-drives`, with
+  3,500 characters of room; and `testing`'s `acceptance-runs`, about a person's test runs, not how to learn a device.
+- **Released as 0.1.78.** No mutation run: nothing under `src/skillcheck/core/` changed.
+
+## 2026-12-26 — Shop machines, document search, and a damaged disc read two ways
+
+- **Asked, by the owner (2026-12-26):** take in the research results R46 to R51 and get "everything completely up to date".
+  R49 to R51 shipped earlier; this takes in R46, R47 and R48, and the owner's new test of their drive.
+- **Built:** `document-search` in `data`, with a tested script; `machine-upkeep`, `machine-safety` and `buying-machines`
+  in `manufacturing`. The three reports are filed with their verification tables.
+- **Two safety errors in R46, kept out:** it quoted a 2003 OSHA memo as the 2004 letter that withdrew it, so it had
+  laser guards on press brakes ruled out; and it gave a peak noise reading as an average.
+- **Advice of ours that a test proved wrong:** `audio-cd-ripping` said to re-read slower and to trust agreeing reads.
+  On one damaged disc in one drive, each speed was right for one track and wrong for the other, and one second
+  of audio came back the same wrong way in 11 reads of 12. It's reported as one disc and one drive, not a rule about drives.
+- **Homes considered:** for `document-search`, `agent-engineering` (about agents, and this is a search index first) and
+  `operations`; for the machines, `operations` (servers and networks) and `shop-quality` (about parts), then one
+  module for buying and safety, over the 16,000-character limit. Someone asking about a guard isn't buying, so the split
+  is by question. The new test files and research files go where every other one does.
+- **A script, not pages of code:** `document-search` was over the limit with its code inline, and running that code found
+  faults that reading it hadn't: a search that found nothing until triggers were added, and a quote check that passed
+  `55 N-m` inside `155 N-m`.
+- **Left out:** the disc's title, its identifiers and whose drive it was; a figure from a supplier document marked confidential; and
+  makers' claims seen only in unofficial copies.
+- **Released as 0.1.77.** No mutation run: nothing under `src/skillcheck/core/` changed.
+
+## 2026-12-26 — `optical-discs` can profile any drive
+
+- **Asked, by the owner (2026-12-26):** look at what other people and software say; "if we know its wrong for our
+  drive, note it for future reference but done use it, but if its unknown, leave it open and noted"; and do for "just
+  about any optical drive" what was done for theirs.
+- **Built:** `drive-profiles`, with four statuses (measured, reported, wrong here, unknown), the tests by risk, who
+  already knows what, and a finished example. The drive's own declaration counts as `reported`, since a drive can
+  declare what it doesn't do.
+- **The script:** `drive_baseline.py` sends only commands on a list of nine that read or ask, and opens `/dev/srN`
+  read-only, so the kernel's filter is a second guard. It's tested in `tests/test_drive_baseline.py`, and was run on
+  Linux 6.8 in QEMU against its emulated drive, with a disc, with none, and as an ordinary user. No real drive has run
+  it. The emulator showed three faults the first tests had missed: padding read as features, a second run replacing a
+  filled-in profile, and a timed read running off the end of a disc.
+- **What's public about the example drive:** its model, firmware, controller tag and results, as the owner allowed on
+  2026-12-26 ("model is probably fine for public, but nothing specific to trace to me"). Serial, counters, dates of use
+  and one findable figure are left out.
+- **Homes considered:** `optical-drives`, with 2,800 characters of room; `testing`'s `acceptance-runs`, about a
+  person's test runs, not drives; a module for each maker, when most makers would have a line. The example is an asset,
+  in the form the script writes, so the next profile sits beside it.
+- **Released as 0.1.76.** No mutation run: nothing under `src/skillcheck/core/` changed.
+
+## 2026-12-26 — `optical-discs` covers ripping, copying and firmware
+
+- **Asked, by the owner (2026-12-26):** optical disc "hardware/firmware/software options, how to use them, what they are
+  and do, how to change them", from an open-source view, audio ripping and DVD copying among them.
+- **Built:** `audio-cd-ripping` from R50, `video-and-data-discs` from R51 and `drive-firmware` from R49, each claim that
+  reached a module checked at its source. The three reports are filed with their verification tables.
+- **Homes considered:** one module for all discs, over the 16,000-character limit; firmware left in `optical-drives`,
+  which had 34 characters of room; `operations`' `backup-and-recovery`, about servers, not discs. The new research files
+  go in `research/runs/`, the one place for results.
+- **A safety error corrected:** `optical-drives` gave the kernel's command filter as covering both of a drive's device
+  files. R49 said otherwise, and `sg.c` in Linux 7.0, 7.1, 7.2 and `master` shows that a read-write open of `/dev/sgN`
+  skips it. The first version had read only the filter's own file.
+- **Copying protected discs:** the module names the programs and the law, and gives no steps for getting past
+  protection.
+- **Left out of the filed R50:** three mentions of a fork this repository doesn't name, marked where they were.
+- **Released as 0.1.75.** No mutation run: nothing under `src/skillcheck/core/` changed.
+
+## 2026-12-26 — `cyanrip` may be named here
+
+- **Asked, by the owner (2026-12-26):** "yes you can name cyanrip", so that the coming guide to ripping audio CDs can
+  name it. It's a public ripper, and leaving it out would leave a gap in any list of Linux rippers.
+- **Done:** its hash is off `.github/private-names.sha256`. The other names stay withheld.
+- **The limit:** the guide links the upstream project, `cyanreg/cyanrip`, as a tool and a source. A fork, or a
+  repository a skill ran on, still goes unnamed.
+
+## 2026-12-26 — `optical-drives` claims less from one drive's tests
+
+- **Reported, by the drive's tester (2026-12-26),** from the test logs: "decided its speed state" was too strong, and
+  8.6x was timed on 7 of 8 loads. Both were checked against the logs and are right.
+- **Changed:** the page says the mode matched the speed in 14 loads, that older records break the pattern, and that a
+  change with the disc in isn't settled. The same logs show no saved mode was taken through a power cut, so it says
+  that too.
+- **Why it slipped:** the first draft turned a match in every trial into a cause, against the module's own last step.
+- **Released as 0.1.74.** No mutation run: nothing under `src/skillcheck/core/` changed.
+
+## 2026-12-26 — `optical-discs` starts with its drives module
+
+- **Asked, by the owner (2026-12-26):** a skill on optical disc hardware, firmware and software, chiefly from
+  Linux; then a long reference on one drive, with "keep my drive details private, but you can leave
+  methedology and types and testing public", and "model is probably fine for public, but nothing
+  specific to trace to me".
+- **Built:** a new skill, `optical-discs`, in the `personal` plugin, with `optical-drives`. It holds the
+  method, how to test a drive, and what one model did under one firmware version, marked "seen once". Left out:
+  the serial number, usage counters, dates and times, the computer, and its fault history.
+- **This changes** the entry below that had optical discs wait for R49 to R51. The part on drives had measured
+  data and primary sources enough; firmware advice stops at each project's own warnings until R49 returns. Ripping
+  audio CDs and copying DVD, Blu-ray and data discs still wait for R50 and R51.
+- **Homes considered:** `operations`' `linux`, about a host rather than a device, and `linux-gaming`, whose requests
+  are games. Neither would load for these requests. The method for a script that drives a device also went to
+  `testing`'s `acceptance-runs`, one rule.
+- **Checked at the source:** the kernel's command list, its capability check, udev's tray lock, sg3_utils,
+  QPxTool, `pioneer-optical` (MIT), OmniDrive, freemkv and Pioneer's page. The settings bytes are published by two
+  open projects; what was read out of a maker's program, and published nowhere else, is left out.
+- **Corrected on the way:** QPxTool's maintained fork does scan some LG drives, which R49's prompt denies.
+- **Not verified:** no command ran on a drive from here. The owner's tests ran the two Quiet Mode commands, the
+  second through a script rather than `sg_raw`.
+- **Released as 0.1.73.** No mutation run: nothing under `src/skillcheck/core/` changed.
+
+## 2026-12-26 — A test a person runs keeps to one folder under Downloads
+
+- **Asked, by the owner (2026-12-26):** "for any tests you or any other repo want me to do, do not just dump
+  the test file into "home" on bazzite and similar on windows. put in downloads and a "output-x" folder or
+  whatever where x is what we are testing".
+- **Done:** rule 7 of the `testing` skill, on its first page, so it reaches every repository's sessions
+  whichever module they read, and a line in `AGENTS.md`. The skill's description now names tests a person
+  runs.
+- **Homes considered:** `acceptance-runs`, read only for unattended runs; `bash-coding` and
+  `powershell-scripts`, which a one-line test never opens.
+- **Released as 0.1.72.** No mutation run: nothing under `src/skillcheck/core/` changed.
+
+## 2026-12-26 — R43, R44 and R45 taken in: five modules, and prompts for optical discs
+
+- **Asked, by the owner (2026-12-26):** "why dont you use these 3, get everything completely up to date up to
+  speed, look for gaps, prepare for the next round of research", with a new subject: optical disc
+  hardware, firmware and software, chiefly from Linux.
+- **Built:** in `operations`, `internal-tools-on-windows` from R43, and `email-authentication`,
+  `payment-fraud-and-insurance` and `shop-floor-network` from R44; in `business-apps`,
+  `epicor-data-and-reports` from R45. Each passed the authoring review.
+- **Homes considered:** `microsoft-365-admin`, `windows-admin`, `networking-security`,
+  `people-leaving`, `log-analysis`, `careful-rollout`, `windows-desktop-apps`, `epicor-kinetic` and
+  `epicor-engineering-data`. Each is close to its size limit or answers another kind of request. The runs
+  and prompts have one place, `research/`.
+- **What the reports had wrong** is in each run's table. The main ones:
+  - The DMARC standard asks for at least a month at each step, not 2 to 4 weeks, and for DKIM at reject.
+  - Azure's email service, still suggested for sending outside, ends 2028-09-30.
+  - Enterprise LTSC 2021 does have paid updates after 2027-01-12, and Windows 7 doesn't need SMBv1.
+  - Kinetic's actual labor cost isn't always at the employee's rate: it depends on how labor is entered.
+  - Kinetic's copied report data definitions don't survive an update by design. A copy goes stale.
+- **Not verified,** and said in the modules or tables: nothing in `internal-tools-on-windows` ran on
+  Windows; two Exchange Team posts disagree on whether administrators can turn SMTP passwords back on;
+  Outlook.com's treatment of small senders; the court papers in one insurance case; and Kinetic on a
+  live system, where nearly every source is a user forum.
+- **Two links removed from R45,** in its filed copy: they led to document-sharing sites.
+- **Optical discs wait for their research,** R49 to R51, because wrong firmware advice can ruin a
+  drive. The likely home is a new skill in the `personal` plugin.
+- **No mutation run:** nothing under `src/skillcheck/core/` changed. **Trigger tests** are run by hand only,
+  and weren't.
+- **Released as 0.1.71.**
+
+## 2026-12-26 — Six modules built from the gaps list, and ISO's website no longer quoted
+
+- **Asked, by the owner (2026-12-26):** "yes, build the six modules and give me the research prompts". The
+  six came from a check of what was missing or thin. The prompts are R43, R44 and R45.
+- **Built:** the skill `research-and-decisions` with `checking-and-deciding`, from our own runs and the
+  studies it cites; and from R33 and R38, `engineering-drawings`, `cad-to-cut`, `fasteners-and-finishes`
+  and `shop-quality` in `manufacturing`, and `epicor-engineering-data` in `business-apps`. Each passed
+  the authoring review.
+- **Homes considered:** `project-bootstrap-and-audit`, `architecture`'s `architecture-and-design` and
+  `human-factors` for the new skill: each starts from a repository or a system, and a question about a
+  vendor's claim has neither. For the rest, `solidworks-automation` (code, not files for a table),
+  `plate-cutting-and-machining`, `welding-procedures`, `structural-and-wear-plate`,
+  `manufacturing-terms` and `epicor-kinetic`, which were full or answer another kind of request.
+- **What the filed research had wrong** is in each run's table. The main ones: the current structural bolt
+  standard is F3125-26; planning by revision in Kinetic is a separate license, and MRP uses only the
+  alternate method a site names as primary; and a small shop needn't balloon every dimension each setup.
+- **Not verified,** and said in the modules: how ProNest reads `$INSUNITS`, its open-contour tolerance and
+  prices; the text of paid standards; the DXF check on a real CAD export; and everything about Kinetic on
+  a live system, where most sources are forum posts. The length of `DrawNum` is disputed, 20 or 25.
+- **ISO's website isn't quoted from now on.** A notice on its catalog pages, read on
+  2026-12-26, bars using ISO's content with AI tools without its written permission. This stands beside
+  the 2026-12-09 entry's rule on ASTM's store. Five facts in the new modules and
+  ten older ones moved to a standards shop, a registrar, a maker or a paper. The glossary's definitions are
+  our own words, so its entries that link to an ISO page as their source stay, as do the dated runs. Checking a
+  new edition on ISO's site by eye is still fine; the fact then cites a source that allows it.
+- **AISC's draft code** was read once, and a second read was refused, so the module makes its two points
+  without citing it.
+- **No mutation run:** nothing under `src/skillcheck/core/` changed. **Trigger tests** are run by hand only,
+  and weren't.
+- **Released as 0.1.70.**
+
+## 2026-12-26 — Checked against our own standard: 23 findings here, and 34 in the modules
+
+- **Asked, by the owner (2026-12-26):** "recursively check yourself both public and private against
+  yourself", then fix what can be fixed without them and say what's needed from them. So the audit's two
+  waits weren't taken: each finding was fixed or listed here.
+- **The re-check against the standard, v0.52.3,** which is the one the README asks for at least every three
+  months, at `9c76a42`, tier T3. Six dimensions `OK`, two `DRIFT` (agent configuration, documentation) and
+  two `GAP` (testing, enforcement). No `BLOCKER`. Defects planted one at a time each failed the check that
+  guards them, but for the ones fixed below.
+- **The modules, read against each other:** eleven that would mislead, sixteen out of step, seven nits,
+  and eight quotes too weak to show their claim. One of those, `frm-required-color`, still has no
+  quote, since the paper isn't free to read. Each was checked at its source before it was changed. The
+  worst were a rule that let acetylene pass 15 psig unmentioned, a one-day wait for cracks that take two or
+  more, and a column rename that never copied the old rows.
+- **Checks added:** an empty section, a hidden character in `.claude-plugin/`, plugins left on in the
+  settings, an empty page or unknown character set under `--verify`, and a `pwsh` that crashes. Sixteen
+  tests, 946 in all, 100% coverage.
+- **The weekly fact check would have been cut off soon.** It took 10 minutes for 1,792 sources, then 14 to
+  17 for 1,902, against a limit of 20, and there are about 2,700 now. The limit is 60. Reading several
+  sites at once is the next step if it passes 40.
+- **Left as they are:**
+  - `AGENTS.md`'s "A merge ships" sits in the merge rules, which only the owner changes. It's true of an
+    account that added this repository itself; the steward file and the withdrawal guide now say how the
+    organization's copy differs.
+  - `docs/decisions.md` has regrown to about 4,500 lines. Its next split to `archive` waits for the
+    end of the quarter.
+  - Older commits that added Markdown without naming the homes considered: history isn't rewritten.
+  - No checker reads the C#, JavaScript, SQL, Go and other examples: `--examples` covers Python, data
+    files, shell, PowerShell and C, and the authoring guide now says the rest are run by hand.
+  - `versioning-and-releases` overlaps `releases-and-versions`. A rename is a breaking change, so it waits
+    for the next change that needs one.
+- **Found missing, and not written here:** getting, renewing and watching a public server certificate. It
+  goes on the next research list.
+- **The mutation run,** as the 2026-11-16 entry sets it up, on the three changed files in
+  `src/skillcheck/core/`: `checks.py`, `facts.py` and `modules.py`. mutmut 3.8.1 made 2,312 mutants:
+  2,210 killed, 3 timed out, 1 crashed the test run and 98 survived. None is a missing test: 97 are in
+  classes that entry lists, and the new one, in `fetch_text`, misspells the default character set, which
+  the new fallback turns back into UTF-8.
+- **Released as 0.1.69.**
+
 ## 2026-12-26 — R42, R29c, R20c, R30c and R23d taken in: fifteen modules, and what the reports got wrong
 
 - **Asked, by the owner (2026-12-26):** they ran the five prompts on claude.ai and attached the

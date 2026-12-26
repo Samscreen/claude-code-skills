@@ -6,7 +6,7 @@ appointments, translated messages and plurals, right-to-left layouts, and choosi
 internationalization library.
 
 Untrusted text, look-alikes and which form to compare are `input-handling`'s. Python's
-own time zone calls are `python-coding`'s; CSS and HTML beyond direction are `css-coding`'s and
+own time zone calls are `python-coding`'s; CSS and HTML beyond direction are
 `html-coding`'s. Reading order and language tags for screen readers are `accessibility`'s.
 
 ## Rules

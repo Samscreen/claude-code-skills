@@ -59,7 +59,6 @@ It helps, but doesn't replace steps 2 to 4.
 
 The commands, first as a preview. Read the output, set `WhatIf` to `$false`, and run them again:
 
-<!-- example: unchecked, pwsh isn't installed where this was written; each cmdlet and parameter was checked on its Microsoft Learn page -->
 ```powershell
 $sam = 'jdoe'; $upn = 'jdoe@example.com'
 $preview = @{ WhatIf = $true }
@@ -113,8 +112,10 @@ For a hostile leaver, don't wait 10 hours. Close their open sessions on each fil
   `Set-RemoteMailbox -Type Shared` on-premises and `Set-Mailbox -Type Shared` online (fact
   `leave-hybrid`).
 - **Look for forwarding before you hand it over.** Inbox rules survive the conversion.
-- **Copy the OneDrive files someone needs** within 30 days of deleting the account (fact
-  `leave-files`). A copy keeps only each file's latest version.
+- **Copy the OneDrive files someone needs before you remove the license,** or within 60 days of it.
+  Unlicensed, a OneDrive turns read-only at 60 days and is archived at 93, out of everyone's reach
+  until you pay, even while the blocked account exists (fact `leave-onedrive-unlicensed`). Delete
+  the account and the default is 30 days (fact `leave-files`).
 - **Set a hold before removing a license** where the law or a dispute needs the mail. A held mailbox
   needs Exchange Online Plan 2, or Plan 1 with archiving.
 - **Don't move the disabled account to an OU outside the sync's scope.** That deletes the cloud
@@ -147,9 +148,9 @@ forwarding, scheduled tasks, and backup jobs that quietly stopped.
 - **Resetting the password without revoking sessions.** The phone may keep its session (fact
   `leave-revoke`).
 - **Deleting the account to save a license.** A shared mailbox and any forwarding go with it.
-- **Wiping the laptop first.** The evidence and the only copy of some files are gone.
-- **Leaving the administrator to disable themselves,** or to hand over the last admin password.
-- **Forgetting the shared passwords:** the website, the bank portal, the alarm.
+- **Wiping the laptop first.** Evidence and files go with it.
+- **Leaving the administrator to disable themselves.**
+- **Forgetting the shared passwords.**
 
 ## Audit
 
@@ -169,12 +170,10 @@ Severity uses the standard's status words.
 
 - **The reason for the order:** the on-premises directory wins in a synced setup, so it goes first
   or it undoes the rest. Revoking comes after blocking, or the app signs in again.
-- **What others do:** disable the account and call it done. That stops new sign-ins, and leaves
-  sessions, tickets, devices and shared passwords.
-- **What it costs:** about an hour a person, and a list kept current. Shared passwords cost most,
-  which is a good reason to have fewer.
-- **When to choose differently:** a friendly leaver with notice needs the same steps, at the end of
-  the last day, and a handover first. A contractor who was a guest is removed as a guest.
+- **What others do:** disable the account. That leaves sessions, devices and shared passwords.
+- **What it costs:** about an hour a person, and a list kept current.
+- **When to choose differently:** a friendly leaver needs the same steps at the end of the last day,
+  and a handover first.
 
 ## Facts
 
@@ -194,6 +193,7 @@ Severity uses the standard's status words.
 | `leave-shared` | A shared mailbox: 50 GB unlicensed, and the old password still works | [Convert a mailbox](https://learn.microsoft.com/en-us/microsoft-365/admin/email/convert-user-mailbox-to-shared-mailbox) | "Without a license, shared mailboxes are limited to 50 GB." and "the original username and password will continue to work on the shared mailbox" | 2026-12-26 | 2027-06-26 |
 | `leave-hybrid` | A sync can undo a cloud-only conversion | [Exchange troubleshooting](https://learn.microsoft.com/en-us/exchange/troubleshoot/user-and-shared-mailboxes/shared-mailboxes-unexpectedly-converted-to-user-mailboxes) | "Permanent loss of the mailbox contents can occur if these steps aren't completed within 30 days" | 2026-12-26 | 2027-12-26 |
 | `leave-files` | OneDrive files stay 30 days after deletion by default | [Microsoft 365 admin, step 5](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/remove-former-employee-step-5) | "you have 30 days by default to access the former user's OneDrive data" | 2026-12-26 | 2027-06-26 |
+| `leave-onedrive-unlicensed` | An unlicensed OneDrive turns read-only, then is archived; unpaid for 365 days, it may be deleted | [Microsoft Learn](https://learn.microsoft.com/en-us/sharepoint/unlicensed-onedrive-accounts) | "read-only mode after 60 unlicensed days and archived after 93 unlicensed days" | 2026-12-26 | 2027-06-26 |
 | `leave-krbtgt` | Wait between the two `krbtgt` resets | [krbtgt](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-reset-the-krbtgt-password) | "You must wait 10 hours between password resets." | 2026-12-26 | 2027-12-26 |
 
 ## Sources

@@ -6,6 +6,214 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.78] - 2026-12-26
+
+### Added
+
+- `optical-discs`' `drive-study`: how to work out an undocumented drive. It has the order to work in, what every drive
+  shares and what each maker changes, which files to ask for and what each one gave, five levels of risk, what a script
+  needs before it changes a setting, and the mistakes one full study made.
+- `optical-discs`' `scripts/compare_reads.py`: compares several rips of one track, names each second that differs, and
+  says whether some mix of them reaches a trusted checksum.
+- `drive_baseline.py --watch MINUTES`: reads one part of a disc and logs the speed every ten seconds, to show a drive that
+  speeds up or slows down later. It still changes nothing.
+- `drive_baseline.py` names 13 more features, so it now names all 36 that one Blu-ray writer lists.
+
+### Changed
+
+- The steps for studying an undocumented drive moved from `drive-profiles` to `drive-study`.
+
+### Fixed
+
+- `optical-drives` treated Pioneer's quiet and persistent quiet modes as one. Both declare 40x, but persistent quiet ripped
+  at about 2x, and older rips that declared 40x ran at 6x to 8x. Equal declared speeds are no longer taken as equal modes.
+- `optical-drives` now says that QPxTool's error scan of a Pioneer drive sends `3B`, the command that also writes firmware.
+- The serial number also hides in hex in a saved features reply. The masking rule now covers both forms.
+
+## [0.1.77] - 2026-12-26
+
+### Added
+
+- `data`'s `document-search`: finding the right page in a pile of manuals and procedures, and answering from it with a
+  quote that's checked. Plain word search first, part numbers kept whole, old revisions kept out, and how to test it.
+- `data`'s `scripts/document_index.py`: builds and searches such an index in SQLite, and checks that a quote is on its
+  page.
+- `manufacturing`'s `machine-upkeep`: finding a fault that comes and goes, how many clean starts prove a fix, grounding
+  and noise on a plasma table, and maintenance by hours.
+- `manufacturing`'s `machine-safety`: which guarding rule fits which machine, lockout, electrical approval, noise,
+  chromium and hydrogen, before a machine runs.
+- `manufacturing`'s `buying-machines`: what the order says, what the building needs, and testing before the last payment.
+- The example drive profile has a damaged disc's results: 24 rips of two tracks at two read speeds.
+
+### Fixed
+
+- `audio-cd-ripping` told you to read a damaged track again slower, and to trust reads that agree. In the 24 rips, one
+  track came out right only at the slower speed and the other only at the faster, and the slower speed gave one second of
+  audio the same wrong way 11 times in 12. It now says to try both speeds and never settle a track by majority.
+
+## [0.1.76] - 2026-12-26
+
+### Added
+
+- `optical-discs`' `drive-profiles`: how to test any optical drive and record what it does. Each claim is measured,
+  reported, wrong here or unknown, so another owner's word is never mistaken for a test. It says which test settles
+  which question, where drive data lives and how far to trust it, and what open software can set for each maker.
+- `optical-discs`' `scripts/drive_baseline.py`: a read-only script for Linux that records what a drive declares, times
+  a disc at three places and starts a profile. It masks the serial number and changes no setting.
+- A finished example profile, of a Pioneer BDR-209D on firmware 1.51.
+
+### Changed
+
+- `optical-drives`' steps for studying an undocumented drive moved to `drive-profiles`.
+
+## [0.1.75] - 2026-12-26
+
+### Added
+
+- `optical-discs` covers discs as well as drives, in three modules:
+  - `audio-cd-ripping`: ripping audio CDs on Linux, what AccurateRip, the CUETools database, C2 and logs each prove,
+    damaged discs, gaps, hidden tracks and what to keep.
+  - `video-and-data-discs`: saving, rescuing, writing and checking DVD, Blu-ray and data discs, how long discs last,
+    and what the law says about protected ones in the US, the UK and Canada.
+  - `drive-firmware`: buying a drive, boards and rebadges, USB adapters, and the flashing programs.
+- Research R49, R50 and R51, filed with what each claim was checked against.
+
+### Changed
+
+- `optical-drives`' firmware section moved to `drive-firmware`.
+
+### Fixed
+
+- `optical-drives` said Linux lets only root send a drive its firmware command. That's true through `/dev/srN` alone:
+  through `/dev/sgN`, opened for writing, any command goes, and a desktop gives the logged-in user that access.
+
+## [0.1.74] - 2026-12-26
+
+### Changed
+
+- `optical-discs`' `optical-drives` no longer says whose drive its "seen once" lines came from.
+
+### Fixed
+
+- `optical-drives` said Pioneer's Quiet Mode at load decides the drive's speed, and that a later change does nothing.
+  The tests show only that the two matched in 14 loads. It also says now that one of the 14 wasn't timed, and that
+  whether a saved mode outlasts a power cut wasn't tested.
+
+## [0.1.73] - 2026-12-26
+
+### Added
+
+- `optical-discs`, a new skill in the `personal` plugin, with its module `optical-drives`: finding out what a
+  CD, DVD or Blu-ray drive is and does from Linux, its speed and noise settings, which commands need root, disc
+  quality scans, firmware and the commands that ruin a drive, and how to study an undocumented one.
+- `testing`'s `acceptance-runs`: a test that changes a device names what it may send, and puts the device back.
+
+## [0.1.72] - 2026-12-26
+
+### Added
+
+- `testing`: a test handed to a person keeps its script, working files and results in one folder,
+  `Downloads/output-<what it tests>`, never in the home folder.
+
+## [0.1.71] - 2026-12-26
+
+Five new modules for a small company's IT and its Epicor system, from research runs R43 to R45.
+
+### Added
+
+- `operations`' `internal-tools-on-windows`: a small web tool on one Windows machine, run as a service or
+  under IIS, with Windows sign-in, HTTPS, alerts, updates, SQLite backups and a handover page.
+- `operations`' `email-authentication`: SPF, DKIM and DMARC under the May 2026 standard, the way to
+  reject, scanners and apps in Microsoft 365, and moving DNS or mail hosts.
+- `operations`' `payment-fraud-and-insurance`: the first hour after a fraudulent payment, what a US bank can
+  recover, a payment-change rule to adopt, and cyber insurance applications and claims.
+- `operations`' `shop-floor-network`: machine controllers on old Windows, their end dates, isolation,
+  program transfer, vendor access, tested images, and 911 duties for shop phones.
+- `business-apps`' `epicor-data-and-reports`: bulk loads with DMT, travelers and report styles, quoted
+  against actual job cost, the monthly cloud update, and attachments.
+- Research prompts R49 to R51: optical drives and their firmware, audio CDs, and DVD, Blu-ray and data
+  discs, from Linux.
+
+### Changed
+
+- `microsoft-365-admin`: passwords for SMTP go off by default from January 2027, and mailboxes that
+  forward by an inbox rule are checked too.
+- `epicor-engineering-data`: SharePoint and ECM attachments open without Edge Agent, and changing a job's
+  part or revision replaces its attachments.
+- `windows-admin`: SMBv1 may stay on one transfer PC kept for an old machine.
+
+## [0.1.70] - 2026-12-26
+
+Six new modules: one on researching and deciding, and five for a metal shop's office.
+
+### Added
+
+- `research-and-decisions`, a new skill, with its module `checking-and-deciding`: framing research by the
+  decision it serves, checking a claim, study or AI report at its source, and choosing between options.
+- `manufacturing`'s `engineering-drawings`: tolerances by process, ISO callouts, stack-ups, foreign
+  prints, and which file governs.
+- `manufacturing`'s `cad-to-cut`: the flat pattern, DXF units and revision, nesting, and the first-part
+  check, with a script that reads a DXF before it's cut.
+- `manufacturing`'s `fasteners-and-finishes`: bolt grades and swaps, preload, galvanized bolts, hot-dip
+  galvanizing, paint and powder.
+- `manufacturing`'s `shop-quality`: first-piece checks, gauges, certificates, nonconforming parts and
+  ISO 9001, and what a small shop can leave out.
+- `business-apps`' `epicor-engineering-data`: parts, revisions, methods, ECO groups and job snapshots in
+  Epicor Kinetic, and what a CAD or nesting program writes.
+- Research prompts R43 to R45: internal tools on Windows, a small company's email fraud and shop network,
+  and Epicor Kinetic beyond code.
+
+### Changed
+
+- No fact quotes ISO's website any more. Its notice bars using its content with AI tools, so ten facts in
+  seven modules now rest on other sources.
+- `structural-and-wear-plate`: don't hot-dip galvanize AR plate, which loses its hardness.
+
+### Fixed
+
+- The glossary's first-angle projection entry names ISO 5456-2, not ISO 128-30.
+
+## [0.1.69] - 2026-12-26
+
+Every module and this repository were checked against their own rules, and against each other.
+
+### Security
+
+- `commit-signing` makes an RSA-3072 key, not Ed25519, and `networking-security` adds a pre-shared key to
+  WireGuard, as `cryptography` already advised.
+- `infrastructure-as-code` deletes the plaintext plan its scanners read, and says to keep an ephemeral
+  password in a secret manager.
+- `docker-containers` checks each package's hash.
+
+### Changed
+
+- `skillcheck` fails a module with an empty section, a hidden character in `.claude-plugin/`, and settings
+  that leave on an installed copy of a plugin served from the same repository.
+- The weekly fact check has 60 minutes, not 20: with 2,700 sources it was close to being cut off, which
+  opens no issue.
+- Vale moves to 3.33.1, here and in `house-style`'s `prose-check`.
+- `privacy-and-compliance`: California's revenue threshold for 2027 and 2028.
+
+### Fixed
+
+- `cutting-process-settings`: acetylene never above 15 psig, a flash arrester at each coupled cylinder,
+  and AR or Hardox ground before welding even after oxygen plasma.
+- `tool-steel-and-thick-plate-welding` and `plate-cutting-and-machining`: cracks can show from 48 hours to
+  weeks later, so one day's wait before inspection isn't enough. SSAB doesn't say that air plasma needs
+  no preheat.
+- `wear-surfacing`: the limits and controls for hexavalent chromium, which it named and didn't give.
+- `screen-media` and `spring-wire` agree on heating heavy wire: leave it to the maker.
+- `careful-rollout`: renaming a column copies the old values, twice, before anything reads the new one.
+- `people-leaving`: an unlicensed OneDrive is archived after 93 days, even while the account exists.
+- `forms`: the quantity example refused no number outside its limits. `html-coding` now agrees with it.
+- `accessible-charts` and `office-themes-and-charts`: the examples no longer read the finding out twice,
+  and swapping a theme no longer leaves a broken file behind when it fails.
+- `microsoft-365-admin`: the first change is previewed too, as the comment said.
+- `skillcheck --verify` calls an empty page unread, not a quote gone, and one page with an unknown
+  character set no longer ends the run. `--examples` fails when `pwsh` itself fails.
+- Fourteen modules named another module that doesn't exist, has moved or has since shipped.
+- `docs/withdrawing-a-skill.md` says how a withdrawal reaches an organization's claude.ai.
+
 ## [0.1.68] - 2026-12-26
 
 ### Added

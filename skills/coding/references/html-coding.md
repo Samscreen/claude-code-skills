@@ -55,14 +55,14 @@ WCAG 2.2 is the current W3C Recommendation, and W3C advises it (fact `web-wcag22
   and password managers fill the field right (fact `web-wcag-input-purpose`).
 - **Every `<button>` names its `type`:** in a form, one without it submits (fact
   `web-button-submit`).
-- **Bound every number on both sides, in the page and on the server:** `min` and `max` on the
-  input, and the same limits in the server's model. Browser checks are a convenience that a
+- **Bound every number on both sides, in the page and on the server:** `min` and `max` on a
+  `type="number"`, or a pattern on a text field with `inputmode="numeric"` (`forms` says when), and
+  the same limits in the server's model. Browser checks are a convenience that a
   crafted request skips (fact `web-owasp-validation`).
 - **Keep the control the person is in.** Setting `innerHTML` replaces every element inside
-  (fact `web-rerender-focus`): redraw the container they're typing in, and their focus, caret
-  and text go. Update only what changed.
-- **A form that changes state needs CSRF protection on the server,** such as a token, where
-  the session rides in a cookie (fact `web-owasp-csrf`).
+  (fact `web-rerender-focus`), and with them the focus, caret and text. Update only what changed.
+- **A form that changes state needs CSRF protection on the server** where the session rides in a
+  cookie (fact `web-owasp-csrf`).
 
 ```html
 <form action="/account/email" method="post">
@@ -104,15 +104,13 @@ body { background: var(--surface); color: var(--text); }
 }
 ```
 
-By WCAG's formula, the text here is over 15:1 in both schemes, the focus colors 6.4:1 and
-8.9:1.
+The text here is over 15:1 in both schemes, the focus colors 6.4:1 and 8.9:1.
 
 ## Mistakes
 
 - **`outline: none` on focus** with nothing in its place, a placeholder as the only label (fact
   `web-placeholder`), or a `<div>` as a button (fact `web-aria-promise`).
-- **`alt` text that repeats the file name or says "image of".** Describe the purpose, or
-  `alt=""`.
+- **`alt` text that repeats the file name.** Describe the purpose, or `alt=""`.
 
 ## Audit
 
@@ -125,7 +123,7 @@ Severity uses the standard's status words.
 | Focus and contrast | `outline: none` with no `:focus-visible` style; a sticky header or footer with no `scroll-padding`; colors below the ratios | `GAP` | Facts `web-wcag-focus-visible`, `web-scroll-padding`, `web-wcag-contrast` |
 | Clickable non-controls | `onclick` on `<div>` or `<span>`, `role="button"` without key handlers | `GAP` | A `<button>` (fact `web-aria-promise`) |
 | Motion | Animations outside a reduced-motion query | `GAP` | Fact `web-media-prefs` |
-| Bounds | A number input, or its server field, missing `min` or `max` | `GAP` | Both bounds, in both places |
+| Bounds | A numeric field with no lower and upper bound, in the page or on the server | `GAP` | Both bounds, in both places |
 | Focus lost on update | `innerHTML` set on an element holding inputs, in an event handler | `GAP` | Update the changed nodes |
 
 ## Why

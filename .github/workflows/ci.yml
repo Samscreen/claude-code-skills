@@ -10,6 +10,11 @@ on:
 permissions:
   contents: read
 
+# A new push makes a pull request's last answer stale, so that run stops. Runs on main finish.
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   checks:
     runs-on: ubuntu-latest

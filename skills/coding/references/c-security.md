@@ -123,12 +123,13 @@ without setting `errno` (fact `csec-system`).
 ## Mistakes
 
 - **`snprintf` or `strlcpy` with the return ignored:** a cut-short path names another file.
-- **`printf(msg, n)` with outside `msg`:** `-Werror=format-security` misses it, as it has
-  arguments; `-Wformat=2` catches it.
+- **`printf(msg, n)` with outside `msg`:** `-Werror=format-security` misses it; `-Wformat=2` catches it.
 - **Stripping `../`,** which `....//` defeats.
-- **`system()` on a command from `snprintf`,** which assistants call safe with quotes escaped.
+- **`system()` on a command from `snprintf`,** quotes escaped or not.
 
 ## Audit
+
+Severity uses the standard's status words.
 
 | Check | What to look for | Severity | Fix |
 |---|---|---|---|

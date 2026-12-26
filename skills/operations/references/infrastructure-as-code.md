@@ -69,6 +69,9 @@ resource "aws_db_instance" "main" {
 }
 ```
 
+Nobody can read that password again, so write it to a secret manager too, through that resource's own
+write-only argument, in the same apply.
+
 Terraform has ephemeral values from 1.10 and write-only arguments from 1.11 (facts
 `iac-tf-ephemeral`, `iac-tf-writeonly`); OpenTofu has both from 1.11.0 (fact
 `iac-tofu-ephemeral`). Where a provider has no write-only argument, create the secret in a
@@ -130,9 +133,12 @@ tflint --init && tflint --recursive
 checkov -d . --quiet
 docker run --rm -v "$PWD":/src aquasec/trivy@sha256:<digest> \
   config --severity HIGH,CRITICAL --exit-code 1 /src
+trap 'rm -f tfplan.json' EXIT
 tofu plan -out=tfplan && tofu show -json tfplan > tfplan.json
 conftest test tfplan.json --policy policy/
 ```
+
+`tfplan.json` is the plan in plaintext, secrets included, so the script deletes it: never upload it.
 
 On 2026-03-19, stolen credentials published a malicious Trivy v0.69.4 and moved most of
 `trivy-action`'s tags to code that stole secrets (fact `iac-trivy-compromise`). A tag can move

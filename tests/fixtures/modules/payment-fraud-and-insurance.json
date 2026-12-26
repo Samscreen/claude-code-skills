@@ -1,0 +1,59 @@
+[
+  {
+    "query": "We just wired $84,000 to a fake supplier account an hour ago. What do we do right now?",
+    "should_trigger": true
+  },
+  {
+    "query": "A vendor emailed new bank details for their next invoice. How should accounting verify it?",
+    "should_trigger": true
+  },
+  {
+    "query": "Write a policy for changing vendor bank information and payroll direct deposits.",
+    "should_trigger": true
+  },
+  {
+    "query": "Our clerk was tricked into sending an ACH payment. Does the bank have to refund us?",
+    "should_trigger": true
+  },
+  {
+    "query": "The cyber insurance application asks if MFA is enforced for all remote access and email. We have it for most people. Can we answer yes?",
+    "should_trigger": true
+  },
+  {
+    "query": "What's the difference between funds transfer fraud and social engineering fraud in our cyber policy?",
+    "should_trigger": true
+  },
+  {
+    "query": "An employee says their paycheck went to a bank account they never set up.",
+    "should_trigger": true
+  },
+  {
+    "query": "What should we have ready before our cyber insurance renewal, and which lists should a 60-person company keep up to date?",
+    "should_trigger": true
+  },
+  {
+    "query": "Move our domain's DMARC record from p=none to reject without losing invoices.",
+    "should_trigger": false,
+    "note": "email-authentication"
+  },
+  {
+    "query": "Ransomware is encrypting the file server. What do we do first?",
+    "should_trigger": false,
+    "note": "backup-and-recovery"
+  },
+  {
+    "query": "Turn on MFA and the audit log in our Microsoft 365 tenant.",
+    "should_trigger": false,
+    "note": "microsoft-365-admin"
+  },
+  {
+    "query": "Put an old Windows 7 laser controller on its own network segment.",
+    "should_trigger": false,
+    "note": "shop-floor-network"
+  },
+  {
+    "query": "Our controller resigned today. Close their accounts.",
+    "should_trigger": false,
+    "note": "people-leaving"
+  }
+]

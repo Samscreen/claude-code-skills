@@ -8,6 +8,8 @@ fabricator" in the text is the reader. The receiving session checked these at th
 | Claim | Status | Checked against (2026-12-05) |
 |---|---|---|
 | ISO 9001:2026 was published on 16 September 2026 | reported by the researcher from iso.org; iso.org refuses scripts, so it isn't re-read here | [ISO 9001:2026](https://www.iso.org/standard/88464.html) |
+| The ISO 9001:2026 transition dates, 31 March 2028 and 30 September 2029 | verified, 2026-12-26 | Global ACI |
+| Audit days by headcount | verified, 2026-12-26, in the newer document that replaces the one it cites | Global ACI TECH-3-004 |
 | Everything else | not yet checked | checked when a module uses it (`research/README.md`) |
 
 ---

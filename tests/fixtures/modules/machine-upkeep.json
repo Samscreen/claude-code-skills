@@ -1,0 +1,54 @@
+[
+  {
+    "query": "Our plasma table faults maybe once in 20 pierces. We changed a cable and have had 25 good starts. Is it fixed?",
+    "should_trigger": true
+  },
+  {
+    "query": "How should a plasma cutting table be grounded, and does it need its own ground rod?",
+    "should_trigger": true
+  },
+  {
+    "query": "The fault only happens when the gantry is near one end of the rail. Where do I look first?",
+    "should_trigger": true
+  },
+  {
+    "query": "The press brake manual says every six months but we run two shifts. How often should I service it?",
+    "should_trigger": true
+  },
+  {
+    "query": "What spare parts should we keep on the shelf for our CNC machines?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is it true that reactive maintenance costs three to five times as much as planned maintenance?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our CNC table loses communication when the plasma torch fires. What causes that?",
+    "should_trigger": true
+  },
+  {
+    "query": "What should I write down each time a machine throws an intermittent error?",
+    "should_trigger": true
+  },
+  {
+    "query": "What amperage and pierce height should I use for 3/8 in A36 on a plasma table?",
+    "should_trigger": false,
+    "note": "machine-upkeep"
+  },
+  {
+    "query": "Our test suite fails about one run in 20. How do I prove the fix worked?",
+    "should_trigger": false,
+    "note": "machine-upkeep"
+  },
+  {
+    "query": "How do I ground the rack and UPS in a small server room?",
+    "should_trigger": false,
+    "note": "machine-upkeep"
+  },
+  {
+    "query": "How often should our gauges be calibrated?",
+    "should_trigger": false,
+    "note": "machine-upkeep"
+  }
+]

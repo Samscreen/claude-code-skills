@@ -1,0 +1,54 @@
+[
+  {
+    "query": "Here's a report from Deep Research on heat pumps. Can I trust the numbers in it before I show my boss?",
+    "should_trigger": true
+  },
+  {
+    "query": "Two sources give different limits for the same thing. How do I decide which one is right?",
+    "should_trigger": true
+  },
+  {
+    "query": "I know nothing about powder coating and have to pick a system by next month. How should I start learning it?",
+    "should_trigger": true
+  },
+  {
+    "query": "The vendor's white paper says their product cuts downtime 40%. How much should I believe that?",
+    "should_trigger": true
+  },
+  {
+    "query": "Plan the research for whether we should lease or buy a second building. What should we find out, and when do we stop?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I check that the quotes and citations in this AI-written summary are real?",
+    "should_trigger": true
+  },
+  {
+    "query": "We keep going back and forth between these two software packages. Help us make the decision and write down why.",
+    "should_trigger": true
+  },
+  {
+    "query": "This study says there was no significant difference between the two methods. Does that mean they're the same?",
+    "should_trigger": true
+  },
+  {
+    "query": "Write an architecture decision record for moving our API from REST to gRPC.",
+    "should_trigger": false
+  },
+  {
+    "query": "Why does the night shift keep its own spreadsheet when we have an ERP system? We want to remove it.",
+    "should_trigger": false
+  },
+  {
+    "query": "Review this pull request without being swayed by the author's description.",
+    "should_trigger": false
+  },
+  {
+    "query": "How large a sample do I need for a gauge repeatability study on our calipers?",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a unit test for this quote-parsing function.",
+    "should_trigger": false
+  }
+]

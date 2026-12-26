@@ -7,8 +7,8 @@ tension, rubber and polyurethane panels, and paired field trials of media.
 It covers aggregate, mining and recycling screens: the drawing and purchase order, the hook
 against the deck, and proof that one media outlasts another. The `structural-and-wear-plate`
 module chooses plate grades, `welding-procedures` writes the hook strip's weld procedure, and
-`plate-and-sheet-forming` bends a hook in plate or sheet. A hook bent in wire cloth follows the
-wire's own specification and the folding machine's maker, which no module here covers yet.
+`plate-and-sheet-forming` bends a hook in plate or sheet. A hook bent in wire follows
+`spring-wire`; a sheet shroud bent on a folder, `sheet-metal-forming`.
 
 ## Rules
 
@@ -57,8 +57,9 @@ wire's own specification and the folding machine's maker, which no module here c
    leave the maker's clearance between hook and side plate.
 8. **Make the hook to suit the media, and never arc-weld across tensioned high-carbon wire.**
    Cloth takes a folded sheet shroud spot-welded at its edge (facts `screen-hook-type-a`,
-   `screen-shroud-wire`), and fine wire a double fold that can't cut it. Heavy wire is formed
-   after its edge is annealed or induction-heated. Light perforated plate takes a formed hook,
+   `screen-shroud-wire`), and fine wire a double fold that can't cut it. Makers anneal
+   or induction-heat the edge of heavy wire, about 5/16 in and up, before bending it, which gives
+   up the temper at the hook: leave that to them, and bend lighter wire cold, by `spring-wire`. Light perforated plate takes a formed hook,
    heavy plate a welded mild-steel hook strip.
 9. **Weld a hook strip continuously, and keep the weld toe off the holes.** Stitch-weld ends are
    a far weaker fatigue detail (fact `screen-weld-category`), and a cut hole near a weld toe
@@ -111,13 +112,13 @@ Severity uses the standard's status words.
 
 ### Fold the hook; don't weld the wire
 
-- **The advice:** shroud or fold cloth into its hook; form heavy wire hot.
+- **The advice:** shroud or fold cloth into its hook; leave heavy wire's heated hooks to the maker.
 - **The reason:** screen wire's carbon equivalent needs high preheat and slow cooling to weld,
   and even then the weld's heat leaves hard martensite beside a band softened past its temper;
   annealing the martensite away takes the temper with it. That edge is where the wire cracks,
   and where vibration stresses it most.
 - **What others do, and why:** makers spot-weld only the sheet, at the hook's edge.
-- **What it costs:** a press brake, sheet stock and forming steps.
+- **What it costs:** sheet stock.
 - **When to choose differently:** a weld qualified by test, macroetch and hook pull, kept out of
   the span, by the `welding-procedures` module.
 
@@ -128,7 +129,7 @@ Severity uses the standard's status words.
   threshold. A clamped hook sees a small range; a worn or loose rail adds bending, and only a
   continuous weld keeps margin then.
 - **What others do, and why:** structural codes bar intermittent fillets under cyclic load.
-- **What it costs:** more weld metal and heat.
+- **What it costs:** more heat.
 - **When to choose differently:** a bolt-down panel with no hook.
 
 ### Even tension
@@ -138,7 +139,7 @@ Severity uses the standard's status words.
   wires fatigue; an over-tight one bends the hook strip as the rail levers it.
 - **What others do, and why:** machine makers give general torque charts and "drum tight", not
   a tension, so sequence and recheck carry the load.
-- **What it costs:** a second visit and a written sheet.
+- **What it costs:** a second visit.
 - **When to choose differently:** use the machine maker's figure where its manual gives one.
 
 ### Paired trials
@@ -158,9 +159,9 @@ Each named above by its ID. Checked 2026-12-07.
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|
 | `screen-e2016-current` | ASTM E2016-22 is the current US wire cloth standard | [ASTM](https://store.astm.org/e2016-22.html) | "the only Standard that covers wire cloth as specified and manufactured according to mesh count" | 2026-12-07 | 2027-12-07 |
-| `screen-iso4783-order` | ISO 4783-2: woven cloth 16 to 0.02 mm (0.63 to 0.0008 in), designated aperture, wire, material, weave | [ISO](https://www.iso.org/standard/10763.html) | "Applies to aperture sizes from 16 mm to 0.02 mm." | 2026-12-07 | 2027-12-07 |
-| `screen-iso9044-scope` | ISO 9044:2016: square-aperture woven cloth, not pre-crimped screens; under review | [ISO](https://www.iso.org/standard/62411.html) | "It applies to industrial woven wire cloth with square apertures" | 2026-12-07 | 2027-06-07 |
-| `screen-iso14315-current` | ISO 14315:1997, industrial wire screens, confirmed 2022 | [ISO](https://www.iso.org/standard/23703.html) | "last reviewed and confirmed in 2022" | 2026-12-07 | 2027-12-07 |
+| `screen-iso4783-order` | Cloth is ordered by aperture, wire, material, then weave; ISO 4783-2 lists pairs | [Haver & Boecker](https://www.haverboecker.com/fileadmin/HaverBoecker/DieDrahtweber/03_documents/01_pdf/Metallgewebe/Broschuere-Technische-Liste_en.pdf) | Checked by hand, 2026-12-26: “Woven wire cloth 2 x 0.56, 1.4301” | 2026-12-26 | 2027-12-26 |
+| `screen-iso9044-scope` | ISO 9044:2016: square-aperture woven cloth, not pre-crimped screens; under review | [IWMC](https://www.wire-mesh.eu/standards/iso-9044) | "Status: Active" | 2026-12-26 | 2027-06-26 |
+| `screen-iso14315-current` | ISO 14315:1997: pre-crimped and welded screens | [IWMC](https://www.wire-mesh.eu/standards/iso-14315) | "Status: Active" | 2026-12-26 | 2027-12-26 |
 | `screen-a510-precedence` | ASTM A510/A510M-25: order, then drawing, then specifications | [ASTM](https://store.astm.org/a0510_a0510m-25.html) | "the requirements in the purchase order, on the drawing, in the individual specification" | 2026-12-07 | 2027-12-07 |
 | `screen-a229-classes` | ASTM A229/A229M-24 oil-tempered wire has two classes | [ASTM](https://store.astm.org/a0229_a0229m-24.html) | "two classes of commercial quality round and shaped quenched and tempered steel spring wire" | 2026-12-07 | 2027-12-07 |
 | `screen-ipa-min-hole` | Punched carbon steel: hole no smaller than thickness | [IPA](https://www.iperf.org/IPRF_DES.pdf) | "the hole diameter should not be less than the thickness of the material" | 2026-12-07 | 2027-12-07 |
@@ -182,7 +183,7 @@ stated in our own words with a link.
 
 | Source | Used for | License |
 |---|---|---|
-| [ASTM](https://www.astm.org/) and [ISO](https://www.iso.org/) standard pages | Scopes and editions | Copyright ASTM and ISO; titles and short quotes |
+| [ASTM](https://www.astm.org/) standard pages, Haver & Boecker, IWMC | Scopes, editions | Copyright each; short quotes |
 | [IPA handbook](https://www.iperf.org/IPRF_DES.pdf) | Punching limits, crown, open area | Copyright IPA; short quotes, else our own words |
 | Makers' guides linked in Facts | Hooks, tension, media choice | Copyright each maker; short quotes, else our own words; no product endorsed |
 | [Hypertherm](https://hypertherm.com/) and [AISC](https://www.aisc.org/) | Plasma holes; weld fatigue categories | Copyright each; short quotes |

@@ -4,8 +4,8 @@ name: Freshness
 # the quotes no longer found at their sources, and a dependency map that no longer matches the
 # lockfiles, in one open issue, and closes that issue once everything is current. A second job
 # does the same for dependencies behind their newest release, in an issue of its own. Neither
-# runs on a pull request: the answers change with the date and the web, and a Dependabot
-# update changes a lockfile but can't rebuild the map. In a public repository
+# runs on a pull request, because the answers change with the date and the web; the map's check
+# runs there too, in ci.yml. In a public repository
 # GitHub turns a schedule off after 60 days with no activity, so the date of its last run is
 # worth a glance.
 
@@ -20,7 +20,9 @@ permissions:
 jobs:
   facts:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    # --verify took 10 to 17 minutes for 1,900 sources in December 2026, and there are 2,700 now.
+    # A run cut off here opens no issue, so the limit is well above the usual time.
+    timeout-minutes: 60
     permissions:
       contents: read
       issues: write # to open, update and close the one freshness issue

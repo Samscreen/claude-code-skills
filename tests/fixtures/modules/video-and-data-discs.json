@@ -1,0 +1,54 @@
+[
+  {
+    "query": "How do I turn an old data CD into an ISO on Linux before it dies?",
+    "should_trigger": true
+  },
+  {
+    "query": "ddrescue finished but the bad-sector size isn't zero. What now?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is it legal for me to copy a movie DVD I own, in the US?",
+    "should_trigger": true
+  },
+  {
+    "query": "I want our home-video DVDs on Jellyfin without losing quality.",
+    "should_trigger": true
+  },
+  {
+    "query": "How long will the BD-Rs I burned for records last, and is M-DISC better?",
+    "should_trigger": true
+  },
+  {
+    "query": "growisofs refuses to start when I use sudo",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I check that the disc I just burned matches the files?",
+    "should_trigger": true
+  },
+  {
+    "query": "Does HandBrake get past copy protection?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I prove a music CD rip is accurate?",
+    "should_trigger": false,
+    "note": "audio-cd-ripping"
+  },
+  {
+    "query": "Which Blu-ray drive should I buy for Ultra HD discs?",
+    "should_trigger": false,
+    "note": "drive-firmware"
+  },
+  {
+    "query": "My hard drive has bad sectors on the file server; what do I do first?",
+    "should_trigger": false,
+    "note": "linux"
+  },
+  {
+    "query": "How do I compress a screen recording for our training page?",
+    "should_trigger": false,
+    "note": "video"
+  }
+]
