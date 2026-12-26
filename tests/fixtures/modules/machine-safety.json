@@ -1,0 +1,54 @@
+[
+  {
+    "query": "What guarding does OSHA require on a hydraulic press brake?",
+    "should_trigger": true
+  },
+  {
+    "query": "Does 1910.217 apply to our press brake?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is a laser guard on a press brake allowed in the US?",
+    "should_trigger": true
+  },
+  {
+    "query": "The machine we bought from Italy has a CE mark. Is that enough for OSHA?",
+    "should_trigger": true
+  },
+  {
+    "query": "Who can do the annual lockout inspection for our shear?",
+    "should_trigger": true
+  },
+  {
+    "query": "Do we need air samples if we plasma cut stainless steel?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is it safe to plasma cut aluminum on a water table?",
+    "should_trigger": true
+  },
+  {
+    "query": "We bought a used ironworker from 1985. Is it exempt from guarding rules?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I safely lock a row in SQL Server so two users can't change it?",
+    "should_trigger": false,
+    "note": "machine-safety"
+  },
+  {
+    "query": "What minimum bend radius should I use on the press brake for 1/2 in AR400?",
+    "should_trigger": false,
+    "note": "machine-safety"
+  },
+  {
+    "query": "How do we lock out a leaver's Microsoft 365 account?",
+    "should_trigger": false,
+    "note": "machine-safety"
+  },
+  {
+    "query": "Which welding code covers our screen boxes?",
+    "should_trigger": false,
+    "note": "machine-safety"
+  }
+]
