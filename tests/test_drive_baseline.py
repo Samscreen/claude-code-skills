@@ -269,3 +269,53 @@ def test_a_filled_in_profile_is_never_replaced(tmp_path, capsys, monkeypatch):
     run(tmp_path, capsys, FakeDrive())
     with pytest.raises(FileExistsError):
         run(tmp_path, capsys, FakeDrive())
+
+
+def test_watching_one_place_shows_a_drive_that_speeds_up_later():
+    clock = Clock()
+    fake = FakeDrive()
+    slow = 60  # the first reads take three times as long
+
+    def send(cdb, length):
+        if cdb[0] == 0xBE and len(fake.sent) < slow:
+            clock.now += 0.2
+        return fake(cdb, length)
+
+    said = []
+    rows, lines = baseline.watch(baseline.Drive(send), 1, clock, said.append)
+    name, value, status, *_, note = rows[0]
+    speeds = [float(line.split("s")[1].split("x")[0]) for line in lines]
+    assert name == "read speed at one place, over 1 min" and status == "measured"
+    assert speeds[-1] == pytest.approx(3 * speeds[0], rel=0.15)
+    assert value == f"{speeds[0]:.1f}x at first, {speeds[-1]:.1f}x at the end"
+    assert f"between {speeds[0]:.1f}x" in note and said == lines
+    assert all("declares 14.0x" in line for line in lines)
+
+
+@pytest.mark.parametrize(("profile", "opcode"), [(0x08, 0xBE), (0x40, 0x28)])
+def test_watching_stays_in_one_part_and_sends_only_listed_commands(profile, opcode):
+    fake = FakeDrive(profile=profile)
+    baseline.watch(baseline.Drive(fake), 3, Clock(), lambda line: None)
+    places = [int.from_bytes(cdb[2:6], "big") for cdb in fake.sent if cdb[0] == opcode]
+    assert min(places) == 150_000 and max(places) < 150_000 + 50_000
+    assert places.count(150_000) > (1 if profile == 0x08 else 0)
+    assert {cdb[0] for cdb in fake.sent} <= set(baseline.ALLOWED)
+
+
+def test_watching_a_read_that_fails_is_unknown_not_a_speed():
+    rows, lines = baseline.watch(baseline.Drive(FakeDrive(refuse=(0xBE,))), 1, Clock())
+    assert rows[0][1:3] == ("", "unknown") and "refused, sense 5/20/00" in rows[0][-1]
+    assert "stopped: refused" in lines[0]
+
+
+def test_the_watch_lands_in_both_files(tmp_path, capsys, monkeypatch):
+    monkeypatch.setattr(baseline.watch, "__defaults__", (Clock(), print))
+    status, said, files = run(tmp_path, capsys, FakeDrive(), "--watch", "1")
+    assert status == 0 and "for 1 min" in said
+    assert "Read speed at one place, by seconds from the start:" in files[0]
+    assert "read speed at one place, over 1 min" in files[1]
+
+
+def test_the_optional_features_a_blu_ray_writer_lists_have_names():
+    codes = (0x04, 0x20, 0x21, 0x23, 0x26, 0x2C, 0x33, 0x37, 0x38, 0x103, 0x105, 0x10A, 0x10B)
+    assert [code for code in codes if code not in baseline.FEATURES] == []

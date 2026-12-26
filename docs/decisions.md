@@ -6,6 +6,25 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-26 — `optical-discs` can study a drive nobody has documented
+
+- **Asked, by the owner (2026-12-26):** keep the method of a finished drive study, because "what if we need to do this
+  again on the same drive, or more importantly, on a different one. we want to know the methodology and testing and
+  what they did". They had also asked to keep how each file helped, without its name.
+- **Built:** `drive-study`, with the order to work in, the files, the risk levels and the mistakes; `compare_reads.py`; and
+  `--watch` in `drive_baseline.py`, for the study's first open question.
+- **Our own error, fixed:** two quiet modes had been filed as one, because they declared the same speed and matched in reads
+  of five seconds. Whole rips showed them apart. The new rule is to compare settings on the job that matters.
+- **Checked:** the study's figures were recomputed from its data, and each outside fact was found again at its source. The
+  baseline script read the drive's recorded replies and named all 36 features. The comparison script rebuilt a right copy
+  from three wrong FLAC files made for the test. `--watch` ran on Linux 6.8 in QEMU, as an ordinary user, but on no real
+  drive yet.
+- **Left out:** the raw logs, times of use, the disc's checksums, commands known only from the maker's program, counts from
+  older records that could be searched for, and whose drive it was. The owner keeps those privately.
+- **Homes considered:** `drive-profiles`, which would have gone over the 16,000-character limit; `optical-drives`, with
+  3,500 characters of room; and `testing`'s `acceptance-runs`, about a person's test runs, not how to learn a device.
+- **Released as 0.1.78.** No mutation run: nothing under `src/skillcheck/core/` changed.
+
 ## 2026-12-26 — Shop machines, document search, and a damaged disc read two ways
 
 - **Asked, by the owner (2026-12-26):** take in the research results R46 to R51 and get "everything completely up to date".

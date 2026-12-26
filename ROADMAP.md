@@ -296,6 +296,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `linux-gaming` | `linux-gaming` | Proton, Steam, handhelds | shipped | on request | R15, R15b |
 | `optical-drives` | `optical-discs` | Drives as hardware from Linux: identifying, settings, permissions, quality scans | shipped | on request | R49 |
 | `drive-profiles` | `optical-discs` | Testing any drive and recording what it does: a baseline script, a status for each claim, where drive data lives, and a finished example | shipped | on request | owner, R49 |
+| `drive-study` | `optical-discs` | Working out an undocumented drive: the method, risk levels, which files help, what every drive shares, and scripts that watch a speed and compare rips | shipped | on request | owner |
 | `drive-firmware` | `optical-discs` | Buying a drive, boards and rebadges, USB adapters, who can flash a drive, and the flashing programs | shipped | on request | R49 |
 | `audio-cd-ripping` | `optical-discs` | Ripping audio CDs on Linux, what each check proves, damaged discs, gaps and hidden tracks | shipped | on request | R50 |
 | `video-and-data-discs` | `optical-discs` | Imaging and rescuing discs, video tools, the law on protected ones, writing, checking and how long discs last | shipped | on request | R51 |

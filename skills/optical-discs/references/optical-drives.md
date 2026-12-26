@@ -25,7 +25,8 @@ BDR-209D, firmware 1.51: a lead to test, not a fact about your drive.
    opcodes to see what answers (fact `od-sg-raw`).
 8. **Firmware is the last resort,** for a named need, on a drive its owner can afford to lose. Read
    `drive-firmware` before any flash.
-9. **Mask the serial number before sharing a log.** Standard tools print it (fact `od-serial`).
+9. **Mask the serial number before sharing a log.** Standard tools print it (fact `od-serial`). It also
+   hides in hex, in feature `0108` of a saved GET CONFIGURATION reply, so search both forms.
 10. **Keep scripts and logs in one folder,** `Downloads/output-<what it tests>`.
 
 ### Never send these
@@ -87,6 +88,8 @@ power-cycled, so run it last (fact `od-redumper`).
 - **A speed request is only a request.** A drive can accept it and change nothing (seen once).
 - **Time a read; don't quote the declared speed.** A drive read at 8.6x while declaring 40x, and at
   13.0x while declaring 14x, from the same spot on the disc (seen once).
+- **Equal declared speeds can hide different behavior.** Two quiet modes both declared 40x. One ripped at
+  about 2x, and older rips that declared 40x ran at 6x to 8x (seen once). Time a whole rip.
 - **Slower can be better for a damaged disc** (fact `od-slow`), but not always: on one disc each speed
   mode read a track the other got wrong (`audio-cd-ripping`). Compare checksums, not speeds.
 
@@ -107,8 +110,15 @@ Seen once, on one disc:
 
 | Mode when the disc loaded | Loads | Declared | Read, outer edge |
 |---|---|---|---|
-| Quiet or persistent quiet | 11 | 40x every time | 8.6x (7 timed) |
-| Performance or standard | 9 | 14x every time | 13.0x (6 timed) |
+| Quiet | 5 | 40x every time | 8.6x |
+| Persistent quiet | 6 | 40x every time | 8.6x, yet whole rips ran at 2.0x to 2.3x |
+| Performance | 6 | 14x every time | 13.0x, and whole rips at 2.9x to 3.2x |
+| Standard | 3 | 14x every time | 13.0x |
+
+Thirteen loads were timed at the outer edge, for the first five seconds after a load, so they don't
+say what a mode does later. Pioneer's help file says quiet mode adjusts its speed "depending on the
+situation" and persistent quiet stays slow. Nobody has timed quiet mode for longer, so whether it
+speeds up is open.
 
 - **The mode at load matched the speed state in all 20 loads,** but the drive's older records show
   quiet doesn't guarantee 40x. Whether a later change matters isn't settled: at 14x it did nothing;
@@ -123,11 +133,13 @@ Seen once, on one disc:
 QPxTool counts C1, C2, PI and PO errors on drives with a matching plugin. Its maintained fork adds
 a test mode for some LG drives, such as the BU40N (fact `od-qpx-fork`). Compare scans only from
 the same drive, speed and program. Its code also sends
-settings commands, so scan with a drive its list names.
+settings commands, so scan with a drive its list names. **On a Pioneer, its scan sends `3B`** (fact
+`st-pio-scan`), the command that also writes firmware: with other bytes after it, but never one to try by hand.
 
 ### Studying an undocumented drive
 
-`drive-profiles` has the steps, a script that collects every read-only answer, and what to record.
+`drive-study` has the method, the risk of each step and which files help. `drive-profiles` has the script that
+collects every read-only answer, and what to record.
 
 ## Mistakes
 
@@ -144,7 +156,7 @@ Severity uses the standard's status words.
 
 | Check | What to look for | Severity | Fix |
 |---|---|---|---|
-| Firmware or region path | Code that can send `3B` or `A3` | `BLOCKER` | An allow list (`drive-profiles`) |
+| Firmware or region path | Code that can send `3B` or `A3` | `BLOCKER` | An allow list (`drive-study`) |
 | Serial in a log | A drive's serial in a committed or shared file | `GAP` | Mask it (rule 9) |
 | A setting left changed | No restore on error or interruption | `GAP` | Restore and compare (rule 4) |
 | A save on every run | The save bit set routinely | `DRIFT` | The unsaved form (rule 6) |
