@@ -10,6 +10,9 @@ headline claims; the receiving session checked these at their sources:
 |---|---|---|
 | ISO 2768:2026 was published in November 2026, and ISO 2768-1:1989 is withdrawn | verified | [ISO 85741](https://www.iso.org/standard/85741.html), [ISO 7748](https://www.iso.org/standard/7748.html) |
 | ASME Y14.35-2025 removes the blank initial revision | verified | ASME's preview of the standard, its foreword |
+| The ASME Y14 editions | verified, 2026-12-26, with Y14.41 now 2026 | ASME's Y14 page |
+| ISO 2768-2 gave way to ISO 22081:2021, which holds no values | verified, 2026-12-26 | Petr, CTU Prague; TU Dresden |
+| Its tolerance blocks for a plate shop | its own suggestions, with no source, 2026-12-26: the module cites a shop's published figures | Brannon Steel, TMA |
 | Everything else | not yet checked | checked when a module uses it (`research/README.md`) |
 
 ---

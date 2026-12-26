@@ -9,6 +9,11 @@ headline claims; the receiving session checked these at their sources:
 | Claim | Status | Checked against (2026-12-04) |
 |---|---|---|
 | From 10.2.600, attachments can be stored on Google Drive and Dropbox, as well as SharePoint and DocStar (ECM), for cloud users too, set in Attachment Type Maintenance | verified | Epicor ERP 10.2.600 Release Guide, Epicor's document in a partner's copy |
+| MRP uses alternate methods | contradicted in part, 2026-12-26: only the one a site record names as primary | Epicor staff on the user forum |
+| A material line can call for a revision | contradicted in part, 2026-12-26: planning by revision is a licensed module | The user forum |
+| Pull as Assembly against Plan as Assembly | disputed, 2026-12-26: users and the data dictionary's text disagree | The user forum |
+| A revision needs a scheduling resource before approval | not supported by any source found, 2026-12-26 | The user forum |
+| Fields and calls on a live system | not checked: no session has a Kinetic system | |
 | Everything else | not yet checked | checked when a module uses it (`research/README.md`) |
 
 ---

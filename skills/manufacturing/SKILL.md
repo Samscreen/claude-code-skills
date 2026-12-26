@@ -1,6 +1,6 @@
 ---
 name: manufacturing
-description: "Metal fabrication: plate (A36, A514, AR, Hardox), spring wire, tool steel, plastics; cutting, punching, bending, rolling, welding; hardfacing; screen media; standard terms. Read it before such work, and before any question about it."
+description: "Metal fabrication: plate, sheet, AR and Hardox, spring wire, tool steel, plastics, screen media; drawings, DXF and nesting, cutting, bending, welding, bolts, galvanizing, quality, terms. Read it before such work, and before any question about it."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-26"
@@ -13,9 +13,10 @@ metadata:
 Load this for the engineering side of making metal parts: what a shop, a drawing, a weld
 procedure, a mill certificate, a nesting program or an ERP screen calls a thing, what that
 means, and what it's called in a metric or foreign file. It holds the glossary and the shop's
-practice for plate, sheet, spring wire, tool steel and plastics: choosing them, cutting,
-punching, forming, rolling and welding them, protecting them from wear, and the screen media
-made from wire and plate. `business-apps` takes the code that automates SOLIDWORKS, Excel and
+practice for plate, sheet, spring wire, tool steel and plastics: drawing them, getting the file
+to the cutting table, choosing, cutting, punching, forming, rolling and welding them, bolting
+and coating what's built, protecting it from wear, checking it, and the screen media made from
+wire and plate. `business-apps` takes the code that automates SOLIDWORKS, Excel and
 Epicor; `data` takes the databases behind them. A company's own words for these terms belong in
 its own repository, as a map onto this glossary's IDs.
 
@@ -43,6 +44,8 @@ mistakes, audit checks, reasons, dated facts and sources.
 | Module | Read it for |
 |---|---|
 | [`manufacturing-terms`](references/manufacturing-terms.md) | What a fabrication term means, its standard and international names, its translations and traps; looking one up; adding terms; mapping a company's words onto the glossary |
+| [`engineering-drawings`](references/engineering-drawings.md) | Fabrication drawings: standards, title block, tolerances, GD&T, stack-ups, bend and weld notes, foreign prints, which file governs, release review |
+| [`cad-to-cut`](references/cad-to-cut.md) | Getting a part from CAD to the cutting table: flat pattern, DXF units and layers, revision, nesting, ProNest, release and first-part checks |
 | [`structural-and-wear-plate`](references/structural-and-wear-plate.md) | Choosing and specifying A36, A572, A514, AR and branded wear plate: strength against hardness, purchase order content, thickness effects, EN equivalents, substitution and melt origin |
 | [`plate-cutting-and-machining`](references/plate-cutting-and-machining.md) | Choosing a cutting process for structural or AR plate, the hard cut edge and when to grind it, oxyfuel preheat and delayed cracking, small parts that soften, plasma hole limits, ISO 9013, and drilling or tapping AR plate |
 | [`plate-and-sheet-forming`](references/plate-and-sheet-forming.md) | Bending and rolling sheet, structural and AR plate: die opening, minimum radius by mill and direction, force and tooling load, springback, edge grinding, K-factor, gauge against decimal, galvanized bends |
@@ -58,6 +61,8 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`cutting-process-settings`](references/cutting-process-settings.md) | Setting plasma and oxyfuel by thickness: reading cut charts, gas and amperage, pierce limits, kerf, True Hole, bevel, consumable life, oxyfuel tips and fuel gas, preheat and postheat for thick AR |
 | [`wire-welding`](references/wire-welding.md) | Welding 0.030 to 0.250 in wire to steel by TIG: wire-to-plate joints and pull tests, tungsten, current, pulse, filler (309L, never 308, to carbon), spring wire, 304 HAZ, stainless care, which code |
 | [`tool-steel-and-thick-plate-welding`](references/tool-steel-and-thick-plate-welding.md) | Repair and build-up welding of hardened or annealed tool steel (D2, A2, H13, prehard), thick AR and Hardox preheat windows and austenitic-only grades, and welding plasma- or oxyfuel-cut edges |
+| [`fasteners-and-finishes`](references/fasteners-and-finishes.md) | Bolt grades and swaps, torque, loosening, galvanized bolts, hot-dip galvanizing, paint, powder, pickling |
+| [`shop-quality`](references/shop-quality.md) | First-piece checks, AS9102 and PPAP, gauges and calibration, mill certificates at receiving, nonconforming parts, root cause, sampling, records, ISO 9001 |
 
 ## When something here is wrong
 

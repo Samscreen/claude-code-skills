@@ -1,0 +1,15 @@
+[
+  {"query": "Our 6 inch caliper came back from calibration reading 0.004 off. What do we do about the parts we checked with it since last year?", "should_trigger": true},
+  {"query": "We check 5 parts out of every lot of 50 and ship if all 5 are good. How safe is that?", "should_trigger": true},
+  {"query": "A new customer's purchase order asks for a first article report. Do we need AS9102 forms or a PPAP for a bracket?", "should_trigger": true},
+  {"query": "We're a 30 person fab shop. Is ISO 9001 certification worth it, and should we wait for the 2026 edition?", "should_trigger": true},
+  {"query": "Twelve brackets have the holes 1/16 off. Who can sign them off as use as is, and is slotting the holes rework or repair?", "should_trigger": true},
+  {"query": "Write up a corrective action: the operator bent the flange the wrong way again and has been retrained.", "should_trigger": true},
+  {"query": "How long should we keep inspection records and mill certs?", "should_trigger": true},
+  {"query": "What should receiving check on a mill certificate when a load of plate comes in?", "should_trigger": true},
+  {"query": "What should the purchase order say so the AR400 plate we buy is really AR400?", "should_trigger": false},
+  {"query": "How much undercut does D1.1 allow on a fillet weld at final visual inspection?", "should_trigger": false},
+  {"query": "How do I set up a side by side trial of two screen panels at a quarry?", "should_trigger": false},
+  {"query": "What bend test proves a heat of spring wire before we coil it?", "should_trigger": false},
+  {"query": "What does MRB stand for on a drawing note?", "should_trigger": false}
+]

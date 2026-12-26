@@ -4,7 +4,8 @@ Read this for server-side work on Epicor Kinetic or ERP 10.2.x: BPM method, data
 BAQ directives, C# in directives and Epicor Functions, BAQs, REST API v2 and its keys, and
 upgrading from 10.2.x.
 
-C# itself is `coding`'s `csharp-coding`; SQL outside Epicor is `data`; API design is
+Parts, revisions, methods and job snapshots are `epicor-engineering-data`'s. C# itself is
+`coding`'s `csharp-coding`; SQL outside Epicor is `data`; API design is
 `architecture`'s `api-patterns`. A company's own directives, UD fields, servers and release
 belong in its own skills. This module rests on Epicor's public pages and its user forum, as
 Epicor's help is for customers: check each pattern against the help on the release in use. Its C# compiles only inside Kinetic, so it's unchecked and not yet proven on a named release.
