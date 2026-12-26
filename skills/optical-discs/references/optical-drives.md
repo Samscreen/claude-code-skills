@@ -18,7 +18,7 @@ tests on a single Pioneer BDR-209D, firmware 1.51: a lead to test, not a fact ab
    "not reported", not "off".
 4. **Read everything first, then change one setting, unsaved, and read it back.** Put it back at
    the end, and prove it by comparing the whole settings page.
-5. **Reload the disc before judging a setting.** Some apply only when a disc loads.
+5. **Reload the disc before judging a setting.** Some may apply only when a disc loads.
 6. **Don't save a setting to the drive unless its owner decides to.** Saving writes permanent memory.
 7. **Never send a command whose bytes you can't account for in two sources,** and never scan
    opcodes to see what answers (fact `od-sg-raw`).
@@ -85,8 +85,7 @@ power-cycled, so run it last (fact `od-redumper`).
   careful ripping. Compare checksums, not speeds.
 
 **Pioneer's Quiet Mode, from Linux.** Two open projects publish these bytes (facts `od-f4`,
-`od-qpx-code`), and both worked (seen once; the second was sent
-by a script, not `sg_raw`):
+`od-qpx-code`), and both worked (seen once; the second sent by a script, not `sg_raw`):
 
 ```bash
 sg_raw -r 256 /dev/sr0 3C 01 F4 00 00 00 00 01 00 00
@@ -95,21 +94,23 @@ sg_raw /dev/sr0 BB 00 00 00 FE 00 00 00 00 00 81 00
 
 The first reads the settings page: byte 2 is the mode now, byte 3 the saved one, and byte 9 is
 whether PureRead exists. The second sets a mode without saving: the `81` is `80` plus the mode, 0
-standard, 1 performance, 2 quiet, 3 persistent quiet. Adding `40` saves it.
+standard, 1 performance, 2 quiet, 3 persistent quiet. Adding `40` changes the saved value
+too; whether that outlasts a power cut wasn't tested.
 
-What followed, each seen once:
+Seen once, on one disc:
 
 | Mode when the disc loaded | Loads | Declared | Read, outer edge |
 |---|---|---|---|
-| Quiet or persistent quiet | 8 | 40x every time | 8.6x |
+| Quiet or persistent quiet | 8 | 40x every time | 8.6x (7 timed) |
 | Performance or standard | 6 | 14x every time | 13.0x |
 
-- **The mode in force when a disc loads decided its speed state.** Changing it later did nothing
-  until a reload.
-- **An unsaved mode survived a disc reload** and was gone after a power cut.
-- **The declared speed sometimes fell while a disc was in,** and never rose, cause unknown. Read it
-  before and after a long job.
-- **PureRead was reported unsupported,** though Pioneer sells it by name. Read byte 9 first.
+- **The mode at load matched the speed state in all 14 loads,** but the drive's older records show
+  quiet doesn't guarantee 40x. Whether a later change matters isn't settled: at 14x it did nothing;
+  at 40x, two switches to performance came before a drop to 14x, cause unproven.
+- **An unsaved mode survived a reload** and was gone after a power cut.
+- **The declared speed sometimes fell with a disc in,** and never rose. Read it before and
+  after a long job.
+- **PureRead was reported unsupported.** Read byte 9 first.
 
 ### Firmware
 
@@ -158,7 +159,6 @@ settings commands, so scan with a drive its list names.
 - **Calling a feature available because its settings page answered.** Read its support flag.
 - **Trying a mode with the disc in, seeing no change, and calling it useless.** Reload first.
 - **`sudo` in a Distrobox or Podman container for a root-only command.** Use the host.
-- **Quoting the declared speed, or `/proc`'s, as the reading speed.**
 - **Firmware chosen by model name,** or a flash begun without a backup.
 - **Setting a DVD region to "test" it.** Read it instead with `A4`.
 - **Stretching one drive's result to its whole family,** a common error of AI assistants.

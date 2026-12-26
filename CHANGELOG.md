@@ -6,9 +6,17 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.74] - 2026-12-26
+
 ### Changed
 
 - `optical-discs`' `optical-drives` no longer says whose drive its "seen once" lines came from.
+
+### Fixed
+
+- `optical-drives` said Pioneer's Quiet Mode at load decides the drive's speed, and that a later change does nothing.
+  The tests show only that the two matched in 14 loads. It also says now that one of the 14 wasn't timed, and that
+  whether a saved mode outlasts a power cut wasn't tested.
 
 ## [0.1.73] - 2026-12-26
 

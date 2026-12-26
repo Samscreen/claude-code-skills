@@ -6,6 +6,16 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-26 — `optical-drives` claims less from one drive's tests
+
+- **Reported, by the drive's tester (2026-12-26),** from the test logs: "decided its speed state" was too strong, and
+  8.6x was timed on 7 of 8 loads. Both were checked against the logs and are right.
+- **Changed:** the page says the mode matched the speed in 14 loads, that older records break the pattern, and that a
+  change with the disc in isn't settled. The same logs show no saved mode was taken through a power cut, so it says
+  that too.
+- **Why it slipped:** the first draft turned a match in every trial into a cause, against the module's own last step.
+- **Released as 0.1.74.** No mutation run: nothing under `src/skillcheck/core/` changed.
+
 ## 2026-12-26 — `optical-discs` starts with its drives module
 
 - **Asked, by the owner (2026-12-26):** a skill on optical disc hardware, firmware and software, chiefly from
