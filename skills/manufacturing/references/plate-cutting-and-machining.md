@@ -8,7 +8,7 @@ and milling AR plate.
 It covers plasma (including high-definition), oxyfuel, laser, waterjet, shearing and sawing, and
 machining after the cut. The `structural-and-wear-plate` module takes grade choice, the
 `plate-and-sheet-forming` module takes bending, and the `welding-procedures` module takes welding
-itself. Nesting software is out of scope.
+itself. Nesting and the cutting file are `cad-to-cut`.
 
 ## Rules
 
@@ -159,7 +159,7 @@ Mill and maker figures, each named elsewhere by its ID. Checked 2026-12-07.
 | `cut-hole-ratio` | Plasma holes: diameter at least the thickness | [Hypertherm](https://www.hypertherm.com/resources/faqs/how-can-i-cut-better-holes/) | "The general rule is to use a one-to-one thickness-to-hole ratio." | 2026-12-07 | 2027-06-07 |
 | `cut-small-hole` | A small plasma hole is under 1.5 times the thickness | [Hypertherm](https://www.hypertherm.com/resources/system-support/maintenance-and-use/cut-quality/hole-quality/) | "any hole whose diameter is less than 1.5 times the material thickness" | 2026-12-07 | 2027-06-07 |
 | `cut-true-hole` | True Hole: mild steel to 25 mm (1 in), holes 2 to 1 times the thickness | [Hypertherm](https://www.hypertherm.com/solutions/about-our-products/surecut-technology/true-hole/) | "diameter-to-material thickness ratio ranges from 2:1 to 1:1" | 2026-12-07 | 2027-06-07 |
-| `cut-iso9013-current` | ISO 9013:2017, with Amendment 1:2024, is current | [ISO](https://www.iso.org/standard/60321.html) | "This publication was last reviewed and confirmed in 2022. Therefore this version remains current." | 2026-12-07 | 2027-12-07 |
+| `cut-iso9013-current` | ISO 9013:2017, with Amendment 1:2024, is current | [SIS](https://www.sis.se/en/produkter/manufacturing-engineering/welding-brazing-and-soldering/welding-processes/iso-90132017amd-12024/) | "ISO 9013:2017/Amd 1:2024" and "quality tolerances — Amendment 1 Status: Valid" | 2026-12-26 | 2027-12-26 |
 | `cut-c46m-adopts` | AWS C4.6M is the US adoption of ISO 9013:2002 | [AWS](https://pubs.aws.org/p/1158/c46m2006r2012iso-90132002-idt-thermal-cutting-classification-of-thermal-cuts-geometric-product-specification-and-quality-tolerances) | "This is the U.S. national adoption of ISO 9013:2002" | 2026-12-07 | 2027-12-07 |
 | `cut-hss-limit` | SSAB limits HSS drills to unstable machines and 500 HBW | [SSAB 104](https://www.ssab.com/-/media/files/en/hardox/machining-of-hardox-wear-plate104env22024.pdf) | "HSS drills are only suitable up to 500 Brinell" | 2026-12-07 | 2027-12-07 |
 | `cut-thread-mill` | SSAB thread-mills Hardox 550 and harder | [SSAB 104](https://www.ssab.com/-/media/files/en/hardox/machining-of-hardox-wear-plate104env22024.pdf) | "Requires thread milling from Hardox® 550 to Hardox® Extreme." | 2026-12-07 | 2027-12-07 |
@@ -175,6 +175,6 @@ stated in our own words with a link.
 | Dillinger's DILLIDUR cutting module | Grinding before forming, small parts, strips | Copyright Dillinger; own words, short quotes |
 | Bisalloy's technical guide | Grinding before welding, shearing, quenching | Copyright Bisalloy; own words, short quotes |
 | Hypertherm's support pages | Holes, bevel, HAZ, True Hole | Copyright Hypertherm; own words, short quotes |
-| ISO and AWS publication pages | Editions and scope of ISO 9013, AWS C4.1 and C4.6M | Copyright ISO and AWS; named, page text quoted |
+| SIS and AWS publication pages | Editions and scope of ISO 9013, AWS C4.1 and C4.6M | Copyright each; named, page text quoted |
 | [AISC 360](https://www.aisc.org/aisc/publications/current-standards/aisc-360) | Thermally cut bolt holes | Copyright AISC; named, stated in our own words |
 | OSHA 1910.252, by fact `zinc-indoors` | Zinc-coated cutting | US federal work, public domain |

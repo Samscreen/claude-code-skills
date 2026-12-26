@@ -204,7 +204,7 @@ Versions, dates and defaults, each named elsewhere in this module by its ID. Che
 | `wd-content-controls` | Content controls can be locked and mapped to a custom XML part | [Working with Content Controls](https://learn.microsoft.com/en-us/office/vba/word/concepts/working-with-word/working-with-content-controls) | "does not accidentally delete" and "custom XML part" | 2026-11-24 | 2027-05-24 |
 | `wd-a11y` | Missing table headers are an error; heading styles a tip | [Accessibility Checker rules](https://support.microsoft.com/en-us/accessibility/office-accessibility/rules-for-the-accessibility-checker) | "Tables specify column header information." and "Documents use heading styles." | 2026-11-24 | 2027-05-24 |
 | `wd-docxtpl` | docxtpl 0.20.2 is LGPL-2.1-only | [PyPI](https://pypi.org/pypi/docxtpl/json) | "LGPL-2.1-only" | 2026-11-24 | 2027-02-24 |
-| `wd-iso-9001-2026` | ISO 9001:2026 was published on 2026-09-16 | [ISO/TC 176/SC 2](https://committee.iso.org/sites/tc176sc2/home/news.html) | "ISO 9001:2026 was published on 16 September 2026" | 2026-11-24 | 2027-05-24 |
+| `wd-iso-9001-2026` | ISO 9001:2026 is out, and 2015 certificates run to 2029 | [Global ACI](https://global-aci.org/en/news/global-aci-publishes-transition-requirements-for-iso-90012026/) | "Organisations already certified to ISO 9001:2015 will have until 30 September 2029" | 2026-12-26 | 2027-06-26 |
 
 ## Sources
 
@@ -217,5 +217,5 @@ stated in our own words with a link.
 | [Open XML SDK reference](https://learn.microsoft.com/en-us/dotnet/api/documentformat.openxml) | Templates, fields, numbering, with ISO/IEC 29500 excerpts | License not confirmed: our own words, short quotes |
 | [Microsoft Support](https://support.microsoft.com/) | Field updates, Accessibility Checker | Microsoft terms: our own words, short quotes |
 | [LibreOffice API](https://api.libreoffice.org/) | Index updates | License not confirmed: short quotes |
-| [ISO/TC 176/SC 2](https://committee.iso.org/sites/tc176sc2/home/news.html) | ISO 9001:2026's publication | © ISO: facts only |
+| Global ACI | ISO 9001:2026's transition | Copyright; short quote |
 | [PyPI](https://pypi.org/) | Versions and licenses | Facts only |

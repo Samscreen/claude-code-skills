@@ -1,0 +1,54 @@
+[
+  {
+    "query": "The DXF I sent to the plasma table came in 25 times too big. How do I fix it and stop it happening again?",
+    "should_trigger": true
+  },
+  {
+    "query": "How should I set up layers in a DXF so the cut lines, etch text and bend lines are handled right in ProNest?",
+    "should_trigger": true
+  },
+  {
+    "query": "What do I check on a nest before I release it to the cutting table?",
+    "should_trigger": true
+  },
+  {
+    "query": "ProNest keeps warning about open profiles and duplicate lines in this customer's DXF. How do I clean the file up?",
+    "should_trigger": true
+  },
+  {
+    "query": "We cut forty brackets from the old revision. How do we name and control cut files so that can't happen?",
+    "should_trigger": true
+  },
+  {
+    "query": "Who should be editing our ProNest process parameter spreadsheets and post processor, and where are those settings kept?",
+    "should_trigger": true
+  },
+  {
+    "query": "How far apart should parts be on a 1/2 inch plate nest, and when is common line or chain cutting worth it?",
+    "should_trigger": true
+  },
+  {
+    "query": "Write a Python script that checks a folder of DXF files for units, open contours and duplicates before nesting.",
+    "should_trigger": true
+  },
+  {
+    "query": "Should we cut 3/4 AR500 with plasma or waterjet, and how small a hole can we burn in it?",
+    "should_trigger": false
+  },
+  {
+    "query": "The plasma edge on 3/8 plate has heavy dross on the bottom. What amperage and cut speed should I use?",
+    "should_trigger": false
+  },
+  {
+    "query": "How do I run a test strip to find the K-factor for 10 gauge galvanized on our V die?",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a SOLIDWORKS macro that exports the flat pattern of every sheet metal part in an assembly.",
+    "should_trigger": false
+  },
+  {
+    "query": "What tolerances and datum symbols belong on the drawing for a welded bracket?",
+    "should_trigger": false
+  }
+]

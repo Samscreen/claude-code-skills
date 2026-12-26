@@ -6,6 +6,37 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-26 — Six modules built from the gaps list, and ISO's website no longer quoted
+
+- **Asked, by the owner (2026-12-26):** "yes, build the six modules and give me the research prompts". The
+  six came from a check of what was missing or thin. The prompts are R43, R44 and R45.
+- **Built:** the skill `research-and-decisions` with `checking-and-deciding`, from our own runs and the
+  studies it cites; and from R33 and R38, `engineering-drawings`, `cad-to-cut`, `fasteners-and-finishes`
+  and `shop-quality` in `manufacturing`, and `epicor-engineering-data` in `business-apps`. Each passed
+  the authoring review.
+- **Homes considered:** `project-bootstrap-and-audit`, `architecture`'s `architecture-and-design` and
+  `human-factors` for the new skill: each starts from a repository or a system, and a question about a
+  vendor's claim has neither. For the rest, `solidworks-automation` (code, not files for a table),
+  `plate-cutting-and-machining`, `welding-procedures`, `structural-and-wear-plate`,
+  `manufacturing-terms` and `epicor-kinetic`, which were full or answer another kind of request.
+- **What the filed research had wrong** is in each run's table. The main ones: the current structural bolt
+  standard is F3125-26; planning by revision in Kinetic is a separate license, and MRP uses only the
+  alternate method a site names as primary; and a small shop needn't balloon every dimension each setup.
+- **Not verified,** and said in the modules: how ProNest reads `$INSUNITS`, its open-contour tolerance and
+  prices; the text of paid standards; the DXF check on a real CAD export; and everything about Kinetic on
+  a live system, where most sources are forum posts. The length of `DrawNum` is disputed, 20 or 25.
+- **ISO's website isn't quoted from now on.** A notice on its catalog pages, read on
+  2026-12-26, bars using ISO's content with AI tools without its written permission. This stands beside
+  the 2026-12-09 entry's rule on ASTM's store. Five facts in the new modules and
+  ten older ones moved to a standards shop, a registrar, a maker or a paper. The glossary's definitions are
+  our own words, so its entries that link to an ISO page as their source stay, as do the dated runs. Checking a
+  new edition on ISO's site by eye is still fine; the fact then cites a source that allows it.
+- **AISC's draft code** was read once, and a second read was refused, so the module makes its two points
+  without citing it.
+- **No mutation run:** nothing under `src/skillcheck/core/` changed. **Trigger tests** are run by hand only,
+  and weren't.
+- **Released as 0.1.70.**
+
 ## 2026-12-26 — Checked against our own standard: 23 findings here, and 34 in the modules
 
 - **Asked, by the owner (2026-12-26):** "recursively check yourself both public and private against

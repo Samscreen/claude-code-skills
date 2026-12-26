@@ -9,6 +9,9 @@ headline claims; the receiving session checked these at their sources:
 | Claim | Status | Checked against (2026-12-04) |
 |---|---|---|
 | ISO 9001:2026 was published on 16 September 2026 | verified | [ISO 9001:2026](https://www.iso.org/standard/88464.html) |
+| ASTM F3125/F3125M-25 is current | contradicted, 2026-12-26: it's F3125/F3125M-26 | ASTM's store |
+| Hydrogen embrittlement starts at 150 ksi | contradicted in part, 2026-12-26: that's a cautious line; the industry review puts the climb above 39 HRC | IFI's review paper |
+| Balloon every dimension on each setup | contradicted, 2026-12-26: a first article is for a new or changed process, and isn't product acceptance | EN 9102:2024's preview |
 | Everything else | not yet checked | checked when a module uses it (`research/README.md`) |
 
 ---

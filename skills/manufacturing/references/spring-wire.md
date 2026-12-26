@@ -166,7 +166,7 @@ Each named above by its ID. Checked 2026-12-09.
 | `spring-a143-galv-embrittle` | ASTM A143/A143M-07(2020): galvanizing can speed embrittlement | [ASTM](https://store.astm.org/a0143_a0143m-07r20.html) | "susceptibility to embrittlement in certain steels that can be accelerated by galvanizing" | 2026-12-09 | 2027-12-09 |
 | `spring-b1031-bake` | ASTM B1031-26: baking usually mitigates plating hydrogen | [ASTM](https://store.astm.org/b1031-26e01.html) | "can usually be mitigated or prevented by baking after electroplating" | 2026-12-09 | 2027-12-09 |
 | `spring-b1031-validate` | B1031: a bake must be proved by test | [ASTM](https://store.astm.org/b1031-26e01.html) | "it cannot be assumed that baking will always effectively eliminate the risk" | 2026-12-09 | 2027-12-09 |
-| `spring-iso4042-current` | ISO 4042:2022 (Amd 1:2026) is current; 2018 withdrawn | [ISO](https://www.iso.org/standard/77913.html) | "gives recommendations to minimize the risk of hydrogen embrittlement" | 2026-12-09 | 2027-12-09 |
+| `spring-iso4042-current` | ISO 4042:2022 (Amd 1:2026) is current; 2018 superseded | [Lituo](https://www.tjlituo.com/hydrogen-embrittlement-in-fasteners/), [ANSI](https://blog.ansi.org/ansi/iso-4042-2022-fasteners-electroplated-coating/) | Checked by hand, 2026-12-26: “ISO 4042:2022, including Amendment 1:2026” and “revises the 2018 edition” | 2026-12-26 | 2027-12-26 |
 | `spring-aga-bath-temp` | Hot-dip zinc bath at 830 °F (443 °C), after acid pickling | [AGA](https://galvanizeit.org/uploads/publications/Zinc_Coatings.pdf) | "molten (830 F) zinc bath" | 2026-12-09 | 2027-12-09 |
 | `spring-aga-mech-zinc` | Mechanical zinc (ASTM B695) is mostly used on high-strength fasteners | [AGA](https://galvanizeit.org/uploads/publications/Zinc_Coatings.pdf) | "most commonly used on high-strength fasteners" | 2026-12-09 | 2027-12-09 |
 | `spring-jsse-tool-marks` | Marks about 3 % of d deep halve unpeened springs' fatigue strength | [J-STAGE](https://www.jstage.jst.go.jp/article/trbane1952/1985/30/1985_30_117/_article/-char/en) | "the fatigue strength will be weakened by about 50%" | 2026-12-09 | 2027-12-09 |
@@ -182,7 +182,7 @@ stated in our own words with a link.
 | Source | Used for | License |
 |---|---|---|
 | [ASTM](https://www.astm.org/) store pages: A227, A228, A313, A229, A510, A764, A143, A938, B1031 | Scopes, editions, tests; size limits from the standards' previews in our own words | Copyright ASTM; short quotes, no tables |
-| [ISO 4042](https://www.iso.org/standard/77913.html) | Edition; bake threshold in our own words | Copyright ISO; short quote |
+| Lituo, ANSI blog | ISO 4042 edition, bake threshold | Copyright each; short quotes |
 | [American Galvanizers Association](https://galvanizeit.org/uploads/publications/Zinc_Coatings.pdf) | Galvanizing, mechanical zinc | Copyright AGA; short quotes |
 | [Japan Society of Spring Engineers](https://www.jstage.jst.go.jp/article/trbane1952/1985/30/1985_30_117/_article/-char/en), 1985 | Tool marks and fatigue | Copyright JSSE; short quotes |
 | [Haver & Boecker](https://blog-oh.haverboecker.com/woven-wire/screen-section-alloy) | Stainless against carbon wire | Copyright the maker; short quotes |

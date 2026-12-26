@@ -1,6 +1,6 @@
 # Dependency map
 
-What `claude-code-skills` 0.1.69 is built from, runs on and relies on: the
+What `claude-code-skills` 0.1.70 is built from, runs on and relies on: the
 plugins it ships, the languages it's written in, its runtimes and tools, every package
 at its exact version, the GitHub Actions it pins, the services it uses, and the sources
 its skills' facts cite.
@@ -16,30 +16,31 @@ freshness run and the release workflow both run it.
 
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
-| `standards` | 0.1.69 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
-| `engineering` | 0.1.69 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-26 |
-| `engineering` | 0.1.69 | Apache-2.0 | `architecture` | reviewed 2026-12-24 |
-| `engineering` | 0.1.69 | Apache-2.0 | `business-apps` | reviewed 2026-12-26 |
-| `engineering` | 0.1.69 | Apache-2.0 | `coding` | reviewed 2026-12-26 |
-| `engineering` | 0.1.69 | Apache-2.0 | `data` | reviewed 2026-12-26 |
-| `engineering` | 0.1.69 | Apache-2.0 | `git-workflows` | reviewed 2026-12-26 |
-| `engineering` | 0.1.69 | Apache-2.0 | `house-style` | reviewed 2026-12-26 |
-| `engineering` | 0.1.69 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
-| `engineering` | 0.1.69 | Apache-2.0 | `manufacturing` | reviewed 2026-12-26 |
-| `engineering` | 0.1.69 | Apache-2.0 | `operations` | reviewed 2026-12-26 |
-| `engineering` | 0.1.69 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-26 |
-| `engineering` | 0.1.69 | Apache-2.0 | `security` | reviewed 2026-12-26 |
-| `engineering` | 0.1.69 | Apache-2.0 | `testing` | reviewed 2026-12-26 |
-| `engineering` | 0.1.69 | Apache-2.0 | `user-experience` | reviewed 2026-12-26 |
-| `engineering` | 0.1.69 | Apache-2.0 | `visual-design` | reviewed 2026-12-26 |
-| `personal` | 0.1.69 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
+| `standards` | 0.1.70 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
+| `engineering` | 0.1.70 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-26 |
+| `engineering` | 0.1.70 | Apache-2.0 | `architecture` | reviewed 2026-12-24 |
+| `engineering` | 0.1.70 | Apache-2.0 | `business-apps` | reviewed 2026-12-26 |
+| `engineering` | 0.1.70 | Apache-2.0 | `coding` | reviewed 2026-12-26 |
+| `engineering` | 0.1.70 | Apache-2.0 | `data` | reviewed 2026-12-26 |
+| `engineering` | 0.1.70 | Apache-2.0 | `git-workflows` | reviewed 2026-12-26 |
+| `engineering` | 0.1.70 | Apache-2.0 | `house-style` | reviewed 2026-12-26 |
+| `engineering` | 0.1.70 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
+| `engineering` | 0.1.70 | Apache-2.0 | `manufacturing` | reviewed 2026-12-26 |
+| `engineering` | 0.1.70 | Apache-2.0 | `operations` | reviewed 2026-12-26 |
+| `engineering` | 0.1.70 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-26 |
+| `engineering` | 0.1.70 | Apache-2.0 | `research-and-decisions` | reviewed 2026-12-26 |
+| `engineering` | 0.1.70 | Apache-2.0 | `security` | reviewed 2026-12-26 |
+| `engineering` | 0.1.70 | Apache-2.0 | `testing` | reviewed 2026-12-26 |
+| `engineering` | 0.1.70 | Apache-2.0 | `user-experience` | reviewed 2026-12-26 |
+| `engineering` | 0.1.70 | Apache-2.0 | `visual-design` | reviewed 2026-12-26 |
+| `personal` | 0.1.70 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
 
 ## Languages
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 414 |
-| JSON | 190 |
+| Markdown | 424 |
+| JSON | 196 |
 | Python | 68 |
 | YAML | 26 |
 | Shell | 4 |
@@ -229,14 +230,14 @@ again.
 | `architecture` | www.joelonsoftware.com | 1 |
 | `architecture` | www.thoughtworks.com | 1 |
 | `business-apps` | learn.microsoft.com | 55 |
+| `business-apps` | www.epiusers.help | 29 |
 | `business-apps` | support.microsoft.com | 25 |
 | `business-apps` | help.solidworks.com | 13 |
 | `business-apps` | developers.google.com | 9 |
 | `business-apps` | xlsxwriter.readthedocs.io | 9 |
 | `business-apps` | support.google.com | 8 |
-| `business-apps` | www.epiusers.help | 7 |
+| `business-apps` | www.epicor.com | 6 |
 | `business-apps` | raw.githubusercontent.com | 5 |
-| `business-apps` | www.epicor.com | 5 |
 | `business-apps` | pypi.org | 4 |
 | `business-apps` | help.libreoffice.org | 3 |
 | `business-apps` | doc.courtbouillon.org | 2 |
@@ -245,8 +246,9 @@ again.
 | `business-apps` | www.icaew.com | 2 |
 | `business-apps` | api.libreoffice.org | 1 |
 | `business-apps` | blog.documentfoundation.org | 1 |
-| `business-apps` | committee.iso.org | 1 |
 | `business-apps` | community.fabric.microsoft.com | 1 |
+| `business-apps` | erpvideo.epicor.com | 1 |
+| `business-apps` | global-aci.org | 1 |
 | `business-apps` | knowledge.workspace.google.com | 1 |
 | `business-apps` | openpyxl.readthedocs.io | 1 |
 | `business-apps` | owasp.org | 1 |
@@ -588,85 +590,135 @@ again.
 | `human-factors` | www.scielo.br | 1 |
 | `human-factors` | www.sciencedirect.com | 1 |
 | `manufacturing` | www.ssab.com | 52 |
-| `manufacturing` | store.astm.org | 20 |
-| `manufacturing` | www.hypertherm.com | 12 |
+| `manufacturing` | store.astm.org | 22 |
+| `manufacturing` | www.hypertherm.com | 16 |
 | `manufacturing` | www.uddeholm.com | 11 |
+| `manufacturing` | galvanizeit.org | 9 |
 | `manufacturing` | www.mate.com | 9 |
-| `manufacturing` | www.iso.org | 8 |
 | `manufacturing` | www.osha.gov | 8 |
+| `manufacturing` | www.twi-global.com | 8 |
 | `manufacturing` | crucible.com | 7 |
-| `manufacturing` | pubs.aws.org | 6 |
+| `manufacturing` | pubs.aws.org | 7 |
 | `manufacturing` | www.hobartbrothers.com | 6 |
 | `manufacturing` | www.lincolnelectric.com | 6 |
-| `manufacturing` | www.twi-global.com | 6 |
 | `manufacturing` | www.wilatooling.com | 6 |
+| `manufacturing` | boltcouncil.org | 5 |
 | `manufacturing` | www.imoa.info | 5 |
 | `manufacturing` | www.simona.de | 5 |
 | `manufacturing` | esab.com | 4 |
+| `manufacturing` | help.autodesk.com | 4 |
 | `manufacturing` | www.algoma.com | 4 |
+| `manufacturing` | xnet.hypertherm.com | 4 |
 | `manufacturing` | blog-oh.haverboecker.com | 3 |
 | `manufacturing` | d2mw1gqvnic7hf.cloudfront.net | 3 |
-| `manufacturing` | galvanizeit.org | 3 |
+| `manufacturing` | help.solidworks.com | 3 |
+| `manufacturing` | ntrs.nasa.gov | 3 |
 | `manufacturing` | www.buildusingsteel.org | 3 |
 | `manufacturing` | www.davi.com | 3 |
 | `manufacturing` | www.galvinfo.com | 3 |
 | `manufacturing` | www.iperf.org | 3 |
 | `manufacturing` | www.komasheets.com | 3 |
+| `manufacturing` | www.law.cornell.edu | 3 |
 | `manufacturing` | www.ssina.com | 3 |
 | `manufacturing` | wwwassets.e-ci.com | 3 |
-| `manufacturing` | xnet.hypertherm.com | 3 |
 | `manufacturing` | account.aisc.org | 2 |
-| `manufacturing` | help.solidworks.com | 2 |
+| `manufacturing` | bssa.org.uk | 2 |
+| `manufacturing` | kb.hyperthermcam.com | 2 |
+| `manufacturing` | nvlpubs.nist.gov | 2 |
+| `manufacturing` | standards.nasa.gov | 2 |
+| `manufacturing` | support.ptc.com | 2 |
 | `manufacturing` | wdmrolls.com | 2 |
+| `manufacturing` | webstore.ansi.org | 2 |
 | `manufacturing` | www.aws.org | 2 |
 | `manufacturing` | www.bisalloy.com | 2 |
 | `manufacturing` | www.cmc.com | 2 |
 | `manufacturing` | www.deistermachine.com | 2 |
 | `manufacturing` | www.jfe-steel.co.jp | 2 |
 | `manufacturing` | www.jstage.jst.go.jp | 2 |
-| `manufacturing` | www.law.cornell.edu | 2 |
 | `manufacturing` | www.majorflexmat.com | 2 |
+| `manufacturing` | www.mdpi.com | 2 |
 | `manufacturing` | www.metso.com | 2 |
+| `manufacturing` | www.portlandbolt.com | 2 |
+| `manufacturing` | www.sis.se | 2 |
+| `manufacturing` | www.wire-mesh.eu | 2 |
 | `manufacturing` | amiresources.arcelormittal.com | 1 |
-| `manufacturing` | bssa.org.uk | 1 |
+| `manufacturing` | armypubs.army.mil | 1 |
+| `manufacturing` | asmesections.com | 1 |
+| `manufacturing` | asq.org | 1 |
+| `manufacturing` | blog.ansi.org | 1 |
 | `manufacturing` | ch-delivery.lincolnelectric.com | 1 |
 | `manufacturing` | cloud.aisc.org | 1 |
+| `manufacturing` | connect.snv.ch | 1 |
 | `manufacturing` | contenthub.itwwelding.com | 1 |
+| `manufacturing` | crafter.fastenal.com | 1 |
 | `manufacturing` | cssbi.ca | 1 |
+| `manufacturing` | dml.msfc.nasa.gov | 1 |
 | `manufacturing` | doi.org | 1 |
+| `manufacturing` | ezdxf.readthedocs.io | 1 |
+| `manufacturing` | faculty.washington.edu | 1 |
 | `manufacturing` | gallaghercorp.com | 1 |
-| `manufacturing` | help.autodesk.com | 1 |
+| `manufacturing` | global-aci.org | 1 |
 | `manufacturing` | hypertherm.com | 1 |
+| `manufacturing` | indfast.org | 1 |
+| `manufacturing` | knowledge.bsigroup.com | 1 |
 | `manufacturing` | library.ctr.utexas.edu | 1 |
 | `manufacturing` | mgsrl.com | 1 |
 | `manufacturing` | nucor.com | 1 |
-| `manufacturing` | nvlpubs.nist.gov | 1 |
 | `manufacturing` | piranhafab.com | 1 |
 | `manufacturing` | plaskolite.com | 1 |
 | `manufacturing` | preview.sist.si | 1 |
+| `manufacturing` | pypi.org | 1 |
 | `manufacturing` | ras-systems.com | 1 |
 | `manufacturing` | rmtus.com | 1 |
 | `manufacturing` | rules.dnv.com | 1 |
 | `manufacturing` | std.samr.gov.cn | 1 |
-| `manufacturing` | support.ptc.com | 1 |
+| `manufacturing` | support.minitab.com | 1 |
 | `manufacturing` | swisssteel-group.com | 1 |
+| `manufacturing` | sys.global-aci.org | 1 |
+| `manufacturing` | tmep.cis.tennessee.edu | 1 |
+| `manufacturing` | tu-dresden.de | 1 |
+| `manufacturing` | uw.pressbooks.pub | 1 |
+| `manufacturing` | www.aisc.org | 1 |
 | `manufacturing` | www.alro.com | 1 |
+| `manufacturing` | www.asme.org | 1 |
 | `manufacturing` | www.astm.org | 1 |
+| `manufacturing` | www.atlantis-press.com | 1 |
+| `manufacturing` | www.autodesk.com | 1 |
+| `manufacturing` | www.boltscience.com | 1 |
+| `manufacturing` | www.bossard.com | 1 |
+| `manufacturing` | www.boutique.afnor.org | 1 |
+| `manufacturing` | www.brannonsteel.com | 1 |
 | `manufacturing` | www.clevelandcliffs.com | 1 |
 | `manufacturing` | www.clevelandsteeltool.com | 1 |
 | `manufacturing` | www.conic.co.jp | 1 |
 | `manufacturing` | www.creusabro.com | 1 |
+| `manufacturing` | www.dqsglobal.com | 1 |
 | `manufacturing` | www.ecfr.gov | 1 |
 | `manufacturing` | www.emcoplastics.com | 1 |
 | `manufacturing` | www.emplastic.com | 1 |
+| `manufacturing` | www.eugenefast.com | 1 |
+| `manufacturing` | www.goengineer.com | 1 |
+| `manufacturing` | www.graco.com | 1 |
+| `manufacturing` | www.groupe-tma.com | 1 |
+| `manufacturing` | www.haverboecker.com | 1 |
+| `manufacturing` | www.itl.nist.gov | 1 |
 | `manufacturing` | www.kohler-germany.com | 1 |
+| `manufacturing` | www.lrqa.com | 1 |
 | `manufacturing` | www.lvdgroup.com | 1 |
 | `manufacturing` | www.millerwelds.com | 1 |
+| `manufacturing` | www.mitutoyo.com | 1 |
+| `manufacturing` | www.nasa.gov | 1 |
+| `manufacturing` | www.nist.gov | 1 |
 | `manufacturing` | www.palram.com | 1 |
+| `manufacturing` | www.patientsafety.va.gov | 1 |
+| `manufacturing` | www.pfonline.com | 1 |
 | `manufacturing` | www.polyvantis.com | 1 |
 | `manufacturing` | www.rockprocessing.sandvik | 1 |
 | `manufacturing` | www.roechling.com | 1 |
+| `manufacturing` | www.sandia.gov | 1 |
+| `manufacturing` | www.steel.org.au | 1 |
 | `manufacturing` | www.streckerusa.com | 1 |
+| `manufacturing` | www.tjlituo.com | 1 |
 | `manufacturing` | www.tokaibane.com | 1 |
 | `manufacturing` | www.uni-bell.org | 1 |
 | `manufacturing` | www.voestalpine.com | 1 |
@@ -758,6 +810,14 @@ again.
 | `optimization-and-scheduling` | www.salabim.org | 1 |
 | `optimization-and-scheduling` | www.schedulingbenchmarks.org | 1 |
 | `optimization-and-scheduling` | www.sciencedirect.com | 1 |
+| `research-and-decisions` | arxiv.org | 5 |
+| `research-and-decisions` | eutils.ncbi.nlm.nih.gov | 4 |
+| `research-and-decisions` | aclanthology.org | 1 |
+| `research-and-decisions` | dlab.sauder.ubc.ca | 1 |
+| `research-and-decisions` | idl.iscram.org | 1 |
+| `research-and-decisions` | journals.sagepub.com | 1 |
+| `research-and-decisions` | www.cochrane.org | 1 |
+| `research-and-decisions` | www.sec.gov | 1 |
 | `security` | cheatsheetseries.owasp.org | 15 |
 | `security` | eur-lex.europa.eu | 12 |
 | `security` | raw.githubusercontent.com | 10 |
@@ -1019,7 +1079,6 @@ again.
 | `visual-design` | www.chartjs.org | 1 |
 | `visual-design` | www.cs.au.dk | 1 |
 | `visual-design` | www.etsi.org | 1 |
-| `visual-design` | www.iso.org | 1 |
 | `visual-design` | www.nature.com | 1 |
 | `visual-design` | www.perceptualedge.com | 1 |
 | `visual-design` | www.sciencedirect.com | 1 |

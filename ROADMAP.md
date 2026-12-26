@@ -72,12 +72,13 @@ research. These rules are that structure.
 | `security` | `engineering` | Threat models, authentication, authorization, cryptography, dependencies and the supply chain, privacy and licenses | shipped |
 | `agent-engineering` | `engineering` | Building skills and agent context files, agents reviewing each other, and defending agents against injection, choosing and running models, building agents, and speech, image and video pipelines | shipped |
 | `operations` | `engineering` | Running, troubleshooting or hardening Windows Server, Linux, containers, Kubernetes, cloud accounts, infrastructure as code and networks, and reading their logs and crash dumps | shipped |
-| `business-apps` | `engineering` | Automating or extending Excel, Word, Google Sheets, Epicor Kinetic and SOLIDWORKS (shipped: Word, Excel from code, Excel workbook modeling, Power Query and DAX, Google Sheets and Apps Script, Office Scripts and add-ins, Epicor Kinetic, SOLIDWORKS) | shipped |
+| `business-apps` | `engineering` | Automating or extending Excel, Word, Google Sheets, Epicor Kinetic and SOLIDWORKS (shipped: Word, Excel from code, Excel workbook modeling, Power Query and DAX, Google Sheets and Apps Script, Office Scripts and add-ins, Epicor Kinetic and its engineering data, SOLIDWORKS) | shipped |
 | `visual-design` | `engineering` | Themes, palettes, contrast, charts and accessibility | shipped |
 | `user-experience` | `engineering` | Reviewing, designing or testing how a program behaves for the person using it: status and feedback, windows and dialogs, settings and options, whether it's easy to learn and to use, help files and in-app help, and wall displays | shipped |
 | `optimization-and-scheduling` | `engineering` | Solvers, schedules and plans, with the people in them | shipped |
 | `human-factors` | `engineering` | Designing or changing what people do: the habits that look wasteful and serve a purpose. It never bends a factual finding | shipped |
-| `manufacturing` | `engineering` | Metal fabrication and manufacturing terms and practice: the standard terms with their metric and foreign names, plate selection, cutting, forming, welding, wear surfacing and screen media | shipped |
+| `research-and-decisions` | `engineering` | Planning research, checking a report or a claim at its source, starting on a new subject, and choosing between options | shipped |
+| `manufacturing` | `engineering` | Metal fabrication and manufacturing terms and practice: the standard terms with their metric and foreign names, drawings, CAD to cut, plate selection, cutting, forming, welding, bolts and finishes, wear surfacing, screen media and shop quality | shipped |
 | `linux-gaming` | `personal` | Proton, Steam and handheld PCs | shipped |
 
 ## Modules
@@ -162,6 +163,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `human-factors` | `human-factors` | The habits, notions and mindsets common to people that look odd or wasteful from outside but serve a purpose: what each is for, how to spot one before a design, an automation or an optimization removes it, and how to design with it. Loaded only by the few agents that design or change what people do; it never bends a factual finding | shipped | standard | R23, R23b, R23c |
 | `studying-work` | `human-factors` | Finding what a step is for: watching and interviewing people at their work, goals and plans, how deep to go, and the traps that bend a study | shipped | standard | R23b, R23c, R23d |
 | `cognitive-task-analysis` | `human-factors` | Finding the judgment and cues behind expert work: the Critical Decision Method, ACTA, what each produces and costs, and when it beats task analysis or a visit | shipped | standard | R23c, R23d |
+| `checking-and-deciding` | `research-and-decisions` | Research framed by its decision, who is placed to know, checking quotes, studies, vendor claims and AI reports, sources that disagree, when to stop, reversible choices, premortems, and a first week on a new subject | shipped | core | own practice |
 | `usability-review` | `user-experience` | A heuristic review of a program's interface: status that's current, consistency, error prevention and recovery, recognition over recall, severity ratings | shipped | standard | R27, R27b |
 | `windows-and-dialogs` | `user-experience` | When a window or dialog appears, modality, focus and stacking, no value shown before it's true, nothing hidden behind another, confirmation or undo | shipped | standard | R27, R27b |
 | `settings-and-options` | `user-experience` | Defaults, presets, progressive disclosure, each setting in one place, and how many choices is too many | shipped | standard | R27, R27b, R29c |
@@ -249,8 +251,11 @@ Grouped by subject; the Skill column is each module's one home.
 | `google-sheets-and-apps-script` | `business-apps` | Google Sheets workbooks people use and Apps Script: limits, named functions, `LET` and `LAMBDA`, protected ranges, Gemini in Sheets, triggers, quotas and `clasp` | shipped | core | R16c |
 | `word-documents` | `business-apps` | Generating and filling Word templates | shipped | core | R16, R16b, R20c |
 | `epicor-kinetic` | `business-apps` | BPM, BAQ, REST API v2, Functions, from public knowledge only | shipped | core | R16 |
+| `epicor-engineering-data` | `business-apps` | Epicor Kinetic as the engineering record: the method tables' key, revisions and alternates, ECO groups, `DrawNum`, attachments, jobs as snapshots, what a CAD or nesting integration writes and in what order, and how to confirm a field in your own system | shipped | core | R33 |
 | `solidworks-automation` | `business-apps` | VBA and C# macros, documents, drawings, sheet metal, exports | shipped | core | R16 |
 | `manufacturing-terms` | `manufacturing` | The glossary of fabrication and manufacturing terms: thirteen domains in JSON Lines, a lookup and check script, and company maps onto its IDs | shipped | standard | R33 |
+| `engineering-drawings` | `manufacturing` | Drawing standards and editions, title block and revisions, tolerances by process, ISO general tolerances, GD&T and datums, hole patterns, stack-ups, bend and weld notes, foreign prints, inch and metric, governing file, release checklist | shipped | standard | R33 |
+| `cad-to-cut` | `manufacturing` | CAD to cutting table: flat pattern, DXF units, layers and contours, file revision, nesting, ProNest settings and versions, release and first-part checks, posting back to the business system | shipped | standard | R33 |
 | `structural-and-wear-plate` | `manufacturing` | Choosing and specifying A36, A572-50, A514 and abrasion-resistant plate and its brands: strength against hardness, what a purchase order states, ISO equivalents, melt origin | shipped | standard | R34, R35 |
 | `plate-cutting-and-machining` | `manufacturing` | Plasma, oxyfuel, laser and waterjet cutting of structural and wear plate, the heat-affected edge, cut quality, and drilling and machining hard plate | shipped | standard | R33, R34 |
 | `plate-and-sheet-forming` | `manufacturing` | Press brake bending and rolling of sheet, structural and wear plate: radii and die openings, force, springback, K-factor tests, gauge thickness and galvanized coatings | shipped | standard | R33, R34, R38 |
@@ -266,6 +271,8 @@ Grouped by subject; the Skill column is each module's one home.
 | `cutting-process-settings` | `manufacturing` | Plasma and oxyfuel settings by thickness: reading cut charts, gases, pierce and edge-start limits, hole quality, thick AR preheat and postheat | shipped | standard | R39 |
 | `wire-welding` | `manufacturing` | Welding small wire to plate: joints, GTAW settings, filler, spring wire and why not to weld it, stainless care, tests and which code | shipped | standard | R39 |
 | `tool-steel-and-thick-plate-welding` | `manufacturing` | Repair welding of tool steel, welding thick AR and Hardox to 5 in, and preparing thermal-cut edges for welding | shipped | standard | R39 |
+| `fasteners-and-finishes` | `manufacturing` | Bolt grades and substitutes, reuse, preload and vibration, galvanized and plated bolts, hot-dip galvanizing after fabrication, paint and powder, stainless pickling, mixed metals | shipped | standard | R33, R38 |
+| `shop-quality` | `manufacturing` | Quality in a small shop: first piece, AS9102 and PPAP, gauges, calibration, certificates at receiving, nonconforming parts, root cause, sampling, control charts, records, ISO 9001, and what to leave out | shipped | standard | R33, R38 |
 | `linux` | `operations` | Administration and troubleshooting across distributions | shipped | standard | R15 |
 | `networking-security` | `operations` | Firewalls, segmentation, IDS, VPN, Wi-Fi, DNS | shipped | standard | R15 |
 | `docker-containers` | `operations` | Dockerfiles, Compose, hardening, registries | shipped | standard | R15 |

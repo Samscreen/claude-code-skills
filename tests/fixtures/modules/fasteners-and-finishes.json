@@ -1,0 +1,54 @@
+[
+  {
+    "query": "The drawing calls for 3/4 A325 bolts and we only have Grade 8 on the shelf. Can we use those instead?",
+    "should_trigger": true
+  },
+  {
+    "query": "Bolts on our vibrating feeder keep backing out even with split lock washers. What actually fixes it?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can A490 or 12.9 bolts be hot-dip galvanized or zinc plated, or will they crack?",
+    "should_trigger": true
+  },
+  {
+    "query": "Where do I put vent and drain holes in a welded tube frame before it goes out for hot-dip galvanizing?",
+    "should_trigger": true
+  },
+  {
+    "query": "What torque for a galvanized 5/8 Grade 5 bolt, and does it change if I oil the threads?",
+    "should_trigger": true
+  },
+  {
+    "query": "Powder coat keeps chipping off the laser cut edges of our mild steel brackets. How should we prep them?",
+    "should_trigger": true
+  },
+  {
+    "query": "We took down a bolted A325 connection. Can the galvanized bolts go back in?",
+    "should_trigger": true
+  },
+  {
+    "query": "The 304 welds have brown and blue heat tint. Do we pickle or passivate, and which ASTM spec covers it?",
+    "should_trigger": true
+  },
+  {
+    "query": "What inside bend radius do I need on 10 gauge G90 sheet so the zinc doesn't crack on the press brake?",
+    "should_trigger": false
+  },
+  {
+    "query": "Can I electroplate music wire springs, and how long should they be baked afterward?",
+    "should_trigger": false
+  },
+  {
+    "query": "What die clearance and punch size do I use for 3/8 bolt holes in 3/16 galvanized plate?",
+    "should_trigger": false
+  },
+  {
+    "query": "What preheat and filler should the WPS call for on AR400 liners welded to A36?",
+    "should_trigger": false
+  },
+  {
+    "query": "How tight should side-tensioned screen cloth be, and how far apart do the clamp rail bolts go?",
+    "should_trigger": false
+  }
+]

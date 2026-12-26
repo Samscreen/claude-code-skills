@@ -45,6 +45,7 @@
     "optimization-and-scheduling": "off",
     "procedure-generator": "off",
     "project-bootstrap-and-audit": "off",
+    "research-and-decisions": "off",
     "security": "off",
     "skill-creator": "on",
     "skill-orchestrator": "off",

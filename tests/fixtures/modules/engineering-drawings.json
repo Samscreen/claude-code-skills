@@ -1,0 +1,54 @@
+[
+  {
+    "query": "What should I check on a fabrication drawing before I release it to the shop floor?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our title block says .XXX is plus or minus .005 but the part is plasma cut plate. What tolerances should the block carry?",
+    "should_trigger": true
+  },
+  {
+    "query": "We got a German print that says ISO 2768-mK with no projection symbol I recognize. How do I read it before we cut?",
+    "should_trigger": true
+  },
+  {
+    "query": "The DXF and the drawing don't match on a hole location. Which one governs?",
+    "should_trigger": true
+  },
+  {
+    "query": "Three plates and two welds stack up inside a channel. Should I add the tolerances or use root sum square?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is a position callout worth it for the bolt holes in a flame-cut base plate, and what should the datums be?",
+    "should_trigger": true
+  },
+  {
+    "query": "Which edition of ASME Y14.5 is current, and what does a drawing mean if no tolerancing standard is named on it?",
+    "should_trigger": true
+  },
+  {
+    "query": "How should a drawing for a formed bracket show the bends and the flat pattern?",
+    "should_trigger": true
+  },
+  {
+    "query": "Write a SOLIDWORKS macro that exports every sheet of a drawing to PDF with the revision in the file name.",
+    "should_trigger": false
+  },
+  {
+    "query": "What K-factor and bend deduction should I use for 1/4 inch A36 on a 2 inch V die?",
+    "should_trigger": false
+  },
+  {
+    "query": "How do I nest these DXF parts on a 4 by 8 sheet with common-line cutting?",
+    "should_trigger": false
+  },
+  {
+    "query": "How do I do a gauge R&R on the calipers we use for incoming inspection?",
+    "should_trigger": false
+  },
+  {
+    "query": "What preheat and filler do I put in a WPS for welding AR400 to A36?",
+    "should_trigger": false
+  }
+]

@@ -6,6 +6,37 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.70] - 2026-12-26
+
+Six new modules: one on researching and deciding, and five for a metal shop's office.
+
+### Added
+
+- `research-and-decisions`, a new skill, with its module `checking-and-deciding`: framing research by the
+  decision it serves, checking a claim, study or AI report at its source, and choosing between options.
+- `manufacturing`'s `engineering-drawings`: tolerances by process, ISO callouts, stack-ups, foreign
+  prints, and which file governs.
+- `manufacturing`'s `cad-to-cut`: the flat pattern, DXF units and revision, nesting, and the first-part
+  check, with a script that reads a DXF before it's cut.
+- `manufacturing`'s `fasteners-and-finishes`: bolt grades and swaps, preload, galvanized bolts, hot-dip
+  galvanizing, paint and powder.
+- `manufacturing`'s `shop-quality`: first-piece checks, gauges, certificates, nonconforming parts and
+  ISO 9001, and what a small shop can leave out.
+- `business-apps`' `epicor-engineering-data`: parts, revisions, methods, ECO groups and job snapshots in
+  Epicor Kinetic, and what a CAD or nesting program writes.
+- Research prompts R43 to R45: internal tools on Windows, a small company's email fraud and shop network,
+  and Epicor Kinetic beyond code.
+
+### Changed
+
+- No fact quotes ISO's website any more. Its notice bars using its content with AI tools, so ten facts in
+  seven modules now rest on other sources.
+- `structural-and-wear-plate`: don't hot-dip galvanize AR plate, which loses its hardness.
+
+### Fixed
+
+- The glossary's first-angle projection entry names ISO 5456-2, not ISO 128-30.
+
 ## [0.1.69] - 2026-12-26
 
 Every module and this repository were checked against their own rules, and against each other.

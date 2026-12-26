@@ -1,6 +1,6 @@
 ---
 name: business-apps
-description: "Word, Excel, PDF, Google Sheets, Epicor Kinetic and SOLIDWORKS: .dotx templates, Office themes, .xlsx formulas, Apps Script, BPMs, BAQs and REST, macros and DXF or STEP export. Read it before such work, and before answering any question about it."
+description: "Word, Excel, PDF, Google Sheets, Epicor Kinetic and SOLIDWORKS: .dotx templates, Office themes, .xlsx formulas, Apps Script, BPMs, BAQs, REST, part revisions and methods, macros, DXF export. Read it before such work, and before any question about it."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-26"
@@ -13,8 +13,8 @@ metadata:
 Code that produces, fills or extends what a business runs on: Word documents from templates, Excel
 workbooks written and read from code or built by hand, Power Query and the data model behind Power
 BI and Excel, Office Scripts and Excel add-ins, Google Sheets workbooks and the Apps Script behind
-them, Epicor Kinetic directives, Functions, BAQs and its REST API, and SOLIDWORKS macros, add-ins
-and exports. The language the code is written in is `coding`, VBA included; colors and fonts are
+them, Epicor Kinetic directives, Functions, BAQs, REST API and engineering records, and SOLIDWORKS
+macros, add-ins and exports. The language the code is written in is `coding`, VBA included; colors and fonts are
 `visual-design`; a company's own templates, configuration and approval rules live in that company's
 own skills, which use these for the mechanics.
 
@@ -48,6 +48,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`pdf-from-code`](references/pdf-from-code.md) | Making accessible PDFs from code: tagged PDF and PDF/UA from Playwright or Chrome, LibreOffice, Word, WeasyPrint and Typst, untagged ReportLab and matplotlib files, tags lost in a merge, and checking with veraPDF in CI |
 | [`solidworks-automation`](references/solidworks-automation.md) | The SOLIDWORKS API from a VBA macro, a C# add-in or a stand-alone program: opening documents and checking load errors, custom properties, configurations, drawing views, sheet-metal flat patterns to DXF, STEP and PDF export, batch runs over a folder, and releasing COM objects |
 | [`epicor-kinetic`](references/epicor-kinetic.md) | Epicor Kinetic and ERP 10.2.x on the server: BPM method, data and updatable BAQ directives, what an in-transaction directive may do, C# in directives and Epicor Functions, BAQs, REST API v2 and API keys, and code that breaks when upgrading to Kinetic |
+| [`epicor-engineering-data`](references/epicor-engineering-data.md) | Epicor parts, revisions, methods, alternates, ECO groups, drawing numbers, attachments, job snapshots, and CAD or nesting write-back |
 | [`google-sheets-and-apps-script`](references/google-sheets-and-apps-script.md) | Google Sheets workbooks people use and Apps Script: the 20 million cell limit, whole-column slowness, named functions, `LET`, `LAMBDA`, `XLOOKUP` and `QUERY`, protected ranges, `IMPORTRANGE`, `=AI()`, triggers, quotas and the 6-minute limit, scopes, V8 and Rhino, `clasp`, the admin switch, and moving between Sheets and Excel |
 | [`power-query-and-dax`](references/power-query-and-dax.md) | Power Query M and the data model in Power BI and Excel: query folding and why a step stops it, `Value.NativeQuery`, privacy levels and `Formula.Firewall` errors, scheduled and incremental refresh and gateways, measures against calculated columns, `CALCULATE`, `DIVIDE`, date tables and time intelligence |
 | [`office-scripts-and-add-ins`](references/office-scripts-and-add-ins.md) | Office Scripts and Office JavaScript add-ins for Excel: choosing them over VBA or Python in Excel, scripts in Power Automate flows, `fetch` and keys, scheduling, the Cloud Policy settings, `context.sync()`, requirement sets and ExcelApi 1.21, custom functions and `#BUSY!`, the unified and XML manifests, and Integrated apps deployment |
