@@ -77,6 +77,7 @@ research. These rules are that structure.
 | `user-experience` | `engineering` | Reviewing, designing or testing how a program behaves for the person using it: status and feedback, windows and dialogs, settings and options, whether it's easy to learn and to use, help files and in-app help, and wall displays | shipped |
 | `optimization-and-scheduling` | `engineering` | Solvers, schedules and plans, with the people in them | shipped |
 | `human-factors` | `engineering` | Designing or changing what people do: the habits that look wasteful and serve a purpose. It never bends a factual finding | shipped |
+| `research-and-decisions` | `engineering` | Planning research, checking a report or a claim at its source, starting on a new subject, and choosing between options | shipped |
 | `manufacturing` | `engineering` | Metal fabrication and manufacturing terms and practice: the standard terms with their metric and foreign names, plate selection, cutting, forming, welding, wear surfacing and screen media | shipped |
 | `linux-gaming` | `personal` | Proton, Steam and handheld PCs | shipped |
 
@@ -162,6 +163,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `human-factors` | `human-factors` | The habits, notions and mindsets common to people that look odd or wasteful from outside but serve a purpose: what each is for, how to spot one before a design, an automation or an optimization removes it, and how to design with it. Loaded only by the few agents that design or change what people do; it never bends a factual finding | shipped | standard | R23, R23b, R23c |
 | `studying-work` | `human-factors` | Finding what a step is for: watching and interviewing people at their work, goals and plans, how deep to go, and the traps that bend a study | shipped | standard | R23b, R23c, R23d |
 | `cognitive-task-analysis` | `human-factors` | Finding the judgment and cues behind expert work: the Critical Decision Method, ACTA, what each produces and costs, and when it beats task analysis or a visit | shipped | standard | R23c, R23d |
+| `checking-and-deciding` | `research-and-decisions` | Research framed by its decision, who is placed to know, checking quotes, studies, vendor claims and AI reports, sources that disagree, when to stop, reversible choices, premortems, and a first week on a new subject | shipped | core | own practice |
 | `usability-review` | `user-experience` | A heuristic review of a program's interface: status that's current, consistency, error prevention and recovery, recognition over recall, severity ratings | shipped | standard | R27, R27b |
 | `windows-and-dialogs` | `user-experience` | When a window or dialog appears, modality, focus and stacking, no value shown before it's true, nothing hidden behind another, confirmation or undo | shipped | standard | R27, R27b |
 | `settings-and-options` | `user-experience` | Defaults, presets, progressive disclosure, each setting in one place, and how many choices is too many | shipped | standard | R27, R27b, R29c |

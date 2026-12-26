@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:f364340d-450d-5640-aa41-9300fece76ef",
+  "serialNumber": "urn:uuid:c0c5e715-c88e-577d-bdca-bbb011cf145b",
   "version": 1,
   "metadata": {
     "tools": {
@@ -18,7 +18,7 @@
       "type": "application",
       "bom-ref": "claude-code-skills",
       "name": "claude-code-skills",
-      "version": "0.1.69",
+      "version": "0.1.70",
       "licenses": [
         {
           "expression": "Apache-2.0"
@@ -33,11 +33,11 @@
       "properties": [
         {
           "name": "claude-code-skills:language",
-          "value": "Markdown: 414 file(s)"
+          "value": "Markdown: 419 file(s)"
         },
         {
           "name": "claude-code-skills:language",
-          "value": "JSON: 190 file(s)"
+          "value": "JSON: 191 file(s)"
         },
         {
           "name": "claude-code-skills:language",
@@ -466,9 +466,9 @@
     },
     {
       "type": "application",
-      "bom-ref": "plugin:engineering@0.1.69",
+      "bom-ref": "plugin:engineering@0.1.70",
       "name": "engineering",
-      "version": "0.1.69",
+      "version": "0.1.70",
       "description": "A Claude Code plugin from this repository's catalog.",
       "licenses": [
         {
@@ -3121,6 +3121,51 @@
         },
         {
           "type": "data",
+          "bom-ref": "skill:research-and-decisions",
+          "name": "research-and-decisions",
+          "description": "reviewed 2026-12-26",
+          "licenses": [
+            {
+              "expression": "Apache-2.0"
+            }
+          ],
+          "properties": [
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "arxiv.org: 5 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "eutils.ncbi.nlm.nih.gov: 4 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "aclanthology.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "dlab.sauder.ubc.ca: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "idl.iscram.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "journals.sagepub.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.cochrane.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.sec.gov: 1 fact(s)"
+            }
+          ]
+        },
+        {
+          "type": "data",
           "bom-ref": "skill:security",
           "name": "security",
           "description": "reviewed 2026-12-26",
@@ -4243,9 +4288,9 @@
     },
     {
       "type": "application",
-      "bom-ref": "plugin:personal@0.1.69",
+      "bom-ref": "plugin:personal@0.1.70",
       "name": "personal",
-      "version": "0.1.69",
+      "version": "0.1.70",
       "description": "A Claude Code plugin from this repository's catalog.",
       "licenses": [
         {
@@ -4302,9 +4347,9 @@
     },
     {
       "type": "application",
-      "bom-ref": "plugin:standards@0.1.69",
+      "bom-ref": "plugin:standards@0.1.70",
       "name": "standards",
-      "version": "0.1.69",
+      "version": "0.1.70",
       "description": "A Claude Code plugin from this repository's catalog.",
       "licenses": [
         {
@@ -4525,9 +4570,9 @@
         "pkg:golang/github.com/vale-cli/vale/v3/cmd/vale@v3.33.1",
         "pkg:golang/github.com/zricethezav/gitleaks/v8@v8.30.1",
         "pkg:npm/%40anthropic-ai/claude-code@2.1.353",
-        "plugin:engineering@0.1.69",
-        "plugin:personal@0.1.69",
-        "plugin:standards@0.1.69",
+        "plugin:engineering@0.1.70",
+        "plugin:personal@0.1.70",
+        "plugin:standards@0.1.70",
         "project:skillcheck@0.0.0",
         "tool:GitHub-hosted runner@ubuntu-latest",
         "tool:Go@1.27",
