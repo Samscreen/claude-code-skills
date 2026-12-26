@@ -204,8 +204,9 @@ latest release.
 packages by URL (fact `vale-packages`). So one change here reaches every repository's next run,
 with no copies to keep in step.
 
-**What others do.** markdownlint checks Markdown's structure, not its words. A check written into
-this repository's own tooling would only run here.
+**What others do.** markdownlint checks Markdown's structure, not its words, so run it beside
+this one, as `markdown-linting` says. A check written into this repository's own tooling would
+only run here.
 
 **What each choice costs.**
 

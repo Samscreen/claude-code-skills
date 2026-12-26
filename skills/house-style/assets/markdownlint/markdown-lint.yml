@@ -1,0 +1,48 @@
+name: Markdown
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: markdown-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  markdown:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      LINTER: markdownlint-cli2@0.25.0
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "26"
+
+      - name: Prove the configuration catches a mistake of each kind
+        run: |
+          status=0
+          found=$(printf '# Title\n\n### Skipped a level\n\n* A star\n\n```\nno language\n```\n' |
+            npx --yes "$LINTER" --no-modules --no-globs - 2>&1) || status=$?
+          if [ "$status" -ne 1 ]; then
+            echo "::error::markdownlint-cli2 exited $status on the canary, not 1: $found"
+            exit 1
+          fi
+          for rule in MD001 MD004 MD040; do
+            if ! grep -q "$rule" <<< "$found"; then
+              echo "::error::$rule let the canary through"
+              exit 1
+            fi
+          done
+
+      # --no-modules: a pull request can add a JavaScript configuration, which would run here.
+      - name: Check the Markdown
+        run: npx --yes "$LINTER" --no-modules "**/*.md"
