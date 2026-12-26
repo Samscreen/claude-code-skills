@@ -111,7 +111,8 @@ Figures are mean lateness (early jobs count as zero), then the share of jobs lat
   times as planned, hinted CP-SAT came 1.5 ± 2.6 ahead of ATC.
 
 **Its limits:** one made-up shop, one objective, no setups, breakdowns or crews, ATC's two settings
-picked without tuning, and few jobs waiting at once. It shows how to compare, and why a hint and a
+picked without tuning, and few jobs waiting at once. CP-SAT ran on one worker, where it's designed for
+eight or more (fact `os-cpsat-8-workers`), so this may understate it. It shows how to compare, and why a hint and a
 strong baseline matter. It doesn't show that a rule matches a solver in your shop: setups and shared
 crews give planning ahead more to work with, and this has neither.
 
@@ -129,6 +130,8 @@ crews give planning ahead more to work with, and this has neither.
   runs next.
 
 ## Audit
+
+Severity uses the standard's status words.
 
 | Check | What to look for | Severity | Fix |
 |---|---|---|---|

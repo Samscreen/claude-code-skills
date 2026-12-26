@@ -44,7 +44,7 @@ shop. Which grade to buy is the `structural-and-wear-plate` module; cutting and 
    matches A36 and A572 Grade 50; A514 grooves take matching high-strength filler. AR and wear
    plate take low-strength filler (fact `weld-ssab-filler`). Austenitic 307 or 309 filler avoids
    preheat on most Hardox grades (fact `weld-austenitic-no-preheat`), but its fume carries
-   chromium (VI), which OSHA regulates separately.
+   chromium (VI): `wear-surfacing`, rule 12, has the controls.
 7. **Control hydrogen by designator and storage.** Specify the H-designator (fact
    `weld-h-designators`). SSAB asks for 5 ml/100 g or less (fact `weld-ar400f-preheat`): H4
    electrodes or solid wire, not H8 or H16 flux-cored wire. Keep opened electrodes in a heated

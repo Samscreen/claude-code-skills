@@ -102,7 +102,8 @@ files you made; a backup file from a stranger can carry harm.
 3. **Disconnect the backups,** and check from a clean machine that the unreachable copy is whole.
 4. **Move to phones.** Assume the attacker reads your mail and chat (fact `bak-isolate`).
 5. **Call from the paper list:** the insurer first if the policy names responders, then an incident
-   response firm, a lawyer, and the police. In the US that's CISA or the FBI, in the UK the NCSC.
+   response firm, a lawyer, and the authorities: in the US the FBI, with CISA for help; in the UK
+   the police and the NCSC.
 6. **Lock out the accounts the attacker used,** and administrators, from a clean machine. Check that
    you won't lock yourself out of the recovery systems.
 7. **Keep evidence:** an image and memory capture of a few affected machines, and the logs, before

@@ -7,7 +7,7 @@ and AGENTS.md. It ends with what a team of one to three should copy.
 
 What one form, table or window does is `forms`', `tables-and-grids`' or `interface-patterns`'.
 Color, spacing and type tokens are `visual-theme`'s, the words `interface-text`'s, and running
-picture tests `feedback-loop`'s. What goes in an agent's instructions is `agent-context-files`'.
+picture tests `testing`'s `screenshot-tests`. What goes in an agent's instructions is `agent-context-files`'.
 
 ## Rules
 

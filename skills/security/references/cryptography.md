@@ -6,8 +6,8 @@ what to move off, and by when.
 
 Storing passwords is `sign-in-and-recovery`'s. Where keys and secrets live is the standard's
 dimension 7, *Secrets, security and data classification*. Signing what you ship is
-`supply-chain-security`'s, and certificates on servers are `operations`' `windows-admin` and
-`networking-security`.
+`supply-chain-security`'s, and a certificate from Windows' own authority is `operations`'
+`windows-admin`. Getting and renewing a public server certificate isn't covered yet.
 
 ## Rules
 

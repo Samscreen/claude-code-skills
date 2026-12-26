@@ -5,8 +5,8 @@ table or one number is better, where an axis starts, and what to do about pies, 
 gauges, 3D, uncertainty, missing data and process data.
 
 How much to put on a chart or a dashboard, and labels, order and number format, are
-`readable-charts-and-dashboards`'; color, contrast, text alternatives and libraries
-`data-visualization`'s; screens on a wall `wall-displays`'. A company's own chart style sits on
+`readable-charts-and-dashboards`'; color, contrast and libraries
+`data-visualization`'s; text alternatives `accessible-charts`'; screens on a wall `wall-displays`'. A company's own chart style sits on
 top of this module, in that company's repository.
 
 ## Rules
@@ -72,7 +72,7 @@ top of this module, in that company's repository.
 
 - **Two lines on two axes "to show they're related".** The scales you picked set where they cross.
   For a relationship, use a scatter plot.
-- **Invented data.** AI assistants fill gaps to make a chart look finished. Plot what exists,
+- **Invented data.** AI assistants fill gaps to look finished. Plot what exists,
   and mark sample data "example data" on the chart itself.
 
 ## Audit

@@ -3,7 +3,7 @@ name: data
 description: "SQL and databases: schemas, migrations, indexes, window functions, transactions and retries, row-level security; SQL Server first, then PostgreSQL. Read it before designing or changing a database or its SQL, and before any question about one."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-03"
+  reviewed: "2026-12-26"
 ---
 
 # Data

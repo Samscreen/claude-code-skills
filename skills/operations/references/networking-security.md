@@ -96,7 +96,9 @@ Casting across VLANs needs an mDNS reflector: a hole, so allow named devices onl
 ### VPN, Wi-Fi, DNS, IDS and capture
 
 - **WireGuard:** generate each key on its device with `umask 077`, one key per device, and keep
-  each peer's `AllowedIPs` to the addresses it owns.
+  each peer's `AllowedIPs` to the addresses it owns. Its key exchange is X25519 alone, which
+  `cryptography` says to move off, so give each pair a `PresharedKey` (`wg genpsk`), sent
+  apart (fact `net-wg-psk`).
 - **Wi-Fi:** a long passphrase, PMF required, guests and WPA2-only devices each on their own
   SSID. With RADIUS, WPA3-Enterprise (802.1X).
 - **DNS:** a local filtering resolver (Pi-hole, AdGuard Home, Unbound) forwarding over DNS over
@@ -106,7 +108,7 @@ Casting across VLANs needs an mDNS reflector: a hole, so allow named devices onl
   inline. Feed it a mirror port, or run it on the router.
 - **Capture:** `sudo tcpdump -i eth0 -w /tmp/cap.pcap -C 100 -W 5 'host 192.0.2.10'`, read in
   Wireshark. A capture holds passwords and cookies: share only the filtered part, and delete it
-  once answered.
+  after.
 
 ## Mistakes
 
@@ -123,7 +125,7 @@ Casting across VLANs needs an mDNS reflector: a hole, so allow named devices onl
   `net-suricata7-eol`).
 - **Leaving WPS on because nobody uses the PIN.** The router answers PIN guesses anyway (fact
   `net-cisa-home`).
-- **One WireGuard key shared by several devices.** Revoking it cuts all of them off.
+- **One WireGuard key shared by several devices.** Revoking it cuts all off.
 
 ## Audit
 
@@ -149,7 +151,7 @@ Severity uses the standard's status words.
 - **The reason:** an allow outlives its need, and with no owner nobody dares remove it.
 - **What others do, and why:** Windows blocks unsolicited inbound and allows outbound (fact
   `net-windows-default`).
-- **What it costs:** a new service fails until someone writes its rule.
+- **What it costs:** a new service waits for its rule.
 - **When to choose differently:** outbound filtering on every host costs upkeep; start with IoT
   and servers, whose destinations are few.
 
@@ -169,7 +171,7 @@ Severity uses the standard's status words.
 - **What others do, and why:** zero trust grants nothing for being on the network (fact
   `net-zta`) and checks the user and device each time. A VPN is the plain version: the gateway
   is the one exposed service.
-- **What it costs:** a client per device, and a gateway to run.
+- **What it costs:** a client per device.
 - **When to choose differently:** a public website is exposed on purpose: patch and segment it.
 
 ### WireGuard first
@@ -207,6 +209,7 @@ Checked 2026-11-11, each named above by its ID.
 | `net-bod-23-02` | CISA: take admin interfaces off the internet, or, preferred, behind a separate access point | [BOD 23-02](https://www.cisa.gov/news-events/directives/binding-operational-directive-23-02) | "Remove the interface from the internet" and "a policy enforcement point separate from the interface itself (preferred action)" | 2026-11-11 | 2027-05-11 |
 | `net-zta` | Zero trust grants no trust for location | [NIST SP 800-207](https://csrc.nist.gov/pubs/sp/800/207/final) | "no implicit trust granted to assets or user accounts based solely on their physical or network location" | 2026-11-11 | 2027-05-11 |
 | `net-wireguard` | WireGuard aims to be simpler than IPsec | [WireGuard](https://www.wireguard.com/) | "It aims to be faster, simpler, leaner, and more useful than IPsec" | 2026-11-11 | 2027-05-11 |
+| `net-wg-psk` | A pre-shared key adds post-quantum resistance to WireGuard | [WireGuard](https://www.wireguard.com/protocol/) | "WireGuard also supports an optional pre-shared key that is mixed into the public key cryptography" | 2026-12-26 | 2027-12-26 |
 | `net-wpa3` | WPA3 requires PMF | [Wi-Fi Alliance](https://www.wi-fi.org/discover-wi-fi/security) | "Require use of Protected Management Frames (PMF)" | 2026-11-11 | 2027-05-11 |
 | `net-cisa-home` | CISA: turn off WPS, and UPnP when not needed | [CISA: Home network security](https://www.cisa.gov/news-events/news/home-network-security) | "Disable Wi-Fi Protected Setup (WPS)." and "Disable Universal Plug and Play (UPnP) when not needed." | 2026-11-11 | 2027-05-11 |
 | `net-sp800-81` | NIST SP 800-81r3 (March 2026) is the DNS guide | [SP 800-81r3](https://csrc.nist.gov/pubs/sp/800/81/r3/final) | "an additional layer of network security" | 2026-11-11 | 2027-05-11 |

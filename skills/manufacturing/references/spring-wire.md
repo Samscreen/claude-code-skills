@@ -57,7 +57,8 @@ hooks bent in plate or sheet.
    makers relieve hard-drawn wire near 550 °F (288 °C) for 20 min, music wire near 500 °F
    (260 °C) for 30 min, and 302 at 600 to 650 °F (316 to 343 °C) for 30 min. Carbon coils
    tighten and stainless coils open, so measure angles after the oven. A torch at forming heat
-   removes the cold-drawn strength. Form, relieve, then coat.
+   removes the cold-drawn strength; `screen-media` has the one exception, a maker's controlled
+   anneal. Form, relieve, then coat.
 8. **Never hot-dip galvanize formed spring wire.** The process pickles in acid, then holds the
    part at 830 °F (443 °C) (fact `spring-aga-bath-temp`), above every stress-relief temperature,
    and can speed embrittlement that forming set up (fact `spring-a143-galv-embrittle`). Instead,
