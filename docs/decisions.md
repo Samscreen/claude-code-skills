@@ -6,6 +6,23 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-26 — `optical-discs` covers ripping, copying and firmware
+
+- **Asked, by the owner (2026-12-26):** optical disc "hardware/firmware/software options, how to use them, what they are
+  and do, how to change them", from an open-source view, audio ripping and DVD copying among them.
+- **Built:** `audio-cd-ripping` from R50, `video-and-data-discs` from R51 and `drive-firmware` from R49, each claim that
+  reached a module checked at its source. The three reports are filed with their verification tables.
+- **Homes considered:** one module for all discs, over the 16,000-character limit; firmware left in `optical-drives`,
+  which had 34 characters of room; `operations`' `backup-and-recovery`, about servers, not discs. The new research files
+  go in `research/runs/`, the one place for results.
+- **A safety error corrected:** `optical-drives` gave the kernel's command filter as covering both of a drive's device
+  files. R49 said otherwise, and `sg.c` in Linux 7.0, 7.1, 7.2 and `master` shows that a read-write open of `/dev/sgN`
+  skips it. The first version had read only the filter's own file.
+- **Copying protected discs:** the module names the programs and the law, and gives no steps for getting past
+  protection.
+- **Left out of the filed R50:** three mentions of a fork this repository doesn't name, marked where they were.
+- **Released as 0.1.75.** No mutation run: nothing under `src/skillcheck/core/` changed.
+
 ## 2026-12-26 — `cyanrip` may be named here
 
 - **Asked, by the owner (2026-12-26):** "yes you can name cyanrip", so that the coming guide to ripping audio CDs can

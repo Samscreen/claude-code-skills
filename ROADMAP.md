@@ -80,7 +80,7 @@ research. These rules are that structure.
 | `research-and-decisions` | `engineering` | Planning research, checking a report or a claim at its source, starting on a new subject, and choosing between options | shipped |
 | `manufacturing` | `engineering` | Metal fabrication and manufacturing terms and practice: the standard terms with their metric and foreign names, drawings, CAD to cut, plate selection, cutting, forming, welding, bolts and finishes, wear surfacing, screen media and shop quality | shipped |
 | `linux-gaming` | `personal` | Proton, Steam and handheld PCs | shipped |
-| `optical-discs` | `personal` | Optical drives, and later ripping audio CDs and copying DVD, Blu-ray and data discs | shipped |
+| `optical-discs` | `personal` | Optical drives and their firmware, ripping audio CDs, and copying, writing and keeping DVD, Blu-ray and data discs | shipped |
 
 ## Modules
 
@@ -290,7 +290,10 @@ Grouped by subject; the Skill column is each module's one home.
 | `overrides-and-slack` | `optimization-and-scheduling` | People changing a plan, recorded and learned from; load limits, buffers and quoted dates | shipped | standard | R23d |
 | `simulation` | `optimization-and-scheduling` | Testing a planner on a simulated shop, with paired repeats and planted faults | shipped | standard | R23d |
 | `linux-gaming` | `linux-gaming` | Proton, Steam, handhelds | shipped | on request | R15, R15b |
-| `optical-drives` | `optical-discs` | Drives as hardware from Linux: identifying, settings, permissions, quality scans, firmware, studying one | shipped | on request | R49 to come |
+| `optical-drives` | `optical-discs` | Drives as hardware from Linux: identifying, settings, permissions, quality scans, studying one | shipped | on request | R49 |
+| `drive-firmware` | `optical-discs` | Buying a drive, boards and rebadges, USB adapters, who can flash a drive, and the flashing programs | shipped | on request | R49 |
+| `audio-cd-ripping` | `optical-discs` | Ripping audio CDs on Linux, what each check proves, damaged discs, gaps and hidden tracks | shipped | on request | R50 |
+| `video-and-data-discs` | `optical-discs` | Imaging and rescuing discs, video tools, the law on protected ones, writing, checking and how long discs last | shipped | on request | R51 |
 | `kubernetes` | `operations` | Clusters, workloads, Pod Security, the Gateway API, Helm | shipped | on request | R15, R15b |
 | `cloud` | `operations` | Azure, AWS and Google Cloud: identity, logs, encryption, budgets, baselines | shipped | on request | R15, R15b |
 | `infrastructure-as-code` | `operations` | Terraform and OpenTofu: state, secrets, testing, scanners; Bicep not yet | shipped | on request | R15, R15b |

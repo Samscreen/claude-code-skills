@@ -1,7 +1,7 @@
 # Research runs
 
-Seventy-one prompts, one file each. All but R43, R44 and R45, written on 2026-12-26, have been run,
-and each that has links its filed result in the Result column. A new prompt is marked `not run` until its result is filed. R24 and R21b, which unblocked
+Seventy-seven prompts, one file each. All have been run, and each links its filed result in the Result
+column once it is checked and filed. A new prompt is marked `not run` until its result is filed. R24 and R21b, which unblocked
 `supply-chain-security`, are in, and so are R31, R31b and R32, which unblock `model-choice`,
 `agent-harness` and `multimodal-pipelines` (the owner, 2026-12-01). Each file is the whole prompt:
 paste all of it into a new claude.ai chat with Research turned on (or Web search, if Research
@@ -79,9 +79,15 @@ How to save a report and send it back is in [Taking in a result](../README.md#ta
 | R32 | 1 | [R32-multimodal-pipelines.md](R32-multimodal-pipelines.md) | Voice, image and video pipelines for models: speech to text, vision and documents, video, speech output, real-time voice, media privacy | multimodal-pipelines, and the media part of model-choice | [2026-12-01](../runs/2026-12-01-R32-multimodal-pipelines.md) |
 | R41 | 1 | [R41-windows-desktop-apps.md](R41-windows-desktop-apps.md) | Windows desktop apps: high DPI, dark mode, notifications, updates and shipping | csharp-coding, windows-app-shipping, windows-desktop-apps | [2026-12-26](../runs/2026-12-26-R41-windows-desktop-apps.md) |
 | R42 | 1 | [R42-small-company-it-and-backups.md](R42-small-company-it-and-backups.md) | Microsoft 365, Entra ID, devices, offboarding, backup and recovery for a small company | microsoft-365-admin, backup-and-recovery, windows-admin, active-directory-security | [2026-12-26](../runs/2026-12-26-R42-small-company-it.md) |
-| R43 | 1 | [R43-internal-tools-on-windows.md](R43-internal-tools-on-windows.md) | Keeping an internal web tool alive on Windows: services, sign-in, HTTPS, alerts, updates, backup, handover, and a reporting copy | windows-admin, windows-app-shipping, a new `operations` module, and `data` | not run |
-| R44 | 1 | [R44-small-company-email-fraud-and-shop-network.md](R44-small-company-email-fraud-and-shop-network.md) | Email authentication, payment fraud, cyber insurance, the lists to keep, machine controllers, phones, backup internet and power | two new `operations` modules, networking-security | not run |
-| R45 | 1 | [R45-epicor-kinetic-beyond-code.md](R45-epicor-kinetic-beyond-code.md) | Loading data, travelers and forms, quoting and job costing, monthly updates, attachments, the configurator and reporting | epicor-kinetic, and a new `business-apps` module | not run |
+| R43 | 1 | [R43-internal-tools-on-windows.md](R43-internal-tools-on-windows.md) | Keeping an internal web tool alive on Windows: services, sign-in, HTTPS, alerts, updates, backup, handover, and a reporting copy | windows-admin, windows-app-shipping, a new `operations` module, and `data` | [2026-12-26](../runs/2026-12-26-R43-internal-tools-on-windows.md) |
+| R44 | 1 | [R44-small-company-email-fraud-and-shop-network.md](R44-small-company-email-fraud-and-shop-network.md) | Email authentication, payment fraud, cyber insurance, the lists to keep, machine controllers, phones, backup internet and power | two new `operations` modules, networking-security | [2026-12-26](../runs/2026-12-26-R44-small-company-email-fraud-and-shop-network.md) |
+| R45 | 1 | [R45-epicor-kinetic-beyond-code.md](R45-epicor-kinetic-beyond-code.md) | Loading data, travelers and forms, quoting and job costing, monthly updates, attachments, the configurator and reporting | epicor-kinetic, and a new `business-apps` module | [2026-12-26](../runs/2026-12-26-R45-epicor-kinetic-beyond-code.md) |
+| R46 | 1 | [R46-buying-accepting-and-guarding-machines.md](R46-buying-accepting-and-guarding-machines.md) | Buying a shop machine, what the order says, acceptance tests, guarding and lockout before it runs | a new module, `operations` or `manufacturing` | returned, being checked |
+| R47 | 1 | [R47-machine-upkeep-and-fault-finding.md](R47-machine-upkeep-and-fault-finding.md) | Upkeep of shop machines, faults that come and go, grounding and noise, spares and records | a new module, `operations` or `manufacturing` | returned, being checked |
+| R48 | 1 | [R48-searching-and-asking-company-documents.md](R48-searching-and-asking-company-documents.md) | Searching company documents with full-text search, cited answers, and testing both | a new module | returned, being checked |
+| R49 | 1 | [R49-optical-drives-and-firmware-from-linux.md](R49-optical-drives-and-firmware-from-linux.md) | Optical drives, their boards and firmware, permissions and quality scans from Linux | optical-drives, drive-firmware | [2026-12-26](../runs/2026-12-26-R49-optical-drives-and-firmware.md) |
+| R50 | 1 | [R50-audio-cd-ripping-and-verification.md](R50-audio-cd-ripping-and-verification.md) | Ripping audio CDs and checking the copy | audio-cd-ripping | [2026-12-26](../runs/2026-12-26-R50-ripping-audio-cds.md) |
+| R51 | 1 | [R51-dvd-blu-ray-and-data-discs-on-linux.md](R51-dvd-blu-ray-and-data-discs-on-linux.md) | DVD, Blu-ray and data discs: copying, writing, keeping, and the law | video-and-data-discs | [2026-12-26](../runs/2026-12-26-R51-dvds-blu-rays-and-data-discs.md) |
 
 Four topics were researched in the building session, before these prompts, so none has a prompt
 here. Their results are filed with the rest:
