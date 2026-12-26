@@ -229,4 +229,4 @@ Versions, limits and what each source says. Checked 2026-12-26.
 | `pioneer-optical`, freemkv | Settings bytes, flashing cautions | MIT |
 | OmniDrive, Pioneer, AccurateRip, StereoNET, MakeMKV's forum | Short quotes | Their own |
 | Wikipedia | Region count | CC BY-SA 4.0 |
-| The repository owner's own tests | Every "seen once" line | This repository's |
+| One drive's tests, sent in by its user | Every "seen once" line | Used with permission |

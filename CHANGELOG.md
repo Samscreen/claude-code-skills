@@ -6,6 +6,10 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- `optical-discs`' `optical-drives` no longer says whose drive its "seen once" lines came from.
+
 ## [0.1.73] - 2026-12-26
 
 ### Added
