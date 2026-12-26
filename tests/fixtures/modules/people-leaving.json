@@ -1,0 +1,41 @@
+[
+  {
+    "query": "We're letting someone go at 3 today. What do I turn off, and in what order?",
+    "should_trigger": true
+  },
+  {
+    "query": "I disabled the user in Active Directory an hour ago and they can still read email on their phone.",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I keep a former employee's mailbox without paying for a license?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our only IT administrator is leaving on bad terms. What do we change?",
+    "should_trigger": true
+  },
+  {
+    "query": "Does setting an account expiry date in AD also stop Microsoft 365 sign-in?",
+    "should_trigger": true
+  },
+  {
+    "query": "How long do Entra ID sessions last after I block a user?",
+    "should_trigger": true
+  },
+  {
+    "query": "Set up two break-glass accounts for our Microsoft 365 tenant.",
+    "should_trigger": false,
+    "note": "microsoft-365-admin"
+  },
+  {
+    "query": "An API key was pushed to GitHub. How do I rotate it?",
+    "should_trigger": false,
+    "note": "leaked-data"
+  },
+  {
+    "query": "Move our services from ordinary accounts to gMSAs.",
+    "should_trigger": false,
+    "note": "active-directory-security"
+  }
+]

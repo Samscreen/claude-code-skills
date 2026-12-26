@@ -1,6 +1,6 @@
 ---
 name: operations
-description: "Windows Server and Active Directory, Linux, Docker, Kubernetes, AWS, Azure and Google Cloud, Terraform, networks, logs and crash dumps. Read it before administering, fixing or securing them, and before any question about them, even a quick one."
+description: "Windows Server, Active Directory, Microsoft 365, Linux, Docker, Kubernetes, AWS, Azure, Google Cloud, Terraform, networks, backups, a leaver's accounts, logs, crash dumps. Read it before administering or fixing them, and before any question on them."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-26"
@@ -44,6 +44,9 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`windows-admin`](references/windows-admin.md) | Windows Server and Active Directory: supported versions, tiered admin accounts, Protected Users, LAPS, Group Policy changes, DNS and DHCP, AD CS, file shares and SMB, updates, baselines, PowerShell Remoting and JEA |
 | [`active-directory-security`](references/active-directory-security.md) | How computers and services sign in to a Windows domain: NTLM signing before May 2027, LDAP signing and channel binding, mapping certificates to accounts, AD CS templates, and gMSA or dMSA service accounts |
 | [`windows-server-upgrades`](references/windows-server-upgrades.md) | Getting off Windows Server 2016 or older: in place, a new server or migration, which version jumps and roles are allowed, replacing domain controllers, and what Extended Security Updates cost |
+| [`microsoft-365-admin`](references/microsoft-365-admin.md) | Microsoft 365 and Entra ID for a small company: the first settings and the license each needs, emergency accounts, security defaults or Conditional Access, the audit log, mail forwarding, app consent, sharing, Intune, BitLocker keys and LAPS |
+| [`people-leaving`](references/people-leaving.md) | When a person leaves: the order for disabling accounts across Active Directory and Entra ID, how long each step takes, what stays signed in, their mailbox, files and devices, and a leaver who was the administrator |
+| [`backup-and-recovery`](references/backup-and-recovery.md) | Backups that restore: a copy out of an attacker's reach, what to back up in Microsoft 365, Active Directory and SQL Server, restore tests, recovery targets, and the first day of ransomware |
 | [`linux`](references/linux.md) | Linux hosts across distributions: support windows, troubleshooting in order, systemd units and the journal, updates, SSH and sudo, SELinux and AppArmor, disk full, time sync, and backups |
 | [`docker-containers`](references/docker-containers.md) | Dockerfiles, Compose files and images: multi-stage builds, pinned bases, no secrets in layers, non-root and read-only containers, health checks, registries, signing and scanning, and debugging |
 | [`networking-security`](references/networking-security.md) | Networks for an office or home: default-deny firewalls applied safely, VLAN segmentation, IDS, WireGuard and other VPNs, WPA3 Wi-Fi, encrypted DNS, exposing services, and packet capture |

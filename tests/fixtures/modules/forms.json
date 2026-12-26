@@ -1,0 +1,41 @@
+[
+  {
+    "query": "Should this one form check fields as you type or on save?",
+    "should_trigger": true
+  },
+  {
+    "query": "When someone types 500 in the quantity field our form quietly saves 100, the maximum, but the field still shows 500. What should the form do instead?",
+    "should_trigger": true
+  },
+  {
+    "query": "Do we mark the required fields with a star, or mark the optional ones?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our order form clears everything when the server rejects it. How should a refused save work?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is a two-column form faster to fill in than a single column?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should the Save button stay grayed out until every field is valid?",
+    "should_trigger": true
+  },
+  {
+    "query": "Write the JSON error body our API returns when validation fails.",
+    "should_trigger": false,
+    "note": "error-responses"
+  },
+  {
+    "query": "Our web app has five different error message styles across its forms. How do we make them one, and keep them that way?",
+    "should_trigger": false,
+    "note": "design-systems"
+  },
+  {
+    "query": "Which data grid should we use for editing 2,000 rows?",
+    "should_trigger": false,
+    "note": "tables-and-grids"
+  }
+]

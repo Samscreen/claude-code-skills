@@ -1,0 +1,41 @@
+[
+  {
+    "query": "We want to move the toolbar buttons around. How do we do it without annoying the people who use the program every day?",
+    "should_trigger": true
+  },
+  {
+    "query": "How long do people take to get back up to speed after a redesign? Is there any real data?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should we keep the old screen as an option after we ship the new one, and for how long?",
+    "should_trigger": true
+  },
+  {
+    "query": "We released the new layout last week and everyone hates it. Do we roll it back?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is it better to change a screen a bit at a time or all in one go?",
+    "should_trigger": true
+  },
+  {
+    "query": "Write the message that tells staff the Orders screen changes on Monday.",
+    "should_trigger": true
+  },
+  {
+    "query": "The planners keep a paper copy of the schedule. What is it for, before we replace it?",
+    "should_trigger": false,
+    "note": "human-factors"
+  },
+  {
+    "query": "Which of these two layouts is easier to use? How many people do I need to test it with?",
+    "should_trigger": false,
+    "note": "testing-with-people"
+  },
+  {
+    "query": "Roll a new feature out to 10% of users with a feature flag.",
+    "should_trigger": false,
+    "note": "careful-rollout"
+  }
+]

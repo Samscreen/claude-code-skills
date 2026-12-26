@@ -24,6 +24,10 @@
     "should_trigger": true
   },
   {
+    "query": "A customer offered to send us a crash dump. Could it hold their passwords, and does a smaller dump type fix that?",
+    "should_trigger": true
+  },
+  {
     "query": "The server blue-screened overnight. How do I open the minidump and see which driver did it?",
     "should_trigger": false,
     "note": "log-analysis"

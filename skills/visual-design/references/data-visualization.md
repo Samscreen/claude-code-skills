@@ -1,15 +1,15 @@
 # Data visualization
 
 Read this for building or reviewing a chart, plot or dashboard: making it readable without color,
-choosing a color-blind-safe palette, writing its title and text alternative, choosing a charting
-library for a report, a dashboard or a React app, and putting figures into a generated document or
-schedule, stamped with when it was made.
+choosing a color-blind-safe palette, choosing a charting library for a report, a dashboard or a
+React app, and putting figures into a generated document or schedule, stamped with when it was made.
 
 Which chart fits which data is `choosing-charts`'; how much to show, labels, order and planning a
-dashboard `readable-charts-and-dashboards`'. Tokens, contrast and the WCAG thresholds are
+dashboard `readable-charts-and-dashboards`'. What the text alternative says, and what each library
+gives a screen reader, is `accessible-charts`'. Tokens, contrast and the WCAG thresholds are
 `visual-theme`'s; dark surfaces `dark-mode`'s; fonts `type-and-fonts`'s; diagrams and Mermaid
-`house-style`'s `documentation`; HTML markup and alt text `coding`'s `html-coding`; Excel and
-PowerPoint charts the business-apps skill's and Anthropic's pptx skill.
+`house-style`'s `documentation`; HTML markup `coding`'s `html-coding`; charts in Excel, PowerPoint
+and Word files `business-apps`' `office-themes-and-charts`.
 
 ## Rules
 
@@ -55,8 +55,9 @@ PowerPoint charts the business-apps skill's and Anthropic's pptx skill.
 - **Interactive dashboards:** ECharts, which has had dark mode since 6.0; Vega-Lite, or Altair
   from Python; plotly from Python. Observable Plot for short web charts, and it takes
   `light-dark()` colors (fact `dv-plot`). D3 only for a chart no library draws.
-- **React apps:** Recharts, whose accessibility layer is on by default (fact `dv-recharts`).
-  Chart.js draws on a canvas, which holds no text, so its alternative and table carry it all.
+- **React apps:** Recharts, whose accessibility layer is on by default (fact `dv-recharts`) but
+  gives the chart no name, and speaks values only through a `Tooltip`. Chart.js draws on a canvas,
+  which holds no text, so its alternative and table carry it all.
 
 ## Mistakes
 

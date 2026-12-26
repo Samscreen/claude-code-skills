@@ -3,7 +3,7 @@ name: security
 description: "Software security, privacy and licenses: threat models, authentication, cryptography, secrets, the supply chain, OWASP; GDPR, telemetry; MIT, GPL, NOTICE. Read it before handling users, data, keys or packages, and before any question about it."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-24"
+  reviewed: "2026-12-26"
 ---
 
 # Security

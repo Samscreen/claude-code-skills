@@ -1,9 +1,9 @@
 ---
 name: optimization-and-scheduling
-description: "Schedulers, rosters and shift plans made by a solver: OR-Tools CP-SAT, HiGHS, Timefold, Gurobi; constraints, fatigue, fairness, re-planning, lead times. Read it before an optimizer makes a plan, and before answering any question about one."
+description: "Schedulers, rosters and shift plans by solver or rule: OR-Tools CP-SAT, HiGHS, Timefold, Gurobi; constraints, fatigue, re-planning, overrides, slack, simulation, lead times. Read it before a program plans work, and before any question on one."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-11-16"
+  reviewed: "2026-12-26"
 ---
 
 # Optimization and scheduling
@@ -44,6 +44,9 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`optimization-and-scheduling`](references/optimization-and-scheduling.md) | Building a solver's plan: choosing CP-SAT, HiGHS, SCIP, Timefold, Gurobi or CPLEX; hard and soft constraints, weights and strict priorities; CP-SAT settings; solver licenses in containers; fatigue, learning and utilization; lead-time quotes from backlog |
 | [`plan-checking`](references/plan-checking.md) | Checking what a solver returns and testing a planner: an unconfirmed OPTIMAL or INFEASIBLE, an infeasibility core, a run stopped at its time limit, CP-SAT tests that repeat, and benchmark instances with published bounds |
 | [`rosters-and-replanning`](references/rosters-and-replanning.md) | Rosters and plans people work to: fairness across people, objective weights and acceptance thresholds, skills and cross-training chains, people who aren't independent servers, re-planning from the published plan without churn, and official examples to start from |
+| [`dispatching-rules`](references/dispatching-rules.md) | Choosing the next job at a machine by a rule (FCFS, SPT, EDD, critical ratio, ATC), when a rule beats a solver and when not, and using the two together |
+| [`overrides-and-slack`](references/overrides-and-slack.md) | People changing the plan: whether to allow it, how to record it, score it and learn from it; how full to load a machine or a day, buffers, and the date to quote |
+| [`simulation`](references/simulation.md) | Trying a planner or a policy on a simulated shop: SimPy, Ciw or salabim, job generators, warm-up, repeats, paired comparison, and Hypothesis tests proven by planted faults |
 
 ## When something here is wrong
 

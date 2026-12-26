@@ -1,0 +1,41 @@
+[
+  {
+    "query": "Our Playwright toHaveScreenshot tests pass on my laptop and fail in CI with thousands of different pixels. What do I set?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should I raise maxDiffPixelRatio to 0.01 so the visual tests stop failing on small differences?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I stop the clock and the loading animation from breaking our visual regression tests?",
+    "should_trigger": true
+  },
+  {
+    "query": "I want pictures of our PySide6 dialogs compared in pytest so a layout change gets noticed. How?",
+    "should_trigger": true
+  },
+  {
+    "query": "A pull request changed 40 snapshot images. How should we review them before running --update-snapshots?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is Chromatic or Percy worth it for a small team, or do we keep the baseline images in the repo?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I click through our WPF settings window from an automated test?",
+    "should_trigger": false,
+    "note": "gui-testing"
+  },
+  {
+    "query": "My golden JSON file changes on every run because of timestamps. How do I compare against it?",
+    "should_trigger": false,
+    "note": "test-oracles"
+  },
+  {
+    "query": "A user sent a screenshot of overlapping buttons in our app. How do I find every screen with that fault?",
+    "should_trigger": false,
+    "note": "feedback-loop"
+  }
+]

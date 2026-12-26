@@ -5,9 +5,9 @@ inventory, when to add a component, rules a linter enforces, a catalog such as S
 tests, deprecating a component, and screens written by AI assistants, with MCP servers, DESIGN.md
 and AGENTS.md. It ends with what a team of one to three should copy.
 
-What a single form, list or window does is `interface-patterns`'. Color, spacing and type tokens
-are `visual-theme`'s, the words `interface-text`'s, and running picture tests `feedback-loop`'s.
-What goes in an agent's instructions is `agent-context-files`'.
+What one form, table or window does is `forms`', `tables-and-grids`' or `interface-patterns`'.
+Color, spacing and type tokens are `visual-theme`'s, the words `interface-text`'s, and running
+picture tests `feedback-loop`'s. What goes in an agent's instructions is `agent-context-files`'.
 
 ## Rules
 

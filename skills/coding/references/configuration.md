@@ -170,7 +170,7 @@ Severity uses the standard's status words, defined in this skill's `SKILL.md`.
 - **The advice:** each flag has an owner and a removal date.
 - **The reason:** flags are inventory with a carrying cost, release toggles should last a week
   or two, and some teams' tests fail once a flag outlives its date (fact `config-toggle-life`).
-  Old flags pile up, and their combinations go untested.
+  Old flags pile up. Rolling one out is `careful-rollout` in `git-workflows`.
 - **When to choose differently:** an operations switch meant to stay, such as a kill switch, is a
   documented setting, not a flag.
 

@@ -6,9 +6,10 @@ destructive action with no way back, errors with no next step, shortcuts for pow
 rating severity, and what a review of the code alone can judge.
 
 Windows and dialogs are `windows-and-dialogs`'; settings, `settings-and-options`'; GUI tests,
-`gui-testing`'s; watching people use it, `testing-with-people`'s; components, layout, forms and
-loading states, `interface-patterns`'; command-line programs, `command-line-interfaces`'; reports
-after release, `feedback-loop`'s; accessibility, `visual-design`'s `accessibility` module.
+`gui-testing`'s; watching people use it, `testing-with-people`'s; forms, `forms`'; tables,
+`tables-and-grids`'; components and loading states, `interface-patterns`'; command-line programs,
+`command-line-interfaces`'; reports after release, `feedback-loop`'s; accessibility,
+`visual-design`'s `accessibility` module.
 
 ## Rules
 
@@ -125,8 +126,8 @@ Severity uses the standard's status words.
   bare "12/40" is read as done of total by one person and failed of run by the next. A
   decision number or a library's name means nothing to a user, and "Done." over a warning
   reads as success (lesson L67).
-- **What it costs:** renaming retrains current users. **Choose differently** only to follow the
-  platform, which the same heuristic asks for.
+- **What it costs:** renaming retrains people, as `changing-a-layout` says. **Choose differently**
+  only to follow the platform, which the same heuristic asks for.
 
 ### Error prevention and recovery
 

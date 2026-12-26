@@ -86,13 +86,14 @@ and SwiftUI's data model (fact `fl-swiftui-model`). Then:
 3. Fix it where they share it, and test each screen through the program's own entry point.
 4. Ship a large change behind a flag, and remove it once it settles (fact `config-toggle-life`).
 
-Screenshots differ by browser and platform, so each gets its own baseline, compared where it
-was made (fact `fl-pw-platforms`): CI's container, run locally too. Set `maxDiffPixels` on the
-test that needs it; `gui-testing` covers driving the toolkit.
+The screenshot test is `screenshot-tests` in the `testing` skill: one environment for every picture,
+and no allowance for changed pixels. `gui-testing` covers driving the toolkit; giving the fix to a
+few people first, `careful-rollout` in `git-workflows`.
 
 ### Did the fix help?
 
-First, the reporter tries it, as VS Code asks them to (fact `triage-vsc-verify`). Then count. These
+First, the reporter tries it, as VS Code asks them to (fact `triage-vsc-verify`); `release-notes`
+says how to tell them. Then count. These
 two functions cover most of what a small program needs:
 
 ```python
@@ -210,7 +211,6 @@ One label hides which drove a call; two cost one more label to keep.
 | `fl-mvvm` | MVVM eases testing and change | [MVVM](https://learn.microsoft.com/en-us/dotnet/architecture/maui/mvvm) | "makes an application easier to test, maintain, and evolve" | 2026-11-16 | 2027-05-16 |
 | `fl-qt-modelview` | Storage apart from presentation | [Qt](https://doc.qt.io/qt-6/model-view-programming.html) | "separates the way that data is stored from the way that it is presented" | 2026-11-16 | 2027-05-16 |
 | `fl-swiftui-model` | A separate data model | [SwiftUI](https://developer.apple.com/documentation/swiftui/managing-model-data-in-your-app.md) | "improves testability" | 2026-12-24 | 2027-06-24 |
-| `fl-pw-platforms` | A baseline per platform, compared where made | [Playwright](https://playwright.dev/docs/test-snapshots) | "you will need different snapshots for them" and "the same environment where the baseline screenshots were generated" | 2026-11-16 | 2027-02-16 |
 | `fl-sample-size` | The formula; 15% to 25% takes 248 each | [Select Statistics](https://select-statistics.co.uk/calculators/sample-size-calculator-two-proportions/) | "compare 248 customers" and "the critical value is 1.96" | 2026-12-26 | 2027-12-26 |
 | `fl-paired` | The exact paired test is binomial | [statsmodels](https://www.statsmodels.org/stable/generated/statsmodels.stats.contingency_tables.mcnemar.html) | "If exact is True, then the binomial distribution will be used." | 2026-12-26 | 2027-12-26 |
 | `fl-wilson` | An interval for a proportion | [NIST](https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm) | "The Wilson method for calculating confidence intervals for proportions" | 2026-12-26 | 2027-12-26 |
@@ -228,4 +228,3 @@ One label hides which drove a call; two cost one more label to keep.
 | NN/g | Market impact | All rights reserved: short quotes, our own words |
 | Qt docs | Model/view | GFDL 1.3: short quotes, never adapted |
 | NIST; statsmodels; Select Statistics | Intervals; tests; sample size | Public domain; BSD-3-Clause; not stated: short quotes |
-| Playwright docs | Baselines | Apache-2.0: quoted with attribution |

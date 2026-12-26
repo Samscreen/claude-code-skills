@@ -5,7 +5,8 @@ happens to accent colors, shadows and pictures, following the system setting and
 on the web and desktop, what studies found about reading and eye strain, and WCAG 3 and APCA.
 
 Token files and the WCAG 2.2 thresholds are `visual-theme`'s; dark mode in Windows Forms and WPF,
-`windows-desktop-apps`'s; and chart series colors, `data-visualization`'s.
+`windows-desktop-apps`'s; Office's, `office-themes-and-charts`'; chart colors,
+`data-visualization`'s.
 
 ## Rules
 
@@ -128,7 +129,7 @@ Measured here on 2026-12-26 in Chromium 158 on Linux:
   conformance.
 - **Its license is narrow.** The `apca-w3` package, last released 2022-07-04, is for web content
   only, needs written permission for commercial use, and says patents are pending (fact
-  `dark-apca`). Read it before using the package in a product or a CI check.
+  `dark-apca`). Read it before using the package.
 
 ## Mistakes
 

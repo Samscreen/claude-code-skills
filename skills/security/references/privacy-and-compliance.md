@@ -36,7 +36,7 @@ employees are involved.
 | CCPA, California | A business past one threshold: revenue over $26.625 million, data on 100,000 residents or households, or half its revenue from selling data | In force; employees and business contacts since 2023 | `pc-ccpa`, `pc-ccpa-scope` |
 | Other US states | It varies. Virginia leaves out people acting for work | Check each | `pc-virginia` |
 | Cyber Resilience Act | Makers of products with digital elements sold in the EU | Reporting since 2026-09-11; the rest 2027-12-11 | `pc-cra-report`, `pc-cra-dates` |
-| AI Act | Providers and users of AI systems in the EU | Mostly since 2026-08-02; high-risk from 2027-12-02 | `pc-ai-dates` |
+| AI Act | Providers and users of AI systems in the EU | Mostly since 2026-08-02; high-risk uses from 2027-12-02, or 2028-08-02 inside regulated products | `pc-ai-dates`, `pc-ai-high-risk` |
 
 **The EU is rewriting parts of this.** A "digital omnibus" would change the GDPR and the cookie
 rules; it was still in committee in Parliament on 2026-12-24 (fact `pc-omnibus`). Don't build for
@@ -155,6 +155,7 @@ Publications Office, since EUR-Lex refuses scripts.
 | `pc-cra-donations` | CRA recitals: when donations are commercial | [Regulation 2024/2847](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2847) | "accepting donations exceeding the costs" and "Accepting donations without the intention of making a profit should not be considered to be a commercial activity." | 2026-12-24 | 2027-12-24 |
 | `pc-cra-steward` | CRA: stewards report from 2027-12-11 | [Commission](https://digital-strategy.ec.europa.eu/en/policies/cra-reporting) | "open-source software stewards are subject to reporting obligations (Article 24(3)) from 11 December 2027" | 2026-12-24 | 2027-06-24 |
 | `pc-ai-dates` | AI Act: applicable since 2026-08-02; high-risk uses from 2027-12-02 | [Commission](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) | "became applicable on 2 August 2026" and "Starting on 2 December 2027, high-risk AI systems will be subject to strict obligations" | 2026-12-24 | 2027-06-24 |
+| `pc-ai-high-risk` | High-risk dates as amended: Annex III uses, then AI in regulated products | [Regulation 2026/1744](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026R1744) | "2 December 2027 as regards AI systems" and "2 August 2028 as regards AI systems" | 2026-12-26 | 2027-06-26 |
 | `pc-ai-marking` | Marking was due by 2026-12-02 on older systems | [Regulation 2026/1744](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026R1744) | "by 2 December 2026" | 2026-12-24 | 2027-06-24 |
 | `pc-ai-oss` | AI Act Art. 2(12): open source and Article 50 | [Regulation 2024/1689](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689) | "unless they are placed on the market or put into service as high-risk AI systems or as an AI system that falls under Article 5 or 50" | 2026-12-24 | 2027-06-24 |
 | `pc-securitytxt` | `Contact` and `Expires` are required | [RFC 9116](https://www.rfc-editor.org/rfc/rfc9116.txt) | "MUST always be present" | 2026-12-24 | 2027-12-24 |

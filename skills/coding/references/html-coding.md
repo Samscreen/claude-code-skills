@@ -7,7 +7,8 @@ modern CSS with dark mode and reduced motion.
 Browser-side security, from escaping output to CSP and Subresource Integrity, is
 `web-security`'s; JavaScript `javascript-coding`'s; a full accessibility audit
 `accessibility`'s; design tokens and forced colors the visual-design skill's; pinning and CI the
-project-bootstrap-and-audit standard's *Language toolchains*. HTML email isn't covered.
+project-bootstrap-and-audit standard's. How forms and tables behave is `forms`' and
+`tables-and-grids`'. HTML email isn't covered.
 
 ## Rules
 
@@ -41,8 +42,8 @@ WCAG 2.2 is the current W3C Recommendation, and W3C advises it (fact `web-wcag22
   controls' boundaries and focus indicators against their neighbors (fact `web-wcag-nontext`).
 - **Visible focus** for everything reachable by keyboard (fact `web-wcag-focus-visible`), not
   hidden under a sticky header, footer or save bar (2.4.11): give `html` `scroll-padding-top`
-  and `scroll-padding-bottom` at their heights (fact `web-scroll-padding`). A browser test
-  tabs through, checking each focused box against every fixed or sticky one.
+  and `scroll-padding-bottom` at their heights (fact `web-scroll-padding`). Test with
+  Shift+Tab, comparing boxes.
 - **Targets at least 24 by 24 CSS pixels,** or spaced as the criterion allows (fact
   `web-wcag-target`).
 

@@ -1,0 +1,46 @@
+[
+  {
+    "query": "Our app prints invoices to PDF with Playwright, and a customer's checker says the file isn't tagged. How do we fix it?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I make LibreOffice headless export a .docx as PDF/UA, and check in CI that it passed?",
+    "should_trigger": true
+  },
+  {
+    "query": "WeasyPrint or headless Chrome for accessible PDF reports from HTML?",
+    "should_trigger": true
+  },
+  {
+    "query": "Run veraPDF on every PDF our build makes and fail the job if one isn't PDF/UA-1",
+    "should_trigger": true
+  },
+  {
+    "query": "We merge three accessible PDFs with pypdf and the screen reader finds no headings afterwards. What happened?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our reports come out of ReportLab and matplotlib. Can those PDFs be read by a screen reader, or should we switch tools?",
+    "should_trigger": true
+  },
+  {
+    "query": "The table of contents in the .docx our script builds shows the template's sample entries",
+    "should_trigger": false,
+    "note": "word-documents"
+  },
+  {
+    "query": "Does Section 508 cover the PDFs we publish, and is it WCAG 2.0 or 2.1?",
+    "should_trigger": false,
+    "note": "visual-design's accessibility"
+  },
+  {
+    "query": "Write a one-sentence text alternative for this scatter plot",
+    "should_trigger": false,
+    "note": "visual-design's accessible-charts"
+  },
+  {
+    "query": "Extract the text and tables from 200 supplier PDFs in Python",
+    "should_trigger": false,
+    "note": "coding"
+  }
+]

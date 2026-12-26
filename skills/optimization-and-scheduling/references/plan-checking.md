@@ -7,9 +7,9 @@ instances with published bounds as the expected answer.
 
 Choosing the solver, the rules as data, CP-SAT settings in production, the people in the plan
 and lead-time quotes are the optimization-and-scheduling module's; rosters and re-planning,
-rosters-and-replanning's. Independent references in
-general are the testing skill's test-oracles module, and flaky tests in general its
-flaky-tests module.
+rosters-and-replanning's. Simulating a shop, comparing policies over many repeats and
+property-based tests with planted faults are simulation's. Independent references in general are
+the testing skill's test-oracles module, and flaky tests in general its flaky-tests module.
 
 ## Rules
 

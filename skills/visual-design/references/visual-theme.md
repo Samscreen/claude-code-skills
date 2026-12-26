@@ -4,9 +4,10 @@ Read this for design tokens and their build, theming an app or documents, color 
 ratios and thresholds, a second signal beside color, and Windows contrast themes (forced colors).
 
 Dark surfaces, dark accents and theme changes are `dark-mode`'s; font stacks, web fonts and text
-size, `type-and-fonts`'s; charts, `data-visualization`'s; markup, `coding`'s `html-coding`; and the
-rest of accessibility, `accessibility`'s. A company's palette, fonts and templates live in its own
-repository.
+size, `type-and-fonts`'s; charts, `data-visualization`'s; writing a theme into Word, Excel or
+PowerPoint files, `business-apps`' `office-themes-and-charts`; markup, `coding`'s `html-coding`;
+and the rest of accessibility, `accessibility`'s. A company's palette, fonts and templates live in
+its own repository.
 
 ## Rules
 

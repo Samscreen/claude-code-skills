@@ -6,6 +6,36 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.68] - 2026-12-26
+
+### Added
+
+- `operations`' `microsoft-365-admin`, `people-leaving` and `backup-and-recovery`: the first settings to
+  make in Microsoft 365 and Entra ID, the order of steps when someone leaves, and backups that ransomware
+  can't reach.
+- `user-experience`'s `tables-and-grids`, `forms`, `changing-a-layout` and `release-notes`: tables people
+  work in all day, forms that keep what was typed, moving what people know, and telling them what changed.
+- `visual-design`'s `accessible-charts`: text alternatives, tables, keyboard use, and what each charting
+  library tells a screen reader.
+- `business-apps`' `office-themes-and-charts` and `pdf-from-code`: themed Office files from code, and
+  PDFs that keep their structure, checked with veraPDF.
+- `testing`'s `screenshot-tests`: what they catch, and why one fixed environment beats a tolerance.
+- `git-workflows`' `careful-rollout`: trying a change on a few people first, with a way back.
+- `optimization-and-scheduling`'s `dispatching-rules`, `overrides-and-slack` and `simulation`: when a
+  simple rule beats a solver, people changing the plan, how full to load a day, and testing a planner on
+  a simulated shop.
+
+### Changed
+
+- `ai-code-review`: ask a neutral question and hold back your own verdict, since models agree with a view
+  they're shown.
+- `crash-reporting` says what each kind of dump gives away: .NET's triage dumps still held a typed secret.
+- `internationalization` covers messages kept outside the code. Library versions and licenses for them
+  are gone from it.
+- `privacy-and-compliance` adds the EU AI Act's 2028 date for AI inside regulated products.
+- Forms moved from `interface-patterns` to `forms`, and screenshots from `feedback-loop` to
+  `screenshot-tests`.
+
 ## [0.1.67] - 2026-12-26
 
 ### Added

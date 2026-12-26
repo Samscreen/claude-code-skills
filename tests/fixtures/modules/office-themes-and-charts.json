@@ -1,0 +1,46 @@
+[
+  {
+    "query": "Our Python report writes .xlsx charts in Excel's default blue and orange. How do I make them use our own theme colors?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can XlsxWriter load a .thmx theme file, and will the charts and fonts follow it?",
+    "should_trigger": true
+  },
+  {
+    "query": "My python-pptx charts have hex colors baked in, so changing the theme in PowerPoint does nothing. How do I write theme colors instead?",
+    "should_trigger": true
+  },
+  {
+    "query": "Swap the theme colors and fonts inside a generated .docx, .xlsx and .pptx from one script without opening Office",
+    "should_trigger": true
+  },
+  {
+    "query": "The charts in our emailed Word report look wrong for people using Office's black theme. What can the generator do about dark mode?",
+    "should_trigger": true
+  },
+  {
+    "query": "I open a workbook with openpyxl to update one sheet, and afterwards the charts have no alt text. Why?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our XLOOKUP formulas show #NAME? when the generated workbook opens",
+    "should_trigger": false,
+    "note": "excel-master"
+  },
+  {
+    "query": "Build a palette from our logo's blue and check that text on it passes contrast",
+    "should_trigger": false,
+    "note": "visual-design's visual-theme"
+  },
+  {
+    "query": "Convert our Word report to a tagged PDF that passes PDF/UA",
+    "should_trigger": false,
+    "note": "pdf-from-code"
+  },
+  {
+    "query": "Which chart type fits monthly scrap by cause?",
+    "should_trigger": false,
+    "note": "visual-design's choosing-charts"
+  }
+]

@@ -6,7 +6,8 @@ migrating service accounts (gMSA and dMSA).
 
 Admin tiers, Protected Users, LAPS, Group Policy, RC4 and NTLMv1 are `windows-admin`'s. Moving domain
 controllers to a newer Windows Server is `windows-server-upgrades`'. Reading event logs in quantity
-is `log-analysis`', and sign-in for an application you write `security`'s `authentication`.
+is `log-analysis`', and sign-in for an application you write `security`'s
+`sign-in-and-recovery`.
 
 ## Rules
 

@@ -62,6 +62,8 @@ code for bugs is the `coding` skill's work. Review comments and steward files ar
   waiting. Take the turn by a push that fails if the branch moved.
 - **Closing because both sides agree.** Debate produces agreement, right or wrong; close on the
   run.
+- **Asking the reviewer to confirm.** "We think this is fixed, agreed?" invites a yes. Ask an open
+  question, and get the answer before giving yours (fact `aicr-framing`).
 - **A green run read as a correct one.** The graders asked whether each check ran, not what it
   found, so two wrong outputs passed. Grade what each check found.
 - **Reading one fetched branch.** A side looked idle for an hour while it had pushed twice.

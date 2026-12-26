@@ -31,7 +31,7 @@
   {
     "query": "Should this one form check fields as you type or on save?",
     "should_trigger": false,
-    "note": "interface-patterns"
+    "note": "forms"
   },
   {
     "query": "What belongs in our AGENTS.md file, and how long can it be?",

@@ -24,6 +24,10 @@
     "should_trigger": true
   },
   {
+    "query": "pybabel extract skips our f-strings, and some translations still show the old wording. How should messages be marked and shipped?",
+    "should_trigger": true
+  },
+  {
     "query": "How do I get the current UTC time in Python without the deprecation warning about utcnow?",
     "should_trigger": false
   },

@@ -4,8 +4,9 @@ Read this for code that fills a Word template or writes a `.docx`: opening a `.d
 its prompts, fields such as `DATE`, the table of contents, numbered lists, change records, and
 checking the result.
 
-Python itself is `coding`'s `python-coding`; Office theme colors are `visual-design`'s
-`visual-theme`. A company's own template and approval rules belong in that company's own skills.
+Python itself is `coding`'s `python-coding`; a theme's colors and fonts are
+`office-themes-and-charts`', and tagged PDFs `pdf-from-code`'s. A company's own template and
+approval rules belong in that company's own skills.
 
 ## Rules
 

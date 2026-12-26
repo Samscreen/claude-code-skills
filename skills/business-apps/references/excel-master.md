@@ -4,9 +4,9 @@ Read this for code that writes or reads `.xlsx` files: choosing openpyxl or Xlsx
 written from code, cached values, data validation, tables and names, dates, large files, and
 checking the output.
 
-Python itself is `coding`'s `python-coding`; charts and colors are `visual-design`'s; VBA is
-`coding`'s `vba-coding`. Formulas written by hand, Power Query, DAX, Office Scripts and add-ins
-are outside this module.
+Python itself is `coding`'s `python-coding`; charts, their alt text and theme colors are
+`office-themes-and-charts`'; VBA is `coding`'s `vba-coding`. Formulas written by hand, Power Query,
+DAX, Office Scripts and add-ins are outside this module.
 
 ## Rules
 
@@ -14,9 +14,10 @@ are outside this module.
    (fact `xl-xlsxwriter-write-only`). openpyxl reads and edits, with no release since 2024 (fact
    `xl-openpyxl`). For values alone, python-calamine is faster; name pandas' engine, since its
    default reader is changing (fact `xl-pandas-engine`).
-2. **Before editing with openpyxl, look in the package for what it drops:** shapes and text
-   boxes, `<xdr:sp` in `xl/drawings/` (fact `xl-openpyxl-load`); sparklines, `sparklineGroup` in
-   a sheet; and spill metadata, `xl/metadata.xml`. Edit such a file another way, or say what goes.
+2. **Before editing with openpyxl, look in the package for what it drops:** shapes and text boxes,
+   `<xdr:sp` in `xl/drawings/` (fact `xl-openpyxl-load`); a chart's alt text, `descr=` in the same
+   files; sparklines, `sparklineGroup` in a sheet; and spill metadata, `xl/metadata.xml`. Edit such
+   a file another way, or say what goes.
 3. **Write formulas in English, with commas, and with the prefix Excel stores:** `_xlfn.`
    before a newer function, `_xlfn._xlws.` before `FILTER` and `SORT` (fact
    `xl-future-functions`), and `_xlpm.` before each `LET` and `LAMBDA` parameter (fact
@@ -161,11 +162,13 @@ Severity uses the standard's status words.
 ### Two libraries, each for its half
 
 - **The advice:** XlsxWriter for files the code creates; openpyxl for files it reads or changes.
-- **The reason:** XlsxWriter writes dynamic arrays, tables, validation and pivot tables, and is
-  released often (fact `xl-xlsxwriter`). openpyxl alone edits, but loses what it doesn't model.
+- **The reason:** XlsxWriter writes dynamic arrays, tables and validation, and is released often
+  (fact `xl-xlsxwriter`). It writes pivot tables too, from 3.3.3, but without their data, so an
+  application that doesn't refresh on load shows them empty (fact `xl-xlsxwriter-pivot`). openpyxl
+  alone edits, but loses what it doesn't model.
 - **What others do, and why:** Anthropic's `xlsx` skill uses openpyxl for both and avoids
   dynamic array functions: one library, one recalculation path.
-- **What it costs:** two APIs for one format.
+- **What it costs:** two APIs.
 - **When to choose differently:** a small file with no newer functions; or an edit Excel itself
   makes, through Office Scripts or COM, which keeps everything.
 
@@ -187,7 +190,7 @@ Severity uses the standard's status words.
   recalculation (fact `xl-copilot`).
 - **What others do, and why:** the `xlsx` skill recalculates with LibreOffice and copies the
   values back; XlsxWriter takes a known result in `write_formula()`'s `value`.
-- **What it costs:** LibreOffice to install, and a function it lacks reads as an error.
+- **What it costs:** installing LibreOffice; a function it lacks reads as an error.
 - **When to choose differently:** a file only opened in Excel desktop, which recalculates on load.
 
 ## Facts
@@ -197,7 +200,8 @@ Versions, dates and defaults, each named elsewhere in this module by its ID. Che
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|
 | `xl-openpyxl` | openpyxl 3.1.5 (2024-06-28) is the latest, MIT | [PyPI](https://pypi.org/pypi/openpyxl/json) | "A Python library to read/write Excel 2010 xlsx/xlsm files" | 2026-11-26 | 2027-02-26 |
-| `xl-xlsxwriter` | XlsxWriter 3.3.4 (2026-11-22) is the latest, BSD-2-Clause | [PyPI](https://pypi.org/pypi/xlsxwriter/json) | "A Python module for creating Excel XLSX files." | 2026-11-26 | 2027-02-26 |
+| `xl-xlsxwriter` | XlsxWriter 3.3.7 (2026-12-19) is the latest, BSD-2-Clause | [PyPI](https://pypi.org/pypi/xlsxwriter/json) | "\"version\":\"3.3.7\"" | 2026-12-26 | 2027-03-26 |
+| `xl-xlsxwriter-pivot` | Its pivot tables hold no data until refreshed | [Changes](https://xlsxwriter.readthedocs.io/changes.html) | "the pivot table data isn't stored in the file" | 2026-12-26 | 2027-06-26 |
 | `xl-pandas-engine` | pandas 3.1 deprecates openpyxl as its default reader | [read_excel](https://pandas.pydata.org/docs/reference/api/pandas.read_excel.html) | "the default engine will change from openpyxl to calamine" | 2026-11-26 | 2027-05-26 |
 | `xl-xlsxwriter-write-only` | XlsxWriter can't read or edit a file | [FAQ](https://xlsxwriter.readthedocs.io/faq.html) | "It cannot read or modify an existing Excel file." | 2026-11-26 | 2027-05-26 |
 | `xl-openpyxl-load` | openpyxl loses shapes; `data_only` reads stored values | [Tutorial](https://openpyxl.readthedocs.io/en/stable/tutorial.html) | "shapes will be lost" and "the value stored the last time Excel read the sheet" | 2026-11-26 | 2027-05-26 |

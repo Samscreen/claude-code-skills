@@ -6,9 +6,10 @@ after WSUS, hotpatching, baselines, Credential Guard, the firewall, Remoting and
 
 Writing the scripts is `coding`'s `powershell-scripts`, and credentials and input in them
 `powershell-security`. Signing, certificates and service accounts are
-`active-directory-security`; leaving an old version is `windows-server-upgrades`. Network
-firewalls and segmentation are `networking-security`. Event logs
-and crash dumps belong to `log-analysis`.
+`active-directory-security`; leaving an old version is `windows-server-upgrades`. Closing a
+leaver's account is `people-leaving`, backing up a domain controller `backup-and-recovery`, and
+Entra ID, Intune and Windows PCs `microsoft-365-admin`. Network firewalls and segmentation are
+`networking-security`. Event logs and crash dumps belong to `log-analysis`.
 
 ## Rules
 

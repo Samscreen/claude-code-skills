@@ -1,0 +1,41 @@
+[
+  {
+    "query": "We just moved to Microsoft 365. What security settings should I change first?",
+    "should_trigger": true
+  },
+  {
+    "query": "Do I need Business Premium for Conditional Access?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I move from security defaults to Conditional Access without locking everyone out?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is the Microsoft 365 audit log on by default for Business Standard?",
+    "should_trigger": true
+  },
+  {
+    "query": "Stop mailboxes in our tenant from auto-forwarding to Gmail.",
+    "should_trigger": true
+  },
+  {
+    "query": "Where do BitLocker keys and local admin passwords go when PCs are joined to Entra ID?",
+    "should_trigger": true
+  },
+  {
+    "query": "Someone resigned. How do I sign them out of Outlook and Teams right away?",
+    "should_trigger": false,
+    "note": "people-leaving"
+  },
+  {
+    "query": "Is OneDrive's recycle bin enough, or do we need a Microsoft 365 backup?",
+    "should_trigger": false,
+    "note": "backup-and-recovery"
+  },
+  {
+    "query": "Harden a new Azure subscription for a small team.",
+    "should_trigger": false,
+    "note": "cloud"
+  }
+]

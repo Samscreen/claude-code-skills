@@ -6,6 +6,41 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-26 — R42, R29c, R20c, R30c and R23d taken in: fifteen modules, and what the reports got wrong
+
+- **Asked, by the owner (2026-12-26):** they ran the five prompts on claude.ai and attached the
+  reports. Each is filed under `research/runs/` with a table of what was verified, contradicted or
+  couldn't be checked. Every prompt saved here has now been run.
+- **Built:** `microsoft-365-admin`, `people-leaving` and `backup-and-recovery` in `operations`;
+  `tables-and-grids`, `forms`, `changing-a-layout` and `release-notes` in `user-experience`;
+  `accessible-charts` in `visual-design`; `office-themes-and-charts` and `pdf-from-code` in
+  `business-apps`; `screenshot-tests` in `testing`; `careful-rollout` in `git-workflows`; and
+  `dispatching-rules`, `overrides-and-slack` and `simulation` in `optimization-and-scheduling`. Each
+  passed the authoring review.
+- **Homes considered:** the nearest modules were full or answer another kind of request:
+  `windows-admin`, `active-directory-security`, `cloud`, `linux`, `interface-patterns`, `accessibility`,
+  `data-visualization`, `excel-master`, `word-documents`, `gui-testing`, `versioning-and-releases`,
+  `optimization-and-scheduling` and `rosters-and-replanning`. `plan-checking` had room, but it's about one
+  plan, not a policy over many days.
+- **Moved, facts and their IDs kept:** forms from `interface-patterns`, and screenshots from
+  `feedback-loop`. These are parts of modules, so `docs/module-moves.md` has no row for them.
+- **Contradicted by the sources:** disabling an account in Active Directory doesn't reach the cloud at
+  once. The audit log is off by default on Business plans. Studies of zebra stripes, error placement and
+  an Office layout change do exist, as do measured effects of chart descriptions, a study of how long
+  flags live, and one where simple rules beat a stale plan. XlsxWriter's `Color(9, 4)` raises an error.
+- **Tested here:** keyboard focus hidden under a sticky header on 165 of 484 links until one CSS rule; a
+  scrolling table that printed 8 of 40 rows; about 30 screenshot comparisons, where font smoothing moved
+  18,301 pixels and a changed word 199; dumps of each kind; nine charting libraries in Chromium's
+  accessibility tree; ten ways to write a PDF against veraPDF, and three merge tools that each dropped
+  every tag; dispatching rules against rolling CP-SAT on paired made-up shops; and planted faults.
+- **Not tested:** the PowerShell and T-SQL examples, anything in Microsoft Office or Acrobat, any screen
+  reader, Firefox, Safari, Windows or macOS, and any real shop's schedule. Several studies were read as
+  abstracts only. The trigger evaluations are by hand only.
+- **Noticed:** `--verify` reports a quote as gone when a site answers with an empty page, as EUR-Lex did
+  for two facts read that day.
+- **Released as 0.1.68.** `src/skillcheck/core/` is unchanged since 0.1.50, so that release's
+  mutation run stands.
+
 ## 2026-12-26 — R03b, R07f, R20b, R29b and R30b taken in: ten modules, and what the reports got wrong
 
 - **Asked, by the owner (2026-12-26):** they ran the five prompts on claude.ai and attached the
