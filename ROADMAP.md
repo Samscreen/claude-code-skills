@@ -10,7 +10,7 @@ behind it, fails CI.
   full coverage. `on request` is named now and built when a repository needs it.
 - **Research:** the prompts in `research/prompts/` whose results the module is built from,
   then any follow-up prompts still to run. A prompt with no result in `research/runs/`, such
-  as R02b or R08b, hasn't been run yet, so a shipped module that cites one waits on it for more.
+  as R02b or R03b, hasn't been run yet, so a shipped module that cites one waits on it for more.
 
 The PROJECT-BOOTSTRAP-AND-AUDIT standard covers configuration and process, and says it doesn't
 judge code. The other skills cover the code and the work itself, beside the standard rather
@@ -129,6 +129,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `api-patterns` | `architecture` | REST, OpenAPI, GraphQL, gRPC, auth flows, pagination, versioning, webhooks | shipped | core | R19 |
 | `sql-craftsman` | `data` | Schema design, migrations, SQL style, indexing, transactions | shipped | core | R14 |
 | `commits-and-pull-requests` | `git-workflows` | Commit grammar and messages, trailers, the author's address, branch names, pull requests and review comments | shipped | core | R08, R08b |
+| `commit-signing` | `git-workflows` | SSH and GPG signatures, GitHub's badge, bots, requiring signatures | shipped | core | R08b |
 | `branches-and-merging` | `git-workflows` | Branching models, protecting the default branch, merge strategies | shipped | core | R08, R08b |
 | `rebasing-and-recovery` | `git-workflows` | Deleting branches, rebasing, conflicts, recovering lost commits, and reading Git's output | shipped | core | R08, R08b |
 | `ci-workflows` | `git-workflows` | GitHub Actions triggers, timeouts, installs, required checks, proving a gate works | shipped | core | R08, R21, R08b, R21b |
@@ -139,7 +140,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `git-hooks` | `git-workflows` | Writing, installing and testing hooks, and where CI is the gate instead | shipped | core | R08, R08b |
 | `releases-and-versions` | `git-workflows` | Release tags and workflows, changelog entries, version numbers, release lines and backports; deprecation timelines are `versioning-and-releases`' | shipped | core | R05, R24, R21b |
 | `leaked-data` | `git-workflows` | A secret or personal information in a commit: rotating, and rewriting history at the owner's request | shipped | core | R08, R08b |
-| `gitignore` | `git-workflows` | `.gitignore` rules, secret files, lockfiles, untracking a file | shipped | core | R08, R08b |
+| `gitignore` | `git-workflows` | `.gitignore` rules, secret files, lockfiles, untracking a file, large files and Git LFS | shipped | core | R08, R08b |
 | `ci-cd` | `git-workflows` | Environments and deployment, beyond the CI that `ci-workflows` and `ci-speed` cover | shipped | core | R08, R21, R08b, R21b |
 | `versioning-and-releases` | `git-workflows` | Release notes, support windows, advisories, deprecation timelines and a version to go back to, beyond the tags, changelogs and versions that `releases-and-versions` covers | shipped | core | R05, R24, R21b |
 | `legacy-modernization` | `architecture` | Reading legacy code, characterization tests, the strangler fig pattern, migration playbooks | shipped | core | R17 |
@@ -173,6 +174,9 @@ Grouped by subject; the Skill column is each module's one home.
 |---|---|---|---|---|---|
 | `python-coding` | `coding` | Python 3, its toolchain and idioms | shipped | core | R09, R09b |
 | `python-security` | `coding` | Python's untrusted-input calls: shells, `eval`, deserialization, SQL, archives, paths, tokens | shipped | core | R09, R09b |
+| `python-versions` | `coding` | Moving to a newer Python, 3.15's features, and which checkers know them | shipped | core | R09b |
+| `python-packaging` | `coding` | Build backends, license fields, dependency groups, trusted publishing to PyPI | shipped | core | R09b |
+| `python-http-clients` | `coding` | Choosing a client, timeouts, size limits, company certificates, redirects | shipped | core | R09b |
 | `javascript-coding` | `coding` | TypeScript, JavaScript, Node.js | shipped | core | R10, R10b |
 | `javascript-security` | `coding` | Node.js input handling: shells, `eval`, prototype pollution, paths, ReDoS, SQL | shipped | core | R10, R10b |
 | `html-coding` | `coding` | HTML, CSS, accessibility basics, forms | shipped | core | R10, R10b |
@@ -207,6 +211,8 @@ Grouped by subject; the Skill column is each module's one home.
 | Module | Skill | Covers | Status | Coverage | Research |
 |---|---|---|---|---|---|
 | `windows-admin` | `operations` | AD, Group Policy, DNS/DHCP, certificates, file services, updates, hardening | shipped | core | R11, R11b |
+| `active-directory-security` | `operations` | NTLM and LDAP signing, channel binding, certificate mapping, AD CS, gMSA and dMSA | shipped | core | R11b |
+| `windows-server-upgrades` | `operations` | Upgrade paths, roles, replacing domain controllers, Extended Security Updates | shipped | core | R11b |
 | `excel-master` | `business-apps` | Workbooks from code: choosing openpyxl or XlsxWriter, formulas from code, cached values, validation, tables, dates, large files, checking the output | shipped | core | R16 |
 | `excel-modeling` | `business-apps` | Workbooks people use: inputs, calculations and outputs apart, named inputs, check cells and review, accessibility, formulas written by hand (XLOOKUP, LET, LAMBDA, GROUPBY, TRIMRANGE, regex), whole columns, Python in Excel's limits, and moving to and from Sheets | shipped | core | R16, R16c |
 | `power-query-and-dax` | `business-apps` | Power Query M and the data model: sources, query folding, refresh, DAX measures and time intelligence | shipped | core | R16, R16c |

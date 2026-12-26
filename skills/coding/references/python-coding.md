@@ -7,7 +7,8 @@ versions to target.
 Untrusted input is `python-security`'s; releases, lockfiles and CI the project-bootstrap-and-audit
 standard's *Language toolchains*; test design the testing skill's; retries `error-handling`; async
 `performance-and-concurrency`. Pinning is `supply-chain-security`'s, time zone policy
-`internationalization`'s, Python 2 `legacy-languages`'. pandas and NumPy have no home yet.
+`internationalization`'s, Python 2 `legacy-languages`'.
+Publishing is `python-packaging`'s, 3.15 `python-versions`'.
 
 ## Rules
 

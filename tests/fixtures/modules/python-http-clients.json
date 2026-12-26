@@ -1,0 +1,36 @@
+[
+  {
+    "query": "Our nightly script hangs forever on requests.get. How do I stop that?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should I use requests, httpx or httpx2 for a new service?",
+    "should_trigger": true
+  },
+  {
+    "query": "Python says CERTIFICATE_VERIFY_FAILED behind our company proxy.",
+    "should_trigger": true
+  },
+  {
+    "query": "Download a file from a vendor's server but stop at 20 MB.",
+    "should_trigger": true
+  },
+  {
+    "query": "I set timeout=30 but the download still took ten minutes.",
+    "should_trigger": true
+  },
+  {
+    "query": "Does requests send my API key header to another host when it's redirected?",
+    "should_trigger": true
+  },
+  {
+    "query": "Users give us a webhook URL and our server fetches it. How do I keep it off our network?",
+    "should_trigger": false,
+    "note": "outbound-requests"
+  },
+  {
+    "query": "Retry failed calls with exponential backoff and jitter.",
+    "should_trigger": false,
+    "note": "error-handling"
+  }
+]

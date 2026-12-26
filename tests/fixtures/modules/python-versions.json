@@ -1,0 +1,36 @@
+[
+  {
+    "query": "Is it safe to use Python 3.15's lazy imports in our library if we still support 3.12?",
+    "should_trigger": true
+  },
+  {
+    "query": "What replaces a frozen dict package now that Python has one built in?",
+    "should_trigger": true
+  },
+  {
+    "query": "mypy complains about extra_items on a TypedDict. Is that my mistake?",
+    "should_trigger": true
+  },
+  {
+    "query": "We're on Python 3.12. How do we move to 3.15 without breaking things?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is ty ready to replace mypy in our CI?",
+    "should_trigger": true
+  },
+  {
+    "query": "My function treats None as a real value. How do I tell that the argument wasn't passed, in 3.15?",
+    "should_trigger": true
+  },
+  {
+    "query": "Set up a new Python project with uv, Ruff and strict type checking.",
+    "should_trigger": false,
+    "note": "python-coding"
+  },
+  {
+    "query": "Publish our Python package to PyPI from GitHub Actions.",
+    "should_trigger": false,
+    "note": "python-packaging"
+  }
+]

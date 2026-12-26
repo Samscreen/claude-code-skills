@@ -141,8 +141,8 @@ Versions, dates and defaults, each named elsewhere by its ID.
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|
 | `hooks-path` | Git runs hooks from `core.hooksPath` when it's set, instead of `.git/hooks` | [githooks](https://git-scm.com/docs/githooks) | "$GIT_DIR/hooks/* (or `git config core.hooksPath`/*)" | 2026-09-30 | 2027-09-30 |
-| `pre-commit` | pre-commit 4.6.2, released 2026-08-10, MIT | [PyPI](https://pypi.org/project/pre-commit/) | version 4.6.2, uploaded 2026-08-10 | 2026-09-30 | 2026-12-31 |
-| `prek` | prek 0.5.4, released 2026-09-28, MIT: a faster runner for the same `.pre-commit-config.yaml` | [PyPI](https://pypi.org/project/prek/) | version 0.5.4, uploaded 2026-09-28 | 2026-09-30 | 2026-12-31 |
+| `pre-commit` | pre-commit 4.7.0, released 2026-10-12, MIT | [PyPI](https://pypi.org/project/pre-commit/) | version 4.7.0, uploaded 2026-10-12 | 2026-12-26 | 2027-03-26 |
+| `prek` | prek 0.6.2, released 2026-12-21, MIT: a faster runner for the same `.pre-commit-config.yaml` | [PyPI](https://pypi.org/project/prek/) | version 0.6.2, uploaded 2026-12-21 | 2026-12-26 | 2027-03-26 |
 
 ## Sources
 

@@ -5,7 +5,9 @@ Directory admin tiers, LAPS, Group Policy changes, DNS and DHCP, AD CS, shares a
 after WSUS, hotpatching, baselines, Credential Guard, the firewall, Remoting and JEA.
 
 Writing the scripts is `coding`'s `powershell-scripts`, and credentials and input in them
-`powershell-security`. Network firewalls and segmentation are `networking-security`. Event logs
+`powershell-security`. Signing, certificates and service accounts are
+`active-directory-security`; leaving an old version is `windows-server-upgrades`. Network
+firewalls and segmentation are `networking-security`. Event logs
 and crash dumps belong to `log-analysis`.
 
 ## Rules

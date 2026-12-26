@@ -1,0 +1,36 @@
+[
+  {
+    "query": "Publish our Python package to PyPI from GitHub Actions without storing a token.",
+    "should_trigger": true
+  },
+  {
+    "query": "setuptools warns that project.license as a TOML table is deprecated. What do I change?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should a small pure-Python library use uv_build, hatchling or setuptools?",
+    "should_trigger": true
+  },
+  {
+    "query": "Where do pytest and ruff go in pyproject.toml so our users don't get them?",
+    "should_trigger": true
+  },
+  {
+    "query": "My wheel is missing the data files. How do I see what's inside it?",
+    "should_trigger": true
+  },
+  {
+    "query": "import pkg_resources fails after upgrading setuptools.",
+    "should_trigger": true
+  },
+  {
+    "query": "Which open-source license should we pick for this library?",
+    "should_trigger": false,
+    "note": "software-licenses"
+  },
+  {
+    "query": "Write the changelog entry and tag for version 2.3.0.",
+    "should_trigger": false,
+    "note": "releases-and-versions"
+  }
+]

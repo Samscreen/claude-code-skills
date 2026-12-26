@@ -1,6 +1,6 @@
 # Dependency map
 
-What `claude-code-skills` 0.1.61 is built from, runs on and relies on: the
+What `claude-code-skills` 0.1.62 is built from, runs on and relies on: the
 plugins it ships, the languages it's written in, its runtimes and tools, every package
 at its exact version, the GitHub Actions it pins, the services it uses, and the sources
 its skills' facts cite.
@@ -16,30 +16,30 @@ freshness run and the release workflow both run it.
 
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
-| `standards` | 0.1.61 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
-| `engineering` | 0.1.61 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-24 |
-| `engineering` | 0.1.61 | Apache-2.0 | `architecture` | reviewed 2026-12-24 |
-| `engineering` | 0.1.61 | Apache-2.0 | `business-apps` | reviewed 2026-12-03 |
-| `engineering` | 0.1.61 | Apache-2.0 | `coding` | reviewed 2026-12-24 |
-| `engineering` | 0.1.61 | Apache-2.0 | `data` | reviewed 2026-12-03 |
-| `engineering` | 0.1.61 | Apache-2.0 | `git-workflows` | reviewed 2026-12-24 |
-| `engineering` | 0.1.61 | Apache-2.0 | `house-style` | reviewed 2026-11-30 |
-| `engineering` | 0.1.61 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
-| `engineering` | 0.1.61 | Apache-2.0 | `manufacturing` | reviewed 2026-12-09 |
-| `engineering` | 0.1.61 | Apache-2.0 | `operations` | reviewed 2026-12-03 |
-| `engineering` | 0.1.61 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-11-16 |
-| `engineering` | 0.1.61 | Apache-2.0 | `security` | reviewed 2026-12-24 |
-| `engineering` | 0.1.61 | Apache-2.0 | `testing` | reviewed 2026-11-30 |
-| `engineering` | 0.1.61 | Apache-2.0 | `user-experience` | reviewed 2026-11-16 |
-| `engineering` | 0.1.61 | Apache-2.0 | `visual-design` | reviewed 2026-11-16 |
-| `personal` | 0.1.61 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
+| `standards` | 0.1.62 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
+| `engineering` | 0.1.62 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-24 |
+| `engineering` | 0.1.62 | Apache-2.0 | `architecture` | reviewed 2026-12-24 |
+| `engineering` | 0.1.62 | Apache-2.0 | `business-apps` | reviewed 2026-12-03 |
+| `engineering` | 0.1.62 | Apache-2.0 | `coding` | reviewed 2026-12-26 |
+| `engineering` | 0.1.62 | Apache-2.0 | `data` | reviewed 2026-12-03 |
+| `engineering` | 0.1.62 | Apache-2.0 | `git-workflows` | reviewed 2026-12-26 |
+| `engineering` | 0.1.62 | Apache-2.0 | `house-style` | reviewed 2026-11-30 |
+| `engineering` | 0.1.62 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
+| `engineering` | 0.1.62 | Apache-2.0 | `manufacturing` | reviewed 2026-12-09 |
+| `engineering` | 0.1.62 | Apache-2.0 | `operations` | reviewed 2026-12-26 |
+| `engineering` | 0.1.62 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-11-16 |
+| `engineering` | 0.1.62 | Apache-2.0 | `security` | reviewed 2026-12-24 |
+| `engineering` | 0.1.62 | Apache-2.0 | `testing` | reviewed 2026-11-30 |
+| `engineering` | 0.1.62 | Apache-2.0 | `user-experience` | reviewed 2026-11-16 |
+| `engineering` | 0.1.62 | Apache-2.0 | `visual-design` | reviewed 2026-11-16 |
+| `personal` | 0.1.62 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
 
 ## Languages
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 348 |
-| JSON | 147 |
+| Markdown | 357 |
+| JSON | 153 |
 | Python | 68 |
 | YAML | 25 |
 | Shell | 4 |
@@ -252,9 +252,9 @@ again.
 | `business-apps` | techcommunity.microsoft.com | 1 |
 | `business-apps` | workspaceupdates.googleblog.com | 1 |
 | `business-apps` | www.microsoft.com | 1 |
-| `coding` | learn.microsoft.com | 113 |
-| `coding` | raw.githubusercontent.com | 42 |
-| `coding` | docs.python.org | 41 |
+| `coding` | learn.microsoft.com | 115 |
+| `coding` | docs.python.org | 49 |
+| `coding` | raw.githubusercontent.com | 48 |
 | `coding` | go.dev | 27 |
 | `coding` | www.w3.org | 22 |
 | `coding` | nodejs.org | 20 |
@@ -268,13 +268,14 @@ again.
 | `coding` | gcc.gnu.org | 12 |
 | `coding` | mesonbuild.com | 12 |
 | `coding` | doc.rust-lang.org | 11 |
+| `coding` | docs.astral.sh | 11 |
 | `coding` | pubs.opengroup.org | 11 |
-| `coding` | docs.astral.sh | 9 |
 | `coding` | pkg.go.dev | 9 |
 | `coding` | repo1.maven.org | 9 |
 | `coding` | www.rfc-editor.org | 8 |
 | `coding` | clang.llvm.org | 7 |
 | `coding` | devblogs.microsoft.com | 7 |
+| `coding` | packaging.python.org | 7 |
 | `coding` | registry.npmjs.org | 7 |
 | `coding` | crates.io | 6 |
 | `coding` | docs.ruby-lang.org | 6 |
@@ -290,10 +291,10 @@ again.
 | `coding` | www.typescriptlang.org | 5 |
 | `coding` | cmake.org | 4 |
 | `coding` | curl.se | 4 |
+| `coding` | docs.pypi.org | 4 |
 | `coding` | dotnet.microsoft.com | 4 |
 | `coding` | google.github.io | 4 |
 | `coding` | mypy.readthedocs.io | 4 |
-| `coding` | packaging.python.org | 4 |
 | `coding` | rubygems.org | 4 |
 | `coding` | typescript-eslint.io | 4 |
 | `coding` | www.iana.org | 4 |
@@ -303,11 +304,13 @@ again.
 | `coding` | git-scm.com | 3 |
 | `coding` | openjdk.org | 3 |
 | `coding` | peps.python.org | 3 |
+| `coding` | pydantic.dev | 3 |
 | `coding` | rust-lang.github.io | 3 |
 | `coding` | web.dev | 3 |
 | `coding` | www.nuget.org | 3 |
 | `coding` | www.oracle.com | 3 |
 | `coding` | api.nuget.org | 2 |
+| `coding` | astral.sh | 2 |
 | `coding` | bencher.dev | 2 |
 | `coding` | benchmarkdotnet.org | 2 |
 | `coding` | best.openssf.org | 2 |
@@ -323,7 +326,9 @@ again.
 | `coding` | maven.apache.org | 2 |
 | `coding` | prometheus.io | 2 |
 | `coding` | pyyaml.org | 2 |
+| `coding` | requests.readthedocs.io | 2 |
 | `coding` | rubyonrails.org | 2 |
+| `coding` | setuptools.pypa.io | 2 |
 | `coding` | sourceware.org | 2 |
 | `coding` | sre.google | 2 |
 | `coding` | www.brendangregg.com | 2 |
@@ -338,12 +343,14 @@ again.
 | `coding` | bheisler.github.io | 1 |
 | `coding` | biomejs.dev | 1 |
 | `coding` | blog.packagist.com | 1 |
+| `coding` | blogs.gentoo.org | 1 |
 | `coding` | bugs.ruby-lang.org | 1 |
 | `coding` | cachetools.readthedocs.io | 1 |
 | `coding` | check-jsonschema.readthedocs.io | 1 |
 | `coding` | community.owasp.org | 1 |
 | `coding` | csrc.nist.gov | 1 |
 | `coding` | curia.europa.eu | 1 |
+| `coding` | cveawg.mitre.org | 1 |
 | `coding` | design-system.service.gov.uk | 1 |
 | `coding` | detekt.dev | 1 |
 | `coding` | developers.cloudflare.com | 1 |
@@ -408,6 +415,8 @@ again.
 | `coding` | techcommunity.microsoft.com | 1 |
 | `coding` | toml.io | 1 |
 | `coding` | train-it.eu | 1 |
+| `coding` | truststore.readthedocs.io | 1 |
+| `coding` | urllib3.readthedocs.io | 1 |
 | `coding` | valgrind.org | 1 |
 | `coding` | www.cnil.fr | 1 |
 | `coding` | www.edpb.europa.eu | 1 |
@@ -418,6 +427,7 @@ again.
 | `coding` | www.php-fig.org | 1 |
 | `coding` | www.postgresql.org | 1 |
 | `coding` | www.powershellgallery.com | 1 |
+| `coding` | www.python-httpx.org | 1 |
 | `coding` | www.structlog.org | 1 |
 | `coding` | www.vldb.org | 1 |
 | `coding` | yamllint.readthedocs.io | 1 |
@@ -429,10 +439,10 @@ again.
 | `data` | raw.githubusercontent.com | 1 |
 | `data` | sqlite.org | 1 |
 | `data` | www.liquibase.com | 1 |
-| `git-workflows` | docs.github.com | 67 |
+| `git-workflows` | docs.github.com | 77 |
 | `git-workflows` | git-scm.com | 18 |
-| `git-workflows` | raw.githubusercontent.com | 12 |
-| `git-workflows` | github.blog | 9 |
+| `git-workflows` | raw.githubusercontent.com | 13 |
+| `git-workflows` | github.blog | 12 |
 | `git-workflows` | code.claude.com | 4 |
 | `git-workflows` | keepachangelog.com | 4 |
 | `git-workflows` | docs.kernel.org | 3 |
@@ -594,16 +604,18 @@ again.
 | `manufacturing` | www.tokaibane.com | 1 |
 | `manufacturing` | www.uni-bell.org | 1 |
 | `manufacturing` | www.voestalpine.com | 1 |
-| `operations` | learn.microsoft.com | 29 |
+| `operations` | learn.microsoft.com | 53 |
 | `operations` | kubernetes.io | 16 |
 | `operations` | docs.docker.com | 12 |
 | `operations` | github.com | 10 |
 | `operations` | docs.aws.amazon.com | 9 |
 | `operations` | raw.githubusercontent.com | 8 |
+| `operations` | support.microsoft.com | 7 |
 | `operations` | docs.cloud.google.com | 6 |
 | `operations` | opentofu.org | 5 |
 | `operations` | www.cisecurity.org | 5 |
 | `operations` | developer.hashicorp.com | 4 |
+| `operations` | techcommunity.microsoft.com | 3 |
 | `operations` | ubuntu.com | 3 |
 | `operations` | www.freedesktop.org | 3 |
 | `operations` | www.rfc-editor.org | 3 |
@@ -628,9 +640,9 @@ again.
 | `operations` | helm.sh | 1 |
 | `operations` | jsonlines.org | 1 |
 | `operations` | netfilter.org | 1 |
-| `operations` | techcommunity.microsoft.com | 1 |
 | `operations` | wiki.almalinux.org | 1 |
 | `operations` | wiki.nftables.org | 1 |
+| `operations` | www.akamai.com | 1 |
 | `operations` | www.wi-fi.org | 1 |
 | `operations` | www.wireguard.com | 1 |
 | `operations` | yamato-security.github.io | 1 |

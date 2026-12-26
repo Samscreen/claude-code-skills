@@ -1,0 +1,36 @@
+[
+  {
+    "query": "Set up commit signing with my SSH key.",
+    "should_trigger": true
+  },
+  {
+    "query": "GitHub shows my commits as Unverified. Why?",
+    "should_trigger": true
+  },
+  {
+    "query": "git log shows N for the signature, but I signed the commit.",
+    "should_trigger": true
+  },
+  {
+    "query": "Our bot's commits aren't verified. How do we fix that?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should we require signed commits on main?",
+    "should_trigger": true
+  },
+  {
+    "query": "My signing key was stolen. What happens to the commits it signed?",
+    "should_trigger": true
+  },
+  {
+    "query": "Add a Signed-off-by line to every commit for the DCO.",
+    "should_trigger": false,
+    "note": "commits-and-pull-requests"
+  },
+  {
+    "query": "I pushed a private key to the repository by mistake.",
+    "should_trigger": false,
+    "note": "leaked-data"
+  }
+]
