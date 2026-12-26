@@ -1,12 +1,12 @@
 # RESEARCH RUN R49: Optical drives and their firmware, from Linux
 
-For the repository rmccann-hub/claude-code-skills · Prompt version 1 · Written 26 December 2026
+For the repository rmccann-hub/claude-code-skills · Prompt version 2 · Written 26 December 2026
 
 ## Who this is for
 
 A public repository that other code repositories are set up, audited and kept current against. It holds Agent Skills for Claude Code: Markdown guidance plus small scripts. Professionals in each field will judge it, so it must be current, precise and sourced. It was written on 26 December 2026: if you run it later, use the day you run it as today.
 
-This run informs a new module on CD, DVD and Blu-ray drives as hardware: choosing one, seeing what it can do, setting it, testing discs with it and changing its firmware. The reader runs Linux, owns one or a few drives, and prefers open-source tools, because most drive programs are for Windows only. Wrong advice on firmware can ruin a drive that is no longer made. Two companion runs cover ripping audio CDs (R50) and DVD, Blu-ray and data discs (R51), so leave those out except where the drive decides the result.
+This run informs a module, written on 26 December 2026 and still short on firmware, buying and quality scanning, on CD, DVD and Blu-ray drives as hardware: choosing one, seeing what it can do, setting it, testing discs with it and changing its firmware. The reader runs Linux, owns one or a few drives, and prefers open-source tools, because most drive programs are for Windows only. Wrong advice on firmware can ruin a drive that is no longer made. Two companion runs cover ripping audio CDs (R50) and DVD, Blu-ray and data discs (R51), so leave those out except where the drive decides the result.
 
 ## Rules
 
@@ -44,10 +44,11 @@ Then these sections, in this order:
 ## What we believe (confirm or correct each)
 
 - Few makers still build internal Blu-ray writers. Pioneer has left the business, and whether LG (Hitachi-LG Data Storage) and ASUS still make new drives is unclear.
-- Linux reaches a drive as `/dev/srN` and `/dev/sgN`. A user usually needs the `cdrom` group, and a program needs `/dev/sgN` or the SG_IO call to send drive commands.
+- Linux reaches a drive as `/dev/srN` and `/dev/sgN`. A user usually needs the `cdrom` group, and a program needs `/dev/sgN` or the SG_IO call to send drive commands. The kernel then decides by the command's first byte: some need only read access, some write access, and the rest root on the host itself.
 - A drive's capabilities page (mode page 2Ah) is what it declares, not what it does. One Pioneer BDR-209D denied C2 error pointers there, yet returned them.
+- Pioneer's Quiet Mode can be read and set from Linux with bytes that QPxTool and `pioneer-optical` publish. Whether a saved mode outlasts a power cut isn't known.
 - A mode-page bit the drive marks as changeable may be accepted and then ignored, and SET CD SPEED is only a request.
-- QPxTool is the only open-source program for Linux that scans C1, C2, PI and PO errors. It needs older Plextor, BenQ, LiteOn, NEC or Pioneer DVD drives, and reads nothing useful from LG.
+- QPxTool is the only open-source program for Linux that scans C1, C2, PI and PO errors. The original stopped in 2020; the `speed47/qpxtool` fork is maintained and adds a test mode for some LG drives, such as the BU40N.
 - QPxTool's Pioneer plugin also matches Pioneer's Blu-ray drives by wildcard and sends them WRITE BUFFER commands, so running it on one is a risk.
 - OmniDrive is open firmware for Hitachi-LG drives on the MediaTek MT1959 chip, sold as LG and ASUS. It adds lead-in, lead-out and raw reading, and is built by patching the maker's own file.
 - Older drives of the same model name (board codes JB7 and JBC5, about 2015 and before) can be ruined by it, so the label and the board code matter more than the model name.

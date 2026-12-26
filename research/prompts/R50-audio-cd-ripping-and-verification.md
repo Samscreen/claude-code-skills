@@ -1,6 +1,6 @@
 # RESEARCH RUN R50: Ripping audio CDs accurately, and proving it
 
-For the repository rmccann-hub/claude-code-skills · Prompt version 1 · Written 26 December 2026
+For the repository rmccann-hub/claude-code-skills · Prompt version 2 · Written 26 December 2026
 
 ## Who this is for
 
@@ -10,7 +10,7 @@ This run informs a new module on getting audio off a CD exactly, and showing tha
 
 ## Rules
 
-1. Primary sources first: the MMC specifications' public drafts, source code and documentation of the maintained Linux rippers, whipper, libcdio-paranoia, cdrdao, redumper and CUETools, and Exact Audio Copy's, dBpoweramp's, AccurateRip's and MusicBrainz's own pages. Use secondary sources only where no primary source covers the point, and label them "secondary". Label a forum post "forum", with its date and whether others confirmed it.
+1. Primary sources first: the MMC specifications' public drafts, source code and documentation of cyanrip, the other maintained Linux rippers, whipper, libcdio-paranoia, cdrdao, redumper and CUETools, and Exact Audio Copy's, dBpoweramp's, AccurateRip's and MusicBrainz's own pages. Use secondary sources only where no primary source covers the point, and label them "secondary". Label a forum post "forum", with its date and whether others confirmed it.
 2. Cite every fact: the URL, the exact sentence you relied on in quotation marks, and a date (the source's own, otherwise the date you read it).
 3. Never guess. Write "not found" when you can't source something. Write "contested" when good sources disagree, and give each side with its source.
 4. Versions: for every program, library and firmware project, give the current stable version and its release date with the year, its license, whether it runs on Linux, and whether it's maintained. Flag anything abandoned.
@@ -53,7 +53,7 @@ Then these sections, in this order:
 - Formatted Q sub-channel data can be a neighboring sector's with a valid CRC, so raw P-W data is safer for finding pregaps.
 - libcdio never reports pregaps on a physical drive, and its CD-Text call gives the same answer for "none" and "unreadable".
 - libcdio-paranoia hangs on a bad sector with a retry limit below 5, and with paranoia turned off can fail to return at all.
-- whipper's last release was in 2021, so a newer command-line ripper is the better choice on Linux.
+- whipper's last release was in 2021, so a newer command-line ripper such as cyanrip is the better choice on Linux.
 - Music trackers' log checkers score EAC and XLD logs, and give other programs nothing however good the rip.
 
 ## Questions
@@ -64,7 +64,7 @@ Then these sections, in this order:
 2. Drive offsets: how the reference was set and the dispute over it, finding the offset of a drive that isn't listed, from Linux, which test discs work, what offset at the disc's edges loses, and which drives read into the lead-in and lead-out. Name the authoritative lists and their terms of use.
 3. Pregaps, INDEX 00 and other indexes, hidden track one audio, pre-emphasis, CD-Text, ISRC and catalog numbers: how each is stored, how programs find it, how EAC's gap methods A, B and C differ in the commands they send, where drives lie, and how to check a result with no outside database.
 4. Damaged discs: what to try, in what order, from cleaning and polishing to a second drive, slow speeds, redumper, riprip, repeated passes merged from several drives, and CUETools repair. Say when to stop, what harms a disc, and how to record what couldn't be recovered.
-5. The programs today, compared for a Linux user: every maintained command-line ripper, whipper, redumper with CUE splitting, abcde, fre:ac, EAC under Wine, dBpoweramp under Wine, CUERipper, XLD and others. Give the features that matter for accuracy, not opinion, with maintenance state and known open bugs.
+5. The programs today, compared for a Linux user: cyanrip, every other maintained command-line ripper, whipper, redumper with CUE splitting, abcde, fre:ac, EAC under Wine, dBpoweramp under Wine, CUERipper, XLD and others. Give the features that matter for accuracy, not opinion, with maintenance state and known open bugs.
 
 ### Standard
 
