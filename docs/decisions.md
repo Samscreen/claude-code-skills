@@ -6,6 +6,27 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-26 — `optical-discs` can profile any drive
+
+- **Asked, by the owner (2026-12-26):** look at what other people and software say; "if we know its wrong for our
+  drive, note it for future reference but done use it, but if its unknown, leave it open and noted"; and do for "just
+  about any optical drive" what was done for theirs.
+- **Built:** `drive-profiles`, with four statuses (measured, reported, wrong here, unknown), the tests by risk, who
+  already knows what, and a finished example. The drive's own declaration counts as `reported`, since a drive can
+  declare what it doesn't do.
+- **The script:** `drive_baseline.py` sends only commands on a list of nine that read or ask, and opens `/dev/srN`
+  read-only, so the kernel's filter is a second guard. It's tested in `tests/test_drive_baseline.py`, and was run on
+  Linux 6.8 in QEMU against its emulated drive, with a disc, with none, and as an ordinary user. No real drive has run
+  it. The emulator showed three faults the first tests had missed: padding read as features, a second run replacing a
+  filled-in profile, and a timed read running off the end of a disc.
+- **What's public about the example drive:** its model, firmware, controller tag and results, as the owner allowed on
+  2026-12-26 ("model is probably fine for public, but nothing specific to trace to me"). Serial, counters, dates of use
+  and one findable figure are left out.
+- **Homes considered:** `optical-drives`, with 2,800 characters of room; `testing`'s `acceptance-runs`, about a
+  person's test runs, not drives; a module for each maker, when most makers would have a line. The example is an asset,
+  in the form the script writes, so the next profile sits beside it.
+- **Released as 0.1.76.** No mutation run: nothing under `src/skillcheck/core/` changed.
+
 ## 2026-12-26 — `optical-discs` covers ripping, copying and firmware
 
 - **Asked, by the owner (2026-12-26):** optical disc "hardware/firmware/software options, how to use them, what they are

@@ -1,0 +1,54 @@
+[
+  {
+    "query": "My new LG Blu-ray drive just arrived. How do I find out what it really does?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I test whether my drive's C2 pointers are accurate?",
+    "should_trigger": true
+  },
+  {
+    "query": "Everyone online says something different about the BW-16D1HT. What should I believe?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is there a database of what different CD drives can do?",
+    "should_trigger": true
+  },
+  {
+    "query": "How should I record test results for each optical drive I own?",
+    "should_trigger": true
+  },
+  {
+    "query": "Does the BDR-209D cache audio, and what else is known about it?",
+    "should_trigger": true
+  },
+  {
+    "query": "This DVD drive has no documentation at all. How do I work out its features safely?",
+    "should_trigger": true
+  },
+  {
+    "query": "Which optical drive makers' settings can I change with cdvdcontrol?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I set quiet mode on my Pioneer drive from Linux?",
+    "should_trigger": false,
+    "note": "optical-drives"
+  },
+  {
+    "query": "Which Blu-ray drive should I buy to read raw sectors?",
+    "should_trigger": false,
+    "note": "drive-firmware"
+  },
+  {
+    "query": "How do I rip a scratched audio CD so every track verifies?",
+    "should_trigger": false,
+    "note": "audio-cd-ripping"
+  },
+  {
+    "query": "How do I benchmark a hard disk before trusting it with backups?",
+    "should_trigger": false,
+    "note": "linux"
+  }
+]

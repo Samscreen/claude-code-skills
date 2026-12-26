@@ -6,6 +6,21 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.76] - 2026-12-26
+
+### Added
+
+- `optical-discs`' `drive-profiles`: how to test any optical drive and record what it does. Each claim is measured,
+  reported, wrong here or unknown, so another owner's word is never mistaken for a test. It says which test settles
+  which question, where drive data lives and how far to trust it, and what open software can set for each maker.
+- `optical-discs`' `scripts/drive_baseline.py`: a read-only script for Linux that records what a drive declares, times
+  a disc at three places and starts a profile. It masks the serial number and changes no setting.
+- A finished example profile, of a Pioneer BDR-209D on firmware 1.51.
+
+### Changed
+
+- `optical-drives`' steps for studying an undocumented drive moved to `drive-profiles`.
+
 ## [0.1.75] - 2026-12-26
 
 ### Added
