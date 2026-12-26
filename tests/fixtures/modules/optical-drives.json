@@ -12,10 +12,6 @@
     "should_trigger": true
   },
   {
-    "query": "Should I flash OmniDrive on my LG Blu-ray drive? How do I know it's a safe one?",
-    "should_trigger": true
-  },
-  {
     "query": "The drive says 40x but the disc reads way slower. Is something wrong with it?",
     "should_trigger": true
   },
@@ -30,6 +26,15 @@
   {
     "query": "I want to write a script that tries vendor commands on my optical drive. How do I do it without bricking it?",
     "should_trigger": true
+  },
+  {
+    "query": "Can a program without root damage my DVD drive?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should I flash OmniDrive on my LG Blu-ray drive? How do I know it's a safe one?",
+    "should_trigger": false,
+    "note": "drive-firmware"
   },
   {
     "query": "My external SSD keeps disconnecting on my Linux server; what do I look for in dmesg?",

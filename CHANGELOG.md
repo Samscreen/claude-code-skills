@@ -6,6 +6,27 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.75] - 2026-12-26
+
+### Added
+
+- `optical-discs` covers discs as well as drives, in three modules:
+  - `audio-cd-ripping`: ripping audio CDs on Linux, what AccurateRip, the CUETools database, C2 and logs each prove,
+    damaged discs, gaps, hidden tracks and what to keep.
+  - `video-and-data-discs`: saving, rescuing, writing and checking DVD, Blu-ray and data discs, how long discs last,
+    and what the law says about protected ones in the US, the UK and Canada.
+  - `drive-firmware`: buying a drive, boards and rebadges, USB adapters, and the flashing programs.
+- Research R49, R50 and R51, filed with what each claim was checked against.
+
+### Changed
+
+- `optical-drives`' firmware section moved to `drive-firmware`.
+
+### Fixed
+
+- `optical-drives` said Linux lets only root send a drive its firmware command. That's true through `/dev/srN` alone:
+  through `/dev/sgN`, opened for writing, any command goes, and a desktop gives the logged-in user that access.
+
 ## [0.1.74] - 2026-12-26
 
 ### Changed

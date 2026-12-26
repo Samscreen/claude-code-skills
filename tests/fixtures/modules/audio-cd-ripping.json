@@ -1,0 +1,54 @@
+[
+  {
+    "query": "What's the best way to rip my CD collection to FLAC on Linux so I know the copies are perfect?",
+    "should_trigger": true
+  },
+  {
+    "query": "cyanrip says 'not found' in AccurateRip for this disc. Is my rip bad?",
+    "should_trigger": true
+  },
+  {
+    "query": "This CD is scratched and track 7 keeps failing. What should I try before giving up?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I find my drive's read offset, and does it really matter?",
+    "should_trigger": true
+  },
+  {
+    "query": "I ripped the same track twice and got the same CRC. Is that proof?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can CUETools repair a FLAC rip that's a few sectors off, from Linux?",
+    "should_trigger": true
+  },
+  {
+    "query": "There's supposed to be a hidden track before track 1. How do I get it off the CD?",
+    "should_trigger": true
+  },
+  {
+    "query": "My rip log says pre-emphasis detected. Should I let the ripper fix it?",
+    "should_trigger": true
+  },
+  {
+    "query": "My DVD won't play any more; how do I save what's on it?",
+    "should_trigger": false,
+    "note": "video-and-data-discs"
+  },
+  {
+    "query": "Is it safe to flash my LG drive for lead-in reading?",
+    "should_trigger": false,
+    "note": "drive-firmware"
+  },
+  {
+    "query": "How do I make my optical drive quieter on Linux?",
+    "should_trigger": false,
+    "note": "optical-drives"
+  },
+  {
+    "query": "How often should I test that the server backups restore?",
+    "should_trigger": false,
+    "note": "backup-and-restore"
+  }
+]

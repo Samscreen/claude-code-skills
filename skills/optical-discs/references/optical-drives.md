@@ -2,10 +2,10 @@
 
 Read this for CD, DVD and Blu-ray drives as hardware, chiefly from Linux: finding out what a
 drive is and does, its speed, noise and other settings, which commands need root, replacing a
-Windows-only utility, scanning disc quality, changing firmware, and studying a drive nobody has
-documented.
+Windows-only utility, scanning disc quality, and studying a drive nobody has documented.
 
-Copying or ripping a disc isn't covered yet: say so. The host itself is `operations`' `linux`;
+Buying a drive, USB adapters and firmware are `drive-firmware`'s; audio CDs are `audio-cd-ripping`'s,
+and other discs `video-and-data-discs`'. The host itself is `operations`' `linux`;
 unattended runs on a device are `testing`'s `acceptance-runs`. Lines marked **seen once** come from
 tests on a single Pioneer BDR-209D, firmware 1.51: a lead to test, not a fact about your drive.
 
@@ -22,8 +22,8 @@ tests on a single Pioneer BDR-209D, firmware 1.51: a lead to test, not a fact ab
 6. **Don't save a setting to the drive unless its owner decides to.** Saving writes permanent memory.
 7. **Never send a command whose bytes you can't account for in two sources,** and never scan
    opcodes to see what answers (fact `od-sg-raw`).
-8. **Firmware is the last resort, for a named need, on a drive its owner can afford to lose.** Follow
-   the project's own steps for that board, back up first, and never stop a write (fact `od-flash`).
+8. **Firmware is the last resort,** for a named need, on a drive its owner can afford to lose. Read
+   `drive-firmware` before any flash.
 9. **Mask the serial number before sharing a log.** Standard tools print it (fact `od-serial`).
 10. **Keep scripts and logs in one folder,** `Downloads/output-<what it tests>`.
 
@@ -36,11 +36,12 @@ tests on a single Pioneer BDR-209D, firmware 1.51: a lead to test, not a fact ab
 | `04`, `A1`, `2A`, `2E`, `AA`, `53`, `54`, `5B` | Format, erase or write a disc |
 
 Linux won't stop the second: `A3` shares a number with a harmless command, so any user who can
-open the drive may send it (fact `od-kernel`).
+open the drive may send it (fact `od-kernel`). Through `/dev/sgN` it stops none of them.
 
 ### Who may send what on Linux
 
-The kernel decides by the first byte alone (fact `od-kernel`):
+**It depends on which device file the program opens.** Through `/dev/srN`, the kernel decides by the
+first byte alone (fact `od-kernel`):
 
 | Needs | Commands |
 |---|---|
@@ -48,8 +49,12 @@ The kernel decides by the first byte alone (fact `od-kernel`):
 | The device open for writing | `1E`, `55`, `B6`, `BB`, and every disc-writing command |
 | Real root | Everything else, `3B` and `BD` among them |
 
+**`/dev/sgN` opened for writing has no such filter:** any command goes through, `3B` included, with no
+root (fact `df-sg`). A desktop gives the logged-in user that access (fact `df-uaccess`), so treat it as
+the power to rewrite firmware. Prefer `/dev/srN` for anything that only reads.
+
 Root inside a rootless container isn't real root: the check is against the host's own user
-namespace (fact `od-root`). An "operation not permitted" there means run it on the host.
+namespace (fact `od-root`). An "operation not permitted" on `/dev/srN` there means run it on the host.
 
 udev locks the tray each time a disc loads, so its button raises an event (fact `od-lock`). A raw
 eject then fails with sense `5/53/02`: use `eject`, or send `1E 00 00 00 00 00` first.
@@ -112,26 +117,6 @@ Seen once, on one disc:
   after a long job.
 - **PureRead was reported unsupported.** Read byte 9 first.
 
-### Firmware
-
-New drives are scarce: Pioneer has left the business (fact `od-pioneer-end`), and a seller reports
-the same of LG's Blu-ray drives, though 2026 units were seen (fact `od-lg-end`). A ruined drive may
-not be replaceable.
-
-| Option | For | State |
-|---|---|---|
-| The maker's updater | Fixes; often can't be undone (fact `od-pioneer-fw`) | Windows, some macOS |
-| [OmniDrive](https://github.com/RibShark/OmniDrive) | Raw, lead-in and game-disc reading on MT1959 drives from Hitachi-LG (fact `od-omni`) | v1.0.4; built from the maker's own file |
-| MakeMKV's `sdftool` | The way OmniDrive's page recommends to flash | Closed source |
-| [freemkv-flash](https://github.com/freemkv/freemkv-firmware) | Backup, dry run and flash for MediaTek and Pioneer | Beta (fact `od-flash`) |
-| `redumper` | Flashing some drives, without cross-flashing (fact `od-omni`) | Current |
-
-- **Flash only on a match of chip, board, date and tray hardware, never the model name.** One tool
-  withdrew routes that left Pioneer trays unable to open (fact `od-tray`).
-- **Check the flashing thread for the tool's version.** A long-running guide says MakeMKV 2.0 and
-  2.1 have problems flashing, and to use 1.18.4 (fact `od-mkv`, a forum post).
-- **`freemkv-flash backup` and a `flash` without `--execute` write no firmware:** start there.
-
 ### Scanning disc quality
 
 QPxTool counts C1, C2, PI and PO errors on drives with a matching plugin. Its maintained fork adds
@@ -158,8 +143,8 @@ settings commands, so scan with a drive its list names.
 
 - **Calling a feature available because its settings page answered.** Read its support flag.
 - **Trying a mode with the disc in, seeing no change, and calling it useless.** Reload first.
+- **"It needs root" said of a dangerous command.** Not through `/dev/sgN`.
 - **`sudo` in a Distrobox or Podman container for a root-only command.** Use the host.
-- **Firmware chosen by model name,** or a flash begun without a backup.
 - **Setting a DVD region to "test" it.** Read it instead with `A4`.
 - **Stretching one drive's result to its whole family,** a common error of AI assistants.
 
@@ -180,12 +165,7 @@ Severity uses the standard's status words.
 
 - **The reason:** the drive is a black box that accepts commands it ignores and answers about
   features it lacks. Only a before-and-after comparison shows an effect. **Cost:** a disc reload per
-  try. **Choose differently** never for firmware; a tray command needs no baseline.
-
-### Firmware last
-
-- **The reason:** a bad write can end a drive that is no longer made. **Cost:** raw and lead-in
-  reading stay out of reach. **Choose differently** for a spare drive on a project's supported list.
+  try. **Choose differently** for a tray command, which needs no baseline.
 
 ### One drive is one drive
 
@@ -211,13 +191,6 @@ Versions, limits and what each source says. Checked 2026-12-26.
 | `od-f4` | Quiet Mode and PureRead bytes; saving is separate | [f4.rs](https://raw.githubusercontent.com/MattJackson/pioneer-optical/main/src/settings/f4.rs), [guide](https://raw.githubusercontent.com/MattJackson/pioneer-optical/main/docs/protocol-guide.md) | "PureRead uses an explicit support field even on earlier response layouts." | 2026-12-26 | 2027-06-26 |
 | `od-qpx-code` | The same page and modes | [QPxTool](https://raw.githubusercontent.com/speed47/qpxtool/master/lib/qpxpioneer/pioneer_spdctl.cpp) | "(save ? 0xC0 : 0x80)" | 2026-12-26 | 2027-12-26 |
 | `od-qpx-fork` | Scans some LG drives | [Fork](https://raw.githubusercontent.com/speed47/qpxtool/master/README.md) | "to enable LiteOn-compatible error scanning on certain Hitachi-LG drives (e.g., BU40N)" | 2026-12-26 | 2027-06-26 |
-| `od-omni` | What OmniDrive is, and how it's flashed | [README](https://raw.githubusercontent.com/RibShark/OmniDrive/main/README.md) | "Currently the recommended method to flash the drives is to use `sdftool`" and "cannot cross-flash drives yet" | 2026-12-26 | 2027-06-26 |
-| `od-flash` | A beta that can ruin a drive | [README](https://raw.githubusercontent.com/freemkv/freemkv-firmware/main/README.md) | "BETA: use at your own risk." and "Do not interrupt a firmware write." and "the tray must be empty and closed" | 2026-12-26 | 2027-03-26 |
-| `od-tray` | Wrong Pioneer firmware disabled trays | [Changelog](https://freemkv.org/docs/flash-changelog/) | "those images left the tray unable to open or load discs" | 2026-12-26 | 2027-06-26 |
-| `od-mkv` | MakeMKV 2.x flashing trouble (forum) | [Guide](https://forum.makemkv.com/forum/viewtopic.php?t=19634) | "known issues with makemkv 2.0 and 2.1 for drive flashing" | 2026-12-26 | 2027-03-26 |
-| `od-pioneer-fw` | 1.51 can't be undone | [Pioneer](https://pioneer.jp/device_e/product-e/ibs/device_e/dev00001r_e.html) | "Once updated to version 1.51, this drive will not revert to older firmware versions." | 2026-12-26 | 2027-12-26 |
-| `od-pioneer-end` | Pioneer stopped in 2025 (news) | [StereoNET](https://www.stereonet.com/news/pioneer-says-farewell-to-optical-discs) | "they have exited the optical disc market" | 2026-12-26 | 2027-12-26 |
-| `od-lg-end` | LG's drives at end of life (forum, from a seller) | [Thread](https://forum.makemkv.com/forum/viewtopic.php?t=40208) | "drives are now end-of-life products" | 2026-12-26 | 2027-06-26 |
 | `od-region` | About five region changes | [Wikipedia](https://en.wikipedia.org/wiki/DVD_region_code) | "users are allowed to change the region code up to five times" | 2026-12-26 | 2027-12-26 |
 
 ## Sources
@@ -226,7 +199,7 @@ Versions, limits and what each source says. Checked 2026-12-26.
 |---|---|---|
 | Linux kernel, sg3_utils, QPxTool, libcdio-paranoia, redumper | Rules and commands, in our words, with short quotes | GPL, BSD |
 | systemd | The tray lock | LGPL-2.1-or-later |
-| `pioneer-optical`, freemkv | Settings bytes, flashing cautions | MIT |
-| OmniDrive, Pioneer, AccurateRip, StereoNET, MakeMKV's forum | Short quotes | Their own |
+| `pioneer-optical` | Settings bytes | MIT |
+| AccurateRip | A short quote | Its own |
 | Wikipedia | Region count | CC BY-SA 4.0 |
 | One drive's tests, sent in by its user | Every "seen once" line | Used with permission |
