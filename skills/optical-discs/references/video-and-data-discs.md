@@ -48,8 +48,8 @@ cache. When the bad-sector size reaches zero, the image is complete.
 - **Mount it to look inside:** `sudo mount -o loop,ro disc.iso /mnt`. A video DVD holds `VIDEO_TS`, and a
   Blu-ray `BDMV`.
 
-`ddrescue` copies a protected disc's sectors as they are, still scrambled. An image that won't play
-from an unopened film disc is protected, not damaged.
+**A protected DVD can look damaged:** until a player unlocks it, the drive refuses its scrambled
+sectors, `ddrescue` marks them bad, and `dmesg` says "Read of scrambled sector without authentication".
 
 ### Video discs: what each program does
 
@@ -91,14 +91,17 @@ Build the image, then write it:
 
 ```bash
 xorriso -for_backup -outdev backup.iso -map ~/records /records -commit
+growisofs -dry-run -dvd-compat -Z /dev/sr0=backup.iso
 growisofs -dvd-compat -Z /dev/sr0=backup.iso
 ```
 
+- **`-Z` replaces what a rewritable disc holds,** after a five-second warning that it "already carries
+  isofs". Check which disc is in first; the dry run writes nothing.
 - **`-for_backup` records a checksum for every file,** with links and permissions (fact `vd-xb`), so the
   disc can be checked later with no other list.
 - **`growisofs` refuses to run under `sudo`** (fact `vd-grow`). Run it as a user who can open the drive.
 - **Blu-ray often writes at about half its rated speed,** because the drive checks as it goes (fact
-  `vd-half`). That's worth keeping for records; `-stream_recording on` gives it up for speed.
+  `vd-half`). That's worth keeping for records.
 - **Slower than the maximum is kinder.** The Canadian Conservation Institute suggests 4x to 12x for a
   52x CD-R, 4x to 8x for a 16x DVD, and 4x for Blu-ray rated above 6x (its Notes 19/1).
 - **Room for repair data:** `dvdisaster` adds error correction to an image before it's written. RS03
@@ -109,14 +112,15 @@ growisofs -dvd-compat -Z /dev/sr0=backup.iso
 
 ```bash
 xorriso -indev /dev/sr0 -check_media --
-xorriso -indev /dev/sr0 -check_md5_r sorry / --
+xorriso -md5 on -indev /dev/sr0 -check_md5_r sorry / --
 ```
 
 The first reads every block and reports slow or unreadable areas. The second compares each file with
-the checksum recorded in it. A disc without recorded checksums gets `sha256sum -c` against your own list.
+the checksum recorded in it. **Keep `-md5 on` first:** without it nothing is compared, and the command
+still succeeds, even on a damaged image (tested, xorriso 1.5.6). A disc without recorded checksums gets `sha256sum -c` against your own list.
 
-**Test a sample of stored discs every few years,** and copy a batch when one shows read errors. A disc
-that reads slowly is a warning; one that fails is too late.
+**Test a sample of stored discs every few years,** and copy a batch when one reads slowly or shows
+errors.
 
 ### How long discs last
 
@@ -134,9 +138,9 @@ storage:
 - **These come from accelerated aging, which isn't a predictive test** (fact `vd-aging`). Use them to rank
   discs, not to set a date.
 - **A Library of Congress study also puts CD-R above DVD for archives** (fact `vd-cdr`).
-- **M-DISC's thousand years is contested.** A French laboratory measured less than 250 hours in its
-  harsh test, no better than ordinary discs; a US Navy test, passed on by the maker, found no
-  damage. Treat it as a good DVD-R.
+- **M-DISC's thousand years is contested.** A French laboratory got under 250 hours from three
+  discs, no better than ordinary ones (fact `vd-lne`); a US Navy test, passed on by a seller, found no
+  damage. Treat it as a DVD-R.
 - **Store discs upright, cool, dry and dark; write on them with a soft marker without solvent, and
   never stick on a label** (fact `vd-care`).
 
@@ -205,6 +209,7 @@ Checked 2026-12-26.
 | `vd-clean` | Listed under "do not" | [NIST SP 500-252](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication500-252.pdf) | "Clean by wiping in a direction going around the disc." | 2026-12-26 | 2027-12-26 |
 | `vd-care` | Storage and marking | [NIST SP 500-252](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication500-252.pdf) | "Use a non-solvent-based felt-tip permanent marker" and "Store discs upright (book style)" | 2026-12-26 | 2027-12-26 |
 | `vd-aging` | What the tests can't say | [Wade and Youket](https://resources.culturalheritage.org/wp-content/uploads/sites/15/2016/07/Vol-1_Ch-13_Wade_Youket.pdf) | "accelerated aging is not a predictive test method" | 2026-12-26 | 2027-12-26 |
+| `vd-lne` | M-DISC in a harsh test, 2012 | [LNE](https://www.lne.fr/sites/default/files/inline-files/syylex-glass-dvd-accelerated-aging-report.pdf) | Checked by hand, 2026-12-26: “The measured lifetime of the DVD+R M-DISC is less than 250 hours.” | 2026-12-26 | 2027-12-26 |
 | `vd-cdr` | CD-R over DVD | [Wade and Youket](https://resources.culturalheritage.org/wp-content/uploads/sites/15/2016/07/Vol-1_Ch-13_Wade_Youket.pdf) | "recordable CDs are likely better and more stable than DVDs for archival purposes" | 2026-12-26 | 2027-12-26 |
 | `vd-three` | Three copies, two media | [CCI Notes 19/1](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/longevity-recordable-cds-dvds.html) | "three copies of the information should be created on at least two different types of storage media and one of the copies should be stored off-site" | 2026-12-26 | 2027-12-26 |
 

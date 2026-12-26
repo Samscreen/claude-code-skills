@@ -11,7 +11,7 @@ It writes two new files to ~/Downloads/output-drive-baseline/, or to --out, and 
   <drive>-<UTC time>-profile.tsv    a profile to fill in: one property a line, with its status
 
 It only asks and reads. It changes no setting, writes no disc, and sends nothing outside
-ALLOWED below. It opens /dev/srN for reading, where the kernel refuses dangerous commands too,
+ALLOWED below. It opens /dev/srN for reading, where the kernel refuses most dangerous commands too,
 and it won't open /dev/sgN, where the kernel refuses nothing. It needs Python 3.11 or later, no
 root and no packages.
 """
@@ -41,6 +41,7 @@ SG_IO = 0x2285
 TIMEOUT_MS = 30_000
 SETTLE = 3
 WATCH_EVERY = 10
+READY_WITHIN = 60  # seconds a disc just loaded may take to answer
 
 FEATURES = {
     0x0000: "Profile list",
@@ -275,8 +276,8 @@ def timed(drive, start, last, blocks, size, cdb, seconds, clock):
     at, begun, counted, since = start, clock(), 0, None
     while (now := clock()) - begun < seconds and at + blocks <= last:
         data, why = drive.ask(cdb(at, blocks), blocks * size)
-        if why:
-            return None, why
+        if why or not data:
+            return None, why or "a read returned nothing"
         if now - begun >= SETTLE:
             since = now if since is None else since
             counted += len(data)
@@ -298,9 +299,20 @@ def read_10(at, n):
     return [0x28, 0, *at.to_bytes(4, "big"), 0, *n.to_bytes(2, "big"), 0]
 
 
-def loaded(drive):
+def ready(drive, clock, sleep):
+    """Why the disc can't be read, or None, once a disc just loaded has had time to spin up."""
+    begun = clock()
+    while True:
+        _, why = drive.ask([0, 0, 0, 0, 0, 0], 0)
+        # 2/04 is "not ready yet", which every disc says for some seconds; 2/3a is "no disc".
+        if why is None or "sense 2/04/" not in why or clock() - begun >= READY_WITHIN:
+            return why
+        sleep(1)
+
+
+def loaded(drive, clock=time.monotonic, sleep=time.sleep):
     """What's in the drive and how to read it: (family, last block, blocks a read, size, cdb)."""
-    _, why = drive.ask([0, 0, 0, 0, 0, 0], 0, "TEST UNIT READY")
+    why = ready(drive, clock, sleep)
     if why:
         raise Refused(f"no disc is ready: {why}")
     config, _ = drive.ask([0x46, 2, 0, 0, 0, 0, 0, 0, 8, 0], 8, "current disc type")
@@ -321,7 +333,7 @@ def loaded(drive):
 
 def try_disc(drive, clock=time.monotonic, seconds=8):
     """Time three places on the disc, and on a CD ask for C2 pointers. Returns profile rows."""
-    kind, last, blocks, size, cdb = loaded(drive)
+    kind, last, blocks, size, cdb = loaded(drive, clock)
     rows, before = [], page_2a(drive)
     disc = f"{kind}, {last + 1} blocks"
 
@@ -349,16 +361,17 @@ def try_disc(drive, clock=time.monotonic, seconds=8):
 def watch(drive, minutes, clock=time.monotonic, say=print):
     """Read one part of the disc again and again, and note the speed every WATCH_EVERY seconds.
 
-    Returns profile rows and the table. The part is a small share of the disc, so a change of
+    The first WATCH_EVERY seconds aren't counted: a disc spinning up is slow on any drive, and would
+    look like a drive that speeds up later. Returns profile rows and the table. The part is a small share of the disc, so a change of
     speed isn't the disc's own faster edge, and larger than a drive's cache.
     """
-    kind, last, blocks, size, cdb = loaded(drive)
+    kind, last, blocks, size, cdb = loaded(drive, clock)
     low = last // 2
     high = min(last, low + (10_000 if kind == "CD" else 50_000))
     lines, speeds, at = [], [], low
     begun = since = clock()
-    counted, why = 0, None
-    while since - begun < minutes * 60:
+    counted, why, warm = 0, None, False
+    while not warm or since - begun < minutes * 60:
         data, why = drive.ask(cdb(at, blocks), blocks * size)
         if why:
             lines.append(f"  {clock() - begun:5.0f} s  stopped: {why}")
@@ -366,7 +379,10 @@ def watch(drive, minutes, clock=time.monotonic, say=print):
         counted += len(data)
         at = at + blocks if at + 2 * blocks <= high else low
         now = clock()
-        if now - since >= WATCH_EVERY:
+        if not warm:
+            if now - begun >= WATCH_EVERY:
+                warm, begun, since, counted = True, now, now, 0
+        elif now - since >= WATCH_EVERY:
             speeds.append(counted / (now - since) / ONE_X[kind])
             page = page_2a(drive) if kind == "CD" else None
             says = f"  declares {page['now'] * 1000 / ONE_X['CD']:.1f}x" if page else ""
@@ -380,13 +396,14 @@ def watch(drive, minutes, clock=time.monotonic, say=print):
         return [(name, "", "unknown", "drive_baseline.py", disc, "1", note)], lines
     value = f"{speeds[0]:.1f}x at first, {speeds[-1]:.1f}x at the end"
     note = f"between {min(speeds):.1f}x and {max(speeds):.1f}x"
+    note += f", after {WATCH_EVERY} s to spin up"
     note += f"; stopped early: {why}" if why else ""
     return [(name, value, "measured", "drive_baseline.py", disc, "1", note)], lines
 
 
 def pointers(drive, at, disc):
     """Does READ CD hand over C2 pointers, alone and with raw sub-channel?"""
-    plain, _ = drive.ask(read_cd(0, 0)(at, 1), 2352)
+    plain, unread = drive.ask(read_cd(0, 0)(at, 1), 2352)
     rows = []
     for name, sub, size in (("alone", 0, 2646), ("with raw sub-channel", 1, 2742)):
         data, why = drive.ask(read_cd(1, sub)(at, 1), size, f"one block with C2 pointers, {name}")
@@ -394,6 +411,8 @@ def pointers(drive, at, disc):
             value = why
         elif len(data) < size:
             value = f"short: {len(data)} of {size} bytes"
+        elif unread:
+            value = f"accepted; the plain read failed, so not compared: {unread}"
         elif data[:2352] != plain:
             value = "accepted, but the block differed from a plain read"
         else:
@@ -447,6 +466,12 @@ def main(arguments=None, open_drive=None):
     if not re.fullmatch(r"/dev/sr\d+", os.path.realpath(options.device)):
         print("Name the drive as /dev/sr0 or similar. This program won't use /dev/sgN.")
         return 2
+    out = options.out or pathlib.Path.home() / "Downloads" / "output-drive-baseline"
+    try:
+        out.mkdir(parents=True, exist_ok=True)  # before the tests, so none is run for nothing
+    except OSError as error:
+        print(f"Couldn't make the folder {out}: {os.strerror(error.errno)}.")
+        return 1
     fd = None
     try:
         if open_drive is None:
@@ -475,8 +500,6 @@ def main(arguments=None, open_drive=None):
     finally:
         if fd is not None:
             os.close(fd)
-    out = options.out or pathlib.Path.home() / "Downloads" / "output-drive-baseline"
-    out.mkdir(parents=True, exist_ok=True)
     slug = re.sub(r"[^A-Za-z0-9.]+", "-", name).strip("-")
     stamp = f"{datetime.datetime.now(datetime.UTC):%Y%m%dT%H%M%SZ}"
     for file, content in (
@@ -486,6 +509,7 @@ def main(arguments=None, open_drive=None):
         with file.open("x", encoding="utf-8") as handle:  # "x" fails rather than replace a file
             handle.write(content)
         print(f"Wrote {file}")
+    print("The names say when you ran this: rename them before you share them.")
     return 0
 
 

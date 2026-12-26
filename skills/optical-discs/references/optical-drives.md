@@ -63,7 +63,8 @@ eject then fails with sense `5/53/02`: use `eject`, or send `1E 00 00 00 00 00` 
 
 ### Reading a drive
 
-None of these changes a setting. They need `sg3_utils` and libcdio's `cd-paranoia`:
+The first three change nothing. The last asks for full speed, and at times 1x, which can hold until
+the disc comes out: run it last, then reload. They need `sg3_utils` and libcdio's `cd-paranoia`:
 
 ```bash
 sg_inq /dev/sr0
@@ -93,28 +94,31 @@ power-cycled, so run it last (fact `od-redumper`).
 - **Slower can be better for a damaged disc** (fact `od-slow`), but not always: on one disc each speed
   mode read a track the other got wrong (`audio-cd-ripping`). Compare checksums, not speeds.
 
-**Pioneer's Quiet Mode, from Linux.** Two open projects publish these bytes (facts `od-f4`,
-`od-qpx-code`), and both worked (seen once; the second sent by a script, not `sg_raw`):
+**Pioneer's Quiet Mode, from Linux.** QPxTool publishes both commands (fact `od-qpx-code`), and
+one drive took both, the second sent by a script:
 
 ```bash
 sg_raw -r 256 /dev/sr0 3C 01 F4 00 00 00 00 01 00 00
-sg_raw /dev/sr0 BB 00 00 00 FE 00 00 00 00 00 81 00
+sg_raw /dev/sr0 BB 04 FF FF 00 00 00 00 00 00 81 00
 ```
 
 The first reads the settings page: byte 2 is the mode now, byte 3 the saved one, and byte 9 is
 whether PureRead exists. The second sets a mode without saving: the `81` is `80` plus the mode, 0
 standard, 1 performance, 2 quiet, 3 persistent quiet. Adding `40` changes the saved value
-too; whether that outlasts a power cut wasn't tested.
+too; whether that outlasts a power cut wasn't tested. **Keep the two `FF` bytes:** QPxTool sends `00 00`
+there to turn a speed limit on. `pioneer-optical` sends `BB 00 FF FF FF FF` instead, with the same mode
+byte (fact `od-f4`). The trials below set the mode with another form of the command.
 
 Seen once, on one disc:
 
-| Mode when the disc loaded | Loads | Declared | Read, outer edge |
+| Mode when the disc loaded | Loads | Declared after loading | Read, outer edge |
 |---|---|---|---|
 | Quiet | 5 | 40x every time | 8.6x |
 | Persistent quiet | 6 | 40x every time | 8.6x, yet whole rips ran at 2.0x to 2.3x |
 | Performance | 6 | 14x every time | 13.0x, and whole rips at 2.9x to 3.2x |
 | Standard | 3 | 14x every time | 13.0x |
 
+During later rips the declared speed fell as low as 16.4x in quiet modes and 5.7x in performance.
 Thirteen loads were timed at the outer edge, for the first five seconds after a load, so they don't
 say what a mode does later. Pioneer's help file says quiet mode adjusts its speed "depending on the
 situation" and persistent quiet stays slow. Nobody has timed quiet mode for longer, so whether it
@@ -191,7 +195,7 @@ Versions, limits and what each source says. Checked 2026-12-26.
 | `od-redumper` | Its test can hang a drive | [README](https://raw.githubusercontent.com/superg/redumper/main/README.md) | "If a drive hangs while a vendor-specific probe is attempted, power-cycle it" | 2026-12-26 | 2027-06-26 |
 | `od-offset` | Offsets go by model; +667 for the BDR-209D | [AccurateRip](https://www.accuraterip.com/driveoffsets.htm) | "this value tends to be the same for each particular make and model of CD Drive" | 2026-12-26 | 2027-12-26 |
 | `od-f4` | Quiet Mode and PureRead bytes; saving is separate | [f4.rs](https://raw.githubusercontent.com/MattJackson/pioneer-optical/main/src/settings/f4.rs), [guide](https://raw.githubusercontent.com/MattJackson/pioneer-optical/main/docs/protocol-guide.md) | "PureRead uses an explicit support field even on earlier response layouts." | 2026-12-26 | 2027-06-26 |
-| `od-qpx-code` | The same page and modes | [QPxTool](https://raw.githubusercontent.com/speed47/qpxtool/master/lib/qpxpioneer/pioneer_spdctl.cpp) | "(save ? 0xC0 : 0x80)" | 2026-12-26 | 2027-12-26 |
+| `od-qpx-code` | The same page and modes | [QPxTool](https://raw.githubusercontent.com/speed47/qpxtool/master/lib/qpxpioneer/pioneer_spdctl.cpp) | "(save ? 0xC0 : 0x80)" and "limit ? 0x00 : 0xFF" | 2026-12-26 | 2027-12-26 |
 | `od-qpx-fork` | Scans some LG drives | [Fork](https://raw.githubusercontent.com/speed47/qpxtool/master/README.md) | "to enable LiteOn-compatible error scanning on certain Hitachi-LG drives (e.g., BU40N)" | 2026-12-26 | 2027-06-26 |
 | `od-region` | About five region changes | [Wikipedia](https://en.wikipedia.org/wiki/DVD_region_code) | "users are allowed to change the region code up to five times" | 2026-12-26 | 2027-12-26 |
 

@@ -92,6 +92,46 @@ def test_a_quote_cut_inside_a_number_or_missing_is_refused(quote):
     assert not index.on_page(quote, PAGE)
 
 
+@pytest.mark.parametrize(
+    ("quote", "page"),
+    [
+        ("5 °C", "Keep oil above −5 °C now"),  # a real minus sign
+        ("55 N·m", "10–55 N·m"),  # an en dash
+        ("0.5 mm", "±0.5 mm"),
+        ("12-3456", "Fit 12-3456.A now"),
+        ("12-3456", "Fit 12-3456‑A now"),  # a non-breaking hyphen
+    ],
+)
+def test_a_quote_that_drops_a_sign_a_range_or_a_code_s_end_is_refused(quote, page):
+    assert not index.on_page(quote, page)
+
+
+@pytest.mark.parametrize("page", ["Fit 12-3456/A.", "Fit 12-3456/A, then", "(12-3456/A)"])
+def test_punctuation_after_a_code_does_not_hide_it(page):
+    assert index.on_page("12-3456/A", page)
+
+
+def test_a_wrong_code_whose_numbers_match_is_named():
+    assert index.unsupported("Fit 12-3456/A.", ["Fit 12-3456/B."]) == {"12-3456/A"}
+
+
+def test_an_old_revision_added_late_can_stay_retired(db):
+    index.add_revision(db, "press", "0", [(3, "Seals", "Fit seal 99-1/Z.")], current=False)
+    assert index.by_code(db, "99-1/Z") == []
+    assert places(index.by_code(db, "12-3456/A")) == [("press", "B", 3)]
+
+
+def test_a_revision_with_no_pages_changes_nothing(db):
+    with pytest.raises(ValueError, match="has no pages"):
+        index.add_revision(db, "press", "C", [])
+    assert places(index.by_code(db, "12-3456/A")) == [("press", "B", 3)]
+
+
+def test_a_code_in_a_heading_or_pasted_with_spaces_is_found(db):
+    index.add_revision(db, "pump", "1", [(7, "Seal kit 98-7654/C", "Replace all four.")])
+    assert places(index.by_code(db, " 98-7654/c ")) == [("pump", "1", 7)]
+
+
 def test_a_number_no_quote_holds_is_named():
     quotes = ["155 N-m (114.3 lbf-ft)"]
     assert index.unsupported("Use 155 N-m, about 115 lbf-ft.", quotes) == {"115"}

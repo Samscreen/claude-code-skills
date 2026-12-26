@@ -73,7 +73,9 @@ or later and an administrator prompt. Look up any build missing here on Microsof
 | No network, or not trusted | A USB stick, as below |
 
 - **The transfer PC** is current and patched, holds copies only, and isn't in the domain. The
-  office writes to it; each controller reads one folder through its own account.
+  office writes to it; each controller reads one folder through its own account. Windows 11 24H2 and
+  later refuses a control that can't sign SMB; Windows Server 2025 accepts one (fact `sfn-sign`). Test
+  each, and don't turn signing off on office machines.
 - **To find who uses SMBv1,** run `Set-SmbServerConfiguration -AuditSmb1Access $true` and read event
   3000 in *Microsoft-Windows-SMBServer/Audit*. Then remove it everywhere else. Windows Server 2028's
   preview has none to turn on (fact `sfn-smb1`).
@@ -148,8 +150,7 @@ These federal rules cover multi-line systems made, sold or installed after 2020-
 
 - **"LTSC gets ten years."** Enterprise LTSC 2021 got five.
 - **Putting the controller in the domain** so it can reach a share.
-- **Blocking on day one.** A license check nobody knew about stops the machine.
-- **Trusting an image nobody has restored.**
+- **Blocking on day one.** An unknown license check stops the machine.
 
 ## Audit
 
@@ -166,19 +167,14 @@ These federal rules cover multi-line systems made, sold or installed after 2020-
 
 ### A closed network of their own
 
-- **The advice:** one transfer PC in, nothing else in or out.
 - **The reason:** the controller can't be fixed, so limit what reaches it.
 - **What others do:** CISA, the FBI and NCSC ask for it (facts `sfn-cisa`, `sfn-ncsc`).
-- **What it costs:** a firewall, a managed switch and a PC.
 - **When to choose differently:** one machine fed by USB can stay off every network.
 
 ### Backup before anything else
 
-- **The advice:** prove a restore before touching the network.
 - **The reason:** an old disk may not survive the restart your change needs.
-- **What others do:** makers publish image procedures (fact `sfn-beckhoff`).
 - **What it costs:** a spare disk and a planned stop.
-- **When to choose differently:** a machine about to be scrapped.
 
 ## Facts
 
@@ -193,6 +189,7 @@ These federal rules cover multi-line systems made, sold or installed after 2020-
 | `sfn-edition` | DISM names `IoTEnterpriseS`; before 1903, IoT reads as Enterprise | [IoT FAQ](https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/faq) | "the methods listed would show the values for Windows Enterprise" | 2026-12-26 | 2027-06-26 |
 | `sfn-dialects` | Windows 7 has SMB 2.1; XP has SMBv1 only, and sends NTLMv1 by default | [MS-SMB2](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-smb2/a64e55aa-1152-48e4-8206-edd96444e7f7); [policy](https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-localpoliciessecurityoptions) | "None. They support the SMB Protocol" and "windows XP: send LM and NTLM responses" | 2026-12-26 | 2027-12-26 |
 | `sfn-smb1` | Event 3000 logs SMBv1 clients; Windows Server 2028 Preview has no SMBv1 | [SMB versions](https://learn.microsoft.com/en-us/windows-server/storage/file-server/troubleshoot/detect-enable-and-disable-smbv1-v2-v3) | "event ID of 3000" and "Windows Server no longer includes SMBv1" | 2026-12-26 | 2027-06-26 |
+| `sfn-sign` | Signing required both ways, or outbound only | [SMB signing](https://learn.microsoft.com/en-us/windows-server/storage/file-server/smb-signing) | "require both outbound and inbound SMB signing" and "Windows Server 2025 requires outbound SMB signing only" | 2026-12-26 | 2027-06-26 |
 | `sfn-ncsc` | Obsolete products are untrusted, and measures around them temporary; connections start inside, and access opens only when needed | NCSC, [principle 1](https://www.ncsc.gov.uk/collection/operational-technology/secure-connectivity/principle-1) and [2](https://www.ncsc.gov.uk/collection/operational-technology/secure-connectivity/principle-2) | "should not be used to implement security controls" and "temporary measures" and "use just-in-time access" | 2026-12-26 | 2027-06-26 |
 | `sfn-cisa` | Off the internet, IT and machines apart, and able to run by hand | [CISA and FBI](https://www.ic3.gov/CSA/2025/250506.pdf) | Checked by hand, 2026-12-26: “ability to operate OT systems manually” | 2026-12-26 | 2027-06-26 |
 | `sfn-usb` | Handling USB sticks for machines | [SP 1334](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1334.pdf) | Checked by hand, 2026-12-26: “scan from an approved alternate device” | 2026-12-26 | 2027-12-26 |

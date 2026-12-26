@@ -4,9 +4,10 @@
     python3 compare_reads.py read1.flac read2.flac read3.flac
     python3 compare_reads.py --want 1A2B3C4D read*.flac
 
-It reads the files and writes nothing. --want takes the CRC-32 of the track's audio from a source
-you trust, and says whether some mix of these reads, second by second, reaches it. It needs Python
-3.11 or later. CD-quality WAV files need nothing else; any other kind needs ffmpeg.
+It reads the files and writes nothing. --want takes the plain CRC-32 of the track's audio from a
+source you trust, such as another person's EAC or cyanrip log, and says which mix of these reads,
+second by second, reaches it. An AccurateRip number is a different sum and never matches. It needs
+Python 3.11 or later. CD-quality WAV files need nothing else; any other kind needs ffmpeg.
 """
 
 import argparse
@@ -19,7 +20,7 @@ import wave
 import zlib
 
 SECOND = 44100 * 4  # bytes: 16-bit stereo, which is also 75 CD sectors
-MOST_MIXES = 5000  # past this, a 32-bit checksum starts to match by luck, and it takes too long
+MOST_MIXES = 5000  # past this it takes too long, and each try adds a chance of a lucky match
 
 
 class Unusable(Exception):
@@ -33,13 +34,19 @@ def audio(path):
             if file.getparams()[:3] != (2, 2, 44100):
                 raise Unusable(f"{path} isn't CD audio: 16-bit, stereo, 44,100 samples a second")
             return file.readframes(file.getnframes())
+    probe = ["ffprobe", "-v", "error", "-select_streams", "a:0", "-of", "csv=p=0"]
+    probe += ["-show_entries", "stream=sample_fmt,sample_rate,channels", f"file:{path}"]
     command = ["ffmpeg", "-v", "error", "-i", f"file:{path}", "-map", "0:a:0", "-f", "s16le", "-"]
     try:
+        form = subprocess.run(probe, check=True, capture_output=True, text=True).stdout.strip()
+        if form not in ("s16,44100,2", "s16p,44100,2"):
+            raise Unusable(f"{path} isn't CD audio: 16-bit, stereo, 44,100 samples a second")
         return subprocess.run(command, check=True, capture_output=True).stdout
     except FileNotFoundError:
         raise Unusable("ffmpeg isn't installed. Install it, or give WAV files") from None
     except subprocess.CalledProcessError as error:
-        raise Unusable(f"{path}: {error.stderr.decode(errors='replace').strip()}") from None
+        said = error.stderr if isinstance(error.stderr, str) else error.stderr.decode("utf-8", "replace")
+        raise Unusable(f"{path}: {said.strip()}") from None
 
 
 def seconds(reads):
@@ -58,13 +65,14 @@ def mixes(votes):
 
 
 def reaching(votes, want):
-    """How many of those tracks have the wanted CRC-32."""
-    found = 0
+    """Those of the tracks that have the wanted CRC-32, each as its seconds."""
+    found = []
     for pick in itertools.product(*votes):
         crc = 0
         for part in pick:
             crc = zlib.crc32(part, crc)
-        found += crc == want
+        if crc == want:
+            found.append(pick)
     return found
 
 
@@ -95,8 +103,11 @@ def main(arguments=None):
         elif mixes(votes) > MOST_MIXES:
             print(f"\n{mixes(votes)} mixes are possible: too many to try, or to trust.")
         else:
-            count = reaching(votes, options.want)
-            print(f"\n{count} of {mixes(votes)} possible mixes reach {options.want:08X}")
+            found = reaching(votes, options.want)
+            print(f"\n{len(found)} of {mixes(votes)} possible mixes reach {options.want:08X}")
+            for pick in found:
+                parts = (f"{n // 60}:{n % 60:02d} {zlib.crc32(pick[n]):08X}" for n in disputed)
+                print("  made of " + ", ".join(parts))
     return 0
 
 

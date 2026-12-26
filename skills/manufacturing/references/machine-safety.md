@@ -26,8 +26,10 @@ safety professional who sees the machine.
 | Mechanical power press | 1910.217, a rule of its own | ANSI B11.1, 2009 (R2020) |
 | Plate or section rolls | 1910.212 | ANSI B11.12, 2005 (R2020) |
 | Machining center | 1910.212 | ANSI B11.23, 2002 (R2020) |
-| Plasma or oxyfuel table | 1910.212 | None found in the B11 list |
+| Plasma or oxyfuel table | 1910.212, and the cutting rules, 1910.252 to 1910.254 | None found in the B11 list |
 
+- **The cutting rules** cover fire, ventilation, fuel gas and arc equipment (fact `mg-cutting`). **Belts, chains,
+  gears and shafts** on any machine have their own rule, 1910.219.
 - **1910.217 excludes press brakes and hydraulic presses** (fact `mg-217`), so its distance formula isn't law for
   them. The point of operation must still be guarded (fact `mg-212`).
 - **Editions are from the B11 committee's own list,** read 2026-12-26 (fact `mg-b11`). The standards are sold,
@@ -35,8 +37,10 @@ safety professional who sees the machine.
 - **A laser guard on a hydraulic press brake can be acceptable.** OSHA's 2004 letter withdrew a 2003 memo that
   had ruled it out (fact `mg-laser`). It must protect people as used on that machine. The page prints the old
   memo below the letter, so it's easy to quote the wrong one.
-- **Electrical equipment must be "approved"** (fact `mg-approved-elec`), which OSHA ties to a nationally recognized
-  testing laboratory. A CE mark isn't that. No OSHA statement on CE marks was found.
+- **Electrical equipment must be "approved"** (fact `mg-approved-elec`): marked by a nationally recognized testing
+  laboratory. Two other routes exist (fact `mg-acceptable`): an inspection by the authority that enforces the
+  electrical code, for a kind of equipment no such laboratory lists, and the maker's test data, which you keep,
+  for custom-made equipment. **A CE mark isn't approval** (fact `mg-ce`).
 - **No age exemption was found** for an old machine's guards.
 
 **Call a safety professional** when the machine is used or altered, when a guard depends on a stopping time you
@@ -60,8 +64,10 @@ Consultation is free, confidential and separate from enforcement** (fact `mg-con
 ### Air, noise and fire
 
 - **Noise:** measure at the operator's ear in real work. A hearing program starts at 85 dBA averaged over eight
-  hours (fact `mg-85`). One plasma test by Hypertherm averaged 106.6 dBA at 1 m and 98.5 at 3 m over a minute, and
-  it says a longer real job may be much lower (fact `mg-noise`). Quote the A-weighted average, not the peak column.
+  hours (fact `mg-85`). Above 90 dBA over eight hours, 100 over two or 105 over one, feasible
+  controls come first, then ear protection (fact `mg-g16`). One 125 A plasma test by Hypertherm averaged
+  106.6 dBA at 1 m and 98.5 at 3 m over a minute, and it says a longer real job may be much lower (fact
+  `mg-noise`). Quote the A-weighted average, not the peak column.
 - **Stainless fume holds hexavalent chromium.** The exposure must be determined, by air samples or by data
   that closely match your work (fact `mg-cr6`). `wear-surfacing` has the limits.
 - **Aluminum on a water table can build up hydrogen and explode.** Hypertherm says not to, unless the gas is
@@ -133,13 +139,17 @@ answers it; the rule allows that.
 | `mg-212` | Guard the point of operation | [29 CFR 1910.212](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.212) | "whose operation exposes an employee to injury, shall be guarded" | 2026-12-26 | 2027-12-26 |
 | `mg-b11` | Current editions | [B11 list](https://www.b11standards.org/current-standards) | "Following are the current editions the B11 series" | 2026-12-26 | 2027-06-26 |
 | `mg-approved-elec` | Electrical equipment approved | [29 CFR 1910.303](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.303) | "shall be acceptable only if approved" | 2026-12-26 | 2027-12-26 |
+| `mg-acceptable` | What counts as approved | [29 CFR 1910.399](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.399) | "determined to be safe for its intended use by its manufacturer on the basis of test data" | 2026-12-26 | 2027-12-26 |
+| `mg-ce` | A CE mark isn't approval | [OSHA](https://www.osha.gov/nationally-recognized-testing-laboratory-program/frequently-asked-questions) | "The CE mark is unrelated to the requirements for product safety in the United States." | 2026-12-26 | 2027-12-26 |
+| `mg-cutting` | Cutting's own rules | [29 CFR 1910.254](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.254) | "1910 Subpart Q" and "Welding, Cutting and Brazing" | 2026-12-26 | 2027-12-26 |
 | `mg-consult` | Free, confidential help | [OSHA consultation](https://www.osha.gov/consultation) | "Confidential - separate from OSHA or State Plan enforcement activities" | 2026-12-26 | 2027-12-26 |
 | `mg-annual` | Inspected yearly by another | [29 CFR 1910.147](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147) | "conduct a periodic inspection of the energy control procedure at least annually" | 2026-12-26 | 2027-06-26 |
 | `mg-certify` | And certified | [29 CFR 1910.147](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147) | "The employer shall certify that the periodic inspections have been performed." | 2026-12-26 | 2027-06-26 |
 | `mg-minor` | The minor-work exception | [29 CFR 1910.147](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147) | "routine, repetitive, and integral to the use of the equipment for production" | 2026-12-26 | 2027-06-26 |
 | `mg-loto-plan` | A proposal is still to come | [OSHA rulemaking](https://www.osha.gov/control-hazardous-energy/rulemaking) | "The next step in the rulemaking process is for the agency to publish a proposed rule." | 2026-12-26 | 2027-03-26 |
 | `mg-85` | Hearing program at 85 | [29 CFR 1910.95](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.95) | "(TWA) of 85 decibels" | 2026-12-26 | 2027-12-26 |
-| `mg-noise` | Short tests overstate a day | [Hypertherm](https://xnet.hypertherm.com/Xnet/library/download/?file=HYP310191) | "for longer durations may be much lower" | 2026-12-26 | 2027-12-26 |
+| `mg-g16` | Controls first above Table G-16 | [29 CFR 1910.95](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.95) | "feasible administrative or engineering controls shall be utilized" | 2026-12-26 | 2027-12-26 |
+| `mg-noise` | Short tests overstate a day | [Hypertherm](https://xnet.hypertherm.com/Xnet/library/download/?file=HYP118237) | "for longer durations may be much lower" | 2026-12-26 | 2027-12-26 |
 | `mg-cr6` | Determine chromium exposure | [29 CFR 1910.1026](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1026) | "shall determine the 8-hour TWA exposure for each employee exposed to chromium (VI)" | 2026-12-26 | 2027-12-26 |
 | `mg-hydrogen` | Aluminum over water | [Hypertherm SYNC guide](https://xnet.hypertherm.com/Xnet/library/download/?file=HYP254749) | "Never cut aluminum-lithium alloys in the presence of water." | 2026-12-26 | 2027-12-26 |
 

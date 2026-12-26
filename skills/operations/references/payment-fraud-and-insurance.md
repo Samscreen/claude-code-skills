@@ -57,14 +57,16 @@ refuse to.
 
 ### The written rule, ready to adopt
 
-> **Changing where we send money.** This covers new payees, changed bank details, addresses or
-phone > numbers, and payroll deposits. > > 1. No email, letter, text, portal message or incoming
-call is enough to make a change. > 2. We call the payee on a number we held before the request,
-never one in it, and speak to a >    person we know. We ask an employee in person, or call a number
-held before the request. > 3. We read back the account's last four digits, and log the date,
-number, person and caller. > 4. A second person checks the log and approves the change before any
-payment runs. > 5. No call, no change. We wait to pay. > 6. Nobody can waive this, owners included.
-Urgency or secrecy is a reason to stop.
+> **Changing where we send money.** This covers new payees, changed bank details, addresses or phone
+> numbers, and payroll deposits.
+>
+> 1. No email, letter, text, portal message or incoming call is enough to make a change.
+> 2. We call the payee on a number we held before the request, never one in it, and speak to a
+>    person we know. We ask an employee in person, or call a number held before the request.
+> 3. We read back the account's last four digits, and log the date, number, person and caller.
+> 4. A second person checks the log and approves the change before any payment runs.
+> 5. No call, no change. We wait to pay.
+> 6. Nobody can waive this, owners included. Urgency or secrecy is a reason to stop.
 
 - **A new phone number is a change too.** It may be the first step before new bank details.
 - **For a new payee,** take the number from the signed contract, not the invoice.

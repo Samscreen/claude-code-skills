@@ -72,21 +72,22 @@ confirm each call on your release.
 A nesting program reads released jobs, not the part's method. It returns material through
 `Erp.BO.IssueReturnSvc` (fact `eed-issue`). The labor calls weren't checked: trace them.
 
-### Open jobs behind the newest approved revision
+### Open jobs with a later approved revision
 
-Build this as a BAQ. The job's header alone misses subassemblies. A method edited without a new
+Build this as a BAQ. It lists each later revision, a row apiece: one not yet in effect on the date the
+job is needed doesn't put it behind. The job's header alone misses subassemblies. A method edited without a new
 revision won't show, nor will a revision that isn't in `PartRev`.
 
 <!-- example: unchecked, its logic ran on made-up tables in SQLite, not on Kinetic -->
 ```sql
-SELECT a.JobNum, a.AssemblySeq, a.PartNum, a.RevisionNum, n.RevisionNum AS NewerRev
+SELECT a.JobNum, a.AssemblySeq, a.PartNum, a.RevisionNum, n.RevisionNum AS LaterRev, n.EffectiveDate
 FROM Erp.JobHead h
 JOIN Erp.JobAsmbl a ON a.Company = h.Company AND a.JobNum = h.JobNum
 JOIN Erp.PartRev u ON u.Company = a.Company AND u.PartNum = a.PartNum
   AND u.RevisionNum = a.RevisionNum AND u.AltMethod = ''
 JOIN Erp.PartRev n ON n.Company = u.Company AND n.PartNum = u.PartNum AND n.AltMethod = ''
   AND n.Approved = 1 AND n.EffectiveDate > u.EffectiveDate
-WHERE h.JobClosed = 0
+WHERE h.JobClosed = 0 AND h.JobComplete = 0  -- complete: production is done (fact eed-complete)
 ```
 
 ### Confirm in your own system
@@ -158,6 +159,7 @@ Severity uses the standard's status words.
 | `eed-updateext` | `UpdateExt` adds or updates by key | [Forum](https://www.epiusers.help/t/128049) | "it will look up the row by matching primary keys" | 2026-12-26 | 2027-06-26 |
 | `eed-checkin` | What check in needs | [Error text and forum](https://www.epiusers.help/t/63274) | "until all Alternate Methods have been approved" and "I defined a different service to execute the CheckIn method" | 2026-12-26 | 2027-06-26 |
 | `eed-snapshot` | A job's method is fixed when pulled | [Forum](https://www.epiusers.help/t/130709), [staff](https://www.epiusers.help/t/65558/21) | "Once a job is CREATED, no revisions" and "Each job stands on its own." | 2026-12-26 | 2027-12-26 |
+| `eed-complete` | A complete job can wait to be closed | [Field list](https://www.epiusers.help/t/90729) | "Indicates if production is complete for the job." | 2026-12-26 | 2027-12-26 |
 | `eed-uplift` | Raising a job's revision, and the lock | [Forum code](https://www.epiusers.help/t/111368), [staff](https://www.epiusers.help/t/67158) | "uplifts the revision on a job" and "Prevent Changes" | 2026-12-26 | 2027-06-26 |
 | `eed-draw` | `DrawNum` on three tables; three labels | [Forum BAQ](https://www.epiusers.help/t/128515/21), [field list](https://www.epiusers.help/t/90729), [SQL](https://www.epiusers.help/t/110179), [staff](https://www.epiusers.help/t/107511) | "[PartRev].[DrawNum]", "Engineering Drawing Number.", "T2.DrawNum" and "Draw, Eng Draw, Draw Num" | 2026-12-26 | 2027-06-26 |
 | `eed-lengths` | `RevisionNum` 12, `PartNum` 50, `JobNum` 14; `DrawNum` disputed | [Error text](https://www.epiusers.help/t/109524), forum: [part](https://www.epiusers.help/t/65956), [job](https://www.epiusers.help/t/69199), drawing [one](https://www.epiusers.help/t/37165), [two](https://www.epiusers.help/t/107511) | "wider than schema width of 12", "past x(50)", "Job Number field is 14", "length of 25 characters" and "from 20 to 100 characters" | 2026-12-26 | 2027-12-26 |

@@ -1,4 +1,5 @@
 import email.message
+import gzip
 import http.client
 import subprocess
 from datetime import date
@@ -426,6 +427,78 @@ def test_fetch_refuses_a_pdf_rather_than_read_its_bytes_as_text(monkeypatch):
         facts.fetch_text("https://example.com/paper.pdf")
 
 
+def test_a_pdf_served_as_a_page_is_still_a_pdf(monkeypatch):
+    monkeypatch.setattr(
+        facts.urllib.request,
+        "urlopen",
+        lambda request, timeout: FakeResponse(b"%PDF-1.6 \x00\xff", "text/html"),
+    )
+    with pytest.raises(facts.NotText, match="^a PDF, whatever type it was served as$"):
+        facts.fetch_text("https://example.com/download?file=895.pdf")
+
+
+def test_an_answer_compressed_unasked_is_read(monkeypatch):
+    page = gzip.compress(b"<html><body><p>it holds a quote</p></body></html>")
+    monkeypatch.setattr(
+        facts.urllib.request, "urlopen", lambda request, timeout: FakeResponse(page, "text/html")
+    )
+    assert facts.fetch_text("https://example.com/blog") == " it holds a quote"
+
+
+@pytest.mark.parametrize(
+    "body",
+    [
+        gzip.compress(b"it holds a quote")[:-6],  # cut short
+        b"\x1f\x8bnot gzip after all",
+        gzip.compress(b"it holds a quote")[:10] + b"\xff" * 20,  # a broken stream
+    ],
+)
+def test_a_broken_compressed_answer_is_unreadable_not_a_crash(monkeypatch, body):
+    monkeypatch.setattr(
+        facts.urllib.request, "urlopen", lambda request, timeout: FakeResponse(body, "text/html")
+    )
+    with pytest.raises(OSError, match="^its compressed answer couldn't be read$"):
+        facts.fetch_text("https://example.com/blog")
+
+
+@pytest.mark.parametrize(
+    "shown",
+    [
+        "Checking your browser before accessing the site ...",
+        "Please wait while your request is being verified...",
+        "Making sure you're not a bot!",
+        "This website requires JavaScript.",
+    ],
+)
+def test_a_robot_check_is_an_unreadable_source_not_a_missing_quote(monkeypatch, shown):
+    monkeypatch.setattr(
+        facts.urllib.request,
+        "urlopen",
+        lambda request, timeout: FakeResponse(shown.encode(), "text/html"),
+    )
+    [(_, problem)] = facts.verify([fact("walled", "https://example.com/walled")])
+    assert problem == (
+        "https://example.com/walled could not be read (a check for robots answered in its place)"
+    )
+
+
+def test_a_page_that_only_mentions_a_robot_check_is_read(monkeypatch):
+    phrase = "Making sure you're not a bot"
+    limit = facts.ROBOT_CHECK_LONGEST
+    pages = {
+        "https://example.com/short": phrase.ljust(limit, "."),
+        "https://example.com/long": phrase.ljust(limit + 1, "."),
+    }
+    monkeypatch.setattr(
+        facts.urllib.request,
+        "urlopen",
+        lambda request, timeout: FakeResponse(pages[request.full_url].encode(), "text/plain"),
+    )
+    with pytest.raises(OSError, match="a check for robots"):
+        facts.fetch_text("https://example.com/short")
+    assert facts.fetch_text("https://example.com/long").startswith(phrase)
+
+
 def test_a_quote_whose_only_source_is_a_pdf_is_left_to_be_checked_by_hand():
     calls: list[str] = []
 
@@ -676,3 +749,16 @@ def test_verify_prints_each_fact_it_could_not_confirm(repo, capsys, monkeypatch)
     assert capsys.readouterr().out == (
         "skillcheck: 2 fact(s), 2 with a quote to look for, 0 not confirmed\n"
     )
+
+
+def test_a_file_that_is_not_utf8_still_has_its_fact_names_checked(tmp_path):
+    (tmp_path / "SKILL.md").write_bytes(b"caf\xe9, one\n(fact `no-such-fact`)\n")
+    found = []
+    facts.check_references(tmp_path, [tmp_path], set(), lambda *finding: found.append(finding))
+    assert found == [
+        (
+            "SKILL.md",
+            "facts",
+            "line 2 names fact `no-such-fact`, which no fact table in the repository defines",
+        )
+    ]

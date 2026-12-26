@@ -50,7 +50,7 @@ Compare it with AccurateRip's list before trusting it.
 | Two reads agree | The drive is consistent | That it's right: a fault or its cache can repeat (fact `ac-same`) |
 | No C2 errors | Nothing, until the drive has reported some on a bad disc | Even a good drive lets some through (fact `ac-c2`) |
 | AccurateRip match | The track equals others' at this offset | Anything in the disc's first and last five frames |
-| CTDB match | The whole disc equals others', at any offset (fact `ac-ctdb`) | A hidden track before track 1; one track alone |
+| CTDB match | The whole disc equals others', at any offset (fact `ac-ctdb`) | The disc's first and last ten frames; a hidden track before track 1; one track alone |
 | `flac -t` | The file is what was encoded (fact `ac-flac`) | That the rip was right |
 | A log's checksum | The log wasn't edited by accident | That the log was honest |
 
@@ -75,8 +75,8 @@ Work down the list, and stop at the first verified rip:
 5. **Try another drive,** of a different make. It often reads what the first couldn't.
 6. **Use a program that keeps the good samples between passes:** `riprip`, or `redumper disc
    --retries=100` and then `redumper refine`.
-7. **Repair from CTDB,** if the damage is small: its record covers about half a second in all, and needs
-   every track (fact `ac-repair`). Avoid a repair against a count of 1 (fact `ac-repair1`), and check
+7. **Repair from CTDB,** if the damage is small: at best one patch of half a second, or a second on popular
+   discs, and at worst only four scattered sectors. It needs every track (fact `ac-repair`). Avoid a repair against a count of 1 (fact `ac-repair1`), and check
    AccurateRip afterwards.
 
 **Seen once: 24 rips of two damaged tracks, on one disc and one drive.** Twelve were made in each of
@@ -189,9 +189,9 @@ Checked 2026-12-26.
 | `ac-same` | Two reads can share an error (vendor) | [dBpoweramp](https://www.dbpoweramp.com/secure-ripper) | "should an error be duplicated in both reads it will pass through undetected" | 2026-12-26 | 2027-12-26 |
 | `ac-c2` | C2 misses some (vendor) | [dBpoweramp](https://www.dbpoweramp.com/secure-ripper) | "no matter how good a C2 implementation is on any drive, errors can still sneak through" | 2026-12-26 | 2027-12-26 |
 | `ac-ar3` | What the two versions cover | [Hydrogenaudio](https://wiki.hydrogenaudio.org/index.php?title=AccurateRip) | "about 3% of the audio data is not counted in the checksum at all" and "How much improvement the v2 checksum has over the original is suspect" | 2026-12-26 | 2027-12-26 |
-| `ac-ctdb` | CTDB's scope | [CUETools](https://cue.tools/wiki/CUETools_Database) | "CTDB is free of the offset problems." and "You can't verify or correct one track unless you have all tracks." | 2026-12-26 | 2027-12-26 |
+| `ac-ctdb` | CTDB's scope | [CUETools](https://cue.tools/wiki/CUETools_Database) | "CTDB is free of the offset problems.", "No verification of the first 10 frames" and "You can't verify or correct one track unless you have all tracks." | 2026-12-26 | 2027-12-26 |
 | `ac-conf` | How many others are enough | [CUETools](https://cue.tools/wiki/CUETools_Database) | "confidence of 2/X or higher indicates that the rip in the database is probably undamaged" | 2026-12-26 | 2027-12-26 |
-| `ac-repair` | What it can mend | [CUETools](https://cue.tools/wiki/CUETools_Database) | "up to 30-40 sectors (about half a second)" | 2026-12-26 | 2027-12-26 |
+| `ac-repair` | What it can mend | [CUETools](https://cue.tools/wiki/CUETools_Database) | "up to 30-40 sectors (about half a second)" and "4 non-continuous damaged sectors" | 2026-12-26 | 2027-12-26 |
 | `ac-repair1` | Not against one other rip | [CTDB plugin](https://cue.tools/wiki/CTDB_EAC_Plugin) | "It is recommended to avoid doing a repair when the CTDB confidence is 1/x." | 2026-12-26 | 2027-12-26 |
 | `ac-offset0` | cyanrip's offset default | [README](https://raw.githubusercontent.com/cyanreg/cyanrip/master/README.md) | "Specifies the CD drive offset in samples (same as EAC, default is 0)" | 2026-12-26 | 2027-06-26 |
 | `ac-readerr` | What `READERR` means | [README](https://raw.githubusercontent.com/cyanreg/cyanrip/master/README.md) | "indicates that cdparanoia gave up after all retries" | 2026-12-26 | 2027-06-26 |

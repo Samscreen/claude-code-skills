@@ -13,11 +13,13 @@ request, where a result should depend only on the commit.
 """
 
 import codecs
+import gzip
 import http.client
 import re
 import subprocess
 import urllib.parse
 import urllib.request
+import zlib
 from collections.abc import Callable, Iterator
 from dataclasses import dataclass
 from datetime import date, timedelta
@@ -71,6 +73,18 @@ BY_HAND = (
     "doi.org/10.1109/",
     "openai.com/index/sycophancy-in-gpt-4o/",
 )
+
+
+# A page that checks for a robot instead of answering, by the words it shows: the quote isn't on it,
+# and that says nothing about whether the source still holds it. Seen on 2026-12-26, in the order
+# listed, at PubMed Central, imoa.info, the nftables wiki and m3.material.io. A real page can hold
+# the same words, so only a short one counts.
+ROBOT_CHECK = re.compile(
+    r"checking your browser|your request is being verified|making sure you're not a bot"
+    r"|this website requires javascript",
+    re.IGNORECASE,
+)
+ROBOT_CHECK_LONGEST = 1_500
 
 
 class NotText(Exception):
@@ -258,7 +272,16 @@ def fetch_text(source: str) -> str:
             codecs.lookup(charset)
         except LookupError:
             charset = "utf-8"  # a name Python doesn't know mustn't end the whole run
-        text = response.read().decode(charset, errors="replace")
+        body = response.read()
+        if body.startswith(b"\x1f\x8b"):
+            # techcommunity.microsoft.com compresses some answers unasked, seen on 2026-12-26.
+            try:
+                body = gzip.decompress(body)
+            except (EOFError, OSError, zlib.error) as exc:
+                raise OSError("its compressed answer couldn't be read") from exc
+        if body.startswith(b"%PDF-"):
+            raise NotText("a PDF, whatever type it was served as")
+        text = body.decode(charset, errors="replace")
         if response.headers.get_content_type() == "text/html":
             parser = _Text()
             parser.feed(text)
@@ -267,6 +290,8 @@ def fetch_text(source: str) -> str:
     if not text.strip():
         # An empty page says nothing about whether the quote is still there.
         raise OSError("the page came back empty")
+    if len(text) <= ROBOT_CHECK_LONGEST and ROBOT_CHECK.search(text):
+        raise OSError("a check for robots answered in its place")
     return text
 
 

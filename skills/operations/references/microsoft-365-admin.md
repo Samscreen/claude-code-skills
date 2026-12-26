@@ -53,7 +53,7 @@ Conditional Access, Intune and Defender, so Premium is the usual choice once PCs
 | 2 | MFA | Security defaults on, or Conditional Access for all users | Any, or P1 |
 | 3 | Audit log | On (commands below) | Any |
 | 4 | Admin accounts | Separate, cloud-only, passkey, fewest roles that work | Any |
-| 5 | Old sign-in methods and device codes | Blocked; security defaults block both | Any, or P1 |
+| 5 | Old sign-in methods and device codes | Blocked; security defaults block both (test device codes in a tenant older than July 2026, fact `m365-device`) | Any, or P1 |
 | 6 | Forwarding to outside addresses | *Off* in the outbound spam policy | Any |
 | 7 | User consent to apps | Verified publishers and low-risk permissions at most; others ask | Any |
 | 8 | App registration by users | Off | Any |
@@ -95,7 +95,8 @@ license (fact `m365-audit-days`), so export what you'll need for longer.
 ### From security defaults to Conditional Access
 
 The two can't run together: existing Conditional Access policies stop you turning security defaults
-on (fact `m365-either`). So move in one sitting:
+on, and while they're on you can create policies but not turn them on (fact `m365-either`). So
+prepare for a week, then switch in one sitting:
 
 1. Create the policies from Microsoft's templates in report-only mode: MFA for all users,
    phishing-resistant MFA for administrators, block legacy authentication, block device code flow.
@@ -171,7 +172,8 @@ Severity uses the standard's status words.
 | `m365-emergency` | Two or more, excluded from blocking policies, tested every 90 days | [Emergency access](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access) | "Create two or more emergency access accounts." and "Exclude emergency access accounts from Conditional Access policies that block or restrict sign-in." and "Validate account functionality at least every 90 days." | 2026-12-26 | 2027-06-26 |
 | `m365-emergency-mfa` | Mandatory MFA covers emergency accounts, and users running scripts | [Mandatory MFA](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-mandatory-multifactor-authentication) | "are also required to sign in with MFA once enforcement begins" and "those user identities need to sign in with MFA once enforcement begins" | 2026-12-26 | 2027-03-26 |
 | `m365-defaults` | Security defaults suit the free tier and block old sign-in | [Security defaults](https://learn.microsoft.com/en-us/entra/fundamentals/security-defaults) | "Organizations using the free tier of Microsoft Entra ID licensing." and "Blocking device code flow" | 2026-12-26 | 2027-06-26 |
-| `m365-either` | Not both at once | [Microsoft 365 admin](https://learn.microsoft.com/en-us/microsoft-365/admin/security-and-compliance/set-up-multi-factor-authentication) | "Conditional Access policies which prevents you from enabling security defaults" | 2026-12-26 | 2027-06-26 |
+| `m365-either` | Not both at once | [Microsoft 365 admin](https://learn.microsoft.com/en-us/microsoft-365/admin/security-and-compliance/set-up-multi-factor-authentication) | "Conditional Access policies which prevents you from enabling security defaults" and "you can create new Conditional Access policies, but you can't turn them on" | 2026-12-26 | 2027-06-26 |
+| `m365-device` | Device codes blocked by security defaults | [Security defaults](https://learn.microsoft.com/en-us/entra/fundamentals/security-defaults) | "Starting July 1, 2026, all new Microsoft Entra tenants block device code flow" | 2026-12-26 | 2027-06-26 |
 | `m365-ca-license` | Conditional Access needs P1 | [Conditional Access](https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview) | "Using this feature requires Microsoft Entra ID P1 licenses." | 2026-12-26 | 2027-06-26 |
 | `m365-report-only` | A week in report-only first | [Plan Conditional Access](https://learn.microsoft.com/en-us/entra/identity/conditional-access/plan-conditional-access) | "Enable each policy in report-only mode for at least one week before enforcement." | 2026-12-26 | 2027-06-26 |
 | `m365-plans` | What the Business plans include | [Security overview](https://learn.microsoft.com/en-us/microsoft-365/admin/security-and-compliance/m365b-security-overview) | "small to medium sized businesses up to 300 users" and "Business Premium also includes Microsoft Entra ID P1" | 2026-12-26 | 2027-03-26 |

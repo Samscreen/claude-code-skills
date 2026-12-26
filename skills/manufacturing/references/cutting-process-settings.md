@@ -29,7 +29,7 @@ the `welding-procedures` module takes the weld.
 4. **Start AR and Hardox on the mild-steel row and trim by test coupon.** Hardox cuts like mild
    steel on plasma (fact `cutset-hardox-o2-plasma`); no maker publishes AR speeds or True Hole
    results. But thick Hardox cut with oxygen plasma may need the oxyfuel preheat or postheat,
-   and that table reaches Hardox 500 at 1 in (25 mm), inside both machines' range (fact
+   and that table starts at 1 in (25 mm) on Hardox 500, 20 mm on 550 and 12 mm on 600 (fact
    `cutset-hardox-preheat`). SSAB doesn't define "thick": apply the table's
    thresholds, or ask.
 5. **Pierce and finish on the plate.** Lead in about the plate's thickness, hold the torch above
@@ -59,8 +59,8 @@ the `welding-procedures` module takes the weld.
     `cutset-acetylene-arrester`).
 11. **Preheat thick AR for oxyfuel by the mill on the test report.** Use that brand's table,
     heat through, and stay under its maximum (fact `cutset-hardox-preheat`). Generic "AR500" has
-    no table: ask the mill. Postheat within the 60-minute limit (fact `cut-postheat-start`),
-    each part as it is freed on a long nest, within SSAB's limits (fact `cutset-postheat`).
+    no table: ask the mill. Start postheat within 60 minutes of starting that part's cut (fact
+    `cut-postheat-start`), within SSAB's limits (fact `cutset-postheat`).
 12. **Read the oxyfuel edge** (fact `cutset-oxy-thick`; Harris's machine cutting guide):
 
     | Edge | Cause | Fix |
@@ -74,7 +74,7 @@ the `welding-procedures` module takes the weld.
 ## Mistakes
 
 - **Quoting severance as capacity.** Plan on the pierce row.
-- **Taking speeds from memory.** Assistants recall a generic speed or swap tip numbers.
+- **Taking speeds from memory.** Assistants recall a generic one.
 - **No preheat for oxygen plasma on thick Hardox.** SSAB's 2025 brochure changed this; older
   advice said plasma never needs it.
 - **Promising True Hole to 1-1/2 in on a 300 A machine.** Those rows need 460 A.
@@ -91,9 +91,9 @@ Severity uses the standard's status words.
 | Kerf | Parts drifting oversize | `DRIFT` | Raise kerf compensation, or change parts |
 | Gas for welded parts | Air plasma edges welded as cut | `GAP` | Oxygen plasma on carbon steel; grind AR |
 | O2 plasma on thick Hardox | No preheat check at the table's thresholds | `GAP` | Apply the mill's table |
-| True Hole | Holes over 1 in at 300 A, or on untested AR | `GAP` | Drill, or test a coupon |
+| True Hole | Used on plate over 1 in at 300 A, or on untested AR | `GAP` | Drill, or test a coupon |
 | Oxyfuel settings | Tip or pressures with no chart named | `DRIFT` | Cite the tip maker's chart |
-| Postheat timing | Thick AR postheated after the nest ends | `GAP` | Postheat each part within 60 minutes |
+| Postheat timing | Thick AR postheated after the nest ends | `GAP` | Start within 60 minutes of the cut's start |
 
 ## Why
 
@@ -101,8 +101,6 @@ Severity uses the standard's status words.
 
 - **The advice:** plan plasma to the pierce rating; edge start or switch process past it.
 - **The reason:** past it the arc throws molten metal at the torch, and the cut is slow and rough.
-- **What others do:** some edge start thick parts.
-- **What it costs:** a second process.
 - **When to choose differently:** a one-off part whose edge doesn't matter.
 
 ### Oxygen plasma for welded edges
@@ -110,7 +108,6 @@ Severity uses the standard's status words.
 - **The advice:** cut steel with oxygen plasma and air shield.
 - **The reason:** air or nitrogen plasma leaves a nitride layer that blows weld porosity.
 - **What others do:** air-only shops weld with denitriding wire, as Hypertherm suggests.
-- **What it costs:** oxygen.
 - **When to choose differently:** parts never welded, on an air-only machine.
 
 ### The mill's preheat, for oxyfuel and oxygen plasma
@@ -118,7 +115,6 @@ Severity uses the standard's status words.
 - **The advice:** preheat thick AR by the mill's table; postheat promptly.
 - **The reason:** hydrogen and edge stress crack the edge days after cutting.
 - **What others do:** shops without a furnace cut slower, SSAB's fallback.
-- **What it costs:** time and fuel.
 - **When to choose differently:** below the threshold, or by laser or waterjet.
 
 ### Fuel by pierces
@@ -143,8 +139,8 @@ Severity uses the standard's status words.
 | `cutset-air-porosity` | Air plasma nitrides the edge, which can cause weld porosity | [Hypertherm](https://www.hypertherm.com/resources/more-resources/articles/guide-to-plasma-gas-selection/) | "this can cause porosity in welds" | 2026-12-09 | 2027-06-09 |
 | `cutset-o2-weld-ready` | Oxygen plasma is preferred for weld-ready carbon steel | [Hypertherm](https://www.hypertherm.com/resources/more-resources/blogs/weld-ready-meaning/) | "oxygen plasma is the preferred choice when weld-ready edges are required" | 2026-12-09 | 2027-06-09 |
 | `cutset-hardox-o2-plasma` | Hardox plasma cuts like mild steel, but thick plate on O2 plasma may need Table 6 preheat or postheat | [SSAB 106](https://www.ssab.com/-/media/files/en/hardox/cutting-recommendations-for-hardox-wear-plate-106env32025.pdf) | "either preheating or postheating may be required" | 2026-12-09 | 2027-12-09 |
-| `cutset-hardox-preheat` | Oxyfuel preheat from 45 mm (1.772 in) on Hardox 400, 40 mm (1.575 in) on 450, 25 mm (0.984 in) on 500, from 100 °C (212 °F); maximum 225 °C (437 °F) | [SSAB 106](https://www.ssab.com/-/media/files/en/hardox/cutting-recommendations-for-hardox-wear-plate-106env32025.pdf) | Checked by hand, 2026-12-26: Hardox 500, “25-49.9 (0.984-1.965)” at “100 (212)” | 2026-12-26 | 2027-12-26 |
-| `cutset-postheat` | Furnace postheat at least 5 min per mm (2 h per in); torch edge under 700 °C (1,292 °F), best 300 to 500 °C (572 to 932 °F) | [SSAB 106](https://www.ssab.com/-/media/files/en/hardox/cutting-recommendations-for-hardox-wear-plate-106env32025.pdf) | "at least 5 minutes for every mm of plate thickness" | 2026-12-09 | 2027-12-09 |
+| `cutset-hardox-preheat` | Oxyfuel preheat from 45 mm (1.772 in) on Hardox 400, 40 mm (1.575 in) on 450, 25 mm (0.984 in) on 500, from 100 °C (212 °F); maximum 225 °C (437 °F). 550 from 20 mm at 150 °C, maximum 200 °C; 600 from 12 mm at 170 °C, maximum 180 °C | [SSAB 106](https://www.ssab.com/-/media/files/en/hardox/cutting-recommendations-for-hardox-wear-plate-106env32025.pdf) | Checked by hand, 2026-12-26: Hardox 500, “25-49.9 (0.984-1.965)” at “100 (212)” | 2026-12-26 | 2027-12-26 |
+| `cutset-postheat` | Furnace postheat at or under the preheat table's maximum, at least 5 min per mm (2 h per in) once at heat; by torch, the edge under 700 °C (1,292 °F), best 300 to 500 °C (572 to 932 °F) | [SSAB 106](https://www.ssab.com/-/media/files/en/hardox/cutting-recommendations-for-hardox-wear-plate-106env32025.pdf) | "at least 5 minutes for every mm of plate thickness" | 2026-12-09 | 2027-12-09 |
 | `cutset-victor-101` | Victor 101 acetylene: 1-1/2 in, size 2, 13-17 ipm; 2 in, size 3, 12-15 ipm; 5 in, size 5, 7-9 ipm | [ESAB](https://esab.com/us/nam_en/products-solutions/product/gas-equipment/wear-parts/type-101-acetylene-cutting-tips/) | "12-15 in./min" | 2026-12-09 | 2027-12-09 |
 | `cutset-victor-gpn` | Victor GPN propane or natural gas: 2 in, size 3, 10-14 ipm; 5 in, size 5, 6-9 ipm | [ESAB](https://esab.com/us/nam_en/products-solutions/product/gas-equipment/wear-parts/type-gpn-series-1-cutting-tips-propane-natural-gas/) | "10-14 in./min" | 2026-12-09 | 2027-12-09 |
 | `cutset-oxy-thick` | Cutting oxygen sets thick-plate speed; correct high preheat pierces 1/2 to 6 in in 10 s or less | [ESAB](https://esab.com/us/nam_en/esab-university/blogs/oxy-fuel-torch-preheat-and-its-proper-adjustment/) | "limited by the capability of the cutting Oxygen stream, not the preheat" | 2026-12-09 | 2027-12-09 |

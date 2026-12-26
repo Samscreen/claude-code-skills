@@ -6,6 +6,31 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-26 — The library checked against its own rules, by five reviewers
+
+- **Asked, by the owner (2026-12-26):** "do another recursive check on youself and make sure you and all modules, skills,
+  etc, are up to your own standards".
+- **How:** five reviewers who hadn't written the text each took a part: manufacturing; operations and Epicor; optical
+  discs; this repository's rules, scripts and documents; and the private companion. Each finding was checked at its
+  source, or reproduced, before a change. The rest of the skills weren't read again this time.
+- **All 3,332 fact quotes were fetched again:** none had left its source. 118 pages wouldn't open for a script. Each
+  apparent loss was our own reader's fault: a compressed answer, a robot check or a PDF sent as a page. The reader now
+  tells those apart.
+- **What it says about our reviews:** the errors that mattered had passed a review and a quote check, because the quote was
+  right and the advice around it wasn't. Two were found only by running the command: a disc check that compared nothing,
+  and a quote check that passed a value with its minus sign cut off.
+- **The mutation rule says what was already done:** a run before each release, unless `src/skillcheck/core/` is unchanged
+  since the last one. Seven entries here recorded that and the rule didn't.
+- **Not taken:** renaming the repository in `RESULT-FOR` lines, since prompts already sent carry the old name; and Vale
+  3.33.2, released today, which waits out the three days.
+- **Two research prompts added,** R52 (a reporting copy of business data) and R53 (staying up through outages).
+  **Homes considered:** `research/prompts/` is where every prompt goes.
+- **The mutation run,** as the 2026-11-16 entry sets it up, on the one changed file, `facts.py`:
+  454 mutants, 425 killed and 29 survived. Two were in the new code, where a test matched part of an error
+  message instead of all of it, and four read a file that isn't UTF-8, which no test did: all six now have a
+  test. The other 23 are of the kinds that entry records, such as UTF-8 spelled another way.
+- **Released as 0.1.79.**
+
 ## 2026-12-26 — `AGENTS.md` says where a merge ships
 
 - **Found by the re-check of 2026-12-26:** "A merge ships" is true of an account that added this repository, and not of

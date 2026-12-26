@@ -72,7 +72,8 @@ foreach ($i in 1..2) {
     Set-ADAccountPassword -Identity $sam -Reset -NewPassword $new @preview
 }
 
-# Microsoft Graph, then Exchange Online
+# Microsoft Graph, then Exchange Online. Cloud-only: first reset the password in the Microsoft 365
+# admin center, since nothing below does it
 Connect-MgGraph -Scopes 'User.ReadWrite.All', 'Directory.AccessAsUser.All'
 Update-MgUser -UserId $upn -AccountEnabled:$false @preview
 Revoke-MgUserSignInSession -UserId $upn @preview

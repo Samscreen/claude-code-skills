@@ -127,15 +127,16 @@ python3 scripts/compare_reads.py read1.flac read2.flac read3.flac
 ```
 
 It lists each second where the reads differ, and how many reads gave each version. It only reads files. FLAC
-needs `ffmpeg`; CD-quality WAV doesn't. Add `--want` with the track's known CRC-32, and it says whether some
-mix of these reads reaches it.
+needs `ffmpeg`; CD-quality WAV doesn't. Add `--want` with the track's known CRC-32, as in another
+person's EAC or cyanrip log, and it says which mix of these reads reaches it. An AccurateRip number is a
+different sum and never matches.
 
 - **The damage can be tiny.** In 24 rips of each of two tracks, it was one second of one and four of the
   other (seen once).
 - **A right copy can hide in wrong ones.** Twelve reads of a track were all wrong, yet each second was right in
   at least one. Of the 16 possible mixes, exactly one matched the database (seen once).
-- **Accept a mix only when an outside source confirms the whole track.** The more mixes you try, the less a
-  short checksum proves, so the script stops at 5,000.
+- **Accept a mix only when an outside source confirms the whole track.** The script stops at 5,000 mixes, for time; each one
+  tried also makes a chance match a little likelier.
 - **If no read holds the right second,** no mix can work. Change the mode or the drive.
 
 ## Mistakes
@@ -162,7 +163,7 @@ Severity uses the standard's status words.
 
 | Check | What to look for | Severity | Fix |
 |---|---|---|---|
-| A script that can send anything | No allow list, or one of first bytes only | `BLOCKER` | List whole commands |
+| A script that can send anything | It can change a setting, with no allow list or one of first bytes only | `BLOCKER` | List whole commands |
 | No way back | No restore on interruption, or none checked | `GAP` | Restore, then compare |
 | A command from one source | Bytes with no second source named | `GAP` | Confirm or remove it |
 | A setting judged by its own reply | "Works" with no timing or checksum | `GAP` | Test it (rule 2) |

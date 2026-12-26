@@ -263,11 +263,17 @@ jobs:
           for path in release/*; do
             if [ "$path" != release/notes.md ]; then files+=("$path"); fi
           done
-          # An attempt that published the page and then failed leaves it there, so this updates
-          # it. --verify-tag refuses to make the tag itself, which wouldn't be annotated.
-          if gh release view "v$VERSION" --repo "$GITHUB_REPOSITORY" > /dev/null 2>&1; then
+          # gh drafts the page, uploads every file, then publishes. A published page is complete, and
+          # immutable releases refuse a change to it; an attempt cut short leaves a draft to finish.
+          # --verify-tag refuses to make the tag itself, which wouldn't be annotated.
+          draft=$(gh release view "v$VERSION" --repo "$GITHUB_REPOSITORY" --json isDraft \
+            --jq .isDraft 2> /dev/null || echo none)
+          if [ "$draft" = false ]; then
+            echo "v$VERSION is already published."
+          elif [ "$draft" = true ]; then
             gh release upload "v$VERSION" "${files[@]}" --repo "$GITHUB_REPOSITORY" --clobber
-            gh release edit "v$VERSION" --repo "$GITHUB_REPOSITORY" --notes-file release/notes.md
+            gh release edit "v$VERSION" --repo "$GITHUB_REPOSITORY" --verify-tag --draft=false \
+              --notes-file release/notes.md
           else
             gh release create "v$VERSION" "${files[@]}" --repo "$GITHUB_REPOSITORY" \
               --verify-tag --title "v$VERSION" --notes-file release/notes.md

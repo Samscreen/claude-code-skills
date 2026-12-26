@@ -274,10 +274,10 @@ def test_a_filled_in_profile_is_never_replaced(tmp_path, capsys, monkeypatch):
 def test_watching_one_place_shows_a_drive_that_speeds_up_later():
     clock = Clock()
     fake = FakeDrive()
-    slow = 60  # the first reads take three times as long
+    slow = 40  # for this many seconds, each read takes three times as long
 
     def send(cdb, length):
-        if cdb[0] == 0xBE and len(fake.sent) < slow:
+        if cdb[0] == 0xBE and clock.now < slow:
             clock.now += 0.2
         return fake(cdb, length)
 
@@ -290,6 +290,87 @@ def test_watching_one_place_shows_a_drive_that_speeds_up_later():
     assert value == f"{speeds[0]:.1f}x at first, {speeds[-1]:.1f}x at the end"
     assert f"between {speeds[0]:.1f}x" in note and said == lines
     assert all("declares 14.0x" in line for line in lines)
+
+
+def test_a_disc_spinning_up_is_not_a_drive_that_speeds_up_later():
+    clock, fake = Clock(), FakeDrive()
+
+    def send(cdb, length):
+        if cdb[0] == 0xBE and clock.now < 9:
+            clock.now += 1
+        return fake(cdb, length)
+
+    rows, lines = baseline.watch(baseline.Drive(send), 1, clock, lambda line: None)
+    speeds = {line.split("s")[1].split("x")[0].strip() for line in lines}
+    assert len(speeds) == 1 and "after 10 s to spin up" in rows[0][-1]
+
+
+def waiting(fake, refusals, why="refused, sense 2/04/01"):
+    """The same drive, whose first answers to TEST UNIT READY are this refusal."""
+    left = [refusals]
+
+    def send(cdb, length):
+        if cdb[0] == 0 and left[0]:
+            left[0] -= 1
+            return b"", why
+        return fake(cdb, length)
+
+    return send
+
+
+def test_a_disc_just_loaded_is_waited_for():
+    naps = []
+    drive = baseline.Drive(waiting(FakeDrive(), 5))
+    assert baseline.loaded(drive, Clock(), naps.append)[0] == "CD"
+    assert naps == [1] * 5
+
+
+@pytest.mark.parametrize(
+    ("why", "naps"),
+    [("refused, sense 2/3a/00", 0), ("refused, sense 2/04/01", 7)],  # no disc; never ready
+)
+def test_the_wait_ends(why, naps):
+    slept, clock = [], Clock()
+
+    def sleep(seconds):
+        slept.append(seconds)
+        clock.now += 9
+
+    with pytest.raises(baseline.Refused, match=why):
+        baseline.loaded(baseline.Drive(waiting(FakeDrive(), 99, why)), clock, sleep)
+    assert len(slept) == naps
+
+
+def test_a_read_that_returns_nothing_is_not_a_speed():
+    speed, why = baseline.timed(
+        baseline.Drive(lambda cdb, length: (b"", None)),
+        0,
+        9999,
+        27,
+        2352,
+        baseline.read_cd(0, 0),
+        8,
+        Clock(),
+    )
+    assert speed is None and why == "a read returned nothing"
+
+
+def test_c2_after_a_failed_plain_read_is_not_called_the_same():
+    fake = FakeDrive()
+
+    def send(cdb, length):
+        return (b"", "refused, sense 3/11/00") if length == 2352 else fake(cdb, length)
+
+    rows = baseline.pointers(baseline.Drive(send), 100, "CD")
+    assert all("the plain read failed, so not compared" in row[1] for row in rows)
+
+
+def test_a_folder_that_cannot_be_made_stops_before_the_drive_is_asked(tmp_path, capsys):
+    (tmp_path / "taken").write_text("a file, not a folder")
+    fake = FakeDrive()
+    status = baseline.main(["/dev/sr0", "--out", str(tmp_path / "taken")], open_drive=fake)
+    assert status == 1 and fake.sent == []
+    assert "Couldn't make the folder" in capsys.readouterr().out
 
 
 @pytest.mark.parametrize(("profile", "opcode"), [(0x08, 0xBE), (0x40, 0x28)])
@@ -313,6 +394,7 @@ def test_the_watch_lands_in_both_files(tmp_path, capsys, monkeypatch):
     status, said, files = run(tmp_path, capsys, FakeDrive(), "--watch", "1")
     assert status == 0 and "for 1 min" in said
     assert "Read speed at one place, by seconds from the start:" in files[0]
+    assert "rename them before you share them" in said
     assert "read speed at one place, over 1 min" in files[1]
 
 

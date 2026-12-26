@@ -234,7 +234,10 @@ def test_the_report_names_what_needs_action_and_fails_on_it(tmp_path, monkeypatc
     lines, summary, code = outdated.report(results)
     assert "behind   pypi ruff 0.17.0 -> 0.17.1, out since 2026-10-15" in lines
     assert "waiting  npm tool 1.0.0 -> 1.0.2, out since 2026-10-18" in lines
-    assert "behind   tool uv 0.13.1 -> 0.13.2 (.github/workflows/ci.yml)" in lines
+    assert (
+        "behind   tool uv 0.13.1 -> 0.13.2, date not read: check that it's 3 days old "
+        "(.github/workflows/ci.yml)"
+    ) in lines
     assert "unread   action example/unpinned main: the pin names no version" in lines
     assert not any("pyyaml 6.0.3" in line for line in lines)
     assert summary == (
@@ -324,7 +327,15 @@ def test_a_release_found_only_by_its_tag_counts_as_past_the_wait(monkeypatch):
     assert newest == outdated.Release("v1.10.0", None)
     judged = outdated._judge("action", "example/tool", "v1.2.0", newest, "", TODAY)
     assert judged.state == "behind"
-    assert judged.line() == "behind   action example/tool v1.2.0 -> v1.10.0"
+    # An undated release can be hours old, so the line says to check its age before the update.
+    assert judged.line() == (
+        "behind   action example/tool v1.2.0 -> v1.10.0, date not read: check that it's 3 days old"
+    )
+
+
+def test_a_current_pin_with_no_date_asks_for_no_check():
+    current = outdated.Result("current", "tool", "uv", "0.13.2", "0.13.2")
+    assert current.line() == "current  tool uv 0.13.2 -> 0.13.2"
 
 
 def test_a_registry_that_can_not_be_read_is_never_current(tmp_path):

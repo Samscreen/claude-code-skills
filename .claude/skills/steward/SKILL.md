@@ -118,7 +118,7 @@ The ruleset requires `checks`, `catalog`, `secret-scan`, `prose`, `subjects` and
 - **A session releases after each finished change it merges,** by the owner's standing word of
   2026-11-16; a `hold` label on the release's pull request still stops it. Before the release, a
   session runs mutation testing on `src/skillcheck/core/` and fixes or records each survivor
-  (the owner, 2026-11-16). Then:
+  (the owner, 2026-11-16), unless nothing there has changed since the last run. Then:
   - open a pull request that dates the changelog section, moves every catalog version,
     regenerates the map with `uv run skillcheck --bom`, and records the release in
     `docs/decisions.md`;

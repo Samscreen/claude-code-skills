@@ -85,8 +85,10 @@ and dependencies. A second version of a published rule drifts from the first.
    shell is available. Where a skill can't serve claude.ai at a fair cost, say so in its
    `compatibility` field. Skills load the same way on both: each description is always in the
    system prompt, and a skill's files are read with bash when it's triggered. For claude.ai:
-   - say "read `references/<module>.md`", never "use the Read tool": Claude Code's own tools
-     don't exist there;
+   - inside a module, say "read `references/<module>.md`" and name no tool of Claude Code's, since
+     they don't exist there. The one exception is the line under each router's title, which names
+     the Read tool: with it, 35 of 70 requests reached their module, against 27 without
+     (`docs/decisions.md`, 2026-11-25), and it names the file's path as well;
    - the core guidance needs no network, which claude.ai may not allow, depending on the
      user's and the admin's settings;
    - custom skills there need code execution turned on, on Pro, Max, Team and Enterprise.
