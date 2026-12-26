@@ -6,6 +6,18 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-26 — A test a person runs keeps to one folder under Downloads
+
+- **Asked, by the owner (2026-12-26):** "for any tests you or any other repo want me to do, do not just dump
+  the test file into "home" on bazzite and similar on windows. put in downloads and a "output-x" folder or
+  whatever where x is what we are testing".
+- **Done:** rule 7 of the `testing` skill, on its first page, so it reaches every repository's sessions
+  whichever module they read, and a line in `AGENTS.md`. The skill's description now names tests a person
+  runs.
+- **Homes considered:** `acceptance-runs`, read only for unattended runs; `bash-coding` and
+  `powershell-scripts`, which a one-line test never opens.
+- **Released as 0.1.72.** No mutation run: nothing under `src/skillcheck/core/` changed.
+
 ## 2026-12-26 — R43, R44 and R45 taken in: five modules, and prompts for optical discs
 
 - **Asked, by the owner (2026-12-26):** "why dont you use these 3, get everything completely up to date up to

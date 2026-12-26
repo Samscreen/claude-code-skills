@@ -1,6 +1,6 @@
 ---
 name: testing
-description: "Tests: strategy, test data, doubles, coverage, frameworks, checks that can fail, oracles, screenshots, flaky and agent-written tests, hardware. Read it before writing or fixing tests, when wrong output passes, and before questions on tests."
+description: "Tests: strategy, data, doubles, coverage, frameworks, checks that can fail, oracles, screenshots, flaky and agent-written tests, hardware, tests a person runs. Read it before writing or fixing tests, if wrong output passes, or for questions on tests."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-26"
@@ -33,6 +33,12 @@ the one that fits before answering.
    otherwise. Never weaken, skip or re-run a test until it passes.
 6. **Assert the invariant, not today's output.** A test that copies the current result checks
    only that nothing changed.
+7. **A test you hand a person keeps everything in one folder,** `Downloads/output-<what it tests>`, such
+   as `output-drive-speed`: the script or file you give them, its working files, logs and the results.
+   Nothing goes into the home folder, the desktop or wherever the terminal happened to open. Make the
+   folder in the first command, and run the rest from inside it: `~/Downloads/output-<test>` on Linux and
+   macOS, `$HOME\Downloads\output-<test>` in PowerShell. A tool with its own default folder gets this
+   one as an option. End by naming the one file to send back, and say the folder can then be deleted.
 
 ## Modules
 
