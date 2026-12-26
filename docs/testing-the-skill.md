@@ -36,7 +36,8 @@ repository's own. `pytest` checks that every sample builds and every key matches
 
    ```sh
    uv run python -m skillcheck.parity materialize tests/fixtures/standard/samples/<name>.yaml <dir>
-   git archive --format=tar HEAD skills/project-bootstrap-and-audit | tar -x -C <dir>
+   mkdir -p <dir>/skill
+   git archive --format=tar HEAD:skills/project-bootstrap-and-audit | tar -x -C <dir>/skill
    ```
 
    The sample is a git repository with its full history, and a bare remote beside it that it

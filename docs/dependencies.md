@@ -1,6 +1,6 @@
 # Dependency map
 
-What `claude-code-skills` 0.1.68 is built from, runs on and relies on: the
+What `claude-code-skills` 0.1.69 is built from, runs on and relies on: the
 plugins it ships, the languages it's written in, its runtimes and tools, every package
 at its exact version, the GitHub Actions it pins, the services it uses, and the sources
 its skills' facts cite.
@@ -16,23 +16,23 @@ freshness run and the release workflow both run it.
 
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
-| `standards` | 0.1.68 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
-| `engineering` | 0.1.68 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-26 |
-| `engineering` | 0.1.68 | Apache-2.0 | `architecture` | reviewed 2026-12-24 |
-| `engineering` | 0.1.68 | Apache-2.0 | `business-apps` | reviewed 2026-12-26 |
-| `engineering` | 0.1.68 | Apache-2.0 | `coding` | reviewed 2026-12-26 |
-| `engineering` | 0.1.68 | Apache-2.0 | `data` | reviewed 2026-12-03 |
-| `engineering` | 0.1.68 | Apache-2.0 | `git-workflows` | reviewed 2026-12-26 |
-| `engineering` | 0.1.68 | Apache-2.0 | `house-style` | reviewed 2026-12-26 |
-| `engineering` | 0.1.68 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
-| `engineering` | 0.1.68 | Apache-2.0 | `manufacturing` | reviewed 2026-12-26 |
-| `engineering` | 0.1.68 | Apache-2.0 | `operations` | reviewed 2026-12-26 |
-| `engineering` | 0.1.68 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-26 |
-| `engineering` | 0.1.68 | Apache-2.0 | `security` | reviewed 2026-12-26 |
-| `engineering` | 0.1.68 | Apache-2.0 | `testing` | reviewed 2026-12-26 |
-| `engineering` | 0.1.68 | Apache-2.0 | `user-experience` | reviewed 2026-12-26 |
-| `engineering` | 0.1.68 | Apache-2.0 | `visual-design` | reviewed 2026-12-26 |
-| `personal` | 0.1.68 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
+| `standards` | 0.1.69 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
+| `engineering` | 0.1.69 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-26 |
+| `engineering` | 0.1.69 | Apache-2.0 | `architecture` | reviewed 2026-12-24 |
+| `engineering` | 0.1.69 | Apache-2.0 | `business-apps` | reviewed 2026-12-26 |
+| `engineering` | 0.1.69 | Apache-2.0 | `coding` | reviewed 2026-12-26 |
+| `engineering` | 0.1.69 | Apache-2.0 | `data` | reviewed 2026-12-26 |
+| `engineering` | 0.1.69 | Apache-2.0 | `git-workflows` | reviewed 2026-12-26 |
+| `engineering` | 0.1.69 | Apache-2.0 | `house-style` | reviewed 2026-12-26 |
+| `engineering` | 0.1.69 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
+| `engineering` | 0.1.69 | Apache-2.0 | `manufacturing` | reviewed 2026-12-26 |
+| `engineering` | 0.1.69 | Apache-2.0 | `operations` | reviewed 2026-12-26 |
+| `engineering` | 0.1.69 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-26 |
+| `engineering` | 0.1.69 | Apache-2.0 | `security` | reviewed 2026-12-26 |
+| `engineering` | 0.1.69 | Apache-2.0 | `testing` | reviewed 2026-12-26 |
+| `engineering` | 0.1.69 | Apache-2.0 | `user-experience` | reviewed 2026-12-26 |
+| `engineering` | 0.1.69 | Apache-2.0 | `visual-design` | reviewed 2026-12-26 |
+| `personal` | 0.1.69 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
 
 ## Languages
 
@@ -56,7 +56,7 @@ freshness run and the release workflow both run it.
 | Node.js | 26 | `.github/workflows/ci.yml` | — |
 | gitleaks | v8.30.1 | `.github/workflows/ci.yml` | — |
 | uv | 0.14.0 | `.github/workflows/ci.yml`, `.github/workflows/freshness.yml`, `.github/workflows/release.yml` | — |
-| vale | v3.32.0 | `.github/workflows/prose.yml` | — |
+| vale | v3.33.1 | `.github/workflows/prose.yml` | — |
 
 ## Python packages
 
@@ -70,7 +70,7 @@ skillcheck 0.0.0 (this repository's checks)
 │   ├── iniconfig 2.3.1 (dev)
 │   ├── packaging 26.4 (dev)
 │   ├── pluggy 1.7.0 (dev)
-│   └── pygments 2.21.0 (dev)
+│   └── pygments 2.21.1 (dev)
 ├── pytest-cov 7.1.0 (dev)
 │   ├── coverage 7.18.0 (dev)
 │   ├── pluggy 1.7.0 (dev)
@@ -122,7 +122,7 @@ package.json
 | npm registry | GitHub | Serves the packages in `package-lock.json`. | https://registry.npmjs.org |
 | Go module proxy and checksum database | Google | Serves the Go modules CI installs, and the checksums `go install` verifies. | https://proxy.golang.org, https://sum.golang.org |
 | Claude Code plugin marketplace | Anthropic | Claude Code installs the plugins from `.claude-plugin/marketplace.json`. | documented at https://code.claude.com/docs/en/plugin-marketplaces |
-| claude.ai | Anthropic | The owner's account installs the plugins from this repository's marketplace, which is how they reach chat; cloud sessions get them from the release instead. | https://claude.ai |
+| claude.ai | Anthropic | An account can install the plugins from this repository's marketplace. The organization's come from its private catalog, pinned to a release; cloud sessions get them from the release itself. | https://claude.ai |
 
 ## Sources the skills' facts rely on
 
@@ -593,6 +593,7 @@ again.
 | `manufacturing` | www.uddeholm.com | 11 |
 | `manufacturing` | www.mate.com | 9 |
 | `manufacturing` | www.iso.org | 8 |
+| `manufacturing` | www.osha.gov | 8 |
 | `manufacturing` | crucible.com | 7 |
 | `manufacturing` | pubs.aws.org | 6 |
 | `manufacturing` | www.hobartbrothers.com | 6 |
@@ -600,7 +601,6 @@ again.
 | `manufacturing` | www.twi-global.com | 6 |
 | `manufacturing` | www.wilatooling.com | 6 |
 | `manufacturing` | www.imoa.info | 5 |
-| `manufacturing` | www.osha.gov | 5 |
 | `manufacturing` | www.simona.de | 5 |
 | `manufacturing` | esab.com | 4 |
 | `manufacturing` | www.algoma.com | 4 |
@@ -670,7 +670,7 @@ again.
 | `manufacturing` | www.tokaibane.com | 1 |
 | `manufacturing` | www.uni-bell.org | 1 |
 | `manufacturing` | www.voestalpine.com | 1 |
-| `operations` | learn.microsoft.com | 93 |
+| `operations` | learn.microsoft.com | 94 |
 | `operations` | kubernetes.io | 16 |
 | `operations` | docs.docker.com | 12 |
 | `operations` | github.com | 10 |
@@ -695,6 +695,7 @@ again.
 | `operations` | suricata.io | 2 |
 | `operations` | www.debian.org | 2 |
 | `operations` | www.netfilter.org | 2 |
+| `operations` | www.wireguard.com | 2 |
 | `operations` | access.redhat.com | 1 |
 | `operations` | blog.snort.org | 1 |
 | `operations` | cloud.google.com | 1 |
@@ -713,7 +714,6 @@ again.
 | `operations` | www.microsoft.com | 1 |
 | `operations` | www.sophos.com | 1 |
 | `operations` | www.wi-fi.org | 1 |
-| `operations` | www.wireguard.com | 1 |
 | `operations` | yamato-security.github.io | 1 |
 | `operations` | zeek.org | 1 |
 | `optimization-and-scheduling` | github.com | 19 |

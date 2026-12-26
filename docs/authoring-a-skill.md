@@ -91,7 +91,9 @@ and dependencies. A second version of a published rule drifts from the first.
      user's and the admin's settings;
    - custom skills there need code execution turned on, on Pro, Max, Team and Enterprise.
 
-   claude.ai's plugin sync reads `main`, so merging ships a skill there (the owner, 2026-10-26).
+   claude.ai's sync of this repository as a personal marketplace reads `main`, so merging ships a
+   skill there (the owner, 2026-10-26); the organization's catalog is pinned, and takes it when the
+   private companion's pin moves.
    Before the merge, `uv run skillcheck --triggers` checks the routing in Claude Code. Right
    after it, the owner tries requests on claude.ai, each in a new chat, and a miss is fixed or
    the merge reverted at once. The session gives the owner the requests to try: for each
@@ -134,10 +136,12 @@ and dependencies. A second version of a published rule drifts from the first.
      skill made of modules holds no other Markdown in `references/`. Its `ROADMAP.md` row names
      its skill.
 
-   `skillcheck` checks every part of this. Every skill is made of modules except the
+   `skillcheck` checks the headings, the limit and the one home, and that no section is empty; a
+   reviewer checks the rest. Every skill is made of modules except the
    standard's, which keeps the standard in one versioned file.
 8. **Every link resolves and every example works.** Each code example compiles, lints or runs
-   under its language's own tools: `uv run skillcheck --examples`, which CI runs. A block that's
+   under its language's own tools: `uv run skillcheck --examples`, which CI runs, covers the
+   languages its docstring lists, and the author runs any other by hand. A block that's
    wrong on purpose takes `<!-- example: unchecked, <reason> -->` on the line before it.
 9. **Trigger evaluations.** Each module has `tests/fixtures/modules/<module>.json`, with requests
    that should reach it and near misses that belong to another module or skill. `skillcheck`
@@ -172,7 +176,7 @@ and dependencies. A second version of a published rule drifts from the first.
     each draft in its summary and fails none. A draft stops being one when all three hold:
     `skillcheck` reports nothing on it, its trigger tests have passed (`--triggers <name>`),
     and its owner says so. The commit that removes the mark quotes the owner's word with its
-    date. Here, merging ships a skill (item 5), so the mark comes off before the merge.
+    date. Here, merging can ship a skill (item 5), so the mark comes off before the merge.
 
 **A repository's own skills,** under its `.claude/skills/`, ship in no catalog.
 `skillcheck --project` checks them from the repository's root, by every rule above but four:

@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:f0acb528-0745-56d4-a050-2ff043a7ef5b",
+  "serialNumber": "urn:uuid:f364340d-450d-5640-aa41-9300fece76ef",
   "version": 1,
   "metadata": {
     "tools": {
@@ -18,7 +18,7 @@
       "type": "application",
       "bom-ref": "claude-code-skills",
       "name": "claude-code-skills",
-      "version": "0.1.68",
+      "version": "0.1.69",
       "licenses": [
         {
           "expression": "Apache-2.0"
@@ -180,10 +180,10 @@
     },
     {
       "type": "application",
-      "bom-ref": "pkg:golang/github.com/vale-cli/vale/v3/cmd/vale@v3.32.0",
+      "bom-ref": "pkg:golang/github.com/vale-cli/vale/v3/cmd/vale@v3.33.1",
       "name": "vale",
-      "version": "v3.32.0",
-      "purl": "pkg:golang/github.com/vale-cli/vale/v3/cmd/vale@v3.32.0",
+      "version": "v3.33.1",
+      "purl": "pkg:golang/github.com/vale-cli/vale/v3/cmd/vale@v3.33.1",
       "properties": [
         {
           "name": "claude-code-skills:set-in",
@@ -410,11 +410,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:pypi/pygments@2.21.0",
+      "bom-ref": "pkg:pypi/pygments@2.21.1",
       "name": "pygments",
-      "version": "2.21.0",
+      "version": "2.21.1",
       "scope": "excluded",
-      "purl": "pkg:pypi/pygments@2.21.0"
+      "purl": "pkg:pypi/pygments@2.21.1"
     },
     {
       "type": "library",
@@ -466,9 +466,9 @@
     },
     {
       "type": "application",
-      "bom-ref": "plugin:engineering@0.1.68",
+      "bom-ref": "plugin:engineering@0.1.69",
       "name": "engineering",
-      "version": "0.1.68",
+      "version": "0.1.69",
       "description": "A Claude Code plugin from this repository's catalog.",
       "licenses": [
         {
@@ -1868,7 +1868,7 @@
           "type": "data",
           "bom-ref": "skill:data",
           "name": "data",
-          "description": "reviewed 2026-12-03",
+          "description": "reviewed 2026-12-26",
           "licenses": [
             {
               "expression": "Apache-2.0"
@@ -2433,6 +2433,10 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "www.osha.gov: 8 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "crucible.com: 7 fact(s)"
             },
             {
@@ -2458,10 +2462,6 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "www.imoa.info: 5 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "www.osha.gov: 5 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -2754,7 +2754,7 @@
           "properties": [
             {
               "name": "claude-code-skills:fact-source",
-              "value": "learn.microsoft.com: 93 fact(s)"
+              "value": "learn.microsoft.com: 94 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -2854,6 +2854,10 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "www.wireguard.com: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "access.redhat.com: 1 fact(s)"
             },
             {
@@ -2923,10 +2927,6 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "www.wi-fi.org: 1 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "www.wireguard.com: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -4243,9 +4243,9 @@
     },
     {
       "type": "application",
-      "bom-ref": "plugin:personal@0.1.68",
+      "bom-ref": "plugin:personal@0.1.69",
       "name": "personal",
-      "version": "0.1.68",
+      "version": "0.1.69",
       "description": "A Claude Code plugin from this repository's catalog.",
       "licenses": [
         {
@@ -4302,9 +4302,9 @@
     },
     {
       "type": "application",
-      "bom-ref": "plugin:standards@0.1.68",
+      "bom-ref": "plugin:standards@0.1.69",
       "name": "standards",
-      "version": "0.1.68",
+      "version": "0.1.69",
       "description": "A Claude Code plugin from this repository's catalog.",
       "licenses": [
         {
@@ -4505,7 +4505,7 @@
         "name": "Anthropic"
       },
       "name": "claude.ai",
-      "description": "The owner's account installs the plugins from this repository's marketplace, which is how they reach chat; cloud sessions get them from the release instead.",
+      "description": "An account can install the plugins from this repository's marketplace. The organization's come from its private catalog, pinned to a release; cloud sessions get them from the release itself.",
       "endpoints": [
         "https://claude.ai"
       ]
@@ -4522,12 +4522,12 @@
         "pkg:github/actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
         "pkg:github/actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
         "pkg:github/astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951",
-        "pkg:golang/github.com/vale-cli/vale/v3/cmd/vale@v3.32.0",
+        "pkg:golang/github.com/vale-cli/vale/v3/cmd/vale@v3.33.1",
         "pkg:golang/github.com/zricethezav/gitleaks/v8@v8.30.1",
         "pkg:npm/%40anthropic-ai/claude-code@2.1.353",
-        "plugin:engineering@0.1.68",
-        "plugin:personal@0.1.68",
-        "plugin:standards@0.1.68",
+        "plugin:engineering@0.1.69",
+        "plugin:personal@0.1.69",
+        "plugin:standards@0.1.69",
         "project:skillcheck@0.0.0",
         "tool:GitHub-hosted runner@ubuntu-latest",
         "tool:Go@1.27",
@@ -4603,7 +4603,7 @@
       "dependsOn": []
     },
     {
-      "ref": "pkg:pypi/pygments@2.21.0",
+      "ref": "pkg:pypi/pygments@2.21.1",
       "dependsOn": []
     },
     {
@@ -4621,7 +4621,7 @@
         "pkg:pypi/iniconfig@2.3.1",
         "pkg:pypi/packaging@26.4",
         "pkg:pypi/pluggy@1.7.0",
-        "pkg:pypi/pygments@2.21.0"
+        "pkg:pypi/pygments@2.21.1"
       ]
     },
     {

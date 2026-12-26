@@ -3,8 +3,7 @@
 Sixty-eight prompts, one file each. All have been run, and each links its filed result in the Result
 column. A new prompt is marked `not run` until its result is filed. R24 and R21b, which unblocked
 `supply-chain-security`, are in, and so are R31, R31b and R32, which unblock `model-choice`,
-`agent-harness` and `multimodal-pipelines` (the owner, 2026-12-01). Then the rest of priority 1,
-several at a time in separate chats (the owner, 2026-11-16). Each file is the whole prompt:
+`agent-harness` and `multimodal-pipelines` (the owner, 2026-12-01). Each file is the whole prompt:
 paste all of it into a new claude.ai chat with Research turned on (or Web search, if Research
 isn't offered).
 
@@ -79,7 +78,7 @@ How to save a report and send it back is in [Taking in a result](../README.md#ta
 | R31b | 1 | [R31b-models-and-agent-harnesses-follow-up.md](R31b-models-and-agent-harnesses-follow-up.md) | Models and agent harnesses, what R31 didn't reach: checking loops, parallel agents, frameworks, providers' own terms, local servers, hardware, speed and price | model-choice, agent-harness | [2026-12-01](../runs/2026-12-01-R31b-models-and-agent-harnesses-follow-up.md) |
 | R32 | 1 | [R32-multimodal-pipelines.md](R32-multimodal-pipelines.md) | Voice, image and video pipelines for models: speech to text, vision and documents, video, speech output, real-time voice, media privacy | multimodal-pipelines, and the media part of model-choice | [2026-12-01](../runs/2026-12-01-R32-multimodal-pipelines.md) |
 | R41 | 1 | [R41-windows-desktop-apps.md](R41-windows-desktop-apps.md) | Windows desktop apps: high DPI, dark mode, notifications, updates and shipping | csharp-coding, windows-app-shipping, windows-desktop-apps | [2026-12-26](../runs/2026-12-26-R41-windows-desktop-apps.md) |
-| R42 | 1 | [R42-small-company-it-and-backups.md](R42-small-company-it-and-backups.md) | Microsoft 365, Entra ID, devices, offboarding, backup and recovery for a small company | microsoft-365-admin and backup-and-recovery (planned), windows-admin, active-directory-security | [2026-12-26](../runs/2026-12-26-R42-small-company-it.md) |
+| R42 | 1 | [R42-small-company-it-and-backups.md](R42-small-company-it-and-backups.md) | Microsoft 365, Entra ID, devices, offboarding, backup and recovery for a small company | microsoft-365-admin, backup-and-recovery, windows-admin, active-directory-security | [2026-12-26](../runs/2026-12-26-R42-small-company-it.md) |
 
 Four topics were researched in the building session, before these prompts, so none has a prompt
 here. Their results are filed with the rest:

@@ -6,6 +6,41 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-26 — Checked against our own standard: 23 findings here, and 34 in the modules
+
+- **Asked, by the owner (2026-12-26):** "recursively check yourself both public and private against
+  yourself", then fix what can be fixed without them and say what's needed from them. So the audit's two
+  waits weren't taken: each finding was fixed or listed here.
+- **The re-check against the standard, v0.52.3,** which is the one the README asks for at least every three
+  months, at `9c76a42`, tier T3. Six dimensions `OK`, two `DRIFT` (agent configuration, documentation) and
+  two `GAP` (testing, enforcement). No `BLOCKER`. Defects planted one at a time each failed the check that
+  guards them, but for the ones fixed below.
+- **The modules, read against each other:** eleven that would mislead, sixteen out of step, seven nits,
+  and eight quotes too weak to show their claim. One of those, `frm-required-color`, still has no
+  quote, since the paper isn't free to read. Each was checked at its source before it was changed. The
+  worst were a rule that let acetylene pass 15 psig unmentioned, a one-day wait for cracks that take two or
+  more, and a column rename that never copied the old rows.
+- **Checks added:** an empty section, a hidden character in `.claude-plugin/`, plugins left on in the
+  settings, an empty page or unknown character set under `--verify`, and a `pwsh` that crashes. Sixteen
+  tests, 946 in all, 100% coverage.
+- **The weekly fact check would have been cut off soon.** It took 10 minutes for 1,792 sources, then 14 to
+  17 for 1,902, against a limit of 20, and there are about 2,700 now. The limit is 60. Reading several
+  sites at once is the next step if it passes 40.
+- **Left as they are:**
+  - `AGENTS.md`'s "A merge ships" sits in the merge rules, which only the owner changes. It's true of an
+    account that added this repository itself; the steward file and the withdrawal guide now say how the
+    organization's copy differs.
+  - `docs/decisions.md` has regrown to about 4,500 lines. Its next split to `archive` waits for the
+    end of the quarter.
+  - Older commits that added Markdown without naming the homes considered: history isn't rewritten.
+  - No checker reads the C#, JavaScript, SQL, Go and other examples: `--examples` covers Python, data
+    files, shell, PowerShell and C, and the authoring guide now says the rest are run by hand.
+  - `versioning-and-releases` overlaps `releases-and-versions`. A rename is a breaking change, so it waits
+    for the next change that needs one.
+- **Found missing, and not written here:** getting, renewing and watching a public server certificate. It
+  goes on the next research list.
+- **Released as 0.1.69.** MUTATION
+
 ## 2026-12-26 — R42, R29c, R20c, R30c and R23d taken in: fifteen modules, and what the reports got wrong
 
 - **Asked, by the owner (2026-12-26):** they ran the five prompts on claude.ai and attached the

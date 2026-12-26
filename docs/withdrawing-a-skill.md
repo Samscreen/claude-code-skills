@@ -18,8 +18,9 @@ If a skill in this repository gives wrong or harmful instructions, take it out o
 
    `skillcheck` fails the pull request if the catalog, the roadmap, the README and `skills/`
    disagree.
-2. **Merge it, then release it.** The merge is what reaches claude.ai, so a skill change is
-   ready for users before it merges. The merge that changes the catalog's `version` is what
+2. **Merge it, then release it.** The merge reaches a claude.ai account that
+   added this repository as a personal marketplace, so a skill change is ready for users before
+   it merges. The merge that changes the catalog's `version` is what
    reaches Claude Code plugin installs: an install takes `main` as it stands once the version
    string changes, released or not. The release reaches cloud sessions with `cloud-setup.sh`'s
    hook. Run the Release workflow from the Actions tab, with the new
@@ -29,8 +30,12 @@ If a skill in this repository gives wrong or harmful instructions, take it out o
    release page, with the kickstart file, each skill packaged for claude.ai, the ruleset files,
    the dependency map and the attestation attached.
 3. **Reach the copies already installed.**
-   - **claude.ai:** a plugin installed from this marketplace with Sync automatically on takes
-     each change once it merges to `main`, released or not. Otherwise, delete or replace the
+   - **claude.ai, for the organization:** its marketplace is the private companion's catalog,
+     pinned to a release. After the release, open and merge the pull request there that moves the
+     pins. Until it merges, every member keeps the bad copy.
+   - **claude.ai, for one account:** a plugin installed from this repository with Sync
+     automatically on takes each change once it merges to `main`, released or not. For an upload,
+     delete or replace the
      uploaded skill under Customize, then Skills. If an admin uploaded it for an organization,
      an admin removes it.
    - **Cloud sessions with `cloud-setup.sh`'s hook:** the next session to start installs the

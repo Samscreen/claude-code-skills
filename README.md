@@ -35,7 +35,7 @@ older hook until the lines are replaced. Delete any copy of these skills uploade
 first, or it loads beside them under a prefix.
 
 On claude.ai, add this repository as a personal plugin marketplace, turn on Sync
-automatically, and install both plugins. The sync reads this repository's `main` branch, not
+automatically, and install the plugins. The sync reads this repository's `main` branch, not
 its releases, so a change reaches the account at the next sync after it merges. That was seen
 on 2026-10-26, when `coding` loaded on claude.ai before any release carried it.
 
@@ -43,12 +43,13 @@ on 2026-10-26, when `coding` loaded on claude.ai before any release carried it.
 
 The one route that reaches every surface is claude.ai's: an Owner adds the marketplace under
 **Organization settings > Plugins & skills > Add > Sync from GitHub** and sets each plugin's
-**Default access** to **Installed by default** or **Required**. Members then have both plugins
+**Default access** to **Installed by default** or **Required**. Members then have the plugins
 in the claude.ai app, in Cowork, in cloud sessions, and in Claude Code signed in to claude.ai,
 where they load as `<name>@synced`. That sync takes only a private or internal repository
 ([hosting a marketplace](https://code.claude.com/docs/en/plugins/host-marketplace.md), read
-2026-11-18), so the organization syncs a private copy that the release workflow keeps at the
-newest release, and members get only released, signed versions.
+2026-11-18), so the organization syncs a private catalog of its own, whose entries pin these
+plugins to one release by tag and commit. A pull request there moves the pins after each release,
+and until it merges, members keep the release before.
 
 For Claude Code alone, an Owner can instead set managed settings, in claude.ai's
 **Organization settings > Claude Code > Managed settings** or a `managed-settings.json` that IT
@@ -72,7 +73,7 @@ deploys:
 `true` installs and turns a plugin on for every member, and `autoUpdate`, off by default for a
 marketplace like this one, brings each release ([Claude Code's plugin
 docs](https://code.claude.com/docs/en/plugins/org.md), read 2026-11-18). Each install copies
-only `skills/`, about 2 MB per plugin. Choose one route: a plugin turned on for the account also
+only `skills/`, about 6 MB per plugin. Choose one route: a plugin turned on for the account also
 loads in Claude Code as `<name>@synced`, beside a copy from the marketplace.
 
 ## Usage
@@ -119,7 +120,7 @@ that is planned, with its status.
 
 ## Development
 
-You need [uv](https://docs.astral.sh/uv/) 0.13.8 or later, the version CI pins in
+You need [uv](https://docs.astral.sh/uv/) 0.14.0 or later, the version CI pins in
 `.github/workflows/ci.yml`. It installs the Python version named in `.python-version`. You also
 need Node.js, to run Claude Code's own catalog validator.
 

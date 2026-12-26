@@ -17,8 +17,9 @@ and either disagree, stop and ask the owner, because one of them is wrong.
 
 ## Why this repository needs care
 
-- **A merge ships.** claude.ai's plugin sync reads `main`, so a merged skill change reaches the
-  owner's chats at once.
+- **A merge ships** to anyone who added this repository to claude.ai as a personal marketplace,
+  whose sync reads `main`. The organization's chats get it when the private companion's pin moves,
+  as *Releases and other repositories* says.
 - **Other repositories run what it releases,** in their sessions and their audits.
 - **It's public.** Nothing names an audited repository (the `private-name` check), and nothing
   work-owned lands without a recorded permission.
@@ -90,8 +91,7 @@ Run the repository's own checks, and regenerate the map last:
 
 ## Red or stalled CI
 
-The ruleset requires `checks`, `catalog`, `secret-scan` and `prose`. Treat `subjects` and `hold`
-as required too, whether or not the ruleset lists them yet.
+The ruleset requires `checks`, `catalog`, `secret-scan`, `prose`, `subjects` and `hold`.
 
 - **This pull request's own failure:** find the cause and push a fix.
 - **A failure on `main` too:** fix it on its own branch first, and comment once here.
@@ -119,13 +119,13 @@ as required too, whether or not the ruleset lists them yet.
   2026-11-16; a `hold` label on the release's pull request still stops it. Before the release, a
   session runs mutation testing on `src/skillcheck/core/` and fixes or records each survivor
   (the owner, 2026-11-16). Then:
-  - open a pull request that dates the changelog section, moves both catalog versions,
+  - open a pull request that dates the changelog section, moves every catalog version,
     regenerates the map with `uv run skillcheck --bom`, and records the release in
     `docs/decisions.md`;
   - merge it, and wait for CI to pass on the merge commit;
   - dispatch `release.yml` with the version and that commit's full SHA;
   - check the tag, the release page and `gh attestation verify` on one of its files;
-  - open a pull request in the private companion that moves both catalog plugins' `ref` and
+  - open a pull request in the private companion that moves each public plugin's `ref` and
     `sha`, CI's `TOOLS_COMMIT` and the dependencies workflow's pin to the release, as that
     repository's `AGENTS.md` says. claude.ai reads that catalog, not this one, so the release
     reaches no chat until it merges: on 2026-11-30 a try of 0.1.39's `vba-coding` ran on

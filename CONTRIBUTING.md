@@ -1,8 +1,9 @@
 # Contributing
 
 This repository is public, and anyone may use, test or improve it. It's maintained by its owner,
-[@rmccann-hub](https://github.com/rmccann-hub), who reviews and merges every change, decides
-what's planned, and cuts the releases. This file says what the skills can and can't do, how to
+[@rmccann-hub](https://github.com/rmccann-hub), who decides what's planned, and
+reviews and merges every change from outside. The owner's own Claude sessions merge and release
+their work once every check passes. This file says what the skills can and can't do, how to
 try them, how to report a problem, and how to send a change.
 
 ## What's here
@@ -37,7 +38,7 @@ try them, how to report a problem, and how to send a change.
 - **They assume GitHub and GitHub Actions.** Other forges have the same ideas under other names,
   which the skills don't spell out.
 - **Some planned modules don't exist yet.** [ROADMAP.md](ROADMAP.md) marks each one `planned`,
-  such as supply-chain security, accessibility and API design. Until one ships, Claude answers
+  such as `keeping-current`. Until one ships, Claude answers
   those requests without it.
 - **On claude.ai they can't run commands.** A skill gives you the commands to run instead. Custom
   skills there need code execution turned on in the account's settings.
