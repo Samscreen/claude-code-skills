@@ -6,9 +6,9 @@ defaults to Conditional Access, the audit log, mail forwarding, app consent, sha
 Windows PCs with Intune.
 
 Ending someone's access is `people-leaving`. Backing up mail and files is `backup-and-recovery`.
-On-premises domains are `windows-admin`'s and `active-directory-security`'s, Azure subscriptions
-`cloud`'s, and sign-in for an application you write `security`'s
-`sign-in-and-recovery`.
+SPF, DKIM, DMARC and mail from scanners and apps are `email-authentication`. On-premises domains are
+`windows-admin`'s and `active-directory-security`'s, Azure subscriptions `cloud`'s, and sign-in for
+an application you write `security`'s `sign-in-and-recovery`.
 
 ## Rules
 
@@ -58,7 +58,7 @@ Conditional Access, Intune and Defender, so Premium is the usual choice once PCs
 | 7 | User consent to apps | Verified publishers and low-risk permissions at most; others ask | Any |
 | 8 | App registration by users | Off | Any |
 | 9 | SharePoint and OneDrive sharing | Existing guests, or guests who sign in; links default to *Specific people* | Any |
-| 10 | SMTP AUTH | Off for the organization, on only for a mailbox that needs it | Any |
+| 10 | SMTP AUTH | Off for the organization, on only for a mailbox that needs it. Passwords for it go off by default from January 2027 (fact `eml-smtp-jan`), so move devices first | Any |
 
 Settings 4 to 10 match SCuBA's policies, with its wording softened where a small company needs guest
 sharing. Before 5 and 10, read the sign-in log for a scanner or an old app that would stop.
@@ -148,7 +148,7 @@ Severity uses the standard's status words.
 | No MFA for all | Security defaults off and no enforced policy | `BLOCKER` | One or the other, today |
 | Emergency accounts | Fewer than two, synced, or untested for 90 days | `BLOCKER` | As above |
 | Too many Global Administrators | More than eight, or daily accounts holding it | `GAP` | Lesser roles, separate accounts |
-| Forwarding outside | *Automatic* or *On*; mailboxes that forward | `GAP` | *Off*; allow one policy per need |
+| Forwarding outside | *Automatic* or *On*; mailboxes that forward, by setting or by inbox rule | `GAP` | *Off*; allow one policy per need |
 | User consent open | Users can approve any unprivileged app | `GAP` | Restrict it; admin consent requests on |
 | Keys not escrowed | Encrypted PCs with no key in Entra ID or AD | `GAP` | Back them up now |
 | PCs past support | Versions past the table's dates | `BLOCKER` | Update, or replace |

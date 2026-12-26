@@ -4,10 +4,11 @@ Read this for Epicor Kinetic as the engineering system of record: parts, revisio
 alternates, ECO groups, drawing numbers, attachments, what a job copies, and what a CAD or nesting
 program must write.
 
-BPMs, BAQs, Functions and REST are `epicor-kinetic`'s; drawing and flat pattern files are
-`solidworks-automation`'s. Epicor's help is for customers, so most of this rests on the user
-forum, and each fact's Source says whether Epicor, its staff or a user said it. A field, menu or
-method not named here wasn't confirmed: say so, and give the reader the check to run.
+BPMs, BAQs, Functions and REST are `epicor-kinetic`'s; bulk loads, reports and job costs are
+`epicor-data-and-reports`'s; drawing and flat pattern files are `solidworks-automation`'s. Epicor's
+help is for customers, so most of this rests on the user forum, and each fact's Source says whether
+Epicor, its staff or a user said it. A field, menu or method not named here wasn't confirmed: say
+so, and give the reader the check to run.
 
 ## Rules
 
@@ -44,11 +45,13 @@ method not named here wasn't confirmed: say so, and give the reader the check to
 10. **Keep the drawing number in `DrawNum`,** on `PartRev`, `JobHead` and `JobAsmbl`. Its label
     varies by screen (fact `eed-draw`), and its length must be confirmed (fact `eed-lengths`).
 11. **Attach the drawing to the revision, not the part.** The job gets it with the details, and each
-    new revision needs its own (fact `eed-att-rev`). A part's attachment is copied onto each method
-    that uses the part, and isn't updated there (fact `eed-att-part`).
+    new revision needs its own (fact `eed-att-rev`). Changing the part or revision on a job replaces
+    its attachments, hand-added ones too (fact `edr-att-replace`). A part's attachment is copied
+    onto each method that uses the part, and isn't updated there (fact `eed-att-part`).
 12. **In Epicor's cloud, don't plan on a server file share.** The listed stores are SharePoint, ECM,
-    Google Drive and Dropbox (fact `eed-att-cloud`). Opening an attachment in the browser may need
-    Epicor's Edge Agent (fact `eed-att-agent`): try it on a shop floor computer.
+    Google Drive and Dropbox (fact `eed-att-cloud`). SharePoint and ECM files open in the browser
+    without Epicor's Edge Agent (fact `edr-att-native`); files on a local or network drive may need
+    it (fact `eed-att-agent`). Try one on a shop floor computer.
 
 ### What an integration writes, in order
 

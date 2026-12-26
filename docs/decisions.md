@@ -6,6 +6,35 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-26 — R43, R44 and R45 taken in: five modules, and prompts for optical discs
+
+- **Asked, by the owner (2026-12-26):** "why dont you use these 3, get everything completely up to date up to
+  speed, look for gaps, prepare for the next round of research", with a new subject: optical disc
+  hardware, firmware and software, chiefly from Linux.
+- **Built:** in `operations`, `internal-tools-on-windows` from R43, and `email-authentication`,
+  `payment-fraud-and-insurance` and `shop-floor-network` from R44; in `business-apps`,
+  `epicor-data-and-reports` from R45. Each passed the authoring review.
+- **Homes considered:** `microsoft-365-admin`, `windows-admin`, `networking-security`,
+  `people-leaving`, `log-analysis`, `careful-rollout`, `windows-desktop-apps`, `epicor-kinetic` and
+  `epicor-engineering-data`. Each is close to its size limit or answers another kind of request. The runs
+  and prompts have one place, `research/`.
+- **What the reports had wrong** is in each run's table. The main ones:
+  - The DMARC standard asks for at least a month at each step, not 2 to 4 weeks, and for DKIM at reject.
+  - Azure's email service, still suggested for sending outside, ends 2028-09-30.
+  - Enterprise LTSC 2021 does have paid updates after 2027-01-12, and Windows 7 doesn't need SMBv1.
+  - Kinetic's actual labor cost isn't always at the employee's rate: it depends on how labor is entered.
+  - Kinetic's copied report data definitions don't survive an update by design. A copy goes stale.
+- **Not verified,** and said in the modules or tables: nothing in `internal-tools-on-windows` ran on
+  Windows; two Exchange Team posts disagree on whether administrators can turn SMTP passwords back on;
+  Outlook.com's treatment of small senders; the court papers in one insurance case; and Kinetic on a
+  live system, where nearly every source is a user forum.
+- **Two links removed from R45,** in its filed copy: they led to document-sharing sites.
+- **Optical discs wait for their research,** R49 to R51, because wrong firmware advice can ruin a
+  drive. The likely home is a new skill in the `personal` plugin.
+- **No mutation run:** nothing under `src/skillcheck/core/` changed. **Trigger tests** are run by hand only,
+  and weren't.
+- **Released as 0.1.71.**
+
 ## 2026-12-26 — Six modules built from the gaps list, and ISO's website no longer quoted
 
 - **Asked, by the owner (2026-12-26):** "yes, build the six modules and give me the research prompts". The

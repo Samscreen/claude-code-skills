@@ -6,6 +6,33 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.71] - 2026-12-26
+
+Five new modules for a small company's IT and its Epicor system, from research runs R43 to R45.
+
+### Added
+
+- `operations`' `internal-tools-on-windows`: a small web tool on one Windows machine, run as a service or
+  under IIS, with Windows sign-in, HTTPS, alerts, updates, SQLite backups and a handover page.
+- `operations`' `email-authentication`: SPF, DKIM and DMARC under the May 2026 standard, the way to
+  reject, scanners and apps in Microsoft 365, and moving DNS or mail hosts.
+- `operations`' `payment-fraud-and-insurance`: the first hour after a fraudulent payment, what a US bank can
+  recover, a payment-change rule to adopt, and cyber insurance applications and claims.
+- `operations`' `shop-floor-network`: machine controllers on old Windows, their end dates, isolation,
+  program transfer, vendor access, tested images, and 911 duties for shop phones.
+- `business-apps`' `epicor-data-and-reports`: bulk loads with DMT, travelers and report styles, quoted
+  against actual job cost, the monthly cloud update, and attachments.
+- Research prompts R49 to R51: optical drives and their firmware, audio CDs, and DVD, Blu-ray and data
+  discs, from Linux.
+
+### Changed
+
+- `microsoft-365-admin`: passwords for SMTP go off by default from January 2027, and mailboxes that
+  forward by an inbox rule are checked too.
+- `epicor-engineering-data`: SharePoint and ECM attachments open without Edge Agent, and changing a job's
+  part or revision replaces its attachments.
+- `windows-admin`: SMBv1 may stay on one transfer PC kept for an old machine.
+
 ## [0.1.70] - 2026-12-26
 
 Six new modules: one on researching and deciding, and five for a metal shop's office.

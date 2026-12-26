@@ -1,0 +1,59 @@
+[
+  {
+    "query": "Our waterjet still runs Windows XP and the maker says don't touch it. How do we keep it on the network safely?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I tell whether the PC inside this CNC is Windows 10 IoT LTSC or the ordinary Enterprise one, and when does support end?",
+    "should_trigger": true
+  },
+  {
+    "query": "What's the safest way to get G-code from the programmers to a plasma table that only speaks SMBv1?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can we put antivirus on a machine tool controller, or will it stop the spindle?",
+    "should_trigger": true
+  },
+  {
+    "query": "The laser's service tech wants permanent remote access to the machine. What should we allow?",
+    "should_trigger": true
+  },
+  {
+    "query": "The hard disk in our 15-year-old press brake control is making noise. How do we image it, dongle and all?",
+    "should_trigger": true
+  },
+  {
+    "query": "Plan a separate VLAN for eight machine tools without stopping production, with a way back at each step.",
+    "should_trigger": true
+  },
+  {
+    "query": "Do our shop phones have to dial 911 without the 9, and who has to get the alert?",
+    "should_trigger": true
+  },
+  {
+    "query": "Set up VLANs and firewall rules for the office, the guest Wi-Fi and the printers.",
+    "should_trigger": false,
+    "note": "networking-security"
+  },
+  {
+    "query": "Turn SMBv1 off on all our office PCs and file servers.",
+    "should_trigger": false,
+    "note": "windows-admin"
+  },
+  {
+    "query": "Which backup schedule and offline copy do we need for the file server?",
+    "should_trigger": false,
+    "note": "backup-and-recovery"
+  },
+  {
+    "query": "Microsoft will require NTLM signing. How do we find which servers and clients will break?",
+    "should_trigger": false,
+    "note": "active-directory-security"
+  },
+  {
+    "query": "The DXF opens at the wrong scale in the nesting software before it goes to the laser.",
+    "should_trigger": false,
+    "note": "cad-to-cut"
+  }
+]

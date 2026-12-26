@@ -1,6 +1,6 @@
 # Dependency map
 
-What `claude-code-skills` 0.1.70 is built from, runs on and relies on: the
+What `claude-code-skills` 0.1.71 is built from, runs on and relies on: the
 plugins it ships, the languages it's written in, its runtimes and tools, every package
 at its exact version, the GitHub Actions it pins, the services it uses, and the sources
 its skills' facts cite.
@@ -16,31 +16,31 @@ freshness run and the release workflow both run it.
 
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
-| `standards` | 0.1.70 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
-| `engineering` | 0.1.70 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-26 |
-| `engineering` | 0.1.70 | Apache-2.0 | `architecture` | reviewed 2026-12-24 |
-| `engineering` | 0.1.70 | Apache-2.0 | `business-apps` | reviewed 2026-12-26 |
-| `engineering` | 0.1.70 | Apache-2.0 | `coding` | reviewed 2026-12-26 |
-| `engineering` | 0.1.70 | Apache-2.0 | `data` | reviewed 2026-12-26 |
-| `engineering` | 0.1.70 | Apache-2.0 | `git-workflows` | reviewed 2026-12-26 |
-| `engineering` | 0.1.70 | Apache-2.0 | `house-style` | reviewed 2026-12-26 |
-| `engineering` | 0.1.70 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
-| `engineering` | 0.1.70 | Apache-2.0 | `manufacturing` | reviewed 2026-12-26 |
-| `engineering` | 0.1.70 | Apache-2.0 | `operations` | reviewed 2026-12-26 |
-| `engineering` | 0.1.70 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-26 |
-| `engineering` | 0.1.70 | Apache-2.0 | `research-and-decisions` | reviewed 2026-12-26 |
-| `engineering` | 0.1.70 | Apache-2.0 | `security` | reviewed 2026-12-26 |
-| `engineering` | 0.1.70 | Apache-2.0 | `testing` | reviewed 2026-12-26 |
-| `engineering` | 0.1.70 | Apache-2.0 | `user-experience` | reviewed 2026-12-26 |
-| `engineering` | 0.1.70 | Apache-2.0 | `visual-design` | reviewed 2026-12-26 |
-| `personal` | 0.1.70 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
+| `standards` | 0.1.71 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
+| `engineering` | 0.1.71 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-26 |
+| `engineering` | 0.1.71 | Apache-2.0 | `architecture` | reviewed 2026-12-24 |
+| `engineering` | 0.1.71 | Apache-2.0 | `business-apps` | reviewed 2026-12-26 |
+| `engineering` | 0.1.71 | Apache-2.0 | `coding` | reviewed 2026-12-26 |
+| `engineering` | 0.1.71 | Apache-2.0 | `data` | reviewed 2026-12-26 |
+| `engineering` | 0.1.71 | Apache-2.0 | `git-workflows` | reviewed 2026-12-26 |
+| `engineering` | 0.1.71 | Apache-2.0 | `house-style` | reviewed 2026-12-26 |
+| `engineering` | 0.1.71 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
+| `engineering` | 0.1.71 | Apache-2.0 | `manufacturing` | reviewed 2026-12-26 |
+| `engineering` | 0.1.71 | Apache-2.0 | `operations` | reviewed 2026-12-26 |
+| `engineering` | 0.1.71 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-26 |
+| `engineering` | 0.1.71 | Apache-2.0 | `research-and-decisions` | reviewed 2026-12-26 |
+| `engineering` | 0.1.71 | Apache-2.0 | `security` | reviewed 2026-12-26 |
+| `engineering` | 0.1.71 | Apache-2.0 | `testing` | reviewed 2026-12-26 |
+| `engineering` | 0.1.71 | Apache-2.0 | `user-experience` | reviewed 2026-12-26 |
+| `engineering` | 0.1.71 | Apache-2.0 | `visual-design` | reviewed 2026-12-26 |
+| `personal` | 0.1.71 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
 
 ## Languages
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 427 |
-| JSON | 196 |
+| Markdown | 438 |
+| JSON | 201 |
 | Python | 68 |
 | YAML | 26 |
 | Shell | 4 |
@@ -229,8 +229,8 @@ again.
 | `architecture` | www.fca.org.uk | 1 |
 | `architecture` | www.joelonsoftware.com | 1 |
 | `architecture` | www.thoughtworks.com | 1 |
+| `business-apps` | www.epiusers.help | 56 |
 | `business-apps` | learn.microsoft.com | 55 |
-| `business-apps` | www.epiusers.help | 29 |
 | `business-apps` | support.microsoft.com | 25 |
 | `business-apps` | help.solidworks.com | 13 |
 | `business-apps` | developers.google.com | 9 |
@@ -722,49 +722,73 @@ again.
 | `manufacturing` | www.tokaibane.com | 1 |
 | `manufacturing` | www.uni-bell.org | 1 |
 | `manufacturing` | www.voestalpine.com | 1 |
-| `operations` | learn.microsoft.com | 94 |
+| `operations` | learn.microsoft.com | 116 |
 | `operations` | kubernetes.io | 16 |
 | `operations` | docs.docker.com | 12 |
 | `operations` | github.com | 10 |
+| `operations` | raw.githubusercontent.com | 10 |
 | `operations` | docs.aws.amazon.com | 9 |
-| `operations` | raw.githubusercontent.com | 9 |
-| `operations` | support.microsoft.com | 7 |
-| `operations` | www.ncsc.gov.uk | 7 |
+| `operations` | www.law.cornell.edu | 9 |
+| `operations` | support.microsoft.com | 8 |
+| `operations` | techcommunity.microsoft.com | 8 |
+| `operations` | www.ncsc.gov.uk | 8 |
+| `operations` | www.rfc-editor.org | 7 |
 | `operations` | docs.cloud.google.com | 6 |
 | `operations` | opentofu.org | 5 |
 | `operations` | www.cisecurity.org | 5 |
 | `operations` | developer.hashicorp.com | 4 |
 | `operations` | www.cisa.gov | 4 |
+| `operations` | www.nacha.org | 4 |
 | `operations` | csrc.nist.gov | 3 |
-| `operations` | techcommunity.microsoft.com | 3 |
+| `operations` | pypi.org | 3 |
 | `operations` | ubuntu.com | 3 |
 | `operations` | www.freedesktop.org | 3 |
-| `operations` | www.rfc-editor.org | 3 |
+| `operations` | www.ic3.gov | 3 |
 | `operations` | docs.fedoraproject.org | 2 |
 | `operations` | man.openbsd.org | 2 |
 | `operations` | man7.org | 2 |
-| `operations` | pypi.org | 2 |
+| `operations` | support.google.com | 2 |
 | `operations` | suricata.io | 2 |
 | `operations` | www.debian.org | 2 |
+| `operations` | www.insurancejournal.com | 2 |
 | `operations` | www.netfilter.org | 2 |
 | `operations` | www.wireguard.com | 2 |
 | `operations` | access.redhat.com | 1 |
+| `operations` | assets.new.siemens.com | 1 |
 | `operations` | blog.snort.org | 1 |
+| `operations` | cabforum.org | 1 |
 | `operations` | cloud.google.com | 1 |
+| `operations` | community.chocolatey.org | 1 |
 | `operations` | cveawg.mitre.org | 1 |
+| `operations` | devblogs.microsoft.com | 1 |
 | `operations` | dnf.readthedocs.io | 1 |
+| `operations` | docs.pylonsproject.org | 1 |
 | `operations` | docs.sigstore.dev | 1 |
+| `operations` | download.beckhoff.com | 1 |
 | `operations` | fedoraproject.org | 1 |
 | `operations` | firewalld.org | 1 |
+| `operations` | foragents.travelers.com | 1 |
 | `operations` | grafana.com | 1 |
 | `operations` | helm.sh | 1 |
+| `operations` | hig-res.cloudinary.com | 1 |
+| `operations` | info.corvusinsurance.com | 1 |
 | `operations` | jsonlines.org | 1 |
 | `operations` | netfilter.org | 1 |
+| `operations` | nssm.cc | 1 |
+| `operations` | nvlpubs.nist.gov | 1 |
+| `operations` | senders.yahooinc.com | 1 |
+| `operations` | substrate.office.com | 1 |
 | `operations` | wiki.almalinux.org | 1 |
 | `operations` | wiki.nftables.org | 1 |
 | `operations` | www.akamai.com | 1 |
+| `operations` | www.ca4.uscourts.gov | 1 |
+| `operations` | www.dfs.ny.gov | 1 |
+| `operations` | www.fincen.gov | 1 |
+| `operations` | www.hiscox.com | 1 |
 | `operations` | www.microsoft.com | 1 |
+| `operations` | www.nuget.org | 1 |
 | `operations` | www.sophos.com | 1 |
+| `operations` | www.sqlite.org | 1 |
 | `operations` | www.wi-fi.org | 1 |
 | `operations` | yamato-security.github.io | 1 |
 | `operations` | zeek.org | 1 |
