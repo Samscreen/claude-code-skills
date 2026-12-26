@@ -6,6 +6,14 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-26 — `cyanrip` may be named here
+
+- **Asked, by the owner (2026-12-26):** "yes you can name cyanrip", so that the coming guide to ripping audio CDs can
+  name it. It's a public ripper, and leaving it out would leave a gap in any list of Linux rippers.
+- **Done:** its hash is off `.github/private-names.sha256`. The other names stay withheld.
+- **The limit:** the guide links the upstream project, `cyanreg/cyanrip`, as a tool and a source. A fork, or a
+  repository a skill ran on, still goes unnamed.
+
 ## 2026-12-26 — `optical-drives` claims less from one drive's tests
 
 - **Reported, by the drive's tester (2026-12-26),** from the test logs: "decided its speed state" was too strong, and
