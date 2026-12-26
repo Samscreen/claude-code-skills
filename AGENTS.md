@@ -93,6 +93,10 @@ Each says what fails when it's broken. One that names nothing is advice: nothing
   together on `main`; it asks the owner only when it must ("i shouldnt have to unless absolutely
   necessary", 2026-12-03). Only the owner merges a change to these merge rules, here and in the
   steward's *Merging*. A merge ships. Nothing checks it.
+- **A pull request that waits for the owner leaves `CHANGELOG.md` and `docs/decisions.md` alone,**
+  because every merge edits their first lines and puts it in conflict. Its entries go in its
+  description, and the session that merges it commits them to its branch last, once the owner has
+  said yes. Nothing checks it.
 - **Prose follows the house style,** in `skills/house-style/`. The `prose` check fails Markdown
   that breaks a rule it checks. Past entries in records and dated research stay as written.
 - **A commit that adds a Markdown file names the homes it considered,** and why none fit; **a
