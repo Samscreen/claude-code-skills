@@ -6,6 +6,13 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.65] - 2026-12-26
+
+### Changed
+
+- Three versions in the skills were behind: lru-cache is 11.6.8 (`caching`), Chart.js 4.6.4
+  (`data-visualization`) and Checkov 3.4.17 (`infrastructure-as-code`). No advice changed.
+
 ## [0.1.64] - 2026-12-26
 
 ### Added
