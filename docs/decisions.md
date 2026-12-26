@@ -22,6 +22,33 @@ the last section lists each that still stands or is cited.
   `--verify` can't see them, the gap recorded on 2026-12-24. Those facts keep their dates, as do the
   ones whose sites refused to be read.
 
+## 2026-12-26 — Charts: which one, how much to show, and readable dashboards
+
+- **Asked, by the owner (2026-12-26):** "review chart visability, what kinds of charts and graphs for
+  what data, what is industry practice, how much and what data to display, and how to make it easily
+  readable", generic and public, with a company's own chart style applied on top elsewhere.
+- **Found:** `data-visualization` had a six-row table of chart types that it called this repository's
+  own practice, and nothing on how much to show, dashboards or labels.
+- **Built:** `choosing-charts` and `readable-charts-and-dashboards` in `visual-design`, from the UK
+  Government Analysis Function, the Office for National Statistics, the Financial Times, the Urban
+  Institute, Datawrapper, Power BI, Tableau, NN/g, the US Web Design System, NIST and eight studies.
+- **Homes considered:** `data-visualization` was at the 16,000 limit, and `wall-displays` is about
+  screens read across a room.
+- **Where the guides disagree, we chose and said so:** five pie slices with one dominant (others say
+  under five, or under eight, or none); four lines (another says five or six); no two-axis chart
+  beyond two exceptions, though Datawrapper added them in 2026; and one screen for what's compared,
+  though the Office for National Statistics allows scrolling.
+- **What the evidence is:** the limits are published house rules, and none cites a test for its
+  number. The studies cover reading position, angle and area, cut axes, donuts, error bars, bars of
+  averages, and what dashboards hold.
+- **Ours, and marked so:** three to seven headline figures, every point under about 20 values, and
+  the rows for targets, Pareto, control charts and Gantt.
+- **Tested here:** the example runs in matplotlib and was looked at, as were eight colored lines
+  against one colored among 21. **Not tested:** the trigger evaluations, which are by hand only.
+- **Research:** R20b's prompt drops what these modules answer and keeps what they couldn't confirm.
+- **Released as 0.1.64.** `src/skillcheck/core/` is unchanged since 0.1.50, so that release's
+  mutation run stands.
+
 ## 2026-12-26 — R41, R27b, R12b, R10b and R02b taken in: ten modules, and what the reports got wrong
 
 - **Asked, by the owner (2026-12-26):** they ran the five prompts on claude.ai and attached the

@@ -1,13 +1,15 @@
 # Data visualization
 
-Read this for building or reviewing a chart, plot or dashboard: making it readable without
-color, choosing a color-blind-safe palette, writing its title and text alternative, picking a
-chart type, choosing a charting library for a report, a dashboard or a React app, and putting
-figures into a generated document or schedule, stamped with when it was made.
+Read this for building or reviewing a chart, plot or dashboard: making it readable without color,
+choosing a color-blind-safe palette, writing its title and text alternative, choosing a charting
+library for a report, a dashboard or a React app, and putting figures into a generated document or
+schedule, stamped with when it was made.
 
-Tokens, dark mode, contrast and the WCAG thresholds are `visual-theme`'s; diagrams and Mermaid
-`house-style`'s `documentation`; HTML markup and alt text `coding`'s `html-coding`; Excel and
-PowerPoint charts the business-apps skill's and Anthropic's pptx skill.
+Which chart fits which data is `choosing-charts`'; how much to show, labels, order and planning a
+dashboard `readable-charts-and-dashboards`'. Tokens, dark mode, contrast and the WCAG thresholds
+are `visual-theme`'s; diagrams and Mermaid `house-style`'s `documentation`; HTML markup and alt
+text `coding`'s `html-coding`; Excel and PowerPoint charts the business-apps skill's and
+Anthropic's pptx skill.
 
 ## Rules
 
@@ -25,24 +27,13 @@ PowerPoint charts the business-apps skill's and Anthropic's pptx skill.
 4. **Give marks and text enough contrast in every theme.** Chart text meets the text threshold
    (fact `web-wcag-contrast`); a mark the reader needs meets 3:1 against its neighbors (fact
    `web-wcag-nontext`). Measure each color on the background it is drawn on.
-5. **Fit the chart to the comparison it makes,** by the table below.
+5. **Fit the chart to the comparison it makes,** by `choosing-charts`' table.
 6. **Choose the library by where the chart lands,** take its version from the Facts, and pin it
    as the project-bootstrap-and-audit standard's dimension 8, *Dependencies*, says.
 7. **Compute every figure and every number in a generated document in one run,** from the same
    data, so the text can't disagree with the chart. **Stamp it,** and any generated plan or
    schedule, with when it was generated and when its data was loaded, as absolute 24-hour
    times with their zone: "Generated 2026-11-24 14:05 UTC from data loaded 06:00 UTC".
-
-### Chart types
-
-| Comparison | Use | Avoid |
-|---|---|---|
-| Change over time | Line; bars for a few periods | A pie per period |
-| Amounts across categories | Bars from zero, sorted | Bars on a cut axis, 3D |
-| Part of a whole | Stacked bar; a pie only up to about five slices | Many thin slices |
-| Two measures, one per item | Scatter | Two y-axes on one chart |
-| Distribution | Histogram, box or strip plot | A bar of the mean alone |
-| Exact values matter | A table | A chart readers must measure |
 
 ### Libraries
 
@@ -91,7 +82,6 @@ Severity uses the standard's status words.
 | Palette not color-blind-safe | Red-green pairs; `jet` or `rainbow` maps | `GAP` | Okabe-Ito or a Petroff cycle; viridis for ordered values |
 | No takeaway or data | Axis-name titles; empty or generic alt text; no table or download | `GAP` | Title and alt text state the finding; offer the values |
 | Low contrast | Marks under 3:1 or text under the text threshold, in either theme | `GAP` | Facts `web-wcag-nontext`, `web-wcag-contrast` |
-| Wrong chart for the comparison | Bars on a cut axis, two y-axes, 3D, many-slice pies | `DRIFT` | The chart-type table |
 | Library version stale or unpinned | Lock file and manifest against the Facts | `DRIFT` | Pin a current release |
 | Figures and text from different runs | Numbers typed in prose; images committed beside the source | `DRIFT` | Render both from one run |
 | No provenance | A generated report or schedule without when it was made and its data loaded | `GAP` | Both stamps, absolute, with zone |
@@ -121,26 +111,17 @@ keep the library's accessible default.
 
 ### The takeaway and the data
 
-**The reason.** A screen reader gets only the text alternative (fact `web-wcag-alt`), and a
-table lets anyone check a number the chart only suggests. This is this repository's practice:
-the research behind this module didn't cover published chart-accessibility guidance. **What it
-costs.** Writing the takeaway forces a conclusion; an exploration chart has none, so describe
-what it shows instead.
+**The reason.** A screen reader gets only the text alternative (fact `web-wcag-alt`), and a table
+lets anyone check a number the chart only suggests. The US design system asks for both: a table of
+the data, and the trend in words, since the table alone tells no story (fact `dv-uswds`). **What it
+costs.** Writing the takeaway forces a conclusion; an exploration chart has none, so describe what
+it shows instead.
 
 ### Contrast of marks and text
 
 **The reason.** WCAG holds a part of a graphic the reader needs to 3:1 (fact
 `web-wcag-nontext`); decorative gridlines aren't held, and can stay faint. **What it costs.**
 Pastel palettes and light gray labels fail on white.
-
-### Chart types
-
-This table is this repository's practice, not drawn from a published guide: the research for
-this module didn't cover chart-choice references. Its reasons: bars encode length, so a cut
-axis exaggerates a difference; a line shows a trend that separate bars break up; slice angles
-are hard to compare once there are many; two y-axes invite a link the scales chose; and a table
-is best when the reader needs the exact value. **When to choose differently.** A field with its
-own conventions, such as a candlestick chart in finance, follows them.
 
 ### Libraries
 
@@ -161,10 +142,11 @@ source for it. **What it costs.** The render needs the data and the tools at bui
 the version of each tool that drew a figure.
 
 **Provenance.** A saved or printed report outlives the screen it came from. Two copies that
-disagree can only be told apart by when each ran and how old its data was, and a schedule built
-on yesterday's load looks like one built on today's. "3 hours ago" is wrong once saved, and a
-12-hour time with no AM or PM is two times. Our practice, from a production application's audit. **What it costs.** A line on each report. **When to choose differently.** A live
-dashboard may show the data's age, with the absolute stamp beside it.
+disagree can only be told apart by when each ran and how old its data was, and a schedule built on
+yesterday's load looks like one built on today's. "3 hours ago" is wrong once saved, and a 12-hour
+time with no AM or PM is two times. Our practice, from a production application's audit. **What it
+costs.** A line on each report. **When to choose differently.** A live dashboard may show the
+data's age, with the absolute stamp beside it.
 
 ## Facts
 
@@ -173,6 +155,7 @@ Versions, dates and defaults, each named elsewhere in this module by its ID. Che
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|
 | `dv-wcag-use-of-color` | WCAG 2.2 1.4.1 Use of Color (A): never color alone | [WCAG 2.2](https://www.w3.org/TR/WCAG22/) | "Color is not used as the only visual means of conveying information, indicating an action, prompting a response, or distinguishing a visual element." | 2026-11-16 | 2027-05-16 |
+| `dv-uswds` | US Web Design System: a data table alone isn't equal to the chart | [USWDS](https://designsystem.digital.gov/components/data-visualizations/) | "a data table does not provide an equivalent narrative to a visualization" | 2026-12-26 | 2027-12-26 |
 | `dv-wong-2011` | Wong, Nature Methods 8, 441 (2011): a palette for color-blind readers | [Nature Methods](https://www.nature.com/articles/nmeth.1618) | "Here I offer guidelines to make graphics accessible to those with color vision deficiencies." | 2026-11-16 | 2027-05-16 |
 | `dv-mpl-palettes` | matplotlib 3.10 added `petroff10` and dark-mode diverging maps `berlin`, `managua`, `vanimo`; 3.11 added `okabe_ito`, `petroff6`, `petroff8` | [3.10](https://matplotlib.org/stable/release/prev_whats_new/whats_new_3.10.0.html), [3.11](https://matplotlib.org/stable/release/prev_whats_new/whats_new_3.11.0.html) | "It aims to be both generally pleasing aesthetically and colorblind accessible" and "Matplotlib now includes the Okabe-Ito color sequence." and "Its colors remain distinguishable for common forms of color-vision deficiency and when printed." | 2026-11-16 | 2027-02-16 |
 | `dv-viridis` | viridis became matplotlib's default colormap in 2.0; CC0 | [mpl colormaps](https://bids.github.io/colormap/) | "\"option D\" (now called \"viridis\") will be the new default colormap in matplotlib 2.0" | 2026-11-16 | 2027-05-16 |
@@ -196,6 +179,7 @@ stated in our own words with a link.
 | Source | Used for | License |
 |---|---|---|
 | [WCAG 2.2](https://www.w3.org/TR/WCAG22/) | Use of color | W3C document rules: short quotes, linked |
+| [USWDS](https://designsystem.digital.gov/components/data-visualizations/) | Table and words together | US government work: quoted |
 | [Wong 2011](https://www.nature.com/articles/nmeth.1618) | The color-blind-safe palette | Publisher copyright: cited, our own words |
 | [matplotlib](https://matplotlib.org/), [colormaps](https://bids.github.io/colormap/) | Palettes, colormaps, versions | PSF-based license; viridis CC0: quoted |
 | PyPI and npm registry records | Versions and dates | Facts only |
