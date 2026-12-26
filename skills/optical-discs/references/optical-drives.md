@@ -87,8 +87,8 @@ power-cycled, so run it last (fact `od-redumper`).
 - **A speed request is only a request.** A drive can accept it and change nothing (seen once).
 - **Time a read; don't quote the declared speed.** A drive read at 8.6x while declaring 40x, and at
   13.0x while declaring 14x, from the same spot on the disc (seen once).
-- **Slower can be better for a damaged disc** (fact `od-slow`), and "faster" may be worse for
-  careful ripping. Compare checksums, not speeds.
+- **Slower can be better for a damaged disc** (fact `od-slow`), but not always: on one disc each speed
+  mode read a track the other got wrong (`audio-cd-ripping`). Compare checksums, not speeds.
 
 **Pioneer's Quiet Mode, from Linux.** Two open projects publish these bytes (facts `od-f4`,
 `od-qpx-code`), and both worked (seen once; the second sent by a script, not `sg_raw`):
@@ -107,15 +107,15 @@ Seen once, on one disc:
 
 | Mode when the disc loaded | Loads | Declared | Read, outer edge |
 |---|---|---|---|
-| Quiet or persistent quiet | 8 | 40x every time | 8.6x (7 timed) |
-| Performance or standard | 6 | 14x every time | 13.0x |
+| Quiet or persistent quiet | 11 | 40x every time | 8.6x (7 timed) |
+| Performance or standard | 9 | 14x every time | 13.0x (6 timed) |
 
-- **The mode at load matched the speed state in all 14 loads,** but the drive's older records show
+- **The mode at load matched the speed state in all 20 loads,** but the drive's older records show
   quiet doesn't guarantee 40x. Whether a later change matters isn't settled: at 14x it did nothing;
   at 40x, two switches to performance came before a drop to 14x, cause unproven.
 - **An unsaved mode survived a reload** and was gone after a power cut.
-- **The declared speed sometimes fell with a disc in,** and never rose. Read it before and
-  after a long job.
+- **The declared speed sometimes fell with a disc in,** and never rose. It held through all 24 rips of
+  a later test. Read it before and after a long job.
 - **PureRead was reported unsupported.** Read byte 9 first.
 
 ### Scanning disc quality

@@ -8,10 +8,16 @@ cache can be switched off	no	reported	the drive itself, mode page 08's changeabl
 C2 pointers, feature 001E	yes	reported	the drive itself	-	2	
 C2 pointers, mode page 2A	no	reported	the drive itself	-	2	the two disagree
 C2 pointers returned	yes	measured	READ CD with C2 asked for	audio CD	several	the SATA link reset during some of these reads; cause not settled
-C2 pointers are right		unknown			0	test: a damaged disc against a clean copy
+C2 pointers are right		unknown			0	test: a damaged disc against a clean copy; the 24 rips below didn't ask for C2
 accurate stream	yes	measured	repeated reads lined up	audio CD	4 of 4	
 read speed, outer edge, disc loaded in quiet mode	8.6x	measured	timed reads	audio CD	7 of 8 loads timed	it declared 40x
 read speed, outer edge, disc loaded in performance or standard	13.0x	measured	timed reads	audio CD	6 loads	it declared 14x
+rip speed, disc loaded in persistent quiet	2.0x to 2.3x	measured	cyanrip, paranoia at its maximum	audio CD, damaged	12	it declared 16.4x to 40.0x
+rip speed, disc loaded in performance	2.9x to 3.2x	measured	cyanrip, paranoia at its maximum	audio CD, damaged	12	it declared 5.7x to 14.0x
+damaged track A, right by AccurateRip	3 of 12 in performance, 0 of 12 in persistent quiet	measured	cyanrip against AccurateRip	audio CD, damaged	24	the errors sat in four separate seconds
+damaged track B, right by AccurateRip	0 of 12 in performance, 12 of 12 in persistent quiet	measured	cyanrip against AccurateRip	audio CD, damaged	24	the errors sat in one second
+warning when a damaged read was wrong	none	measured	cyanrip's log	audio CD, damaged	33 wrong reads	every one said no error reported; wrong data repeated
+declared speed through a rip	no change	measured	mode page 2A, before and after	audio CD	24 of 24	12 in each state
 quiet mode set by command	yes	measured	BB with byte 10 set, read back by 3C 01 F4	-	several	optical-drives has the bytes
 mode change with the disc in	no change until reload	measured	timed reads	audio CD	several	at 40x, two switches came before a drop to 14x; cause not settled
 unsaved mode after a power cut	lost	measured	read back	-	1	
