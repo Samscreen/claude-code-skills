@@ -264,7 +264,9 @@ Grouped by subject; the Skill column is each module's one home.
 | Module | Skill | Covers | Status | Coverage | Research |
 |---|---|---|---|---|---|
 | `visual-theme` | `visual-design` | Design tokens, palettes, typography, dark mode | shipped | standard | R20, R20b |
-| `data-visualization` | `visual-design` | Choosing charts, accessible charts, charting libraries | shipped | standard | R20, R20b |
+| `data-visualization` | `visual-design` | Accessible charts, palettes, charting libraries, provenance | shipped | standard | R20, R20b |
+| `choosing-charts` | `visual-design` | Which chart for which data, axes, uncertainty and missing data | shipped | standard | R20b |
+| `readable-charts-and-dashboards` | `visual-design` | How much data to show, labels, order and number format; planning a dashboard | shipped | standard | R20b |
 
 ## Rebuilding the owner's older skills
 
