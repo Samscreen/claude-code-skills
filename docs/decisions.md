@@ -6,6 +6,24 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-26 — A pull request that waits keeps its record entries in its description
+
+- **Asked, by the owner (2026-12-26):** "send the fix to thje main chat so it gets fixed for real",
+  after the weekly re-check's pull request (302) conflicted twice in one night, each time only in
+  `CHANGELOG.md` and this file.
+- **Cause:** every branch adds its entry at the same line, so a pull request left open conflicts with
+  the next merge.
+- **Decided:** one that waits for the owner leaves both files alone. Its entries wait in its
+  description, and the session that merges it commits them last. The weekly task's instructions say
+  the same.
+- **Not chosen:** a file per change, folded in at release, which needs new tooling and a release step
+  for what only a waiting pull request suffers; and `merge=union` in `.gitattributes`, which can
+  interleave two entries, and which nobody has confirmed GitHub's mergeability check honors.
+- **Still possible:** two sessions finishing within minutes of each other. The second merges `main`
+  in, as now. If that becomes common, a file per change is the next step.
+- **Homes considered:** `AGENTS.md`, *Conventions*, since every session reads it. It doesn't change who
+  may merge. No release: nothing under `skills/` changed.
+
 ## 2026-12-26 — Charts: which one, how much to show, and readable dashboards
 
 - **Asked, by the owner (2026-12-26):** "review chart visability, what kinds of charts and graphs for
