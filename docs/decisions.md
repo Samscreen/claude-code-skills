@@ -39,7 +39,12 @@ the last section lists each that still stands or is cited.
     for the next change that needs one.
 - **Found missing, and not written here:** getting, renewing and watching a public server certificate. It
   goes on the next research list.
-- **Released as 0.1.69.** MUTATION
+- **The mutation run,** as the 2026-11-16 entry sets it up, on the three changed files in
+  `src/skillcheck/core/`: `checks.py`, `facts.py` and `modules.py`. mutmut 3.8.1 made 2,312 mutants:
+  2,210 killed, 3 timed out, 1 crashed the test run and 98 survived. None is a missing test: 97 are in
+  classes that entry lists, and the new one, in `fetch_text`, misspells the default character set, which
+  the new fallback turns back into UTF-8.
+- **Released as 0.1.69.**
 
 ## 2026-12-26 — R42, R29c, R20c, R30c and R23d taken in: fifteen modules, and what the reports got wrong
 
