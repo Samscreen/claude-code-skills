@@ -60,7 +60,7 @@ played through it, and it read them right and masked the serial.
 | Does it obey a speed request? | Time a read, ask for a slow speed, time it again | Any | The timing changes |
 | Does a setting do anything? | `drive-study`: an unsaved change, a reload, a comparison | Any | Timing or sound changes, after a reload |
 | Which speed reads a damaged disc right? | Rip the same bad track several times in each mode, reloading between sets, in mixed order | A damaged disc AccurateRip knows | One mode matches more often, for that disc |
-| Does it slow down for films? | Time a film and a data disc of the same kind | Both | A gap on this drive, in the same mode |
+| Does it slow down for films? | Time a film and a data disc of the same kind | Both; not a protected DVD, whose reads the drive refuses | A gap on this drive, in the same mode |
 | Does it read outside the tracks? | `redumper drive::test`, last: it can hang a drive (fact `od-redumper`) | Mixed-mode CD | Its report |
 
 - **C2 needs its own test.** Three drives gave counts of about 2,000, 800 and 200 for one track of one

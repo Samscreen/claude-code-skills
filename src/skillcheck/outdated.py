@@ -73,6 +73,8 @@ class Result:
         out = f"{self.state:<8} {self.kind} {self.name} {self.used} -> {self.newest}"
         if self.published:
             out += f", out since {self.published.isoformat()}"
+        elif self.state == "behind":
+            out += f", date not read: check that it's {COOLDOWN_DAYS} days old"
         return out + (f" ({self.note})" if self.note else "")
 
 

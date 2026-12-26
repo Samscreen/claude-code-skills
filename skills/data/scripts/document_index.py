@@ -44,22 +44,29 @@ def codes(text: str) -> set[str]:
     return {c.upper() for c in CODE.findall(text) if any(ch.isdigit() for ch in c)}
 
 
-def add_revision(db: sqlite3.Connection, doc: str, revision: str, pages: list[tuple[int, str, str]]) -> None:
-    """Add a revision and retire the older ones, all or nothing."""
+def add_revision(db: sqlite3.Connection, doc: str, revision: str, pages: list[tuple[int, str, str]],
+                 current: bool = True) -> None:
+    """Add a revision, all or nothing. It becomes the current one and retires every other.
+
+    It can't tell which revision is newer: give current=False for an old one, and it's kept, retired.
+    """
+    if not pages:
+        raise ValueError(f"{doc} {revision} has no pages, so nothing was changed")
     with db:
-        db.execute("UPDATE chunk SET is_current = 0 WHERE doc_id = ?", (doc,))
+        if current:
+            db.execute("UPDATE chunk SET is_current = 0 WHERE doc_id = ?", (doc,))
         for page, heading, body in pages:
             row = db.execute(
                 "INSERT INTO chunk (doc_id, revision, is_current, page, heading, body)"
-                " VALUES (?, ?, 1, ?, ?, ?)", (doc, revision, page, heading, body)).lastrowid
-            db.executemany("INSERT INTO code VALUES (?, ?)", [(row, c) for c in codes(body)])
+                " VALUES (?, ?, ?, ?, ?, ?)", (doc, revision, current, page, heading, body)).lastrowid
+            db.executemany("INSERT INTO code VALUES (?, ?)", [(row, c) for c in codes(f"{heading}\n{body}")])
 
 
 def by_code(db: sqlite3.Connection, code: str) -> list[tuple]:
     """Current passages holding exactly this code, in either case."""
     return db.execute(
         "SELECT c.doc_id, c.revision, c.page, c.body FROM code JOIN chunk c ON c.id = code.chunk_id"
-        " WHERE code.code = ? AND c.is_current = 1", (code.upper(),)).fetchall()
+        " WHERE code.code = ? AND c.is_current = 1", (code.strip().upper(),)).fetchall()
 
 
 def remove(db: sqlite3.Connection, doc: str) -> None:
@@ -81,6 +88,7 @@ def by_words(db: sqlite3.Connection, question: str, limit: int = 20) -> list[tup
 
 
 NUMBER = re.compile(r"\d+(?:[.,/]\d+)*")
+DASH = r"\-\u2010-\u2015\u2212"  # manuals print a minus or a range with any of these
 
 
 def flat(text: str) -> str:
@@ -91,10 +99,13 @@ def flat(text: str) -> str:
 def on_page(quote: str, page: str) -> bool:
     """The quote is there word for word, and doesn't start or stop inside a word or number."""
     found = flat(quote)
-    edge = r"(?<![\w.,/-]){}(?![\w/-]|[.,]\d)"
-    return bool(found) and re.search(edge.format(re.escape(found)), flat(page)) is not None
+    edge = rf"(?<![\w.,/±{DASH}]){re.escape(found)}(?![\w/{DASH}]|[.,]\w)"
+    return bool(found) and re.search(edge, flat(page)) is not None
 
 
 def unsupported(answer: str, quotes: list[str]) -> set[str]:
-    """The numbers in an answer that none of its quotes hold."""
-    return set(NUMBER.findall(answer)) - {n for q in quotes for n in NUMBER.findall(q)}
+    """The numbers and codes in an answer that none of its quotes hold. Units and signs aren't checked."""
+    def held(text: str) -> set[str]:
+        return set(NUMBER.findall(text)) | codes(text)
+
+    return held(answer) - {n for q in quotes for n in held(q)}

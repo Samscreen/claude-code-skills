@@ -12,7 +12,7 @@ WORKFLOW = Path(__file__).resolve().parent.parent / ".github" / "workflows" / "r
 PUBLISH = "Publish the release page from the tag"
 
 
-def publish(tmp_path: Path, page_exists: bool) -> list[list[str]]:
+def publish(tmp_path: Path, draft: str | None) -> list[list[str]]:
     """Run the step with a stand-in gh that records each call; return the calls."""
     jobs = yaml.safe_load(WORKFLOW.read_text(encoding="utf-8"))["jobs"]
     [script] = [s["run"] for s in jobs["page"]["steps"] if s.get("name") == PUBLISH]
@@ -29,8 +29,8 @@ def publish(tmp_path: Path, page_exists: bool) -> list[list[str]]:
         "import sys\n"
         f"with open({str(log)!r}, 'a') as calls:\n"
         "    calls.write('\\t'.join(sys.argv[1:]) + '\\n')\n"
-        f"if sys.argv[1:3] == ['release', 'view'] and not {page_exists}:\n"
-        "    sys.exit(1)\n",
+        "if sys.argv[1:3] == ['release', 'view']:\n"
+        f"    print({draft!r}) if {draft!r} else sys.exit(1)\n",
         encoding="utf-8",
     )
     gh.chmod(0o755)
@@ -61,27 +61,27 @@ REPO = ["--repo", "example/repo"]
 
 
 @pytest.mark.parametrize(
-    ("page_exists", "after_view"),
+    ("draft", "after_view"),
     [
+        ("false", []),  # published: immutable, and complete
         (
-            False,
+            None,
             [
                 ["release", "create", "v1.4.0", *FILES, *REPO, "--verify-tag", "--title", "v1.4.0"]
                 + ["--notes-file", "release/notes.md"]
             ],
         ),
         (
-            True,
+            "true",
             [
                 ["release", "upload", "v1.4.0", *FILES, *REPO, "--clobber"],
-                ["release", "edit", "v1.4.0", *REPO, "--notes-file", "release/notes.md"],
+                ["release", "edit", "v1.4.0", *REPO, "--verify-tag", "--draft=false"]
+                + ["--notes-file", "release/notes.md"],
             ],
         ),
     ],
 )
-def test_the_page_is_made_from_the_tag_or_updated_by_a_second_attempt(
-    tmp_path, page_exists, after_view
-):
-    calls = publish(tmp_path, page_exists)
-    assert calls[0] == ["release", "view", "v1.4.0", *REPO]
+def test_the_page_is_made_from_the_tag_or_finished_by_a_second_attempt(tmp_path, draft, after_view):
+    calls = publish(tmp_path, draft)
+    assert calls[0] == ["release", "view", "v1.4.0", *REPO, "--json", "isDraft", "--jq", ".isDraft"]
     assert calls[1:] == after_view

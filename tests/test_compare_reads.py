@@ -68,7 +68,10 @@ def test_it_names_the_second_that_differs_and_counts_each_version(tmp_path, caps
 def test_a_right_copy_is_found_among_wrong_reads(tmp_path, capsys):
     paths = files(tmp_path, damaged(0), damaged(1), damaged(3))
     assert compare.main(["--want", crc(RIGHT), *paths]) == 0
-    assert f"1 of 8 possible mixes reach {crc(RIGHT)}" in capsys.readouterr().out
+    said = capsys.readouterr().out
+    assert f"1 of 8 possible mixes reach {crc(RIGHT)}" in said
+    right = [crc(RIGHT[n * compare.SECOND : (n + 1) * compare.SECOND]) for n in (0, 1, 3)]
+    assert "made of 0:00 {}, 0:01 {}, 0:03 {}".format(*right) in said
 
 
 def test_no_mix_works_when_every_read_is_wrong_in_the_same_second(tmp_path, capsys):
@@ -103,16 +106,33 @@ def test_audio_that_is_not_from_a_cd_is_refused(tmp_path, capsys):
     assert "isn't CD audio" in capsys.readouterr().out
 
 
-def test_other_formats_go_through_ffmpeg_and_a_name_is_never_an_option(monkeypatch):
+def ffmpeg(monkeypatch, form):
+    """Stand in for ffprobe, which names the file's form, and ffmpeg, which decodes it."""
     asked = []
 
     def run(command, **options):
         asked.append(command)
-        return subprocess.CompletedProcess(command, 0, stdout=RIGHT)
+        said = form if command[0] == "ffprobe" else RIGHT
+        return subprocess.CompletedProcess(command, 0, stdout=said)
 
     monkeypatch.setattr(compare.subprocess, "run", run)
+    return asked
+
+
+@pytest.mark.parametrize("form", ["s16,44100,2\n", "s16p,44100,2\n"])
+def test_other_formats_go_through_ffmpeg_and_a_name_is_never_an_option(monkeypatch, form):
+    asked = ffmpeg(monkeypatch, form)
     assert compare.audio("-y.flac") == RIGHT
-    assert asked[0][asked[0].index("-i") + 1] == "file:-y.flac"
+    assert [command[0] for command in asked] == ["ffprobe", "ffmpeg"]
+    assert all("file:-y.flac" in command and "-y.flac" not in command for command in asked)
+
+
+@pytest.mark.parametrize("form", ["s32,44100,2\n", "s16,48000,2\n", "s16,44100,1\n", ""])
+def test_a_file_that_is_not_cd_audio_is_refused_not_converted(monkeypatch, form):
+    asked = ffmpeg(monkeypatch, form)
+    with pytest.raises(compare.Unusable, match="isn't CD audio"):
+        compare.audio("read.flac")
+    assert len(asked) == 1
 
 
 @pytest.mark.parametrize(
@@ -120,6 +140,7 @@ def test_other_formats_go_through_ffmpeg_and_a_name_is_never_an_option(monkeypat
     [
         (FileNotFoundError(), "ffmpeg isn't installed"),
         (subprocess.CalledProcessError(1, "ffmpeg", stderr=b"bad data"), "bad data"),
+        (subprocess.CalledProcessError(1, "ffprobe", stderr="no such file"), "no such file"),
     ],
 )
 def test_a_missing_or_failing_ffmpeg_is_explained(monkeypatch, capsys, error, says):

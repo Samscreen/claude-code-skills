@@ -9,12 +9,14 @@ If a skill in this repository gives wrong or harmful instructions, take it out o
        skill, remove the whole plugin entry, because an entry whose paths all miss loads every
        skill;
      - remove its row from the [README's skill table](../README.md#skills);
-     - set its status in `ROADMAP.md` to `building`.
+     - set its status in `ROADMAP.md`, and that of each of its modules, to `building`, and record the
+       removal in [module moves](module-moves.md).
    - Either way:
      - bump `version` in every catalog entry, because installed copies update only when the
        version changes. A fix is a patch release. A removal is a breaking change, and under
        0.x a breaking change is a minor release;
-     - add a changelog entry under Fixed, Removed or Security.
+     - add a changelog entry under Fixed, Removed or Security;
+     - run `uv run skillcheck --bom` last, and commit the two files it writes.
 
    `skillcheck` fails the pull request if the catalog, the roadmap, the README and `skills/`
    disagree.

@@ -97,8 +97,8 @@ mechanism. The signs are USB resets in `dmesg` and the device coming back under 
 - **Later maker firmware resists going back.** A forum guide names LG 1.04 and up, BU40N 1.03 and
   ASUS 3.10 and up (fact `df-downgrade`). Check the version before a purchase or an update.
 - **MakeMKV 2.0 and 2.1 have trouble flashing,** by a long-running forum guide (fact `od-mkv`).
-- **Pioneer's 1.51 can't be reversed** (fact `od-pioneer-fw`), and wrong Pioneer images left trays
-  unable to open (fact `od-tray`).
+- **Most Pioneer updates can't be reversed:** its page says so of the BDR-209DBK's 1.51, the BDR-209EBK's
+  1.52 and others (fact `od-pioneer-fw`). Wrong Pioneer images left trays unable to open (fact `od-tray`).
 - **`freemkv-flash backup`, and `flash` without `--execute`, write no firmware:** start there. If it can't
   save a backup it asks whether to go on; the answer is no.
 
@@ -173,7 +173,7 @@ Checked 2026-12-26. Redump's wiki and the forums are communities' own reports.
 | `od-tray` | Wrong Pioneer firmware disabled trays | [Changelog](https://freemkv.org/docs/flash-changelog/) | "those images left the tray unable to open or load discs" | 2026-12-26 | 2027-06-26 |
 | `df-downgrade` | Later firmware resists downgrades (forum) | [Guide](https://forum.makemkv.com/forum/viewtopic.php?t=19634) | "additional downgrade checks" | 2026-12-26 | 2027-06-26 |
 | `df-bridge` | Adapters that fail on bad sectors | [freemkv](https://raw.githubusercontent.com/freemkv/libfreemkv/dev/TROUBLESHOOTING.md) | "Very common in cheap SATA-to-USB enclosures. Highly problematic." | 2026-12-26 | 2027-06-26 |
-| `od-pioneer-fw` | 1.51 can't be undone | [Pioneer](https://pioneer.jp/device_e/product-e/ibs/device_e/dev00001r_e.html) | "Once updated to version 1.51, this drive will not revert to older firmware versions." | 2026-12-26 | 2027-12-26 |
+| `od-pioneer-fw` | Its updates say they can't be undone | [Pioneer](https://pioneer.jp/device_e/product-e/ibs/device_e/dev00001r_e.html) | "Once updated to version 1.51, this drive will not revert to older firmware versions." | 2026-12-26 | 2027-12-26 |
 | `od-pioneer-end` | Pioneer sold its drive business (news) | [StereoNET](https://www.stereonet.com/news/pioneer-says-farewell-to-optical-discs) | "they have exited the optical disc market" and "on April 30 2025" | 2026-12-26 | 2027-12-26 |
 | `df-hlds` | Hitachi-LG still lists drives | [Hitachi-LG](https://hitachi-lg.com/en/products/data/) | "BU40N" and "BH16NS60" | 2026-12-26 | 2027-06-26 |
 | `od-lg-end` | End-of-life, and units since (forum) | [Thread](https://forum.makemkv.com/forum/viewtopic.php?t=40208) | "drives are now end-of-life products" and "with production date March 2026" | 2026-12-26 | 2027-06-26 |

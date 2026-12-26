@@ -40,8 +40,9 @@ try them, how to report a problem, and how to send a change.
 - **Some planned modules don't exist yet.** [ROADMAP.md](ROADMAP.md) marks each one `planned`,
   such as `keeping-current`. Until one ships, Claude answers
   those requests without it.
-- **On claude.ai they can't run commands.** A skill gives you the commands to run instead. Custom
-  skills there need code execution turned on in the account's settings.
+- **On claude.ai, commands run in Claude's own sandbox, never on your computer.** A skill gives you
+  the ones to run there yourself. Custom skills need code execution turned on in the account's
+  settings.
 - **They hold nothing company-specific.** A company's names, hosts and templates belong in that
   company's own repositories.
 

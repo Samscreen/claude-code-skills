@@ -37,8 +37,8 @@ _dmarc.example.net.                TXT  "v=DMARC1; p=reject"
   `include`, `a`, `mx`, `ptr`, `exists` and `redirect` count; `ip4` and `ip6` don't. More than two
   that find nothing also break it. The result is *permerror*, so SPF can't pass. Don't replace
   Microsoft's include with addresses.
-- **DKIM:** don't build the CNAME from an old guide. The format changed in May 2025 (fact
-  `eml-dkim`). Keep both selectors, or keys can't rotate. Each subdomain that sends needs its own.
+- **DKIM:** don't build the CNAME from an old guide. It changed for new domains in May
+  2025; working old records stay (fact `eml-dkim`). Keep both selectors, or keys can't rotate. Each subdomain that sends needs its own.
 - **`~all` or `-all`:** Microsoft's SPF page recommends `-all`. The standard warns it can get mail
   refused before DMARC sees a good signature (fact `eml-reject`). Use `~all` where you send, and
   `-all` where you don't.
@@ -52,8 +52,9 @@ dig +short CNAME selector1._domainkey.example.com
 <!-- example: unchecked, needs PowerShell and a Microsoft 365 tenant -->
 ```powershell
 Resolve-DnsName -Name _dmarc.example.com -Type TXT | Select-Object -ExpandProperty Strings
-Get-DkimSigningConfig -Identity example.com |
-    Format-List Name, Enabled, Status, Selector1CNAME, Selector2CNAME
+Get-DkimSigningConfig | Format-List Name, Enabled, Status, Selector1CNAME, Selector2CNAME
+# Not listed? Make its keys, 2048 bits rather than the default 1024, then read its CNAMEs again
+New-DkimSigningConfig -DomainName example.com -KeySize 2048 -Enabled $false -WhatIf
 # Once both CNAMEs answer: remove -WhatIf
 Set-DkimSigningConfig -Identity example.com -Enabled $true -WhatIf
 ```
@@ -173,17 +174,15 @@ Severity uses the standard's status words.
 ### DKIM first, then reject slowly
 
 - **The reason:** forwarding changes the sending server, which breaks SPF. A signature travels with
-  the message. Each step to reject can lose real mail, and the sender you forgot runs once a
-  quarter.
+  the message. Each step can lose real mail.
 - **What others do:** add includes until SPF passes, then stop at `p=none`, or jump to reject in a
   week and lose forwarded invoices.
-- **What it costs:** at least two months, and moving a vendor that can't sign.
+- **What it costs:** two months or more, and moving a vendor that can't sign.
 - **When to choose differently:** a domain that never sent mail goes to reject today.
 
 ### What isn't settled
 
-Microsoft's two notices on SMTP passwords disagree. Users on its forum report small senders refused
-by Outlook.com too, which Microsoft hasn't confirmed. The `dig` commands ran against a test server,
+Microsoft's two notices on SMTP passwords disagree. The `dig` commands ran against a test server,
 and the PowerShell was checked on Learn, not run.
 
 ## Facts
@@ -199,7 +198,7 @@ and the PowerShell was checked on Learn, not run.
 | `eml-yahoo` | Yahoo's floor, and no bulk number | [FAQ](https://senders.yahooinc.com/faqs/), [rules](https://senders.yahooinc.com/best-practices/) | "We will not specify a volume threshold." and "Implement SPF or DKIM at a minimum" | 2026-12-26 | 2027-06-26 |
 | `eml-outlook` | Outlook.com: 5,000, both checks, or refused | [Microsoft Support](https://support.microsoft.com/en-us/outlook/fix-ndr-error-550-5-7-515-in-outlook-com) | "You send 5,000 or more email messages to Microsoft consumer email services." and "Both SPF and DKIM checks must pass." | 2026-12-26 | 2027-06-26 |
 | `eml-outlook-junk` | The postmaster page says junk first | [Microsoft](https://substrate.office.com/ip-domain-management-snds/Postmaster/Policies) | Checked by hand, 2026-12-26: “will be sent to the junk folder” | 2026-12-26 | 2027-06-26 |
-| `eml-dkim` | Your own domain isn't signed by default; new CNAME format | [Learn](https://learn.microsoft.com/en-us/defender-office-365/email-authentication-dkim-configure) | "no DKIM signing occurs for outbound mail from custom domains" and "introduced in May 2025" | 2026-12-26 | 2027-06-26 |
+| `eml-dkim` | Your own domain isn't signed by default; new CNAME format for new domains; default key 1024 bits | [Learn](https://learn.microsoft.com/en-us/defender-office-365/email-authentication-dkim-configure) | "no DKIM signing occurs for outbound mail from custom domains", "introduced in May 2025" and "continue to use the old DKIM format" | 2026-12-26 | 2027-06-26 |
 | `eml-parked` | Reject covers an unused onmicrosoft.com | [Learn](https://learn.microsoft.com/en-us/defender-office-365/email-authentication-dmarc-configure) | "if you aren't using it for email" | 2026-12-26 | 2027-12-26 |
 | `eml-moera` | onmicrosoft.com: 100 outside recipients a day | [Learn](https://learn.microsoft.com/en-us/office365/servicedescriptions/exchange-online-service-description/exchange-online-limits) | "100 external recipients per organization within a 24-hour rolling window" | 2026-12-26 | 2027-06-26 |
 | `eml-smtp-jan` | SMTP passwords off by default from January 2027 | [Exchange Team](https://techcommunity.microsoft.com/blog/exchange/exchange-online-smtp-auth-basic-authentication-deprecation-timeline/4489835) | Checked by hand, 2026-12-26: “will be disabled by default for existing tenants” | 2026-12-26 | 2027-03-26 |

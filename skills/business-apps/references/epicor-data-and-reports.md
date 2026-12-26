@@ -76,8 +76,9 @@ run.
 
 ### The monthly update
 
-Tenants on the monthly track have two months to take each release; Flex, Life Sciences, Enterprise
-and Government Cloud tenants aren't on it (fact `edr-window`). New features began with 2026.103, and
+Tenants on the continuous track have two months to take each release; Flex, Life Sciences, Enterprise
+and Government Cloud tenants aren't on it (fact `edr-window`). They, and anyone who stayed on 2026.100,
+are on the maintenance track, which still gets fixes monthly (fact `edr-maintenance`): test those too. New features began with 2026.103, and
 2026.104 was to be the first required one (fact `edr-first`). Production updates to 104 and 105 were
 then postponed, and 2027.100 has no date (fact `edr-postponed`), so read both versions in the Cloud
 Management Portal. Test in Pilot:
@@ -121,7 +122,6 @@ Severity uses the standard's status words.
 
 - **The advice:** save whole rows first, and prove the file in Pilot.
 - **The reason:** a cloud customer can't restore a backup at will.
-- **What others do, and why:** some count on database backups, theirs to use on premises.
 - **What it costs:** a Pilot refresh, and running the file twice.
 - **When to choose differently:** type a handful of rows.
 
@@ -129,7 +129,6 @@ Severity uses the standard's status words.
 
 - **The advice:** learn which rate and hours each side used before discussing a variance.
 - **The reason:** estimate and actual draw on different records.
-- **What others do, and why:** many keep employee rates by hand, unsure that jobs use them.
 - **What it costs:** one Pilot job for each entry method.
 - **When to choose differently:** no one acts on job variances.
 
@@ -162,6 +161,7 @@ Severity uses the standard's status words.
 | `edr-att-replace` | A changed job loses its attachments | [Forum](https://www.epiusers.help/t/113876) | "the entire set of attachments get replaced" | 2026-12-26 | 2027-12-26 |
 | `edr-config` | No plan to retire the configurator, 2023-07 | [Staff](https://www.epiusers.help/t/104896) | "no plans, written or otherwise to deprecate" | 2026-12-26 | 2027-04-26 |
 | `edr-window` | Two months for each release, on the monthly track | Staff: [window](https://www.epiusers.help/t/134486/67), [track](https://www.epiusers.help/t/134486/369) | "you have 2 months to upgrade pilot/production on your own cadence" and "unless they have a flex subscription or are Life Sciences, Enterprise Cloud, or Gov Cloud" | 2026-12-26 | 2027-03-26 |
+| `edr-maintenance` | The maintenance track is patched monthly | [Staff](https://www.epiusers.help/t/134486/359) | "You receive monthly patches with bug fixes. This includes Flex customers." | 2026-12-26 | 2027-03-26 |
 | `edr-first` | First release with new features; first required one | [Staff](https://www.epiusers.help/t/134486/161), [forum, relaying Epicor](https://www.epiusers.help/t/137560) | "ship new features until 2026.103" and "104 will be the first" | 2026-12-26 | 2027-06-26 |
 | `edr-postponed` | 104 postponed 2026-11-05, 105 on 2026-12-11; 2027.100 has no date | Forum, quoting Epicor: [104](https://www.epiusers.help/t/138335), [2027.100](https://www.epiusers.help/t/139216); [staff](https://www.epiusers.help/t/134486/359) | "Production update window: TBD", "There are not yet any official date" and "We are postponing that automatic update." | 2026-12-26 | 2027-02-26 |
 | `edr-menu` | New menu items are open | [Forum](https://www.epiusers.help/t/115535) | "they are not secured by default" | 2026-12-26 | 2027-06-26 |

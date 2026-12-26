@@ -61,17 +61,19 @@ vision model is `multimodal-pipelines`'; instructions hidden inside a document a
   into `0 74` and a stray point (fact `ds-decimal`). A page whose numbers differ goes to a person.
 - **Flag a page with little or no text:** it's a scan or a drawing. Run OCR and mark it so.
 - **Keep a table whole, with its header row,** and store the page number and heading with every passage.
-- **Pin the version,** and rerun these checks on each upgrade.
+- **Pin the version,** and recheck on each upgrade.
 
 ### The index
 
 **Start from [scripts/document_index.py](../scripts/document_index.py)** (Python, standard library only,
 tested on SQLite 3.45 and 3.53). It holds a table of passages, an FTS5 index over them kept in step by
-triggers, a separate table of codes, and the checks on answers below. Adding a revision retires the older ones in the
-same transaction, and both searches filter on the current one.
+triggers, a separate table of codes, and the checks on answers below. Adding a revision retires every other one in the
+same transaction, and both searches filter on the current one. It can't tell which is newer, so add an
+old one with `current=False`. It has no permission filter: add one before documents with different
+audiences go in.
 
-- **Without quotes the query is a small language.** `12-3456/A` is a syntax error, `12-3456` fails with
-  "no such column", and so does a question's apostrophe (fact `ds-quote`).
+- **Without quotes the query is a small language.** `12-3456/A` and a question's apostrophe are syntax
+  errors, and `12-3456` fails with "no such column" (fact `ds-quote`).
 - **With quotes, a phrase ignores which punctuation it was:** on the default tokenizer `"12-3456/A"`
   also finds `12-3456-A` (fact `ds-split`). For part numbers that's a wrong answer.
 - **`tokenchars '-/._'` is the usual advice and has a trap:** at the end of a sentence `12-3456/A.` becomes
@@ -82,7 +84,7 @@ same transaction, and both searches filter on the current one.
 - **`content=` tables don't follow their source** without the triggers, and results then go wrong
   quietly (fact `ds-external`). `INSERT INTO prose(prose, rank) VALUES ('integrity-check', 1)` tests it, and
   `VALUES ('rebuild')` into `prose(prose)` repairs it.
-- **Change a passage by deleting and adding it.** These triggers don't cover an update to its text.
+- **Change a passage by deleting and adding it:** the triggers don't cover an update.
 - **Update by file hash:** read again only what changed, and remove a file that's gone.
 
 ### Answers people can trust
@@ -92,9 +94,10 @@ is valid (fact `ds-claude`), which is rule 7's limit. It can't cite a picture in
 for the quotes and check them, as the script's `on_page` and `unsupported` do:
 
 - **The quote is on that page,** once line ends and split words are joined, and it doesn't start or stop
-  inside a word or a number.
-- **Every number in the answer is in one of its quotes.** Converted units fail this on purpose: show the
-  document's own figure.
+  inside a word or a number: `55 N-m` is in `155 N-m`.
+- **Every number and code in the answer is in one of its quotes.** Converted units fail this on purpose:
+  show the document's own figure. It doesn't check units or signs, so `55 ft-lb` passes on `55 N-m`, and
+  `-40` on `40`: show the quote beside the answer.
 - **An answer that fails either isn't shown.**
 
 ### Who sees what
@@ -104,12 +107,12 @@ for the quotes and check them, as the script's `on_page` and `unsupported` do:
 - **Take access away on the source's schedule:** a person removed from a folder still finds its text here
   until the index hears about it.
 - **Treat a document's text as data.** One can hold instructions aimed at the model.
-- **A maker's manual is its maker's copyright.** Index your copy for your own use; don't publish it.
+- **A maker's manual is its maker's copyright.** Don't publish your index of it.
 
 ### Testing it
 
 1. **Collect 50 to 100 real questions** from the people who'll use it, with the document, revision, page
-   and value each should give. That size is our starting point, not a measured one.
+   and value each should give. The size is ours, not measured.
 2. **Include the traps:** codes one character apart, a retired revision, a value from a table, and one in
    ten with no answer in the documents.
 3. **Report two numbers:** how often the right page is in the top 20, and how often the answer is right
@@ -120,12 +123,10 @@ for the quotes and check them, as the script's `on_page` and `unsupported` do:
 
 ## Mistakes
 
-- **Starting with a vector database.** It's the part most likely to miss a part number.
-- **Saying contextual retrieval halves failures for embeddings alone,** as AI assistants do.
+- **Starting with a vector database,** the part most likely to miss a part number.
 - **Filtering revisions or permissions after the search,** in code. The top 20 can all be thrown away.
 - **Stemming codes,** or letting the prose index be the only one that holds them.
-- **Checking a quote by plain substring:** `55 N-m` is inside `155 N-m`.
-- **Leaving out an embedding model's prefix.** Several need one on queries, documents or both; its card says.
+- **Leaving out an embedding model's prefix,** which its card gives.
 
 ## Audit
 
@@ -146,7 +147,7 @@ Severity uses the standard's status words.
 
 - **The reason:** shop and office questions are full of codes, which embeddings blur, and a keyword index
   is one file with nothing to run. **Cost:** a question in other words finds nothing; letting the model
-  try several wordings wins some back. **Choose differently** when tests show it, or for text across languages.
+  try several wordings wins some back. **Choose differently** when tests show it.
 
 ### A code table, not a tokenizer setting
 
@@ -163,7 +164,7 @@ Severity uses the standard's status words.
 
 - **The reason:** in a human audit, 51.5% of sentences were fully supported (fact `ds-citations`), and legal
   tools sold as reliable still made things up 17% to 33% of the time (fact `ds-legal`). **Cost:** some right
-  answers are withheld. **Choose differently** for a brainstorm, where nobody acts on a figure.
+  answers are withheld. **Choose differently** where nobody acts on a figure.
 
 ## Facts
 
@@ -184,7 +185,7 @@ Checked 2026-12-26.
 | `ds-agent` | Text tools against a retriever | [Li et al., 2026](https://arxiv.org/pdf/2605.05242) | "improves accuracy from 69.0% to 80.0% (+11.0 points)" | 2026-12-26 | 2027-06-26 |
 | `ds-grep` | Matching against vectors | [Sen et al., 2026](https://arxiv.org/abs/2605.15184) | "grep generally yields higher accuracy than vector retrieval" | 2026-12-26 | 2027-06-26 |
 | `ds-rrf` | The constant 60 | [Cormack et al., 2009](https://cormack.uwaterloo.ca/cormacksigir09-rrf.pdf) | "k = 60 was near-optimal, but that the choice was not critical" | 2026-12-26 | 2027-12-26 |
-| `ds-reranker` | A reranker that lowered a score | [Qwen](https://huggingface.co/Qwen/Qwen3-Reranker-0.6B/raw/main/README.md) | "All scores are our runs based on the top-100 candidates" | 2026-12-26 | 2027-06-26 |
+| `ds-reranker` | A reranker that lowered a score | [Qwen](https://huggingface.co/Qwen/Qwen3-Reranker-0.6B/raw/main/README.md) | "Qwen3-Embedding-0.6B** \| 0.6B \| 61.82" and "BGE-reranker-v2-m3 \| 0.6B \| 57.03" | 2026-12-26 | 2027-06-26 |
 | `ds-vec` | Not stable yet | [sqlite-vec](https://raw.githubusercontent.com/asg017/sqlite-vec/main/README.md) | "is a pre-v1, so expect breaking changes!" | 2026-12-26 | 2027-06-26 |
 | `ds-pypdf` | pypdf 7.4.2, 2026-12-19 | [PyPI](https://pypi.org/pypi/pypdf/json) | "BSD-3-Clause" | 2026-12-26 | 2027-06-26 |
 | `ds-docling` | Docling 2.159.2, 2026-12-23 | [PyPI](https://pypi.org/pypi/docling/json) | "license":"MIT" | 2026-12-26 | 2027-06-26 |

@@ -46,10 +46,10 @@ its insulation or shield before it shows outside, and a broken shield looks like
 
 ### How many clean starts prove a fix
 
-If a fault came once in N starts, this many clean starts in a row leave a 10%, 5% or 1% chance that
-nothing was fixed and you were lucky:
+If a fault came once in N starts, this many clean starts in a row would come by luck
+only 10%, 5% or 1% of the time with nothing fixed:
 
-| Fault rate before | 90% sure | 95% sure | 99% sure |
+| Fault rate before | 90% | 95% | 99% |
 |---|---|---|---|
 | 1 in 20 | 45 | 59 | 90 |
 | 1 in 50 | 114 | 149 | 228 |
@@ -73,9 +73,11 @@ What Hypertherm asks for, in its 2006 bulletin and its current XPR guide:
 - **One bus bar on the table is the common, or star, point** (fact `mu-star`). Each cabinet has its own
   cable to it. A second bar on the gantry collects the gantry's parts, and one heavy cable joins it
   to the table's (fact `mu-gantry`). So a gantry isn't wrongly "daisy-chained" when it's wired that way.
+  **The ignition (high-frequency) console is the exception:** its cable runs straight to the table's bar (fact `mu-rhf`).
 - **Rails not welded to the table** are wired to it from both ends, by the shortest path.
 - **A ground rod within 6 m (20 ft)** (fact `mu-rod`), meeting local code.
-- **Under 1 ohm** is satisfactory for most (fact `mu-ohm`). Cable size differs by document: 4 AWG in the
+- **Under 1 ohm** is satisfactory for most (fact `mu-ohm`); the guide doesn't say between which points. Measure
+  the bonded joints, and leave the rod's resistance to earth to an electrician. Cable size differs by document: 4 AWG in the
   XPR guide. Use your model's.
 - **Copper or brass hardware;** only the studs welded to the table may be steel (fact `mu-hardware`).
 - **Copper braid at least ½ in wide** from the torch breakaway to the lifter (fact `mu-braid`).
@@ -127,17 +129,16 @@ found. Use your own downtime.
 
 Discharge capacitors, then test for dead: turning a machine off does neither (facts `mu-cap`,
 `mu-dead`). Hypertherm limits any work behind the power supply's covers to a qualified technician (fact
-`mu-qual`). What anyone trained on the machine can do: look, clean outside, tighten a ground joint
-with the power locked out, read counters and write the log.
+`mu-qual`). An operator can look, clean outside, read counters and write the log. Tightening a
+ground joint, with the power locked out, is for someone trained and authorized to lock out (fact `mu-authorized`).
 
 ## Mistakes
 
 - **Replacing three parts at once.** If it stops, you've learned nothing; if it doesn't, neither.
 - **"It's been fine since Tuesday."** Count starts, under the same conditions.
 - **Blaming the last part changed** for a fault that was there before it.
-- **Quoting a general interval,** such as "every six months", with no maker, model or hours behind it.
 - **Adding ground rods until the noise stops.** Check the joints and the star first.
-- **Telling an operator to open a power supply** to clean a contact, a common slip of AI assistants.
+- **Telling an operator to open a power supply** to clean a contact.
 
 ## Audit
 
@@ -155,13 +156,12 @@ with the power locked out, read counters and write the log.
 ### Logging before swapping
 
 **The reason:** a fault that comes and goes stops by itself for a while, so a swap in a quiet
-spell gets the credit. A log shows the pattern and the rate. No study was found that measures how much
-faster it is; it's reasoned practice. **Cost:** a line for each fault and a count of starts. **Choose
+spell gets the credit. It's reasoned practice: no study was found. **Cost:** a line for each fault and a count of starts. **Choose
 differently** when the fault is constant: then test and replace straight away.
 
 ### Proving by count
 
-**The reason:** the arithmetic turns "it seems better" into a number anyone can check. **Cost:** a rare
+**The reason:** "it seems better" becomes a number anyone can check. **Cost:** a rare
 fault needs hundreds of starts. **Choose differently** when you can trigger the fault at will; a few
 tries then settle it.
 
@@ -181,6 +181,7 @@ rubber: keep the maker's calendar limit too.
 | `mu-flex` | Bending breaks shields | [igus](https://www.igus.com/_wpck/pdf/US_en/TechTalk-6-Common-Cable-Failure-Modes.pdf) | "breaks and abrasions due to continuous bending" | 2026-12-26 | 2027-12-26 |
 | `mu-star` | The table is the star point | [Hypertherm 805400](https://www.hypertherm.com/Download?fileId=HYP103900&zip=False) | "must have a separate ground cable to the common (star) point on the table" | 2026-12-26 | 2027-12-26 |
 | `mu-gantry` | Gantry bar, then one heavy cable | [Hypertherm XPR guide](https://xnet.hypertherm.com/docs/en/XPR_PMP_Guide/iap1699399529180.html) | "A single heavy cable then connects the gantry ground bus to the table ground bus." | 2026-12-26 | 2027-12-26 |
+| `mu-rhf` | The ignition console's own cable | [Hypertherm XPR guide](https://xnet.hypertherm.com/docs/en/XPR_PMP_Guide/iap1699399529180.html) | "must each run separately to the table ground bus" | 2026-12-26 | 2027-12-26 |
 | `mu-rod` | Rod within 6 m | [Hypertherm 805400](https://www.hypertherm.com/Download?fileId=HYP103900&zip=False) | "must be installed within 6m (20 feet) of the table" | 2026-12-26 | 2027-12-26 |
 | `mu-ohm` | Under 1 ohm | [Hypertherm XPR guide](https://xnet.hypertherm.com/docs/en/XPR_PMP_Guide/iap1699399529180.html) | "under 1 ohm resistance is satisfactory for most applications" | 2026-12-26 | 2027-12-26 |
 | `mu-hardware` | Brass or copper | [Hypertherm 805400](https://www.hypertherm.com/Download?fileId=HYP103900&zip=False) | "Under no circumstances should aluminum or steel hardware be used." | 2026-12-26 | 2027-12-26 |
@@ -189,12 +190,13 @@ rubber: keep the maker's calendar limit too.
 | `mu-earth` | Earth won't trip a breaker | [Mike Holt on NEC 250.54](https://www.mikeholt.com/files/PDF/23_BG_250.54.pdf) | "very little fault current returns to the source" | 2026-12-26 | 2027-12-26 |
 | `mu-random` | Most failures are random | [NASA guide](https://www.nasa.gov/wp-content/uploads/2023/06/nasa-rcmguide.pdf) | "random failures are between 77 and 92 percent of the total failures" | 2026-12-26 | 2028-12-26 |
 | `mu-overhaul` | Overhaul can add failures | [NASA guide](https://www.nasa.gov/wp-content/uploads/2023/06/nasa-rcmguide.pdf) | "scheduled overhaul increases the overall failure rate" | 2026-12-26 | 2028-12-26 |
-| `mu-three` | Three checks in the window | [NASA guide](https://www.nasa.gov/wp-content/uploads/2023/06/nasa-rcmguide.pdf) | "At least three maintenance tasks should be performed between" | 2026-12-26 | 2028-12-26 |
+| `mu-three` | Three checks in the window | [NASA guide](https://www.nasa.gov/wp-content/uploads/2023/06/nasa-rcmguide.pdf) | "three monitoring intervals before the anticipated" | 2026-12-26 | 2028-12-26 |
 | `mu-shift` | One shift assumed | [Cincinnati EM-560](https://wwwassets.e-ci.com/PDF/Preinstallation/Press-Brakes/em-560-n-06-14-osmm-90-350-proform-plus.pdf) | "BASED ON ONE SHIFT AND NORMAL PRESS BRAKE OPERATION" | 2026-12-26 | 2027-12-26 |
 | `mu-comp` | Hours or months, whichever first | [Sullair manual](https://www.sullair.com/sites/default/files/support/products/manuals/02250231-030%28r12%29.pdf) | "After 2000 hours of normal operation, or at a minimum every six months" | 2026-12-26 | 2027-12-26 |
 | `mu-arc` | Arc hours are the best basis | [Hypertherm XPR guide](https://xnet.hypertherm.com/docs/en/XPR_PMP_Guide/jaa1695735143553.html) | "The use of arc hours is the most accurate method" | 2026-12-26 | 2027-12-26 |
 | `mu-500` | 500 hours a shift a year | [Hypertherm XPR guide](https://xnet.hypertherm.com/docs/en/XPR_PMP_Guide/jaa1695735143553.html) | "Number of shifts per day Number of arc hours per year 1 500 2 1,000 3 1,500" | 2026-12-26 | 2027-12-26 |
 | `mu-qual` | Covers off: qualified only | [Hypertherm XPR guide](https://xnet.hypertherm.com/docs/en/XPR_PMP_Guide/jaa1695735143553.html) | "must be done by a qualified technician" | 2026-12-26 | 2027-12-26 |
+| `mu-authorized` | Who may lock out | [29 CFR 1910.147](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147) | "performed only by the authorized employees who are performing the servicing or maintenance" | 2026-12-26 | 2027-12-26 |
 | `mu-doe` | 12% to 18% saved | [DOE guide, chapter 5](https://www1.eere.energy.gov/femp/pdfs/om_5.pdf) | "Studies indicate that this savings can amount to as much as 12% to 18% on the average." | 2026-12-26 | 2028-12-26 |
 
 ## Sources

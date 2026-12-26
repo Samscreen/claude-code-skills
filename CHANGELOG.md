@@ -6,8 +6,45 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.79] - 2026-12-26
+
+### Security
+
+- `document-search`'s `on_page` accepted a quote cut from a longer value when the page used a real minus sign or an en
+  dash: `5 °C` passed on `−5 °C`, and `55 N·m` on `10–55 N·m`. `unsupported` passed a wrong part number whose digits matched.
+  Both now refuse, and the module says that units and signs still need a person's eye.
+
+### Fixed
+
+- `machine-safety`: cutting and welding rules, and belts and shafts, now stand beside the general machine guarding rule;
+  the three ways electrical equipment counts as approved; a CE mark isn't one; noise controls start above 90 dBA.
+- `fasteners-and-finishes`: a joint whose fatigue load reverses needs a slip-critical joint, not only pretension.
+- `cutting-process-settings`: preheat for Hardox 550 and 600, the ceiling on furnace postheat, and the 60 minutes counted
+  from the start of the cut.
+- `machine-upkeep`: the ignition console's ground cable runs straight to the table's bar; only someone authorized to lock
+  out tightens a ground joint; and the clean-start table says what its percentages mean.
+- `video-and-data-discs`: the disc check compared nothing without `-md5 on`, and still succeeded on a damaged image.
+  Writing now starts with a dry run, since it replaces what a rewritable disc holds.
+- `optical-drives`: the Quiet Mode command is the one its source publishes, with the bytes that leave the speed limit off.
+- `drive_baseline.py` waits for a newly loaded disc, leaves the spin-up out of `--watch`, and makes its folder before the
+  tests, so results aren't lost.
+- `compare_reads.py` refuses a file that isn't CD audio instead of converting it, and names the seconds of a mix that matches.
+- `audio-cd-ripping`: CTDB leaves out the disc's first and last ten frames, and can fail to repair five scattered sectors.
+- `document_index.py` refuses a revision with no pages, can add an old one without retiring the current one, and finds a
+  code in a heading.
+- `checking-and-deciding`: the quote check no longer misses a quote that crosses a link or bold text.
+- `payment-fraud-and-insurance`'s policy is a numbered list again.
+- `email-authentication` asks for 2048-bit DKIM keys; `shop-floor-network` covers controls that can't sign SMB;
+  `microsoft-365-admin` and `people-leaving` have smaller corrections.
+- `epicor-data-and-reports` covers the maintenance track, and `epicor-engineering-data`'s revision query leaves out
+  finished jobs.
+- `skillcheck --verify` reads compressed answers, and no longer takes a robot check or a mislabeled PDF for a page.
+- The release workflow finishes a draft left by a failed run, and leaves a published page alone, which is immutable.
+- `docs/withdrawing-a-skill.md` lists the two steps whose absence failed CI.
+
 ### Changed
 
+- `skillcheck --outdated` says when a release's date wasn't read, so nobody skips the waiting period.
 - `AGENTS.md` says where a merge ships: accounts that added this repository, while an organization's copy moves with
   its pins.
 

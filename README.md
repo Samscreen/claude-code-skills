@@ -181,9 +181,9 @@ ones nothing checks.
    `CHANGELOG.md`. Its merge is what reaches Claude Code plugin installs, which take `main` once
    the version changes; the release that follows reaches cloud sessions with the hook.
 2. Before the release, a session runs mutation testing on `src/skillcheck/core/`, as the owner
-   decided on 2026-11-16. Each mutant that survives gets a test that kills it, or a line in
-   `docs/decisions.md` saying why it changes nothing that matters. That run's entry says how it
-   was set up, for the next one.
+   decided on 2026-11-16, unless nothing there has changed since the last run. Each mutant that
+   survives gets a test that kills it, or a line in `docs/decisions.md` saying why it changes
+   nothing that matters. That run's entry says how it was set up, for the next one.
 3. Once the pull request merges and CI passes on `main`, run the Release workflow from the
    Actions tab, with the version and the merge commit's full SHA.
 4. After each release of the standard, and at least every three months, a session re-checks

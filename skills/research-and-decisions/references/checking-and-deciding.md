@@ -32,7 +32,8 @@ it is `ai-code-review`.
    conditions and who paid: sponsored studies lean toward the sponsor even when their methods pass
    the usual checks (fact `res-sponsor`).
 8. **Follow a citation to its first source.** Several pages repeating one number are one source.
-   Even in medical journals, a sixth of citations don't support the claim (fact `res-quote-error`).
+   Even in medical journals, a sixth of citations misstate their source, about half of them seriously (fact
+   `res-quote-error`).
 9. **For a study, ask five things:** what was measured, on whom, how big the effect is in plain
    units, how wide its range is, and whether anyone repeated it. Look the paper up for a
    retraction, since papers that cite a retracted one almost never say so (fact `res-retracted`).
@@ -63,20 +64,25 @@ it is `ai-code-review`.
 import html
 import re
 
+BLOCK = r"(?i)</?(?:p|div|br|li|[uod]l|d[td]|t[rdh]|table|h[1-6]|section|article|pre|blockquote)\b[^>]*>"
+
 
 def plain(text: str) -> str:
     """Visible text: no tags, plain quotes, single spaces, lower case."""
     text = re.sub(r"(?s)<(script|style)\b.*?</\1>", " ", text)
-    text = html.unescape(re.sub(r"<[^>]+>", " ", text))
+    text = re.sub(BLOCK, " ", text)  # a space where a block starts, and none inside a word
+    text = html.unescape(re.sub(r"<[^>]+>", "", text))
     text = text.translate(str.maketrans("\u201c\u201d\u2018\u2019\u00a0", "\"\"'' "))
     return " ".join(text.split()).casefold()
 
 
 def quoted(page: str, quote: str) -> bool | None:
-    """True or False, or None when the page is empty and proves nothing."""
-    body = plain(page)
-    return plain(quote) in body if body else None
+    """True or False, or None when the page or the quote is empty and proves nothing."""
+    body, wanted = plain(page), plain(quote)
+    return wanted in body if body and wanted else None
 ```
+
+    False means look: a page that asks whether you're a robot gives it too.
 
 ### Deciding
 
@@ -122,11 +128,11 @@ Severity uses the standard's status words.
 
 | Check | What to look for | Severity | Fix |
 |---|---|---|---|
-| No decision named | A report that doesn't say what it's for | `DRIFT` | Rule 1 |
+| No decision named | A report that doesn't say what it's for | `GAP` | Rule 1 |
 | Unopened sources | A claim with a link nobody has read against it | `BLOCKER` where money, safety or law rests on it, else `GAP` | Rules 4 and 5 |
 | One source counted as many | Pages that all trace to one press release or paper | `GAP` | Rule 8 |
 | Vendor claim stated as fact | A maker's figure with no "the maker says" and no test | `GAP` | Rule 7 |
-| Old facts | A price, version, rule or edition with no date checked | `DRIFT` | Rule 26 |
+| Old facts | A price, version, rule or edition with no date checked | `GAP` | Rule 26 |
 | Conflict smoothed over | An average, or one side given alone | `GAP` | Rules 11 and 12 |
 | No way back | A choice that can't be undone, made without a trial or a written reason | `GAP` | Rules 17 and 21 |
 | Too much process | Weeks of study for a choice that costs nothing to reverse | `OVER` | Rule 22 |
@@ -139,7 +145,7 @@ Severity uses the standard's status words.
 - **The reason:** links work and pages are on the subject far more often than they support the
   claim. Across 14 models, the best kept links above 94% and accuracy between 39% and 77% (fact
   `res-link-not-support`). In medical answers, half to nine tenths weren't fully supported (fact
-  `res-medical`). We saw the same: in 23 reports this library took in on 24 to 26 December 2026,
+  `res-medical`). We saw the same: in the first 23 reports this library took in from 24 December 2026,
   sources contradicted 102 of the 494 rows we checked, though we chose which to check.
 - **What others do:** fact checkers look outside the page first (fact `res-lateral`). Expertise
   alone isn't enough: specialists checking such reports unaided were right 61% of the time (fact

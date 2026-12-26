@@ -36,7 +36,8 @@ The `spring-wire` module holds hydrogen in wire; `plate-and-sheet-forming` and
    (fact `fin-turns`).
 8. **Under vibration, stop the slip.** Nuts unscrew when the joint slides sideways (fact
    `fin-slip`). Add preload, more or larger bolts, a longer grip, flat clean faces, close holes.
-   Pretension joints under load reversal or fatigue (fact `fin-turns`). Then add adhesive, a
+   In structural joints, pretension for load reversal, or fatigue that doesn't reverse; fatigue
+   that reverses needs a slip-critical joint (fact `fin-slip-critical`). Then add adhesive, a
    prevailing-torque nut or wedge washers; a split washer doesn't lock (fact `fin-preload`).
 9. **Recheck wear and liner bolts after the first day** (fact `screen-retension-day`): faces bed
    in, and paint or thick zinc in the grip creeps.
@@ -101,7 +102,6 @@ Severity uses the standard's status words.
 
 - **The advice:** design against slip, tighten by a method with known scatter, then lock.
 - **The reason:** friction under the clamp stops the sideways motion that turns a nut.
-- **What others do:** fit lock washers by habit.
 - **What it costs:** marking and a recheck.
 - **When to choose differently:** light covers, where a nylon-insert nut is enough.
 
@@ -110,16 +110,11 @@ Severity uses the standard's status words.
 - **The advice:** keep A490 out of zinc baths, and get agreement above 33 HRC.
 - **The reason:** acid and plating charge steel with hydrogen, and hard steel under load cracks
   later without warning.
-- **What others do:** galvanize 10.9 routinely, with controlled heat treatment.
-- **What it costs:** another coater.
 - **When to choose differently:** A325 and Grade 5 can be hot-dipped.
 
 ### Vents on the drawing
 
-- **The advice:** draw the vent and drain holes.
 - **The reason:** trapped water flashes to steam in the bath.
-- **What others do:** let the galvanizer burn them wherever is handy.
-- **What it costs:** plugging them later.
 - **When to choose differently:** never for a closed space.
 
 ## Facts
@@ -129,7 +124,8 @@ Makers' and vendors' figures are labeled. Checked 2026-12-26.
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|
 | `fin-a490-zinc` | No hot-dip or mechanical zinc on Group 150 (A490); overtapped nuts only A563 DH, DH3 or A194 2H | [RCSC](https://boltcouncil.org/files/2025RCSCSpecification.pdf) | Checked by hand, 2026-12-26: “Hot-dip galvanizing is not permitted for Group 150 heavy hex bolts” | 2026-12-26 | 2027-12-26 |
-| `fin-turns` | Pretension under load reversal or fatigue. Turn from snug, faces square: 1/3 to 4 diameters long, 1/2 to 8, 2/3 to 12; +60°, −0 | [RCSC](https://boltcouncil.org/files/2025RCSCSpecification.pdf) | Checked by hand, 2026-12-26: “tolerance is plus 60 degrees” | 2026-12-26 | 2027-12-26 |
+| `fin-turns` | Turn from snug, faces square: 1/3 to 4 diameters long, 1/2 to 8, 2/3 to 12; +60°, −0 | [RCSC](https://boltcouncil.org/files/2025RCSCSpecification.pdf) | Checked by hand, 2026-12-26: “tolerance is plus 60 degrees” | 2026-12-26 | 2027-12-26 |
+| `fin-slip-critical` | Slip-critical for fatigue that reverses; pretension otherwise | [RCSC 4.2, 4.3](https://boltcouncil.org/files/2025RCSCSpecification.pdf) | Checked by hand, 2026-12-26: “fatigue load with reversal of the loading direction” | 2026-12-26 | 2027-12-26 |
 | `fin-he-39hrc` | Risk climbs above 39 HRC (380 HV). Bake those zinc-plated parts 8 to 24 h at 375 to 430 °F (190 to 220 °C) | [IFI](https://indfast.org/wp-content/uploads/2022/11/1.-Review-Paper-Hydrogen-Embrittlement-in-Fasteners-Brahimi-2014.pdf) | Checked by hand, 2026-12-26: “for 4 hours is insufficient and leads to occasional failures” | 2026-12-26 | 2027-12-26 |
 | `fin-preload` | Preload accuracy: feel ±35 %, torque wrench ±25 %, turn of nut ±15 %. A split washer goes flat | [NASA](https://ntrs.nasa.gov/api/citations/19900009424/downloads/19900009424.pdf) | Checked by hand, 2026-12-26: “useless for locking” | 2026-12-26 | 2027-12-26 |
 | `fin-vent` | Trapped liquid can pass 3,600 psi (25 MPa). Lap vents, steel to 1/2 in: 3/8 in hole from 16 in², 1/2 in from 64 in² | [AGA](https://galvanizeit.org/design-and-fabrication/fabrication-considerations/overlapped-surfaces1) | "can create internal pressures greater than 3600 psi (25 MPa)" | 2026-12-26 | 2027-12-26 |
