@@ -1,6 +1,6 @@
 ---
 name: operations
-description: "Windows Server, Active Directory, Microsoft 365, Linux, Docker, Kubernetes, AWS, Azure, Google Cloud, Terraform, networks, backups, a leaver's accounts, logs, crash dumps. Read it before administering or fixing them, and before any question on them."
+description: "Windows Server, Active Directory, Microsoft 365, email authentication, payment fraud, in-house web tools, shop machines, Linux, Docker, Kubernetes, AWS, Azure, Terraform, networks, backups, leavers, logs. Read it before work or a question on any."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-26"
@@ -12,7 +12,9 @@ metadata:
 
 How to run, troubleshoot and harden the systems code runs on: Windows Server and Active Directory,
 Linux hosts, containers and Kubernetes, cloud accounts and the Terraform or OpenTofu that builds
-them, and the networks between them. Scripting itself is `coding`'s `powershell-scripts` and
+them, and the networks between them. It also covers what a small company's IT is asked for: email
+that can't be faked, payment fraud and cyber insurance, a web tool kept running on one PC, and the
+old Windows computers inside shop machines. Scripting itself is `coding`'s `powershell-scripts` and
 `bash-coding`, with their security modules; deploying from CI is `git-workflows`' `ci-cd`;
 application security is `security`. Reading logs and crash dumps is `log-analysis`, here; what a
 program should log is `coding`'s `logging-and-observability`. Bicep, Pulumi and the AWS CDK aren't
@@ -45,11 +47,15 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`active-directory-security`](references/active-directory-security.md) | How computers and services sign in to a Windows domain: NTLM signing before May 2027, LDAP signing and channel binding, mapping certificates to accounts, AD CS templates, and gMSA or dMSA service accounts |
 | [`windows-server-upgrades`](references/windows-server-upgrades.md) | Getting off Windows Server 2016 or older: in place, a new server or migration, which version jumps and roles are allowed, replacing domain controllers, and what Extended Security Updates cost |
 | [`microsoft-365-admin`](references/microsoft-365-admin.md) | Microsoft 365 and Entra ID for a small company: the first settings and the license each needs, emergency accounts, security defaults or Conditional Access, the audit log, mail forwarding, app consent, sharing, Intune, BitLocker keys and LAPS |
+| [`internal-tools-on-windows`](references/internal-tools-on-windows.md) | Keeping a small in-house web app running on a Windows machine: a service or IIS, Windows sign-in, HTTPS, health checks and alerts, updates and going back, SQLite backups, and the handover page |
+| [`email-authentication`](references/email-authentication.md) | Mail that arrives and can't be faked: SPF, DKIM and DMARC, moving to reject, mail in junk or refused, scanners and apps that send, and moving DNS or mail host |
+| [`payment-fraud-and-insurance`](references/payment-fraud-and-insurance.md) | Money sent to a thief and the first hour after, changed bank details, fake invoices, payroll diversion, what a bank can recall, and cyber insurance forms and claims |
 | [`people-leaving`](references/people-leaving.md) | When a person leaves: the order for disabling accounts across Active Directory and Entra ID, how long each step takes, what stays signed in, their mailbox, files and devices, and a leaver who was the administrator |
 | [`backup-and-recovery`](references/backup-and-recovery.md) | Backups that restore: a copy out of an attacker's reach, what to back up in Microsoft 365, Active Directory and SQL Server, restore tests, recovery targets, and the first day of ransomware |
 | [`linux`](references/linux.md) | Linux hosts across distributions: support windows, troubleshooting in order, systemd units and the journal, updates, SSH and sudo, SELinux and AppArmor, disk full, time sync, and backups |
 | [`docker-containers`](references/docker-containers.md) | Dockerfiles, Compose files and images: multi-stage builds, pinned bases, no secrets in layers, non-root and read-only containers, health checks, registries, signing and scanning, and debugging |
 | [`networking-security`](references/networking-security.md) | Networks for an office or home: default-deny firewalls applied safely, VLAN segmentation, IDS, WireGuard and other VPNs, WPA3 Wi-Fi, encrypted DNS, exposing services, and packet capture |
+| [`shop-floor-network`](references/shop-floor-network.md) | Machine controllers and cutting-table PCs on old Windows: when each edition ends, their own network, getting programs to them without USB or SMBv1, vendor remote access, backups that restore, and 911 on shop phones |
 | [`log-analysis`](references/log-analysis.md) | Reading logs as evidence: Windows event logs and `.evtx` triage, crash dumps and blue screens, the systemd journal and kernel log, IIS, JSON and CSV logs, time zones and clock skew across hosts, and reporting findings |
 | [`cloud`](references/cloud.md) | AWS, Azure and Google Cloud accounts: signing in without long-lived keys, what each logs by default and what it doesn't, encryption defaults, budgets that don't stop spending, the vendors' baselines and CIS Foundations, and what a small team turns on first |
 | [`infrastructure-as-code`](references/infrastructure-as-code.md) | Terraform and OpenTofu: state as a secret, ephemeral values and write-only arguments, OpenTofu state encryption, remote state and locking, `terraform test` and `tofu test`, TFLint, Checkov, Trivy and Conftest pinned by digest, and the two licenses |

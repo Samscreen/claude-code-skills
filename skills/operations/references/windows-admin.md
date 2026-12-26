@@ -5,11 +5,11 @@ Directory admin tiers, LAPS, Group Policy changes, DNS and DHCP, AD CS, shares a
 after WSUS, hotpatching, baselines, Credential Guard, the firewall, Remoting and JEA.
 
 Writing the scripts is `coding`'s `powershell-scripts`, and credentials and input in them
-`powershell-security`. Signing, certificates and service accounts are
-`active-directory-security`; leaving an old version is `windows-server-upgrades`. Closing a
-leaver's account is `people-leaving`, backing up a domain controller `backup-and-recovery`, and
-Entra ID, Intune and Windows PCs `microsoft-365-admin`. Network firewalls and segmentation are
-`networking-security`. Event logs and crash dumps belong to `log-analysis`.
+`powershell-security`. Signing, certificates and service accounts are `active-directory-security`;
+leaving an old version is `windows-server-upgrades`. Closing a leaver's account is `people-leaving`,
+backing up a domain controller `backup-and-recovery`, and Entra ID, Intune and Windows PCs
+`microsoft-365-admin`. Network firewalls and segmentation are `networking-security`, and machine
+controllers `shop-floor-network`. Event logs and crash dumps belong to `log-analysis`.
 
 ## Rules
 
@@ -84,7 +84,7 @@ Severity uses the standard's status words.
 | Unmanaged local Administrator passwords | Computers with no Windows LAPS password in AD | `GAP` | A Windows LAPS policy per OU |
 | Service accounts in Protected Users | Members with an SPN, or computer objects | `DRIFT` | Remove them; use a group managed service account |
 | Dangerous certificate templates | Defender for Identity's AD CS assessments, or each template's EKUs, subject and ACL | `BLOCKER` for ESC1 or ESC4 | Turn off "Supply in the request", narrow the ACL, or unpublish |
-| SMB signing off or SMBv1 on | The checks above, on every server | `DRIFT` | Signing on; SMBv1 removed |
+| SMB signing off or SMBv1 on | The checks above, on every server but a transfer PC kept for an old machine (`shop-floor-network`) | `DRIFT` | Signing on; SMBv1 removed |
 | No recorded update path, or WSUS on WID | Each server's update source; the WSUS database | `GAP` | Record the path; plan off WID (fact `win-wsus`) |
 | No baseline, or drift from it | Policy Analyzer, or OSConfig on 2025 | `GAP` | The baseline for each role (fact `win-baselines`) |
 | Firewall off in a profile | `Get-NetFirewallProfile` | `DRIFT` | On by Group Policy, with rules per role |
