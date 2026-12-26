@@ -92,7 +92,8 @@ Each says what fails when it's broken. One that names nothing is advice: nothing
   for, `.claude/`, `AGENTS.md`, `CLAUDE.md` and workflows included, and Dependabot's once tested
   together on `main`; it asks the owner only when it must ("i shouldnt have to unless absolutely
   necessary", 2026-12-03). Only the owner merges a change to these merge rules, here and in the
-  steward's *Merging*. A merge ships. Nothing checks it.
+  steward's *Merging*. A merge reaches accounts that added this repository to claude.ai; an
+  organization's copy moves with its pins. Nothing checks it.
 - **A pull request that waits for the owner leaves `CHANGELOG.md` and `docs/decisions.md` alone,**
   because every merge edits their first lines and puts it in conflict. Its entries go in its
   description, and the session that merges it commits them to its branch last, once the owner has
