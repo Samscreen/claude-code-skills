@@ -54,6 +54,8 @@ headings, visible focus, contrast, target size). Contrast math is `visual-theme`
   `a11y-wcag-criteria`).
 - **Sign-in:** no recall or puzzle without another way; allow paste and password managers
   (fact `a11y-wcag-auth`).
+- **Status messages,** such as "3 files copied", are announced without taking focus (fact
+  `a11y-status`): `role="status"`, or `role="alert"` where it can't wait.
 - **Contrast:** text 4.5:1, large text and controls 3:1 (facts `web-wcag-contrast`,
   `web-wcag-nontext`), never rounded (fact `vt-contrast-threshold`), never color alone (fact
   `vt-wcag-color`). Under forced colors (fact `vt-forced-colors`) or a Windows contrast theme,
@@ -81,15 +83,13 @@ Qt maps its widgets onto each; a custom-painted widget is silent until it expose
 - **Manual:** keyboard only, 200% zoom, a 320 px window, a contrast theme, reduced motion.
 - **Screen readers:** JAWS and NVDA lead on desktops, VoiceOver on phones (fact
   `a11y-sr-survey`): run the main tasks in each your users have. Sessions with disabled users
-  run as `gui-testing` describes.
+  run as `testing-with-people` describes.
 - **Documents:** in Word, heading styles, alt text and header rows (fact `wd-a11y`), the
   Accessibility Checker, then a tagged PDF (fact `a11y-word-pdf`). PDF/UA-1 or PDF/UA-2 alone
   doesn't make a PDF accessible (fact `a11y-pdfua`): read it in a screen reader.
 
 ## Mistakes
 
-- **ADA Title II dates quoted as 2026 and 2027:** an interim rule moved both a year.
-- **WCAG 3.0 cited as the standard.**
 - **"Lighthouse 100" or "axe clean" reported as accessible.**
 - **`role="button"` on a `<div>` with no keys;** paste blocked on a password field.
 - **A custom-painted control with no role or name;** one screen reader for every platform.
@@ -109,7 +109,7 @@ Severity uses the standard's status words.
 | Desktop names | Custom widgets nameless in the inspector | `GAP` | Facts `a11y-uia`, `a11y-atspi`, `a11y-qt` |
 | No checker in CI | No axe or equivalent in browser tests | `GAP` | Fact `a11y-axe` |
 | No manual pass | No keyboard, zoom, theme or reader pass on record | `UNVERIFIABLE-HERE` from code | Run it |
-| Documents | No tags, alt text or header rows | `GAP` | Facts `a11y-word-pdf`, `a11y-pdfua` |
+| Documents | No tags, alt text or header rows | `GAP` | Fact `a11y-word-pdf` |
 
 ## Why
 
@@ -127,7 +127,7 @@ Severity uses the standard's status words.
   changes what a reader is told (fact `a11y-first-rule`). Tools can't check everything (fact
   `a11y-tools-limit`), axe's own figure is 57% of issues by count (fact `a11y-axe`), and
   readers differ (fact `a11y-apg-test`).
-- **What it costs:** less freedom of look; manual passes each release; readers' licenses.
+- **What it costs:** manual passes each release, and readers' licenses.
 - **When to choose differently:** where nothing native exists, the APG pattern, tested; an
   internal tool may stop at the checker and a keyboard pass until a user needs more.
 
@@ -135,9 +135,8 @@ Severity uses the standard's status words.
 
 - **The reason:** people who can't use a mouse, and their readers, switches and voice control,
   reach a program through its keyboard and accessibility tree (our reasoning). A contrast
-  theme or reduced motion is a need, vestibular disorders among them (fact `web-media-prefs`).
+  theme or reduced motion is a need (fact `web-media-prefs`).
   A PDF's tags are what a reader moves through.
-- **What it costs:** a test per setting, and structure kept in the source document.
 
 ### Dated law, no verdicts
 
@@ -153,6 +152,7 @@ Each named elsewhere by its ID.
 | `a11y-iso40500` | ISO/IEC 40500:2025 is WCAG 2.2; so is EN 301 549 of 2026 | [WAI](https://www.w3.org/WAI/standards-guidelines/wcag/) | "exactly the same as the October 2023 version" and "The 2026 version of EN 301 549 uses WCAG 2.2." | 2026-12-05 | 2027-06-05 |
 | `a11y-wcag22-new` | 2.2 added nine criteria, removed 4.1.1 | [WCAG 2.2](https://www.w3.org/TR/WCAG22/) | "3.3.7 Redundant Entry (A)" and "2.4.13 Focus Appearance (AAA)" and "has removed one success criterion, 4.1.1 Parsing" | 2026-12-05 | 2027-12-05 |
 | `a11y-wcag-criteria` | 2.1.1, 2.1.2, 2.5.7, 1.4.4, 1.4.10, 2.4.13 | [WCAG 2.2](https://www.w3.org/TR/WCAG22/) | "operable through a keyboard interface" and "a single pointer without dragging" and "up to 200 percent" and "320 CSS pixels" and "a 2 CSS pixel thick perimeter" | 2026-12-05 | 2027-12-05 |
+| `a11y-status` | 4.1.3 (AA): status messages reach assistive technology without focus | [WCAG](https://www.w3.org/TR/WCAG22/) | "presented to the user by assistive technologies without receiving focus" | 2026-12-26 | 2027-12-26 |
 | `a11y-wcag-auth` | 3.3.8; password managers meet it | [WCAG 2.2](https://www.w3.org/TR/WCAG22/), [Understanding](https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html) | "remembering a password or solving a puzzle" and "support for password entry by password managers" | 2026-12-05 | 2027-12-05 |
 | `a11y-wcag3` | WCAG 3.0 is a draft | [WCAG 3.0](https://www.w3.org/TR/wcag-3.0/) | "W3C Working Draft 10 September 2026" and "a work in progress" | 2026-12-05 | 2027-03-05 |
 | `a11y-wcag2ict` | WCAG2ICT, an informative Note | [WCAG2ICT](https://www.w3.org/TR/wcag2ict-22/) | "W3C Group Note 11 December 2025" and "non-web documents and software" | 2026-12-05 | 2027-06-05 |

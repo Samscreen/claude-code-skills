@@ -1,14 +1,15 @@
 # Documentation
 
 Read this for organizing a project's documentation beyond its README: which kind of page to
-write, whether to build a docs site and with what, diagrams kept as text, when to split a
-document, reference generated from code, checks that keep docs true to the code, and docs in a
-pull request.
+write, whether to build a docs site and with what, diagrams kept as text, reference generated from
+code, checks that keep docs true to the code, a citation file, and docs in a pull request.
 
-It covers the documents as a set. How the prose reads and records are `writing-style`; a README's
-sections and generated sections, `markdown-format`; the Vale check, `prose-check`. A pull request's
-description is git-workflows'; a context file's content, agent-engineering's agent-context-files,
-and its budget, project-bootstrap-and-audit's.
+It covers the documents as a set. How long a page should be, splitting one, what agents read and
+docs an AI wrote are `docs-for-people-and-agents`. How the prose reads and records are
+`writing-style`; a README's sections and generated sections, `markdown-format`; the Vale check,
+`prose-check`; structure and link checks, `markdown-linting`. A decision record's form is
+architecture's architecture-and-design; a pull request's description, git-workflows'; a context
+file's content, agent-engineering's agent-context-files.
 
 ## Rules
 
@@ -27,7 +28,7 @@ and its budget, project-bootstrap-and-audit's.
    it (fact `docs-github-diagrams`).
 8. **Build a docs site only when Markdown in `docs/` no longer serves,** choosing the tool by
    ecosystem and support window.
-9. **Split a document by reader and topic, within the standard's budgets.**
+9. **Split a document by reader and topic, not at a length** (`docs-for-people-and-agents`).
 10. **Change the docs in the same pull request as the behavior they describe.**
 
 ### The four kinds
@@ -68,27 +69,23 @@ repositories. Where a site is needed, for search, versions or API reference:
   default layout, 13 with a new theme and curve, and ELK, math, icons and HTML labels moved to
   plugins. Review each before upgrading a site, or set the old defaults in its config.
 
-### Size and splitting
-
-The standard rules on size: *File governance*, under *Budgets*; dimension 4's split recipe; and
-*Merge, delete, leave alone*. Follow them there. For any document:
-
-- **Split by topic and kind,** never into parts 1, 2 and 3 of one topic.
-- **Move a section whole,** deleting it from the old file in the same commit.
-- **For a document an agent reads, one index links each part directly,** and a long part opens
-  with a table of contents. Agents may preview files partly, and miss the end of a chain
-  (fact `docs-skill-toc`).
-- **A new file names the homes it considered,** as *File governance* requires.
-
 ### Checking docs against the code
 
 - **Examples run as tests:** Python's `doctest` (fact `docs-doctest`), Rust's doc tests (fact
   `docs-rustdoc-tests`), or a job that extracts each fenced block and runs it, as this
   repository's `skillcheck --examples` does.
-- **Links:** Sphinx's `linkcheck` builder (fact `docs-linkcheck`) or lychee. External links
-  run on a schedule, since another site's outage fails a run that changed nothing.
+- **Links:** Sphinx's `linkcheck` builder (fact `docs-linkcheck`), or lychee as
+  `markdown-linting` runs it. External links run on a schedule, since another site's outage fails
+  a run that changed nothing.
 - **Generated sections are rebuilt in CI and compared,** as this repository's `--bom-check`
   does for its dependency map.
+
+### A citation file
+
+A project that papers cite carries a `CITATION.cff` at its root: authors, title, version and date.
+GitHub then links to it from the repository's page (fact `docs-citation`). Where a paper is what
+to cite, name it under `preferred-citation`. The version goes stale like any copy, so the release
+job writes it. A project nobody cites doesn't need one.
 
 ## Mistakes
 
@@ -157,13 +154,6 @@ builds its API reference; a tool past its support leaves security fixes to you. 
 differently:** an existing MkDocs site keeps working after Material's end of life, and moves
 when a fix it needs won't come.
 
-### Splitting
-
-A reader finds a topic by its name, and a file holding one topic is changed whole. Agents may read
-long files partly, so an index with direct links beats a chain (fact `docs-skill-toc`).
-**Cost:** more files and links. **Choose differently:** a reference read in ranges, such as the
-standard itself, can stay one file.
-
 ### Docs in the same pull request
 
 A reviewer checks the docs against the change while both are in view. Django asks it of every
@@ -182,7 +172,7 @@ Versions, dates and practices, each named elsewhere by its ID.
 | `docs-mermaid-12` | Mermaid is at 13.0.0: new default theme and curve, some features now plugins; 12.0.0 changed the default layout | [Changelog](https://raw.githubusercontent.com/mermaid-js/mermaid/develop/packages/mermaid/CHANGELOG.md), [Migrating to 13](https://mermaid.js.org/config/migration.html), [12.3.0](https://raw.githubusercontent.com/mermaid-js/mermaid/mermaid@12.3.0/packages/mermaid/CHANGELOG.md) | "## 13.0.0" and "Default changes from basis to rounded" and "default and dark are new themes in v13" and "whose plugin is not registered" and "are now laid out by ELK instead of dagre" | 2026-12-24 | 2027-03-24 |
 | `docs-mkdocs` | MkDocs' latest release is 1.6.1, of 2024-08-30 | [MkDocs release notes](https://www.mkdocs.org/about/release-notes/) | "Version 1.6.1 (2024-08-30)" | 2026-11-11 | 2027-02-11 |
 | `docs-material-eol` | Material for MkDocs, at 9.8.1, is in maintenance and reaches end of life on 2027-05-05 | [Material changelog](https://squidfunk.github.io/mkdocs-material/changelog/) | "Material for MkDocs reaches end of life on May 5, 2027" and "9.8.1 November 7, 2026" | 2026-11-11 | 2027-02-11 |
-| `docs-zensical` | Zensical is at 0.1.1 | `git ls-remote --tags https://github.com/zensical/zensical` | `ef9e91968fa6442839efe9087e777133c4c76117 refs/tags/v0.1.1` | 2026-11-11 | 2027-02-11 |
+| `docs-zensical` | Zensical is at 0.1.8 | `git ls-remote --tags https://github.com/zensical/zensical` | `0c078c0a4d6bb414df2eaa687234c2a28277d963 refs/tags/v0.1.8` | 2026-12-26 | 2027-03-26 |
 | `docs-zensical-compat` | Zensical builds existing MkDocs projects | [Zensical compatibility](https://zensical.org/compatibility/) | "Zensical can build existing MkDocs projects without requiring changes" | 2026-11-11 | 2027-02-11 |
 | `docs-sphinx` | Sphinx 9.2.0 was released 2026-10-20 | [Sphinx changelog](https://www.sphinx-doc.org/en/master/changes/index.html) | "Release 9.2.0 (released Oct 20, 2026)" | 2026-11-11 | 2027-02-11 |
 | `docs-docusaurus` | Docusaurus 3.10.2 was released 2026-07-10 | [Docusaurus changelog](https://raw.githubusercontent.com/facebook/docusaurus/main/CHANGELOG.md) | "## 3.10.2 (2026-07-10)" | 2026-11-11 | 2027-02-11 |
@@ -191,7 +181,7 @@ Versions, dates and practices, each named elsewhere by its ID.
 | `docs-doctest` | Python's `doctest` runs the examples in documentation | [doctest](https://docs.python.org/3/library/doctest.html) | "executes those sessions to verify that they work exactly as shown" | 2026-11-11 | 2027-05-11 |
 | `docs-rustdoc-tests` | rustdoc runs documentation examples as tests | [Documentation tests](https://doc.rust-lang.org/rustdoc/write-documentation/documentation-tests.html) | "rustdoc supports executing your documentation examples as tests." | 2026-11-11 | 2027-05-11 |
 | `docs-django-pr` | Django asks for docs in the same change as a new or changed feature | [Submitting contributions](https://docs.djangoproject.com/en/dev/internals/contributing/writing-code/submitting-patches/) | "the change should also contain documentation" | 2026-11-11 | 2027-05-11 |
-| `docs-skill-toc` | Anthropic: references one level deep, a table of contents past 100 lines, as files may be read partly | [Skill authoring best practices](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices) | "Keep references one level deep from SKILL.md." and "For reference files longer than 100 lines, include a table of contents at the top." and "head -100" | 2026-11-11 | 2027-02-11 |
+| `docs-citation` | GitHub links to a citation from a `CITATION.cff`, and shows the paper named under `preferred-citation` instead | [About CITATION files](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-citation-files) | "a link is automatically added to the repository landing page in the right sidebar" and "preferred-citation" | 2026-12-26 | 2027-06-26 |
 
 ## Sources
 
@@ -200,11 +190,10 @@ Rules here are in this skill's own words; each quote is a dated fact above.
 | Source | Used for | License |
 |---|---|---|
 | [Diátaxis](https://diataxis.fr/) | The four kinds | Copyright Daniele Procida, no license stated: a short quote |
-| [GitHub Docs](https://docs.github.com/) | Diagrams GitHub renders | CC BY 4.0: short quotes, attributed |
+| [GitHub Docs](https://docs.github.com/) | Diagrams GitHub renders, citation files | CC BY 4.0: short quotes, attributed |
 | [Mermaid](https://github.com/mermaid-js/mermaid), [Docusaurus](https://github.com/facebook/docusaurus), [Material](https://github.com/squidfunk/mkdocs-material), [Zensical](https://zensical.org/) | Versions, support, features | MIT: facts with short quotes |
 | [MkDocs](https://www.mkdocs.org/), [Sphinx](https://www.sphinx-doc.org/) | Releases, autodoc, `linkcheck` | BSD-2-Clause: facts with short quotes |
 | [Python docs](https://docs.python.org/3/library/doctest.html) | `doctest` | PSF License Version 2: a short quote, attributed |
 | [The rustdoc book](https://doc.rust-lang.org/rustdoc/) | Doc tests | MIT or Apache-2.0: a short quote |
 | [Django docs](https://docs.djangoproject.com/) | Docs in the same change | BSD-3-Clause: a short quote |
-| [Anthropic's skill guide](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices) | How agents read long files | Anthropic's terms: short quotes, linked |
 | This repository's checks, and audits of live repositories, unnamed | Checks in CI; lessons L29, L40, L44, L48 | Observed practice, in our own words |

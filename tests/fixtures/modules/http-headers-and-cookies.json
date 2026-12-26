@@ -1,0 +1,41 @@
+[
+  {
+    "query": "Which security headers should our intranet web app send, and what goes in the nginx config?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should I add preload to our Strict-Transport-Security header and submit the domain?",
+    "should_trigger": true
+  },
+  {
+    "query": "Set the session cookie properly: SameSite, Secure, HttpOnly and the __Host- prefix.",
+    "should_trigger": true
+  },
+  {
+    "query": "Our React app on app.example.com gets a CORS error calling api.example.com with cookies. How do I allow it safely?",
+    "should_trigger": true
+  },
+  {
+    "query": "Sign-in with a popup stopped working after we set Cross-Origin-Opener-Policy to same-origin.",
+    "should_trigger": true
+  },
+  {
+    "query": "People press Back after signing out and still see their account page. Which cache headers stop that?",
+    "should_trigger": true
+  },
+  {
+    "query": "Write a Content-Security-Policy header for our site that blocks inline scripts.",
+    "should_trigger": false,
+    "note": "web-security"
+  },
+  {
+    "query": "How long should a session last, and should the token rotate after sign-in?",
+    "should_trigger": false,
+    "note": "sign-in-and-recovery, in security"
+  },
+  {
+    "query": "Do we need a cookie banner for the analytics cookies on our site?",
+    "should_trigger": false,
+    "note": "privacy-and-compliance, in security"
+  }
+]

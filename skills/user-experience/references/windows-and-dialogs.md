@@ -2,14 +2,13 @@
 
 Read this for when a window or dialog should appear, whether it's modal, where focus starts and
 what Return does, a dialog over another or hidden behind its parent, confirmation against undo,
-a window shown before it's ready or left open after its subject is gone, and long operations,
-progress and notifications.
+and a window shown before it's ready or left open after its subject is gone.
 
 A heuristic review of a whole interface, and status lines in general, are `usability-review`'s;
-where settings live, `settings-and-options`; testing dialogs, `gui-testing`; platform
-components and layout, `interface-patterns`. Keyboard access and screen readers are the
-`accessibility` module's, in the `visual-design` skill; this module covers only a
-dialog's focus and keys.
+progress, background work and notifications, `progress-and-notifications`; where settings live,
+`settings-and-options`; testing dialogs, `gui-testing`; platform components and layout,
+`interface-patterns`. Keyboard access and screen readers are the `accessibility` module's, in the
+`visual-design` skill; this module covers only a dialog's focus and keys.
 
 ## Rules
 
@@ -34,21 +33,20 @@ habits. They differ on button order and the default button.
    default. Cancel isn't the default either, and Esc cancels. Every dialog has a safe way out,
    and the affirmative button is a verb, such as Save (facts `uxw-gnome-buttons`,
    `uxw-apple-alerts`, `uxw-apple-destructive-primary`, `uxw-winui-buttons`).
-5. **Offer undo before a confirmation.** Confirm only what can't be undone, and name what will
-   be lost (facts `uxw-gnome-undo`, `uxw-apple-alerts`). A field's error shows beside it (fact
-   `uxw-winui-buttons`); a minor error can be a toast (fact `uxw-gnome-error-toast`).
-6. **Show nothing before the state it shows is ready.** A window opens with its content loaded,
-   or with a loading state nobody could take for data: no placeholder, last run's result or
-   unmeasured estimate. This is this repository's practice, from audits; no platform guideline
-   found states it.
+5. **Offer undo before a confirmation.** Confirm only what can't easily be undone or has serious
+   consequences, and name what will be lost (facts `uxw-gnome-undo`, `uxw-apple-alerts`,
+   `uxw-ms-confirm`). Name the action on its button, never OK. A field's error shows beside it
+   (fact `uxw-winui-buttons`); a minor error can be a toast (fact `uxw-gnome-error-toast`).
+6. **Open the window at once, and show no value before it's true.** Until its content is loaded,
+   it holds a loading state nobody could take for data: no zero, last run's result or unmeasured
+   estimate. The first half is platform advice, in `progress-and-notifications`; the second is
+   this repository's practice, from audits.
 7. **A window that outlives its subject is updated or closed.** When the device goes, the job
    ends or the file is deleted, the window says so and disables what no longer works, or
    closes. Also this repository's practice, from audits.
-8. **Long work shows progress in the window, can be canceled, and says when it's done.** A
-   modal progress dialog is only for work the app must finish first (fact
-   `uxw-kde-interrupt`). Otherwise show progress in the window, with a Cancel that stops the
-   work, and announce background work's end with a notification. Past KDE's rule, this is our
-   practice; the platforms' progress and notification pages weren't read.
+8. **A progress dialog is only for work the app must finish before it can go on** (fact
+   `uxw-kde-interrupt`). Any other long work shows its progress in the window, as
+   `progress-and-notifications` says.
 
 ### Checking modality and stacking in code review
 
@@ -74,6 +72,7 @@ habits. They differ on button order and the default button.
 - **A dialog per start-up check.** An audited desktop app opened four within 10 seconds after
   the person answered No, one reporting failures of a setup that never ran.
 - **A confirmation for every delete,** which people click through. Delete, then offer undo.
+- **"Are you sure?" with OK and Cancel.** Put the action on the button: "Erase disk".
 - **A destructive default,** so Return deletes. Set no default there.
 - **WinUI's `ShowAsync` without `XamlRoot`, or the deprecated `MessageDialog`** (fact
   `uxw-winui-api`).
@@ -92,7 +91,6 @@ Severity uses the standard's status words.
 | A window shown before its state | Values drawn before they're loaded or measured | `DRIFT` | A loading state |
 | A window that outlives its subject | No handler for the subject's removal or end | `DRIFT` | Update it, disable its actions, or close it |
 | Modal progress for work that needn't block | A progress dialog over work that could run beside other work | `OVER` | Progress in the window, with Cancel |
-| Background work ends silently | Nothing shown when it finishes or fails | `GAP` | A notification, or a toast |
 
 ## Why
 
@@ -129,27 +127,27 @@ Severity uses the standard's status words.
 - **The reason:** people click through confirmations by habit, so they protect little (facts
   `uxw-gnome-undo`, `uxw-kde-interrupt`). Apple avoids alerts for common undoable actions,
   even destructive ones (fact `uxw-apple-alerts`).
+- **What others do, and why:** Microsoft's Win32 guide, from Windows 7, drops a question that gets
+  one answer 98 times in 100, and asks nothing when someone abandons a task (fact
+  `uxw-ms-confirm`). A file that goes to a recycle bin needs no question.
 - **What it costs:** the deleted state is kept for a while.
-- **When to choose differently:** an action nothing can reverse, such as erasing a disk.
+- **When to choose differently:** an action nothing can reverse, such as erasing a disk. Give the
+  reason to stop: "This disk holds 412 files".
 
 ### Ready before shown, closed when gone
 
 - **The advice:** rules 6 and 7.
 - **The reason:** a window states the present. An unplugged device, or a speed never measured,
   is false, and people act on it. The audited application showed both.
-- **What others do, and why:** no platform guideline found states either rule. Nielsen's first
-  heuristic, keeping people informed about what is going on, is the nearest.
+- **What others do, and why:** no guideline found says a placeholder mustn't read as data, or
+  states rule 7.
 - **What it costs:** loading states, and handlers for removal and completion.
 - **When to choose differently:** a finished job's window kept as a record, marked finished.
 
-### Long operations
+### Progress dialogs
 
-- **The advice:** rule 8.
-- **The reason:** a modal progress dialog stops all other work for a task that may not need it.
-- **What others do, and why:** KDE keeps progress dialogs for work the app must finish first
-  (fact `uxw-kde-interrupt`); GNOME uses toasts for minor errors (fact `uxw-gnome-error-toast`).
-- **What it costs:** the app must stay usable while the work runs.
-- **When to choose differently:** work everything depends on, such as a start-up migration.
+A modal one stops all other work (rule 8). Without it, the app must stay usable while the work
+runs. Choose one for work everything depends on, such as a start-up migration.
 
 ## Facts
 
@@ -168,6 +166,7 @@ Guidelines, each named elsewhere in this module by its ID.
 | `uxw-apple-modality` | Apple: when to be modal, and stacking | [Apple: Modality](https://developer.apple.com/tutorials/data/design/human-interface-guidelines/modality.json) | "Present content modally only when there's a clear benefit." and "Let people dismiss a modal view before presenting another one." and "you never want to display more than one alert at the same time." | 2026-11-10 | 2027-05-10 |
 | `uxw-apple-alerts` | Apple: undo over alerts; Cancel not the default, revised 2024-02-02 | [Apple: Alerts](https://developer.apple.com/tutorials/data/design/human-interface-guidelines/alerts.json) | "Avoid displaying alerts for common, undoable actions, even when they're destructive." and "you don't want to make a Cancel button the default button." and "Enhanced guidance for using default and Cancel buttons." | 2026-11-10 | 2027-05-10 |
 | `uxw-apple-destructive-primary` | Apple: a destructive button never takes the primary role | [Apple: Buttons](https://developer.apple.com/tutorials/data/design/human-interface-guidelines/buttons.json) | "Don't assign the primary role to a button that performs a destructive action" | 2026-11-10 | 2027-05-10 |
+| `uxw-ms-confirm` | Win32 guide, for Windows 7: when to confirm | [Microsoft: Confirmations](https://learn.microsoft.com/en-us/windows/win32/uxguide/mess-confirm) | "a confirmation is appropriate if the action has significant consequences or cannot be easily undone." and "say 98 percent of the time" and "Never use OK and Cancel for confirmations." | 2026-12-26 | 2027-12-26 |
 | `uxw-winui-buttons` | WinUI: safe action, button order, default, inline errors | [Microsoft: Dialogs](https://learn.microsoft.com/en-us/windows/apps/develop/ui/controls/dialogs-and-flyouts/dialogs) | "at least one safe action button" and "The safe, nondestructive action should appear as the rightmost button." and "By default, no default button is set." and "Don't use dialogs for errors that are contextual to a specific place on the page" | 2026-11-10 | 2027-05-10 |
 | `uxw-winui-api` | WinUI: what throws, and what's deprecated | [Microsoft: Dialogs](https://learn.microsoft.com/en-us/windows/apps/develop/ui/controls/dialogs-and-flyouts/dialogs) | "Attempting to open two content dialogs will throw an exception." and "If you don't set XamlRoot, the dialog throws an exception at runtime." and "Don't use the deprecated MessageDialog API." | 2026-11-10 | 2027-05-10 |
 
@@ -178,5 +177,5 @@ Guidelines, each named elsewhere in this module by its ID.
 | [GNOME HIG](https://developer.gnome.org/hig/): Dialogs, Windows | Dialogs, buttons, undo, stacking | None stated: facts in our own words, short quotes |
 | [KDE HIG: Getting input](https://develop.kde.org/hig/getting_input/) | When to interrupt, one dialog at a time | CC BY-SA 4.0: brief quotes with attribution, our own words otherwise |
 | [Apple HIG](https://developer.apple.com/design/human-interface-guidelines/): Modality, Alerts, Buttons, read through each page's data | Modal views, alerts, buttons | All rights reserved: facts in our own words, short quotes |
-| [Microsoft Learn: Dialogs](https://learn.microsoft.com/en-us/windows/apps/develop/ui/controls/dialogs-and-flyouts/dialogs) | WinUI's ContentDialog | None stated: facts in our own words, short quotes |
+| Microsoft Learn: [Dialogs](https://learn.microsoft.com/en-us/windows/apps/develop/ui/controls/dialogs-and-flyouts/dialogs), [Confirmations](https://learn.microsoft.com/en-us/windows/win32/uxguide/mess-confirm) | WinUI's ContentDialog; when to confirm | None stated: facts in our own words, short quotes |
 | An audited desktop application, unnamed here; lesson L66 | The audit evidence in Mistakes | Observed practice, in our own words |

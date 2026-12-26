@@ -1,0 +1,35 @@
+{
+  // The house style's Markdown layout, for markdownlint. Copy it to the repository's root:
+  // markdownlint-cli2, its VS Code extension and rumdl all read it there.
+  "default": true,
+
+  // Headings start with "#". One may repeat under another parent, as in a changelog.
+  "MD003": { "style": "atx" },
+  "MD024": { "siblings_only": true },
+  // Text may come before the title, such as a badge or a comment.
+  "MD041": { "allow_preamble": true },
+
+  // Bullets are "-". MD007's default puts a bullet inside one two spaces in.
+  "MD004": { "style": "dash" },
+
+  // Lines and headings stop at 100. Tables and code can run longer.
+  "MD013": { "line_length": 100, "tables": false, "code_blocks": false },
+
+  // Code blocks are fenced with backticks. Go and Makefiles need their tabs.
+  "MD010": { "code_blocks": false },
+  "MD046": { "style": "fenced" },
+  "MD048": { "style": "backtick" },
+
+  // Italics are *, bold is **.
+  "MD049": { "style": "asterisk" },
+  "MD050": { "style": "asterisk" },
+
+  // Any other element is usually a <placeholder> missing its backticks, which vanishes.
+  "MD033": { "allowed_elements": ["br", "details", "img", "kbd", "sub", "summary", "sup"] },
+
+  // The house style takes no side on these.
+  "MD029": false, // A numbered list may carry on after a heading.
+  "MD034": false, // GitHub links a bare address.
+  "MD038": false, // `- ` in code needs its space.
+  "MD060": false // How a table's pipes line up.
+}

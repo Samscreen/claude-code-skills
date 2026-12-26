@@ -5,7 +5,7 @@ Read this for writing, reviewing or fixing C++: C++26's status, compiler default
 roadmaps, tests, and the stale facts assistants repeat.
 
 What C++ shares with C is in c-coding (undefined behavior), c-build (Meson, hardening flags,
-sanitizers, analyzers, fuzz targets) and c-security (outside data). Errors are
+sanitizers, analyzers), c-testing (fuzzing) and c-security (outside data). Errors are
 `error-handling`'s, threads `performance-and-concurrency`'s, the supply chain
 `supply-chain-security`'s, test design the testing skill's. The standard's *Language
 toolchains* names no C++ compiler: take versions from the project's pins.
@@ -202,7 +202,7 @@ indexes cheaply; sanitizers find what tests reach. Cost: slower test builds.
 
 ## Facts
 
-c-build holds the `cb-` facts named here; c-security `csec-cisa`.
+c-build holds the `cb-` facts named here, but c-testing `cb-libfuzzer`; c-security `csec-cisa`.
 
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|

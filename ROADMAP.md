@@ -106,7 +106,9 @@ Grouped by subject; the Skill column is each module's one home.
 | `writing-style` | `house-style` | What prose says: voice, claims and their evidence, instructions for a reader who isn't a programmer, words to cut, American spelling, dates and records | shipped | core | R02, R02b |
 | `markdown-format` | `house-style` | How Markdown is laid out: headings, wrapping, lists, code blocks, tables, links, file names, a README's sections | shipped | core | R02, R02b |
 | `prose-check` | `house-style` | The Vale check: the HouseStyle package, `.vale.ini`, the CI job with its canary, a repository's vocabulary, files left alone | shipped | core | R02, R02b |
-| `documentation` | `house-style` | Docs sites, diagrams, file size and splitting, beyond the README sections `markdown-format` covers and the records and prose `writing-style` covers | shipped | core | R02, R02b |
+| `documentation` | `house-style` | Docs sites, diagrams, checks against the code and citation files, beyond the README sections `markdown-format` covers and the records and prose `writing-style` covers | shipped | core | R02, R02b |
+| `docs-for-people-and-agents` | `house-style` | Page length and splitting for people and for agents, agents' file-reading limits, `llms.txt`, wrapping, and documentation written by AI | shipped | standard | R02b |
+| `markdown-linting` | `house-style` | Checking Markdown's structure beside Vale: markdownlint-cli2 or rumdl, a configuration matching the house rules, the CI job, link checks, and where GitHub's alerts are drawn | shipped | standard | R02b |
 | `code-style` | `coding` | Naming, formatting, structure, comments and docstrings | shipped | core | R03, R03b |
 | `types` | `coding` | Static and gradual typing, strictness, type checkers, types at trust boundaries | shipped | core | R03, R03b |
 | `input-handling` | `coding` | Validation, sanitization and output encoding by context | shipped | core | R04, R04b |
@@ -155,9 +157,11 @@ Grouped by subject; the Skill column is each module's one home.
 | `studying-work` | `human-factors` | Finding what a step is for: watching and interviewing people at their work, goals and plans, how deep to go, and the traps that bend a study | shipped | standard | R23b, R23c, R23d |
 | `cognitive-task-analysis` | `human-factors` | Finding the judgment and cues behind expert work: the Critical Decision Method, ACTA, what each produces and costs, and when it beats task analysis or a visit | shipped | standard | R23c, R23d |
 | `usability-review` | `user-experience` | A heuristic review of a program's interface: status that's current, consistency, error prevention and recovery, recognition over recall, severity ratings | shipped | standard | R27, R27b |
-| `windows-and-dialogs` | `user-experience` | When a window or dialog appears, modality, focus and stacking, nothing shown before it's ready or hidden behind another, long operations and notifications | shipped | standard | R27, R27b |
+| `windows-and-dialogs` | `user-experience` | When a window or dialog appears, modality, focus and stacking, no value shown before it's true, nothing hidden behind another, confirmation or undo | shipped | standard | R27, R27b |
 | `settings-and-options` | `user-experience` | Defaults, presets, progressive disclosure, each setting in one place, and how many choices is too many | shipped | standard | R27, R27b |
-| `gui-testing` | `user-experience` | Testing a GUI by machine, through accessibility interfaces and toolkit helpers, and with people, by task-based tests | shipped | standard | R27, R27b |
+| `gui-testing` | `user-experience` | Testing a GUI by machine, through accessibility interfaces and toolkit helpers, headless and on hosted Windows runners | shipped | standard | R27, R27b |
+| `testing-with-people` | `user-experience` | Watching people use a program: tasks, think-aloud, how many people, SUS, cognitive walkthroughs, the evaluator effect, consent, and what an AI review can't replace | shipped | standard | R27b |
+| `progress-and-notifications` | `user-experience` | Work that takes time: when to show nothing, a spinner or a bar, Cancel or Stop, background work, windows that open while loading, notifications and taskbar progress | shipped | standard | R27b |
 | `interface-patterns` | `user-experience` | What a current interface is built from on each platform: design languages, stock components, one component per pattern, layout and window sizes, dense screens, forms, and loading, empty and failed states | shipped | standard | R29, R29b |
 | `wall-displays` | `user-experience` | Screens nobody touches: text sized by viewing distance, fitting every likely resolution without scrolling, no hover-only meaning, calm status, a key for every coded mark, coming back after a reboot | shipped | core | R29b |
 | `command-line-interfaces` | `user-experience` | Command-line programs for people and scripts: option syntax and help, output for people against scripts, color, prompts, dry runs, secrets off flags, and argument parsers; exit codes are `error-handling`'s | shipped | standard | R29, R29b |
@@ -181,14 +185,20 @@ Grouped by subject; the Skill column is each module's one home.
 | `javascript-security` | `coding` | Node.js input handling: shells, `eval`, prototype pollution, paths, ReDoS, SQL | shipped | core | R10, R10b |
 | `html-coding` | `coding` | HTML, CSS, accessibility basics, forms | shipped | core | R10, R10b |
 | `web-security` | `coding` | Browser-side security: output encoding, sanitizing, Trusted Types, CSP, SRI, `noopener` | shipped | core | R10, R10b |
+| `http-headers-and-cookies` | `coding` | Response headers and cookies for internal and public sites, CORS, and reading them back live | shipped | standard | R10b |
+| `web-platform-features` | `coding` | Browser features that replace a library or script, with Baseline states and fallbacks | shipped | standard | R10b |
 | `csharp-coding` | `coding` | C# and .NET | shipped | core | R11, R11b |
 | `csharp-security` | `coding` | C# deserialization, SQL, processes, batch files, paths, DLL search paths, analyzers | shipped | core | R11, R11b |
+| `windows-desktop-apps` | `coding` | Windows desktop programs: toolkits, DPI, dark mode, data folders, single instance, notifications, crashes | shipped | standard | R41 |
+| `windows-app-shipping` | `coding` | Windows desktop programs: freezing and publishing, signing, installers, updates, download warnings | shipped | standard | R41 |
 | `powershell-scripts` | `coding` | PowerShell 7 and Windows PowerShell 5.1 | shipped | core | R11, R11b |
 | `powershell-security` | `coding` | PowerShell credentials, `Invoke-Expression`, batch-file arguments, execution policy, signing | shipped | core | R11, R11b |
 | `bash-coding` | `coding` | Bash and POSIX sh | shipped | core | R15 |
 | `bash-security` | `coding` | Bash and POSIX sh: guarded deletes, `eval`, arithmetic on input, secrets, input checks | shipped | core | R15 |
 | `c-coding` | `coding` | C: standards and compilers, undefined behavior, ownership, bounds, checked I/O, porting | shipped | core | R12, R12b |
-| `c-build` | `coding` | C built with Meson: options, the warning gate, hardening, sanitizers, analyzers, fuzzing | shipped | core | R12, R12b |
+| `c-build` | `coding` | C built with Meson: options, the warning gate, hardening, sanitizers, analyzers | shipped | core | R12, R12b |
+| `c-testing` | `coding` | C tests: frameworks, TAP, failing allocations, coverage, mutants, fuzzing | shipped | core | R12b |
+| `c-msvc` | `coding` | C with Microsoft's compiler: flags, Meson, sanitizers, C standards, porting | shipped | standard | R12b |
 | `c-security` | `coding` | C handling outside data: strings and buffers, format strings, overflow, paths, processes, output | shipped | core | R12, R12b |
 | `vba-coding` | `coding` | VBA in Office applications | shipped | core | R16 |
 | `go-coding` | `coding` | Go | shipped | standard | R25 |
@@ -349,6 +359,7 @@ palettes in `visual-design`, not in `excel-master`.
    this repository's plugins themselves (2026-10-16).
 
 **What the owner decided:**
+
 - **Examples CI can't run** (VBA, SOLIDWORKS, Epicor, Power Query, DAX): CI checks what it can
   parse, the owner runs each once, and the skill records the version and date it was proven on
   (44).

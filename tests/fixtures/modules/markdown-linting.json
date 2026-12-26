@@ -1,0 +1,41 @@
+[
+  {
+    "query": "Set up markdownlint in CI so our Markdown layout stays consistent.",
+    "should_trigger": true
+  },
+  {
+    "query": "Should we use markdownlint-cli2 or rumdl, and which rules should be on?",
+    "should_trigger": true
+  },
+  {
+    "query": "My > [!WARNING] box shows up as plain text in the docs site. Why?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do we find broken links between our Markdown files before they get merged?",
+    "should_trigger": true
+  },
+  {
+    "query": "MD013 fails on every line with a long URL in it. What should I set?",
+    "should_trigger": true
+  },
+  {
+    "query": "Do GitHub's note and tip callouts work on GitLab, or in VS Code's preview?",
+    "should_trigger": true
+  },
+  {
+    "query": "Vale flags a word in our README that we want to keep. How do I allow it?",
+    "should_trigger": false,
+    "note": "prose-check"
+  },
+  {
+    "query": "How deep can bullet lists nest in our contributing guide, and when should I number them?",
+    "should_trigger": false,
+    "note": "markdown-format"
+  },
+  {
+    "query": "The examples in our README keep breaking after releases. How do we catch that before users do?",
+    "should_trigger": false,
+    "note": "documentation"
+  }
+]

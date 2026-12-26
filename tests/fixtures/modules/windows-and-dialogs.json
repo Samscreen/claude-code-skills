@@ -16,7 +16,7 @@
     "should_trigger": true
   },
   {
-    "query": "A batch export takes about ten minutes. Should that be a modal progress dialog, and how do I let people know it finished if they've moved on to something else?",
+    "query": "Our Windows tool asks 'Are you sure?' with OK and Cancel before almost everything. When does Microsoft say a confirmation is worth it, and what should the buttons say?",
     "should_trigger": true
   },
   {
@@ -30,5 +30,10 @@
   {
     "query": "How do I write an automated test that clicks through the dialogs of a GTK 4 app on Wayland?",
     "should_trigger": false
+  },
+  {
+    "query": "A batch export takes about ten minutes. Should that be a modal progress dialog, and how do I let people know it finished if they've moved on to something else?",
+    "should_trigger": false,
+    "note": "progress-and-notifications"
   }
 ]

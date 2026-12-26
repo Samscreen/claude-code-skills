@@ -1,0 +1,41 @@
+[
+  {
+    "query": "Can I drop our modal library and use the native dialog element with showModal instead?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is CSS anchor positioning safe to use now, or do I still need Floating UI for tooltips?",
+    "should_trigger": true
+  },
+  {
+    "query": "Which browsers support view transitions between pages, and what happens in the ones that don't?",
+    "should_trigger": true
+  },
+  {
+    "query": "Make this textarea grow with its content without JavaScript.",
+    "should_trigger": true
+  },
+  {
+    "query": "Can we use Temporal in the browser instead of date-fns, or does Safari still need a polyfill?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I style a select's dropdown list with CSS only?",
+    "should_trigger": true
+  },
+  {
+    "query": "Build a sign-up form in HTML that works with screen readers and password managers.",
+    "should_trigger": false,
+    "note": "html-coding"
+  },
+  {
+    "query": "Does Node 24 have Temporal, or do I need a polyfill in our TypeScript service?",
+    "should_trigger": false,
+    "note": "javascript-coding"
+  },
+  {
+    "query": "Store meeting times so a daylight saving change doesn't move them.",
+    "should_trigger": false,
+    "note": "internationalization"
+  }
+]

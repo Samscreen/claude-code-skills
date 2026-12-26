@@ -51,6 +51,17 @@ control says why.
 | One of up to 10, or short of space | ComboBox |
 | One of more than 10 | A scrollable list, searchable when long |
 
+### Where settings live
+
+| Platform | Where people look |
+|---|---|
+| Windows | The last item, pinned to the bottom of the navigation pane, or last in the "More" menu; changes apply at once (fact `uxs-ms-settings`) |
+| macOS | The app's own menu, and Command-Comma; not a toolbar button (fact `uxs-apple-settings`) |
+| GNOME | Preferences, in the last group of the primary menu (fact `uxs-gnome-menu`) |
+
+An option for the task at hand goes on the screen it affects. Microsoft asks for four or five
+settings at most (fact `uxs-ms-settings`); rule 7 parts from it on purpose, for power users.
+
 ### The inventory
 
 List every setting from the code that reads it, not from the dialog, so one only a flag, a
@@ -66,14 +77,11 @@ default, an option that silently does nothing, and an option no test sets.
 - **Two controls of different meaning with similar labels,** as two file pickers in an audited
   console. Name each by its file's use, such as "Source image" and "Output folder", or make
   them one picker if they're one setting.
-- **Citing "more choice always hurts" as a law,** or the jam study as proof. The meta-analyses
-  say it depends.
 - **An "Advanced" page as a drawer for everything,** far from what each option qualifies, or
   options cut because a dialog "has too many". Group them, with defaults, the rare ones a step
   away.
 - **A holiday list saved with one click that silently re-plans every schedule.** Name the
   effect, and ask.
-- **A preset that keeps its name after a change,** or overwrites custom values unannounced.
 - **One setting as `--out-dir`, "Destination" and `target`** in the CLI, the GUI and the config
   file, or a toolbar toggle with a stored value of its own. One name, one value.
 
@@ -95,13 +103,11 @@ Severity uses the standard's status words.
 | A CLI flag and its GUI setting differ in name or default | Help output beside the dialog | `GAP` | One name and default |
 | A setting no test sets | The inventory's tests | `GAP` | A test per setting that changes behavior |
 | A wide save unannounced | A save that recomputes, resends or rewrites data beyond the page | `GAP` | A confirmation naming the effect |
-| All of the above hold | The inventory and the checks | `OK` | Nothing |
 
 ## Why
 
 ### Defaults and presets
 
-- **The advice:** a default for every setting, and presets for common combinations.
 - **The reason:** NN/g counts good defaults among the ways to prevent slips (fact
   `uxs-nng-defaults`). Two of the moderators that bring choice overload on, preference
   uncertainty and an effort-minimizing goal (fact `uxs-choice-moderators`), are what a default
@@ -114,12 +120,10 @@ Severity uses the standard's status words.
 
 ### Progressive disclosure
 
-- **The advice:** common options first, advanced ones a step away, beside what they qualify.
 - **The reason:** NN/g reports it improves learnability, efficiency of use and error rate (fact
   `uxs-nng-disclosure`), and it keeps every option, which a power-user program needs.
 - **What it costs:** a step for those who need an advanced option, and a line between common
   and advanced sometimes drawn wrong.
-- **When to choose differently:** a tool experts use all day may show everything, grouped.
 
 ### One place, one name, one meaning
 
@@ -128,23 +132,19 @@ Severity uses the standard's status words.
   Nielsen's fourth heuristic says people shouldn't wonder whether different words mean one
   thing (fact `uxs-nng-consistency`). No primary source states the one-place rule: it's our
   practice from audits, and the owner asked for no "options in many places" (2026-11-10).
-- **What it costs:** a rename touches the CLI, the GUI, the config file and the docs at once.
 - **When to choose differently:** a per-project override of a global setting is a second
   setting; name it as one, such as "This project only".
 
 ### Disabled rather than hidden
 
-- **The advice:** effects shown where set; an inactive option disabled, with the reason.
 - **The reason:** the owner asked that programs not "hide things" (2026-11-10). A control that
   vanishes with a mode looks gone; a disabled one with a reason says what to change. Our
   practice; no primary source in the research states it.
-- **What it costs:** room for controls that can't be used now.
 - **When to choose differently:** options for a plugin or hardware not installed may be left
   out, with a line saying what adds them.
 
 ### How many choices is too many
 
-- **The advice:** fix grouping, defaults and scattering, not the count.
 - **The reason:** a 2010 meta-analysis found a mean choice-overload effect of virtually zero
   (fact `uxs-choice-meta-2010`). A 2015 one found it significant once four moderators are
   counted (fact `uxs-choice-moderators`): task difficulty, a complex set, preference
@@ -152,9 +152,6 @@ Severity uses the standard's status words.
   defaults and presets answer the rest. The studies measured satisfaction, regret, deferral and
   switching, not errors in software settings (fact `uxs-choice-measures`), so no number of
   options is a proven limit.
-- **What others do, and why:** cutting options trades power for a shorter page, which can suit
-  occasional users and fails a tool's power users.
-- **What it costs:** a larger surface to group, document and test.
 - **When to choose differently:** an option the inventory shows has no caller and no test can
   go, with the removal recorded.
 
@@ -163,16 +160,13 @@ Severity uses the standard's status words.
 - **The reason:** a person changing a setting sees the setting, not the work it sets off. NN/g's
   first heuristic asks that no action with consequences be taken without informing them (fact
   `uxr-h1-consequences`); naming the count catches a mistake before it spreads.
-- **What it costs:** a dialog, and code that counts what will change.
 - **When to choose differently:** where the change can be undone in one step, offer undo instead.
 
 ### Controls and the inventory
 
 - **Controls:** a Switch says the change happens now, a CheckBox that it waits for the dialog's
   button (fact `uxs-kde-switch`). KDE's counts pick the control, radio buttons, combo box or
-  list (fact `uxs-kde-choices`); they size the control, not the page. Guidelines come from
-  platforms, not toolkits: KDE writes its own for its Qt and Kirigami controls (fact
-  `uxs-kde-qt`), and GNOME, Apple and Microsoft publish theirs. A value typed from a known
+  list (fact `uxs-kde-choices`); they size the control, not the page. A value typed from a known
   list can be misspelled or unknown; choosing it removes that error, and a preset's marked
   rows show what it changed (lesson L72).
 - **The inventory:** each fault above shows up as a row, and a review that reads only the dialog
@@ -192,7 +186,9 @@ Guidelines and research, each named elsewhere in this module by its ID.
 | `uxs-choice-measures` | The 2015 analysis measured satisfaction or confidence, regret, deferral and switching, not errors in software | [Chernev et al. 2015](https://chernev.com/wp-content/uploads/2017/02/ChoiceOverload_JCP_2015.pdf) | No short quote: the paper's list of measures, checked by hand | 2026-11-10 | 2027-05-10 |
 | `uxs-kde-switch` | KDE: a Switch for settings that apply at once, a CheckBox otherwise | [KDE HIG: Getting input](https://develop.kde.org/hig/getting_input/) | "Use a Switch for \"instant apply\" controls that take effect immediately. Use a CheckBox for everything else" | 2026-11-10 | 2027-05-10 |
 | `uxs-kde-choices` | KDE: radio buttons for 3 or fewer, a ComboBox up to 10, a list above 10 | [KDE HIG: Getting input](https://develop.kde.org/hig/getting_input/) | "For 3 or fewer options with short text where vertical space is plentiful, use RadioButtons. For up to 10 items, or where vertical space is limited, use a ComboBox. For more than 10 options, use a scrollable list view." | 2026-11-10 | 2027-05-10 |
-| `uxs-kde-qt` | KDE's guidelines name its Kirigami and Qt Quick controls | [KDE HIG: Getting input](https://develop.kde.org/hig/getting_input/) | "Kirigami.PromptDialog" and "QtQuick.Controls.TextField" | 2026-11-10 | 2027-05-10 |
+| `uxs-ms-settings` | Microsoft: last in the navigation, four or five settings, applied at once | [App settings](https://learn.microsoft.com/en-us/windows/apps/design/app-settings/guidelines-for-app-settings) | "app settings should be the last item in the list of navigational choices" and "a maximum of four or five" | 2026-12-26 | 2027-06-26 |
+| `uxs-apple-settings` | Apple: the App menu, no toolbar button | [Settings](https://developer.apple.com/tutorials/data/design/human-interface-guidelines/settings.json) | "Avoid adding settings buttons to a window's toolbar" | 2026-12-26 | 2027-06-26 |
+| `uxs-gnome-menu` | GNOME: Preferences in the primary menu | [Menus](https://developer.gnome.org/hig/patterns/controls/menus.html) | "Opens the app's preferences dialog, if it has one." | 2026-12-26 | 2027-06-26 |
 
 ## Sources
 
@@ -202,4 +198,5 @@ Guidelines and research, each named elsewhere in this module by its ID.
 | [Scheibehenne et al. 2010](https://scheibehenne.com/ScheibehenneGreifenederTodd2010.pdf) | The mean choice-overload effect | Not stated in the copy read: short quotes only |
 | [Chernev et al. 2015](https://chernev.com/wp-content/uploads/2017/02/ChoiceOverload_JCP_2015.pdf) | The moderators, and the measures | All rights reserved: facts in our own words, short quotes |
 | [KDE HIG: Getting input](https://develop.kde.org/hig/getting_input/) | Controls for a setting | CC BY-SA 4.0: brief quotes with attribution, our own words otherwise |
+| Microsoft Learn, Apple's and GNOME's guidelines | Where settings live | None stated; Apple's, all rights reserved: short quotes |
 | The owner's rulings (2026-11-10), and an audited desktop application, unnamed here | Nothing useful removed, hidden or in many places; two pickers alike | Observed practice, in our own words |

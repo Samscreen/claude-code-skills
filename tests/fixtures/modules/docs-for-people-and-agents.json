@@ -1,0 +1,41 @@
+[
+  {
+    "query": "Our docs folder is one 2,000-line guide nobody can find anything in. How should we break it up?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is there a maximum length a documentation page should have?",
+    "should_trigger": true
+  },
+  {
+    "query": "How much of a long Markdown file does a coding agent see when it opens it?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should we publish an llms.txt for our docs site?",
+    "should_trigger": true
+  },
+  {
+    "query": "An AI drafted our setup guide. What do we check before we merge it?",
+    "should_trigger": true
+  },
+  {
+    "query": "Write our contributing guide's rule on documentation written with AI.",
+    "should_trigger": true
+  },
+  {
+    "query": "Is this page a tutorial or a how-to? It feels like it's trying to do everything at once.",
+    "should_trigger": false,
+    "note": "documentation"
+  },
+  {
+    "query": "Our AGENTS.md is 600 lines and sessions ignore half of it. What should we cut?",
+    "should_trigger": false,
+    "note": "agent-engineering, agent-context-files"
+  },
+  {
+    "query": "Should our Markdown wrap at 80 columns or 100, and do tables count?",
+    "should_trigger": false,
+    "note": "markdown-format"
+  }
+]

@@ -16,7 +16,7 @@
     "should_trigger": true
   },
   {
-    "query": "Write a libFuzzer harness for the packet parser in our C library and build it with Meson.",
+    "query": "We're moving our C project to Meson 1.13. What changes behavior, and which Python does it need?",
     "should_trigger": true
   },
   {
@@ -26,6 +26,16 @@
   {
     "query": "Is _FORTIFY_SOURCE already on with Debian's gcc, or do I have to add it to my Meson build?",
     "should_trigger": true
+  },
+  {
+    "query": "Write a libFuzzer harness for the packet parser in our C library and build it with Meson.",
+    "should_trigger": false,
+    "note": "c-testing"
+  },
+  {
+    "query": "Which security flags should we turn on when building our C program with Visual Studio's cl?",
+    "should_trigger": false,
+    "note": "c-msvc"
   },
   {
     "query": "This C function copies a struct holding a malloc'd pointer with memcpy and then frees both. Is that safe?",

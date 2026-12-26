@@ -55,7 +55,7 @@ bats' `--abort` stops at the first failure: for local runs, not CI.
 | Ruby | RSpec, Minitest | SimpleCov | — | mutant | `tp-ruby-tools` |
 | PowerShell | Pester 6: `Invoke-Pester` | Pester's own | — | — | `ps-tool-versions` |
 | Bash | bats: `bats tests` | — | — | — | `sh-bats-version` |
-| C | `meson test` | — | Fuzzing: libFuzzer | — | `cb-libfuzzer` |
+| C | `meson test` | gcovr | libFuzzer | Mull | `c-testing` |
 | Browser | Playwright, Cypress 16, Selenium 4; axe-core | — | — | — | `uxt-playwright`, `tp-browser-tools` |
 
 A dash is a tool not checked yet. Fixtures, parameters and async tests are in `coding`'s
