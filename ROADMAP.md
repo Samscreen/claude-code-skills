@@ -290,7 +290,8 @@ Grouped by subject; the Skill column is each module's one home.
 | `overrides-and-slack` | `optimization-and-scheduling` | People changing a plan, recorded and learned from; load limits, buffers and quoted dates | shipped | standard | R23d |
 | `simulation` | `optimization-and-scheduling` | Testing a planner on a simulated shop, with paired repeats and planted faults | shipped | standard | R23d |
 | `linux-gaming` | `linux-gaming` | Proton, Steam, handhelds | shipped | on request | R15, R15b |
-| `optical-drives` | `optical-discs` | Drives as hardware from Linux: identifying, settings, permissions, quality scans, studying one | shipped | on request | R49 |
+| `optical-drives` | `optical-discs` | Drives as hardware from Linux: identifying, settings, permissions, quality scans | shipped | on request | R49 |
+| `drive-profiles` | `optical-discs` | Testing any drive and recording what it does: a baseline script, a status for each claim, where drive data lives, and a finished example | shipped | on request | owner, R49 |
 | `drive-firmware` | `optical-discs` | Buying a drive, boards and rebadges, USB adapters, who can flash a drive, and the flashing programs | shipped | on request | R49 |
 | `audio-cd-ripping` | `optical-discs` | Ripping audio CDs on Linux, what each check proves, damaged discs, gaps and hidden tracks | shipped | on request | R50 |
 | `video-and-data-discs` | `optical-discs` | Imaging and rescuing discs, video tools, the law on protected ones, writing, checking and how long discs last | shipped | on request | R51 |

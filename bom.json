@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:9b5cbb73-5a3d-548e-8e1b-ad834b282060",
+  "serialNumber": "urn:uuid:5c21efea-d8d6-5470-8b4e-2234d361da02",
   "version": 1,
   "metadata": {
     "tools": {
@@ -18,7 +18,7 @@
       "type": "application",
       "bom-ref": "claude-code-skills",
       "name": "claude-code-skills",
-      "version": "0.1.75",
+      "version": "0.1.76",
       "licenses": [
         {
           "expression": "Apache-2.0"
@@ -33,15 +33,15 @@
       "properties": [
         {
           "name": "claude-code-skills:language",
-          "value": "Markdown: 446 file(s)"
+          "value": "Markdown: 447 file(s)"
         },
         {
           "name": "claude-code-skills:language",
-          "value": "JSON: 205 file(s)"
+          "value": "JSON: 206 file(s)"
         },
         {
           "name": "claude-code-skills:language",
-          "value": "Python: 68 file(s)"
+          "value": "Python: 70 file(s)"
         },
         {
           "name": "claude-code-skills:language",
@@ -466,9 +466,9 @@
     },
     {
       "type": "application",
-      "bom-ref": "plugin:engineering@0.1.75",
+      "bom-ref": "plugin:engineering@0.1.76",
       "name": "engineering",
-      "version": "0.1.75",
+      "version": "0.1.76",
       "description": "A Claude Code plugin from this repository's catalog.",
       "licenses": [
         {
@@ -4584,9 +4584,9 @@
     },
     {
       "type": "application",
-      "bom-ref": "plugin:personal@0.1.75",
+      "bom-ref": "plugin:personal@0.1.76",
       "name": "personal",
-      "version": "0.1.75",
+      "version": "0.1.76",
       "description": "A Claude Code plugin from this repository's catalog.",
       "licenses": [
         {
@@ -4652,11 +4652,15 @@
           "properties": [
             {
               "name": "claude-code-skills:fact-source",
-              "value": "raw.githubusercontent.com: 30 fact(s)"
+              "value": "raw.githubusercontent.com: 32 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "wiki.redump.info: 5 fact(s)"
+              "value": "forum.makemkv.com: 7 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "wiki.redump.info: 7 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -4664,7 +4668,7 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "forum.makemkv.com: 4 fact(s)"
+              "value": "forum.dbpoweramp.com: 4 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -4736,6 +4740,10 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "roozster.info: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "wiki.hydrogenaudio.org: 1 fact(s)"
             },
             {
@@ -4776,9 +4784,9 @@
     },
     {
       "type": "application",
-      "bom-ref": "plugin:standards@0.1.75",
+      "bom-ref": "plugin:standards@0.1.76",
       "name": "standards",
-      "version": "0.1.75",
+      "version": "0.1.76",
       "description": "A Claude Code plugin from this repository's catalog.",
       "licenses": [
         {
@@ -4999,9 +5007,9 @@
         "pkg:golang/github.com/vale-cli/vale/v3/cmd/vale@v3.33.1",
         "pkg:golang/github.com/zricethezav/gitleaks/v8@v8.30.1",
         "pkg:npm/%40anthropic-ai/claude-code@2.1.353",
-        "plugin:engineering@0.1.75",
-        "plugin:personal@0.1.75",
-        "plugin:standards@0.1.75",
+        "plugin:engineering@0.1.76",
+        "plugin:personal@0.1.76",
+        "plugin:standards@0.1.76",
         "project:skillcheck@0.0.0",
         "tool:GitHub-hosted runner@ubuntu-latest",
         "tool:Go@1.27",

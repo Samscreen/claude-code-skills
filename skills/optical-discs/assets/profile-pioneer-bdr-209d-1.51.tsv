@@ -1,0 +1,34 @@
+property	value	status	source	disc	runs	note
+model	PIONEER BD-RW BDR-209D	measured	INQUIRY	-	2	
+firmware	1.51	measured	INQUIRY	-	2	
+controller tag	SAT 8601	measured	READ BUFFER, mode 2, buffer F1	-	2	MakeMKV calls other BDR-209D units RS8600; whether that means another chip isn't settled
+read offset	+667	measured	audio rip matched AccurateRip	audio CD	1 disc, 14 tracks	AccurateRip agrees: https://www.accuraterip.com/driveoffsets.htm
+audio cache	yes, in one contiguous run	measured	cd-paranoia -A	audio CD	1	its verdict: Drive tests OK with Paranoia
+cache can be switched off	no	reported	the drive itself, mode page 08's changeable bits	-	1	
+C2 pointers, feature 001E	yes	reported	the drive itself	-	2	
+C2 pointers, mode page 2A	no	reported	the drive itself	-	2	the two disagree
+C2 pointers returned	yes	measured	READ CD with C2 asked for	audio CD	several	the SATA link reset during some of these reads; cause not settled
+C2 pointers are right		unknown			0	test: a damaged disc against a clean copy
+accurate stream	yes	measured	repeated reads lined up	audio CD	4 of 4	
+read speed, outer edge, disc loaded in quiet mode	8.6x	measured	timed reads	audio CD	7 of 8 loads timed	it declared 40x
+read speed, outer edge, disc loaded in performance or standard	13.0x	measured	timed reads	audio CD	6 loads	it declared 14x
+quiet mode set by command	yes	measured	BB with byte 10 set, read back by 3C 01 F4	-	several	optical-drives has the bytes
+mode change with the disc in	no change until reload	measured	timed reads	audio CD	several	at 40x, two switches came before a drop to 14x; cause not settled
+unsaved mode after a power cut	lost	measured	read back	-	1	
+saved mode after a power cut		unknown			0	test: save, cut the power, read back
+standard speed request, SET CD SPEED	accepted, no change	measured	asked for 4x and 40x, then timed	audio CD	1 each	a BDR-209M owner found the same: https://blog.geierb.de/quiet-mode-bei-pioneer-bluray-laufwerk-abschalten/
+speed limit, cdvdcontrol --pio-limit	accepted, no effect seen	unknown	timed reads	audio CD	1	it limits CDs to 24x, and nothing here read above 13x
+PureRead	not supported, by the drive's own flag	reported	settings page, byte 9	-	2	Real Time PureRead the same
+overread at the last track	a ripper stalled for many minutes at the lead-out	measured	a rip with overread on	audio CD	2	leave overread off; whether drive or program isn't settled
+declared speed while a disc is in	falls at times, never seen to rise	measured	mode page 2A, before and after	audio CD	14 loads	
+any DVD or Blu-ray behavior		unknown			0	no DVD or Blu-ray was tested
+sector order with sub-channel	sub-channel comes without C2	reported	redumper, for firmware 1.10: https://raw.githubusercontent.com/superg/redumper/main/drive.ixx	-	1 report	older firmware; not tried on 1.51
+Blu-ray reads stick near 2x		reported	https://forum.makemkv.com/forum/viewtopic.php?t=7658	Blu-ray video	several owners	some say performance mode cures it; not tried
+reads in short bursts in secure mode	up to a day a disc	reported	https://forum.dbpoweramp.com/forum/dbpoweramp/cd-ripper/38668-looking-for-advice-on-glacial-on-off-reading-pattern-with-secure-ripping	audio CD	1 owner	a second drive on the same computer did it too, so it may be the computer; not seen here
+BDXL	not supported	reported	https://research.exoticsilicon.com/articles/crystal_does_optical	-	1 report	
+reads some CD-Rs badly	another maker's drive read them clean	reported	https://www.basarforum.com/viewtopic.php?t=204	CD-R	1 owner	a BDR-208D and a BDR-209M, not this model
+AccurateRip track accuracy	98.14%, against 99.73% for the best drive	reported	https://forum.dbpoweramp.com/forum/dbpoweramp/cd-ripper/337997-cd-drive-accuracy-2026	audio CDs	484 users	supposes every model's owners have equally damaged discs
+audio cache is 0		wrong here	https://forum.dbpoweramp.com/forum/dbpoweramp/cd-ripper/36430-ripper-drive-configuration-issues	audio CD	1 owner	a program failed to detect it; cd-paranoia -A measured one here
+no C2 support		wrong here	https://forum.dbpoweramp.com/forum/dbpoweramp/cd-ripper/36430-ripper-drive-configuration-issues	-	1 owner	read from a specification sheet; this drive returns pointers
+has PureRead		wrong here	https://forum.imgburn.com/topic/25142-pioneer-bd-drive-utility-settings-and-imgburn-read-function/	-	1 owner	the BDR-209M's utility shows the option; this drive's flag says no
+runs firmware files made for RS8600		unknown	https://forum.makemkv.com/forum/viewtopic.php?t=38057	-	0	never send one: the chip's name must match first, and a wrong file can ruin the drive

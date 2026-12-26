@@ -16,7 +16,7 @@ Optical discs and drives, for someone who prefers open tools: what a drive is an
 and flash one, how to rip an audio CD and show the copy is right, and how to save, write and keep other
 discs. Administering the Linux host belongs to
 `operations`' `linux`, and unattended test runs on a device to `testing`'s `acceptance-runs`. The advice is
-general: no detail of any one person's drive.
+general; the one drive it names results for is an example.
 
 ## What applies to every module
 
@@ -42,10 +42,11 @@ mistakes, audit checks, reasons, dated facts and sources.
 
 | Module | Read it for |
 |---|---|
-| [`optical-drives`](references/optical-drives.md) | Identifying a drive and its features, C2 and read offset; speed, noise and Pioneer's Quiet Mode; which SCSI commands need root on Linux, containers and the locked tray; replacing a Windows-only utility; scanning disc quality with QPxTool; commands that ruin a drive; and studying an undocumented one |
+| [`optical-drives`](references/optical-drives.md) | Identifying a drive and its features, C2 and read offset; speed, noise and Pioneer's Quiet Mode; which SCSI commands need root on Linux, containers and the locked tray; replacing a Windows-only utility; scanning disc quality with QPxTool; and commands that ruin a drive |
 | [`audio-cd-ripping`](references/audio-cd-ripping.md) | Ripping music CDs with cyanrip, whipper, riprip or redumper; the read offset; what AccurateRip, CTDB, C2 and `flac -t` prove; scratched discs and CTDB repair; pregaps, hidden tracks, CD-Text, pre-emphasis and HDCD; and what to keep |
 | [`video-and-data-discs`](references/video-and-data-discs.md) | Saving a DVD, Blu-ray or data disc to an image, and rescuing a damaged one with ddrescue; FFmpeg, HandBrake, MakeMKV and media servers; copy protection and the law in the US, UK and Canada; writing and checking discs, repair data, M-DISC, and how long discs last |
 | [`drive-firmware`](references/drive-firmware.md) | Which drive to buy, labels, boards, rebadges and fakes; USB adapters that drop out; who can flash a drive on Linux; OmniDrive, redumper, MakeMKV's sdftool, freemkv-flash and makers' firmware; and the steps before and after a flash |
+| [`drive-profiles`](references/drive-profiles.md) | Finding out and recording what any drive really does: a baseline script, the test for each ability, sorting other people's claims into measured, reported, wrong here and unknown, where drive data lives, what open software can set by maker, studying an undocumented drive, and a finished Pioneer BDR-209D profile |
 
 ## When something here is wrong
 

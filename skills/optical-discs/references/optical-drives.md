@@ -2,12 +2,13 @@
 
 Read this for CD, DVD and Blu-ray drives as hardware, chiefly from Linux: finding out what a
 drive is and does, its speed, noise and other settings, which commands need root, replacing a
-Windows-only utility, scanning disc quality, and studying a drive nobody has documented.
+Windows-only utility, and scanning disc quality.
 
-Buying a drive, USB adapters and firmware are `drive-firmware`'s; audio CDs are `audio-cd-ripping`'s,
-and other discs `video-and-data-discs`'. The host itself is `operations`' `linux`;
-unattended runs on a device are `testing`'s `acceptance-runs`. Lines marked **seen once** come from
-tests on a single Pioneer BDR-209D, firmware 1.51: a lead to test, not a fact about your drive.
+Testing a drive and recording what it does is `drive-profiles`'. Buying a drive, USB adapters and
+firmware are `drive-firmware`'s; audio CDs are `audio-cd-ripping`'s, and other discs
+`video-and-data-discs`'. The host itself is `operations`' `linux`; unattended runs on a device are
+`testing`'s `acceptance-runs`. Lines marked **seen once** come from tests on a single Pioneer
+BDR-209D, firmware 1.51: a lead to test, not a fact about your drive.
 
 ## Rules
 
@@ -126,18 +127,7 @@ settings commands, so scan with a drive its list names.
 
 ### Studying an undocumented drive
 
-1. **Search what's already known:** your own records, then open projects for that maker.
-2. **Collect every read-only answer in one run,** as a baseline to compare with.
-3. **Open the maker's utility only for what's still missing,** and read its license first: many
-   forbid taking it apart, and the law differs by country. Its help file is free to read.
-4. **Confirm each command in two independent sources** before it's sent.
-5. **Script it with an allow list:** each test names the exact bytes it may send, and all else is
-   refused. Open the drive exclusively, and restore after an error, Ctrl+C or a closed terminal.
-6. **Try the script on a simulated drive, then in QEMU with its emulated `scsi-cd`,** and copy what
-   the real system does, such as udev's tray lock.
-7. **Change one thing at a time in random order,** repeat it, and compare with old records before
-   believing either.
-8. **Report the unit, disc, counts and conditions,** and what wasn't tested.
+`drive-profiles` has the steps, a script that collects every read-only answer, and what to record.
 
 ## Mistakes
 
@@ -154,7 +144,7 @@ Severity uses the standard's status words.
 
 | Check | What to look for | Severity | Fix |
 |---|---|---|---|
-| Firmware or region path | Code that can send `3B` or `A3` | `BLOCKER` | An allow list (step 5) |
+| Firmware or region path | Code that can send `3B` or `A3` | `BLOCKER` | An allow list (`drive-profiles`) |
 | Serial in a log | A drive's serial in a committed or shared file | `GAP` | Mask it (rule 9) |
 | A setting left changed | No restore on error or interruption | `GAP` | Restore and compare (rule 4) |
 | A save on every run | The save bit set routinely | `DRIFT` | The unsaved form (rule 6) |
