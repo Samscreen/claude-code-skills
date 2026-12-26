@@ -17,7 +17,8 @@ In Claude Code:
 /plugin install engineering@claude-code-skills
 ```
 
-The third plugin, `personal`, holds the owner's own skills, such as `linux-gaming`; install it
+The third plugin, `personal`, holds the owner's own skills, `linux-gaming` and
+`optical-discs`; install it
 with `/plugin install personal@claude-code-skills` if you want them.
 
 Before 0.1.1 the marketplace was called `rmccann-skills`. If you added it under that name,
@@ -114,6 +115,7 @@ To check another repository's prose against the house style, follow the house-st
 | `optimization-and-scheduling` | `engineering` | Solvers and schedules with the people in them: choosing a solver, modeling rules as constraints, fatigue, fairness and re-planning, lead-time quotes from backlog and capacity, simple rules against a solver, people overriding the plan, how full to load a day, simulating a shop, and checking every plan without trusting the solver |
 | `manufacturing` | `engineering` | Metal fabrication: choosing structural and abrasion-resistant plate (A36, A572-50, A514, AR grades and their brands) and what a purchase order states; plasma, oxyfuel and laser cutting and machining hard plate; press brake bending and rolling with K-factor tests and galvanized gauges; welding codes, WPS and PQR, preheat and heat input, dissimilar joints and fatigue; hardfacing and overlay plate; woven wire, perforated plate and screen hooks; spring wire, tool steel for tooling, plate rolling, 10 to 22 gauge sheet, punching and perforating, plastics forming, plasma and oxyfuel settings by thickness, and welding small wire, tool steel and thick AR plate; fabrication drawings and their tolerances; DXF files, nesting and release to the cutting table; bolts, galvanizing and paint; first-piece checks, gauges, bad parts and ISO 9001 in a small shop; and a glossary of the standard terms with US and international names, looked up by a script, with company maps onto its IDs kept in each company's own repository |
 | `linux-gaming` | `personal` | Windows games on Linux: Proton and GE-Proton per game, ProtonDB and Steam Deck ratings, anti-cheat, Bazzite on desktops and handheld PCs with updates and rollback, ntsync, Lutris, Heroic and Bottles, gamescope and MangoHud, and documented fixes for common problems |
+| `optical-discs` | `personal` | CD, DVD and Blu-ray drives, chiefly from Linux: what a drive is and really does, speed, noise and vendor settings, which commands need root, disc quality scans, firmware and what ruins a drive, and studying an undocumented one. Ripping isn't covered yet |
 
 More arrive one at a time, each through the review in
 [docs/authoring-a-skill.md](docs/authoring-a-skill.md). [ROADMAP.md](ROADMAP.md) lists every skill

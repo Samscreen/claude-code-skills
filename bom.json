@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:ef11f544-662e-56e9-82c9-2d44c61948f8",
+  "serialNumber": "urn:uuid:89a9146d-2cc9-53cc-86b7-f0f3ce12f62c",
   "version": 1,
   "metadata": {
     "tools": {
@@ -18,7 +18,7 @@
       "type": "application",
       "bom-ref": "claude-code-skills",
       "name": "claude-code-skills",
-      "version": "0.1.72",
+      "version": "0.1.73",
       "licenses": [
         {
           "expression": "Apache-2.0"
@@ -33,11 +33,11 @@
       "properties": [
         {
           "name": "claude-code-skills:language",
-          "value": "Markdown: 438 file(s)"
+          "value": "Markdown: 440 file(s)"
         },
         {
           "name": "claude-code-skills:language",
-          "value": "JSON: 201 file(s)"
+          "value": "JSON: 202 file(s)"
         },
         {
           "name": "claude-code-skills:language",
@@ -466,9 +466,9 @@
     },
     {
       "type": "application",
-      "bom-ref": "plugin:engineering@0.1.72",
+      "bom-ref": "plugin:engineering@0.1.73",
       "name": "engineering",
-      "version": "0.1.72",
+      "version": "0.1.73",
       "description": "A Claude Code plugin from this repository's catalog.",
       "licenses": [
         {
@@ -4584,9 +4584,9 @@
     },
     {
       "type": "application",
-      "bom-ref": "plugin:personal@0.1.72",
+      "bom-ref": "plugin:personal@0.1.73",
       "name": "personal",
-      "version": "0.1.72",
+      "version": "0.1.73",
       "description": "A Claude Code plugin from this repository's catalog.",
       "licenses": [
         {
@@ -4638,14 +4638,55 @@
               "value": "lore.kernel.org: 1 fact(s)"
             }
           ]
+        },
+        {
+          "type": "data",
+          "bom-ref": "skill:optical-discs",
+          "name": "optical-discs",
+          "description": "reviewed 2026-12-26",
+          "licenses": [
+            {
+              "expression": "Apache-2.0"
+            }
+          ],
+          "properties": [
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "raw.githubusercontent.com: 14 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "forum.makemkv.com: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "en.wikipedia.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "freemkv.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "pioneer.jp: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.accuraterip.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.stereonet.com: 1 fact(s)"
+            }
+          ]
         }
       ]
     },
     {
       "type": "application",
-      "bom-ref": "plugin:standards@0.1.72",
+      "bom-ref": "plugin:standards@0.1.73",
       "name": "standards",
-      "version": "0.1.72",
+      "version": "0.1.73",
       "description": "A Claude Code plugin from this repository's catalog.",
       "licenses": [
         {
@@ -4866,9 +4907,9 @@
         "pkg:golang/github.com/vale-cli/vale/v3/cmd/vale@v3.33.1",
         "pkg:golang/github.com/zricethezav/gitleaks/v8@v8.30.1",
         "pkg:npm/%40anthropic-ai/claude-code@2.1.353",
-        "plugin:engineering@0.1.72",
-        "plugin:personal@0.1.72",
-        "plugin:standards@0.1.72",
+        "plugin:engineering@0.1.73",
+        "plugin:personal@0.1.73",
+        "plugin:standards@0.1.73",
         "project:skillcheck@0.0.0",
         "tool:GitHub-hosted runner@ubuntu-latest",
         "tool:Go@1.27",

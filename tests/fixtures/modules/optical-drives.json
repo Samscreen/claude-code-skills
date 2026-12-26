@@ -1,0 +1,54 @@
+[
+  {
+    "query": "My Blu-ray burner is really loud when I put a disc in. Can I set quiet mode from Linux? The maker only has a Windows app.",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I find out what my DVD drive actually supports, from the command line on Fedora?",
+    "should_trigger": true
+  },
+  {
+    "query": "sg_raw says operation not permitted inside my distrobox even with sudo. What gives?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should I flash OmniDrive on my LG Blu-ray drive? How do I know it's a safe one?",
+    "should_trigger": true
+  },
+  {
+    "query": "The drive says 40x but the disc reads way slower. Is something wrong with it?",
+    "should_trigger": true
+  },
+  {
+    "query": "eject fails on /dev/sr0 with an illegal request sense code, but the button works",
+    "should_trigger": true
+  },
+  {
+    "query": "Which program on Linux can scan a burned disc for C1 and C2 errors?",
+    "should_trigger": true
+  },
+  {
+    "query": "I want to write a script that tries vendor commands on my optical drive. How do I do it without bricking it?",
+    "should_trigger": true
+  },
+  {
+    "query": "My external SSD keeps disconnecting on my Linux server; what do I look for in dmesg?",
+    "should_trigger": false,
+    "note": "linux"
+  },
+  {
+    "query": "Our overnight hardware test run stopped when the board dropped off. Is that a fail?",
+    "should_trigger": false,
+    "note": "acceptance-runs"
+  },
+  {
+    "query": "Which Proton version should I use for a game that needs its original disc?",
+    "should_trigger": false,
+    "note": "linux-gaming"
+  },
+  {
+    "query": "Dell released a BIOS update for our office PCs; how do we roll it out safely?",
+    "should_trigger": false,
+    "note": "windows-admin"
+  }
+]
