@@ -1,12 +1,12 @@
 # RESEARCH RUN R20b: Visual design and charts, what R20 didn't reach
 
-For the repository rmccann-hub/claude-code-skills · Prompt version 2 · Updated 26 December 2026
+For the repository rmccann-hub/claude-code-skills · Prompt version 3 · Updated 26 December 2026
 
 ## Who this is for
 
 A public repository that other code repositories are set up, audited and kept current against. It holds Agent Skills for Claude Code: Markdown guidance plus small scripts. Professional designers and developers will judge it, so it must be current, precise and sourced. Today is 26 December 2026.
 
-This run informs these modules: visual-theme, data-visualization, wall-displays. They already hold the Design Tokens format 2025.10 and its Resolver, Style Dictionary, OKLCH, light-dark(), WCAG 2.2 contrast, Windows contrast themes, color-blind-safe palettes, the current versions of the charting libraries, and an Office theme's twelve colors, so leave those out.
+This run informs these modules: visual-theme, data-visualization, choosing-charts, readable-charts-and-dashboards, wall-displays. `choosing-charts` and `readable-charts-and-dashboards` were built on 26 December 2026 from the UK government, ONS, Financial Times, Urban Institute, Datawrapper, Power BI, Tableau and NN/g guides and eight studies, so chart choice, axes, how much to show, labels and dashboard layout are covered: answer only the open points below. The modules already hold the Design Tokens format 2025.10 and its Resolver, Style Dictionary, OKLCH, light-dark(), WCAG 2.2 contrast, Windows contrast themes, color-blind-safe palettes, the current versions of the charting libraries, and an Office theme's twelve colors, so leave those out.
 
 ## Rules
 
@@ -42,27 +42,26 @@ Then these sections, in this order:
 
 ## What we believe (confirm or correct each)
 
-- The Financial Times Visual Vocabulary groups charts by the relationship they show: deviation, correlation, ranking, distribution, change over time, magnitude, part-to-whole, spatial and flow.
-- People read position along a common scale most accurately, then length, then angle and area (Cleveland and McGill, 1984; repeated by Heer and Bostock, 2010).
 - Material, Apple and Fluent each recommend dark gray rather than pure black surfaces, and lighter surfaces for raised layers.
 - Dark mode is not proven to reduce eye strain, and dark text on a light background is read a little faster by most people.
 - WCAG 3 is still a draft with no agreed contrast method, and APCA isn't part of it.
 - Aptos may be used on a web page only under a separate license, and isn't installed on machines without Microsoft 365.
 - The SIL Open Font License lets a font be bundled and subset, but a changed version can't keep a reserved name.
+- The published limits on a chart (four lines, four parts to a stack, five pie slices) are house rules: none cites a test for its number.
+- A title that states the finding is remembered better than one that names the axes (Borkin and others, 2016, on what people recall from charts).
 
 ## Questions
 
 ### Priority
 
-1. Choosing a chart: the FT Visual Vocabulary, Datawrapper's guidance, and Few, Tufte, Cairo and Munzner; where they agree and disagree on pies, two axes, axes that don't start at zero, 3D, and gauges; and the studies behind each point.
-2. Dashboards: published guidance on layout, how many figures to show, targets, comparisons, sparklines, and showing the age of the data; and the evidence, from Few, NN/g, Microsoft's Power BI and Fabric guidance, Tableau's own guidance and any study.
-3. Dark mode by platform: what Material 3, Apple, Fluent 2, GNOME and KDE say about dark surfaces, raised layers, saturated colors, images and shadows, quoted, and measured effects on reading speed and eye strain.
-4. Contrast beyond WCAG 2.2: WCAG 3's current draft, its date and what it says on contrast; APCA's status and license; and whether any law or platform accepts it.
-5. Type: system font stacks per platform, variable fonts and font-display, how to size and space text for reading, tabular figures in tables, the Open Font License's terms on bundling and subsetting, and Aptos's license and availability outside Microsoft 365.
+1. Dark mode by platform: what Material 3, Apple, Fluent 2, GNOME and KDE say about dark surfaces, raised layers, saturated colors, images and shadows, quoted, and measured effects on reading speed and eye strain.
+2. Contrast beyond WCAG 2.2: WCAG 3's current draft, its date and what it says on contrast; APCA's status and license; and whether any law or platform accepts it.
+3. Type: system font stacks per platform, variable fonts and font-display, how to size and space text for reading, tabular figures in tables, the Open Font License's terms on bundling and subsetting, and Aptos's license and availability outside Microsoft 365.
+4. Charts, only what we couldn't confirm: studies that measure how many lines, slices or stacked parts people can read; the 2011 study of dual-scale charts by Isenberg and others, and any repeat of it; studies of finding-style titles against descriptive ones; and studies of bullet graphs and sparklines against gauges and plain numbers.
+5. Dashboards, only evidence: any study that measures whether a dashboard changed a decision or a result, how many figures people take in at a glance, one screen against scrolling, and showing the age of the data.
 
 ### Standard
 
-6. Showing uncertainty and missing data: guidance and studies on error bars, bands, gaps and zeros.
-7. Large numbers of series, small multiples and direct labels: studies and each library's support.
-8. Tokens into Office: a theme's color and font schemes, any maintained tool that builds an Office theme from design tokens, and how charts in Excel and PowerPoint take them.
-9. Charts and themes AI assistants make: measured or documented faults, such as invented data, unreadable labels, one stock look, and failing contrast.
+6. Tokens into Office: a theme's color and font schemes, any maintained tool that builds an Office theme from design tokens, and how charts in Excel and PowerPoint take them.
+7. Charts and themes AI assistants make: measured or documented faults, such as invented data, unreadable labels, one stock look, and failing contrast.
+8. Charts for people who can't see them: published guidance and studies on text alternatives, data tables, sonification and keyboard use of interactive charts, and each main library's support.
