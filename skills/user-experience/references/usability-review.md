@@ -5,10 +5,10 @@ misleading status or progress, labels, counts and terms that don't say what they
 destructive action with no way back, errors with no next step, shortcuts for power users,
 rating severity, and what a review of the code alone can judge.
 
-Windows and dialogs are `windows-and-dialogs`'; settings, `settings-and-options`'; GUI tests
-and tests with people, `gui-testing`'s; components, layout, forms and loading states,
-`interface-patterns`'; command-line programs, `command-line-interfaces`'; reports after
-release, `feedback-loop`'s; accessibility, `visual-design`'s `accessibility` module.
+Windows and dialogs are `windows-and-dialogs`'; settings, `settings-and-options`'; GUI tests,
+`gui-testing`'s; watching people use it, `testing-with-people`'s; components, layout, forms and
+loading states, `interface-patterns`'; command-line programs, `command-line-interfaces`'; reports
+after release, `feedback-loop`'s; accessibility, `visual-design`'s `accessibility` module.
 
 ## Rules
 
@@ -41,8 +41,10 @@ release, `feedback-loop`'s; accessibility, `visual-design`'s `accessibility` mod
 ### Running the review
 
 - **Evaluators:** three to five, each alone (facts `uxr-evaluators`, `uxr-nng-howto`). One
-  finds about a third of the problems (fact `uxr-single-evaluator`). An agent's review counts
-  as one evaluator: our practice, not a published figure.
+  finds about a third of the problems (fact `uxr-single-evaluator`).
+- **An agent's review** is one evaluator at most: in studies, AI reviews found from 21% to 77% of
+  the listed issues, and over-reported. `testing-with-people` has the figures. Reproduce each
+  finding in the running program.
 - **Passes:** at least two (fact `uxr-two-passes`): the first for the flow, the second for each
   screen and control, heuristic by heuristic.
 - **Merging:** nobody sees another's list until all are done (fact `uxr-independent`).
@@ -59,8 +61,8 @@ release, `feedback-loop`'s; accessibility, `visual-design`'s `accessibility` mod
   share data; a constant drawn as if measured; a device list filled once; destructive
   handlers with neither undo nor confirmation; label strings, and internal terms in them; a
   dialog with no parent, or not opened by a user action; actions with no shortcut.
-- **It can't judge:** timing, such as a late progress bar or a flicker; look, such as layout,
-  clutter, contrast and stacking; whether users understand a word; how often a problem
+- **It can't judge:** timing, such as a late progress bar; look, such as layout, contrast and
+  stacking; whether users understand a word; how often a problem
   happens. Mark these `UNVERIFIABLE-HERE`, and run the program or hand them to `gui-testing`.
 
 ## Mistakes
@@ -70,16 +72,15 @@ Our own observations, from audits and agents' work; the first four, one desktop 
 - **A status line kept the last job's "Passed" through the next job.** Reset it at the start.
 - **The main window kept showing an unplugged device.** Listen for removal.
 - **A start-up estimate showed an unmeasured speed ("at 1.0x").** Show "measuring".
-- **Two file pickers had different meanings and near labels.** Name each by its file's use.
+- **Two file pickers had near labels.** Name each by its file's use.
 - **An agent adds a toggle instead of choosing a default.** Choose one, and keep the toggle only
   if someone needs both.
 - **An agent builds only the happy path,** with no empty, loading or error state, or a verdict
   computed apart from its detail. Build every state from one result.
-- **"Five evaluators find 75%," quoted as Nielsen's.** NN/g's page says three to five.
 - **A review of a personal project filed in a company's report repository.** A review holds the
-  product's internals: keep it where its owner keeps records, never across that line.
-- **Review records merged raw into another repository,** failing both destinations' document
-  tests. Its session files them, by its rules and evidence tooling.
+  product's internals: keep it where its owner keeps records.
+- **Review records merged raw into another repository,** failing its document tests. Its own
+  session files them.
 
 ## Audit
 
@@ -142,7 +143,7 @@ Severity uses the standard's status words.
 - **The reason:** heuristic 7 asks for shortcuts that let one design serve novices and experts
   (fact `uxr-h7-shortcuts`). The owner builds tools for power users and asked that nothing
   useful be taken away (the owner, 2026-11-10).
-- **What it costs:** each shortcut and option is more to test and document.
+- **What it costs:** more to test and document.
 
 ### The method
 
@@ -150,7 +151,7 @@ Severity uses the standard's status words.
   kept apart to the end stay independent, which is what extra evaluators add. Severity
   rated in the session is unreliable (fact `uxr-severity-after`).
 - **What it costs:** three to five people's time. Alone, do the passes on separate days, add an
-  agent's review as a second evaluator, and test with people. Records follow the rules of the
+  agent's review as a second list, and test with people. Records follow the rules of the
   repository that keeps them (lesson L77).
 
 ## Facts

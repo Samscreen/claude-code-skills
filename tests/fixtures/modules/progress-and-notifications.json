@@ -1,0 +1,54 @@
+[
+  {
+    "query": "A batch export takes about ten minutes. Should that be a modal progress dialog, and how do I let people know it finished if they've moved on to something else?",
+    "should_trigger": true
+  },
+  {
+    "query": "Loading a file takes anywhere from 100 ms to 8 seconds. When should I show a spinner, and when a progress bar?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our progress bar jumps to 99% and then sits there for three minutes. How should it work?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should the button next to our import progress say Cancel or Stop, given that the files already copied stay there?",
+    "should_trigger": true
+  },
+  {
+    "query": "When should my desktop app send a system notification, and what should the title say?",
+    "should_trigger": true
+  },
+  {
+    "query": "The main window takes four seconds to load its data. Do I wait to show it, or show it empty first?",
+    "should_trigger": true
+  },
+  {
+    "query": "What should happen to a running backup when the user closes the window halfway through?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I show progress on the Windows taskbar button, and should it flash when the job is done?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our update prompt is a modal dialog that ends up behind the main window. How should it be parented?",
+    "should_trigger": false,
+    "note": "windows-and-dialogs"
+  },
+  {
+    "query": "Our command-line tool prints a progress bar that fills the CI log with junk. How do we detect a terminal?",
+    "should_trigger": false,
+    "note": "command-line-interfaces"
+  },
+  {
+    "query": "How do I get a screen reader to announce 'Saved' without moving focus to it?",
+    "should_trigger": false,
+    "note": "accessibility"
+  },
+  {
+    "query": "The status line still says Passed while the next job is running. What else in the UI is misleading?",
+    "should_trigger": false,
+    "note": "usability-review"
+  }
+]

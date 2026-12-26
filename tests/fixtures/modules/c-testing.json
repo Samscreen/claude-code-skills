@@ -1,0 +1,50 @@
+[
+  {
+    "query": "Which unit test framework should our C library use: cmocka, Unity, Check or Criterion?",
+    "should_trigger": true
+  },
+  {
+    "query": "Write a libFuzzer harness for the packet parser in our C library and build it with Meson.",
+    "should_trigger": true
+  },
+  {
+    "query": "meson test shows SKIP for our cmocka tests and CI stays green. What's wrong?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I test that my C code survives malloc returning NULL at every call?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our fuzzer found a crash in the C parser. How do we keep that input as a regression test on every build?",
+    "should_trigger": true
+  },
+  {
+    "query": "Get a coverage report for our C project built with Meson, and fail CI if it drops below 80%.",
+    "should_trigger": true
+  },
+  {
+    "query": "Can we use AFL++ on our MIT-licensed C project now that its license changed?",
+    "should_trigger": true
+  },
+  {
+    "query": "Add an AddressSanitizer and UBSan job for our Meson C project, and make sure it actually fails on errors.",
+    "should_trigger": false,
+    "note": "c-build"
+  },
+  {
+    "query": "Is 80% line coverage a good target, or should we do something else to judge our test suite?",
+    "should_trigger": false,
+    "note": "the testing skill"
+  },
+  {
+    "query": "Does cl.exe support UndefinedBehaviorSanitizer, and how do I turn on /fsanitize=address in Meson?",
+    "should_trigger": false,
+    "note": "c-msvc"
+  },
+  {
+    "query": "Write a pytest fixture that fakes the HTTP client in our Python service.",
+    "should_trigger": false,
+    "note": "the testing skill"
+  }
+]

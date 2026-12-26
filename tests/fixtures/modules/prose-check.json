@@ -24,5 +24,10 @@
     "query": "Rewrite this README so it reads plainly and drops the marketing fluff.",
     "should_trigger": false,
     "note": "writing-style"
+  },
+  {
+    "query": "Set up markdownlint in CI so our Markdown layout stays consistent.",
+    "should_trigger": false,
+    "note": "markdown-linting"
   }
 ]

@@ -3,7 +3,7 @@ name: visual-design
 description: "How interfaces, charts and documents look and who can use them: tokens, palettes, dark mode, contrast, accessibility and WCAG, charts and their libraries. Read it before styling, charting or checking accessibility, and before any question about them."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-11-16"
+  reviewed: "2026-12-26"
 ---
 
 # Visual design

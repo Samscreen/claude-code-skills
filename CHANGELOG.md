@@ -11,6 +11,38 @@ Notable changes to this repository. The format follows
 - Three versions in the skills were behind: lru-cache is 11.6.8 (`caching`), Chart.js 4.6.4
   (`data-visualization`) and Checkov 3.4.17 (`infrastructure-as-code`). No advice changed.
 
+## [0.1.63] - 2026-12-26
+
+### Added
+
+- `coding`'s `windows-app-shipping`: turning a Python or C# desktop program into something people
+  can install, with signing, installers, updates and SmartScreen's warnings.
+- `coding`'s `windows-desktop-apps`: choosing a toolkit, high DPI, dark mode, where settings and logs
+  live, one copy at a time, notifications and crashes.
+- `coding`'s `c-testing` and `c-msvc`: testing and fuzzing C under Meson, and building it with
+  Microsoft's compiler.
+- `coding`'s `http-headers-and-cookies` and `web-platform-features`: two sets of response headers,
+  cookies and CORS; and the browser features that now replace a library.
+- `user-experience`'s `testing-with-people` and `progress-and-notifications`.
+- `house-style`'s `markdown-linting`, with a configuration and a CI job to copy, and
+  `docs-for-people-and-agents`: page length, how much of a file each agent reads, and docs an AI
+  wrote.
+
+### Changed
+
+- `javascript-coding` covers Temporal, `using`, TypeScript 7.1 and December's Node.js security
+  releases. Node.js 26 before 26.15.1 can run code from a request's JSON.
+- `javascript-security` covers Node's permission model, and has a check for hidden characters.
+- `gui-testing` replaces the Appium driver for Windows, which fails on Appium 4.
+- `windows-and-dialogs` says to open a window at once, and to show no value before it's true.
+- `settings-and-options` says where each platform puts a program's settings, and `accessibility` has
+  WCAG's rule on status messages.
+- `markdown-format` covers GitHub's alerts, and `documentation` a citation file.
+
+### Fixed
+
+- Eight placeholders written outside code, which vanished when the page was drawn.
+
 ## [0.1.62] - 2026-12-26
 
 ### Added

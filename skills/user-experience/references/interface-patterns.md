@@ -147,8 +147,8 @@ Severity uses the standard's status words.
   `ip-nng-skeleton`); Viget tested 136 people and the skeleton did worst on every measure (fact
   `ip-viget-skeleton`). So choose by fit: a skeleton keeps a page's shape, a spinner an area.
 - **What it costs:** a skeleton is a second layout to keep in step with the real one.
-- **When to choose differently:** for long work, show progress and a Cancel, as
-  `windows-and-dialogs` says.
+- **When to choose differently:** for long work, `progress-and-notifications` has the bar, the
+  count and the way out.
 
 ## Facts
 

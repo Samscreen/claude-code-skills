@@ -20,6 +20,10 @@
     "should_trigger": true
   },
   {
+    "query": "How should a warning box look in our README?",
+    "should_trigger": true
+  },
+  {
     "query": "Rewrite this README so it reads plainly and drops the marketing fluff.",
     "should_trigger": false,
     "note": "writing-style"
@@ -32,6 +36,6 @@
   {
     "query": "Our docs folder is one 2,000-line guide nobody can find anything in. How should we break it up?",
     "should_trigger": false,
-    "note": "documentation"
+    "note": "docs-for-people-and-agents"
   }
 ]

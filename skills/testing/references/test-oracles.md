@@ -94,7 +94,7 @@ shows it.
 - **Summarizing filed logs instead of checking them.** List the claims each one makes, and check
   each against the code or a fresh run.
 - **A test that looks up live outside data and fails as a failed step** when the entry is
-  missing. Pin or record the data, and fail with "fixture missing: <entry>".
+  missing. Pin or record the data, and fail with `fixture missing: <entry>`.
 - **Testing a network parser only with hand-written fixtures.** Record a real response and test
   against it, with the damaged-input samples dimension 5 asks for.
 - **Reporting a pass rate alone** for a tool that labels its own output.

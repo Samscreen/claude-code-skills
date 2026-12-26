@@ -1,12 +1,14 @@
 # Markdown format
 
 Read this for how a Markdown file is laid out: headings, paragraphs and wrapping, lists, code
-blocks, tables, links and emphasis, file names, and a README's sections, with why each rule is
-what it is.
+blocks, tables, links and emphasis, alerts, file names, and a README's sections, with why each
+rule is what it is.
 
 It details rules 8, 9 and 10 in this skill's `SKILL.md`, numbered as there. The words
-themselves, claims, instructions, spelling and records are `writing-style`; running the check
-is `prose-check`; docs beyond the README, `documentation`.
+themselves, claims, instructions, spelling and records are `writing-style`; checking the words
+is `prose-check`; checking this layout by machine, and where an alert is drawn,
+`markdown-linting`; docs beyond the README, `documentation`; how long a page should be,
+`docs-for-people-and-agents`.
 
 ## Rules
 
@@ -60,6 +62,20 @@ is `prose-check`; docs beyond the README, `documentation`.
 - **Bold** opens a paragraph or list item with its key phrase, and *italics* name a section
   being cited. Neither does anything else.
 
+### Alerts
+
+- **GitHub's alerts, such as `> [!WARNING]`, only where the page is read on GitHub or GitLab,**
+  and one or two a page. Many other readers show the marker as text (`markdown-linting`).
+- **The marker stands alone on its line, in capitals,** and never inside a list, where GitHub
+  doesn't draw it.
+- **The words say how serious it is by themselves:** "Back up the database first: this can't be
+  undone."
+
+```markdown
+> [!WARNING]
+> Back up the database first: this can't be undone.
+```
+
 ### File names
 
 - **Lowercase with hyphens,** such as `authoring-a-skill.md` (rule 9), apart from the usual
@@ -92,6 +108,8 @@ comment says where the output starts and ends, and what writes it.
 - **Link text that says "here"** or "this link".
 - **Bold or code formatting for emphasis:** each says something else, so emphasis goes in the
   words.
+- **An alert for every remark:** a page full of them warns of nothing.
+- **A `<placeholder>` outside code.** It's read as HTML and vanishes, so it goes in backticks.
 - **A README with a section missing,** or its sections out of order (rule 10). Short is fine.
 - **Fixing a generated README section by hand:** the next run undoes it. Fix its source.
 
@@ -107,6 +125,7 @@ Severity uses the standard's status words: `BLOCKER`, `DRIFT`, `GAP`, `OVER`, `M
 | Lines wrap at 100 | `prose-check`'s wrap check, which skips frontmatter, code and tables, and doesn't count URLs | `DRIFT` | Rewrap the paragraph |
 | File names | `git ls-files` for capitals or underscores outside the usual root files | `DRIFT` | Rename, and fix the links |
 | Code blocks name a language | Fences with no language after them | `DRIFT` | Add it, or `text` |
+| Alerts fit their reader | `git grep -n '\[!' -- '*.md'` | `DRIFT` where the page is read elsewhere | Reword as a sentence |
 
 ## Why
 
@@ -125,6 +144,8 @@ scrolling sideways. Fenced code with a language gets highlighted.
 **Others:** some guides use title case. The check takes one side, so a repository mixing the two
 is flagged. **Cost:** rewrapping a paragraph changes every line after the edit. Wrapping at
 sentence ends would avoid that, at the price of ragged files, so this style wraps by length.
+An alert draws the eye where it's drawn; elsewhere it's a quotation with a stray marker, so the
+words have to work alone.
 
 ### 9. Code formatting and file names
 

@@ -5,8 +5,9 @@ and sanitizing with `setHTML()` or DOMPurify, Trusted Types, Content Security Po
 Integrity, and `target="_blank"` with `noopener`.
 
 Markup, accessibility, forms and CSS are `html-coding`'s. JavaScript and TypeScript are
-`javascript-coding`'s, and their server-side security `javascript-security`'s. Pinning versions,
-lockfiles and CI are the project-bootstrap-and-audit standard's *Language toolchains*.
+`javascript-coding`'s, and their server-side security `javascript-security`'s. The other response
+headers, cookies and CORS are `http-headers-and-cookies`'. Pinning versions, lockfiles and CI are
+the project-bootstrap-and-audit standard's *Language toolchains*.
 
 ## Rules
 

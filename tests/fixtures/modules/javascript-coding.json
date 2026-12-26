@@ -32,12 +32,12 @@
   {
     "query": "How should I structure the unit tests for this service, and when should I mock the database?",
     "should_trigger": false,
-    "note": "testing (planned)"
+    "note": "test-strategy, in testing"
   },
   {
     "query": "Should we set a minimum release age in .npmrc after the npm worm attacks?",
     "should_trigger": false,
-    "note": "supply-chain-security (planned, in security)"
+    "note": "supply-chain-security, in security"
   },
   {
     "query": "Write a bash script that backs up the logs directory every night.",

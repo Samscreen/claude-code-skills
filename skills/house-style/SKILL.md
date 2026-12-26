@@ -3,7 +3,7 @@ name: house-style
 description: "Prose and Markdown in one house style: the answer first, plain words, facts with sources, American spelling; ships a Vale style. Read it before writing a README, docs, records, changelogs, pull requests or reports, and before any question on style."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-11-30"
+  reviewed: "2026-12-26"
 ---
 
 # House style
@@ -64,7 +64,9 @@ it to the text you hand back.
   what writes it.
 
 HouseStyle, a Vale style shipped in [assets/vale/HouseStyle/](assets/vale/HouseStyle/.vale.ini),
-checks rules 3, 8 and 12, and skips words in double quotes. The rest are for review.
+checks rules 3, 8 and 12, and skips words in double quotes. A markdownlint configuration in
+[assets/markdownlint/](assets/markdownlint/.markdownlint.jsonc) checks a file's structure, and the
+`markdown-linting` module says which rules that covers. The rest are for review.
 
 ## Modules
 
@@ -75,9 +77,11 @@ as fact `vale-current`, and the fact's row is in whichever module holds it.
 | Module | Read it for |
 |---|---|
 | [`writing-style`](references/writing-style.md) | writing or reviewing what prose says: claims and their evidence, instructions for a reader who isn't a programmer, word choice, spelling, dates and records, and why each rule is what it is |
-| [`markdown-format`](references/markdown-format.md) | how a Markdown file is laid out: headings, wrapping, lists, code blocks, tables, links, file names and a README's sections, and why each rule is what it is |
+| [`markdown-format`](references/markdown-format.md) | how a Markdown file is laid out: headings, wrapping, lists, code blocks, tables, links, alerts, file names and a README's sections, and why each rule is what it is |
 | [`prose-check`](references/prose-check.md) | adding the Vale check to a repository, running it locally, tuning it for a repository's own names and records, or a rule that flags something it shouldn't |
-| [`documentation`](references/documentation.md) | Docs beyond the README: the four kinds of page, reference generated from code, one place per fact, docs checked in CI, diagrams as text, docs sites, splitting long documents, and docs in the same pull request |
+| [`documentation`](references/documentation.md) | Docs beyond the README: the four kinds of page, reference generated from code, one place per fact, docs checked in CI, diagrams as text, docs sites, a citation file, and docs in the same pull request |
+| [`docs-for-people-and-agents`](references/docs-for-people-and-agents.md) | how long a page should be and splitting one, how much of a file each agent reads, `llms.txt`, where to break lines, and documentation an AI wrote: checking it, and projects' policies |
+| [`markdown-linting`](references/markdown-linting.md) | checking Markdown's structure by machine: markdownlint or rumdl, its configuration and CI job, which rule holds which house rule, broken links, and alerts such as `> [!NOTE]` and where they're drawn |
 
 ## What this doesn't cover
 

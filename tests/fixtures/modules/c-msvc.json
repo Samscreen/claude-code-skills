@@ -1,0 +1,45 @@
+[
+  {
+    "query": "Which security flags should we turn on when building our C program with Visual Studio's cl?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our Meson build stops on Windows with 'does not support sanitizer arguments' for address,undefined. Why?",
+    "should_trigger": true
+  },
+  {
+    "query": "Does MSVC support C23? Can I use nullptr, constexpr and typeof in our C code?",
+    "should_trigger": true
+  },
+  {
+    "query": "Port this Linux C tool so it builds with cl.exe: it uses variable-length arrays and __attribute__.",
+    "should_trigger": true
+  },
+  {
+    "query": "Should our C program link /MT or /MD, and how do I set that in meson.build?",
+    "should_trigger": true
+  },
+  {
+    "query": "Run /analyze on our C code in CI and fail the build on what it finds.",
+    "should_trigger": true
+  },
+  {
+    "query": "Is clang-cl worth adding beside cl for our Windows C build?",
+    "should_trigger": true
+  },
+  {
+    "query": "Set up the meson.build for a new C command-line tool on Linux: C standard, warnings, and hardening flags.",
+    "should_trigger": false,
+    "note": "c-build"
+  },
+  {
+    "query": "Turn on nullable warnings as errors in our .NET solution with Directory.Build.props.",
+    "should_trigger": false,
+    "note": "csharp-coding"
+  },
+  {
+    "query": "Our Windows service crashed and left a dump file. How do I read it?",
+    "should_trigger": false,
+    "note": "the operations skill"
+  }
+]

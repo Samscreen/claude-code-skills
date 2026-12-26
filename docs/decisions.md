@@ -22,6 +22,37 @@ the last section lists each that still stands or is cited.
   `--verify` can't see them, the gap recorded on 2026-12-24. Those facts keep their dates, as do the
   ones whose sites refused to be read.
 
+## 2026-12-26 — R41, R27b, R12b, R10b and R02b taken in: ten modules, and what the reports got wrong
+
+- **Asked, by the owner (2026-12-26):** they ran the five prompts on claude.ai and attached the
+  reports. Each is filed under `research/runs/` with a table of what was verified, contradicted or
+  couldn't be checked, and the saved prompts are the versions run.
+- **Built:** `windows-app-shipping`, `windows-desktop-apps`, `c-testing`, `c-msvc`,
+  `http-headers-and-cookies` and `web-platform-features` in `coding`; `testing-with-people` and
+  `progress-and-notifications` in `user-experience`; `markdown-linting` and
+  `docs-for-people-and-agents` in `house-style`.
+- **Homes considered:** each module nearest the subject was within a few hundred characters of the
+  16,000 limit, among them `csharp-coding`, `c-build`, `c-coding`, `javascript-security`, `gui-testing`,
+  `usability-review`, `windows-and-dialogs`, `documentation` and `markdown-format`. Fuzzing moved from
+  `c-build` to `c-testing`. Settings locations fit `settings-and-options`, status messages
+  `accessibility`, and citation files `documentation`, so those got no file of their own.
+- **Contradicted by the sources:** Nuitka is AGPL with an exception, not Apache-2.0. Artifact
+  Signing serves organizations in twelve regions, not four. cmocka writes to standard output, and
+  µnit does have a release. `Referrer-Policy: no-referrer` makes a same-origin form post send
+  `Origin: null`, so the internal headers use `same-origin`. The markdownlint library is 0.42.2, not
+  0.40.0. KDE does publish guidance on notifications.
+- **Missed by the reports:** rumdl before 0.4.4 could delete files outside a repository; and `meson
+  test` passes a TAP test that prints no results.
+- **Tested here:** freezing with PyInstaller and publishing with .NET 11, on Linux; the C examples,
+  with libFuzzer, AFL++, gcovr and Mull; both sets of headers, in Chromium; and both Markdown linters.
+- **Not tested:** anything on Windows or macOS, so signing, installers, high DPI, dark mode, MSVC and
+  the desktop GUI drivers rest on their makers' pages. Firefox, Safari, IIS, Apache and Caddy weren't
+  run, nor the Markdown job on GitHub. The trigger evaluations are by hand only.
+- **Not adopted here:** the Markdown lint job, which finds 153 problems in 55 of this repository's
+  files.
+- **Released as 0.1.63.** `src/skillcheck/core/` is unchanged since 0.1.50, so that release's
+  mutation run stands.
+
 ## 2026-12-26 — R08b, R09b and R11b taken in: six modules, and three claims contradicted
 
 - **Asked, by the owner (2026-12-26):** they ran the three prompts on claude.ai and attached the

@@ -37,5 +37,10 @@
     "query": "Write pytest-qt tests that click through the export wizard and check the result.",
     "should_trigger": false,
     "note": "gui-testing"
+  },
+  {
+    "query": "I have five coworkers for an hour each. What tasks do I give them, and what do I write down while they use the app?",
+    "should_trigger": false,
+    "note": "testing-with-people"
   }
 ]
