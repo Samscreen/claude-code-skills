@@ -6,6 +6,24 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-26 — Weekly re-check: three versions moved, and two sources no longer back their facts
+
+- **Asked, by the owner (2026-12-25):** a weekly run checks the dated facts again and opens one pull
+  request, which waits for the owner to approve it.
+- **Checked:** all 2,273 facts with `--verify`; none was due by its date. Each quote reported
+  missing was looked for again at its source, where the source could be read.
+- **Corrected:** `ca-lru-cache`, `dv-chartjs` and `iac-checkov`, each a newer release.
+- **Left for the owner:** `plastic-strip-time`. Palram sends US readers to a page without the quote.
+  Its US guide gives no time per millimeter, heats both sides above 3 mm, not 4, and holds the sheet
+  at 95 to 105 °C, below the module's 110 to 140 °C. Following it would change the advice.
+- **Gone:** `roll-carell-pinch-types`' page. Carell rebuilt its site, and the text wasn't found on
+  its new plate roll page, so the fact keeps its date until another source is chosen.
+- **Not a change:** quotes in a PDF, a gzipped page or a page built by script are still there, and
+  `--verify` can't see them, the gap recorded on 2026-12-24. Those facts keep their dates, as do the
+  ones whose sites refused to be read.
+- **Merged and released as 0.1.65** on the owner's word of 2026-12-26. `src/skillcheck/core/` is
+  unchanged since 0.1.50, so that release's mutation run stands.
+
 ## 2026-12-26 — A pull request that waits keeps its record entries in its description
 
 - **Asked, by the owner (2026-12-26):** "send the fix to thje main chat so it gets fixed for real",
