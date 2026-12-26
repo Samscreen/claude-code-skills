@@ -6,6 +6,12 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-26 — `AGENTS.md` says where a merge ships
+
+- **Found by the re-check of 2026-12-26:** "A merge ships" is true of an account that added this repository, and not of
+  an organization's copy, which moves only when its own catalog's pins do. Who may merge doesn't change.
+- **Merged on the owner's word (2026-12-26),** "yes, merge both", since the line is in the merge rules.
+
 ## 2026-12-26 — `optical-discs` can study a drive nobody has documented
 
 - **Asked, by the owner (2026-12-26):** keep the method of a finished drive study, because "what if we need to do this

@@ -6,6 +6,11 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- `AGENTS.md` says where a merge ships: accounts that added this repository, while an organization's copy moves with
+  its pins.
+
 ## [0.1.78] - 2026-12-26
 
 ### Added
