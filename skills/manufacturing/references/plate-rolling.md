@@ -12,9 +12,9 @@ the seam.
 ## Rules
 
 1. **Know what the machine leaves flat.** A pyramid 3-roll can't prebend: bump the ends on a
-   press brake, or add stock and trim. An initial-pinch 3-roll, for lighter work, is reloaded to
-   prebend its second end; a double-pinch 3-roll prebends both ends, then reverses (fact
-   `roll-carell-pinch-types`). A variable-geometry 3-roll prebends both edges in place, and a
+   press brake, or add stock and trim. An initial-pinch 3-roll is reloaded to prebend its
+   second end; a double-pinch 3-roll prebends both ends without reloading (fact
+   `roll-pinch-types`). A variable-geometry 3-roll prebends both edges in place, and a
    4-roll keeps it pinched. Fact `form-roll-flats` gives the light-duty flat; near prebend
    capacity flats run larger, as the edge's short lever arm needs the most force (fact
    `roll-davi-prebend-limit`). Take the flat from the chart or a trial; leave trim stock.
@@ -166,7 +166,7 @@ Values from makers, mills and OSHA, named above by ID. Checked 2026-12-09.
 | `roll-mg-chart-basis` | MG rates at 3 times the top roll and 260 N/mm² (37.7 ksi) yield | [MG](https://mgsrl.com/wp-content/uploads/2022/05/2022-WHO-WE-ARE-ENG.pdf) | "3 times the diameter of their top roll" | 2026-12-09 | 2027-12-09 |
 | `roll-davi-prebend-limit` | Prebending needs more force than rolling and caps the thickness rating | [Davi](https://www.davi.com/en/resources/glossary/pre-bending) | "pre-bending limits a machine's maximum nominal thickness rating" | 2026-12-09 | 2027-12-09 |
 | `roll-davi-4roll-min-dia` | A 4-roll prebends to 1.1 times the top roll diameter | [Davi](https://www.davi.com/en/resources/glossary/pre-bending) | "reaching 1.1 times the top roll diameter" | 2026-12-09 | 2027-12-09 |
-| `roll-carell-pinch-types` | Initial-pinch rolls suit lighter work; 3-roll double-pinch prebends both ends, then reverses | [Carell](https://carellcorp.com/PlateRolls.html) | "switching roll rotation direction to roll the cylinder body" | 2026-12-09 | 2027-12-09 |
+| `roll-pinch-types` | An initial-pinch roll must be reloaded to prebend both ends; a double-pinch 3-roll needn't be | [RMT](https://rmtus.com/benefits-of-a-3-roll-plate-roll) | "it does require removing and reloading the sheet in order to pre-bend both ends" and "allows pre-bending of both ends of the workpiece without the need to remove it from the machine" | 2026-12-26 | 2027-12-26 |
 | `roll-creusabro-rolling` | Creusabro 4800 (370 HB): inside diameter 30t or more, above 10 °C (50 °F), twice S355's force | [Industeel](https://www.creusabro.com/sites/default/files/2025-07/DS-WRS-Creusabro-4800-11-2022.pdf) | "about double that of a S355 type" | 2026-12-09 | 2027-12-09 |
 | `roll-bisalloy-rolling-radii` | Radii cover rolling; plate 20 to 100 °C (68 to 212 °F); 50 % larger for single-pass pressing | [Bisalloy](https://www.bisalloy.com/app/uploads/sites/6/2023/10/200723-C1L2P1-Technical-Guide-Bending-Rolling-Shearing-Punching-WEB-SINGLES.pdf) | "minimum former radii for cold rolling or bending" | 2026-12-09 | 2027-12-09 |
 | `roll-ssab-no-rebend` | Rebending reduces bendability | [SSAB](https://www.ssab.com/-/media/files/en/hardox/bending-hardox-wear-plate-105-en-v3-2024.pdf) | "Avoid rebending to correct the profile angle" | 2026-12-09 | 2027-12-09 |
@@ -187,7 +187,7 @@ stated in our own words with a link.
 
 | Source | Used for | License |
 |---|---|---|
-| Davi, MG and Carell pages, each linked under Facts | Machine types, chart basis, prebending | Copyright of each maker; own words, short quotes |
+| Davi, MG and RMT pages, each linked under Facts | Machine types, chart basis, prebending | Copyright of each maker; own words, short quotes |
 | SSAB, CMC, Algoma, Industeel, Bisalloy, JFE pages, each linked under Facts | Radii, yields, rolling limits, temperature, direction | Copyright of each mill; own words, short quotes |
 | AISI RP98-1 | Structural radii, edges | Copyright AISI; own words, short quotes |
 | OSHA 29 CFR 1910.212 and OSHA 3170 | Guarding | US federal works, public domain |

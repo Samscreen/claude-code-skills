@@ -28,9 +28,10 @@ profile's supplier and a shop trial settle them.
    never at or below 90 °C (194 °F), and under 180 °C (356 °F), where it discolors, then degrades
    (facts `plastic-oven-time`, `plastic-pvc-hot-band`). Read the surface with an IR thermometer
    checked against a contact probe, or temperature strips. Ventilate. CPVC forms hotter: ask.
-6. **Time the heat by thickness, then confirm it.** Strip heater 30 to 40 s per mm, both sides
-   above 4 mm (0.16 in) (fact `plastic-strip-time`); oven 3 min per mm (fact `plastic-oven-time`).
-   For 1/8 in (3.2 mm): about 95 to 130 s, or 10 min (computed). Heat evenly through the wall.
+6. **Time the heat by thickness, then confirm it.** Start a strip or radiant heater at 25 to
+   40 s per mm (fact `plastic-strip-time`), and heat both sides from 3 mm (0.12 in) (fact
+   `plastic-both-sides`); oven 3 min per mm (fact `plastic-oven-time`). For 1/8 in (3.2 mm): about
+   80 to 130 s, or 10 min (computed). Heat evenly through the wall.
 7. **Set radius, heated zone and legs together:** inside radius at least 2 to 3t, heated zone at
    least 5t, legs at least 20t or heat the whole piece (fact `plastic-hot-geometry`). A wider zone
    gives a larger radius; for a tighter one, heat a narrow band on the inside face.
@@ -84,7 +85,6 @@ profile's supplier and a shop trial settle them.
 - **Steel rules on plastic.** A steel R/t or springback formula fails: plastic creeps back.
 - **The heater's dial as the sheet temperature.** Measure the sheet.
 - **A cold-curve limit read as a cold-bend radius.** 250t is for a strip held curved.
-- **A white band rejected as a crack, or a craze passed as whitening.** Look at 10×; test impact.
 - **One angle reading, at release.** It moves for days.
 - **Cast urethane treated like TPU.** Heat chars a thermoset; it doesn't soften it.
 
@@ -117,7 +117,8 @@ Severity uses the standard's status words.
 
 - **The advice:** hot-bend at a measured 110 to 140 °C.
 - **The reason:** too cold leaves a stressed, fragile bend; too hot discolors and fumes.
-- **What others do, and why:** some makers quote a lower band for their own clear grade.
+- **What others do, and why:** Palram holds its clear sheet at 95 to 105 °C (203 to 221 °F) (fact
+  `plastic-both-sides`).
 - **What it costs:** a thermometer and the time to use it.
 - **When to choose differently:** the grade's maker gives another band.
 
@@ -142,7 +143,8 @@ Values from makers' guides, standards pages and papers, named above by ID. Check
 | `plastic-hot-geometry` | Hot bend radius at least 2 to 3t; heated zone at least 5t; legs of 20t don't warp | [Kömmerling](https://www.komasheets.com/cms16/files/Koemmerling-PVC-U-sheets-in-use-brochure-24211700600826-web.pdf) | "The heated zone should have a width of at least five times the thickness of the sheet." | 2026-12-09 | 2027-12-09 |
 | `plastic-oven-time` | Oven: PVC-U 110 to 140 °C, 3 min/mm; PE-HD 125 to 150 °C, 6 min/mm; PVC-U elongation lowest at 135 °C | [Simona](https://www.simona.de/fileadmin/user_upload/Medien/Mediacenter/Verarbeitungshinweise/work.info_Thermoforming__Hot-Forming__Bending.pdf) | "The elongation at break of PVC-U has a minimum at 135 °C." | 2026-12-09 | 2027-12-09 |
 | `plastic-release-40` | Slow cooling and release at about 40 °C (104 °F) minimize distortion | [Simona](https://www.simona.de/fileadmin/user_upload/Medien/Mediacenter/Verarbeitungshinweise/work.info_Thermoforming__Hot-Forming__Bending.pdf) | "low demoulding temperature (40 °C)" | 2026-12-09 | 2027-12-09 |
-| `plastic-strip-time` | PVC sheet on a strip heater: 30 to 40 s per mm; both sides above 4 mm | [Palram](https://www.palram.com/product/palclear-pvc-flat-sheets/) | "PVC sheets require heating approximately 30 to 40 seconds per millimeter prior to being bent." | 2026-12-09 | 2027-06-09 |
+| `plastic-strip-time` | PVC: 25 s per mm for solid sheet in a vacuum former; 30 to 40 s for foam-core sheet at a bend. None found for solid sheet at a bend | [Simona](https://www.simona.de/fileadmin/user_upload/Medien/Mediacenter/Verarbeitungshinweise/work.info_Thermoforming__Hot-Forming__Bending.pdf), [Palboard](https://www.emplastic.com/docs/default-source/em-documents/em-plastic-site-documents/palboard_fabrication_guide.pdf) | Checked by hand, 2026-12-26: “the time for PVC is approx. 25 sec.” and “30 to 40 seconds per millimeter of thickness” | 2026-12-26 | 2027-12-26 |
+| `plastic-both-sides` | Heat PVC sheet from both sides from 3 mm; Palram's clear sheet above 3 mm, at 95 to 105 °C | [Kömmerling](https://www.komasheets.com/cms16/files/Koemmerling-PVC-U-sheets-in-use-brochure-24211700600826-web.pdf), [Palclear's guide](https://www.palram.com/us/product/palclear/) | Checked by hand, 2026-12-26: “sheets 3 mm thick and more be heated on both sides” | 2026-12-26 | 2027-12-26 |
 | `plastic-memory` | Extrusion orientation recovers above the glass transition; annealing can't remove it | [Simona](https://www.simona.de/fileadmin/user_upload/Medien/Mediacenter/Technische_Informationen/technical.Handbook_SIMONA_Plastics.pdf) | "it is not possible to eliminate orientations by conventional annealing" | 2026-12-09 | 2027-12-09 |
 | `plastic-en479` | EN 479:2018 heat reversion of PVC-U profile: 1 h at 100 °C (212 °F), three specimens of 250 mm or more | [SIST preview](https://preview.sist.si/sist-preview/61636/9532b68fd2624b72ba22878c9b17236f/SIST-EN-479-2018.pdf) | "maintained in an oven at 100 °C for 1 h" | 2026-12-09 | 2027-12-09 |
 | `plastic-whitening` | Whitening in rubber-modified PVC is cavities in burst rubber particles; less whitening, lower impact | [Breuer et al., 1977](https://doi.org/10.1080/00222347708212908) | "crazing did not significantly contribute to either volume dilation or stress-whitening" | 2026-12-09 | 2027-12-09 |
