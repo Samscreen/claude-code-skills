@@ -6,6 +6,13 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.72] - 2026-12-26
+
+### Added
+
+- `testing`: a test handed to a person keeps its script, working files and results in one folder,
+  `Downloads/output-<what it tests>`, never in the home folder.
+
 ## [0.1.71] - 2026-12-26
 
 Five new modules for a small company's IT and its Epicor system, from research runs R43 to R45.

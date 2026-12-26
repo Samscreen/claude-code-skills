@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:c02a6c69-b80b-59e6-8dcf-62d461dbf30a",
+  "serialNumber": "urn:uuid:ef11f544-662e-56e9-82c9-2d44c61948f8",
   "version": 1,
   "metadata": {
     "tools": {
@@ -18,7 +18,7 @@
       "type": "application",
       "bom-ref": "claude-code-skills",
       "name": "claude-code-skills",
-      "version": "0.1.71",
+      "version": "0.1.72",
       "licenses": [
         {
           "expression": "Apache-2.0"
@@ -466,9 +466,9 @@
     },
     {
       "type": "application",
-      "bom-ref": "plugin:engineering@0.1.71",
+      "bom-ref": "plugin:engineering@0.1.72",
       "name": "engineering",
-      "version": "0.1.71",
+      "version": "0.1.72",
       "description": "A Claude Code plugin from this repository's catalog.",
       "licenses": [
         {
@@ -4584,9 +4584,9 @@
     },
     {
       "type": "application",
-      "bom-ref": "plugin:personal@0.1.71",
+      "bom-ref": "plugin:personal@0.1.72",
       "name": "personal",
-      "version": "0.1.71",
+      "version": "0.1.72",
       "description": "A Claude Code plugin from this repository's catalog.",
       "licenses": [
         {
@@ -4643,9 +4643,9 @@
     },
     {
       "type": "application",
-      "bom-ref": "plugin:standards@0.1.71",
+      "bom-ref": "plugin:standards@0.1.72",
       "name": "standards",
-      "version": "0.1.71",
+      "version": "0.1.72",
       "description": "A Claude Code plugin from this repository's catalog.",
       "licenses": [
         {
@@ -4866,9 +4866,9 @@
         "pkg:golang/github.com/vale-cli/vale/v3/cmd/vale@v3.33.1",
         "pkg:golang/github.com/zricethezav/gitleaks/v8@v8.30.1",
         "pkg:npm/%40anthropic-ai/claude-code@2.1.353",
-        "plugin:engineering@0.1.71",
-        "plugin:personal@0.1.71",
-        "plugin:standards@0.1.71",
+        "plugin:engineering@0.1.72",
+        "plugin:personal@0.1.72",
+        "plugin:standards@0.1.72",
         "project:skillcheck@0.0.0",
         "tool:GitHub-hosted runner@ubuntu-latest",
         "tool:Go@1.27",

@@ -102,6 +102,8 @@ Each says what fails when it's broken. One that names nothing is advice: nothing
 - **A commit that adds a Markdown file names the homes it considered,** and why none fit; **a
   session that stops with work outstanding says what it waits on, and from whom.** Nothing
   checks either.
+- **A test the owner runs keeps to `Downloads/output-<what it tests>`,** Bazzite or Windows, by rule 7
+  of the `testing` skill, never the home folder (the owner, 2026-12-26). Nothing checks it.
 - **UTC is the stamp, and a local time is derived from it.** Every time in the repository is
   UTC with its zone (`14:05 UTC`, or ISO 8601 with `Z`). To the owner, New York time on a
   12-hour clock comes first, the stamp beside it, from `uv run skillcheck --time <stamp>
