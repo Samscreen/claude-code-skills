@@ -1,0 +1,45 @@
+[
+  {
+    "query": "Which font stack should our reports use so they look right on machines that don't have Aptos?",
+    "should_trigger": true
+  },
+  {
+    "query": "When our web font loads, the whole page jumps down a bit. How do we stop that?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can we bundle an Open Font License font in our installer, and may we strip out the characters we don't need?",
+    "should_trigger": true
+  },
+  {
+    "query": "The numbers in our table don't line up from row to row, even though the column is right-aligned.",
+    "should_trigger": true
+  },
+  {
+    "query": "How wide should the text column be on our help pages, and is max-width: 80ch right?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is one variable font file smaller than shipping regular, semibold and bold separately?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should we add letter spacing to make our app easier to read for people with dyslexia?",
+    "should_trigger": true
+  },
+  {
+    "query": "How tall must the characters be on a TV that people read from 30 feet away?",
+    "should_trigger": false,
+    "note": "user-experience's wall-displays"
+  },
+  {
+    "query": "Which npm packages under the GPL can we ship in a commercial product?",
+    "should_trigger": false,
+    "note": "security's licensing module"
+  },
+  {
+    "query": "Generate CSS variables and a chart theme from one design token file.",
+    "should_trigger": false,
+    "note": "visual-theme"
+  }
+]

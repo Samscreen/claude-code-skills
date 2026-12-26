@@ -1,20 +1,20 @@
 # Performance and concurrency
 
-Read this for finding why code is slow: profilers, flame graphs and data structures. It also
-covers concurrent code: task lifetimes, cancellation and Go's `context`, blocking an event loop,
-race detectors, free threading in Python libraries, and Java's structured concurrency.
+Read this for finding why code is slow: profilers, flame graphs and data structures. It also covers
+concurrent code: task lifetimes, cancellation and Go's `context`, blocking an event loop, race
+detectors, free threading in Python libraries, and Java's structured concurrency.
 
-Benchmarks and comparing runs are `benchmarking`'s, and caches `caching`'s. Each language's
-async style is its language module's, such as `python-coding` or `csharp-coding`. Timeouts and
-retries are `error-handling`'s; ThreadSanitizer is `c-build`'s. A test that flakes from a race
-is `flaky-tests`, and a timing test in CI `ci-speed`.
+Benchmarks and comparing runs are `benchmarking`'s, and caches `caching`'s. Each language's async
+style is its language module's, such as `python-coding` or `csharp-coding`. Timeouts and retries are
+`error-handling`'s; ThreadSanitizer is `c-build`'s. A test that flakes from a race is `flaky-tests`,
+and a timing test in CI `ci-speed`.
 
 ## Rules
 
-1. **Measure before you change anything for speed,** and keep the number from before to
-   compare with the one after.
-2. **Profile with a sampler first:** its overhead is bounded, and it attaches to a running
-   process. A tracing profiler, which inflates small, hot calls, is for exact call counts.
+1. **Measure before you change anything for speed,** and keep the number from before to compare with
+   the one after.
+2. **Profile with a sampler first:** its overhead is bounded, and it attaches to a running process.
+   A tracing profiler, which inflates small, hot calls, is for exact call counts.
 3. **Choose wall-clock or CPU mode from the symptom:** wall-clock, which counts waiting, for slow
    responses; CPU for a busy CPU. High in wall-clock and low in CPU means waiting (fact
    `pc-py-modes`).
@@ -22,12 +22,12 @@ is `flaky-tests`, and a timing test in CI `ci-speed`.
    `pc-flamegraph`).
 5. **Start with an array-backed list and a hash map:** a deque for both ends, a linked list only
    when measured.
-6. **Give every concurrent task an owner that waits for it:** a task group or scope, which
-   cancels the rest when one fails.
+6. **Give every concurrent task an owner that waits for it:** a task group or scope, which cancels
+   the rest when one fails.
 7. **Treat cancellation as cooperative:** pass the token or context down, check it in long loops,
    and never swallow the cancellation error.
-8. **Never block an event loop or an async runtime's thread.** CPU work goes to a worker or
-   thread pool, blocking calls to the runtime's blocking pool.
+8. **Never block an event loop or an async runtime's thread.** CPU work goes to a worker or thread
+   pool, blocking calls to the runtime's blocking pool.
 9. **Run the race detector in CI, with tests that reach the concurrent paths.**
 10. **Check that the GIL is off before counting on free threading** (fact `pc-py-gil-check`).
 
@@ -48,32 +48,33 @@ is `flaky-tests`, and a timing test in CI `ci-speed`.
   `collections.deque` or `VecDeque`, when both ends change (fact `pc-py-complexity`).
 - **A hash map or set for lookups,** whose O(1) is an average: O(n) when keys collide (fact
   `pc-py-complexity`).
-- **A linked list only when measured:** arrays suit the CPU cache (fact `pc-rust-collections`).
+- **Built once, read often:** .NET's `FrozenDictionary` costs more to create and is quicker to read
+  (fact `pc-dotnet-frozen`). Java's `Map.copyOf` is unmodifiable, and refuses nulls.
+- **Shared between threads:** `ConcurrentDictionary` or `ConcurrentHashMap`, not a lock you might
+  forget. .NET's `GetOrAdd` can run its factory more than once (fact `pc-dotnet-getoradd`).
 
 ### Concurrency per language
 
-- **Python.** `asyncio.TaskGroup`, not `gather`; re-raise `CancelledError` (fact
-  `pc-py-taskgroup`).
+- **Python.** `asyncio.TaskGroup`, not `gather`; re-raise `CancelledError` (fact `pc-py-taskgroup`).
 - **Node.js.** Workers are for CPU-heavy JavaScript, not I/O (fact `pc-node-workers`).
-- **C#.** `ConfigureAwait(false)` in libraries (fact `cs-configureawait`). Await a `ValueTask`
-  once; pass the `CancellationToken` down, checking it in long loops (fact `pc-dotnet-async`).
-- **Go.** `go test -race` (fact `pc-go-race`); the `goroutineleak` profile finds goroutines
-  blocked forever (fact `pc-go-leak`). Call every `CancelFunc`, with `defer cancel()`: `go vet`
-  reports a dropped one. Pass `ctx` first, never in a struct, and never `nil` (fact
-  `pc-go-context`).
-- **Rust.** Fix a `Send` or `Sync` error by changing the type, such as to `Arc<Mutex<T>>`, not
-  with `unsafe impl`. In tokio, blocking goes to `spawn_blocking` (fact `pc-rust-async`).
-- **Java.** Virtual threads are final (fact `pc-java-vt`). `StructuredTaskScope` is a preview
-  in JDK 27, behind `--enable-preview`, to be final in JDK 28 unchanged (fact `pc-java-sc`):
+- **C#.** `ConfigureAwait(false)` in libraries (fact `cs-configureawait`). Await a `ValueTask` once;
+  pass the `CancellationToken` down, checking it in long loops (fact `pc-dotnet-async`).
+- **Go.** `go test -race` (fact `pc-go-race`); the `goroutineleak` profile finds goroutines blocked
+  forever (fact `pc-go-leak`). Call every `CancelFunc`, with `defer cancel()`: `go vet` reports a
+  dropped one. Pass `ctx` first, never in a struct, and never `nil` (fact `pc-go-context`).
+- **Rust.** Fix a `Send` or `Sync` error by changing the type, such as to `Arc<Mutex<T>>`, not with
+  `unsafe impl`. In tokio, blocking goes to `spawn_blocking` (fact `pc-rust-async`).
+- **Java.** Virtual threads are final (fact `pc-java-vt`). `StructuredTaskScope` is a preview in JDK
+  27, behind `--enable-preview`, to be final in JDK 28 unchanged (fact `pc-java-sc`):
   `StructuredTaskScope.open()` with a `Joiner`, catching `ExecutionException`.
 
 ### Free threading in libraries
 
-- **A `cp314t` wheel doesn't keep the GIL off:** an extension that isn't ready turns it back
-  on, so check `sys._is_gil_enabled()` (fact `pc-py-gil-check`). Nor is it thread safety.
-- **Library support:** NumPy builds `abi3t` from 2.5.0, and pandas ships free-threaded wheels
-  for Windows from 3.0.0 (fact `pc-ft-wheels`). PyO3 extensions support free threading unless
-  they opt out (fact `pc-pyo3-ft`).
+- **A `cp314t` wheel doesn't keep the GIL off:** an extension that isn't ready turns it back on, so
+  check `sys._is_gil_enabled()` (fact `pc-py-gil-check`). Nor is it thread safety.
+- **Library support:** NumPy builds `abi3t` from 2.5.0, and pandas ships free-threaded wheels for
+  Windows from 3.0.0 (fact `pc-ft-wheels`). PyO3 extensions support free threading unless they opt
+  out (fact `pc-pyo3-ft`).
 
 ## Mistakes
 
@@ -81,11 +82,8 @@ is `flaky-tests`, and a timing test in CI `ci-speed`.
 - **`except asyncio.CancelledError: pass` in a coroutine.** Task groups and timeouts break.
 - **`time.sleep` in `async def`, `std::thread::sleep` in a tokio task.** That thread stalls.
 
-Assistants still write these five, from older code and articles:
+Assistants still write these two, from older code and articles:
 
-- **Reading a flame graph left to right as time.** The order is alphabetical.
-- **Recommending clinic.js.** It's unmaintained: use `node --cpu-prof`.
-- **A linked list "for fast inserts".** Measure against a `Vec` or `list` first.
 - **A `context.Context` struct field,** or `_` for the `CancelFunc`.
 - **`new StructuredTaskScope.ShutdownOnFailure()` with `throwIfFailed()`,** the JDK 21 to 24
   preview, or calling it final in JDK 27. Write the JDK 27 shape.
@@ -104,39 +102,33 @@ Severity uses the standard's status words.
 | Blocking in async code | `time.sleep`, synchronous I/O or `.Result` there | `DRIFT` | Await, or the blocking pool |
 | No race detector | A Go module's CI without `-race` | `GAP` | `go test -race ./...` |
 | Free threading on trust | No GIL check in a free-threaded deployment | `GAP` | `sys._is_gil_enabled()` |
-| An old preview API | `ShutdownOnFailure`, `throwIfFailed` | `DRIFT` | `open()` and a `Joiner` |
 
 ## Why
 
 ### Measure first, with a sampler, in the right mode
 
-- **The reason:** a guess optimizes code that wasn't slow; the modes tell waiting from
-  computing (fact `pc-py-modes`).
+- **The reason:** a guess optimizes code that wasn't slow; the modes tell waiting from computing
+  (fact `pc-py-modes`).
 - **What it costs:** a profiling run. A sampler can miss a short, rare call.
-- **When to choose differently:** a tracing profiler for exact call counts.
 
 ### Owned tasks and cooperative cancellation
 
-- **The reason:** a task nobody waits for loses its error or never ends (fact `pc-go-leak`).
-  Code that never checks its token never stops (fact `pc-dotnet-async`), and a context never
-  canceled leaks (fact `pc-go-context`).
-- **What others do:** Java is moving to structured concurrency (fact `pc-java-sc`).
+- **The reason:** a task nobody waits for loses its error or never ends (fact `pc-go-leak`). Code
+  that never checks its token never stops (fact `pc-dotnet-async`), and a context never canceled
+  leaks (fact `pc-go-context`).
 - **What it costs:** fire-and-forget gets harder, on purpose.
-- **When to choose differently:** work that outlives a request gets a long-lived owner that
-  stops it at shutdown.
+- **When to choose differently:** work that outlives a request gets a long-lived owner that stops it
+  at shutdown.
 
-### Data structures, event loops, race detectors and previews
+### Data structures, event loops and race detectors
 
-- **Data structures:** most code wants `Vec` or `HashMap` (fact `pc-rust-collections`), and
-  contiguous memory suits the CPU cache, which big-O ignores. A middle insert moves the tail.
+- **Data structures:** most code wants `Vec` or `HashMap` (fact `pc-rust-collections`): contiguous
+  memory suits the CPU cache, which big-O ignores.
 - **Event loops:** tasks share a thread, so one blocking call stalls every task on it (facts
-  `pc-node-workers`, `pc-rust-async`). A worker costs startup and copying.
+  `pc-node-workers`, `pc-rust-async`).
 - **Race detectors:** a silent run says nothing about code that didn't run (fact `pc-go-race`).
-- **Previews:** JDK 25 and 27 each broke the last preview's code (fact `pc-java-sc`), so
-  production code waits for JDK 28.
-- **`Send` and `Sync`:** our practice: an `unsafe impl` turns off the data-race check.
-- **Free threading:** optional, and slower for one thread (fact `pc-py-free-threading`). One
-  import turns the GIL back on, and nothing fails (fact `pc-py-gil-check`): check at startup.
+- **Free threading:** optional, and slower for one thread (fact `pc-py-free-threading`). One import
+  turns the GIL back on, and nothing fails (fact `pc-py-gil-check`): check at startup.
 
 ## Facts
 
@@ -159,6 +151,8 @@ Each named elsewhere in this module by its ID; `pc-rust-bench` is in `benchmarki
 | `pc-node-workers` | Workers help CPU-bound JavaScript, not I/O | [Workers](https://nodejs.org/api/worker_threads.html) | "They do not help much with I/O-intensive work." | 2026-11-11 | 2027-05-11 |
 | `pc-dotnet-diag` | dotnet-trace, dotnet-counters 10.0.750501 (2026-10-07); `dnx` runs counters | [Learn](https://learn.microsoft.com/en-us/dotnet/core/diagnostics/dotnet-counters), [NuGet](https://www.nuget.org/packages/dotnet-trace) | "you can run dotnet-counters without permanent installation using dnx" | 2026-11-11 | 2027-02-11 |
 | `pc-dotnet-async` | A `ValueTask` is awaited once; cancellation is cooperative | [ValueTask](https://learn.microsoft.com/en-us/dotnet/api/system.threading.tasks.valuetask?view=net-10.0), [cancellation](https://learn.microsoft.com/en-us/dotnet/standard/threading/cancellation-in-managed-threads) | "may only be awaited once" and "Cancellation is cooperative" | 2026-11-11 | 2027-05-11 |
+| `pc-dotnet-frozen` | `FrozenDictionary`: slow to build, quick to read | [FrozenDictionary](https://learn.microsoft.com/en-us/dotnet/api/system.collections.frozen.frozendictionary-2?view=net-10.0) | "relatively high cost to create but provides excellent lookup performance" | 2026-12-26 | 2027-12-26 |
+| `pc-dotnet-getoradd` | `GetOrAdd` calls the factory outside the lock | [GetOrAdd](https://learn.microsoft.com/en-us/dotnet/api/system.collections.concurrent.concurrentdictionary-2.getoradd?view=net-10.0) | "the valueFactory delegate is called outside the locks" | 2026-12-26 | 2027-12-26 |
 | `pc-go-race` | `-race` finds only races in code that runs | [Race detector](https://go.dev/doc/articles/race_detector) | "it can't find races in code paths that are not executed." | 2026-11-11 | 2027-05-11 |
 | `pc-go-leak` | Go 1.27 made the goroutine leak profile generally available | [Go 1.27](https://go.dev/doc/go1.27) | "is now generally available." and "named goroutineleak" | 2026-11-11 | 2027-02-11 |
 | `pc-go-context` | An uncalled `CancelFunc` leaks, and `go vet` checks; no context in a struct | [context](https://pkg.go.dev/context) | "Failing to call the CancelFunc leaks the child" and "The go vet tool checks that CancelFuncs are used" and "Do not store Contexts inside a struct type" | 2026-11-16 | 2027-05-16 |

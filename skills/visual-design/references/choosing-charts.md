@@ -45,7 +45,7 @@ top of this module, in that company's repository.
 |---|---|---|---|
 | How did it change over time? | Line | Columns, for one series and few periods | A pie per period |
 | Which is biggest? | Horizontal bars, sorted | Dots; columns for short names | Packed bubbles |
-| Are we on target? | Bars or a line with the target drawn and labeled | The number beside its target | A gauge, where a number would do |
+| Are we on target? | Bars or a line with the target drawn and labeled | The number beside its target; a bullet graph | A gauge, where a number would do |
 | How far from plan or average? | Bars either side of a zero line | A line of the difference | Two bars the reader must subtract |
 | What makes up the total? | One stacked bar; a pie by rule 8 | A treemap for many nested parts | A pie with many slices |
 | How has the mix changed? | A small chart per part | Stacked bars, up to four parts | A row of pies |
@@ -60,9 +60,6 @@ top of this module, in that company's repository.
 | How did we get from A to B? | Waterfall | A table with the subtotals | Stacked bars with negatives |
 | What is scheduled when? | Gantt | A table sorted by date | A pie of hours |
 
-The FT's nine groups cover most rows (fact `chc-ftvv`); the target, Pareto, control-chart and
-Gantt rows are our additions.
-
 ### Process and quality data
 
 - **Plot measurements in time order before averaging them.** A shift, a drift or an outlier
@@ -70,15 +67,11 @@ Gantt rows are our additions.
 - **Control limits come from the process; tolerances come from the drawing.** A control chart
   asks whether the process changed, a tolerance whether the part is good. Label each
   (fact `chc-control`).
-- **One point moving inside the limits is not news.**
 
 ## Mistakes
 
-- **Many chart types on one page for variety.** Each makes the reader learn a new picture.
-- **Two lines on two axes "to show they're related".** Where they cross and how closely they
-  follow is set by the scales you picked. For a relationship, use a scatter plot.
-- **A map because the data has places in it.** Totals mostly show where people live.
-- **A smoothed line through a few points,** which draws highs and lows nobody measured.
+- **Two lines on two axes "to show they're related".** The scales you picked set where they cross.
+  For a relationship, use a scatter plot.
 - **Invented data.** AI assistants fill gaps to make a chart look finished. Plot what exists,
   and mark sample data "example data" on the chart itself.
 
@@ -100,36 +93,36 @@ Severity uses the standard's status words.
 
 ### The table
 
-**The reason.** The groups follow the Financial Times' Visual Vocabulary, whose newsroom sorts
-charts by the relationship they show, and the UK government's guide does the same (facts
+**The reason.** The Financial Times and the UK government both sort charts by relationship (facts
 `chc-ftvv`, `chc-message`). **What it costs.** A common chart can look dull. **When to choose
-differently.** A field's own chart, such as a candlestick in finance, for that field's readers.
+differently.** A field's own chart, for that field's readers.
 
 ### Position and length first
 
 **The reason.** In Heer and Bostock's 2010 repeat of Cleveland and McGill's 1984 study, people
 judged proportions best by position; angle was worse and area worse again (fact `chc-position`).
-Length against angle was not settled. **Pies.** People read a pie by its arcs and areas more than
-its angles, and a donut as exactly as a pie (fact `chc-donut`).
+Length against angle was not settled. A donut reads as exactly as a pie (fact `chc-donut`).
 
 ### Where good guides disagree
 
 - **Pies.** The UK government says five slices at most, with one dominant; Datawrapper five; the
-  Urban Institute fewer than five; Power BI fewer than eight; NN/g says avoid them. We take the
-  first, the only one that also asks for a dominant slice.
-- **Two axes.** The UK government and the Urban Institute say avoid. Datawrapper argued against
-  them for years, added them in 2026, and still advises care: fine for readers who know them, or
-  for one measure in two units. Power BI suggests one when scales differ. We keep the ban, since a
-  report's readers are rarely known.
+  Urban Institute fewer than five; Power BI fewer than eight; NN/g none. We take the first, the only
+  one that asks for a dominant slice.
+- **Two axes.** The UK government and the Urban Institute say avoid. Datawrapper added them in 2026,
+  and still advises care: fine for readers who know them, or for one measure in two units. Power BI
+  suggests one when scales differ. In a 2011 test, 15 people did worst with overlaid scales, but of
+  one measure over two ranges, so it supports a ban without proving it (fact `chc-overlaid`). We
+  keep the ban: a report's readers are rarely known.
 - **A line's zero.** The Office for National Statistics (ONS) crops when it helps, and keeps zero
   when the trend still shows; the US design system starts at zero unless noted.
-- **Bars and zero.** Every guide here that covers it says always. One 2024 study found that cutting the axis
-  didn't hurt judging the difference between two bars, but could hurt judging relative growth (fact
-  `chc-bar-study`). Readers do both, so the rule stands.
-- **Gauges.** Power BI likes them for status against a goal; NN/g finds circular charts hard to
-  read exactly. A number beside its target takes less room and says more.
-- **Error bars.** Common in science. ONS doesn't put them on bars, and a study found
-  gradient or violin shapes read more soundly (fact `chc-errorbars`).
+- **Bars and zero.** Every guide here that covers it says always. One 2024 study found that cutting
+  the axis didn't hurt judging a difference, but could hurt judging growth (fact `chc-bar-study`).
+  Readers do both, so the rule stands.
+- **Gauges.** Power BI likes them for status; NN/g finds circular charts hard to read exactly. In a
+  2018 study of 40 people, a bullet graph, a bar with its target marked, read more efficiently than
+  a gauge (fact `chc-bullet`). A number beside its target takes least room.
+- **Error bars.** ONS doesn't put them on bars, and a study found gradient or violin shapes read
+  more soundly (fact `chc-errorbars`).
 
 ### Uncertainty and gaps
 
@@ -155,6 +148,8 @@ in the data (fact `chc-uncertain`).
 | `chc-dual` | GAF and the Urban Institute: avoid two axes | [GAF charts](https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/), [Urban](https://urbaninstitute.github.io/graphics-styleguide/) | "we do not recommend using dual axis charts" and "There are two exceptions to this rule" | 2026-12-26 | 2027-12-26 |
 | `chc-dual-ok` | Datawrapper, July 2026: when two axes are safe | [Datawrapper](https://www.datawrapper.de/blog/dual-axis-charts-guide) | "Use dual-axis charts if your audience knows how to read them." and "Showing the same measure in two units" | 2026-12-26 | 2027-12-26 |
 | `chc-pie` | GAF: five or fewer, a whole, one dominant. Others: Datawrapper "five max", Urban "fewer than 5", Power BI fewer than eight | [GAF charts](https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/), [Datawrapper](https://www.datawrapper.de/blog/pie-charts), [Power BI](https://learn.microsoft.com/en-us/power-bi/create-reports/service-dashboards-design-tips) | "there are five categories or fewer" and "Pie charts work best if you only have a few values" and "Pie charts are best when there are fewer than eight categories." | 2026-12-26 | 2027-12-26 |
+| `chc-overlaid` | Isenberg and others, 2011: overlaid did worst; two x scales, one y | [HAL](https://inria.hal.science/inria-00638535v1) | "superimposed charts in which focus and context overlap on top of each other should be avoided" | 2026-12-26 | 2027-12-26 |
+| `chc-bullet` | Wu and others, 2018, eye tracking, 40 people | [abstract](https://link.springer.com/chapter/10.1007/978-3-319-94947-5_74) | Checked by hand, 2026-12-26: “the bullet graph provides more efficient reading than gauges graphs” | 2026-12-26 | 2027-12-26 |
 | `chc-3d` | Urban Institute: 3D distorts | [Urban](https://urbaninstitute.github.io/graphics-styleguide/) | "actually distorts the data values" | 2026-12-26 | 2027-12-26 |
 | `chc-spread` | Weissgerber and others, PLOS Biology 2015: bars of averages hide the data | [PLOS](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002128) | "many different data distributions can lead to the same bar or line graph" | 2026-12-26 | 2027-12-26 |
 | `chc-uncertain` | ONS: show it when it changes the reading; bands, not error bars on bars | [ONS uncertainty](https://service-manual.ons.gov.uk/data-visualisation/guidance/showing-uncertainty-in-charts) | "We do not use bar or column charts with error bars, as they are harder to interpret accurately." | 2026-12-26 | 2027-12-26 |

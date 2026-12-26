@@ -4,14 +4,6 @@
     "should_trigger": true
   },
   {
-    "query": "Add dark mode to this web app. Right now every component has its own hex codes.",
-    "should_trigger": true
-  },
-  {
-    "query": "Is light-dark() safe to use yet, or do I still need the prefers-color-scheme media query?",
-    "should_trigger": true
-  },
-  {
     "query": "Our contrast checker says 4.48:1 for the gray text on white. That rounds to 4.5, so it passes, right?",
     "should_trigger": true
   },
@@ -20,11 +12,15 @@
     "should_trigger": true
   },
   {
-    "query": "Which font stack should our reports use so they look right on machines that don't have Aptos?",
+    "query": "Our status badges are colored pills with 11px bold white text. Users on Windows high contrast mode say they can't tell the statuses apart. What should change?",
     "should_trigger": true
   },
   {
-    "query": "Our status badges are colored pills with 11px bold white text. Users on Windows high contrast mode say they can't tell the statuses apart. What should change?",
+    "query": "Can Style Dictionary build from the DTCG 2025.10 token format yet?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should our tokens be called blue-600 or link-color? Designers and developers disagree.",
     "should_trigger": true
   },
   {
@@ -36,5 +32,15 @@
     "query": "Review this HTML form for accessibility: labels, focus order and button types.",
     "should_trigger": false,
     "note": "coding's html-coding"
+  },
+  {
+    "query": "Which gray should our dark theme's background and dialogs be?",
+    "should_trigger": false,
+    "note": "dark-mode"
+  },
+  {
+    "query": "Which fallback fonts should sit behind Aptos in our stylesheet?",
+    "should_trigger": false,
+    "note": "type-and-fonts"
   }
 ]

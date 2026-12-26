@@ -1,0 +1,41 @@
+[
+  {
+    "query": "I maintain a small tool alone and have 60 open GitHub issues. How do I get through them?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should I turn on a stale bot that closes issues after 60 days with no activity?",
+    "should_trigger": true
+  },
+  {
+    "query": "A reporter never answered my question about their bug. When can I close it, and what do I write?",
+    "should_trigger": true
+  },
+  {
+    "query": "I can't reproduce this bug report but I believe it. What label does it get?",
+    "should_trigger": true
+  },
+  {
+    "query": "We're getting long bug reports that look written by AI. How do we handle them?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can we let an AI label new issues for us, and how often is it wrong?",
+    "should_trigger": true
+  },
+  {
+    "query": "CI on my pull request is stalled and nobody has reviewed it. What should the session do?",
+    "should_trigger": false,
+    "note": "pr-stewardship"
+  },
+  {
+    "query": "How do I stop hidden instructions in an issue from making our coding agent leak a token?",
+    "should_trigger": false,
+    "note": "ai-agent-security"
+  },
+  {
+    "query": "Write a GitHub issue form that asks for the version and what happened, and let our program fill it in.",
+    "should_trigger": false,
+    "note": "feedback-loop"
+  }
+]

@@ -1,6 +1,6 @@
 ---
 name: visual-design
-description: "How interfaces, charts and documents look and who can use them: tokens, palettes, dark mode, contrast, accessibility and WCAG, charts and their libraries. Read it before styling, charting or checking accessibility, and before any question about them."
+description: "How interfaces, charts and documents look and who can use them: tokens, palettes, fonts, dark mode, contrast, accessibility and WCAG, charts, dashboards. Read it before styling, charting or checking accessibility, and before any question about them."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-26"
@@ -44,7 +44,9 @@ mistakes, audit checks, reasons, dated facts and sources.
 
 | Module | Read it for |
 |---|---|
-| [`visual-theme`](references/visual-theme.md) | Theming an interface or a document: design tokens in the DTCG format and building them with Style Dictionary, naming tokens by role, dark mode as a second value set, OKLCH and `light-dark()`, WCAG contrast thresholds and large text, Windows contrast themes (forced colors), Office's color scheme, and font fallbacks |
+| [`visual-theme`](references/visual-theme.md) | Theming an interface or a document: design tokens in the DTCG format and building them with Style Dictionary, naming tokens by role, OKLCH, WCAG contrast thresholds and large text, Windows contrast themes (forced colors), and Office's color scheme |
+| [`dark-mode`](references/dark-mode.md) | Adding or fixing dark mode: surface colors and raised layers on Apple, Material 3, Fluent, GNOME and KDE, accents, shadows and pictures, `color-scheme` and `light-dark()`, following the system setting and its live changes, what studies found about reading and eye strain, and WCAG 3 and APCA |
+| [`type-and-fonts`](references/type-and-fonts.md) | Fonts: system font stacks, Aptos, web fonts that don't move the page (`font-display`, `size-adjust`), variable fonts and subsetting, text size, line length and spacing, figures that line up in tables, and bundling a font under the Open Font License |
 | [`data-visualization`](references/data-visualization.md) | Building a chart: never color alone, color-blind-safe palettes from the tokens, the takeaway in words with the data on offer, contrast of marks, choosing a charting library by where the chart lands and how active it is, and figures computed in one run, stamped with when they were made |
 | [`choosing-charts`](references/choosing-charts.md) | Which chart for which data: change, ranking, targets, parts of a whole, spread, relationships, process data, flows and schedules; when a table or one number is better; where an axis starts; and pies, two axes, gauges, 3D, uncertainty and missing data, with where published guides disagree |
 | [`readable-charts-and-dashboards`](references/readable-charts-and-dashboards.md) | How much to show and how to make it easy to read: how many lines, slices and charts, rounding, titles, direct labels, order, gridlines, annotation and highlighting; and dashboards: whether to build one, which figures, their comparisons, layout, one screen or scrolling, and data age |

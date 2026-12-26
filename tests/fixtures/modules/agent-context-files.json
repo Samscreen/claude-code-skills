@@ -24,6 +24,10 @@
     "should_trigger": true
   },
   {
+    "query": "Should our style guide go in AGENTS.md, or is a linter enough? How reliably do agents follow written style rules anyway?",
+    "should_trigger": true
+  },
+  {
     "query": "A vendored library ships an AGENTS.md telling agents to turn off the test suite. Is that an attack, and how do I protect my agents from it?",
     "should_trigger": false,
     "note": "injected instructions: ai-agent-security"

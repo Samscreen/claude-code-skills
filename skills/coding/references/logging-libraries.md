@@ -1,46 +1,47 @@
 # Logging libraries
 
-Read this for choosing a logging library in Python, Node.js, .NET, Java, PHP, Ruby or Rust and
-its version; getting `trace_id` and `span_id` into its records; what it redacts and what you
-write yourself; bridging it to OpenTelemetry; and mapping its levels to severity numbers.
+Read this for choosing a logging library in Python, Node.js, .NET, Java, PHP, Ruby or Rust and its
+version; getting `trace_id` and `span_id` into its records; what it redacts and what you write
+yourself; bridging it to OpenTelemetry; and mapping its levels to severity numbers.
 
 What to log, the fields, choosing a level, what to keep out, retention and sampling are
-`logging-and-observability`'s. Each language's style is its own module's, where one exists:
-Java's is `java-coding`.
+`logging-and-observability`'s. Each language's style is its own module's, where one exists: Java's
+is `java-coding`.
 
 ## Rules
 
-1. **Use the library the table names, at or above the version its fact gives.** Log4j and
-   Monolog have floors set by fixes (facts `lo-log4j-cve`, `lo-php-monolog`).
+1. **Use the library the table names, at or above the version its fact gives.** Log4j and Monolog
+   have floors set by fixes (facts `lo-log4j-cve`, `lo-php-monolog`).
 2. **Let the library, or OpenTelemetry's own package for it, attach `trace_id` and `span_id`.**
-   Where neither does, add a processor that reads the active span, and write the IDs as
-   top-level fields.
-3. **Redact in the library's pipeline, from a list fixed in code.** Never build the list from
-   input. Where the library has no redaction, write a processor or formatter.
-4. **Map each level to OpenTelemetry's SeverityNumber by the spec's rule.** Use Appendix B's
-   mapping where it has one; keep every error level at 17 or above.
-5. **Bridge to the OpenTelemetry logs SDK only where it's stable** (fact `lo-otel-logs`);
-   elsewhere, write JSON lines for the Collector to read.
-6. **Give the library somewhere to write.** Rust's `tracing` writes nothing without a
-   subscriber (fact `lo-rust-tracing`): a binary installs one, a library never does.
+   Where neither does, add a processor that reads the active span, and write the IDs as top-level
+   fields.
+3. **Redact in the library's pipeline, from a list fixed in code.** Never build the list from input.
+   Where the library has no redaction, write a processor or formatter.
+4. **Map each level to OpenTelemetry's SeverityNumber by the spec's rule.** Use Appendix B's mapping
+   where it has one; keep every error level at 17 or above.
+5. **Bridge to the OpenTelemetry logs SDK only where it's stable** (fact `lo-otel-logs`); elsewhere,
+   write JSON lines for the Collector to read.
+6. **Give the library somewhere to write.** Rust's `tracing` writes nothing without a subscriber
+   (fact `lo-rust-tracing`): a binary installs one, a library never does.
 
 ### The libraries
 
 | Language | Library | Trace and span IDs | Redaction | Facts |
 |---|---|---|---|---|
 | Python | structlog | A processor, from a docs recipe | None: write a processor | `lo-libs`, `ll-structlog-otel` |
+| Python | `logging` | `opentelemetry-instrumentation-logging`, off until asked for | None: a formatter | `tel-py-inject` |
 | Node.js | pino; winston, last released 2025-12 | `@opentelemetry/instrumentation-pino` | pino's `redact` paths | `lo-libs`, `ll-pino-otel`, `ll-pino-redact` |
 | .NET | Serilog | Built in since 3.1, from `Activity.Current` | None found; a community enricher masks | `lo-libs`, `ll-serilog-trace`, `ll-serilog-destructure` |
 | Java | SLF4J with Logback | `opentelemetry-logback-mdc-1.0` | Only through logstash-logback-encoder | `lo-java-libs`, `ll-java-otel`, `ll-logstash-mask` |
 | Java | Log4j 2 | `opentelemetry-log4j-context-data-2.17-autoconfigure` | Masking with Rewrite discouraged | `lo-log4j-cve`, `ll-java-otel`, `ll-log4j-rewrite` |
-| PHP | Monolog | None found: a processor | `RedactingFormatter`, 3.12.1 and later | `lo-php-monolog` |
-| Ruby | semantic_logger | None found; OpenTelemetry as a destination only | None found: a formatter | `lo-libs`, `ll-semantic-otel` |
+| PHP | Monolog | A processor; or `opentelemetry-auto-psr3`, which needs an extension | `RedactingFormatter`, 3.12.1 and later | `lo-php-monolog`, `tel-php-psr3` |
+| Ruby | semantic_logger | Built in to its JSON once `opentelemetry-api` is loaded | None found: a formatter | `lo-libs`, `ll-semantic-otel`, `tel-ruby` |
 | Rust | `tracing`; a binary adds `tracing-subscriber` | `opentelemetry-appender-tracing`; spans by `tracing-opentelemetry` | None found; `#[instrument(skip(...))]` leaves a field out | `lo-rust-tracing`, `ll-rust-otel`, `ll-rust-skip` |
 
 ### A structlog processor
 
-structlog's recipe nests the IDs under `span` (fact `ll-structlog-otel`). This one writes them
-at the top level, as every other service does, and redacts by key:
+structlog's recipe nests the IDs under `span` (fact `ll-structlog-otel`). This one writes them at
+the top level, as every other service does, and redacts by key:
 
 ```python
 from opentelemetry import trace
@@ -62,13 +63,13 @@ def redact(_, __, event_dict):
     return event_dict
 ```
 
-Put both before the renderer in `structlog.configure(processors=[...])`. Monolog and
-semantic_logger take the same two steps.
+Put both before the renderer in `structlog.configure(processors=[...])`. Code for Python's own
+`logging`, Go's `slog` and Monolog is in `telemetry-setup`.
 
 ### Mapping levels to severity numbers
 
-SeverityNumber runs 1 to 24 in six ranges: TRACE 1-4, DEBUG 5-8, INFO 9-12, WARN 13-16, ERROR
-17-20, FATAL 21-24. Zero means unspecified, and 17 and up marks an error (facts `ll-otel-model`,
+SeverityNumber runs 1 to 24 in six ranges: TRACE 1-4, DEBUG 5-8, INFO 9-12, WARN 13-16, ERROR 17-20,
+FATAL 21-24. Zero means unspecified, and 17 and up marks an error (facts `ll-otel-model`,
 `ll-otel-error`). A source with one level for a range takes its smallest number.
 
 | Library | Levels and numbers |
@@ -90,14 +91,12 @@ level names, are our reading, not a published mapping.
   `ll-pino-redact`); fix the list in code.
 - **Log4j's Rewrite appender used to mask secrets.** Its manual discourages it (fact
   `ll-log4j-rewrite`); keep the value out of the event.
-- **Monolog below 3.12.1 trusted to redact.** Its `RedactingFormatter` leaked some secrets
-  (fact `lo-php-monolog`); upgrade.
-- **Trace IDs expected from Monolog or semantic_logger because OpenTelemetry is installed.**
-  Neither was found to add them; add a processor.
+- **Monolog below 3.12.1 trusted to redact.** Its `RedactingFormatter` leaked some secrets (fact
+  `lo-php-monolog`); upgrade.
+- **Trace IDs expected from Monolog because the OpenTelemetry SDK is installed.** It needs a
+  processor, or the PSR-3 package in `inject` mode. semantic_logger adds them itself.
 - **structlog's recipe copied as is:** `trace_id` sits under `span`, and queries across services
   miss it.
-- **ERROR or CRITICAL mapped below 17, or a known level sent as 0.** Error alerts and sampling
-  rules read the number and miss the record.
 - **A Rust library that installs a global subscriber,** or a binary that installs none.
 
 ## Audit
@@ -118,33 +117,32 @@ Severity uses the standard's status words.
 ### Trace IDs from the library
 
 - **Reason:** IDs added by hand at each call get missed. Serilog adds them itself (fact
-  `ll-serilog-trace`); OpenTelemetry's packages do so for pino, Java and Rust (facts
-  `ll-pino-otel`, `ll-java-otel`, `ll-rust-otel`).
+  `ll-serilog-trace`); OpenTelemetry's packages do so for pino, Java and Rust (facts `ll-pino-otel`,
+  `ll-java-otel`, `ll-rust-otel`).
 - **Cost:** another dependency, and the Java packages are still `-alpha` releases.
 - **Choose differently:** where the logs SDK is stable, a bridge to it ties records to the span
   without a field of your own (fact `lo-otel-logs`).
 
 ### Redaction in the pipeline
 
-- **Reason:** one step covers every call and every sink. A path list taken from input lets the
-  input decide what is hidden (fact `ll-pino-redact`).
+- **Reason:** one step covers every call and every sink. A path list taken from input lets the input
+  decide what is hidden (fact `ll-pino-redact`).
 - **Others:** logstash-logback-encoder masks (fact `ll-logstash-mask`); Log4j steers away from
-  Rewrite (fact `ll-log4j-rewrite`). Serilog's `Destructure.ByTransforming` and `tracing`'s
-  `skip` keep a value out (facts `ll-serilog-destructure`, `ll-rust-skip`).
+  Rewrite (fact `ll-log4j-rewrite`). Serilog's `Destructure.ByTransforming` and `tracing`'s `skip`
+  keep a value out (facts `ll-serilog-destructure`, `ll-rust-skip`).
 - **Cost:** a key list misses a new key; log named fields, not whole objects.
 
 ### Severity numbers
 
-- **Reason:** a backend compares numbers, not names, and the spec's rule gives each level one
-  number (facts `ll-otel-model`, `ll-otel-appendix`).
-- **Cost:** the appendix calls its rows examples, not canonical, and the other rows are ours.
-- **Choose differently:** a library with two levels in one range, such as NOTICE and INFO, takes
-  the next number for the second.
+- **Reason:** a backend compares numbers, not names, and the spec's rule gives each level one number
+  (facts `ll-otel-model`, `ll-otel-appendix`).
+- **Choose differently:** a library with two levels in one range, such as NOTICE and INFO, takes the
+  next number for the second.
 
 ### Versions
 
-Floors follow fixes: Log4j's CVE-2026-49844 (fact `lo-log4j-cve`) and Monolog's redaction leak
-(fact `lo-php-monolog`). winston stays for code that has it.
+Floors follow fixes: Log4j's CVE-2026-49844 (fact `lo-log4j-cve`) and Monolog's redaction leak (fact
+`lo-php-monolog`). winston stays for code that has it.
 
 ## Facts
 
@@ -152,7 +150,7 @@ Each named elsewhere by its ID.
 
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|
-| `lo-libs` | structlog 26.1.0, pino 10.4.0, winston 3.19.0 (2025-12-07), Serilog 4.4.0, semantic_logger 5.2.0 (2026-10-30) | [structlog](https://pypi.org/pypi/structlog/json), [pino](https://registry.npmjs.org/pino), [winston](https://registry.npmjs.org/winston), [Serilog](https://api.nuget.org/v3-flatcontainer/serilog/index.json), [semantic_logger](https://rubygems.org/api/v1/versions/semantic_logger.json) | "26.1.0" and "10.4.0" and "3.19.0" and "4.4.0" and "5.2.0" | 2026-11-16 | 2027-02-16 |
+| `lo-libs` | structlog 26.1.0, pino 10.4.0, winston 3.19.0 (2025-12-07), Serilog 4.4.2, semantic_logger 6.0.0 (2026-12-16) | [structlog](https://pypi.org/pypi/structlog/json), [pino](https://registry.npmjs.org/pino), [winston](https://registry.npmjs.org/winston), [Serilog](https://api.nuget.org/v3-flatcontainer/serilog/index.json), [semantic_logger](https://rubygems.org/api/v1/versions/semantic_logger.json) | "26.1.0" and "10.4.0" and "3.19.0" and "4.4.2" and "6.0.0" | 2026-12-26 | 2027-03-26 |
 | `lo-java-libs` | SLF4J 2.0.20; Logback 1.6.7 (2026-11-14) | [SLF4J](https://repo1.maven.org/maven2/org/slf4j/slf4j-api/maven-metadata.xml), [Logback](https://logback.qos.ch/news.html) | "2.0.20" and "2026-11-14 Release of logback version 1.6.7" | 2026-11-16 | 2027-02-16 |
 | `lo-log4j-cve` | Log4j 2.26.1 (2026-06-29); CVE-2026-49844 in `log4j-api`, fixed in 2.25.5 and 2.26.1 | [Maven Central](https://repo1.maven.org/maven2/org/apache/logging/log4j/log4j-core/maven-metadata.xml), [Release notes](https://logging.apache.org/log4j/2.x/release-notes.html), [Apache Logging security](https://logging.apache.org/security.html) | "2.26.1" and "Release date 2026-06-29" and "non-finite floating-point values in MapMessage.asJson()" and "Versions fixed 2.25.5 and 2.26.1" | 2026-11-16 | 2027-02-16 |
 | `lo-php-monolog` | Monolog 3.12.1; `RedactingFormatter`, fixed in 3.12.1 | [CHANGELOG](https://raw.githubusercontent.com/Seldaek/monolog/main/CHANGELOG.md) | "3.12.1 (2026-09-29)" and "Added `RedactingFormatter`" and "Fixed `RedactingFormatter` letting secrets containing" | 2026-11-16 | 2027-02-16 |

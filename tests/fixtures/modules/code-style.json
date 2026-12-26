@@ -4,7 +4,7 @@
     "should_trigger": true
   },
   {
-    "query": "review this module for readability: the names, the comments, and whether the 200-line function should be broken up",
+    "query": "review this module for readability: the names, the docstrings, and the comments that don't match the code any more",
     "should_trigger": true
   },
   {
@@ -16,7 +16,7 @@
     "should_trigger": true
   },
   {
-    "query": "there's a lot of commented-out code and TODOs with no ticket in this service. what should I do with them?",
+    "query": "should our Go config field be called timeout, timeoutMs or timeoutSeconds when its type is time.Duration, and what about the JSON one that's a plain number?",
     "should_trigger": true
   },
   {
@@ -30,5 +30,10 @@
   {
     "query": "how should I lay out the folders for a new FastAPI service with a src directory and tests?",
     "should_trigger": false
+  },
+  {
+    "query": "our linter says this function's complexity is 23 and there are copies of it in two files. do I split it, merge them, or raise the limit?",
+    "should_trigger": false,
+    "note": "complexity-and-duplication: size, scores and copies"
   }
 ]

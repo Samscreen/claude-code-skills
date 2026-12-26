@@ -1,0 +1,41 @@
+[
+  {
+    "query": "Our PySide6 app closes by itself on one customer's PC and leaves nothing behind. How do I get a traceback?",
+    "should_trigger": true
+  },
+  {
+    "query": "I enabled faulthandler but the windowed PyInstaller build still writes nothing when it segfaults.",
+    "should_trigger": true
+  },
+  {
+    "query": "Crash reports from our C++ release come in as raw addresses. What did we do wrong with the symbols?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can a two-person company host Sentry itself, or is GlitchTip or Bugsink enough for our desktop app's crashes?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our WPF program has an UnhandledException handler, but some crashes never reach the log. Why?",
+    "should_trigger": true
+  },
+  {
+    "query": "What should a crash file our users email us contain, and what must it leave out?",
+    "should_trigger": true
+  },
+  {
+    "query": "The server blue-screened overnight. How do I open the minidump and see which driver did it?",
+    "should_trigger": false,
+    "note": "log-analysis"
+  },
+  {
+    "query": "How do I add a report-a-problem button that opens a GitHub issue form with the version filled in?",
+    "should_trigger": false,
+    "note": "feedback-loop"
+  },
+  {
+    "query": "Which should I use to ship our Python desktop tool as an .exe, PyInstaller or Nuitka?",
+    "should_trigger": false,
+    "note": "windows-app-shipping"
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "query": "One slow downstream service ties up every connection in our HTTP client pool, and then calls to the healthy services time out too. How do we stop that?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I add a bulkhead in asyncio so that when the payments API hangs we turn requests away instead of queuing them?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our PHP-FPM workers all get stuck when the shipping API is slow and the whole site goes down. How can I limit how many workers call it at once?",
+    "should_trigger": true
+  },
+  {
+    "query": "Do I need a circuit breaker in this Go service, or is a context timeout enough?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can we use semian bulkheads with Puma, or is there something else for a threaded Ruby server?",
+    "should_trigger": true
+  },
+  {
+    "query": "The Node API keeps accepting requests while the database is overloaded until it runs out of memory. How should it shed load?",
+    "should_trigger": true
+  },
+  {
+    "query": "Which HTTP errors should I retry, and how long should the backoff be?",
+    "should_trigger": false,
+    "note": "error-handling"
+  },
+  {
+    "query": "When our price service is down I'd like to keep serving the last value we had. How do I set that up?",
+    "should_trigger": false,
+    "note": "caching"
+  },
+  {
+    "query": "My requests.get call has timeout=10 but a download still ran for an hour. Why?",
+    "should_trigger": false,
+    "note": "python-http-clients"
+  }
+]

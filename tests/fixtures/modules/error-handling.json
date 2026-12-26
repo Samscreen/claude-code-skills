@@ -20,7 +20,7 @@
     "should_trigger": true
   },
   {
-    "query": "One slow downstream service ties up every connection in our HTTP client pool, and then calls to the healthy services time out too. How do we stop that?",
+    "query": "Every one of our three service layers retries three times, and an outage turns into a flood of requests. Where should the retry live?",
     "should_trigger": true
   },
   {
@@ -30,5 +30,10 @@
   {
     "query": "Our REST endpoint returns 400 with a plain string when the database is down. What should the error body look like?",
     "should_trigger": false
+  },
+  {
+    "query": "One slow downstream service ties up every connection in our HTTP client pool, and then calls to the healthy services time out too. How do we stop that?",
+    "should_trigger": false,
+    "note": "slow-dependencies"
   }
 ]
