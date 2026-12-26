@@ -1,6 +1,6 @@
 ---
 name: git-workflows
-description: "Git and GitHub: commits, branches, pull requests and agents tending them, merges, conflicts, CI and deploys, hooks, leaked secrets, releases, tags, changelogs, versions. Read it before doing or fixing any, and before answering a question about them."
+description: "Git and GitHub: commits, branches, pull requests and agents tending them, issues, merges, conflicts, CI, hooks, leaked secrets, releases, tags, changelogs, versions. Read it before doing or fixing any, and before answering a question about them."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-26"
@@ -67,6 +67,7 @@ as fact `node20`, and the fact's row is in whichever module holds it.
 | [`leaked-data`](references/leaked-data.md) | a secret or personal information that reached a commit, and rewriting history to remove it |
 | [`gitignore`](references/gitignore.md) | writing or debugging `.gitignore`, ignoring secrets, committing lockfiles, untracking a file, or files too large for GitHub and Git LFS |
 | [`pr-stewardship`](references/pr-stewardship.md) | writing or auditing a repository's steward skill, the file that tells agent sessions when to merge or hold a pull request, what to do about red or stalled CI, how to answer review, and what an owner's hold covers; a session reading whether a commit's checks are green, and why not |
+| [`issue-triage`](references/issue-triage.md) | sorting a project's issues when one or two people maintain it: the weekly pass, reproducing, labels, duplicates, `needs-info` and when to close, stale bots, replies to reporters, reports written by AI, and AI that suggests labels |
 | [`ci-cd`](references/ci-cd.md) | Deploying from GitHub Actions: environments and their gates, which refs may deploy, required reviewers, OIDC instead of cloud keys, one artifact promoted, one deploy at a time, smoke tests and rollback |
 | [`versioning-and-releases`](references/versioning-and-releases.md) | release notes for people upgrading, a published support window, whether to keep a long-term support line, security advisories and CVEs, deprecation timelines, which release is marked latest, and keeping a known-good version to go back to; not tags, changelog entries or backports |
 

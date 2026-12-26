@@ -1,0 +1,41 @@
+[
+  {
+    "query": "Which key should open the command palette in our web app? Everyone seems to use Ctrl+K.",
+    "should_trigger": true
+  },
+  {
+    "query": "Add keyboard shortcuts to the order screen",
+    "should_trigger": true
+  },
+  {
+    "query": "Is it OK to use ? and J/K as shortcuts on a web page?",
+    "should_trigger": true
+  },
+  {
+    "query": "What's the normal shortcut for redo on Windows, Mac and Linux?",
+    "should_trigger": true
+  },
+  {
+    "query": "Users don't know our app has shortcuts. Where should we show them?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our Ctrl+N shortcut never fires in Chrome. Why?",
+    "should_trigger": true
+  },
+  {
+    "query": "Keyboard users can't tab to the row menu, and there's no focus ring",
+    "should_trigger": false,
+    "note": "accessibility"
+  },
+  {
+    "query": "Which button should Enter press in this dialog?",
+    "should_trigger": false,
+    "note": "windows-and-dialogs"
+  },
+  {
+    "query": "What short flags should my command-line tool use for verbose and quiet?",
+    "should_trigger": false,
+    "note": "command-line-interfaces"
+  }
+]

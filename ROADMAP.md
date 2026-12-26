@@ -10,7 +10,7 @@ behind it, fails CI.
   full coverage. `on request` is named now and built when a repository needs it.
 - **Research:** the prompts in `research/prompts/` whose results the module is built from,
   then any follow-up prompts still to run. A prompt with no result in `research/runs/`, such
-  as R02b or R03b, hasn't been run yet, so a shipped module that cites one waits on it for more.
+  as R23d, hasn't been run yet, so a shipped module that cites one waits on it for more.
 
 The PROJECT-BOOTSTRAP-AND-AUDIT standard covers configuration and process, and says it doesn't
 judge code. The other skills cover the code and the work itself, beside the standard rather
@@ -109,7 +109,8 @@ Grouped by subject; the Skill column is each module's one home.
 | `documentation` | `house-style` | Docs sites, diagrams, checks against the code and citation files, beyond the README sections `markdown-format` covers and the records and prose `writing-style` covers | shipped | core | R02, R02b |
 | `docs-for-people-and-agents` | `house-style` | Page length and splitting for people and for agents, agents' file-reading limits, `llms.txt`, wrapping, and documentation written by AI | shipped | standard | R02b |
 | `markdown-linting` | `house-style` | Checking Markdown's structure beside Vale: markdownlint-cli2 or rumdl, a configuration matching the house rules, the CI job, link checks, and where GitHub's alerts are drawn | shipped | standard | R02b |
-| `code-style` | `coding` | Naming, formatting, structure, comments and docstrings | shipped | core | R03, R03b |
+| `code-style` | `coding` | Naming, Booleans and units, formatting, comments and docstrings, and what checks them | shipped | core | R03, R03b |
+| `complexity-and-duplication` | `coding` | Function size, nesting and complexity scores, duplication, unused code, needless layers, TODOs, and limits in CI | shipped | core | R03b |
 | `types` | `coding` | Static and gradual typing, strictness, type checkers, types at trust boundaries | shipped | core | R03, R03b |
 | `input-handling` | `coding` | Validation, sanitization and output encoding by context | shipped | core | R04, R04b |
 | `secure-coding` | `security` | OWASP Top 10, ASVS, CWE Top 25, authorization, threat modeling, code an AI wrote, scanners | shipped | core | R04, R04b |
@@ -119,7 +120,8 @@ Grouped by subject; the Skill column is each module's one home.
 | `supply-chain-security` | `security` | Dependencies, lockfiles, pinning, SBOMs, provenance, malicious and hallucinated packages | shipped | core | R05, R21, R24, R21b |
 | `ai-agent-security` | `agent-engineering` | Prompt injection, permission design, secret exposure, MCP, skills as a supply chain, hidden Unicode | shipped | core | R01, R01b |
 | `coding-agent-hardening` | `agent-engineering` | A coding agent's own attack surface: config files in a repository, versions, unattended runs, sandbox, hooks and managed settings | shipped | core | R01b |
-| `error-handling` | `coding` | Failure classes, retries, timeouts, circuit breakers, causes per language, bulkheads | shipped | core | R07, R07b, R07d |
+| `error-handling` | `coding` | Failure classes, retries, timeouts, causes per language | shipped | core | R07, R07b, R07d |
+| `slow-dependencies` | `coding` | Keeping one slow dependency from stopping everything else: deadlines, bulkheads, load shedding, circuit breakers | shipped | core | R07f |
 | `error-responses` | `coding` | Errors that reach a person or a client: RFC 9457 problem details and each framework's defaults, honest status codes, and messages that say what happened and what to do | shipped | core | R07, R07d, R07f |
 | `testing-patterns` | `testing` | Test doubles and contract tests, coverage, each framework's settings that fail open, frameworks per language, property-based and mutation tools | shipped | core | R06, R06b |
 | `agent-written-tests` | `testing` | Tests an AI coding agent writes, changes or runs: tests first, high-risk test diffs, gaming, holdout tests, mutation-testing what it wrote | shipped | core | R06b |
@@ -137,6 +139,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `ci-workflows` | `git-workflows` | GitHub Actions triggers, timeouts, installs, required checks, proving a gate works | shipped | core | R08, R21, R08b, R21b |
 | `ci-speed` | `git-workflows` | How long CI takes, where suites run, caching builds, and slow tests | shipped | core | R08, R21, R08b, R21b |
 | `pr-stewardship` | `git-workflows` | A repository's own steward skill: how its sessions drive pull requests, when to merge or hold, re-running a stalled job, what an owner's hold covers, and auditing it; a script that reads a commit's checks | shipped | core | R08, R08b |
+| `issue-triage` | `git-workflows` | Issues for a project with one or two maintainers: reproduce, label, wait, close, reply; stale bots, reports written by machines, AI labels | shipped | standard | R30b |
 | `actions-security` | `git-workflows` | Workflow permissions, untrusted input, `pull_request_target`, the cache and the publishing job, scanning workflows | shipped | core | R08, R08b, R24 |
 | `action-pinning` | `git-workflows` | SHA-pinned actions, lockfiles, the pinning policy, Dependabot for actions, Node 20 actions | shipped | core | R08, R08b |
 | `git-hooks` | `git-workflows` | Writing, installing and testing hooks, and where CI is the gate instead | shipped | core | R08, R08b |
@@ -144,9 +147,10 @@ Grouped by subject; the Skill column is each module's one home.
 | `leaked-data` | `git-workflows` | A secret or personal information in a commit: rotating, and rewriting history at the owner's request | shipped | core | R08, R08b |
 | `gitignore` | `git-workflows` | `.gitignore` rules, secret files, lockfiles, untracking a file, large files and Git LFS | shipped | core | R08, R08b |
 | `ci-cd` | `git-workflows` | Environments and deployment, beyond the CI that `ci-workflows` and `ci-speed` cover | shipped | core | R08, R21, R08b, R21b |
-| `versioning-and-releases` | `git-workflows` | Release notes, support windows, advisories, deprecation timelines and a version to go back to, beyond the tags, changelogs and versions that `releases-and-versions` covers | shipped | core | R05, R24, R21b |
+| `versioning-and-releases` | `git-workflows` | Release notes, support windows, advisories, deprecation timelines and a version to go back to, beyond the tags, changelogs and versions that `releases-and-versions` covers | shipped | core | R05, R24, R21b, R30c |
 | `legacy-modernization` | `architecture` | Reading legacy code, characterization tests, the strangler fig pattern, migration playbooks | shipped | core | R17 |
 | `logging-and-observability` | `coding` | Structured logs, OpenTelemetry, metrics, tracing, what never to log | shipped | standard | R07, R07b, R07d |
+| `telemetry-setup` | `coding` | The least telemetry that answers the question: logs, then a viewer, then sampling that keeps failures | shipped | standard | R07f |
 | `logging-libraries` | `coding` | Logging libraries per language: versions, trace IDs, redaction and OpenTelemetry severity | shipped | standard | R07b, R07d, R07f |
 | `performance-and-concurrency` | `coding` | Profiling, flame graphs, data structures, async and threads | shipped | standard | R07, R07c, R07e |
 | `caching` | `coding` | In-process and shared caches: expiry and invalidation, stampedes, negative caching, bounds, and cache libraries per language | shipped | standard | R07e, R07f |
@@ -158,17 +162,21 @@ Grouped by subject; the Skill column is each module's one home.
 | `cognitive-task-analysis` | `human-factors` | Finding the judgment and cues behind expert work: the Critical Decision Method, ACTA, what each produces and costs, and when it beats task analysis or a visit | shipped | standard | R23c, R23d |
 | `usability-review` | `user-experience` | A heuristic review of a program's interface: status that's current, consistency, error prevention and recovery, recognition over recall, severity ratings | shipped | standard | R27, R27b |
 | `windows-and-dialogs` | `user-experience` | When a window or dialog appears, modality, focus and stacking, no value shown before it's true, nothing hidden behind another, confirmation or undo | shipped | standard | R27, R27b |
-| `settings-and-options` | `user-experience` | Defaults, presets, progressive disclosure, each setting in one place, and how many choices is too many | shipped | standard | R27, R27b |
-| `gui-testing` | `user-experience` | Testing a GUI by machine, through accessibility interfaces and toolkit helpers, headless and on hosted Windows runners | shipped | standard | R27, R27b |
+| `settings-and-options` | `user-experience` | Defaults, presets, progressive disclosure, each setting in one place, and how many choices is too many | shipped | standard | R27, R27b, R29c |
+| `gui-testing` | `user-experience` | Testing a GUI by machine, through accessibility interfaces and toolkit helpers, headless and on hosted Windows runners | shipped | standard | R27, R27b, R30c |
 | `testing-with-people` | `user-experience` | Watching people use a program: tasks, think-aloud, how many people, SUS, cognitive walkthroughs, the evaluator effect, consent, and what an AI review can't replace | shipped | standard | R27b |
 | `progress-and-notifications` | `user-experience` | Work that takes time: when to show nothing, a spinner or a bar, Cancel or Stop, background work, windows that open while loading, notifications and taskbar progress | shipped | standard | R27b |
-| `interface-patterns` | `user-experience` | What a current interface is built from on each platform: design languages, stock components, one component per pattern, layout and window sizes, dense screens, forms, and loading, empty and failed states | shipped | standard | R29, R29b |
+| `interface-patterns` | `user-experience` | What a current interface is built from on each platform: design languages, stock components, layout and window sizes, dense screens, forms, loading, empty, failed and offline states, and changes shown before the server confirms them | shipped | standard | R29, R29b, R29c |
+| `interface-text` | `user-experience` | Words on the screen: capitals per platform and element, button verbs, contractions, empty views | shipped | standard | R29b |
+| `design-systems` | `user-experience` | Many screens kept consistent: inventory, shared components, lint, a catalog, AI-written screens | shipped | standard | R29b |
+| `keyboard-and-commands` | `user-experience` | Keyboard shortcuts per platform, keys a web page leaves alone, command palettes | shipped | standard | R29b, R29c |
 | `wall-displays` | `user-experience` | Screens nobody touches: text sized by viewing distance, fitting every likely resolution without scrolling, no hover-only meaning, calm status, a key for every coded mark, coming back after a reboot | shipped | core | R29b |
 | `command-line-interfaces` | `user-experience` | Command-line programs for people and scripts: option syntax and help, output for people against scripts, color, prompts, dry runs, secrets off flags, and argument parsers; exit codes are `error-handling`'s | shipped | standard | R29, R29b |
-| `feedback-loop` | `user-experience` | From user issues to fixes: feedback in the product, crash reports and consented usage data, triage, interfaces built to change, visual regression tests | shipped | standard | R30, R30b |
+| `feedback-loop` | `user-experience` | From user issues to fixes: feedback in the product, consented usage data, whether a fix helped, interfaces built to change, visual regression tests | shipped | standard | R30, R30b, R30c |
+| `crash-reporting` | `user-experience` | Crash reports from desktop programs: hooks, dumps, symbols, collectors a small team can host, a file sent by hand | shipped | standard | R30b, R30c |
 | `user-help` | `user-experience` | Help that makes a program easy to learn: the interface explaining itself first, hint text and placeholders, tooltips and info buttons, errors linking to help topics, onboarding against help in context, empty states that teach, task-based and versioned help, each platform's F1 and Help menu, and measuring help; `--help` is `command-line-interfaces`', docs sites `documentation`'s | shipped | standard | none |
-| `accessibility` | `visual-design` | WCAG 2.2 AA, the laws behind it and their dates, ARIA and the APG, keyboard, focus, contrast themes, motion and reflow, desktop accessibility APIs, screen readers, automated checkers and their limits, accessible documents | shipped | standard | R18 |
-| `internationalization` | `coding` | Unicode, locales, time zones, formats, right-to-left text | shipped | standard | R18 |
+| `accessibility` | `visual-design` | WCAG 2.2 AA, the laws behind it and their dates, ARIA and the APG, keyboard, focus, contrast themes, motion and reflow, desktop accessibility APIs, screen readers, automated checkers and their limits, accessible documents | shipped | standard | R18, R29c, R20c |
+| `internationalization` | `coding` | Unicode, locales, time zones, formats, right-to-left text | shipped | standard | R18, R30c |
 | `privacy-and-compliance` | `security` | Personal data, retention, telemetry, obligations on software publishers, security contacts | shipped | standard | R18 |
 | `software-licenses` | `security` | What each license asks, mixing them, notices, SPDX and REUSE, contributor sign-off, AI-written code | shipped | standard | R18 |
 
@@ -220,15 +228,17 @@ Grouped by subject; the Skill column is each module's one home.
 
 | Module | Skill | Covers | Status | Coverage | Research |
 |---|---|---|---|---|---|
-| `windows-admin` | `operations` | AD, Group Policy, DNS/DHCP, certificates, file services, updates, hardening | shipped | core | R11, R11b |
+| `windows-admin` | `operations` | AD, Group Policy, DNS/DHCP, certificates, file services, updates, hardening | shipped | core | R11, R11b, R42 |
 | `active-directory-security` | `operations` | NTLM and LDAP signing, channel binding, certificate mapping, AD CS, gMSA and dMSA | shipped | core | R11b |
+| `microsoft-365-admin` | `operations` | Entra ID and Microsoft 365 for a small company: the first settings to make, licenses, devices, and a person leaving | planned | core | R42 |
+| `backup-and-recovery` | `operations` | Backups that restore: copies out of reach, restore tests, recovery targets, and the first day of ransomware | planned | core | R42 |
 | `windows-server-upgrades` | `operations` | Upgrade paths, roles, replacing domain controllers, Extended Security Updates | shipped | core | R11b |
 | `excel-master` | `business-apps` | Workbooks from code: choosing openpyxl or XlsxWriter, formulas from code, cached values, validation, tables, dates, large files, checking the output | shipped | core | R16 |
-| `excel-modeling` | `business-apps` | Workbooks people use: inputs, calculations and outputs apart, named inputs, check cells and review, accessibility, formulas written by hand (XLOOKUP, LET, LAMBDA, GROUPBY, TRIMRANGE, regex), whole columns, Python in Excel's limits, and moving to and from Sheets | shipped | core | R16, R16c |
+| `excel-modeling` | `business-apps` | Workbooks people use: inputs, calculations and outputs apart, named inputs, check cells and review, accessibility, formulas written by hand (XLOOKUP, LET, LAMBDA, GROUPBY, TRIMRANGE, regex), whole columns, Python in Excel's limits, and moving to and from Sheets | shipped | core | R16, R16c, R20c |
 | `power-query-and-dax` | `business-apps` | Power Query M and the data model: sources, query folding, refresh, DAX measures and time intelligence | shipped | core | R16, R16c |
 | `office-scripts-and-add-ins` | `business-apps` | Office Scripts with Power Automate, Office JavaScript add-ins, custom functions and the unified manifest | shipped | core | R16, R16c |
 | `google-sheets-and-apps-script` | `business-apps` | Google Sheets workbooks people use and Apps Script: limits, named functions, `LET` and `LAMBDA`, protected ranges, Gemini in Sheets, triggers, quotas and `clasp` | shipped | core | R16c |
-| `word-documents` | `business-apps` | Generating and filling Word templates | shipped | core | R16, R16b |
+| `word-documents` | `business-apps` | Generating and filling Word templates | shipped | core | R16, R16b, R20c |
 | `epicor-kinetic` | `business-apps` | BPM, BAQ, REST API v2, Functions, from public knowledge only | shipped | core | R16 |
 | `solidworks-automation` | `business-apps` | VBA and C# macros, documents, drawings, sheet metal, exports | shipped | core | R16 |
 | `manufacturing-terms` | `manufacturing` | The glossary of fabrication and manufacturing terms: thirteen domains in JSON Lines, a lookup and check script, and company maps onto its IDs | shipped | standard | R33 |
@@ -263,8 +273,10 @@ Grouped by subject; the Skill column is each module's one home.
 
 | Module | Skill | Covers | Status | Coverage | Research |
 |---|---|---|---|---|---|
-| `visual-theme` | `visual-design` | Design tokens, palettes, typography, dark mode | shipped | standard | R20, R20b |
-| `data-visualization` | `visual-design` | Accessible charts, palettes, charting libraries, provenance | shipped | standard | R20, R20b |
+| `visual-theme` | `visual-design` | Design tokens, palettes, contrast, Office colors | shipped | standard | R20, R20b, R20c |
+| `dark-mode` | `visual-design` | Dark surfaces per platform, accents and shadows, following the system, reading and eye-strain evidence, WCAG 3 and APCA | shipped | standard | R20, R20b |
+| `type-and-fonts` | `visual-design` | Font stacks, web fonts without layout shift, size, line length and spacing, tabular figures, the Open Font License | shipped | standard | R20, R20b |
+| `data-visualization` | `visual-design` | Accessible charts, palettes, charting libraries, provenance | shipped | standard | R20, R20b, R20c |
 | `choosing-charts` | `visual-design` | Which chart for which data, axes, uncertainty and missing data | shipped | standard | R20b |
 | `readable-charts-and-dashboards` | `visual-design` | How much data to show, labels, order and number format; planning a dashboard | shipped | standard | R20b |
 

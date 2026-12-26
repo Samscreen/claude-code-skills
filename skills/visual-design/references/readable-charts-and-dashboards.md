@@ -71,7 +71,7 @@ failed states `interface-patterns`'.
 21. **Put exceptions first.** Sort by what needs attention, mark status with a word and a shape as
     well as a color, and leave normal things quiet.
 22. **Show how old the data is,** as an absolute time with its zone, and what filters are on.
-23. **Review it on a date.** Remove what nobody has acted on (fact `rcd-review`).
+23. **Review it on a date.** Remove what nobody has acted on (fact `rcd-when`).
 
 ### An example
 
@@ -101,10 +101,8 @@ fig.savefig("late-orders.png", dpi=200)
 
 ## Mistakes
 
-- **Showing everything the query returned.** The reader has to find the point you already know.
 - **A dashboard of totals.** `1,284 orders` prompts no action until it sits beside a target.
-- **Eight colored lines and a legend.** Nobody matches eight colors. Gray seven.
-- **Twenty tiles of equal size.** None looks more important than the rest.
+- **Eight colored lines and a legend.** Gray seven.
 - **A partial month ending a line,** which looks like a collapse.
 - **Meaning only in a tooltip.** Print, touch screens and keyboards never show it.
 
@@ -127,29 +125,29 @@ Severity uses the standard's status words.
 ### The limits
 
 **The reason.** They are the UK government's published figures, the strictest we found for lines.
-**What others say.** The Urban Institute allows five or six lines and fewer than seven categories; NN/g
-would drop stacked bars altogether (fact `rcd-others`). None cites a test for its number, so treat
-them as warning lights, not laws. **When to choose differently.** Drawn side by side here, eight
-colored lines with a legend were hard to follow, and twenty-one with one in color read well: gray
-is background.
+**What others say.** The Urban Institute allows five or six lines and fewer than seven categories;
+NN/g would drop stacked bars altogether (fact `rcd-others`). None cites a test for its number. In a
+2010 test of 16 people with two, four and eight lines, mistakes and time rose with the count, with
+no break at four (fact `rcd-series-study`), so treat the limits as warning lights. **When to choose
+differently.** Drawn here, eight colored lines with a legend were hard to follow, and twenty-one
+with one in color read well.
 
 ### Less on the page
 
 **The reason.** What doesn't serve the point competes with it. **What it costs.** Someone misses a
-figure you cut: link to it. **What people do.** A census of 25,620 public Tableau dashboards found a
-median of 8 blocks each, text, filters and legends included (fact `rcd-census`). That is what's
-common, not what works.
+figure you cut, so link to it.
 
 ### One screen, or scroll
 
 **The disagreement.** Power BI, NN/g and Stephen Few want one screen; ONS says scrolling is fine
-if the most important part shows first (facts `rcd-one-screen`, `rcd-scroll`). Both fit: what's
-compared stays together, and detail can scroll. In a review of 144 dashboards, 44% fit the
-screen (fact `rcd-patterns`).
+if the most important part shows first (facts `rcd-one-screen`, `rcd-when`). Both fit: what's
+compared stays together, and detail can scroll.
 
 ### Titles and labels
 
-**The reason.** The title is read first, so a finding there reaches everyone. **What it costs.** A
+**The reason.** In a 2016 study of 33 people, titles drew many looks and shaped what people
+recalled, and its authors say a title should carry the message (fact `rcd-title-study`). It didn't
+test one title style against another, so that part is judgment. **What it costs.** A
 title that states a finding must be rewritten when the data changes, so a live dashboard names the
 measure instead, and lets the comparison speak. **Values on bars.** Power BI says leave them off;
 NN/g adds them and removes the axis. We choose by whether readers will quote the number.
@@ -158,12 +156,13 @@ NN/g adds them and removes the axis. We choose by whether readers will quote the
 
 **The reason.** ONS warns that they leave the reader to work out what matters, go out of date and
 cost upkeep (fact `rcd-when`). **When to choose differently.** Running work, such as a queue,
-needs one: someone acts on it every hour.
+needs one: someone acts on it every hour. **Do they work?** In health care, a review
+of 11 trials found limited, mixed evidence that they change what clinicians do (fact
+`rcd-clinical`), so check that yours changes something.
 
 ## Facts
 
-Checked 2026-12-26. GAF is the UK Government Analysis Function; ONS the Office for National
-Statistics.
+GAF is the UK Government Analysis Function; ONS the Office for National Statistics.
 
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|
@@ -175,26 +174,25 @@ Statistics.
 | `rcd-digits` | Power BI: three or four digits; scale to thousands or millions | [Power BI](https://learn.microsoft.com/en-us/power-bi/create-reports/service-dashboards-design-tips) | "Don't exceed three or four numerals when displaying numbers." | 2026-12-26 | 2027-12-26 |
 | `rcd-precision` | GAF: one precision per column, commas, right-aligned | [GAF tables](https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-tables/) | "use the same level of precision within each column" | 2026-12-26 | 2027-12-26 |
 | `rcd-sort` | ONS: sort by value, keep a natural order, "other" last | [ONS ordering](https://service-manual.ons.gov.uk/data-visualisation/guidance/ordering-in-charts) | "sort the categories by their value" and "Always use their usual or natural order." | 2026-12-26 | 2027-12-26 |
-| `rcd-direct` | GAF and Wilke: label lines directly, no legend | [GAF charts](https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/), [Wilke](https://clauswilke.com/dataviz/redundant-coding.html) | "In line charts legends can be avoided by labelling the lines directly." and "Whenever possible, design your figures so they don’t need a legend." | 2026-12-26 | 2027-12-26 |
+| `rcd-direct` | GAF: label lines directly, no legend | [GAF charts](https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/) | "In line charts legends can be avoided by labelling the lines directly." | 2026-12-26 | 2027-12-26 |
 | `rcd-level` | GAF: horizontal text only | [GAF charts](https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/) | "always use horizontal text as vertical or diagonal text is hard to read" | 2026-12-26 | 2027-12-26 |
 | `rcd-gridlines` | GAF: ten gridlines at most, light gray; ONS: round intervals | [GAF charts](https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/), [ONS axes](https://service-manual.ons.gov.uk/data-visualisation/guidance/axes-and-gridlines) | "generally, we advise a maximum of ten" and "Gridlines should be at sensible, round-number, intervals." | 2026-12-26 | 2027-12-26 |
 | `rcd-gray` | NN/g, quoting Schwabish: start with gray | [NN/g](https://www.nngroup.com/articles/contrast-charts/) | "strategically add color to highlight the values or series that are most important" | 2026-12-26 | 2027-12-26 |
 | `rcd-annotate` | ONS: about 50 characters, 10 to 12 words | [ONS annotations](https://service-manual.ons.gov.uk/data-visualisation/guidance/annotations) | "around 50 characters (10 to 12 words) and a single sentence" | 2026-12-26 | 2027-12-26 |
 | `rcd-same-scale` | ONS: comparable charts share a scale | [ONS axes](https://service-manual.ons.gov.uk/data-visualisation/guidance/axes-and-gridlines) | "Different scales can be misleading." | 2026-12-26 | 2027-12-26 |
-| `rcd-when` | ONS: a dashboard only with clear justification | [ONS dashboards](https://service-manual.ons.gov.uk/data-visualisation/guidance/dashboards) | "Only use a dashboard if you have clear justification for doing so." and "they put the burden of interpreting and understanding data onto the user" | 2026-12-26 | 2027-12-26 |
-| `rcd-scroll` | ONS: scrolling is fine if the important part shows | [ONS dashboards](https://service-manual.ons.gov.uk/data-visualisation/guidance/dashboards) | "you do not have to fit everything onto one screen" | 2026-12-26 | 2027-12-26 |
+| `rcd-when` | ONS: build only with clear justification; review it; scrolling is fine | [ONS dashboards](https://service-manual.ons.gov.uk/data-visualisation/guidance/dashboards) | "Only use a dashboard if you have clear justification for doing so." and "they put the burden of interpreting and understanding data onto the user" and "you do not have to fit everything onto one screen" and "regularly review the measures in the dashboard" | 2026-12-26 | 2027-12-26 |
 | `rcd-kinds` | NN/g: operational against analytical | [NN/g](https://www.nngroup.com/articles/dashboards-preattentive/) | "Operational dashboards aim to impart critical information quickly" | 2026-12-26 | 2027-12-26 |
 | `rcd-views` | Tableau: two or three views, most important upper left | [Tableau](https://help.tableau.com/current/pro/desktop/en-us/dashboards_best_practices.htm) | "limit the number of views you include in your dashboard to two or three" | 2026-12-26 | 2027-12-26 |
 | `rcd-one-screen` | Power BI: one screen; cut to the essential | [Power BI](https://learn.microsoft.com/en-us/power-bi/create-reports/service-dashboards-design-tips) | "having all the tiles on one screen is best" | 2026-12-26 | 2027-12-26 |
 | `rcd-consistent` | Power BI: one precision and time frame; steady colors | [Power BI](https://learn.microsoft.com/en-us/power-bi/create-reports/service-dashboards-design-tips) | "Don't mix levels of precision and time." | 2026-12-26 | 2027-12-26 |
-| `rcd-review` | ONS: review the measures regularly | [ONS dashboards](https://service-manual.ons.gov.uk/data-visualisation/guidance/dashboards) | "regularly review the measures in the dashboard" | 2026-12-26 | 2027-12-26 |
-| `rcd-census` | A census of Tableau Public dashboards, 2025 | [paper](https://doi.org/10.1109/TVCG.2024.3490259) | Checked by hand, 2026-12-26: “The number of blocks per dashboard ranged from 2 to 267 (median: 8, mode: 4).” | 2026-12-26 | 2027-12-26 |
-| `rcd-patterns` | Bach and others, 2022: 144 dashboards, eight groups of patterns | [arXiv](https://arxiv.org/abs/2205.00757) | "Based on a systematic review of 144 dashboards, we report on eight groups of design patterns" | 2026-12-26 | 2027-12-26 |
+| `rcd-series-study` | Javed, McDonnel and Elmqvist, 2010: two, four and eight series | [paper](https://www.cs.au.dk/~elm/pdf/multilinevis.pdf) | Checked by hand, 2026-12-26: “Higher numbers of concurrent time series caused decreased correctness and increased completion time” | 2026-12-26 | 2027-12-26 |
+| `rcd-title-study` | Borkin and others, 2016: 393 visualizations | [PubMed 26390488](https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&retmode=text&id=26390488) | "titles and supporting text should convey the message of a visualization" | 2026-12-26 | 2027-12-26 |
+| `rcd-clinical` | Xie and others, 2022: a review of 11 randomized trials | [PubMed 35689652](https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&retmode=text&id=35689652) | "conflicting evidence on changes in antibiotic prescribing and no effects on statin prescribing" and "There is limited evidence" | 2026-12-26 | 2027-12-26 |
 
 ## Sources
 
 | Source | Used for | License |
 |---|---|---|
 | GAF, ONS | Limits, order, labels, when to build a dashboard | Open Government Licence v3.0: quoted, adapted in our words |
-| Microsoft, Tableau, NN/g, Urban Institute, Few, Wilke | Digits, views, color, context | Copyright: short quotes, linked |
-| The studies | What dashboards hold | Copyright of authors or publishers: one quote each |
+| Microsoft, Tableau, NN/g, Urban Institute, Few | Digits, views, color, context | Copyright: short quotes, linked |
+| The studies | Lines, titles, clinical dashboards | Copyright of authors or publishers: one quote each |

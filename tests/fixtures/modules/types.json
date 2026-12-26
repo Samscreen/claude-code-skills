@@ -24,6 +24,10 @@
     "should_trigger": true
   },
   {
+    "query": "How much of our TypeScript is really typed? I want a number for how many anys we have, and CI should fail if it gets worse.",
+    "should_trigger": true
+  },
+  {
     "query": "Our search box puts the user's text into an HTML page and a log line. What should we validate and how do we escape it for each?",
     "should_trigger": false,
     "note": "input-handling: validation and output encoding by context"

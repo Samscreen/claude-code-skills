@@ -28,6 +28,10 @@
     "should_trigger": true
   },
   {
+    "query": "Is there a package that makes FastAPI or Fastify send RFC 9457 problem details, and is it safe to use as it comes?",
+    "should_trigger": true
+  },
+  {
     "query": "Add retries with backoff to the client that calls the payment provider; it times out now and then.",
     "should_trigger": false
   },

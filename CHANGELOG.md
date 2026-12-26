@@ -6,6 +6,35 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.67] - 2026-12-26
+
+### Added
+
+- `coding`'s `complexity-and-duplication`: how long, nested or complex a function may be, what a
+  complexity score is worth, limits in CI, copied and unused code, needless layers and old TODOs.
+- `coding`'s `slow-dependencies`: deadlines, caps that reject and circuit breakers, so one slow service
+  can't stop a program. Bulkheads and circuit breakers moved here from `error-handling`.
+- `coding`'s `telemetry-setup`: how much OpenTelemetry a small program needs, three viewers, sampling
+  that keeps failed requests, and trace IDs in logs.
+- `user-experience`'s `crash-reporting`: crash hooks, dumps and symbols for Python, PySide6 and .NET
+  desktop programs, where to collect them, and the file a person sends.
+- `user-experience`'s `interface-text`, `design-systems` and `keyboard-and-commands`: the words on the
+  screen, keeping many screens consistent, and shortcuts and command palettes per platform.
+- `visual-design`'s `dark-mode` and `type-and-fonts`, grown out of `visual-theme`.
+- `git-workflows`' `issue-triage`: sorting issues when one or two people maintain a project.
+
+### Changed
+
+- `error-responses` covers Fastify and Django, and warns that all three FastAPI packages tested send a
+  crash's message to the client unless told not to.
+- `types` says how much types prevent bugs and how to count the escape hatches; `code-style` covers
+  Boolean names and units, and says which doc comment checks are off by default.
+- `feedback-loop` says how to tell whether a fix helped; crash reports moved to `crash-reporting`.
+- `interface-patterns` covers offline states and changes shown before the server confirms them.
+- `caching` says why a Redis lock doesn't guarantee one holder. `choosing-charts` and
+  `readable-charts-and-dashboards` cite tests of two-axis charts, line counts, titles, bullet graphs
+  and clinical dashboards.
+
 ## [0.1.66] - 2026-12-26
 
 ### Changed

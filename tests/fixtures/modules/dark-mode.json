@@ -1,0 +1,40 @@
+[
+  {
+    "query": "Add dark mode to this web app. Right now every component has its own hex codes.",
+    "should_trigger": true
+  },
+  {
+    "query": "Is light-dark() safe to use yet, or do I still need the prefers-color-scheme media query?",
+    "should_trigger": true
+  },
+  {
+    "query": "In our dark theme the menus blend into the page, even though they have a drop shadow. What should we change?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should our dark background be pure black or #121212?",
+    "should_trigger": true
+  },
+  {
+    "query": "The release notes say dark mode reduces eye strain and is easier to read. Is that true?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can we check our dark theme's contrast with APCA instead of the WCAG 2 ratio, since WCAG 3 is coming?",
+    "should_trigger": true
+  },
+  {
+    "query": "The page's theme switch turns everything dark except our canvas charts and the text boxes. Why?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I name our design tokens so that a rebrand only changes one file?",
+    "should_trigger": false,
+    "note": "visual-theme"
+  },
+  {
+    "query": "Is Application.SetColorMode in Windows Forms final yet, or will it still warn at build time?",
+    "should_trigger": false,
+    "note": "coding's windows-desktop-apps"
+  }
+]

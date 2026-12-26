@@ -6,10 +6,10 @@ library for a report, a dashboard or a React app, and putting figures into a gen
 schedule, stamped with when it was made.
 
 Which chart fits which data is `choosing-charts`'; how much to show, labels, order and planning a
-dashboard `readable-charts-and-dashboards`'. Tokens, dark mode, contrast and the WCAG thresholds
-are `visual-theme`'s; diagrams and Mermaid `house-style`'s `documentation`; HTML markup and alt
-text `coding`'s `html-coding`; Excel and PowerPoint charts the business-apps skill's and
-Anthropic's pptx skill.
+dashboard `readable-charts-and-dashboards`'. Tokens, contrast and the WCAG thresholds are
+`visual-theme`'s; dark surfaces `dark-mode`'s; fonts `type-and-fonts`'s; diagrams and Mermaid
+`house-style`'s `documentation`; HTML markup and alt text `coding`'s `html-coding`; Excel and
+PowerPoint charts the business-apps skill's and Anthropic's pptx skill.
 
 ## Rules
 
@@ -111,7 +111,8 @@ keep the library's accessible default.
 
 ### The takeaway and the data
 
-**The reason.** A screen reader gets only the text alternative (fact `web-wcag-alt`), and a table
+**The reason.** Titles shape what people recall of a chart (fact `rcd-title-study`). A screen reader
+gets only the text alternative (fact `web-wcag-alt`), and a table
 lets anyone check a number the chart only suggests. The US design system asks for both: a table of
 the data, and the trend in words, since the table alone tells no story (fact `dv-uswds`). **What it
 costs.** Writing the takeaway forces a conclusion; an exploration chart has none, so describe what

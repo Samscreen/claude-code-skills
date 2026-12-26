@@ -1,0 +1,41 @@
+[
+  {
+    "query": "Which traces should I sample in OpenTelemetry so that we never lose the ones with errors?",
+    "should_trigger": true
+  },
+  {
+    "query": "Give me a Collector config with tail_sampling that keeps errors and slow requests and 10% of the rest",
+    "should_trigger": true
+  },
+  {
+    "query": "Our Go service logs with slog as JSON. How do I get the current trace ID into each line?",
+    "should_trigger": true
+  },
+  {
+    "query": "I have one small Flask app on one server. Do I need Grafana, Loki and Tempo, or are plain logs enough?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is it safe to run the Aspire dashboard or grafana/otel-lgtm on our server for the team, and does it keep data after a restart?",
+    "should_trigger": true
+  },
+  {
+    "query": "How much memory does self-hosted SigNoz need, and is it really open source?",
+    "should_trigger": true
+  },
+  {
+    "query": "What log level should a handled timeout be, and how long should we keep the logs?",
+    "should_trigger": false,
+    "note": "logging-and-observability"
+  },
+  {
+    "query": "Should I use structlog or the standard logging module, and how do I redact passwords in it?",
+    "should_trigger": false,
+    "note": "logging-libraries"
+  },
+  {
+    "query": "Our desktop app wants to send usage telemetry home. Do we need the user's consent?",
+    "should_trigger": false,
+    "note": "privacy-and-telemetry"
+  }
+]

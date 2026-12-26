@@ -1,0 +1,41 @@
+[
+  {
+    "query": "Should the buttons in our app be Title Case or sentence case? It runs on Windows and Mac.",
+    "should_trigger": true
+  },
+  {
+    "query": "What should the buttons on this delete popup say instead of OK and Cancel?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our list is blank for new users. What text do we put there?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is it cannot or can't in an app's messages? We have both.",
+    "should_trigger": true
+  },
+  {
+    "query": "When does a menu item get three dots at the end?",
+    "should_trigger": true
+  },
+  {
+    "query": "Go through every label in this form and make the wording consistent",
+    "should_trigger": true
+  },
+  {
+    "query": "What should the message say when saving fails because the server is down?",
+    "should_trigger": false,
+    "note": "error-responses"
+  },
+  {
+    "query": "Write the hint and the tooltip for this confusing field",
+    "should_trigger": false,
+    "note": "user-help"
+  },
+  {
+    "query": "Which side does the Save button go on, left or right of Cancel?",
+    "should_trigger": false,
+    "note": "windows-and-dialogs"
+  }
+]

@@ -28,6 +28,10 @@
     "should_trigger": true
   },
   {
+    "query": "We mark the order as shipped right away and save in the background. What should happen on the screen if the save fails or the Wi-Fi drops?",
+    "should_trigger": true
+  },
+  {
     "query": "Pick a color palette and design tokens for our app's dark mode.",
     "should_trigger": false
   },

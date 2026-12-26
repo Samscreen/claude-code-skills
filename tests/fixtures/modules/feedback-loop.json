@@ -8,7 +8,7 @@
     "should_trigger": true
   },
   {
-    "query": "Crash reports from our C++ release come in as raw addresses. What did we do wrong with the symbols?",
+    "query": "Tickets about the import screen fell from 12 to 4 after we changed it. Is that real or luck?",
     "should_trigger": true
   },
   {
@@ -25,10 +25,22 @@
   },
   {
     "query": "Review this settings window for anything that would confuse users, and rate each problem's severity.",
-    "should_trigger": false
+    "should_trigger": false,
+    "note": "usability-review"
   },
   {
     "query": "How do I write a pytest-qt test that clicks Start and waits for the status label to change?",
-    "should_trigger": false
+    "should_trigger": false,
+    "note": "gui-testing"
+  },
+  {
+    "query": "Crash reports from our C++ release come in as raw addresses. What did we do wrong with the symbols?",
+    "should_trigger": false,
+    "note": "crash-reporting"
+  },
+  {
+    "query": "I have 60 open issues and one evening a week. Which do I close, and what do I tell people?",
+    "should_trigger": false,
+    "note": "issue-triage"
   }
 ]

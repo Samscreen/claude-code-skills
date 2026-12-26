@@ -6,6 +6,38 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-26 — R03b, R07f, R20b, R29b and R30b taken in: ten modules, and what the reports got wrong
+
+- **Asked, by the owner (2026-12-26):** they ran the five prompts on claude.ai and attached the
+  reports. Each is filed under `research/runs/` with a table of what was verified, contradicted or
+  couldn't be checked, and the saved prompts are the versions run.
+- **Built:** `complexity-and-duplication`, `slow-dependencies` and `telemetry-setup` in `coding`;
+  `crash-reporting`, `interface-text`, `design-systems` and `keyboard-and-commands` in
+  `user-experience`; `dark-mode` and `type-and-fonts` in `visual-design`; and `issue-triage` in
+  `git-workflows`. Each passed the authoring review.
+- **Homes considered:** the nearest modules were within a few hundred characters of the 16,000 limit:
+  `code-style`, `types`, `error-handling`, `logging-and-observability`, `logging-libraries`,
+  `interface-patterns`, `user-help`, `windows-and-dialogs`, `feedback-loop`, `visual-theme` and
+  `accessibility`. `log-analysis` opens dumps on a machine you run, not one a user has.
+- **Moved, facts and their IDs kept:** crash reports from `feedback-loop`; bulkheads from
+  `error-handling`; dark mode and type from `visual-theme`; function size from `code-style`. These are
+  parts of modules, so `docs/module-moves.md`, which lists whole ones, has no row for them.
+- **Contradicted by the sources:** GitClear's duplication figure is per million changed lines, not per
+  thousand. .NET 9 has ended. GlitchTip takes minidumps. Kubernetes does mark issues stale. Fastify's
+  RFC 9457 helper has shipped, the Collector's `batch` processor is deprecated, and fastapi-faults
+  isn't on PyPI. Apple's and Fluent's dark surfaces go down to black, and a second laboratory did repeat
+  the finding that dark text on light reads better.
+- **Missed by the reports:** three FastAPI packages send a crash's text to the client by default.
+- **Tested here:** a hung dependency against four designs, where a cap that rejects answered 296 of 296
+  other requests and a deadline alone 119; tail sampling, which kept 100 of 100 failed traces; nine
+  tools that find copied or unused code; dark mode and late fonts in Chromium; crash hooks on Linux.
+- **Not tested:** anything on Windows or macOS, in Firefox or Safari, or the telemetry viewers, .NET
+  and Java advice. Several studies were read as abstracts only. The trigger evaluations are by hand only.
+- **Next:** prompts R20c, R29c, R30c and R42 are new, and R23d is updated. R42 fills a gap: nothing here
+  covers Microsoft 365, Entra ID or a backup plan.
+- **Released as 0.1.67.** `src/skillcheck/core/` is unchanged since 0.1.50, so that release's
+  mutation run stands.
+
 ## 2026-12-26 — PVC heating and plate roll types get sources that still stand
 
 - **From** the weekly re-check, which left two facts whose pages had gone (entry below).

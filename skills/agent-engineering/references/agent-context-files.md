@@ -15,8 +15,8 @@ Injected instructions, vetting MCP servers, skills and plugins, and how far deny
 
 1. **A line earns its place when a session would otherwise get it wrong:** exact commands with
    their flags, conventions that differ from the tools' defaults, and what has gone wrong
-   before. Leave out what the model knows, what two files show, and what a linter or formatter
-   enforces (facts `acf-derivable`, `acf-cursor`).
+   before. Leave out what the model knows, what two files show, and any style a linter or formatter
+   can enforce (facts `acf-derivable`, `acf-style-tools`).
 2. **Make each line checkable:** a command, a path or a named check, as the standard's *Starter
    file contents* asks. "Run `uv run pytest` before committing", not "test your changes".
 3. **Add a line the second time a session makes a mistake, and cut it when its cause goes.**
@@ -39,27 +39,20 @@ Injected instructions, vetting MCP servers, skills and plugins, and how far deny
    prompt.** One with no `tools` list inherits them all (fact `acf-subagent-tools`).
 9. **Split parallel helpers by files and number ranges, and run the full gate once, on the
    combined tree.** Each helper that edits works in its own worktree: `isolation: worktree` in
-   a subagent's frontmatter (fact `acf-worktree`).
+   a subagent's frontmatter (fact `acf-worktree`). Helpers run the tests for what they touched,
+   and one integrator cherry-picks with `-x`.
 10. **Commit `.mcp.json` only for servers every contributor needs, each secret a `${VAR}`**
     (fact `acf-mcp-project`), and justify each, as the standard's dimension 4 asks.
 11. **Keep one source:** every other tool reads `AGENTS.md`, or a file pointing at it, never a
     copy. The standard's *Any agent, any tool* holds the table.
 
-### Parallel helpers
-
-- Each helper owns named files, and a range for anything numbered: tasks, rows, decisions.
-- Helpers run the tests for what they touched. One integrator cherry-picks with `-x` and runs
-  the gate on the combined tree.
-
 ## Mistakes
 
 - **A directory tree, a dependency list or an overview in `AGENTS.md`.** Sessions read them
   from the code, and the copy drifts (fact `acf-derivable`).
-- **A hook that exits 1 to block.** The call goes ahead (fact `acf-hook-exit`).
+- **A hook that exits 1 to block.** The call goes ahead.
 - **Cursor's `globs` or `alwaysApply` in a `.claude/rules/` file.** Claude Code ignores them, and
   YAML that doesn't parse loads the rule everywhere (fact `acf-rule-paths`).
-- **A rule file past the on-demand limit:** Claude reads only its start (fact
-  `acf-ondemand-limit`).
 - **A SessionStart hook that prints `AGENTS.md`,** a second copy, or a `CLAUDE.local.md` where
   no shim imports `AGENTS.md`, which stops Claude Code reading it (fact
   `acf-agents-workarounds`).
@@ -67,7 +60,6 @@ Injected instructions, vetting MCP servers, skills and plugins, and how far deny
   `AGENTS.md`; Claude Code never reads it (fact `acf-override-files`).
 - **`CLAUDE_CONFIG_DIR` set, and `~/.claude` instructions expected.** They stop loading (fact
   `acf-config-dir`).
-- **A "read-only" subagent that keeps Bash.** A shell writes files.
 - **`syncClaudeAiSkills: false` in the committed settings,** where it's ignored (fact
   `acf-sync-project`). Hide a synced skill with `skillOverrides`, and a plugin's skill by
   turning the plugin off.
@@ -83,10 +75,9 @@ Severity uses the standard's status words.
 | Derivable content | Trees, dependency lists, overviews, formatter rules in always-loaded files | `OVER` | Cut, or move to the tool's config |
 | A must-never rule in prose only | A "never" line with no deny rule, hook or CI check behind it | `GAP` | Add one |
 | Rule frontmatter | Fields other than `paths`, or YAML that doesn't parse | `DRIFT` | `paths` only; `claude --debug` shows the error |
-| On-demand size | `wc -m` on rules and nested files, against the limit | `DRIFT` | Split them |
-| Duplicate load | A SessionStart hook that prints a context file | `OVER` | Remove it |
+| On-demand size | `wc -m` on rules and nested files, against the limit (fact `acf-ondemand-limit`) | `DRIFT` | Split them |
 | Copies | Another tool's file repeating `AGENTS.md` | `DRIFT` | Point at it, or delete |
-| Subagent tools | No `tools` list, or Bash where it should only read | `GAP` | List its tools |
+| Subagent tools | No `tools` list, or Bash (it can write files) where it should only read | `GAP` | List its tools |
 | Inert settings | `syncClaudeAiSkills` in `.claude/settings.json`; `skillOverrides` for a plugin's skill | `DRIFT` | Replace them |
 | Contradictions | Two lines that disagree, in any of the files | `DRIFT` | Keep one; `/doctor prompt-audit` finds them (fact `acf-upkeep`) |
 
@@ -94,31 +85,33 @@ Severity uses the standard's status words.
 
 ### What earns a line
 
-- **The advice:** commands, conventions the code doesn't show, and past failures.
-- **The reason:** context files raised cost by over 20% without raising success in general;
-  repository overviews didn't help, and non-standard practices were worth stating (fact
-  `acf-gloaguen`). Anthropic's trim cuts what Claude can derive (fact `acf-derivable`), and
-  Cursor says to use a linter (fact `acf-cursor`).
+- **The reason:** in one preprint, context files raised cost by over 20% without raising success
+  in general; overviews didn't help, and non-standard practices were worth stating (fact
+  `acf-gloaguen`). Anthropic's trim cuts what Claude can derive (fact `acf-derivable`).
 - **What isn't shown:** that size, position or split changes how well a file is followed. One
-  controlled test found none of them did, while each step into a session cost compliance (fact
-  `acf-structure`).
-- **What it costs:** a session explores more.
+  preprint's controlled test found no effect (fact `acf-structure`).
 - **When to choose differently:** a generated or unusual layout two files don't explain.
 
 ### Hooks and rules over prose
 
-- **The advice:** enforce with a hook, a deny rule or CI; write prose for judgment.
+- **How far written rules are followed:** in that same test, agents put a required one-line comment
+  on 60 to 68% of the functions they wrote, and on none without the file. Compliance fell as a
+  session went on (fact `acf-structure`). It was one trivial rule in two TypeScript projects: a
+  written rule works often, not always.
+- **What the vendors say of style:** Anthropic moves a line that keeps being missed to a hook,
+  OpenAI leaves formatting and lint to CI, and Cursor says to use a linter (fact
+  `acf-style-tools`). GitHub differs: its sample instructions for Copilot include a code style
+  section.
 - **The reason:** a context file isn't enforced (fact `acf-not-enforced`); a hook runs every
   time (fact `acf-hooks-always`), but blocks only when written to (fact `acf-hook-exit`).
 - **What others do, and why:** Cursor and Copilot have no enforced layer, so the standard's
   *Any agent, any tool* moves the guarantee to CI and the server.
-- **What it costs:** a hook is code to test, and one that misfires blocks work.
+- **What it costs:** a hook is code to test; one that misfires blocks work.
 - **When to choose differently:** where no hook runs, such as a session holding several
   repositories.
 
 ### Scope, imports and settings
 
-- **The advice:** scope by path, import knowing the cost, share settings in the committed file.
 - **The reason:** a path-scoped rule loads when a matching file is read (fact
   `acf-rule-paths`); an import loads at launch (fact `acf-imports`). Approvals and the `/skills`
   menu write the local file (facts `acf-local-writes`, `acf-skill-overrides`), which never
@@ -128,20 +121,16 @@ Severity uses the standard's status words.
 
 ### Subagents and parallel helpers
 
-- **The advice:** narrow tools, rules in the prompt, files and numbers split, one integrator.
 - **The reason:** Explore and Plan start without `CLAUDE.md` (fact `acf-subagent-tools`), so a
   rule they must keep goes in the prompt. Seven helpers' full suites on four cores pushed one
   past its limit (L39), and helpers on one record took the same task number (L57). A worktree
   each keeps their edits apart (fact `acf-worktree`).
-- **When to choose differently:** one helper can run its own suite.
 
 ### One source across tools
 
-- **The advice:** one `AGENTS.md`, read directly or through a pointer.
 - **The reason:** Copilot (fact `acf-copilot-agents`), Cursor (fact `acf-cursor`) and Gemini
   CLI (fact `acf-gemini-filename`) read it, and Codex reads an override first (fact
   `acf-override-files`). A copy drifts from its source.
-- **When to choose differently:** check a new tool's own page first.
 
 ## Facts
 
@@ -165,10 +154,11 @@ Severity uses the standard's status words.
 | `acf-mcp-project` | `.mcp.json` expands variables; a clone can't approve its servers | [MCP](https://code.claude.com/docs/en/mcp) | "environment variable expansion in .mcp.json files" and "A cloned repository can't approve its own servers" | 2026-11-11 | 2027-02-11 |
 | `acf-agents-nearest` | The nearest `AGENTS.md` wins | [AGENTS.md](https://agents.md/) | "closest AGENTS.md to the edited file wins" | 2026-11-11 | 2027-05-11 |
 | `acf-copilot-agents` | Copilot's cloud agent reads `AGENTS.md` | [GitHub Docs](https://docs.github.com/en/copilot/reference/custom-instructions-support) | "Agent instructions (using AGENTS.md, CLAUDE.md or GEMINI.md files)" | 2026-11-11 | 2027-02-11 |
-| `acf-cursor` | Cursor: rules are `.mdc`, `AGENTS.md` at any depth, a linter for style | [Cursor](https://cursor.com/docs/context/rules) | "Project rules must use the .mdc extension." and "You can place AGENTS.md files in any subdirectory of your project" and "Use a linter instead." | 2026-12-02 | 2027-03-02 |
+| `acf-cursor` | Cursor: rules are `.mdc`, `AGENTS.md` at any depth | [Cursor](https://cursor.com/docs/context/rules) | "Project rules must use the .mdc extension." and "You can place AGENTS.md files in any subdirectory of your project" | 2026-12-02 | 2027-03-02 |
 | `acf-gemini-filename` | Gemini CLI reads other names by setting; Antigravity CLI replaced it for some users | [Gemini CLI](https://geminicli.com/docs/cli/gemini-md/) | "use the context.fileName property" and "Gemini CLI was replaced by Antigravity CLI on June 18th, 2026." | 2026-11-11 | 2027-02-11 |
-| `acf-gloaguen` | Context files: no general gain, over 20% cost, overviews unhelpful (Gloaguen et al.) | [arXiv](https://arxiv.org/abs/2602.11988) | "increasing inference cost by over 20% on average" and "repository overviews, although popular and recommended by model providers, are not helpful" and "useful for specifying non-standard coding practices" | 2026-11-11 | 2027-05-11 |
-| `acf-structure` | File size, position and split: no measured effect (McMillan) | [arXiv](https://arxiv.org/abs/2605.10039) | "None of the four structural variables or three two-way interactions produces a detectable contrast" and "approximately 5.6% lower odds of compliance per step" | 2026-12-24 | 2027-06-24 |
+| `acf-gloaguen` | Context files: no general gain, over 20% cost, overviews unhelpful (Gloaguen et al., preprint, v3) | [arXiv](https://arxiv.org/abs/2602.11988) | "increasing inference cost by over 20% on average" and "repository overviews, although popular and recommended by model providers, are not helpful" and "useful for specifying non-standard coding practices" | 2026-12-26 | 2027-06-26 |
+| `acf-structure` | File size, position and split: no measured effect; 60.0% to 67.7% compliance by size, in the paper's results (McMillan, preprint) | [arXiv](https://arxiv.org/abs/2605.10039) | "None of the four structural variables or three two-way interactions produces a detectable contrast" and "approximately 5.6% lower odds of compliance per step" | 2026-12-26 | 2027-06-26 |
+| `acf-style-tools` | Style belongs to hooks, CI and linters | [Anthropic](https://code.claude.com/docs/en/best-practices), [OpenAI](https://developers.openai.com/codex/guides/agents-md), [Cursor](https://cursor.com/docs/context/rules) | "a sign the line belongs in a hook" and "reserve formatting and lint checks for CI" and "Use a linter instead." | 2026-12-26 | 2027-03-26 |
 | `acf-stale` | Agents followed a stale file 90.1% of the time | [arXiv](https://arxiv.org/abs/2610.30571) | "Without the sentence, 90.1% of the agents' choices followed the stale file." | 2026-12-24 | 2027-06-24 |
 | `acf-config-dir` | Since 2.1.347 | [Changelog](https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md) | "instructions stop loading" | 2026-12-24 | 2027-03-24 |
 

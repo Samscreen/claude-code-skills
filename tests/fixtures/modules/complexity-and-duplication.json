@@ -1,0 +1,41 @@
+[
+  {
+    "query": "SonarQube says this method has a cognitive complexity of 28 and my lead wants it under 15. Does that number mean anything, and how should I bring it down?",
+    "should_trigger": true
+  },
+  {
+    "query": "This function is 200 lines long and six ifs deep. Should I break it up, and where?",
+    "should_trigger": true
+  },
+  {
+    "query": "I want CI to fail when someone copies and pastes a block of code, without failing on all the duplicates we already have. What tool and command?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I find unused functions, exports and npm packages in our TypeScript repo, and is it safe to delete everything it lists?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is it true that AI assistants double the amount of duplicated code? I need something I can cite in a team policy.",
+    "should_trigger": true
+  },
+  {
+    "query": "We have 300 TODO comments, some for tickets closed years ago. How do I find the dead ones and stop it happening again?",
+    "should_trigger": true
+  },
+  {
+    "query": "What should I name this boolean: is_not_ready, notReady or ready?",
+    "should_trigger": false,
+    "note": "code-style: names"
+  },
+  {
+    "query": "Our billing and shipping modules import each other. How should I draw the boundary between them?",
+    "should_trigger": false,
+    "note": "architecture-and-design: boundaries between modules"
+  },
+  {
+    "query": "This function takes four seconds on a big order. How do I find out what is slow?",
+    "should_trigger": false,
+    "note": "performance-and-concurrency: slow code"
+  }
+]
