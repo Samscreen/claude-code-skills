@@ -1,10 +1,10 @@
 # RESEARCH RUN R44: What small-company IT still lacks: email, payment fraud, insurance, and the shop network
 
-For the repository rmccann-hub/claude-code-skills · Prompt version 1 · Written 26 December 2026
+For the repository rmccann-hub/claude-code-skills · Prompt version 2 · Written 26 December 2026
 
 ## Who this is for
 
-A public repository that other code repositories are set up, audited and kept current against. It holds Agent Skills for Claude Code: Markdown guidance plus small scripts. Professionals in each field will judge it, so it must be current, precise and sourced. Today is 26 December 2026.
+A public repository that other code repositories are set up, audited and kept current against. It holds Agent Skills for Claude Code: Markdown guidance plus small scripts. Professionals in each field will judge it, so it must be current, precise and sourced. It was written on 26 December 2026: if you run it later, use the day you run it as today.
 
 This run informs two new modules: one on email authentication, payment fraud, insurance and the lists to keep, and one on the shop floor's network. The skills already hold Microsoft 365 and Entra ID's first settings, the order of steps when someone leaves, backup and ransomware's first day, Active Directory, NTLM, certificate services, VPN, Wi-Fi and office network segmentation, and passkeys, so leave those out. The reader is a manufacturer of 20 to 200 people with one or two people doing IT, Microsoft 365, a local Active Directory, and machine tools or cutting tables whose controllers run old versions of Windows.
 
@@ -17,7 +17,9 @@ This run informs two new modules: one on email authentication, payment fraud, in
 5. "What we believe" may be wrong or out of date. Confirm or correct every item with a source. The corrections are the most valuable part of this run.
 6. Studies: give what was measured, the sample, the effect size, the year, and whether anyone has repeated it. Link the paper or its abstract page, not an article about it.
 7. For each source, name its license and say whether an Apache-2.0 repository may quote it briefly, paraphrase it or adapt its code, and with what attribution.
-8. Depth over breadth. Finish the Priority questions fully, and list the rest under "Not covered".
+8. Open every page you cite and copy the quote from the page itself, never from a search result's summary. In our last 23 runs about one checked claim in five didn't match its source, mostly versions, dates and "not found" for things that exist.
+9. Don't quote or summarize iso.org or ASTM's standards: both bar AI use of their content. Name the standard and cite someone else who describes it. Never link an unofficial copy of a standard or a manual.
+10. Depth over breadth. Finish the Priority questions fully, and list the rest under "Not covered".
 
 ## Output
 

@@ -1,12 +1,12 @@
 # RESEARCH RUN R45: Epicor Kinetic beyond code: loading data, reports, travelers, attachments, configurator and monthly updates
 
-For the repository rmccann-hub/claude-code-skills · Prompt version 1 · Written 26 December 2026
+For the repository rmccann-hub/claude-code-skills · Prompt version 2 · Written 26 December 2026
 
 ## Who this is for
 
-A public repository that other code repositories are set up, audited and kept current against. It holds Agent Skills for Claude Code: Markdown guidance plus small scripts. Professionals in each field will judge it, so it must be current, precise and sourced. Today is 26 December 2026.
+A public repository that other code repositories are set up, audited and kept current against. It holds Agent Skills for Claude Code: Markdown guidance plus small scripts. Professionals in each field will judge it, so it must be current, precise and sourced. It was written on 26 December 2026: if you run it later, use the day you run it as today.
 
-This run informs a new module on Epicor Kinetic's data and reports for a make-to-order and engineer-to-order manufacturer in Epicor's public cloud. The skills already hold BPMs, BAQs, Epicor Functions, REST v1 and v2, API keys, C# in Kinetic, and, from an earlier run, the engineering data model: Part, PartRev, PartMtl, PartOpr, ECOMtl, revisions, effective dates, alternate methods, phantoms, Get Details, and the attachment tables. Leave those out unless something changed in 2026. Kinetic's own help opens only to customers, so say plainly what a customer must look up or test in their own system.
+This run informs a new module on Epicor Kinetic's data and reports for a make-to-order and engineer-to-order manufacturer in Epicor's public cloud. The skills already hold BPMs, BAQs, Epicor Functions, REST v2, API keys, C# in Kinetic, and, in a module released on 26 December 2026, engineering data: part revisions, effective dates, alternate methods, phantoms, ECO groups, Get Details, job snapshots, drawing numbers, attachment tables, and the order a CAD or nesting program writes them. Leave those out, except for question 6, which asks you to settle what that module couldn't. Kinetic's own help opens only to customers, so say plainly what a customer must look up or test in their own system.
 
 ## Rules
 
@@ -17,7 +17,9 @@ This run informs a new module on Epicor Kinetic's data and reports for a make-to
 5. "What we believe" may be wrong or out of date. Confirm or correct every item with a source. The corrections are the most valuable part of this run.
 6. Studies: give what was measured, the sample, the effect size, the year, and whether anyone has repeated it. Link the paper or its abstract page, not an article about it.
 7. For each source, name its license and say whether an Apache-2.0 repository may quote it briefly, paraphrase it or adapt its code, and with what attribution.
-8. Depth over breadth. Finish the Priority questions fully, and list the rest under "Not covered".
+8. Open every page you cite and copy the quote from the page itself, never from a search result's summary. In our last 23 runs about one checked claim in five didn't match its source, mostly versions, dates and "not found" for things that exist.
+9. Don't quote or summarize iso.org or ASTM's standards: both bar AI use of their content. Name the standard and cite someone else who describes it. Never link an unofficial copy of a standard or a manual.
+10. Depth over breadth. Finish the Priority questions fully, and list the rest under "Not covered".
 
 ## Output
 
@@ -46,7 +48,8 @@ Then these sections, in this order:
 - Kinetic's printed forms are SSRS reports driven by Report Data Definitions, and a cloud customer edits a copied report style, never the system one.
 - Advanced Print Routing sends documents to printers and email by rule, and is licensed separately.
 - The classic screens are gone or going, and customizations must be rebuilt in Application Studio.
-- In the public cloud an attachment is best kept in SharePoint or Epicor's own document management, since a link to a file share doesn't open from the cloud's side.
+- In the public cloud an attachment can be kept in SharePoint, Epicor's own document management (ECM), Google Drive or Dropbox, but not on a server file share, and opening one in the browser may need Epicor's Edge Agent.
+- An attachment on a part's revision is copied to the job with the method, and each new revision needs its own.
 - Job costing compares estimated with actual by labor, burden, material and subcontract. The estimate is frozen on the job, and rates come from the resource group.
 - The product configurator writes methods and prices from answers, and its C# or its rules must be tested again at each update.
 
@@ -60,9 +63,11 @@ Then these sections, in this order:
 4. A monthly update test list for a cloud customer: what Epicor publishes before each update and when, the pilot and production schedule, what breaks most often (customizations, BPMs, reports, integrations, dashboards), what can be tested automatically, and how to put off or report a problem.
 5. Attachments and documents in the public cloud today: each storage type and its limits, linking a drawing so the right revision reaches the job, SharePoint sign-in, and what Epicor said in 2026.
 
+6. Engineering data that rests only on forum posts today. Settle each from Epicor's own pages if you can, or say what screen, field or test in the customer's system would: whether planning by revision is a separately licensed module; what Pull as Assembly and Plan as Assembly each do, since users and Epicor's data dictionary text disagree; the length of the `DrawNum` field, which users give as both 20 and 25; which revision a job gets when two approved revisions share an effective date; and which REST or business object calls post labor and material back from a nesting program.
+
 ### Standard
 
-6. The product configurator and Epicor CPQ for engineer-to-order work: when each pays, what they write, testing them, and moving rules between environments.
-7. Dashboards and reports for managers: Kinetic dashboards, Data Discovery, Epicor Grow and any newer AI features against Power BI on a BAQ or a data service, with licenses, data age and who may see costs.
-8. Keeping a company's own copy of its Kinetic cloud data: what Epicor offers (read-only replica, data lake, backups on request), its price and limits, and what a contract says about getting the data back.
-9. Shop floor data: labor entry, Kinetic's MES and the newer mobile apps, and what makes actual hours trustworthy.
+7. The product configurator and Epicor CPQ for engineer-to-order work: when each pays, what they write, testing them, and moving rules between environments.
+8. Dashboards and reports for managers: Kinetic dashboards, Data Discovery, Epicor Grow and any newer AI features against Power BI on a BAQ or a data service, with licenses, data age and who may see costs.
+9. Keeping a company's own copy of its Kinetic cloud data: what Epicor offers (read-only replica, data lake, backups on request), its price and limits, and what a contract says about getting the data back.
+10. Shop floor data: labor entry, Kinetic's MES and the newer mobile apps, and what makes actual hours trustworthy.

@@ -1,10 +1,10 @@
 # RESEARCH RUN R43: Running a small internal tool on a Windows machine
 
-For the repository rmccann-hub/claude-code-skills · Prompt version 1 · Written 26 December 2026
+For the repository rmccann-hub/claude-code-skills · Prompt version 2 · Written 26 December 2026
 
 ## Who this is for
 
-A public repository that other code repositories are set up, audited and kept current against. It holds Agent Skills for Claude Code: Markdown guidance plus small scripts. Professionals in each field will judge it, so it must be current, precise and sourced. Today is 26 December 2026.
+A public repository that other code repositories are set up, audited and kept current against. It holds Agent Skills for Claude Code: Markdown guidance plus small scripts. Professionals in each field will judge it, so it must be current, precise and sourced. It was written on 26 December 2026: if you run it later, use the day you run it as today.
 
 This run informs a new module on keeping an internal web tool alive on Windows, and part of one on a local reporting copy of a cloud business system. The skills already hold writing, testing, packaging and releasing the code, Windows installers and code signing, Windows Server upgrades, Active Directory, NTLM and LDAP signing, certificate services, backup and recovery in general, SQL and transactions, logging, and wall displays, so leave those out. The reader is one developer at a company of 20 to 200 people who has built a web app in Python or C#, used by 5 to 50 people inside the building, and runs it on one Windows PC or server joined to a local Active Directory. Today it may run in a console window someone has to leave open.
 
@@ -17,7 +17,9 @@ This run informs a new module on keeping an internal web tool alive on Windows, 
 5. "What we believe" may be wrong or out of date. Confirm or correct every item with a source. The corrections are the most valuable part of this run.
 6. Studies: give what was measured, the sample, the effect size, the year, and whether anyone has repeated it. Link the paper or its abstract page, not an article about it.
 7. For each source, name its license and say whether an Apache-2.0 repository may quote it briefly, paraphrase it or adapt its code, and with what attribution.
-8. Depth over breadth. Finish the Priority questions fully, and list the rest under "Not covered".
+8. Open every page you cite and copy the quote from the page itself, never from a search result's summary. In our last 23 runs about one checked claim in five didn't match its source, mostly versions, dates and "not found" for things that exist.
+9. Don't quote or summarize iso.org or ASTM's standards: both bar AI use of their content. Name the standard and cite someone else who describes it. Never link an unofficial copy of a standard or a manual.
+10. Depth over breadth. Finish the Priority questions fully, and list the rest under "Not covered".
 
 ## Output
 
