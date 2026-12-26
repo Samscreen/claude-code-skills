@@ -159,9 +159,9 @@ Each named above by its ID. Checked 2026-12-07.
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|
 | `screen-e2016-current` | ASTM E2016-22 is the current US wire cloth standard | [ASTM](https://store.astm.org/e2016-22.html) | "the only Standard that covers wire cloth as specified and manufactured according to mesh count" | 2026-12-07 | 2027-12-07 |
-| `screen-iso4783-order` | ISO 4783-2: woven cloth 16 to 0.02 mm (0.63 to 0.0008 in), designated aperture, wire, material, weave | [ISO](https://www.iso.org/standard/10763.html) | "Applies to aperture sizes from 16 mm to 0.02 mm." | 2026-12-07 | 2027-12-07 |
-| `screen-iso9044-scope` | ISO 9044:2016: square-aperture woven cloth, not pre-crimped screens; under review | [ISO](https://www.iso.org/standard/62411.html) | "It applies to industrial woven wire cloth with square apertures" | 2026-12-07 | 2027-06-07 |
-| `screen-iso14315-current` | ISO 14315:1997, industrial wire screens, confirmed 2022 | [ISO](https://www.iso.org/standard/23703.html) | "last reviewed and confirmed in 2022" | 2026-12-07 | 2027-12-07 |
+| `screen-iso4783-order` | Cloth is ordered by aperture, wire, material, then weave; ISO 4783-2 lists pairs | [Haver & Boecker](https://www.haverboecker.com/fileadmin/HaverBoecker/DieDrahtweber/03_documents/01_pdf/Metallgewebe/Broschuere-Technische-Liste_en.pdf) | Checked by hand, 2026-12-26: “Woven wire cloth 2 x 0.56, 1.4301” | 2026-12-26 | 2027-12-26 |
+| `screen-iso9044-scope` | ISO 9044:2016: square-aperture woven cloth, not pre-crimped screens; under review | [IWMC](https://www.wire-mesh.eu/standards/iso-9044) | "Status: Active" | 2026-12-26 | 2027-06-26 |
+| `screen-iso14315-current` | ISO 14315:1997: pre-crimped and welded screens | [IWMC](https://www.wire-mesh.eu/standards/iso-14315) | "Status: Active" | 2026-12-26 | 2027-12-26 |
 | `screen-a510-precedence` | ASTM A510/A510M-25: order, then drawing, then specifications | [ASTM](https://store.astm.org/a0510_a0510m-25.html) | "the requirements in the purchase order, on the drawing, in the individual specification" | 2026-12-07 | 2027-12-07 |
 | `screen-a229-classes` | ASTM A229/A229M-24 oil-tempered wire has two classes | [ASTM](https://store.astm.org/a0229_a0229m-24.html) | "two classes of commercial quality round and shaped quenched and tempered steel spring wire" | 2026-12-07 | 2027-12-07 |
 | `screen-ipa-min-hole` | Punched carbon steel: hole no smaller than thickness | [IPA](https://www.iperf.org/IPRF_DES.pdf) | "the hole diameter should not be less than the thickness of the material" | 2026-12-07 | 2027-12-07 |
@@ -183,7 +183,7 @@ stated in our own words with a link.
 
 | Source | Used for | License |
 |---|---|---|
-| [ASTM](https://www.astm.org/) and [ISO](https://www.iso.org/) standard pages | Scopes and editions | Copyright ASTM and ISO; titles and short quotes |
+| [ASTM](https://www.astm.org/) standard pages, Haver & Boecker, IWMC | Scopes, editions | Copyright each; short quotes |
 | [IPA handbook](https://www.iperf.org/IPRF_DES.pdf) | Punching limits, crown, open area | Copyright IPA; short quotes, else our own words |
 | Makers' guides linked in Facts | Hooks, tension, media choice | Copyright each maker; short quotes, else our own words; no product endorsed |
 | [Hypertherm](https://hypertherm.com/) and [AISC](https://www.aisc.org/) | Plasma holes; weld fatigue categories | Copyright each; short quotes |

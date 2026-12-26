@@ -136,7 +136,7 @@ Versions and dates the glossary's entries rely on, each named elsewhere by its I
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|
 | `a653-current` | ASTM A653/A653M-25a is the current edition of the hot-dip galvanized sheet specification | [ASTM](https://www.astm.org/a0653_a0653m-25a.html) | "A0653_A0653M-25A" | 2026-12-04 | 2027-12-04 |
-| `iso9001-2026` | ISO 9001:2026 is the current edition of the quality management standard | [ISO](https://www.iso.org/standard/88464.html) | "The sixth and current edition of the world’s leading quality management standard" | 2026-12-04 | 2027-12-04 |
+| `iso9001-2026` | ISO 9001:2026, published in September 2026, is the current edition | [LRQA](https://www.lrqa.com/en-us/latest-news/iso-90012026-is-live-the-transition-period-has-begun/) | Checked by hand, 2026-12-26: “ISO 9001:2026 was published today, 16 September 2026” | 2026-12-26 | 2027-12-26 |
 | `zinc-indoors` | OSHA requires local exhaust (or airline respirators) for indoor welding or cutting of zinc-coated metal | [OSHA 1910.252](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.252) | "Indoors, welding or cutting involving zinc-bearing base or filler metals coated with zinc-bearing materials shall be done in accordance with paragraph (c)(3)" | 2026-12-04 | 2027-12-04 |
 
 ## Sources

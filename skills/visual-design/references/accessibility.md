@@ -173,7 +173,7 @@ Each named elsewhere by its ID.
 | `a11y-qt` | Qt uses each platform's API | [Qt](https://doc.qt.io/qt-6/accessible.html) | "Qt does use platform-specific APIs" and "custom widgets and controls can expose and enhance this data" | 2026-12-05 | 2027-12-05 |
 | `a11y-win-contrast` | Windows contrast themes | [Learn](https://learn.microsoft.com/en-us/windows/apps/design/accessibility/high-contrast-themes) | "map each resource to an appropriate dynamic SystemColor value" | 2026-12-05 | 2027-12-05 |
 | `a11y-word-pdf` | Check, then save tagged | [Support](https://support.microsoft.com/en-us/office/create-accessible-pdfs-064625e0-56ea-4e16-ad71-3aa33bb4b7ed) | "add tags automatically when you save a file in PDF format" and "run the Accessibility Checker before you generate" | 2026-12-05 | 2027-06-05 |
-| `a11y-pdfua` | PDF/UA-2; not enough alone | [PDF Association](https://pdfa.org/resource/iso-14289-pdfua/), [ISO](https://www.iso.org/standard/82278.html) | Checked by hand, as both sites refuse scripted reads: “ISO 14289-2:2024” and “does not necessarily ensure the accessibility” | 2026-12-05 | 2027-12-05 |
+| `a11y-pdfua` | PDF/UA-2; not enough alone | [PDF Association](https://pdfa.org/resource/iso-14289-pdfua/) | Checked by hand, 2026-12-26, as the site refuses scripted reads: “ISO 14289-2:2024” and “does not necessarily ensure the accessibility” | 2026-12-26 | 2027-12-26 |
 
 ## Sources
 
