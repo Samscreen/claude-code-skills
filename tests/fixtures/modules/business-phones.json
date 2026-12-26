@@ -1,0 +1,59 @@
+[
+  {
+    "query": "Do we have to do anything about Kari's Law if our phone system was installed in 2017?",
+    "should_trigger": true
+  },
+  {
+    "query": "What location does 911 get when someone calls from a cordless phone in the back warehouse?",
+    "should_trigger": true
+  },
+  {
+    "query": "The phone company says it's retiring our copper lines. What notice do they owe us and what do we check first?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can we move the fire alarm panel's two phone lines to VoIP to save money?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do we test 911 on our new Teams phones without sending the police here?",
+    "should_trigger": true
+  },
+  {
+    "query": "If the internet is down, can our cloud phones still call 911?",
+    "should_trigger": true
+  },
+  {
+    "query": "There are six phone numbers on the bill nobody recognizes. How do we find what they're connected to before canceling?",
+    "should_trigger": true
+  },
+  {
+    "query": "What can replace the landline in our freight elevator's emergency phone?",
+    "should_trigger": true
+  },
+  {
+    "query": "Which firewall probe settings make our backup internet line take over?",
+    "should_trigger": false,
+    "note": "staying-up"
+  },
+  {
+    "query": "Put the desk phones, printers and guest Wi-Fi on separate VLANs.",
+    "should_trigger": false,
+    "note": "networking-security"
+  },
+  {
+    "query": "Someone phoned pretending to be a supplier and changed their bank details. What now?",
+    "should_trigger": false,
+    "note": "payment-fraud-and-insurance"
+  },
+  {
+    "query": "An employee left. How do we sign their account out of Teams and Outlook on their phone?",
+    "should_trigger": false,
+    "note": "people-leaving"
+  },
+  {
+    "query": "Our scanner can't email PDFs since Microsoft turned off basic authentication.",
+    "should_trigger": false,
+    "note": "email-authentication"
+  }
+]

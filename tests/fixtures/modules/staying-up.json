@@ -1,0 +1,59 @@
+[
+  {
+    "query": "The internet went out for three hours and nobody could enter orders or print travelers. What should we have had ready?",
+    "should_trigger": true
+  },
+  {
+    "query": "We're buying a second internet line for the plant. Cable, 5G or satellite, and how do we know the failover works?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our firewall says both WAN links are up but nothing loads. Why didn't it switch to the backup?",
+    "should_trigger": true
+  },
+  {
+    "query": "What size UPS do we need for the server, firewall and switches, and how do we make the server shut down by itself?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can we run the office from a portable generator during a power cut by plugging it into an outlet?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our cloud ERP is down and the vendor has no estimate. How do we keep shipping today, and what does their SLA owe us?",
+    "should_trigger": true
+  },
+  {
+    "query": "The UPS in the server closet keeps clicking over to battery when the welders run. Is it the wrong kind?",
+    "should_trigger": true
+  },
+  {
+    "query": "A big customer sent a security questionnaire and half the honest answers are no. How do we fill it in?",
+    "should_trigger": true
+  },
+  {
+    "query": "We've been hit by ransomware. What do we restore first?",
+    "should_trigger": false,
+    "note": "backup-and-recovery"
+  },
+  {
+    "query": "Set up a WireGuard VPN so two people can reach the office from home.",
+    "should_trigger": false,
+    "note": "networking-security"
+  },
+  {
+    "query": "Can the laser keep cutting if we pull its network cable for good?",
+    "should_trigger": false,
+    "note": "shop-floor-network"
+  },
+  {
+    "query": "The cyber insurance renewal asks whether MFA is on all remote access. What counts as yes?",
+    "should_trigger": false,
+    "note": "payment-fraud-and-insurance"
+  },
+  {
+    "query": "If the power goes out, can our desk phones still call 911?",
+    "should_trigger": false,
+    "note": "business-phones"
+  }
+]

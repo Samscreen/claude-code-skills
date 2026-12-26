@@ -2,7 +2,7 @@
 
 Read this for CNC machines, cutting tables and other equipment run by an old Windows PC that nobody
 may patch: what it runs, how to fence it off, how programs reach it, and how to back it up and
-replace it. A short section covers 911 duties for the phones on the same network.
+replace it. 911 is brief here: see `business-phones`.
 
 General segmentation and VPNs are `networking-security`'s. Ordinary Windows machines are
 `windows-admin`'s, NTLM signing `active-directory-security`'s, and backup schedules
@@ -137,8 +137,8 @@ One machine at a time, least important first, at a planned stop, with its operat
 
 ### 911 on the shop's phones
 
-These federal rules cover multi-line systems made, sold or installed after 2020-02-16 (fact
-`sfn-911-who`). State law can add more.
+These rules cover multi-line systems made, sold or installed after 2020-02-16 (fact `sfn-911-who`),
+and an older one once its core is upgraded (fact `bp-core`). States can add more.
 
 - **911 works with no prefix,** and where the system can, it also alerts someone likely to notice,
   on site or off (fact `sfn-911`).

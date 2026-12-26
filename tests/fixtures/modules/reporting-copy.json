@@ -1,0 +1,59 @@
+[
+  {
+    "query": "We want a nightly copy of our cloud Epicor data for dashboards. How do we build it without locking people out of the ERP?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our copy job reads a BAQ over REST with $top and $skip, and some nights an order is missing or in there twice. Why?",
+    "should_trigger": true
+  },
+  {
+    "query": "We pull rows changed since last night by SysRevID. Cancelled orders still show on our board. What are we missing?",
+    "should_trigger": true
+  },
+  {
+    "query": "The nightly ERP extract died halfway and the backlog report showed half our orders. How do we stop that happening again?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can we run our reporting database on SQL Server Express, or on the free Developer edition?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I show people how old the numbers on our ERP dashboard are?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our CFO wants last month's open order backlog, but the ERP only shows today's. How do we keep that history?",
+    "should_trigger": true
+  },
+  {
+    "query": "Who should be able to see job cost and labor rates in the reporting database we copy from our cloud ERP?",
+    "should_trigger": true
+  },
+  {
+    "query": "This SQL Server query on our orders table is slow. Which index should I add?",
+    "should_trigger": false,
+    "note": "sql-craftsman"
+  },
+  {
+    "query": "Write a DAX measure for year-to-date shipments compared with last year.",
+    "should_trigger": false,
+    "note": "power-query-and-dax"
+  },
+  {
+    "query": "What does the 401 from Epicor REST v2 mean when I leave out the API key?",
+    "should_trigger": false,
+    "note": "epicor-kinetic"
+  },
+  {
+    "query": "How often should we test restoring our file server from backup?",
+    "should_trigger": false,
+    "note": "backup-and-recovery"
+  },
+  {
+    "query": "How do I run a Flask page as a Windows service so it starts with the server?",
+    "should_trigger": false,
+    "note": "internal-tools-on-windows"
+  }
+]

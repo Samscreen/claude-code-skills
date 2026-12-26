@@ -1,6 +1,6 @@
 ---
 name: operations
-description: "Windows Server, Active Directory, Microsoft 365, email authentication, payment fraud, in-house web tools, shop machines, Linux, Docker, Kubernetes, AWS, Azure, Terraform, networks, backups, leavers, logs. Read it before work or a question on any."
+description: "Windows Server, Active Directory, Microsoft 365, email, payment fraud, in-house web tools, shop machines, outages, 911, Linux, Docker, Kubernetes, AWS, Azure, Terraform, networks, backups, leavers, logs. Read it before work or a question on any."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-26"
@@ -13,8 +13,8 @@ metadata:
 How to run, troubleshoot and harden the systems code runs on: Windows Server and Active Directory,
 Linux hosts, containers and Kubernetes, cloud accounts and the Terraform or OpenTofu that builds
 them, and the networks between them. It also covers what a small company's IT is asked for: email
-that can't be faked, payment fraud and cyber insurance, a web tool kept running on one PC, and the
-old Windows computers inside shop machines. Scripting itself is `coding`'s `powershell-scripts` and
+that can't be faked, payment fraud and cyber insurance, a web tool kept running on one PC, the
+old Windows computers inside shop machines, working through an outage, and the phones and 911. Scripting itself is `coding`'s `powershell-scripts` and
 `bash-coding`, with their security modules; deploying from CI is `git-workflows`' `ci-cd`;
 application security is `security`. Reading logs and crash dumps is `log-analysis`, here; what a
 program should log is `coding`'s `logging-and-observability`. Bicep, Pulumi and the AWS CDK aren't
@@ -56,6 +56,8 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`docker-containers`](references/docker-containers.md) | Dockerfiles, Compose files and images: multi-stage builds, pinned bases, no secrets in layers, non-root and read-only containers, health checks, registries, signing and scanning, and debugging |
 | [`networking-security`](references/networking-security.md) | Networks for an office or home: default-deny firewalls applied safely, VLAN segmentation, IDS, WireGuard and other VPNs, WPA3 Wi-Fi, encrypted DNS, exposing services, and packet capture |
 | [`shop-floor-network`](references/shop-floor-network.md) | Machine controllers and cutting-table PCs on old Windows: when each edition ends, their own network, getting programs to them without USB or SMBv1, vendor remote access, backups that restore, and 911 on shop phones |
+| [`staying-up`](references/staying-up.md) | Working through an outage: a paper sheet for each, a second internet line and what its failover really checks, UPS sizing and shutdown, generators, a cloud vendor that's down, testing the plan, and a customer's security questionnaire |
+| [`business-phones`](references/business-phones.md) | Office and shop phones: who owes what under Kari's Law and RAY BAUM's Act, the location 911 receives, Teams phones, calls with no power or internet, a copper line being withdrawn, and moving a fire alarm, elevator, burglar alarm or fax line |
 | [`log-analysis`](references/log-analysis.md) | Reading logs as evidence: Windows event logs and `.evtx` triage, crash dumps and blue screens, the systemd journal and kernel log, IIS, JSON and CSV logs, time zones and clock skew across hosts, and reporting findings |
 | [`cloud`](references/cloud.md) | AWS, Azure and Google Cloud accounts: signing in without long-lived keys, what each logs by default and what it doesn't, encryption defaults, budgets that don't stop spending, the vendors' baselines and CIS Foundations, and what a small team turns on first |
 | [`infrastructure-as-code`](references/infrastructure-as-code.md) | Terraform and OpenTofu: state as a secret, ephemeral values and write-only arguments, OpenTofu state encryption, remote state and locking, `terraform test` and `tofu test`, TFLint, Checkov, Trivy and Conftest pinned by digest, and the two licenses |

@@ -1,6 +1,6 @@
 # Dependency map
 
-What `claude-code-skills` 0.1.79 is built from, runs on and relies on: the
+What `claude-code-skills` 0.1.80 is built from, runs on and relies on: the
 plugins it ships, the languages it's written in, its runtimes and tools, every package
 at its exact version, the GitHub Actions it pins, the services it uses, and the sources
 its skills' facts cite.
@@ -16,32 +16,32 @@ freshness run and the release workflow both run it.
 
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
-| `standards` | 0.1.79 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
-| `engineering` | 0.1.79 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-26 |
-| `engineering` | 0.1.79 | Apache-2.0 | `architecture` | reviewed 2026-12-24 |
-| `engineering` | 0.1.79 | Apache-2.0 | `business-apps` | reviewed 2026-12-26 |
-| `engineering` | 0.1.79 | Apache-2.0 | `coding` | reviewed 2026-12-26 |
-| `engineering` | 0.1.79 | Apache-2.0 | `data` | reviewed 2026-12-26 |
-| `engineering` | 0.1.79 | Apache-2.0 | `git-workflows` | reviewed 2026-12-26 |
-| `engineering` | 0.1.79 | Apache-2.0 | `house-style` | reviewed 2026-12-26 |
-| `engineering` | 0.1.79 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
-| `engineering` | 0.1.79 | Apache-2.0 | `manufacturing` | reviewed 2026-12-26 |
-| `engineering` | 0.1.79 | Apache-2.0 | `operations` | reviewed 2026-12-26 |
-| `engineering` | 0.1.79 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-26 |
-| `engineering` | 0.1.79 | Apache-2.0 | `research-and-decisions` | reviewed 2026-12-26 |
-| `engineering` | 0.1.79 | Apache-2.0 | `security` | reviewed 2026-12-26 |
-| `engineering` | 0.1.79 | Apache-2.0 | `testing` | reviewed 2026-12-26 |
-| `engineering` | 0.1.79 | Apache-2.0 | `user-experience` | reviewed 2026-12-26 |
-| `engineering` | 0.1.79 | Apache-2.0 | `visual-design` | reviewed 2026-12-26 |
-| `personal` | 0.1.79 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
-| `personal` | 0.1.79 | Apache-2.0 | `optical-discs` | reviewed 2026-12-26 |
+| `standards` | 0.1.80 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
+| `engineering` | 0.1.80 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-26 |
+| `engineering` | 0.1.80 | Apache-2.0 | `architecture` | reviewed 2026-12-24 |
+| `engineering` | 0.1.80 | Apache-2.0 | `business-apps` | reviewed 2026-12-26 |
+| `engineering` | 0.1.80 | Apache-2.0 | `coding` | reviewed 2026-12-26 |
+| `engineering` | 0.1.80 | Apache-2.0 | `data` | reviewed 2026-12-26 |
+| `engineering` | 0.1.80 | Apache-2.0 | `git-workflows` | reviewed 2026-12-26 |
+| `engineering` | 0.1.80 | Apache-2.0 | `house-style` | reviewed 2026-12-26 |
+| `engineering` | 0.1.80 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
+| `engineering` | 0.1.80 | Apache-2.0 | `manufacturing` | reviewed 2026-12-26 |
+| `engineering` | 0.1.80 | Apache-2.0 | `operations` | reviewed 2026-12-26 |
+| `engineering` | 0.1.80 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-26 |
+| `engineering` | 0.1.80 | Apache-2.0 | `research-and-decisions` | reviewed 2026-12-26 |
+| `engineering` | 0.1.80 | Apache-2.0 | `security` | reviewed 2026-12-26 |
+| `engineering` | 0.1.80 | Apache-2.0 | `testing` | reviewed 2026-12-26 |
+| `engineering` | 0.1.80 | Apache-2.0 | `user-experience` | reviewed 2026-12-26 |
+| `engineering` | 0.1.80 | Apache-2.0 | `visual-design` | reviewed 2026-12-26 |
+| `personal` | 0.1.80 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
+| `personal` | 0.1.80 | Apache-2.0 | `optical-discs` | reviewed 2026-12-26 |
 
 ## Languages
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 457 |
-| JSON | 211 |
+| Markdown | 462 |
+| JSON | 214 |
 | Python | 74 |
 | YAML | 26 |
 | Shell | 4 |
@@ -470,8 +470,9 @@ again.
 | `coding` | www.vldb.org | 1 |
 | `coding` | yamllint.readthedocs.io | 1 |
 | `coding` | zod.dev | 1 |
-| `data` | learn.microsoft.com | 10 |
-| `data` | arxiv.org | 6 |
+| `data` | learn.microsoft.com | 17 |
+| `data` | arxiv.org | 7 |
+| `data` | www.epiusers.help | 7 |
 | `data` | sqlite.org | 6 |
 | `data` | www.anthropic.com | 4 |
 | `data` | www.postgresql.org | 4 |
@@ -481,9 +482,15 @@ again.
 | `data` | cormack.uwaterloo.ca | 1 |
 | `data` | docs.sqlfluff.com | 1 |
 | `data` | duckdb.org | 1 |
+| `data` | encompass-inc.com | 1 |
+| `data` | f.hubspotusercontent10.net | 1 |
 | `data` | huggingface.co | 1 |
 | `data` | platform.claude.com | 1 |
+| `data` | splus-dev.epicorsplus.net | 1 |
+| `data` | www.epicor.com | 1 |
+| `data` | www.kimballgroup.com | 1 |
 | `data` | www.liquibase.com | 1 |
+| `data` | www.sqlite.org | 1 |
 | `git-workflows` | docs.github.com | 80 |
 | `git-workflows` | raw.githubusercontent.com | 20 |
 | `git-workflows` | git-scm.com | 18 |
@@ -739,36 +746,42 @@ again.
 | `manufacturing` | www.uni-bell.org | 1 |
 | `manufacturing` | www.voestalpine.com | 1 |
 | `manufacturing` | www1.eere.energy.gov | 1 |
-| `operations` | learn.microsoft.com | 118 |
+| `operations` | learn.microsoft.com | 121 |
+| `operations` | www.law.cornell.edu | 17 |
 | `operations` | kubernetes.io | 16 |
 | `operations` | docs.docker.com | 12 |
 | `operations` | github.com | 10 |
 | `operations` | raw.githubusercontent.com | 10 |
 | `operations` | docs.aws.amazon.com | 9 |
-| `operations` | www.law.cornell.edu | 9 |
 | `operations` | support.microsoft.com | 8 |
 | `operations` | techcommunity.microsoft.com | 8 |
 | `operations` | www.ncsc.gov.uk | 8 |
 | `operations` | www.rfc-editor.org | 7 |
 | `operations` | docs.cloud.google.com | 6 |
 | `operations` | opentofu.org | 5 |
+| `operations` | www.cisa.gov | 5 |
 | `operations` | www.cisecurity.org | 5 |
 | `operations` | developer.hashicorp.com | 4 |
-| `operations` | www.cisa.gov | 4 |
+| `operations` | www.fcc.gov | 4 |
 | `operations` | www.nacha.org | 4 |
 | `operations` | csrc.nist.gov | 3 |
+| `operations` | docs.fcc.gov | 3 |
 | `operations` | pypi.org | 3 |
 | `operations` | ubuntu.com | 3 |
 | `operations` | www.freedesktop.org | 3 |
 | `operations` | www.ic3.gov | 3 |
+| `operations` | www.se.com | 3 |
 | `operations` | docs.fedoraproject.org | 2 |
 | `operations` | man.openbsd.org | 2 |
 | `operations` | man7.org | 2 |
 | `operations` | support.google.com | 2 |
 | `operations` | suricata.io | 2 |
+| `operations` | www.att.com | 2 |
 | `operations` | www.debian.org | 2 |
 | `operations` | www.insurancejournal.com | 2 |
+| `operations` | www.microsoft.com | 2 |
 | `operations` | www.netfilter.org | 2 |
+| `operations` | www.osha.gov | 2 |
 | `operations` | www.wireguard.com | 2 |
 | `operations` | access.redhat.com | 1 |
 | `operations` | assets.new.siemens.com | 1 |
@@ -779,9 +792,16 @@ again.
 | `operations` | cveawg.mitre.org | 1 |
 | `operations` | devblogs.microsoft.com | 1 |
 | `operations` | dnf.readthedocs.io | 1 |
+| `operations` | docinfofiles.nfpa.org | 1 |
+| `operations` | docs.netgate.com | 1 |
 | `operations` | docs.pylonsproject.org | 1 |
 | `operations` | docs.sigstore.dev | 1 |
+| `operations` | documentation.meraki.com | 1 |
 | `operations` | download.beckhoff.com | 1 |
+| `operations` | download.schneider-electric.com | 1 |
+| `operations` | download.se.com | 1 |
+| `operations` | dps.mn.gov | 1 |
+| `operations` | dsps.wi.gov | 1 |
 | `operations` | fedoraproject.org | 1 |
 | `operations` | firewalld.org | 1 |
 | `operations` | foragents.travelers.com | 1 |
@@ -793,19 +813,29 @@ again.
 | `operations` | netfilter.org | 1 |
 | `operations` | nssm.cc | 1 |
 | `operations` | nvlpubs.nist.gov | 1 |
+| `operations` | powersuite.cummins.com | 1 |
 | `operations` | senders.yahooinc.com | 1 |
+| `operations` | starlink.com | 1 |
 | `operations` | substrate.office.com | 1 |
 | `operations` | wiki.almalinux.org | 1 |
 | `operations` | wiki.nftables.org | 1 |
+| `operations` | www.911.gov | 1 |
 | `operations` | www.akamai.com | 1 |
 | `operations` | www.ca4.uscourts.gov | 1 |
 | `operations` | www.dfs.ny.gov | 1 |
+| `operations` | www.doa.nc.gov | 1 |
+| `operations` | www.eaton.com | 1 |
 | `operations` | www.fincen.gov | 1 |
+| `operations` | www.health.mn.gov | 1 |
 | `operations` | www.hiscox.com | 1 |
-| `operations` | www.microsoft.com | 1 |
+| `operations` | www.nfpa.org | 1 |
 | `operations` | www.nuget.org | 1 |
+| `operations` | www.pacificpower.net | 1 |
+| `operations` | www.sonicwall.com | 1 |
 | `operations` | www.sophos.com | 1 |
 | `operations` | www.sqlite.org | 1 |
+| `operations` | www.thermwood.com | 1 |
+| `operations` | www.verizon.com | 1 |
 | `operations` | www.wi-fi.org | 1 |
 | `operations` | yamato-security.github.io | 1 |
 | `operations` | zeek.org | 1 |
