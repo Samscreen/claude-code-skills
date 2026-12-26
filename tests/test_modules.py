@@ -151,6 +151,20 @@ def test_a_module_at_the_limit_passes(repo):
     assert findings(repo) == []
 
 
+@pytest.mark.parametrize("body", ["", "\n \n"])
+def test_a_module_with_empty_sections_fires(repo, body):
+    skill_dir = built(repo, "first")
+    path = skill_dir / "references" / "first.md"
+    text = path.read_text(encoding="utf-8")
+    for name, following in (("Why", "Facts"), ("Mistakes", "Audit")):
+        start, end = text.index(f"## {name}"), text.index(f"## {following}")
+        text = f"{text[:start]}## {name}\n{body}{text[end:]}"
+    path.write_text(text, encoding="utf-8")
+    assert findings(repo) == [
+        ("skills/demo/references/first.md", "modules", "nothing under Mistakes, Why")
+    ]
+
+
 def test_a_module_missing_sections_fires(repo):
     skill_dir = built(repo, "first")
     path = skill_dir / "references" / "first.md"

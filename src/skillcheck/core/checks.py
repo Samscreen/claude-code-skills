@@ -100,7 +100,7 @@ FENCE = re.compile(r"^\s*(```|~~~)")
 # Outside skills/, the files agents read as instructions or context. Research results are pasted
 # in from outside the repository, so they get the same scan as a skill.
 AGENT_FILES = ("AGENTS.md", "CLAUDE.md")
-AGENT_DIRS = (".claude", "research")
+AGENT_DIRS = (".claude", ".claude-plugin", "research")
 # The code and documents a reviewer reads, where a Trojan Source edit hides: it shows one thing to
 # the reviewer and another to the interpreter or to an agent.
 REVIEWED_DIRS = ("src", "tests", "docs", ".github")
@@ -532,13 +532,26 @@ def _check_own_copies(root: Path, names: set[str], report: Report) -> None:
 
     A session here works on the files under skills/. A copy installed from a release, by an
     upload, a plugin or the cloud hook, would load beside them under the same name.
+    skillOverrides doesn't reach a plugin's skills, so settings that name plugins turn off each
+    plugin here too, as the marketplace's own install and as claude.ai's sync.
     """
     try:
-        applied = json.loads((root / SETTINGS).read_text(encoding="utf-8"))["skillOverrides"]
+        settings = json.loads((root / SETTINGS).read_text(encoding="utf-8"))
+        applied = settings["skillOverrides"]
         if not isinstance(applied, dict):
             return
     except OSError, ValueError, KeyError, TypeError:
         return
+    enabled = settings.get("enabledPlugins")
+    if isinstance(enabled, dict):
+        left_on = [name for name in _installed_names(root) if enabled.get(name) is not False]
+        if left_on:
+            report.add(
+                SETTINGS,
+                "own-copies",
+                f"enabledPlugins doesn't turn off {', '.join(left_on)}, so a session here would "
+                "load an installed copy beside the files being edited",
+            )
     shown = sorted(name for name in names if applied.get(name) != "off")
     if shown:
         report.add(
@@ -547,6 +560,20 @@ def _check_own_copies(root: Path, names: set[str], report: Report) -> None:
             f"skillOverrides doesn't turn off {', '.join(shown)}, so a session here would load "
             "an installed copy beside the files being edited",
         )
+
+
+def _installed_names(root: Path) -> list[str]:
+    """The names an installed copy of each plugin served from this repository goes by."""
+    try:
+        catalog = json.loads((root / CATALOG).read_text(encoding="utf-8"))
+        return [
+            f"{plugin['name']}@{market}"
+            for plugin in catalog["plugins"]
+            if isinstance(plugin["source"], str) and plugin["source"] in SOURCES
+            for market in (catalog["name"], "synced")
+        ]
+    except OSError, ValueError, KeyError, TypeError:
+        return []  # _check_catalog names what's wrong with it
 
 
 def _check_agent_files(root: Path, report: Report) -> None:

@@ -101,6 +101,50 @@ def test_settings_here_hide_every_installed_copy_of_a_skill_here(repo, settings)
     ]
 
 
+ALL_OFF = {"demo@fixture-skills": False, "demo@synced": False}
+
+
+@pytest.mark.parametrize(
+    ("enabled", "left_on"),
+    [
+        ({}, "demo@fixture-skills, demo@synced"),
+        (ALL_OFF | {"demo@synced": True}, "demo@synced"),
+        (ALL_OFF | {"demo@fixture-skills": None}, "demo@fixture-skills"),
+        (ALL_OFF, None),
+        ([], None),
+    ],
+)
+def test_settings_that_name_plugins_turn_off_each_plugin_here(repo, enabled, left_on):
+    repo.skill("demo-skill")
+    elsewhere = {"name": "elsewhere", "source": {"source": "github", "repo": "example/other"}}
+    repo.catalog(elsewhere, repo.plugin("demo", "./skills/demo-skill"))
+    (repo.root / ".claude").mkdir()
+    settings = {"skillOverrides": {"demo-skill": "off"}, "enabledPlugins": enabled}
+    (repo.root / SETTINGS).write_text(json.dumps(settings), "utf-8")
+    assert found(repo) == (
+        []
+        if left_on is None
+        else [
+            (
+                SETTINGS,
+                "own-copies",
+                f"enabledPlugins doesn't turn off {left_on}, so a session here would load an "
+                "installed copy beside the files being edited",
+            )
+        ]
+    )
+
+
+@pytest.mark.parametrize("catalog", ["not json", "[]", '{"name": "x"}', '{"plugins": [1]}'])
+def test_a_broken_catalog_is_its_own_finding(repo, catalog):
+    repo.skill("demo-skill")
+    repo.catalog_text(catalog)
+    (repo.root / ".claude").mkdir()
+    settings = {"skillOverrides": {"demo-skill": "off"}, "enabledPlugins": {}}
+    (repo.root / SETTINGS).write_text(json.dumps(settings), "utf-8")
+    assert "own-copies" not in {rule for _, rule, _ in found(repo)}
+
+
 def test_every_skill_left_on_is_named(repo):
     for name in ("demo-skill", "other-skill"):
         repo.skill(name)

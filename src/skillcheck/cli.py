@@ -89,8 +89,8 @@ def main(argv: list[str] | None = None) -> int:
         metavar="NAME",
         help="write the requests the owner tries by hand on claude.ai",
     )
-    # The dependency map changes whenever a lockfile does, and a Dependabot pull request can't
-    # rebuild it, so these two run by hand, weekly and at release rather than on pull requests.
+    # The dependency map changes whenever a lockfile does. A session rebuilds it with --bom, and
+    # every pull request, the weekly run and the release run --bom-check.
     mode.add_argument(
         "--bom",
         action="store_true",

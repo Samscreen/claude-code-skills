@@ -16,7 +16,9 @@
     "standards@synced": false,
     "standards@claude-code-skills": false,
     "engineering@synced": false,
-    "engineering@claude-code-skills": false
+    "engineering@claude-code-skills": false,
+    "personal@synced": false,
+    "personal@claude-code-skills": false
   },
   "skillOverrides": {
     "agent-engineering": "off",

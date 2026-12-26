@@ -124,6 +124,13 @@ def _check_module(root: Path, module: Module, add: Add) -> None:
     missing = [name for name in SECTIONS if name not in headings]
     if missing:
         add(where, "modules", f"missing the section(s) {', '.join(missing)}")
+    empty = [
+        name
+        for name in SECTIONS
+        if name in headings and not any(line.strip() for _, line in headings[name])
+    ]
+    if empty:
+        add(where, "modules", f"nothing under {', '.join(empty)}")
     if len(text) > MAX_CHARACTERS:
         add(
             where,

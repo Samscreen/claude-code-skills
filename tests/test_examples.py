@@ -159,6 +159,18 @@ def test_powershell_is_parsed_and_never_run(tmp_path, monkeypatch):
     assert seen[0][1] == "Get-ChildItem\n"
 
 
+def test_a_powershell_that_fails_to_run_is_not_a_pass(tmp_path, monkeypatch):
+    def run(command, **options):
+        return subprocess.CompletedProcess(command, 134, stdout="", stderr="Process terminated.\n")
+
+    monkeypatch.setattr(examples.shutil, "which", lambda tool: f"/usr/bin/{tool}")
+    lines, _, code = examples.check(skill(tmp_path, "```pwsh\nif ($true) {\n```\n"), run).report()
+    assert lines == [
+        "skills/fixture/references/module.md:1: pwsh: pwsh exited 134: Process terminated."
+    ]
+    assert code == 1
+
+
 def test_a_missing_tool_fails_rather_than_passing_unchecked(tmp_path, monkeypatch):
     monkeypatch.setattr(examples.shutil, "which", lambda tool: None)
     text = "```ps1\nGet-Date\n```\n"

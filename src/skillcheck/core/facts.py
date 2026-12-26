@@ -12,6 +12,7 @@ The last two depend on the date and the network, so they run on a schedule and n
 request, where a result should depend only on the commit.
 """
 
+import codecs
 import http.client
 import re
 import subprocess
@@ -253,13 +254,20 @@ def fetch_text(source: str) -> str:
         charset = response.headers.get_content_charset() or "utf-8"
         if response.headers.get_content_type() in NOT_TEXT:
             raise NotText(response.headers.get_content_type())
-        body = response.read().decode(charset, errors="replace")
-        if response.headers.get_content_type() != "text/html":
-            return body
-    parser = _Text()
-    parser.feed(body)
-    parser.close()
-    return "".join(parser.parts)
+        try:
+            codecs.lookup(charset)
+        except LookupError:
+            charset = "utf-8"  # a name Python doesn't know mustn't end the whole run
+        text = response.read().decode(charset, errors="replace")
+        if response.headers.get_content_type() == "text/html":
+            parser = _Text()
+            parser.feed(text)
+            parser.close()
+            text = "".join(parser.parts)
+    if not text.strip():
+        # An empty page says nothing about whether the quote is still there.
+        raise OSError("the page came back empty")
+    return text
 
 
 def _ls_remote(url: str) -> str:
