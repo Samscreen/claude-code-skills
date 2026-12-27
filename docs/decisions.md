@@ -6,6 +6,32 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-27 — R61 to R68 taken in: seven new modules, and two brought up to date
+
+- **Asked, by the owner (2026-12-27):** the eight results, attached. Of R67: "is needing to be split into 2 rounds, i am running 1
+  now", so its first three questions are in, and the rest go out as R67b.
+- **Taken in:** of 218 claims checked, 160 were verified, 30 were contradicted in whole or part, and 28 couldn't be verified,
+  weren't checked or belong elsewhere, and aren't stated as fact. 73 more rows are gaps the reports left, filled from a source or a
+  run here. Each run's table says which.
+- **What the reports had wrong, where it matters most:** Hypertherm's XPR has MTConnect, but off and sold as a kit; Gentoo and
+  NetBSD still refuse AI-made work, and QEMU limits it; Gemini's cache prices were the last generation's; Windows 11 Home doesn't
+  require signed file sharing; and an app's old mail permission still reaches every mailbox until it's removed in Entra ID.
+- **Built:** `ai-running-costs`, `machine-data`, `mixed-windows-linux`, `microsoft-365-automation`, `load-testing`,
+  `linux-app-shipping` and `keeping-a-fork`, each by a separate session, and reviewed whole by this one. R68 went into
+  `skills-across-tools` and `agent-context-files`, which already held its subject.
+- **Homes considered:** each was `planned` in the roadmap as a module of the skill it's in, since the listing budget holds no
+  21st skill. `mixed-windows-linux` stays apart from `windows-and-linux`, which is about code that runs on both.
+- **Not tested:** nothing ran on Windows, a dual-boot PC, a real shop machine or a Microsoft 365 tenant. Each module says what ran.
+- **`gh skill install` from the repository wasn't tried here:** it needs an interface these sessions may not use. It worked from a
+  local copy, and the README says it's a preview.
+- **Routing, tested with `--triggers`:** 57 of 63 requests did as expected over the seven new modules. Three opened another skill,
+  of which `security` and `performance` hold the answer asked for. Three opened the right skill and answered without the module.
+  `mixed-windows-linux`'s row was reworded to the problems people describe: again 7 of its 9 did as expected, so that gained nothing measurable.
+- **Ten more prompts, R62b, R67b, R67c and R69 to R75,** of four questions each: R67 had six and was too much for one run. The skills were
+  searched for about thirty subjects. Eight new modules are `planned` for subjects with few or no lines, or, as with
+  Qt, spread over many modules with no home. **Homes considered:** `research/prompts/`, where every prompt goes.
+- **Released as 0.1.84.**
+
 ## 2026-12-27 — Skills for any AI tool, on Windows 11 and Linux, at home and at work
 
 - **Asked, by the owner (2026-12-27):** "Make sure we are looking at home and work, windows 11 and Linux for interoperability and

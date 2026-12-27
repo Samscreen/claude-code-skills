@@ -74,7 +74,7 @@ Then:
   rebasing onto, and `--theirs` is your own work (fact `rebase-ours`).
 - **A conflict you resolve again and again,** such as in a long-lived branch, can be recorded
   once: `git config rerere.enabled true` replays your resolution when it recurs (fact
-  `rerere`).
+  `rerere`). It stays in this clone, for 60 days by default; sharing it is `keeping-a-fork`'s.
 - **A commit lost to a reset or a rebase** is still in the reflog, which records where each
   branch pointed (fact `reflog`). `git reflog` finds it, and `git branch rescue <commit>` gets
   it back. The reflog belongs to one clone, and it expires. Uncommitted work was never in it.

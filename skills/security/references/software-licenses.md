@@ -34,7 +34,7 @@ involved.
 | Permissive, with patents | Apache-2.0 | That, plus the `NOTICE` file's contents, and mark the files you changed (fact `sl-apache`) |
 | Copyleft per file | MPL-2.0 | Publish your changes to its files; yours stay yours (fact `sl-mpl`) |
 | Copyleft per library | LGPL | Let the user swap in another version of the library |
-| Copyleft per program | GPL | The whole program goes under the GPL, source included (fact `sl-gpl`) |
+| Copyleft per program | GPL | The whole program goes under the GPL, source included (fact `sl-gpl`). Mark what you changed, with a date (facts `kfk-gpl2`, `kfk-gpl3`) |
 | Copyleft over a network | AGPL | The same, and a modified version offers its source to people who use it remotely (fact `sl-agpl`) |
 | Source-available | BUSL-1.1, SSPL, "non-commercial" | Not open source. BUSL bars production use until its change date, unless a grant allows it (fact `sl-busl`) |
 

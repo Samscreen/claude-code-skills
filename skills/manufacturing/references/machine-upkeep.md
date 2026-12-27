@@ -108,9 +108,9 @@ Check each month: joints tight, bright and unpainted; cables whole; slats and th
   `mu-shift`), and a compressor's says every 2,000 hours or six months (fact `mu-comp`). With two shifts, the hours
   come first; on a machine that sits, the months do.
 
-**An example by arc hours.** Hypertherm's XPR guide calls arc hours the most accurate basis (fact `mu-arc`), and
-estimates 500 a year for each daily shift (fact `mu-500`). Read the real figure from the controller, since a
-busy table can run far past it. At its intervals, a shop that cuts 1,500 hours a year reaches the
+**An example by arc hours.** Hypertherm's XPR guide calls arc hours most accurate (fact `mu-arc`), and
+puts 500 a year on each daily shift (fact `mu-500`). Read the real figure from the controller (`machine-data`, in `operations`), since a
+busy table passes it. At its intervals, a shop that cuts 1,500 hours a year reaches the
 3,000-hour items in two years, not six.
 
 **Savings claims.** The US Energy Department estimates 12% to 18% saved by preventive over reactive

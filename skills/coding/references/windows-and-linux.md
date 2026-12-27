@@ -5,7 +5,7 @@ Linux, or on both a person's own PC and a company's: file names and paths, per-u
 endings, secrets, stopping a program, scheduled runs, Windows editions, administrator rights,
 licenses, and testing on each.
 
-One system's own depth is elsewhere: `windows-desktop-apps` and `windows-app-shipping`,
+One system's depth is `windows-desktop-apps`, `windows-app-shipping`, `linux-app-shipping`,
 `powershell-scripts`, `bash-coding`, and `operations`' `windows-admin` and `linux`. Console and file
 encodings are `python-coding`'s, a program's settings `configuration`'s, and a license's terms
 `software-licenses`'.

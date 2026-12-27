@@ -34,6 +34,9 @@ the `agent-context-files` module's.
    from another maker opens the right file and does what it says.
 10. **Expect less from a small local model.** Give it fewer skills, or name the skill yourself. Its
     choice from a long list is the first thing to fail (see *Tested here*).
+11. **Pin what you didn't write, and read it first.** A skill is instructions and scripts an agent
+    follows. The format has no signing, so an installer proves where a skill came from, never that
+    it's safe (fact `sat-gh-skill`).
 
 ## Installing the same skills everywhere
 
@@ -43,7 +46,7 @@ the `agent-context-files` module's.
 | GitHub Copilot | `~/.agents/skills` or `~/.copilot/skills` | `.agents/skills`, `.github/skills` or `.claude/skills` | `copilot skill list` |
 | Cursor | `~/.agents/skills`, the one folder both its surfaces read | `.agents/skills` | ask it which it has |
 | Gemini CLI | `~/.agents/skills` or `~/.gemini/skills` | `.agents/skills`, in a folder you've trusted | `/skills list` |
-| Antigravity | `~/.agents/skills` | `.agents/skills` | its Skills page, under Plugins |
+| Antigravity | `~/.agents/skills`; `~/.gemini/config/skills` wins where a name is in both (fact `sat-antigravity`) | `.agents/skills` | its Skills page, under Plugins |
 | opencode | `~/.agents/skills` or `~/.claude/skills` | `.agents/skills` or `.claude/skills` | ask it which it has |
 | Claude Code | `~/.claude/skills`, or a plugin | `.claude/skills` | `/skills` |
 | A chat with no skills | Attach `SKILL.md` and the module that fits | none | none |
@@ -51,7 +54,8 @@ the `agent-context-files` module's.
 On Windows, `~` is `C:\Users\<you>`. Keep one copy and link the other folder to it: a symbolic link
 on Linux, or a directory junction on Windows, which needs no administrator rights. Both commands stop
 if the second folder exists, so move what's in it first. Cursor and opencode read both folders, and
-may list a skill once for each.
+may list a skill once for each. Cursor's documentation now calls the product Grok Build; the folders are
+the same, and its cloud agents don't get `~/.agents/skills` (fact `sat-cursor-cloud`).
 
 ```sh
 mkdir -p ~/.agents ~/.claude
@@ -66,6 +70,28 @@ New-Item -ItemType Junction -Path "$HOME\.agents\skills" -Target "$HOME\.claude\
 At work, check first which AI tools the company allows and what may be shown to each. A skill that
 holds company detail goes only where those answers allow.
 
+### With GitHub's command line
+
+`gh skill`, a preview in GitHub CLI 2.90 and later on Windows and Linux, installs from a GitHub repository,
+updates what it installed, and pins to a tag or commit with `--pin` (fact `sat-gh-skill`):
+
+```sh
+gh skill install OWNER/REPOSITORY --all --agent universal --scope user
+```
+
+- **Name the agent `universal`.** That fills `~/.agents/skills`. `gemini-cli`, `cursor`, `antigravity`,
+  `github-copilot` and `opencode` each fill that tool's own folder instead, one more copy to keep.
+- **Give the scope.** The default is the project you're in.
+- **It adds where the skill came from to each `SKILL.md`,** so a hash of that file changes.
+
+### In a chat app
+
+| App | Who can upload | Limits |
+|---|---|---|
+| Claude | Free and paid plans, with code execution on (fact `sat-claude-plans`) | One ZIP a skill |
+| ChatGPT | Business, Enterprise, Healthcare and Edu, if the workspace allows it (fact `sat-chatgpt`). The desktop app also reads `~/.agents/skills` | It scans each upload |
+| Gemini | Anyone over 18 who's signed in; its page names no plan | One skill at a time, 100 files, 100 MB, `SKILL.md` under 10 MB; some file types fail, `.ts`, `.cs` and `.sql` among them, and scripts get no internet (fact `sat-gemini-app`) |
+
 ## Checking a skill
 
 - **The format:** the standard's own checker, `agentskills validate <folder>`, from the
@@ -76,7 +102,8 @@ holds company detail goes only where those answers allow.
 - **The listing:** in each tool, with the folder installed, ask it to list its skills. An empty home
   folder shows what a new user gets.
 - **The behavior:** give a model from another maker the list and ten real requests. Count how often it
-  opens the right skill, then the right module. One run says little, so repeat what's close.
+  opens the right skill, then the right module. One run says little: telling a skill picked half the time from
+  one picked 70% of the time takes about 90 requests in each tool (our sum, at 95% confidence and 80% power).
 
 ## Tested here
 
@@ -92,7 +119,7 @@ On Linux, 2026-12-27, with this repository's 20 skills:
   and 47 twice over with "open the module file ... and read it". Neutral words cost nothing that could be measured.
 
 Not tried: Cursor and Antigravity, whose folders come from their documentation, a hosted model from another maker, and
-anything on Windows.
+anything on Windows. `gh skill` 2.108.0 was tried from a local folder, not from a repository.
 
 ## Mistakes
 
@@ -101,12 +128,11 @@ anything on Windows.
 - **A description that carries what the name leaves out.** `release` that writes release notes is
   invisible in Codex's command line until it's called `write-release-notes`.
 - **A copy per tool.** Three copies drift within a month. Keep one and link to it.
-- **Testing in one tool and changing the wording to suit it.** A line that names that tool's own
-  function can score better there and mean nothing elsewhere.
 - **Blaming the skill when a workspace isn't trusted.** Gemini CLI skipped a repository's skills in
   a folder that wasn't, and said so only in its log.
 - **What AI assistants get wrong:** Claude Code's folders and fields given as every tool's, and a
-  tool said not to support skills because it didn't a year ago.
+  tool said not to support skills because it didn't a year ago. Also that Claude Code can't read `AGENTS.md`:
+  it can (fact `acf-agents-native`).
 
 ## Audit
 
@@ -122,6 +148,13 @@ Severity uses the standard's status words.
 | Tested | "Works in any tool", with no other tool tried | `GAP` | List it in one, and run ten requests |
 
 ## Why
+
+### Whether skills help at all
+
+- **The evidence:** on 87 tasks, skills written by people raised the pass rate from 33.9% to 50.5%, and in every
+  one of 18 pairings of model and tool. Those with at most three modules did better than exhaustive ones, and
+  small models gained enough to match larger ones without (fact `sat-skillsbench`). It's one team's
+  preprint, and doesn't test choosing from a long list, which is what failed here.
 
 ### One folder and neutral words
 
@@ -145,9 +178,15 @@ Severity uses the standard's status words.
 | `sat-copilot` | Copilot's project and personal folders | [GitHub: about agent skills](https://docs.github.com/en/copilot/concepts/agents/about-agent-skills) | "stored in your repository (.github/skills, .claude/skills, or .agents/skills)" and "(~/.copilot/skills or ~/.agents/skills)" | 2026-12-27 | 2027-03-27 |
 | `sat-cursor` | Cursor's two surfaces share one folder | [Cursor: skills](https://cursor.com/docs/skills) | "~/.agents/skills/ is the only directory both surfaces read" | 2026-12-27 | 2027-03-27 |
 | `sat-gemini` | Gemini CLI reads the shared folders as aliases | [Gemini CLI: skills](https://geminicli.com/docs/cli/skills/) | "Located in ~/.gemini/skills/ or the ~/.agents/skills/ alias." | 2026-12-27 | 2027-03-27 |
-| `sat-antigravity` | Antigravity uses `.agents/skills` | [Antigravity: skills](https://antigravity.google/docs/skills) | "Antigravity defaults to .agents/skills" | 2026-12-27 | 2027-03-27 |
+| `sat-antigravity` | Antigravity reads the shared folder, after its own | [Antigravity: skills](https://antigravity.google/docs/skills) | "Takes precedence over ~/.agents/skills/ when names match." | 2026-12-27 | 2027-03-27 |
 | `sat-antigravity-read` | One read returns at most 800 lines or 46,080 bytes | [Antigravity: skills](https://antigravity.google/docs/skills) | "each file read returns at most 800 lines or 46,080 bytes" | 2026-12-27 | 2027-03-27 |
 | `sat-antigravity-body` | A body it loads itself is cut at 24,000 bytes, from the bottom | [Antigravity: skills](https://antigravity.google/docs/skills) | "at 24,000 bytes from the bottom, keeping the top of the file" | 2026-12-27 | 2027-03-27 |
+| `sat-cursor-cloud` | Its cloud agents get only skills synced from `~/.cursor/skills` | [Cursor: skills](https://cursor.com/docs/skills) | "not copy ~/.agents/skills/ or unsynced local skills to Cloud Agents" | 2026-12-27 | 2027-03-27 |
+| `sat-gh-skill` | `gh skill` needs GitHub CLI 2.90, pins, and vouches for nothing | [GitHub changelog](https://github.blog/changelog/2026-04-16-manage-agent-skills-with-github-cli/) | "Pinned skills are skipped during updates" and "They are not verified by GitHub and may contain prompt injections, hidden instructions, or malicious scripts." | 2026-12-27 | 2027-03-27 |
+| `sat-claude-plans` | Claude: every plan | [Claude Help Center](https://support.claude.com/en/articles/12512180-use-skills-in-claude) | "Skills are available for users on Free, Pro, Max, Ultra, Team, and Enterprise plans." | 2026-12-27 | 2027-03-27 |
+| `sat-chatgpt` | ChatGPT: business and school plans; Codex and the desktop app apart | [OpenAI Help Center](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) | "Skills are available to eligible ChatGPT Business, Enterprise, Healthcare, and Edu users" | 2026-12-27 | 2027-03-27 |
+| `sat-gemini-app` | The Gemini app's limits | [Gemini Apps Help](https://support.google.com/gemini/answer/18977944?hl=en) | "Scripts that require internet access or external API calls are blocked when skills run." and "You can only upload one skill at a time to Gemini Apps." | 2026-12-27 | 2027-03-27 |
+| `sat-skillsbench` | Skills people wrote raised the pass rate (SkillsBench, preprint, v4) | [arXiv](https://arxiv.org/abs/2602.12670) | "Curated Skills raise the average pass rate from 33.9% to 50.5%" and "Focused Skills with at most three modules outperform larger or exhaustive bundles" | 2026-12-27 | 2027-06-27 |
 | `sat-opencode` | opencode reads Claude's folders and the shared ones | [opencode: skills](https://opencode.ai/docs/skills/) | "~/.claude/skills, ~/.agents/skills" | 2026-12-27 | 2027-03-27 |
 
 ## Sources
@@ -155,4 +194,5 @@ Severity uses the standard's status words.
 | Source | Used for | License and use |
 |---|---|---|
 | [Agent Skills](https://agentskills.io/) | The format, its checker | Apache-2.0 code, CC BY 4.0 docs; short quotes |
-| OpenAI, GitHub, Cursor, Google and opencode documentation, linked above | Folders and limits | Short quotes, our own words, linked |
+| Anthropic, OpenAI, GitHub, Cursor, Google and opencode documentation, linked above | Folders and limits | Short quotes, our own words, linked |
+| SkillsBench, arXiv 2602.12670 | Whether skills help | CC BY 4.0; short quotes, attributed |

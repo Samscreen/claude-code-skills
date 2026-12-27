@@ -1,10 +1,11 @@
 # Shipping a Windows desktop program
 
-Read this for turning a Python or C# desktop program into something people can install: freezing or
-publishing it, signing, installers, updates, and the warnings people see when they download it.
+Read this for turning a Python or C# desktop program into one people can install: freezing it,
+signing, installers, updates, and the warnings people see when they download it.
 
-How it behaves once it runs is `windows-desktop-apps`, PyPI is `python-packaging`, .NET versions and
-trimming are `csharp-coding`, and version numbers are `git-workflows`' `releases-and-versions`.
+The Linux half is `linux-app-shipping`. How it behaves once it runs is `windows-desktop-apps`, PyPI
+is `python-packaging`, .NET versions and trimming are `csharp-coding`, and version
+numbers `git-workflows`' `releases-and-versions`.
 
 ## Rules
 

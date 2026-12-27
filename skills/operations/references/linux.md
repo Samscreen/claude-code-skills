@@ -122,7 +122,8 @@ disk with space left: `df -i` tells them apart.
 
 - Keep the previous kernel: if an update won't boot, choose it in the boot menu, then read
   `journalctl -b -1`. A driver built for the kernel, such as a GPU driver, loads under Secure
-  Boot only once its key is enrolled with `mokutil`.
+  Boot only once its key is enrolled with `mokutil`. Newer boot loaders need Microsoft's 2023
+  key in the firmware (fact `mwl-shim`).
 - Time: `timedatectl` should say the clock is synchronized. Ubuntu moved to chrony in 25.10 (fact
   `linux-chrony`), and an upgraded host may still run timesyncd; never run two daemons.
 - Backups follow 3-2-1: three copies, two media, one off site, and one an attacker can't reach

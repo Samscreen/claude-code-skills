@@ -1,6 +1,6 @@
 ---
 name: business-apps
-description: "Word, Excel, PDF, Google Sheets, Epicor Kinetic, SOLIDWORKS: .dotx templates, .xlsx formulas, Apps Script, BPMs, BAQs, REST, revisions, methods, DMT loads, travelers, job costs, macros, DXF. Read it before such work, and before any question about it."
+description: "Word, Excel, PDF, Google Sheets, Power Automate, Epicor Kinetic, SOLIDWORKS: templates, formulas, Apps Script, BPMs, BAQs, REST, revisions, methods, DMT loads, travelers, job costs, macros, DXF. Read it before such work or a question on it."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-27"
@@ -54,6 +54,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`google-sheets-and-apps-script`](references/google-sheets-and-apps-script.md) | Google Sheets workbooks people use and Apps Script: the 20 million cell limit, whole-column slowness, named functions, `LET`, `LAMBDA`, `XLOOKUP` and `QUERY`, protected ranges, `IMPORTRANGE`, `=AI()`, triggers, quotas and the 6-minute limit, scopes, V8 and Rhino, `clasp`, the admin switch, and moving between Sheets and Excel |
 | [`power-query-and-dax`](references/power-query-and-dax.md) | Power Query M and the data model in Power BI and Excel: query folding and why a step stops it, `Value.NativeQuery`, privacy levels and `Formula.Firewall` errors, scheduled and incremental refresh and gateways, measures against calculated columns, `CALCULATE`, `DIVIDE`, date tables and time intelligence |
 | [`office-scripts-and-add-ins`](references/office-scripts-and-add-ins.md) | Office Scripts and Office JavaScript add-ins for Excel: choosing them over VBA or Python in Excel, scripts in Power Automate flows, `fetch` and keys, scheduling, the Cloud Policy settings, `context.sync()`, requirement sets and ExcelApi 1.21, custom functions and `#BUSY!`, the unified and XML manifests, and Integrated apps deployment |
+| [`microsoft-365-automation`](references/microsoft-365-automation.md) | Power Automate, Microsoft Graph, SharePoint and Outlook automation: a flow or code, limiting an app to one mailbox or site, credentials, 429s, what ends when (EWS, SMTP passwords, SharePoint add-ins), a flow whose owner leaves, and noticing when one stops |
 
 ## When something here is wrong
 

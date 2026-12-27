@@ -1,6 +1,6 @@
 ---
 name: coding
-description: "Code in Python, TypeScript, HTML/CSS, C#, PowerShell, Bash, C, Go, Rust, PHP, Ruby, VBA, COBOL; errors, logging, time zones, locales. Read it before writing, reviewing or debugging code, and before any question on code, even a quick one."
+description: "Code in Python, TypeScript, HTML/CSS, C#, PowerShell, Bash, C, Go, Rust, PHP, Ruby, VBA, COBOL; errors, logging, shipping, time zones, locales. Read it before writing, reviewing or debugging code, and before any code question, even a quick one."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-27"
@@ -88,6 +88,7 @@ and Go contexts, threads and processes, caches, and helper programs left running
 | [`csharp-security`](references/csharp-security.md) | C# handling outside data: `BinaryFormatter` and `TypeNameHandling`, SQL parameters, processes without a shell, paths from input, DLL search paths, security analyzers |
 | [`windows-desktop-apps`](references/windows-desktop-apps.md) | How a Windows desktop program behaves, in C# or Python: WinForms, WPF, WinUI 3, Avalonia or Qt, high DPI, dark mode, where settings and logs live, one copy at a time, notifications, crashes |
 | [`windows-app-shipping`](references/windows-app-shipping.md) | Making a Windows program installable: PyInstaller, Nuitka, .NET single file, code signing, SmartScreen and antivirus warnings, Inno Setup, WiX, MSIX, Velopack, updates |
+| [`linux-app-shipping`](references/linux-app-shipping.md) | Giving people a Linux desktop program: Flatpak and Flathub's rules, its AI rule too, your own repository, AppImage and FUSE, `.deb`, `.rpm`, Snap, desktop files and AppStream, a generic icon on Wayland, updates, signing, codecs, udev rules, calling a tool on the host or in a container |
 | [`powershell-scripts`](references/powershell-scripts.md) | PowerShell 7 or Windows PowerShell 5.1 and writing for both: encoding, advanced functions, `-WhatIf`, exit codes, strict mode, prompts in jobs, modules, PSScriptAnalyzer, Pester 6 |
 | [`powershell-security`](references/powershell-security.md) | PowerShell credentials and untrusted input: SecretManagement, plain-text passwords, `Invoke-Expression`, arguments to batch files, `-LiteralPath`, execution policy, signing |
 | [`bash-coding`](references/bash-coding.md) | Bash and POSIX `sh`: `set -euo pipefail` and its traps, quoting, globs, arrays, reading lines and file names, `mktemp` and cleanup, macOS and dash, ShellCheck, shfmt, bats |

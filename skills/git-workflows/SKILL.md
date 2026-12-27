@@ -1,6 +1,6 @@
 ---
 name: git-workflows
-description: "Git and GitHub: commits, branches, pull requests and agents tending them, issues, merges, conflicts, CI, hooks, leaked secrets, releases, rollouts, tags, changelogs, versions. Read it before doing or fixing any, and before a question about them."
+description: "Git and GitHub: commits, branches, forks, pull requests and agents tending them, issues, merges, conflicts, CI, hooks, leaked secrets, releases, rollouts, changelogs, versions. Read it before doing or fixing any, and before a question on them."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-27"
@@ -59,6 +59,7 @@ as fact `node20`, and the fact's row is in whichever module holds it.
 | [`commit-signing`](references/commit-signing.md) | signing commits and tags with SSH or GPG, what GitHub's Verified badge means, checking signatures locally, commits made by bots, or requiring signatures on a branch |
 | [`branches-and-merging`](references/branches-and-merging.md) | the branching model, protecting the default branch, choosing and enforcing the merge strategy, or moving off Git Flow or `master` |
 | [`rebasing-and-recovery`](references/rebasing-and-recovery.md) | deleting a branch, rebasing and pushing your own branch, conflicts and conflict markers, recovering a lost commit, leaving shared history alone, reading Git's paths with `-z`, or 64-character commit IDs |
+| [`keeping-a-fork`](references/keeping-a-fork.md) | a fork you keep: taking upstream's new release in, by merging or replaying your changes; keeping them few and named; behavior a clean merge broke; comparing two builds; sending a fix upstream, with its AI and sign-off rules; marking changed files; a fork's version string and which build made a file |
 | [`ci-workflows`](references/ci-workflows.md) | a GitHub Actions workflow's triggers, timeouts, installs, path filters and required checks; checking that a gate, a test job or a workflow ran |
 | [`ci-speed`](references/ci-speed.md) | how long CI should take, which suites run before and after merge, making CI faster without testing less, canceling superseded runs, caching builds, timing tests, and timeouts that come and go |
 | [`actions-security`](references/actions-security.md) | a workflow's permissions and credentials, untrusted input in a `run:` step, `pull_request_target` and `workflow_run`, the cache they can write, the job that publishes, approving fork runs, or linting and scanning workflows with actionlint, zizmor or CodeQL |

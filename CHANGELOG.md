@@ -6,6 +6,33 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.84] - 2026-12-27
+
+### Added
+
+- `agent-engineering`'s `ai-running-costs`: a plan or paying by use, prompt caching, smaller models, several agents, a calculator that
+  turns a tool's token counts into dollars, and spending limits that really stop a runaway.
+- `operations`' `machine-data`: run time, starts, faults and counts off shop machines by MTConnect, OPC UA, a maker's interface or a
+  sensor, with a collector that records its own gaps.
+- `operations`' `mixed-windows-linux`: both systems on one PC, WSL, Windows in a virtual machine, and sharing files, screens and
+  printers. Linux PCs inside a Microsoft company come with the second half of its research.
+- `business-apps`' `microsoft-365-automation`: Power Automate and Microsoft Graph, limiting an app to one mailbox, what Microsoft is
+  ending and when, a flow whose owner leaves, and noticing one that stopped.
+- `testing`'s `load-testing`: how many people a web tool holds, found by measuring.
+- `coding`'s `linux-app-shipping`: Flatpak and Flathub's rules, AppImage, packages, icons, updates, signing, codecs and devices.
+- `git-workflows`' `keeping-a-fork`: taking upstream's releases in, finding what a clean merge broke, sending fixes back, and marking
+  files and builds.
+- The README's one-command install for every AI tool, with GitHub's `gh skill`, a preview.
+- Research prompts R62b, R67b, R67c and R69 to R75, of four questions each: Linux PCs at work, small Python web apps, Qt desktop
+  programs, work instructions, stock and remnants, moving off a spreadsheet, messy files, and numbers from small samples.
+
+### Changed
+
+- `skills-across-tools`: pin and read a skill you didn't write, where the chat apps take one, and how many requests a test needs to
+  tell two results apart. `agent-context-files` says first that Claude Code reads `AGENTS.md` itself, and when it doesn't.
+- `microsoft-365-admin` names Exchange Web Services' last day, `linux` Microsoft's 2023 Secure Boot key, `software-licenses` the dated
+  notices GPL code wants on a change, and `rebasing-and-recovery` how long Git keeps a recorded conflict.
+
 ## [0.1.83] - 2026-12-27
 
 ### Added
