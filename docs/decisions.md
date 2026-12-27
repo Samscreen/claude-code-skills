@@ -24,6 +24,9 @@ the last section lists each that still stands or is cited.
 - **Not tested:** nothing ran on Windows, a dual-boot PC, a real shop machine or a Microsoft 365 tenant. Each module says what ran.
 - **`gh skill install` from the repository wasn't tried here:** it needs an interface these sessions may not use. It worked from a
   local copy, and the README says it's a preview.
+- **Routing, tested with `--triggers`:** 57 of 63 requests did as expected over the seven new modules. Three opened another skill,
+  of which `security` and `performance` hold the answer asked for. Three opened the right skill and answered without the module.
+  `mixed-windows-linux`'s row was reworded to the problems people describe: again 7 of its 9 did as expected, so that gained nothing measurable.
 - **Ten more prompts, R62b, R67b, R67c and R69 to R75,** of four questions each: R67 had six and was too much for one run. The skills were
   searched for about thirty subjects. Eight new modules are `planned` for subjects with few or no lines, or, as with
   Qt, spread over many modules with no home. **Homes considered:** `research/prompts/`, where every prompt goes.
