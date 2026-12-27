@@ -6,6 +6,22 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-27 — Three performance modules planned, with their research prompts
+
+- **Asked, by the owner (2026-12-27):** whether anything here covers performance beyond install size, "running ram size, cpu
+  require, bandwidth, but also from a multicore optimization", since "we are coding with llm, so we can spend the time to
+  optimize like no human could"; then "yes, and if anything else makes sense to roll into this as well do that too".
+- **What was there:** `performance-and-concurrency`, `benchmarking` and `caching`. None says how to divide heavy work over
+  cores, how many workers to run, or how to limit memory, size, startup, idle use or bandwidth.
+- **Planned:** `using-every-core` (R54), `resource-budgets` (R55) and `optimizing-with-agents` (R56). The third is the owner's own
+  point made into a module: agents make trying versions cheap, so the cost moves to proving that the answers still match.
+- **Rolled in:** vector code, graphics cards, databases that already run in parallel, old and small PCs, and comparing
+  benchmark runs in Node.js and on the JVM, which `benchmarking` marks "Not researched".
+- **Homes considered:** `performance-and-concurrency` is 12 characters under the 16,000-character limit, and the other two answer other
+  questions. The prompts go in `research/prompts/`, where every prompt goes.
+- **To settle when they're built:** `coding`'s `SKILL.md` is close to its 20,000-character limit, so three more rows need
+  shorter ones elsewhere, or the performance modules need a skill of their own.
+
 ## 2026-12-26 — R52 and R53 taken in: a reporting copy, staying up, and business phones
 
 - **Asked, by the owner (2026-12-26):** "give me the research prompts", then both results attached. `research/README.md` says
