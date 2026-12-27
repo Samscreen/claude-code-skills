@@ -58,8 +58,8 @@ Injected instructions, vetting MCP servers, skills and plugins, and how far deny
   `acf-agents-workarounds`).
 - **Shared rules in `AGENTS.override.md`.** Codex reads it in place of that directory's
   `AGENTS.md`; Claude Code never reads it (fact `acf-override-files`).
-- **`CLAUDE_CONFIG_DIR` set, and `~/.claude` instructions expected.** They stop loading (fact
-  `acf-config-dir`).
+- **`CLAUDE_CONFIG_DIR` set, and `~/.claude` instructions expected.** Claude Code stops loading
+  them (fact `acf-config-dir`).
 - **`syncClaudeAiSkills: false` in the committed settings,** where it's ignored (fact
   `acf-sync-project`). Hide a synced skill with `skillOverrides`, and a plugin's skill by
   turning the plugin off.

@@ -6,7 +6,7 @@ import pytest
 from conftest import REPORTING
 
 from skillcheck.cli import main
-from skillcheck.core import modules
+from skillcheck.core import any_agent, modules
 from skillcheck.core.checks import check_repository
 
 
@@ -51,11 +51,11 @@ def test_a_router_without_its_table_fires(repo):
     [
         (
             "| first | x |",
-            "line 12: a router row starts with [`name`](references/name.md)",
+            "line 14: a router row starts with [`name`](references/name.md)",
         ),
         (
             "| [`first`](references/other.md) | x |",
-            "line 12: `first` links references/other.md, not references/first.md",
+            "line 14: `first` links references/other.md, not references/first.md",
         ),
     ],
 )
@@ -73,7 +73,7 @@ def test_a_module_routed_twice_fires(repo):
     skill_dir = built(repo, "first")
     modules.add_row(skill_dir / "SKILL.md", "| [`first`](references/first.md) | again |")
     assert findings(repo) == [
-        ("skills/demo/SKILL.md", "modules", "line 13: `first` is routed twice")
+        ("skills/demo/SKILL.md", "modules", "line 15: `first` is routed twice")
     ]
 
 
@@ -227,7 +227,8 @@ def test_a_module_in_two_skills_fires(repo):
     repo.modular_skill("one", "shared")
     two = repo.skill_file(
         "two",
-        "---\nname: two\ndescription: Two. Use when testing.\n---\n\n## Modules\n\n"
+        "---\nname: two\ndescription: Two. Use when testing.\n---\n\n"
+        f"{any_agent.INDEX}\n\n## Modules\n\n"
         "| Module | Read it for |\n|---|---|\n| [`shared`](references/shared.md) | x |\n"
         + REPORTING,
     )
@@ -267,7 +268,7 @@ def test_a_module_may_name_any_fact_in_the_repository(repo):
         (
             "skills/demo/SKILL.md",
             "facts",
-            "line 19 names fact `nowhere`, which no fact table in the repository defines",
+            "line 21 names fact `nowhere`, which no fact table in the repository defines",
         ),
     ]
 

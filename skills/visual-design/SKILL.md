@@ -8,7 +8,7 @@ metadata:
 
 # Visual design
 
-**This page is an index. Before you answer, use the Read tool on the module file below that fits the request** (`references/<module>.md`, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
+**This page is an index. Before you answer, open the module file below that fits the request and read it** (`references/<module>.md` in this skill's folder, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
 
 How a program, a chart or a document looks: its colors, spacing and type kept as design tokens
 and built for every place they land, dark mode, contrast, and choosing, building and planning charts and dashboards.

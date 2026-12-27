@@ -6,6 +6,33 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-27 — Skills for any AI tool, on Windows 11 and Linux, at home and at work
+
+- **Asked, by the owner (2026-12-27):** "Make sure we are looking at home and work, windows 11 and Linux for interoperability and
+  compatiblity or differe types of rules. Also, similarly all the skills should have a check that they can be used llm agnostic,
+  not just for Claude alone."
+- **Any AI tool, checked:** `skillcheck`'s new `any-agent` rule holds every skill but the standard's to two things. Its router opens
+  with one shared line, and a name only Claude has, such as `AskUserQuestion` or `/mnt/skills`, stands in a paragraph that says
+  whose it is. The standard's skill is left out: it changes only on its own, and its `other-tools.md` maps its own features.
+- **The opening line changed.** It named Claude's Read tool because that had tested better (35 of 70 against 27, the 2026-11-25
+  entry). The new one says "open the module file" and "read it". On the same 56 requests in Claude Code, 48 did as expected with
+  the old line, and 47 in each of two runs with the new one: no difference worth keeping a tool's name for.
+- **Tried in other tools:** Codex, Gemini CLI, Copilot's command line and opencode each listed all 20 skills. Given a skill's page, an
+  open 9-billion-parameter model opened the right module in 8 of 9 requests, and a 4-billion one named it in 5 of 12. The smaller chose the right skill
+  from the list in 11 of 36, so a small local model needs the skill named. **Not tried:** Cursor, Antigravity, a hosted model from
+  another maker, and Windows.
+- **Windows and Linux, home and work, reviewed:** nothing mechanical can tell whether a module's advice changes between them, so the
+  authoring review asks, and seven routers say it. `windows-and-linux` holds what the subjects share. The review found one defect:
+  a LibreOffice command that kept its profile in `/tmp`.
+- **Homes considered for the two modules:** `configuration`, `python-packaging` and `windows-app-shipping` each hold a part of
+  `windows-and-linux`, are full or are for one system. `skill-builder` is full, and about writing a skill, not carrying one between tools.
+- **Eight research prompts, R61 to R68,** each asking for both systems, both places and any AI tool. **Homes considered:**
+  `research/prompts/` is where every prompt goes. Two are new subjects this request opened: R67 and R68.
+- **The mutation run,** as the 2026-11-16 entry sets it up: on the new `any_agent.py`, 97 mutants, 84 killed and 13 survived. Six
+  were gaps, such as a paragraph after one that passes, and three new tests kill them. The other seven change nothing a test
+  could see, such as UTF-8 spelled another way. In `checks.py`, `check_repository` alone changed: all 179 of its mutants were killed.
+- **Released as 0.1.83.**
+
 ## 2026-12-27 — R57 to R60 taken in, and performance becomes a skill of its own
 
 - **Asked, by the owner (2026-12-27):** the four results, attached; then "if all looks good then do a new full release of public

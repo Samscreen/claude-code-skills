@@ -8,7 +8,7 @@ metadata:
 
 # Human factors
 
-**This page is an index. Before you answer, use the Read tool on the module file below that fits the request** (`references/<module>.md`, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
+**This page is an index. Before you answer, open the module file below that fits the request and read it** (`references/<module>.md` in this skill's folder, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
 
 For an agent about to change what people do: redesigning a process, automating a manual step,
 optimizing a workflow or replacing a tool. People keep habits that look odd or wasteful from

@@ -3,17 +3,18 @@ name: git-workflows
 description: "Git and GitHub: commits, branches, pull requests and agents tending them, issues, merges, conflicts, CI, hooks, leaked secrets, releases, rollouts, tags, changelogs, versions. Read it before doing or fixing any, and before a question about them."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-26"
+  reviewed: "2026-12-27"
 ---
 
 # Git workflows
 
-**This page is an index. Before you answer, use the Read tool on the module file below that fits the request** (`references/<module>.md`, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
+**This page is an index. Before you answer, open the module file below that fits the request and read it** (`references/<module>.md` in this skill's folder, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
 
 How to run a repository's history, pull requests, CI and releases so that nothing gets lost:
 no stranded commits, no gate that never ran, no release that never published. It assumes
-GitHub and GitHub Actions. Other forges have the same ideas under other names. In Claude Code,
-run the commands; on claude.ai, give them to the person to run.
+GitHub and GitHub Actions. Other forges have the same ideas under other names. With a shell, run
+the commands; in a chat without one, give them to the person to run. On Windows, run a `sh` block
+in Git Bash, which comes with Git for Windows.
 
 ## What applies to every module
 

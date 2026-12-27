@@ -3,12 +3,12 @@ name: operations
 description: "Windows Server, Active Directory, Microsoft 365, email, payment fraud, in-house web tools, shop machines, outages, 911, Linux, Docker, Kubernetes, AWS, Azure, Terraform, networks, backups, leavers, logs. Read it before work or a question on any."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-26"
+  reviewed: "2026-12-27"
 ---
 
 # Operations
 
-**This page is an index. Before you answer, use the Read tool on the module file below that fits the request** (`references/<module>.md`, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
+**This page is an index. Before you answer, open the module file below that fits the request and read it** (`references/<module>.md` in this skill's folder, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
 
 How to run, troubleshoot and harden the systems code runs on: Windows Server and Active Directory,
 Linux hosts, containers and Kubernetes, cloud accounts and the Terraform or OpenTofu that builds
@@ -35,6 +35,10 @@ read the one that fits before answering.
 5. **Never switch a protection off to make something work:** SELinux, AppArmor, the firewall,
    SMB signing. Find what it blocks and allow that.
 6. **A backup counts once it has been restored.**
+7. **Say which system a command is for, and whose PC.** Windows and Linux differ, and so do a home
+   PC and one a company manages, where a person may have no administrator rights and policy decides
+   updates and what may run. A `sh` block runs on Windows in Git Bash or WSL; run `docker` in
+   PowerShell, since Git Bash rewrites container paths.
 
 ## Modules
 

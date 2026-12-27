@@ -8,7 +8,7 @@ metadata:
 
 # Performance
 
-**This page is an index. Before you answer, use the Read tool on the module file below that fits the request** (`references/<module>.md`, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
+**This page is an index. Before you answer, open the module file below that fits the request and read it** (`references/<module>.md` in this skill's folder, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
 
 How to make a program faster, smaller or lighter on the PC it runs on, and to show that it still
 gives the same answers. The `coding` skill has the code itself and services that are slow to
@@ -28,6 +28,9 @@ oracles.
    belongs to the other programs on the PC.
 6. **Measure before and after the same way,** with the hardware, versions, input and number of runs
    written beside the result. A gain smaller than the noise isn't a gain: take the change out.
+7. **A number holds for the system it was taken on.** Windows 11 and Linux start programs, scan files and
+   schedule cores differently, and a company's PC runs more security software than a home one. Measure
+   on each that matters, and say which one a figure is from.
 
 ## Modules
 

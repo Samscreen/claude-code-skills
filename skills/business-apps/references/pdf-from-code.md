@@ -97,12 +97,13 @@ We ran Typst through its Python package, not this command.
 ### With LibreOffice, from a script
 
 ```bash
-soffice "-env:UserInstallation=file:///tmp/pdf-profile" --headless --convert-to \
+soffice "-env:UserInstallation=file://$HOME/.cache/pdf-profile" --headless --convert-to \
   'pdf:writer_pdf_Export:{"PDFUACompliance":{"type":"boolean","value":"true"}}' \
   --outdir out report.docx
 ```
 
-Use `calc_pdf_Export` for workbooks and `impress_pdf_Export` for decks. PDF/UA turns tagging on
+On Windows, give the profile as `file:///C:/Users/<you>/AppData/Local/pdf-profile`. Use
+`calc_pdf_Export` for workbooks and `impress_pdf_Export` for decks. PDF/UA turns tagging on
 (fact `pdf-lo-tags`). Set the document's title in its properties. Use 26.8.4 or later: 26.2 is out
 of support (fact `pdf-lo-support`), and 24.2, still in some Linux releases, lost every chart's alt
 text from workbooks and decks.

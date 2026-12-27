@@ -8,12 +8,12 @@ metadata:
 
 # Coding
 
-**This page is an index. Before you answer, use the Read tool on the module file below that fits the request** (`references/<module>.md`, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
+**This page is an index. Before you answer, open the module file below that fits the request and read it** (`references/<module>.md` in this skill's folder, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
 
 How to write, review and fix code so that it does what it says, fails loudly when it can't, and
 can be read and changed by the next person. Every change meets the contract below, whatever the
-language; then read the module for the language at hand. In Claude Code, run the project's own
-checks; on claude.ai, give the person the commands to run.
+language; then read the module for the language at hand. With a shell, run the project's own
+checks; in a chat without one, give the person the commands to run.
 
 The project-bootstrap-and-audit standard rules on configuration and process: versions to pin
 (its *Language toolchains*), layouts (*Project shapes and layout*), dependencies (dimension 8),
@@ -54,7 +54,10 @@ The contract every change meets:
    on.
 9. **Show a destructive command before running it,** with its dry run or a confirmation: deleting
    files, dropping data, force-pushing, or anything a typo turns into a disaster.
-10. **No hidden or bidirectional characters in source.** They make a reviewer read one thing
+10. **Say which system, and whose PC, a command or a path is for.** Where Windows 11 and Linux
+    differ, or a home PC and a company's, give each, labeled. A `sh` example here runs on Windows in
+    Git Bash, which comes with Git for Windows (`windows-and-linux`).
+11. **No hidden or bidirectional characters in source.** They make a reviewer read one thing
     while the compiler runs another. Write each as an escape, such as `\u202e`.
 
 ## Modules
@@ -102,6 +105,7 @@ and Go contexts, threads and processes, caches, and helper programs left running
 | [`types`](references/types.md) | Adding types to untyped code behind a ratchet, whether types prevent bugs, strict modes, escape hatches such as any and casts and counting them, and parsing outside data at the boundary |
 | [`input-handling`](references/input-handling.md) | Validating input at the trust boundary, allow-lists, parsing into types, canonicalizing paths, Unicode and URLs, size limits, and encoding output for HTML, SQL, shells, logs, terminals and CSV |
 | [`configuration`](references/configuration.md) | How a program takes its settings: precedence, one name per setting, validation at startup, typed config, environment variables, secrets from a store, feature flags |
+| [`windows-and-linux`](references/windows-and-linux.md) | One program or script for Windows 11 and Linux, or for a home PC and a company's: names and paths, per-user folders, line endings, secret stores, scheduled runs, editions, no administrator rights, personal-use licenses |
 | [`config-formats`](references/config-formats.md) | YAML, JSON, TOML and XML: choosing a format, YAML's implicit types and safe loading, duplicate keys, large JSON numbers, schemas in CI, TOML versions, and parsing untrusted XML safely |
 | [`error-handling`](references/error-handling.md) | What to catch and where, "not found" against "couldn't look", exit codes and a child's exit status, causes in each language, retries with backoff, and timeouts |
 | [`slow-dependencies`](references/slow-dependencies.md) | One slow or failing service taking a program down: deadlines, bulkheads that reject, load shedding and circuit breakers |

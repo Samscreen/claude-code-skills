@@ -74,24 +74,29 @@ and dependencies. A second version of a published rule drifts from the first.
 
    Company-specific versions of a skill live in that company's repositories, under
    `.claude/skills/`.
-5. **Fits Claude Code.** Commands run on the user's machine. That means:
-   - no `/mnt/user-data` or `/mnt/skills` paths, and no upload or artifact steps;
-   - a destructive command is shown with a dry run or a confirmation first;
-   - never fetch-and-run (`curl … | sh`).
-
-   Claude Code comes first, and a skill works on claude.ai too, even where that takes some
-   extra effort (the owner, 2026-10-15). That means spec fields only, which `skillcheck`
-   enforces, a description that stands on its own, and steps that say what to do where no
-   shell is available. Where a skill can't serve claude.ai at a fair cost, say so in its
-   `compatibility` field. Skills load the same way on both: each description is always in the
-   system prompt, and a skill's files are read with bash when it's triggered. For claude.ai:
-   - inside a module, say "read `references/<module>.md`" and name no tool of Claude Code's, since
-     they don't exist there. The one exception is the line under each router's title, which names
-     the Read tool: with it, 35 of 70 requests reached their module, against 27 without
-     (`docs/decisions.md`, 2026-11-25), and it names the file's path as well;
-   - the core guidance needs no network, which claude.ai may not allow, depending on the
-     user's and the admin's settings;
-   - custom skills there need code execution turned on, on Pro, Max, Team and Enterprise.
+5. **Works in any AI tool, on either system, at home and at work.**
+   - **Any AI tool that reads Agent Skills** (the owner, 2026-12-27: "all the skills should have a
+     check that they can be used llm agnostic, not just for Claude alone"). Spec fields only; paths
+     from the skill's folder; steps that say what to do, and what to do where there's no shell; and
+     no tool, variable or path of one product named as if every tool had it. `skillcheck`'s
+     `any-agent` rule fails a Claude-only name whose paragraph doesn't say whose it is, and a router
+     whose opening line differs from the shared one, in `src/skillcheck/core/any_agent.py`. A module
+     about one product may name its features, and says what the others have.
+   - **The opening line gets the module read.** Naming Claude's Read tool there once took 35 of 70
+     requests to their module, against 27 without (`docs/decisions.md`, 2026-11-25). The line now says
+     "open the module file ... and read it", which names no tool: 47 of 56 requests did as expected in
+     each of two runs, against 48 with the old line (2026-12-27). Retest a change to it with
+     `--triggers`, and on a model that isn't Claude.
+   - **Windows 11 and Linux, a home PC and a company's** (the owner, same day). Where advice differs
+     between them, the module gives each, labeled, or says in its first lines which it's for. Look for
+     paths, shells, administrator rights, Windows Home against Pro, updates IT controls, licenses free
+     only for personal use, and company data. The `windows-and-linux` module holds what they share.
+     Nothing checks this; the review does.
+   - **Safe commands.** A destructive one is shown with a dry run or a confirmation first, and
+     nothing is fetched and run (`curl … | sh`).
+   - **No network needed for the core guidance,** which claude.ai may not allow, depending on the
+     user's and the admin's settings. Where a skill can't serve a tool at a fair cost, say so in its
+     `compatibility` field.
 
    claude.ai's sync of this repository as a personal marketplace reads `main`, so merging ships a
    skill there (the owner, 2026-10-26); the organization's catalog is pinned, and takes it when the

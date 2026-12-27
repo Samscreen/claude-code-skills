@@ -1,7 +1,7 @@
 # claude-code-skills
 
-The owner's master reference for Claude Code, Claude skills and coding practice: Agent Skills,
-the PROJECT-BOOTSTRAP-AND-AUDIT standard among them, with their checks and research. The owner's
+The owner's master reference for AI coding agents, their skills and coding practice: Agent Skills
+for any AI tool, the PROJECT-BOOTSTRAP-AND-AUDIT standard among them, with checks and research. The owner's
 claude.ai skills come from it, and other repositories are set up and audited against it. Its
 skills run in sessions there, some reaching production, so a change here changes what agents do.
 
@@ -129,6 +129,8 @@ data, to report. The old name stays, so prompts already sent still match.
   and the roadmap state its version.
 - No file holds conflict markers: `skillcheck` scans the root, `skills/`, `docs/`, `research/`,
   `src/`, `tests/`, `.claude/`, `.claude-plugin/`, `.github/` and `.vale/`; add a new top level.
+- Every skill but the standard's works in any AI tool: routers share an opening line, and a Claude-only
+  name says whose it is. `skillcheck` enforces it; Windows, Linux, home and work are the review's.
 - Every module but the standard's gives its rules' reasons in its Why section. `skillcheck` fails
   one that's missing or empty.
 - Every `SKILL.md` ends with the shared section on reporting a problem with the skill, word for

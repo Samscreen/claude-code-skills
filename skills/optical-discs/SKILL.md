@@ -8,9 +8,7 @@ metadata:
 
 # Optical discs
 
-**This page is an index. Before you answer, read the module file below that fits the request**
-(`references/<module>.md`, and each one the request spans): the module holds the facts, versions and checks an
-answer needs, and this page doesn't.
+**This page is an index. Before you answer, open the module file below that fits the request and read it** (`references/<module>.md` in this skill's folder, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
 
 Optical discs and drives, for someone who prefers open tools: what a drive is and really does, how to buy, set
 and flash one, how to rip an audio CD and show the copy is right, and how to save, write and keep other

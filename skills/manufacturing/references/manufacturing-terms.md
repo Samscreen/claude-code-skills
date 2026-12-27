@@ -15,8 +15,8 @@ as each is added.
 1. **Look a term up; never load the glossary.** Run
    [scripts/glossary.py](../scripts/glossary.py) from the skill's folder:
    `python3 scripts/glossary.py find "fillet weld"`. It prints the best matches with their
-   definitions, synonyms, traps and international names, a few lines each. On claude.ai, run it
-   in code execution, or search the files in
+   definitions, synonyms, traps and international names, a few lines each. Without a shell,
+   search the files in
    [assets/glossary/](../assets/glossary/domains.json) for the term, one line per entry.
 2. **Use the entry's `term` in what you write,** and give a synonym the reader used once, in
    brackets. Use the ID when another file must point at the term.
