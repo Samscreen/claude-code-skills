@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:4daa611f-672c-5802-84f5-7799cba5f817",
+  "serialNumber": "urn:uuid:7c046113-10da-5c67-93c8-8ac2fb91d1e5",
   "version": 1,
   "metadata": {
     "tools": {
@@ -18,7 +18,7 @@
       "type": "application",
       "bom-ref": "claude-code-skills",
       "name": "claude-code-skills",
-      "version": "0.1.81",
+      "version": "0.1.82",
       "licenses": [
         {
           "expression": "Apache-2.0"
@@ -33,11 +33,11 @@
       "properties": [
         {
           "name": "claude-code-skills:language",
-          "value": "Markdown: 475 file(s)"
+          "value": "Markdown: 484 file(s)"
         },
         {
           "name": "claude-code-skills:language",
-          "value": "JSON: 217 file(s)"
+          "value": "JSON: 221 file(s)"
         },
         {
           "name": "claude-code-skills:language",
@@ -466,9 +466,9 @@
     },
     {
       "type": "application",
-      "bom-ref": "plugin:engineering@0.1.81",
+      "bom-ref": "plugin:engineering@0.1.82",
       "name": "engineering",
-      "version": "0.1.81",
+      "version": "0.1.82",
       "description": "A Claude Code plugin from this repository's catalog.",
       "licenses": [
         {
@@ -1032,15 +1032,15 @@
           "properties": [
             {
               "name": "claude-code-skills:fact-source",
-              "value": "learn.microsoft.com: 177 fact(s)"
+              "value": "learn.microsoft.com: 159 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "raw.githubusercontent.com: 102 fact(s)"
+              "value": "raw.githubusercontent.com: 85 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "docs.python.org: 54 fact(s)"
+              "value": "docs.python.org: 44 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1048,11 +1048,7 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "go.dev: 28 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "nodejs.org: 23 fact(s)"
+              "value": "go.dev: 25 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1068,11 +1064,7 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "pypi.org: 20 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "arxiv.org: 18 fact(s)"
+              "value": "nodejs.org: 20 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1092,7 +1084,7 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "gcc.gnu.org: 14 fact(s)"
+              "value": "pypi.org: 14 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1100,11 +1092,11 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "pkg.go.dev: 13 fact(s)"
+              "value": "gcc.gnu.org: 13 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "doc.rust-lang.org: 12 fact(s)"
+              "value": "arxiv.org: 11 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1112,7 +1104,7 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "repo1.maven.org: 10 fact(s)"
+              "value": "doc.rust-lang.org: 9 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1120,11 +1112,11 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "registry.npmjs.org: 9 fact(s)"
+              "value": "registry.npmjs.org: 8 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "clang.llvm.org: 8 fact(s)"
+              "value": "repo1.maven.org: 8 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1132,7 +1124,7 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "crates.io: 7 fact(s)"
+              "value": "clang.llvm.org: 7 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1148,15 +1140,7 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "aws.amazon.com: 6 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
               "value": "doc.qt.io: 6 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "docs.rs: 6 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1188,6 +1172,10 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "pkg.go.dev: 5 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "rubygems.org: 5 fact(s)"
             },
             {
@@ -1197,6 +1185,10 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "cmake.org: 4 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "crates.io: 4 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1228,10 +1220,6 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "api.nuget.org: 3 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
               "value": "astral.sh: 3 fact(s)"
             },
             {
@@ -1241,6 +1229,10 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "cldr.unicode.org: 3 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "docs.rs: 3 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1257,10 +1249,6 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "gitlab.com: 3 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "openjdk.org: 3 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1292,23 +1280,11 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "www.nuget.org: 3 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
               "value": "www.oracle.com: 3 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
               "value": "aspire.dev: 2 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "bencher.dev: 2 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "benchmarkdotnet.org: 2 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1321,10 +1297,6 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "devguide.python.org: 2 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "docs.kernel.org: 2 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1352,10 +1324,6 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "llvm.org: 2 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
               "value": "logging.apache.org: 2 fact(s)"
             },
             {
@@ -1368,19 +1336,7 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "metr.org: 2 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
               "value": "neverworkintheory.org: 2 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "nginx.org: 2 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "numpy.org: 2 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1412,15 +1368,7 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "www.brendangregg.com: 2 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
               "value": "www.cisa.gov: 2 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "www.freedesktop.org: 2 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1429,10 +1377,6 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "www.open-std.org: 2 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "www.postgresql.org: 2 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1460,11 +1404,15 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "api.nuget.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "api.spring.io: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "bheisler.github.io: 1 fact(s)"
+              "value": "aws.amazon.com: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1480,10 +1428,6 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "blogs.windows.com: 1 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
               "value": "bugs.ruby-lang.org: 1 fact(s)"
             },
             {
@@ -1492,15 +1436,7 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "cachetools.readthedocs.io: 1 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
               "value": "check-jsonschema.readthedocs.io: 1 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "codspeed.io: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1532,10 +1468,6 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "developers.cloudflare.com: 1 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
               "value": "discourse.llvm.org: 1 fact(s)"
             },
             {
@@ -1545,10 +1477,6 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "docs.basedpyright.com: 1 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "docs.cloud.google.com: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1576,15 +1504,7 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "docs.nvidia.com: 1 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
               "value": "documentation.ubuntu.com: 1 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "duckdb.org: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1604,10 +1524,6 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "ffmpeg.org: 1 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
               "value": "getcomposer.org: 1 fact(s)"
             },
             {
@@ -1621,10 +1537,6 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "gmplib.org: 1 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "gso-bench.github.io: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1649,10 +1561,6 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "ico.org.uk: 1 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "isaacs.github.io: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1696,6 +1604,10 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "llvm.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "logback.qos.ch: 1 fact(s)"
             },
             {
@@ -1712,15 +1624,19 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "nginx.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "openjdk.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "oxc.rs: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
               "value": "packages.debian.org: 1 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "pandas.pydata.org: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1752,27 +1668,7 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "py-free-threading.github.io: 1 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "pytest-benchmark.readthedocs.io: 1 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "randomascii.wordpress.com: 1 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "rclone.org: 1 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
               "value": "rebels.cs.uwaterloo.ca: 1 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "redis.io: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1860,11 +1756,11 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "v2.tauri.app: 1 fact(s)"
+              "value": "valgrind.org: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "valgrind.org: 1 fact(s)"
+              "value": "www.brendangregg.com: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1876,7 +1772,7 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "www.electronjs.org: 1 fact(s)"
+              "value": "www.freedesktop.org: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1888,11 +1784,15 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "www.openmp.org: 1 fact(s)"
+              "value": "www.nuget.org: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
               "value": "www.php-fig.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.postgresql.org: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1904,11 +1804,340 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "www.sqlite.org: 1 fact(s)"
+              "value": "www.structlog.org: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "www.structlog.org: 1 fact(s)"
+              "value": "yamllint.readthedocs.io: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "zod.dev: 1 fact(s)"
+            }
+          ]
+        },
+        {
+          "type": "data",
+          "bom-ref": "skill:performance",
+          "name": "performance",
+          "description": "reviewed 2026-12-27",
+          "licenses": [
+            {
+              "expression": "Apache-2.0"
+            }
+          ],
+          "properties": [
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "learn.microsoft.com: 44 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "raw.githubusercontent.com: 33 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "docs.python.org: 11 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "arxiv.org: 9 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "pkg.go.dev: 8 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "pypi.org: 8 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "go.dev: 7 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "aws.amazon.com: 5 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "crates.io: 4 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "doc.rust-lang.org: 4 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "docs.rs: 4 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "developer.chrome.com: 3 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "nodejs.org: 3 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "randomascii.wordpress.com: 3 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "api.nuget.org: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "bencher.dev: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "benchmarkdotnet.org: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "developer.mozilla.org: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "docs.kernel.org: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "gcc.gnu.org: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "metr.org: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "nginx.org: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "numpy.org: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "openjdk.org: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "repo1.maven.org: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.nuget.org: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "aloiskraus.wordpress.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "bheisler.github.io: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "blog.chromium.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "blogs.windows.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "boa.unimib.it: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "cachetools.readthedocs.io: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "caddyserver.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "checkasm.videolan.me: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "clang.llvm.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "codspeed.io: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "crosshair.readthedocs.io: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "dawloom.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "developer.apple.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "developers.cloudflare.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "doc.qt.io: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "docs.cloud.google.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "docs.docker.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "docs.nvidia.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "documentation.ubuntu.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "drafts.csswg.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "duckdb.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "ffmpeg.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "gso-bench.github.io: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "hpdc.sci.utah.edu: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "html.spec.whatwg.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "http2.github.io: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "isaacs.github.io: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "llvm.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "nnethercote.github.io: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "numba.readthedocs.io: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "pandas.pydata.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "par.nsf.gov: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "peps.python.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "py-free-threading.github.io: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "pyinstaller.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "pytest-benchmark.readthedocs.io: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "rclone.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "redis.io: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "registry.npmjs.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "rr-project.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "store.steampowered.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "v2.tauri.app: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "web.dev: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.breachattack.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.brendangregg.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.electronjs.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.freedesktop.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.intel.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.openmp.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.postgresql.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.scs-europe.net: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.sqlite.org: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -1920,15 +2149,11 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "www.w3.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "xiph.org: 1 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "yamllint.readthedocs.io: 1 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "zod.dev: 1 fact(s)"
             }
           ]
         },
@@ -4832,9 +5057,9 @@
     },
     {
       "type": "application",
-      "bom-ref": "plugin:personal@0.1.81",
+      "bom-ref": "plugin:personal@0.1.82",
       "name": "personal",
-      "version": "0.1.81",
+      "version": "0.1.82",
       "description": "A Claude Code plugin from this repository's catalog.",
       "licenses": [
         {
@@ -5044,9 +5269,9 @@
     },
     {
       "type": "application",
-      "bom-ref": "plugin:standards@0.1.81",
+      "bom-ref": "plugin:standards@0.1.82",
       "name": "standards",
-      "version": "0.1.81",
+      "version": "0.1.82",
       "description": "A Claude Code plugin from this repository's catalog.",
       "licenses": [
         {
@@ -5267,9 +5492,9 @@
         "pkg:golang/github.com/vale-cli/vale/v3/cmd/vale@v3.33.1",
         "pkg:golang/github.com/zricethezav/gitleaks/v8@v8.30.1",
         "pkg:npm/%40anthropic-ai/claude-code@2.1.353",
-        "plugin:engineering@0.1.81",
-        "plugin:personal@0.1.81",
-        "plugin:standards@0.1.81",
+        "plugin:engineering@0.1.82",
+        "plugin:personal@0.1.82",
+        "plugin:standards@0.1.82",
         "project:skillcheck@0.0.0",
         "tool:GitHub-hosted runner@ubuntu-latest",
         "tool:Go@1.27",

@@ -8,3 +8,9 @@ and `none` in To for a removal. The rules are in the roadmap's
 
 | Date | Module | From | To |
 |---|---|---|---|
+| 2026-12-27 | `performance-and-concurrency` | `coding` | `performance` |
+| 2026-12-27 | `using-every-core` | `coding` | `performance` |
+| 2026-12-27 | `benchmarking` | `coding` | `performance` |
+| 2026-12-27 | `caching` | `coding` | `performance` |
+| 2026-12-27 | `resource-budgets` | `coding` | `performance` |
+| 2026-12-27 | `optimizing-with-agents` | `coding` | `performance` |

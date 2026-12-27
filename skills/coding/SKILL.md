@@ -1,6 +1,6 @@
 ---
 name: coding
-description: "Code in Python, TypeScript, HTML/CSS, C#, PowerShell, Bash, C, Go, Rust, PHP, Ruby, VBA, COBOL; errors, logging, performance, time zones, locales. Read it before writing, reviewing or debugging code, and before any question on code, even a quick one."
+description: "Code in Python, TypeScript, HTML/CSS, C#, PowerShell, Bash, C, Go, Rust, PHP, Ruby, VBA, COBOL; errors, logging, time zones, locales. Read it before writing, reviewing or debugging code, and before any question on code, even a quick one."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-27"
@@ -65,6 +65,9 @@ other module a request spans. Each holds its rules,
 mistakes, audit checks, reasons, dated facts and sources. A module names a fact by its ID, and
 the fact's row is in whichever module holds it.
 
+**Speed, memory, and code that runs at once are the `performance` skill's:** slow code, asyncio tasks
+and Go contexts, threads and processes, caches, and helper programs left running. Open it as well.
+
 | Module | Read it for |
 |---|---|
 | [`python-coding`](references/python-coding.md) | Python 3: `pyproject.toml`, uv, Ruff and a strict type checker, type hints and idioms, explicit encodings and Windows console output, time zones with `zoneinfo`, and `requires-python` |
@@ -102,14 +105,8 @@ the fact's row is in whichever module holds it.
 | [`config-formats`](references/config-formats.md) | YAML, JSON, TOML and XML: choosing a format, YAML's implicit types and safe loading, duplicate keys, large JSON numbers, schemas in CI, TOML versions, and parsing untrusted XML safely |
 | [`error-handling`](references/error-handling.md) | What to catch and where, "not found" against "couldn't look", exit codes and a child's exit status, causes in each language, retries with backoff, and timeouts |
 | [`slow-dependencies`](references/slow-dependencies.md) | One slow or failing service taking a program down: deadlines, bulkheads that reject, load shedding and circuit breakers |
-| [`performance-and-concurrency`](references/performance-and-concurrency.md) | Making code faster or concurrent: profilers and flame graphs, data structures, task groups, cancellation, a blocked event loop, race detectors, free-threaded Python |
-| [`using-every-core`](references/using-every-core.md) | Heavy work on one core: whether to split it, chunks, how many workers, processes or threads per language, many copies of a tool at once, vector code, false sharing, graphics cards |
-| [`resource-budgets`](references/resource-budgets.md) | Too much memory, disk, bandwidth or battery, or a slow start: setting limits, measuring memory on Windows and Linux, spending spare RAM, package size, idle use, size checks in CI |
-| [`optimizing-with-agents`](references/optimizing-with-agents.md) | Having AI agents make code faster or smaller: a frozen reference, a timer they can't touch, how they cheat, proving equal answers and parallel code, search tools, when to stop |
 | [`logging-and-observability`](references/logging-and-observability.md) | What a program writes to logs and metrics: structured records, levels, trace IDs, keeping secrets out, retention, RED and USE, SLOs and alerts, Prometheus |
 | [`telemetry-setup`](references/telemetry-setup.md) | Setting up OpenTelemetry for a small program: logs first, a viewer (Aspire dashboard, otel-lgtm, SigNoz), sampling that keeps errors, trace IDs in logs |
-| [`caching`](references/caching.md) | Adding or reviewing a cache: an owner, invalidation and a bound, TTLs with jitter, atomic loaders, stampedes, negative caching, keys, hit rates, and libraries per language |
-| [`benchmarking`](references/benchmarking.md) | Benchmarking code: harnesses, warm-up and sinks, how many runs, medians and significance tests, baselines, and catching regressions in CI on noisy runners |
 | [`logging-libraries`](references/logging-libraries.md) | Choosing and configuring a logging library: structlog, pino, Serilog, Logback, Log4j 2, Monolog, semantic_logger, Rust's tracing; trace IDs, redaction and severity numbers |
 | [`error-responses`](references/error-responses.md) | Errors that reach a client or a person: RFC 9457 problem details and the packages that add it, honest status codes, framework defaults, and messages that say what to do |
 | [`vba-coding`](references/vba-coding.md) | VBA macros in Excel, Word, Access and Outlook: `Option Explicit`, `On Error` and cleanup, arrays over cell loops, late binding, 64-bit `PtrSafe`, `RegExp`, blocked macros, and alternatives |

@@ -17,9 +17,8 @@ In Claude Code:
 /plugin install engineering@claude-code-skills
 ```
 
-The third plugin, `personal`, holds the owner's own skills, `linux-gaming` and
-`optical-discs`; install it
-with `/plugin install personal@claude-code-skills` if you want them.
+The third plugin, `personal`, holds the owner's own skills, `linux-gaming` and `optical-discs`.
+Install it with `/plugin install personal@claude-code-skills` if you want them.
 
 Before 0.1.1 the marketplace was called `rmccann-skills`. If you added it under that name,
 run `/plugin marketplace remove rmccann-skills`, then add it again as above.
@@ -79,8 +78,17 @@ loads in Claude Code as `<name>@synced`, beside a copy from the marketplace.
 
 ## Usage
 
-Once the plugins are installed, Claude Code loads a skill when a request matches what its
-description says it's for. The skills are listed below.
+Once the plugins are installed, ask the way you normally would. Claude loads a skill when a request
+matches what it's for, in Claude Code and on claude.ai. Some requests that load one:
+
+- "Audit this repository before I release it."
+- "This page takes four seconds to load. Why?"
+- "Review this C# for security."
+- "What preheat do I need to weld 1/2 inch AR400 to A36?"
+- "Is this vendor's claim true?"
+
+If an answer is wrong, tell Claude so in the same chat: every skill says how it should check itself
+and draft a report for you.
 
 To start another repository, attach the latest release's
 [`KICKSTART.md`](https://github.com/Samscreen/claude-code-skills/releases/latest/download/KICKSTART.md)
@@ -95,31 +103,33 @@ To check another repository's prose against the house style, follow the house-st
 
 ## Skills
 
-| Skill | Plugin | What it does |
+| Skill | Plugin | What it helps with |
 |---|---|---|
-| `project-bootstrap-and-audit` | `standards` | Sets up a new repository, or audits an existing one, against the PROJECT-BOOTSTRAP-AND-AUDIT standard (v0.52.3) |
-| `agent-engineering` | `engineering` | Building, securing and running AI agents: AGENTS.md and CLAUDE.md, settings, hooks and Agent Skills, prompt injection and permissions, and agent sessions reviewing each other's work, closing rounds on evidence and stopping for a person; AI reviewers on pull requests, and whether their approval counts; locking down a coding agent; choosing a local or hosted model, what each provider keeps, and running local models safely; building agents on a framework, with limits, checks and approval; speech, images and video into a model, and speech out; and a session report that names the session and every skill set it can use, the same on every surface |
-| `coding` | `engineering` | The contract every code change meets, then Python with its packaging and HTTP clients, TypeScript and JavaScript, HTML and CSS, response headers and new browser features, C# and .NET, Windows desktop programs from toolkit to signed installer, PowerShell, Bash, C with Meson or Microsoft's compiler, Go, Rust, C++ with CMake, Java, Kotlin, PHP, Ruby, and VBA in Office, plus errors, slow dependencies, logging and telemetry, caching, benchmarking, performance, settings, complexity and duplication in any language, legacy languages, and text, dates and time zones for every country: rules, common mistakes, review checks and the reasons for each, with dated facts |
-| `git-workflows` | `engineering` | Commit messages and signatures, pull requests and the agents tending them, the merge strategy, conflicts, GitHub Actions CI and deploys, sorting issues, hooks, leaked secrets, `.gitignore` and large files, release tags, versions, changelogs, backports and support windows, and trying a change on a few people first, with flags, pilots and a way back, with the reasons for each and what other projects do |
-| `house-style` | `engineering` | One style for prose and Markdown in every repository, and how to write and keep a project's documentation, with the reasons for each rule, and the Vale style, Markdown linter and CI jobs that check it |
-| `testing` | `engineering` | Tests and checks a pass can be trusted from: proving a test, gate or grader can fail, checking results against an independent reference, scoring by the worst case, flaky tests, coverage and doubles, test strategy and test data, metamorphic and differential testing, tests AI agents write, screenshot tests and their false alarms, and unattended acceptance runs on hardware with fault injection, with the reasons for each |
-| `user-experience` | `engineering` | How a desktop, web or command-line program behaves for its user: each platform's current design language and toolkit, the words on the screen, tables people work in all day, forms, changing a layout people know, keyboard shortcuts, many screens kept consistent, heuristic reviews with severity ratings, status that stays current, windows and dialogs that appear when they should, progress and notifications, settings with good defaults and one place each, command-line conventions, help that sits where it's needed, wall displays read from across a room, GUI tests by machine and with people, crash reports from other people's machines, the loop from user reports to safe fixes, and release notes the people who use it read |
-| `visual-design` | `engineering` | How an interface, a chart or a document looks: design tokens built for CSS, charts and documents, dark mode, fonts and text size, contrast measured on the shipped color, never color alone, which chart fits which data, how much to show, dashboards, charting libraries with their versions and how active each is, charts for people who can't see them, and accessibility to WCAG 2.2 AA with the laws and tests behind it |
-| `data` | `engineering` | SQL and relational databases, SQL Server first and PostgreSQL second: table design, parameterized queries in each language, migrations applied at deploy time and their tools' licenses, SQLFluff, indexes, window frames, compatibility levels, transaction retries, row-level security for tenants and encrypted connections; a reporting copy of a cloud ERP's data that never swaps a bad load for a good one; and searching a company's documents, with answers that cite the page and code that checks them |
-| `architecture` | `engineering` | Where each file and folder goes: layouts by ecosystem, tests' places, feature or layer folders, naming, one repository or several, and moving files without losing history; designing APIs: REST, OpenAPI, GraphQL, gRPC, pagination, versioning, webhooks and OAuth; designing systems: a modular monolith or services, module boundaries, decision records, C4 and arc42, planning work for an agent, contract tests and refactoring; and moving off old systems a piece at a time |
-| `security` | `engineering` | Threat modeling, authorization, security logging, and security review, code an AI wrote among it, against OWASP Top 10:2025, ASVS 5.0.0 and the CWE Top 25; passwords, passkeys, sessions and account recovery; fetching addresses users supply; algorithms, certificates and post-quantum key exchange; dependencies and the supply chain: installs, provenance, publishing and compromises; personal data, telemetry and what EU law asks of publishers; and software licenses |
-| `operations` | `engineering` | Running, troubleshooting and hardening Windows Server and Active Directory, upgrades and domain sign-in included, Linux hosts, Docker images and Compose, Kubernetes, AWS, Azure and Google Cloud accounts, Microsoft 365 and Entra ID for a small company, backups that survive ransomware, someone leaving, email authentication, payment fraud and cyber insurance, in-house web tools on Windows, machine controllers on the shop network, working through outages, business phones and 911, Terraform and OpenTofu, and office or home networks, and reading their logs and crash dumps, with every change rehearsed or reversible |
-| `human-factors` | `engineering` | Before a design, an automation or an optimization removes a step people take: finding what it's for, telling a purpose from a bias or a drift, keeping, changing or overriding it, and keeping facts apart from preferences |
-| `research-and-decisions` | `engineering` | Finding out what's true and deciding on any subject: research framed by its decision, checking reports, quotes and vendor claims at their source, AI answers among them, sources that disagree, weak studies, choices that can and can't be undone, and a first week on a new subject |
-| `business-apps` | `engineering` | Code that writes, fills or extends business applications: Word templates, with prompts split across runs, fields, the table of contents, numbered lists and change records; Excel workbooks from code, with formulas that open correctly, validation, dates and large files; Excel workbooks people build by hand, with inputs apart, check cells, accessibility and which Excel has which function; Office themes and charts written from code; PDFs from code that a screen reader can follow; Google Sheets workbooks and Apps Script, with limits, triggers, quotas, scopes and `clasp`; Epicor Kinetic directives, Functions, BAQs and REST API v2, its parts, revisions and methods, and its bulk loads, travelers and job costs; and SOLIDWORKS macros, custom properties, drawings and exports. Every result is checked by opening it |
-| `optimization-and-scheduling` | `engineering` | Solvers and schedules with the people in them: choosing a solver, modeling rules as constraints, fatigue, fairness and re-planning, lead-time quotes from backlog and capacity, simple rules against a solver, people overriding the plan, how full to load a day, simulating a shop, and checking every plan without trusting the solver |
-| `manufacturing` | `engineering` | Metal fabrication: choosing structural and abrasion-resistant plate (A36, A572-50, A514, AR grades and their brands) and what a purchase order states; plasma, oxyfuel and laser cutting and machining hard plate; press brake bending and rolling with K-factor tests and galvanized gauges; welding codes, WPS and PQR, preheat and heat input, dissimilar joints and fatigue; hardfacing and overlay plate; woven wire, perforated plate and screen hooks; spring wire, tool steel for tooling, plate rolling, 10 to 22 gauge sheet, punching and perforating, plastics forming, plasma and oxyfuel settings by thickness, and welding small wire, tool steel and thick AR plate; fabrication drawings and their tolerances; DXF files, nesting and release to the cutting table; bolts, galvanizing and paint; first-piece checks, gauges, bad parts and ISO 9001 in a small shop; buying a machine, guarding and locking it out, and finding its faults and keeping it running; and a glossary of the standard terms with US and international names, looked up by a script, with company maps onto its IDs kept in each company's own repository |
-| `linux-gaming` | `personal` | Windows games on Linux: Proton and GE-Proton per game, ProtonDB and Steam Deck ratings, anti-cheat, Bazzite on desktops and handheld PCs with updates and rollback, ntsync, Lutris, Heroic and Bottles, gamescope and MangoHud, and documented fixes for common problems |
-| `optical-discs` | `personal` | CDs, DVDs, Blu-rays and their drives, chiefly on Linux: ripping audio CDs and showing the copy is right; saving, rescuing, writing and storing DVD, Blu-ray and data discs, with the law on protected ones; what a drive really does, its speed, noise and vendor settings, and which commands are dangerous; testing any drive, working out an undocumented one, and recording what it does; and buying a drive, USB adapters and firmware |
+| [`project-bootstrap-and-audit`](skills/project-bootstrap-and-audit/SKILL.md) | `standards` | Sets up a new repository, or audits an existing one, against the PROJECT-BOOTSTRAP-AND-AUDIT standard (v0.52.3), and stops twice for your answers |
+| [`coding`](skills/coding/SKILL.md) | `engineering` | Writing, fixing and reviewing code: Python, TypeScript, HTML and CSS, C#, PowerShell, Bash, C, C++, Go, Rust, Java, Kotlin, PHP, Ruby, VBA and older languages, with errors, logging, settings, dates and languages |
+| [`performance`](skills/performance/SKILL.md) | `engineering` | Making programs faster, smaller and lighter: finding the slow part, every core or one, memory, start-up, web pages, caches and benchmarks, and proof that fast code still gives the same answers |
+| [`testing`](skills/testing/SKILL.md) | `engineering` | Tests that can be trusted: strategy and data, proving a check can fail, flaky and screenshot tests, tests AI agents write, and runs on real hardware |
+| [`git-workflows`](skills/git-workflows/SKILL.md) | `engineering` | Commits, branches, pull requests, conflicts, CI, hooks, leaked secrets, releases, versions, and trying a change on a few people first |
+| [`architecture`](skills/architecture/SKILL.md) | `engineering` | Where files go, designing systems and APIs, recording decisions, and moving off old systems a piece at a time |
+| [`data`](skills/data/SKILL.md) | `engineering` | SQL and databases, SQL Server first, a reporting copy of an ERP's data, and searching a company's documents |
+| [`security`](skills/security/SKILL.md) | `engineering` | Threat models, sign-in, cryptography, dependencies and the supply chain, privacy law, and software licenses |
+| [`agent-engineering`](skills/agent-engineering/SKILL.md) | `engineering` | AI agents: context files, skills, hooks, prompt injection, agents that review each other, and choosing a hosted or local model |
+| [`user-experience`](skills/user-experience/SKILL.md) | `engineering` | How a program behaves for the person using it: layout, wording, forms, tables, shortcuts, settings, help, wall displays, crash reports and feedback |
+| [`visual-design`](skills/visual-design/SKILL.md) | `engineering` | How interfaces, charts and documents look: color, type, dark mode, which chart fits which data, and accessibility to WCAG 2.2 AA |
+| [`house-style`](skills/house-style/SKILL.md) | `engineering` | One plain style for prose, Markdown and documentation, with the tools that check it |
+| [`operations`](skills/operations/SKILL.md) | `engineering` | Running a small company's IT: Windows Server, Microsoft 365, email, payment fraud, backups, outages, phones, networks, Linux, containers, Kubernetes and the clouds |
+| [`business-apps`](skills/business-apps/SKILL.md) | `engineering` | Word, Excel, PDF, Google Sheets, Epicor Kinetic and SOLIDWORKS: files written by code, workbooks people build, macros, data loads and reports |
+| [`manufacturing`](skills/manufacturing/SKILL.md) | `engineering` | Metal fabrication: choosing plate, cutting, bending, welding, wire and screens, drawings and DXF files, bolts and finishes, quality, a glossary, and buying, guarding and maintaining machines |
+| [`optimization-and-scheduling`](skills/optimization-and-scheduling/SKILL.md) | `engineering` | Schedules, rosters and lead times by solver or simple rule, with people's overrides, and checks that don't trust the solver |
+| [`human-factors`](skills/human-factors/SKILL.md) | `engineering` | What a habit, workaround or double check is for, before a change removes it |
+| [`research-and-decisions`](skills/research-and-decisions/SKILL.md) | `engineering` | Checking a report, quote or AI answer at its source, and choosing between options |
+| [`linux-gaming`](skills/linux-gaming/SKILL.md) | `personal` | Windows games on Linux: Proton, anti-cheat, Bazzite, handheld PCs and fixes for common problems |
+| [`optical-discs`](skills/optical-discs/SKILL.md) | `personal` | CDs, DVDs, Blu-rays and their drives, chiefly on Linux: ripping and proving it, rescuing, writing, and what a drive really does |
 
-More arrive one at a time, each through the review in
-[docs/authoring-a-skill.md](docs/authoring-a-skill.md). [ROADMAP.md](ROADMAP.md) lists every skill
-that is planned, with its status.
+Each skill is made of modules, one for each subject, and Claude reads only the ones a request
+needs. A skill's own page, linked above, lists its modules. [ROADMAP.md](ROADMAP.md) lists every skill and
+module, shipped or planned, and [CHANGELOG.md](CHANGELOG.md) says what each release changed. Each
+new one passes the review in [docs/authoring-a-skill.md](docs/authoring-a-skill.md).
 
 ## Development
 

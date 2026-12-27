@@ -38,8 +38,7 @@ try them, how to report a problem, and how to send a change.
 - **They assume GitHub and GitHub Actions.** Other forges have the same ideas under other names,
   which the skills don't spell out.
 - **Some planned modules don't exist yet.** [ROADMAP.md](ROADMAP.md) marks each one `planned`,
-  such as `keeping-current`. Until one ships, Claude answers
-  those requests without it.
+  such as `linux-app-shipping`. Until one ships, Claude answers those requests without it.
 - **On claude.ai, commands run in Claude's own sandbox, never on your computer.** A skill gives you
   the ones to run there yourself. Custom skills need code execution turned on in the account's
   settings.

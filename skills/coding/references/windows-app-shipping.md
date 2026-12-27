@@ -17,7 +17,8 @@ trimming are `csharp-coding`, and version numbers are `git-workflows`' `releases
 4. **Timestamp every signature.** Without one, it dies with the certificate (fact
    `ship-timestamp`), and that's 460 days at most (fact `ship-460`).
 5. **Sign from the inside out:** the program's own files, then the installer built from them. A
-   file changed after signing is unsigned again.
+   file changed after signing is unsigned again, and Defender scans it at each launch
+   (fact `wpc-mp-scan`).
 6. **Promise no warning-free first release.** No certificate skips SmartScreen now, EV included.
    Keep one publisher identity, which carries reputation from version to version (fact
    `ship-reputation`).
