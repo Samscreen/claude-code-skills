@@ -3,7 +3,7 @@ name: coding
 description: "Code in Python, TypeScript, HTML/CSS, C#, PowerShell, Bash, C, Go, Rust, PHP, Ruby, VBA, COBOL; errors, logging, performance, time zones, locales. Read it before writing, reviewing or debugging code, and before any question on code, even a quick one."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-26"
+  reviewed: "2026-12-27"
 ---
 
 # Coding
@@ -68,9 +68,9 @@ the fact's row is in whichever module holds it.
 | Module | Read it for |
 |---|---|
 | [`python-coding`](references/python-coding.md) | Python 3: `pyproject.toml`, uv, Ruff and a strict type checker, type hints and idioms, explicit encodings and Windows console output, time zones with `zoneinfo`, and `requires-python` |
-| [`python-security`](references/python-security.md) | Python code that takes outside input: `subprocess` and shells, `eval`, `pickle` and `yaml.load`, SQL placeholders, archive extraction, temporary files, confining paths, `assert` as a check, and `secrets` for tokens |
+| [`python-security`](references/python-security.md) | Python code that takes outside input: `subprocess` and shells, `eval`, `pickle` and `yaml.load`, SQL placeholders, archive extraction, temporary files, confining paths, `assert`, `secrets` |
 | [`python-versions`](references/python-versions.md) | Moving to a newer Python, and what 3.15 added: `lazy import`, `frozendict`, `sentinel`, closed `TypedDict`, the profilers, and which of ty, mypy, Pyrefly, pyright and Ruff know them |
-| [`python-packaging`](references/python-packaging.md) | Building and publishing a Python library or tool: `uv_build`, hatchling or setuptools, the license fields and their 2027 deadline, dependency groups, and publishing to PyPI from CI with no stored token |
+| [`python-packaging`](references/python-packaging.md) | Building and publishing a Python library or tool: `uv_build`, hatchling or setuptools, license fields, dependency groups, and publishing to PyPI from CI with no stored token |
 | [`python-http-clients`](references/python-http-clients.md) | Calling an HTTP service from Python: requests, httpx, httpx2, urllib3 or `urllib.request`, time limits that work, capping a download, a company's root certificate, and what a redirect passes on |
 | [`javascript-coding`](references/javascript-coding.md) | TypeScript and JavaScript on Node.js: `tsconfig`, ES modules, Node versions and built-ins that replace packages, type stripping, Temporal and `using`, promise mistakes, lint setup |
 | [`javascript-security`](references/javascript-security.md) | Untrusted input in Node.js: `eval`, `exec` and `shell: true`, prototype pollution, path traversal, ReDoS, SQL placeholders, Node's permission model, hidden characters |
@@ -78,41 +78,44 @@ the fact's row is in whichever module holds it.
 | [`web-security`](references/web-security.md) | Browser-side security: untrusted data in pages, attributes and URLs, `innerHTML` against `setHTML()` and DOMPurify, Trusted Types, Content Security Policy, Subresource Integrity, and `noopener` |
 | [`http-headers-and-cookies`](references/http-headers-and-cookies.md) | Response headers and cookies: HSTS, `nosniff`, COOP, CORP, Referrer-Policy, framing, `no-store`, `SameSite`, `__Host-`, CORS |
 | [`web-platform-features`](references/web-platform-features.md) | Browser features that replace a library: popover, `<dialog>`, anchor positioning, view transitions, `:has()`, Temporal, import maps; Baseline and fallbacks |
-| [`csharp-coding`](references/csharp-coding.md) | C# on modern .NET: the target framework and its support dates, nullable and warnings as errors, `Directory.Build.props` and central packages, analyzers and `dotnet format`, async and disposal, `HttpClient`, System.Text.Json, NativeAOT, trimming and P/Invoke |
-| [`csharp-security`](references/csharp-security.md) | C# handling outside data: `BinaryFormatter` and `TypeNameHandling`, SQL parameters, processes without a shell and batch files, paths from input, DLL search paths, and turning on the security analyzers |
+| [`csharp-coding`](references/csharp-coding.md) | C# on modern .NET: the target framework and its support dates, nullable, central packages, analyzers and `dotnet format`, async and disposal, `HttpClient`, System.Text.Json, NativeAOT, trimming and P/Invoke |
+| [`csharp-security`](references/csharp-security.md) | C# handling outside data: `BinaryFormatter` and `TypeNameHandling`, SQL parameters, processes without a shell, paths from input, DLL search paths, security analyzers |
 | [`windows-desktop-apps`](references/windows-desktop-apps.md) | How a Windows desktop program behaves, in C# or Python: WinForms, WPF, WinUI 3, Avalonia or Qt, high DPI, dark mode, where settings and logs live, one copy at a time, notifications, crashes |
-| [`windows-app-shipping`](references/windows-app-shipping.md) | Making a Windows program installable: PyInstaller, Nuitka, .NET single file, code signing, Artifact Signing in CI, SmartScreen and antivirus warnings, Inno Setup, WiX, MSIX, Velopack, updates |
-| [`powershell-scripts`](references/powershell-scripts.md) | PowerShell 7 or Windows PowerShell 5.1 and writing for both: encoding, advanced functions and output, `-WhatIf` and `-Confirm`, `try` and `catch` with exit codes, strict mode, prompts in jobs, modules, PSScriptAnalyzer and Pester 6 |
-| [`powershell-security`](references/powershell-security.md) | PowerShell credentials and untrusted input: `[pscredential]` and SecretManagement, plain-text passwords, `Invoke-Expression`, argument arrays and batch files, `-LiteralPath`, execution policy, and signing |
-| [`bash-coding`](references/bash-coding.md) | Bash and POSIX `sh`: the shebang, `set -euo pipefail` and its traps, quoting, tests and globs, arrays, reading lines and file names, `mktemp` and cleanup, macOS and dash portability, ShellCheck, shfmt and bats |
-| [`bash-security`](references/bash-security.md) | Shell scripts that delete, run code or take input: guarding `rm -rf` with `${var:?}`, `--` and a dry run, `eval` and piped downloads, arithmetic on input, secrets off the command line, and validating input |
-| [`c-coding`](references/c-coding.md) | C: the standard to target and how GCC, Clang and MSVC defaults differ, undefined behavior, ownership, copying a library's structs and `realloc`, bounds at every write, checked writes, replacing files safely, test exit codes, and porting to C17 or C23 |
+| [`windows-app-shipping`](references/windows-app-shipping.md) | Making a Windows program installable: PyInstaller, Nuitka, .NET single file, code signing, SmartScreen and antivirus warnings, Inno Setup, WiX, MSIX, Velopack, updates |
+| [`powershell-scripts`](references/powershell-scripts.md) | PowerShell 7 or Windows PowerShell 5.1 and writing for both: encoding, advanced functions, `-WhatIf`, exit codes, strict mode, prompts in jobs, modules, PSScriptAnalyzer, Pester 6 |
+| [`powershell-security`](references/powershell-security.md) | PowerShell credentials and untrusted input: SecretManagement, plain-text passwords, `Invoke-Expression`, arguments to batch files, `-LiteralPath`, execution policy, signing |
+| [`bash-coding`](references/bash-coding.md) | Bash and POSIX `sh`: `set -euo pipefail` and its traps, quoting, globs, arrays, reading lines and file names, `mktemp` and cleanup, macOS and dash, ShellCheck, shfmt, bats |
+| [`bash-security`](references/bash-security.md) | Shell scripts that delete, run code or take input: guarding `rm -rf`, `eval` and piped downloads, arithmetic on input, secrets off the command line |
+| [`c-coding`](references/c-coding.md) | C: the standard to target, compiler defaults, undefined behavior, ownership, `realloc`, bounds and checked writes, replacing files safely, porting to C17 or C23 |
 | [`c-build`](references/c-build.md) | Building and checking C with Meson: options, what 1.12 and 1.13 changed, the CI warning gate, hardening flags and what distributions add, sanitizers and Valgrind, static analyzers, pinned wraps |
 | [`c-testing`](references/c-testing.md) | Testing and fuzzing C with Meson: cmocka, Unity, Criterion or Check, TAP, tests that skip or pass untested, golden output, failing `malloc`, coverage and mutants, libFuzzer and AFL++, corpora |
 | [`c-msvc`](references/c-msvc.md) | C on Windows with `cl` or `clang-cl`: `/W4`, `/sdl`, `/guard:cf`, `/Qspectre`, sanitizers, `/analyze`, what Meson passes, `/MT` or `/MD`, C17 and C23, porting from GCC |
-| [`c-security`](references/c-security.md) | C handling outside data: `strncpy`, `snprintf` and `strlcpy`, format strings, `strtol` not `atoi`, `ckd_*` on counts, file names with `openat` and `O_NOFOLLOW`, `posix_spawn` not `system`, `mkstemp`, escaping logs, wiping secrets, secrets in `argv`, HTTPS |
+| [`c-security`](references/c-security.md) | C handling outside data: `strncpy`, `snprintf` and `strlcpy`, format strings, `strtol` not `atoi`, `ckd_*`, file names and `O_NOFOLLOW`, `posix_spawn` not `system`, `mkstemp`, logs, wiping secrets, HTTPS |
 | [`go-coding`](references/go-coding.md) | Go: supported releases and the `go` line, layout, `go vet` and `go fix`, staticcheck, golangci-lint, govulncheck, `encoding/json` on v2, `synctest`, fuzzing, and old idioms assistants write |
 | [`rust-coding`](references/rust-coding.md) | Rust: the toolchain and `rust-version`, edition 2024, rustfmt, Clippy levels, `unsafe` with Miri, `Cargo.lock` and the dependency cooldown, nextest and doctests, Tokio's LTS lines |
-| [`cpp-coding`](references/cpp-coding.md) | C++: the standard in force and C++26's status, compiler defaults, CMake and `import std`, vcpkg and Conan, clang-format and clang-tidy, hardened standard libraries, CFI, GoogleTest, memory-safety roadmaps |
+| [`cpp-coding`](references/cpp-coding.md) | C++: the standard in force and C++26's status, compiler defaults, CMake and `import std`, vcpkg and Conan, clang-tidy, hardened libraries, CFI, GoogleTest, memory safety |
 | [`code-style`](references/code-style.md) | Naming, Booleans and units, formatting by the formatter, comments that say why, doc comments per ecosystem and what checks them, and matching the code around a change |
 | [`complexity-and-duplication`](references/complexity-and-duplication.md) | How long, nested or complex a function may be, what complexity scores are worth, limits in CI, duplicated and unused code, needless layers, old TODOs |
 | [`types`](references/types.md) | Adding types to untyped code behind a ratchet, whether types prevent bugs, strict modes, escape hatches such as any and casts and counting them, and parsing outside data at the boundary |
 | [`input-handling`](references/input-handling.md) | Validating input at the trust boundary, allow-lists, parsing into types, canonicalizing paths, Unicode and URLs, size limits, and encoding output for HTML, SQL, shells, logs, terminals and CSV |
-| [`configuration`](references/configuration.md) | How a program takes its settings: precedence, one name per setting, validation at startup, typed config, domain values kept out of code, environment variables, secrets from a store, feature flags |
+| [`configuration`](references/configuration.md) | How a program takes its settings: precedence, one name per setting, validation at startup, typed config, environment variables, secrets from a store, feature flags |
 | [`config-formats`](references/config-formats.md) | YAML, JSON, TOML and XML: choosing a format, YAML's implicit types and safe loading, duplicate keys, large JSON numbers, schemas in CI, TOML versions, and parsing untrusted XML safely |
 | [`error-handling`](references/error-handling.md) | What to catch and where, "not found" against "couldn't look", exit codes and a child's exit status, causes in each language, retries with backoff, and timeouts |
 | [`slow-dependencies`](references/slow-dependencies.md) | One slow or failing service taking a program down: deadlines, bulkheads that reject, load shedding and circuit breakers |
-| [`performance-and-concurrency`](references/performance-and-concurrency.md) | Making code faster or concurrent: measuring first, profilers and flame graphs, data structures, structured concurrency, cancellation, a blocked event loop, race detectors, free-threaded Python |
-| [`logging-and-observability`](references/logging-and-observability.md) | What a program writes to logs and metrics: structured records, levels, trace IDs, keeping secrets and personal data out, retention, RED and USE, SLOs and burn-rate alerts, Prometheus |
+| [`performance-and-concurrency`](references/performance-and-concurrency.md) | Making code faster or concurrent: profilers and flame graphs, data structures, task groups, cancellation, a blocked event loop, race detectors, free-threaded Python |
+| [`using-every-core`](references/using-every-core.md) | Heavy work on one core: whether to split it, chunks, how many workers, processes or threads per language, many copies of a tool at once, vector code, false sharing, graphics cards |
+| [`resource-budgets`](references/resource-budgets.md) | Too much memory, disk, bandwidth or battery, or a slow start: setting limits, measuring memory on Windows and Linux, spending spare RAM, package size, idle use, size checks in CI |
+| [`optimizing-with-agents`](references/optimizing-with-agents.md) | Having AI agents make code faster or smaller: a frozen reference, a timer they can't touch, how they cheat, proving equal answers and parallel code, search tools, when to stop |
+| [`logging-and-observability`](references/logging-and-observability.md) | What a program writes to logs and metrics: structured records, levels, trace IDs, keeping secrets out, retention, RED and USE, SLOs and alerts, Prometheus |
 | [`telemetry-setup`](references/telemetry-setup.md) | Setting up OpenTelemetry for a small program: logs first, a viewer (Aspire dashboard, otel-lgtm, SigNoz), sampling that keeps errors, trace IDs in logs |
 | [`caching`](references/caching.md) | Adding or reviewing a cache: an owner, invalidation and a bound, TTLs with jitter, atomic loaders, stampedes, negative caching, keys, hit rates, and libraries per language |
 | [`benchmarking`](references/benchmarking.md) | Benchmarking code: harnesses, warm-up and sinks, how many runs, medians and significance tests, baselines, and catching regressions in CI on noisy runners |
 | [`logging-libraries`](references/logging-libraries.md) | Choosing and configuring a logging library: structlog, pino, Serilog, Logback, Log4j 2, Monolog, semantic_logger, Rust's tracing; trace IDs, redaction and severity numbers |
-| [`error-responses`](references/error-responses.md) | Errors that reach a client or a person: RFC 9457 problem details and the packages that add it, honest status codes, framework defaults, contract tests, and messages that say what to do |
-| [`vba-coding`](references/vba-coding.md) | VBA macros in Excel, Word, Access and Outlook: `Option Explicit`, `On Error` and cleanup, arrays over cell loops, late and early binding, 64-bit `PtrSafe`, `RegExp`, blocked macros, and when to use something else |
-| [`php-coding`](references/php-coding.md) | PHP 8: supported branches, Composer and PSR-4, `strict_types`, PER Coding Style, PHPStan, Psalm and Rector, PHPUnit and Pest, prepared statements, `unserialize()`, `password_hash()`, Laravel and Symfony |
+| [`error-responses`](references/error-responses.md) | Errors that reach a client or a person: RFC 9457 problem details and the packages that add it, honest status codes, framework defaults, and messages that say what to do |
+| [`vba-coding`](references/vba-coding.md) | VBA macros in Excel, Word, Access and Outlook: `Option Explicit`, `On Error` and cleanup, arrays over cell loops, late binding, 64-bit `PtrSafe`, `RegExp`, blocked macros, and alternatives |
+| [`php-coding`](references/php-coding.md) | PHP 8: supported branches, Composer and PSR-4, `strict_types`, PHPStan, Psalm and Rector, PHPUnit and Pest, prepared statements, `unserialize()`, `password_hash()`, Laravel and Symfony |
 | [`ruby-coding`](references/ruby-coding.md) | Ruby 3.3 to 4.0: branches, Bundler, frozen strings, RuboCop and Standard, RBS and Sorbet, YJIT against ZJIT, `Marshal.load` and safe YAML, commands without a shell, Rails 8.1 and Brakeman |
-| [`java-coding`](references/java-coding.md) | Java: LTS releases and support dates, Oracle's JDK license, toolchains, Maven and Gradle, Error Prone, NullAway, JUnit 6, deserialization, XML, SQL and process calls, Spring Boot, `jakarta.*`, OpenRewrite |
+| [`java-coding`](references/java-coding.md) | Java: LTS releases and support dates, Oracle's JDK license, Maven and Gradle, Error Prone, NullAway, JUnit 6, deserialization, XML, SQL, Spring Boot, `jakarta.*`, OpenRewrite |
 | [`kotlin-coding`](references/kotlin-coding.md) | Kotlin on the JVM: release lines, K2, `jvmToolchain`, explicit API mode, ktlint and detekt, coroutine scopes and swallowed cancellation, nulls from Java, SQL in templates, Spring's plugin, Kotlin/Wasm |
 | [`legacy-languages`](references/legacy-languages.md) | VB6, VBScript, classic ASP, .NET Framework, batch files, Python 2, Perl, AngularJS, old jQuery, COBOL, RPG, FoxPro and ColdFusion: what still has support, and traps that change a result |
 | [`internationalization`](references/internationalization.md) | Text in any script, sorting, names, numbers, dates and currencies per locale, time zones and future events, translated messages and plurals, right-to-left layouts |
@@ -162,7 +165,7 @@ status words are the standard's:
   copied from them. What each kept, dropped and why is in this skill's repository, in the
   research results of 2026-10-26.
 - Research runs R03, R04, R07 to R07e, R09, R09b, R10, R10b, R11, R11b, R12, R12b, R13, R15, R17,
-  R18, R25 and R41, filed in this skill's repository. They were leads until each claim was checked
+  R18, R25, R41 and R54 to R56, filed in this skill's repository. They were leads until each claim was checked
   at its source.
 
 ## When something here is wrong

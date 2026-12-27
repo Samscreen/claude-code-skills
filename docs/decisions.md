@@ -6,6 +6,23 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-27 — R54 to R56 taken in: three performance modules, and four prompts
+
+- **Taken in:** the owner ran R54, R55 and R56 and attached them. Of 92 claims checked, 62 were verified, 17 were contradicted in
+  whole or part, and 13 couldn't be verified. Each run's table says which, and 29 more rows are gaps filled from a source.
+- **Built:** `using-every-core`, `resource-budgets` and `optimizing-with-agents`, each by a separate session and reviewed whole by
+  this one, which changed the cache example (one huge result emptied it) and a severity the standard's words don't allow.
+- **Measured here, on a 4-core Linux machine:** each "we" in the modules. For `benchmarking`, bench-node 0.15.0's t-test was given
+  the same function three times in one process, in five runs: 10 of 10 comparisons came out significant, by 3 to 24%. The
+  module therefore recommends one version per process, not the t-test the builder had picked.
+- **Not tested:** nothing ran on Windows. Commands for it come from Microsoft's pages.
+- **Where they went:** `coding`, whose description already says "performance". Its `SKILL.md` had room after nineteen rows were
+  shortened. It has none for four more, so when R57 to R60 are built, the performance modules move to a skill of their own.
+- **Prompts R57 to R60:** what the three runs didn't reach, and web page speed, which no module covers. Each asks six questions
+  instead of ten, since about half of R54's and R55's went unanswered.
+- **Homes considered:** a run and a prompt each have one place, `research/runs/` and `research/prompts/`. `performance-and-concurrency`
+  is full, so three subjects with their own requests became three modules.
+
 ## 2026-12-27 — Three performance modules planned, with their research prompts
 
 - **Asked, by the owner (2026-12-27):** whether anything here covers performance beyond install size, "running ram size, cpu

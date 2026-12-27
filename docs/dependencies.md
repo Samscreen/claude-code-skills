@@ -1,6 +1,6 @@
 # Dependency map
 
-What `claude-code-skills` 0.1.80 is built from, runs on and relies on: the
+What `claude-code-skills` 0.1.81 is built from, runs on and relies on: the
 plugins it ships, the languages it's written in, its runtimes and tools, every package
 at its exact version, the GitHub Actions it pins, the services it uses, and the sources
 its skills' facts cite.
@@ -16,32 +16,32 @@ freshness run and the release workflow both run it.
 
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
-| `standards` | 0.1.80 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
-| `engineering` | 0.1.80 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-26 |
-| `engineering` | 0.1.80 | Apache-2.0 | `architecture` | reviewed 2026-12-24 |
-| `engineering` | 0.1.80 | Apache-2.0 | `business-apps` | reviewed 2026-12-26 |
-| `engineering` | 0.1.80 | Apache-2.0 | `coding` | reviewed 2026-12-26 |
-| `engineering` | 0.1.80 | Apache-2.0 | `data` | reviewed 2026-12-26 |
-| `engineering` | 0.1.80 | Apache-2.0 | `git-workflows` | reviewed 2026-12-26 |
-| `engineering` | 0.1.80 | Apache-2.0 | `house-style` | reviewed 2026-12-26 |
-| `engineering` | 0.1.80 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
-| `engineering` | 0.1.80 | Apache-2.0 | `manufacturing` | reviewed 2026-12-26 |
-| `engineering` | 0.1.80 | Apache-2.0 | `operations` | reviewed 2026-12-26 |
-| `engineering` | 0.1.80 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-26 |
-| `engineering` | 0.1.80 | Apache-2.0 | `research-and-decisions` | reviewed 2026-12-26 |
-| `engineering` | 0.1.80 | Apache-2.0 | `security` | reviewed 2026-12-26 |
-| `engineering` | 0.1.80 | Apache-2.0 | `testing` | reviewed 2026-12-26 |
-| `engineering` | 0.1.80 | Apache-2.0 | `user-experience` | reviewed 2026-12-26 |
-| `engineering` | 0.1.80 | Apache-2.0 | `visual-design` | reviewed 2026-12-26 |
-| `personal` | 0.1.80 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
-| `personal` | 0.1.80 | Apache-2.0 | `optical-discs` | reviewed 2026-12-26 |
+| `standards` | 0.1.81 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
+| `engineering` | 0.1.81 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-26 |
+| `engineering` | 0.1.81 | Apache-2.0 | `architecture` | reviewed 2026-12-24 |
+| `engineering` | 0.1.81 | Apache-2.0 | `business-apps` | reviewed 2026-12-26 |
+| `engineering` | 0.1.81 | Apache-2.0 | `coding` | reviewed 2026-12-27 |
+| `engineering` | 0.1.81 | Apache-2.0 | `data` | reviewed 2026-12-26 |
+| `engineering` | 0.1.81 | Apache-2.0 | `git-workflows` | reviewed 2026-12-26 |
+| `engineering` | 0.1.81 | Apache-2.0 | `house-style` | reviewed 2026-12-26 |
+| `engineering` | 0.1.81 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
+| `engineering` | 0.1.81 | Apache-2.0 | `manufacturing` | reviewed 2026-12-26 |
+| `engineering` | 0.1.81 | Apache-2.0 | `operations` | reviewed 2026-12-26 |
+| `engineering` | 0.1.81 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-26 |
+| `engineering` | 0.1.81 | Apache-2.0 | `research-and-decisions` | reviewed 2026-12-26 |
+| `engineering` | 0.1.81 | Apache-2.0 | `security` | reviewed 2026-12-26 |
+| `engineering` | 0.1.81 | Apache-2.0 | `testing` | reviewed 2026-12-26 |
+| `engineering` | 0.1.81 | Apache-2.0 | `user-experience` | reviewed 2026-12-26 |
+| `engineering` | 0.1.81 | Apache-2.0 | `visual-design` | reviewed 2026-12-26 |
+| `personal` | 0.1.81 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
+| `personal` | 0.1.81 | Apache-2.0 | `optical-discs` | reviewed 2026-12-26 |
 
 ## Languages
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 465 |
-| JSON | 214 |
+| Markdown | 475 |
+| JSON | 217 |
 | Python | 74 |
 | YAML | 26 |
 | Shell | 4 |
@@ -261,44 +261,44 @@ again.
 | `business-apps` | typst.app | 1 |
 | `business-apps` | workspaceupdates.googleblog.com | 1 |
 | `business-apps` | www.microsoft.com | 1 |
-| `coding` | learn.microsoft.com | 166 |
-| `coding` | raw.githubusercontent.com | 94 |
-| `coding` | docs.python.org | 51 |
+| `coding` | learn.microsoft.com | 177 |
+| `coding` | raw.githubusercontent.com | 102 |
+| `coding` | docs.python.org | 54 |
 | `coding` | developer.mozilla.org | 31 |
-| `coding` | go.dev | 27 |
-| `coding` | nodejs.org | 22 |
+| `coding` | go.dev | 28 |
+| `coding` | nodejs.org | 23 |
 | `coding` | www.w3.org | 21 |
 | `coding` | cheatsheetseries.owasp.org | 20 |
 | `coding` | mesonbuild.com | 20 |
-| `coding` | pypi.org | 18 |
+| `coding` | pypi.org | 20 |
+| `coding` | arxiv.org | 18 |
 | `coding` | tiswww.case.edu | 16 |
 | `coding` | www.php.net | 16 |
 | `coding` | kotlinlang.org | 15 |
 | `coding` | man7.org | 15 |
+| `coding` | gcc.gnu.org | 14 |
 | `coding` | docs.astral.sh | 13 |
-| `coding` | gcc.gnu.org | 13 |
-| `coding` | pkg.go.dev | 12 |
-| `coding` | arxiv.org | 11 |
-| `coding` | doc.rust-lang.org | 11 |
+| `coding` | pkg.go.dev | 13 |
+| `coding` | doc.rust-lang.org | 12 |
 | `coding` | pubs.opengroup.org | 11 |
+| `coding` | repo1.maven.org | 10 |
 | `coding` | github.com | 9 |
 | `coding` | registry.npmjs.org | 9 |
-| `coding` | repo1.maven.org | 9 |
+| `coding` | clang.llvm.org | 8 |
 | `coding` | www.rfc-editor.org | 8 |
-| `coding` | clang.llvm.org | 7 |
+| `coding` | crates.io | 7 |
 | `coding` | devblogs.microsoft.com | 7 |
 | `coding` | docs.ruby-lang.org | 7 |
 | `coding` | packaging.python.org | 7 |
 | `coding` | aws.amazon.com | 6 |
-| `coding` | crates.io | 6 |
 | `coding` | doc.qt.io | 6 |
+| `coding` | docs.rs | 6 |
 | `coding` | google.github.io | 6 |
 | `coding` | opentelemetry.io | 6 |
 | `coding` | www.ruby-lang.org | 6 |
 | `coding` | blog.rust-lang.org | 5 |
 | `coding` | curl.se | 5 |
 | `coding` | cwe.mitre.org | 5 |
-| `coding` | docs.rs | 5 |
 | `coding` | html.spec.whatwg.org | 5 |
 | `coding` | rubygems.org | 5 |
 | `coding` | www.ibm.com | 5 |
@@ -310,6 +310,7 @@ again.
 | `coding` | www.iana.org | 4 |
 | `coding` | www.typescriptlang.org | 4 |
 | `coding` | www.unicode.org | 4 |
+| `coding` | api.nuget.org | 3 |
 | `coding` | astral.sh | 3 |
 | `coding` | best.openssf.org | 3 |
 | `coding` | cldr.unicode.org | 3 |
@@ -327,23 +328,27 @@ again.
 | `coding` | web.dev | 3 |
 | `coding` | www.nuget.org | 3 |
 | `coding` | www.oracle.com | 3 |
-| `coding` | api.nuget.org | 2 |
 | `coding` | aspire.dev | 2 |
 | `coding` | bencher.dev | 2 |
 | `coding` | benchmarkdotnet.org | 2 |
 | `coding` | builder.aws.com | 2 |
 | `coding` | cveawg.mitre.org | 2 |
 | `coding` | devguide.python.org | 2 |
+| `coding` | docs.kernel.org | 2 |
 | `coding` | docs.oracle.com | 2 |
 | `coding` | docs.pydantic.dev | 2 |
 | `coding` | grafana.com | 2 |
 | `coding` | guides.rubyonrails.org | 2 |
 | `coding` | herbsutter.com | 2 |
 | `coding` | jrsoftware.org | 2 |
+| `coding` | llvm.org | 2 |
 | `coding` | logging.apache.org | 2 |
 | `coding` | man.freebsd.org | 2 |
 | `coding` | maven.apache.org | 2 |
+| `coding` | metr.org | 2 |
 | `coding` | neverworkintheory.org | 2 |
+| `coding` | nginx.org | 2 |
+| `coding` | numpy.org | 2 |
 | `coding` | opentelemetry-python-contrib.readthedocs.io | 2 |
 | `coding` | prometheus.io | 2 |
 | `coding` | proxy.golang.org | 2 |
@@ -353,8 +358,10 @@ again.
 | `coding` | setuptools.pypa.io | 2 |
 | `coding` | www.brendangregg.com | 2 |
 | `coding` | www.cisa.gov | 2 |
+| `coding` | www.freedesktop.org | 2 |
 | `coding` | www.gitclear.com | 2 |
 | `coding` | www.open-std.org | 2 |
+| `coding` | www.postgresql.org | 2 |
 | `coding` | www.shellcheck.net | 2 |
 | `coding` | yaml.org | 2 |
 | `coding` | 12factor.net | 1 |
@@ -366,6 +373,7 @@ again.
 | `coding` | biomejs.dev | 1 |
 | `coding` | blog.packagist.com | 1 |
 | `coding` | blogs.gentoo.org | 1 |
+| `coding` | blogs.windows.com | 1 |
 | `coding` | bugs.ruby-lang.org | 1 |
 | `coding` | cabforum.org | 1 |
 | `coding` | cachetools.readthedocs.io | 1 |
@@ -389,15 +397,19 @@ again.
 | `coding` | docs.gradle.org | 1 |
 | `coding` | docs.junit.org | 1 |
 | `coding` | docs.moderne.io | 1 |
+| `coding` | docs.nvidia.com | 1 |
 | `coding` | documentation.ubuntu.com | 1 |
+| `coding` | duckdb.org | 1 |
 | `coding` | errorprone.info | 1 |
 | `coding` | eur-lex.europa.eu | 1 |
 | `coding` | expressjs.com | 1 |
 | `coding` | fastapi.tiangolo.com | 1 |
+| `coding` | ffmpeg.org | 1 |
 | `coding` | getcomposer.org | 1 |
 | `coding` | getrector.com | 1 |
 | `coding` | git.kernel.org | 1 |
 | `coding` | gmplib.org | 1 |
+| `coding` | gso-bench.github.io | 1 |
 | `coding` | guides.rubygems.org | 1 |
 | `coding` | helpx.adobe.com | 1 |
 | `coding` | hstspreload.org | 1 |
@@ -415,13 +427,10 @@ again.
 | `coding` | libcheck.github.io | 1 |
 | `coding` | libcxx.llvm.org | 1 |
 | `coding` | link.springer.com | 1 |
-| `coding` | llvm.org | 1 |
 | `coding` | logback.qos.ch | 1 |
 | `coding` | manpages.debian.org | 1 |
 | `coding` | martinfowler.com | 1 |
 | `coding` | nexte.st | 1 |
-| `coding` | nginx.org | 1 |
-| `coding` | numpy.org | 1 |
 | `coding` | oxc.rs | 1 |
 | `coding` | packages.debian.org | 1 |
 | `coding` | pandas.pydata.org | 1 |
@@ -432,7 +441,10 @@ again.
 | `coding` | phpunit.de | 1 |
 | `coding` | platformdirs.readthedocs.io | 1 |
 | `coding` | pure.tue.nl | 1 |
+| `coding` | py-free-threading.github.io | 1 |
 | `coding` | pytest-benchmark.readthedocs.io | 1 |
+| `coding` | randomascii.wordpress.com | 1 |
+| `coding` | rclone.org | 1 |
 | `coding` | rebels.cs.uwaterloo.ca | 1 |
 | `coding` | redis.io | 1 |
 | `coding` | repo.packagist.org | 1 |
@@ -456,18 +468,22 @@ again.
 | `coding` | unicode-org.github.io | 1 |
 | `coding` | urllib3.readthedocs.io | 1 |
 | `coding` | uvicorn.dev | 1 |
+| `coding` | v2.tauri.app | 1 |
 | `coding` | valgrind.org | 1 |
 | `coding` | www.cnil.fr | 1 |
 | `coding` | www.edpb.europa.eu | 1 |
-| `coding` | www.freedesktop.org | 1 |
+| `coding` | www.electronjs.org | 1 |
 | `coding` | www.htmhell.dev | 1 |
 | `coding` | www.kernel.org | 1 |
+| `coding` | www.openmp.org | 1 |
 | `coding` | www.php-fig.org | 1 |
-| `coding` | www.postgresql.org | 1 |
 | `coding` | www.powershellgallery.com | 1 |
 | `coding` | www.python-httpx.org | 1 |
+| `coding` | www.sqlite.org | 1 |
 | `coding` | www.structlog.org | 1 |
+| `coding` | www.usenix.org | 1 |
 | `coding` | www.vldb.org | 1 |
+| `coding` | xiph.org | 1 |
 | `coding` | yamllint.readthedocs.io | 1 |
 | `coding` | zod.dev | 1 |
 | `data` | learn.microsoft.com | 17 |

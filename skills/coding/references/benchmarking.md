@@ -1,8 +1,7 @@
 # Benchmarking
 
 Read this for writing a benchmark that times what you meant, deciding whether a change made code
-faster or slower, reading what a harness reports (benchstat, criterion, BenchmarkDotNet,
-pytest-benchmark), and catching performance regressions in CI.
+faster or slower, reading what a harness reports, and catching performance regressions in CI.
 
 Finding where the time goes, profilers, flame graphs, data structures and concurrency are
 `performance-and-concurrency`'s; caches are `caching`'s. How long CI takes, and a timing test that
@@ -31,11 +30,11 @@ fails now and then, are `ci-speed`; a test that fails at random is `flaky-tests`
 | Language | Harness | Compare runs with | Facts |
 |---|---|---|---|
 | Python | pytest-benchmark; `timeit` for a one-off | `--benchmark-compare`, whose gate is a fixed threshold | `bm-pytest-benchmark` |
-| Node.js | Not researched | Not researched | |
+| Node.js | bench-node | Medians of 10 or more fresh processes a side, alternating; not its t-test, below | `bm-bench-node` |
 | .NET | BenchmarkDotNet | A `[Benchmark(Baseline = true)]` method's Ratio column | `bm-bdn`, `bm-bdn-ratio` |
 | Go | `testing`, with `for b.Loop()` and `-count=20` | benchstat | `pc-go-bloop`, `bm-benchstat-stats` |
 | Rust | criterion | Its saved baselines | `pc-rust-bench`, `bm-criterion-baseline` |
-| JVM | JMH | Not researched | `pc-jmh` |
+| JVM | JMH | Both versions as `@Benchmark` methods in one run; see if their 99.9% intervals overlap | `pc-jmh`, `bm-jmh-interval` |
 
 ### The harness
 
@@ -43,6 +42,8 @@ fails now and then, are `ci-speed`; a test that fails at random is `flaky-tests`
   leaks into the next in one process. Keep JMH's default forks (fact `pc-jmh`).
 - **A sink for the result:** Go's `b.Loop()` (fact `pc-go-bloop`), Rust's `std::hint::black_box`
   (fact `pc-rust-bench`), JMH's `Blackhole` or a returned value (fact `pc-jmh`).
+- **One version per process.** With both in one, bench-node's t-test called identical code faster in
+  10 of our 10 tries, by 3 to 24% (Node.js 22): the later one always won.
 - **Setup outside the timed part,** in the harness's setup, so the number is the code's.
 
 ### How each tool reports
@@ -54,9 +55,9 @@ fails now and then, are `ci-speed`; a test that fails at random is `flaky-tests`
 | Bencher | Its harness's output | Its harness's output | A t-test, a percentage and others | `bm-bencher` |
 | github-action-benchmark | Its harness's output | None | A ratio to the previous result | `bm-gab` |
 
-BenchmarkDotNet's Error isn't a standard error: `StdErr` is a column of its own (fact `bm-bdn`). The
-old `golang.org/x/perf/benchstat` package, with means and `-delta-test`, is deprecated (fact
-`bm-benchstat-old`): use the `cmd/benchstat` command.
+BenchmarkDotNet's Error isn't a standard error; `StdErr` is (fact `bm-bdn`). The old
+`golang.org/x/perf/benchstat` package, with means and `-delta-test`, is deprecated (fact
+`bm-benchstat-old`): use `cmd/benchstat`.
 
 ### Catching regressions in CI
 
@@ -76,22 +77,16 @@ old `golang.org/x/perf/benchstat` package, with means and `-delta-test`, is depr
 
 ## Mistakes
 
-- **One run of each side, and "12% faster".** That's noise until a test over repeated runs says
-  otherwise.
-- **Re-running until benchstat says significant.** Fix the run count first and keep the answer.
 - **`cargo bench -- --save-baseline main` on a branch.** It overwrites main's baseline. Use
   `--baseline main`.
 - **Failing CI on a 5% threshold from one run on a shared runner.** The gate fails at random and
   gets switched off.
 
-Assistants still write these five, from older code and articles:
+Assistants still write these three, from older code and articles:
 
 - **A timer around a loop,** such as `time.perf_counter()` before and after. Use the harness.
 - **`for i := 0; i < b.N; i++` in a new Go benchmark.** Write `for b.Loop()`.
 - **`criterion::black_box`.** Use `std::hint::black_box`.
-- **benchstat's means and `-delta-test`,** from the deprecated package. Current benchstat reports
-  medians and a U-test.
-- **Reading BenchmarkDotNet's Error as a standard error.** It's half a 99.9% interval.
 
 ## Audit
 
@@ -118,34 +113,29 @@ Severity uses the standard's status words.
 
 ### Run counts and a non-parametric test
 
-- **The advice:** 10 to 20 runs a side, medians, and a test such as Mann-Whitney U, as benchstat
-  does by default (facts `bm-benchstat-runs`, `bm-benchstat-stats`).
 - **The reason:** timings are skewed: a garbage collection or a busy neighbor adds a long tail,
   which moves a mean and leaves a median. A test says whether the gap is bigger than the runs'
   spread. Re-running until it turns significant finds a false positive, since one comparison in
   twenty does by chance (facts `bm-benchstat-rerun`, `bm-benchstat-alpha`).
-- **What others do:** BenchmarkDotNet reports a mean with a wide 99.9% interval, and the median only
-  when the two differ a lot (fact `bm-bdn`); its Ratio is a distribution, with `RatioSD` when it's
-  wide (fact `bm-bdn-ratio`). pytest-benchmark gates on a threshold (fact `bm-pytest-benchmark`).
+- **What others do:** BenchmarkDotNet and JMH report a mean with a 99.9% interval (facts `bm-bdn`,
+  `bm-jmh-interval`).
 - **What it costs:** 20 runs take 20 times as long: shorten the benchmark, not the count.
 
 ### Baselines
 
-- **The reason:** criterion's `--save-baseline` compares, then overwrites the baseline it named
-  (fact `bm-criterion-baseline`). Run on a branch with main's name, it replaces main's numbers with
-  the branch's, and the next comparison shows no change.
+- **The reason:** criterion's `--save-baseline` overwrites the baseline it named (fact
+  `bm-criterion-baseline`). On a branch, that hides the change from the next comparison.
 
 ### Regressions in CI
 
 - **The advice:** a test over repeated samples decides; a ratio is an alarm.
 - **The reason:** a vendor measures more than 30% variance between runs on shared runners (fact
   `bm-runner-noise`, the vendor's own claim). A 5% gate on one run there fails at random, and a gate
-  that fails at random is ignored. This repository's practice: measure the runner's noise before
-  choosing a threshold.
+  that fails at random is ignored.
 - **What others do:** github-action-benchmark alerts when a result is a set ratio worse than the
   last, 200% by default (fact `bm-gab`). pytest-benchmark fails on an expression such as `min:5%`
   (fact `bm-pytest-benchmark`).
-- **What it costs:** repeated runs lengthen CI, and a dedicated runner costs money and upkeep.
+- **What it costs:** a longer CI, or a dedicated runner's price and upkeep.
 - **When to choose differently:** for a small project, a wide ratio alarm that comments and doesn't
   fail catches the large regressions at little cost.
 
@@ -169,6 +159,8 @@ here from `performance-and-concurrency` and keep their IDs.
 | `bm-bdn-ratio` | A baseline method adds a Ratio column, which is a distribution | [Baselines](https://benchmarkdotnet.org/articles/features/baselines.html) | "The ratio of two benchmarks is not a single number, it's a distribution." | 2026-11-16 | 2027-05-16 |
 | `bm-pytest-benchmark` | pytest-benchmark 5.3.1 (2026-11-01); its regression gate is a threshold expression | [Usage](https://pytest-benchmark.readthedocs.io/en/latest/usage.html), [PyPI](https://pypi.org/pypi/pytest-benchmark/json) | "Fail test if performance regresses according to given EXPR (eg: min:5% or mean:0.001 for number of seconds)." | 2026-11-16 | 2027-02-16 |
 | `bm-bencher` | Bencher's thresholds: a percentage test for pull requests, or a t-test, its boundary from 0.5 to 1.0 | [Thresholds](https://bencher.dev/docs/explanation/thresholds/) | "start with a Percentage Test and a maximum sample size of 1" and "A t-test Test Upper Boundary can be any positive decimal between 0.5 and 1.0." | 2026-12-26 | 2027-06-26 |
+| `bm-bench-node` | bench-node 0.15.0 (2026-05-08) has a t-test; it stops V8 optimizing the code unless `detectDeadCodeElimination` is set | [README](https://raw.githubusercontent.com/RafaelGSS/bench-node/main/README.md) | "Enable Welch's t-test for statistical significance testing." and "producing accurate benchmarks -- but not realistic" | 2026-12-27 | 2027-06-27 |
+| `bm-jmh-interval` | JMH's error is a 99.9% interval | [Result.java](https://raw.githubusercontent.com/openjdk/jmh/master/jmh-core/src/main/java/org/openjdk/jmh/results/Result.java) | "statistics.getMeanErrorAt(0.999)" | 2026-12-27 | 2027-12-27 |
 | `bm-codspeed` | CodSpeed: CPU simulation, wall-clock and memory | [Instruments](https://codspeed.io/docs/instruments), [CPU simulation](https://codspeed.io/docs/instruments/cpu) | "Benchmarks run only once for consistent, hardware-agnostic results." and "Measures real-world execution time on bare-metal runners managed by CodSpeed" and "CPU Simulation mode does not include system calls" | 2026-12-26 | 2027-06-26 |
 | `bm-runner-noise` | Bencher, a vendor, claims GitHub's runners vary by over 30% between runs | [Continuous benchmarking](https://bencher.dev/docs/explanation/continuous-benchmarking/) | "Compare this to GitHub Action Runners, which can see greater than 30% variance between runs." | 2026-11-16 | 2027-05-16 |
 | `bm-gab` | github-action-benchmark alerts on a ratio to the previous result, 200% by default | [action.yml](https://raw.githubusercontent.com/benchmark-action/github-action-benchmark/master/action.yml) | "For example, 150% means that an alert happens when current benchmark result is 1.5x worse than previous" and "default: '200%'" | 2026-11-16 | 2027-02-16 |
@@ -183,5 +175,6 @@ here from `performance-and-concurrency` and keep their IDs.
 | [pytest-benchmark](https://pytest-benchmark.readthedocs.io/) | Its gate | BSD-2-Clause: quoted |
 | [Bencher](https://bencher.dev/docs/), CodSpeed docs | Thresholds, noise; modes | Apache-2.0 or MIT; all rights reserved: short quotes |
 | [github-action-benchmark](https://github.com/benchmark-action/github-action-benchmark) | Ratio alerts | MIT: quoted |
-| [JMH](https://github.com/openjdk/jmh) | Defaults, `Blackhole` | GPLv2 with Classpath exception: brief quotes |
+| bench-node | Its t-test | MIT: quoted |
+| [JMH](https://github.com/openjdk/jmh) | Defaults, `Blackhole`, its error | GPLv2 with Classpath exception: brief quotes |
 | [PyPI](https://pypi.org/), [crates.io](https://crates.io/), [NuGet](https://www.nuget.org/) | Versions | Facts only |

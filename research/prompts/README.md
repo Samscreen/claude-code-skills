@@ -1,7 +1,7 @@
 # Research runs
 
-Seventy-seven prompts, one file each. All have been run, and each links its filed result in the Result
-column once it is checked and filed. A new prompt is marked `not run` until its result is filed. R24 and R21b, which unblocked
+One file for each prompt. Each links its filed result in the Result column once it's checked and
+filed, and is marked `not run` until then. R24 and R21b, which unblocked
 `supply-chain-security`, are in, and so are R31, R31b and R32, which unblock `model-choice`,
 `agent-harness` and `multimodal-pipelines` (the owner, 2026-12-01). Each file is the whole prompt:
 paste all of it into a new claude.ai chat with Research turned on (or Web search, if Research
@@ -88,6 +88,15 @@ How to save a report and send it back is in [Taking in a result](../README.md#ta
 | R49 | 1 | [R49-optical-drives-and-firmware-from-linux.md](R49-optical-drives-and-firmware-from-linux.md) | Optical drives, their boards and firmware, permissions and quality scans from Linux | optical-drives, drive-firmware | [2026-12-26](../runs/2026-12-26-R49-optical-drives-and-firmware.md) |
 | R50 | 1 | [R50-audio-cd-ripping-and-verification.md](R50-audio-cd-ripping-and-verification.md) | Ripping audio CDs and checking the copy | audio-cd-ripping | [2026-12-26](../runs/2026-12-26-R50-ripping-audio-cds.md) |
 | R51 | 1 | [R51-dvd-blu-ray-and-data-discs-on-linux.md](R51-dvd-blu-ray-and-data-discs-on-linux.md) | DVD, Blu-ray and data discs: copying, writing, keeping, and the law | video-and-data-discs | [2026-12-26](../runs/2026-12-26-R51-dvds-blu-rays-and-data-discs.md) |
+| R52 | 2 | [R52-reporting-copy-of-business-data.md](R52-reporting-copy-of-business-data.md) | A reporting copy of business data | reporting-copy | [2026-12-26](../runs/2026-12-26-R52-reporting-copy-of-business-data.md) |
+| R53 | 2 | [R53-staying-up-through-outages.md](R53-staying-up-through-outages.md) | Staying up through outages, and business phones | staying-up, business-phones | [2026-12-26](../runs/2026-12-26-R53-staying-up-through-outages.md) |
+| R54 | 2 | [R54-using-every-core.md](R54-using-every-core.md) | Using every core, and getting more from each one | using-every-core | [2026-12-27](../runs/2026-12-27-R54-using-every-core.md) |
+| R55 | 2 | [R55-resource-budgets.md](R55-resource-budgets.md) | Budgets for memory, size, startup, idle use and bandwidth | resource-budgets | [2026-12-27](../runs/2026-12-27-R55-resource-budgets.md) |
+| R56 | 2 | [R56-optimizing-with-ai-agents.md](R56-optimizing-with-ai-agents.md) | Letting AI agents optimize code, and proving the result | optimizing-with-agents, benchmarking | [2026-12-27](../runs/2026-12-27-R56-optimizing-with-ai-agents.md) |
+| R57 | 2 | [R57-speed-on-one-core.md](R57-speed-on-one-core.md) | More speed from one core, and from an ordinary graphics card: what R54 didn't reach | one-core-speed | not run |
+| R58 | 2 | [R58-what-a-windows-program-costs.md](R58-what-a-windows-program-costs.md) | What a Windows program costs in start-up, memory, idle use and size: what R55 didn't reach | windows-program-cost | not run |
+| R59 | 2 | [R59-fast-web-pages-and-less-traffic.md](R59-fast-web-pages-and-less-traffic.md) | Fast web pages, and sending less over the network | web-speed | not run |
+| R60 | 2 | [R60-proving-optimized-code.md](R60-proving-optimized-code.md) | Proving optimized code right, and keeping it maintainable: what R56 didn't reach | proving-fast-code | not run |
 
 Four topics were researched in the building session, before these prompts, so none has a prompt
 here. Their results are filed with the rest:
