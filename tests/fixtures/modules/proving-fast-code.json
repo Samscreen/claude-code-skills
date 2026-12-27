@@ -1,0 +1,38 @@
+[
+  {
+    "query": "I replaced a loop with a bit trick that takes one uint32. Is there a way to be certain it gives the same answer for every input, not only the ones I tested?",
+    "should_trigger": true
+  },
+  {
+    "query": "cbmc says VERIFICATION SUCCESSFUL with --unwind 4 on my hand-unrolled sum. Does that mean it's right for any length?",
+    "should_trigger": true
+  },
+  {
+    "query": "I want to run speed candidates I didn't write on my Windows 11 PC without them being able to read the expected answers or use the network. What do I use?",
+    "should_trigger": true
+  },
+  {
+    "query": "Optuna found a chunk size and thread count that are 12% faster on my machine. Can I ship those settings to the older PCs in the office?",
+    "should_trigger": true
+  },
+  {
+    "query": "We have a readable version and a hand-tuned AVX2 version of the same function. Should I delete the slow one, and what should the comment on the fast one say?",
+    "should_trigger": true
+  },
+  {
+    "query": "How many timed runs do I need before I can say the new version is 5% faster and not noise?",
+    "should_trigger": false
+  },
+  {
+    "query": "I'm going to let an agent try fifty rewrites of our nesting function tonight. How should the scoring script be set up so it can't game the score?",
+    "should_trigger": false
+  },
+  {
+    "query": "Should I use threads or processes to spread this CPU-heavy Python job over 8 cores?",
+    "should_trigger": false
+  },
+  {
+    "query": "There's no expected output for our simulation. How do I test it at all?",
+    "should_trigger": false
+  }
+]

@@ -6,6 +6,34 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-27 — R57 to R60 taken in, and performance becomes a skill of its own
+
+- **Asked, by the owner (2026-12-27):** the four results, attached; then "if all looks good then do a new full release of public
+  and private if needed", with "a full document review on the readme and such things that are user facing, make sure up to date".
+- **Taken in:** of 92 claims checked, 62 were verified, 21 were contradicted in whole or part, and 9 couldn't be verified
+  and aren't used. 44 more rows are gaps the reports left, filled from a source or a run here. Each run's table says which.
+- **The new skill:** the entry below said the performance modules would move once `coding`'s `SKILL.md` ran out of room, and it
+  had none for four more rows. Its requests ("why is this slow") also stand apart from writing code. `slow-dependencies`,
+  `telemetry-setup` and `complexity-and-duplication` stay in `coding`: they are about calls between services, and about code people read.
+- **It's the 20th skill,** and the listing budget holds 20. The next subject has to be a module, or two skills have to merge.
+- **Built:** each module by a separate session, and reviewed whole by this one, which reran two of the measurements: an `if` in a C
+  loop, 12.5 ms and 1.5 ms with `-fno-trapping-math`, with the same answer. It added the caveat for programs that trap
+  floating-point errors, and lowered live updates over plain HTTP from `BLOCKER` to `GAP`, since one open tab works.
+- **Measured here, on a 4-core Linux machine:** each "we" and "our" in the modules.
+- **Routing, tested with `--triggers`:** the move had broken it. Questions on asyncio tasks and Go contexts still opened `coding`, which no
+  longer held the answer. `coding` now names what moved, and the new skill's description and rows name threads and async tasks. Over all
+  ten modules, 82 of 87 requests did as expected, four modules having last run before the final wording. Three reached the skill without
+  opening the module, one opened only `coding`, and one near miss read a module it didn't need.
+- **Not tested:** nothing ran on Windows, and no graphics chip was used. The PowerShell was parsed, not run.
+- **The document review:** every claim, link and command in the README was checked. Its skill table held up to 180 words a row,
+  repeated on each skill's own page, so each row is now one line and a link. The issue form, the security policy and the guides
+  to authoring, testing and withdrawing a skill needed no change.
+- **What's still missing:** the skills were searched for about fifty subjects their users' projects touch. Five had nothing, or a few passing
+  lines: `linux-app-shipping`, `keeping-a-fork`, `load-testing`, `ai-running-costs` and `microsoft-365-automation`. Each is `planned` in
+  the roadmap, as a module of an existing skill, and has no prompt yet.
+- **Homes considered:** a run has one place, `research/runs/`. The four subjects have their own requests, and every module near them
+  is within a few hundred characters of its limit.
+
 ## 2026-12-27 — R54 to R56 taken in: three performance modules, and four prompts
 
 - **Taken in:** the owner ran R54, R55 and R56 and attached them. Of 92 claims checked, 62 were verified, 17 were contradicted in

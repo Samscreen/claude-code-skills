@@ -1,0 +1,38 @@
+[
+  {
+    "query": "Our intranet job list has 6,000 rows and takes seconds to open on the shop's old PCs. How do I make it quicker?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I turn on compression for the JSON my FastAPI app sends, and which level should I use?",
+    "should_trigger": true
+  },
+  {
+    "query": "When I open our dashboard in a seventh browser tab it just hangs. It uses EventSource. What's going on?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should the page poll every ten seconds or use server-sent events for 20 people on our network?",
+    "should_trigger": true
+  },
+  {
+    "query": "The browser downloads the whole list again on every refresh even when nothing changed. How do I send only the changes?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our nightly import only uses one CPU core. Can I spread it over all eight?",
+    "should_trigger": false
+  },
+  {
+    "query": "Where should I keep the results of a slow report query so the server doesn't run it for every visitor?",
+    "should_trigger": false
+  },
+  {
+    "query": "What limits should I set on memory and log size for a small service that runs all year?",
+    "should_trigger": false
+  },
+  {
+    "query": "Which Content-Security-Policy and cookie flags should our internal web app send?",
+    "should_trigger": false
+  }
+]

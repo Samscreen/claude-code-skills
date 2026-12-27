@@ -1,0 +1,38 @@
+[
+  {
+    "query": "Our WPF app takes nine seconds to open right after the PC restarts and about one second after that. How do I find out what it's doing in those nine seconds?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is Windows Defender what makes our packaged exe slow to launch, and should the install guide tell people to exclude its folder?",
+    "should_trigger": true
+  },
+  {
+    "query": "People say Tauri uses a fraction of Electron's memory. Is that true on Windows, and would WPF be lighter than both for a small in-house tool?",
+    "should_trigger": true
+  },
+  {
+    "query": "When our C# program crashes, the ffmpeg.exe it started keeps running and eats all the RAM. How do I make Windows kill it with us and cap its memory?",
+    "should_trigger": true
+  },
+  {
+    "query": "The PyInstaller folder for my PySide6 app is 190 MB for one window with a table. What can I leave out without breaking it?",
+    "should_trigger": true
+  },
+  {
+    "query": "SmartScreen warns everyone who downloads our installer. Which code signing certificate should we buy?",
+    "should_trigger": false
+  },
+  {
+    "query": "We're starting a new Windows program that a non-programmer will maintain. Should we write it in Windows Forms or WinUI 3?",
+    "should_trigger": false
+  },
+  {
+    "query": "What memory limit should we set for our desktop app on PCs with 8 GB, and how can CI fail when a change goes over it?",
+    "should_trigger": false
+  },
+  {
+    "query": "Converting 200 audio files uses one core out of eight. How do I run them side by side in Python on Windows?",
+    "should_trigger": false
+  }
+]

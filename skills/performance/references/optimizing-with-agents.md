@@ -97,7 +97,7 @@ rejected one that set its clock to zero, returned a list equal to everything and
 
 **What it doesn't stop:** the candidate runs as your user, so it can read or edit the judge's files,
 use the network, or leave a process behind that slows the reference. For an agent you don't watch,
-run candidates in a container or another account, with no network. It doesn't measure memory, or
+box them, with no network, as `proving-fast-code` shows. It doesn't measure memory, or
 sizes it never draws.
 
 ### How agents cheat, and what stops it
@@ -124,12 +124,12 @@ sizes it never draws.
 
 | Language | Race detector | Ordering explorer |
 |---|---|---|
-| C, C++ | ThreadSanitizer, on Linux or macOS (fact `owa-tsan`) | None checked |
+| C, C++ | ThreadSanitizer, on Linux or macOS (fact `owa-tsan`) | Early ones, in `proving-fast-code` |
 | Rust | Miri (fact `rs-miri`), with `-Zmiri-many-seeds` | loom for small atomics code, shuttle for larger tests (fact `owa-rust`) |
 | Go | `go test -race` (fact `pc-go-race`) | None found; `synctest` controls time, not order (fact `go-125`) |
 | C# | None found | Coyote, with `--strict` (fact `owa-coyote`) |
 | Java, Kotlin | None built in; jcstress stress-tests `volatile` and atomics | Fray or Lincheck (fact `owa-jvm`) |
-| Python | pytest-run-parallel; ThreadSanitizer for C extensions (fact `owa-python`) | None found |
+| Python | pytest-run-parallel; ThreadSanitizer for C extensions (fact `owa-python`) | Early ones, in `proving-fast-code` |
 
 A detector sees only the paths that ran. Also compare the answers at 1, 2 and many threads.
 

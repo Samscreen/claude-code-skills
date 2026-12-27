@@ -93,10 +93,10 @@ How to save a report and send it back is in [Taking in a result](../README.md#ta
 | R54 | 2 | [R54-using-every-core.md](R54-using-every-core.md) | Using every core, and getting more from each one | using-every-core | [2026-12-27](../runs/2026-12-27-R54-using-every-core.md) |
 | R55 | 2 | [R55-resource-budgets.md](R55-resource-budgets.md) | Budgets for memory, size, startup, idle use and bandwidth | resource-budgets | [2026-12-27](../runs/2026-12-27-R55-resource-budgets.md) |
 | R56 | 2 | [R56-optimizing-with-ai-agents.md](R56-optimizing-with-ai-agents.md) | Letting AI agents optimize code, and proving the result | optimizing-with-agents, benchmarking | [2026-12-27](../runs/2026-12-27-R56-optimizing-with-ai-agents.md) |
-| R57 | 2 | [R57-speed-on-one-core.md](R57-speed-on-one-core.md) | More speed from one core, and from an ordinary graphics card: what R54 didn't reach | one-core-speed | not run |
-| R58 | 2 | [R58-what-a-windows-program-costs.md](R58-what-a-windows-program-costs.md) | What a Windows program costs in start-up, memory, idle use and size: what R55 didn't reach | windows-program-cost | not run |
-| R59 | 2 | [R59-fast-web-pages-and-less-traffic.md](R59-fast-web-pages-and-less-traffic.md) | Fast web pages, and sending less over the network | web-speed | not run |
-| R60 | 2 | [R60-proving-optimized-code.md](R60-proving-optimized-code.md) | Proving optimized code right, and keeping it maintainable: what R56 didn't reach | proving-fast-code | not run |
+| R57 | 2 | [R57-speed-on-one-core.md](R57-speed-on-one-core.md) | More speed from one core, and from an ordinary graphics card: what R54 didn't reach | one-core-speed | [2026-12-27](../runs/2026-12-27-R57-speed-on-one-core.md) |
+| R58 | 2 | [R58-what-a-windows-program-costs.md](R58-what-a-windows-program-costs.md) | What a Windows program costs in start-up, memory, idle use and size: what R55 didn't reach | windows-program-cost | [2026-12-27](../runs/2026-12-27-R58-what-a-windows-program-costs.md) |
+| R59 | 2 | [R59-fast-web-pages-and-less-traffic.md](R59-fast-web-pages-and-less-traffic.md) | Fast web pages, and sending less over the network | web-speed | [2026-12-27](../runs/2026-12-27-R59-fast-web-pages-and-less-traffic.md) |
+| R60 | 2 | [R60-proving-optimized-code.md](R60-proving-optimized-code.md) | Proving optimized code right, and keeping it maintainable: what R56 didn't reach | proving-fast-code | [2026-12-27](../runs/2026-12-27-R60-proving-optimized-code.md) |
 
 Four topics were researched in the building session, before these prompts, so none has a prompt
 here. Their results are filed with the rest:

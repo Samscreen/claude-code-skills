@@ -143,8 +143,8 @@ It's for one thread; add a lock for more.
   small program took 85 ms to start as a folder and 239 ms as one file here. `python -X importtime app.py` shows which import is slow.
 - **.NET:** Windows Forms and WPF can't be trimmed (fact `cs-trim-ui`). `PublishReadyToRun` cuts
   start-up work, and makes each assembly two to three times larger (fact `rb-r2r`).
-- **A browser inside:** most Electron apps pass 100 MB; Tauri uses the system's own web view (fact
-  `rb-electron`).
+- **A browser inside:** most Electron apps pass 100 MB; Tauri borrows Windows' web view, saving
+  disk, not memory (facts `rb-electron`, `wpc-bench`).
 - **Show the window first, then load.** Move update checks and network calls after it. Time the
   first start after a reboot too: it's the slow one.
 
@@ -162,8 +162,8 @@ awk '/^voluntary/ {n += $2} END {print n}' /proc/1234/task/*/status
 ```
 
 - **Compression:** 1,000 orders as JSON went from 125 KB to 15 KB with gzip. nginx leaves it off, and
-  then compresses only HTML until `gzip_types` names the rest (fact `rb-nginx`). Leave out images,
-  and pages with a secret beside text a visitor sent.
+  then compresses only HTML until `gzip_types` names the rest (fact `rb-nginx`). `web-speed` has
+  each server's settings, and what to leave out.
 - **Unchanged data:** send an `ETag`, compare it with `If-None-Match`, and answer 304 with no body.
   A list that polls asks only for rows changed since the last answer.
 - **Disk:** put a batch of writes in one transaction, since each commit waits for the drive. Write

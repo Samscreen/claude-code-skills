@@ -1,0 +1,38 @@
+[
+  {
+    "query": "The profiler says 80% of our Python script is one loop adding up differences between two big arrays. Should I use NumPy, Numba or Cython, and will it still work once I freeze it with PyInstaller?",
+    "should_trigger": true
+  },
+  {
+    "query": "I built my C program with -march=x86-64-v3 and a customer on a cheap Windows 11 laptop gets an illegal instruction crash. How do I keep the speed without breaking old PCs?",
+    "should_trigger": true
+  },
+  {
+    "query": "GCC won't vectorize this loop with an if in it. How do I find out why, and what can I change?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is profile-guided optimization worth setting up for our Rust and Go command-line tools, and how much faster would they get?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our C# loop over a list of 100,000 point objects is the hot spot. Would switching to structs or separate arrays make it faster?",
+    "should_trigger": true
+  },
+  {
+    "query": "My image converter only uses one of 12 cores. How many worker processes should I start?",
+    "should_trigger": false
+  },
+  {
+    "query": "Our web app takes four seconds to answer and I don't know which function is slow. How do I profile it?",
+    "should_trigger": false
+  },
+  {
+    "query": "criterion says my new version is 3% faster. How many runs do I need before I believe it?",
+    "should_trigger": false
+  },
+  {
+    "query": "Our PySide6 program is 190 MB installed and slow to open. How do I shrink it?",
+    "should_trigger": false
+  }
+]

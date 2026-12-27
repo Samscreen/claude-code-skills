@@ -6,6 +6,33 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.82] - 2026-12-27
+
+### Added
+
+- `performance`, a skill of its own, with ten modules. Six moved from `coding`, which had no room left:
+  `performance-and-concurrency`, `using-every-core`, `benchmarking`, `caching`, `resource-budgets` and `optimizing-with-agents`.
+  Four are new:
+  - `one-core-speed`: memory layout, fewer allocations, why a compiler left a loop alone, builds guided by a profile, newer
+    processor instructions that don't crash older PCs, NumPy, Polars, Numba and Cython compared and frozen, and graphics chips.
+  - `windows-program-cost`: recording a slow start and what Defender adds to it, toolkits by what they cost, a smaller install,
+    helper programs that end with yours, and staying quiet when idle.
+  - `web-speed`: finding the slow part of a page, long tables, compression by server, polling or live updates, and pages left
+    open for weeks.
+  - `proving-fast-code`: trying every input, proof tools and what their bound leaves out, keeping a candidate away from the files
+    that judge it, thread orderings, letting a tool search settings, and what tuned code costs later.
+- Research runs R57 to R60, filed with what was checked.
+- Five modules planned in the roadmap, for subjects nothing here covers yet: shipping a Linux program, keeping a fork, testing a
+  web tool under load, what AI use costs, and automating Microsoft 365.
+
+### Changed
+
+- `coding` points to `performance` for speed, memory and code that runs at once.
+- The README's skill table is one short line a skill, each linked to the skill's own page, with requests to try. The
+  contributor guide and the roadmap are brought up to date.
+- `windows-app-shipping`: Defender scans an unsigned program each time it starts, another reason to sign.
+- `resource-budgets`: Tauri saves disk, not memory, by the one published test.
+
 ## [0.1.81] - 2026-12-27
 
 ### Added

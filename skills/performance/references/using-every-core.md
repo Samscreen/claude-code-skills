@@ -145,6 +145,7 @@ With 1, 2 and 4 workers this gave one value to the last bit; split by worker cou
   which loops it couldn't. It leaves floating-point sums alone unless told the order may change:
   ours ran 8 times faster (GCC 13, `-O3 -march=native`), with other last digits (fact `uec-vector`).
 - **Don't ship `-march=native`:** the program may not run on another PC (fact `uec-vector`).
+  `one-core-speed` has the fixes for both.
 - **Total in a local variable, and store it once.** Two workers writing neighbors on one 64-byte
   cache line slow each other: false sharing (fact `uec-false-sharing`). Ours took 2 to 9 times
   as long as with 128 bytes between them.
