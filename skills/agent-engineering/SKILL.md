@@ -3,12 +3,12 @@ name: agent-engineering
 description: "AI agents: AGENTS.md and CLAUDE.md, hooks, Agent Skills, prompt injection, local or hosted models, agents reviewing each other. Read it before setting them up, before any question about them, and for a session report: who you are and your skills."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-26"
+  reviewed: "2026-12-27"
 ---
 
 # Agent engineering
 
-**This page is an index. Before you answer, use the Read tool on the module file below that fits the request** (`references/<module>.md`, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
+**This page is an index. Before you answer, open the module file below that fits the request and read it** (`references/<module>.md` in this skill's folder, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
 
 How to build and run AI agents that work with each other and with people: the context files
 that steer a session, the skills it loads, defending it against text that tries to steer it,
@@ -31,6 +31,8 @@ skill cites both and says how the work meets them.
    ends a round, and what waits for a person.
 4. **A person decides what only a person can:** merges and releases they hold, a ruling between
    two agents, and anything that changes what reaches users.
+5. **Say which AI tool a feature belongs to,** and what the others have in its place. Claude Code is the
+   worked example in several modules; most of the advice holds in any tool (`skills-across-tools`).
 
 ## Modules
 
@@ -45,6 +47,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`ai-agent-security`](references/ai-agent-security.md) | Prompt injection and what limits its reach, the lethal trifecta, permissions, sandboxes and network allow-lists, secrets kept out of context, MCP servers and skills as code you run, and hidden Unicode |
 | [`coding-agent-hardening`](references/coding-agent-hardening.md) | Locking down Claude Code, Cursor or Codex: what a cloned repository's files can run, a safe minimum version, unattended runs, the sandbox and Windows, hooks that block when they break, and settings an organization enforces |
 | [`skill-builder`](references/skill-builder.md) | Designing, writing, testing and tuning an Agent Skill: frontmatter and descriptions, a router with modules, sourced facts, runnable examples, trigger tests with near misses, measuring with and without the skill, and distribution |
+| [`skills-across-tools`](references/skills-across-tools.md) | Making a skill work in any AI tool, not Claude alone: Codex, Copilot, Cursor, Gemini CLI, Antigravity, opencode or a local model; the folder each reads, one copy for all, neutral wording, and testing it |
 | [`model-choice`](references/model-choice.md) | Choosing a local or hosted model for a task, what each provider keeps and for how long, health data and BAAs, open-weight licenses, sizing GPU memory for a local model, running Ollama, llama.cpp or vLLM safely, and routing between local and hosted models |
 | [`agent-harness`](references/agent-harness.md) | Building an agent on LangGraph, the Claude Agent SDK or the OpenAI Agents SDK: step and spending limits, a verifier gating the loop and how many repairs help, durable state, a person approving a step, and several agents working at once |
 | [`multimodal-pipelines`](references/multimodal-pipelines.md) | Speech, images, documents or video into a model, or a reply spoken aloud: transcription, vision limits and image tokens, OCR, frames and timestamps from video, text to speech, and the licenses and privacy of each |

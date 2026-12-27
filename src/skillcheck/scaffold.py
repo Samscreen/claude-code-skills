@@ -9,7 +9,7 @@ placeholder rule fails a skill that still holds one, so a skeleton can't ship by
 import json
 from pathlib import Path
 
-from skillcheck.core import modules, reporting
+from skillcheck.core import any_agent, modules, reporting
 from skillcheck.core.checks import MAX_NAME_LENGTH, NAME_PATTERN, PLACEHOLDER, SKILLS_DIR
 
 
@@ -24,7 +24,7 @@ def create(root: Path, name: str) -> list[Path]:
         raise ScaffoldError(f"already there: {SKILLS_DIR}/{name}")
     path = f"{SKILLS_DIR}/{name}/SKILL.md"
     title = name.replace("-", " ").capitalize()
-    text = _SKILL.format(name=name, title=title, todo=PLACEHOLDER)
+    text = _SKILL.format(name=name, title=title, todo=PLACEHOLDER, index=any_agent.INDEX)
     text += "\n" + reporting.section(reporting.report_to(root))
     return _write(root, {path: text})
 
@@ -94,6 +94,8 @@ metadata:
 ---
 
 # {title}
+
+{index}
 
 {todo} One paragraph: the situations that load this skill, and which neighboring skill takes
 what it doesn't. Where the standard already rules, such as on budgets, layouts, versioning,

@@ -8,8 +8,8 @@ try them, how to report a problem, and how to send a change.
 
 ## What's here
 
-- **Skills** for Claude Code and claude.ai, shipped as three plugins. A skill is a set of
-  instructions Claude loads when a request matches what it's for. The README's
+- **Skills** for Claude and other AI tools, shipped as three plugins and a ZIP file. A skill is a
+  set of instructions the AI loads when a request matches what it's for. The README's
   [skill table](README.md#skills) lists each one and what it covers.
 - **`skillcheck`**, the Python tool that checks the skills, the catalog and the records.
 - **Research:** the prompts, and the dated results the skills' facts come from.
@@ -38,7 +38,7 @@ try them, how to report a problem, and how to send a change.
 - **They assume GitHub and GitHub Actions.** Other forges have the same ideas under other names,
   which the skills don't spell out.
 - **Some planned modules don't exist yet.** [ROADMAP.md](ROADMAP.md) marks each one `planned`,
-  such as `linux-app-shipping`. Until one ships, Claude answers those requests without it.
+  such as `linux-app-shipping`. Until one ships, the AI answers those requests without it.
 - **On claude.ai, commands run in Claude's own sandbox, never on your computer.** A skill gives you
   the ones to run there yourself. Custom skills need code execution turned on in the account's
   settings.
@@ -62,13 +62,13 @@ goes wrong.
 
 ## Report a problem
 
-The quickest way is to tell Claude, in the same chat, that something it said is wrong or
+The quickest way is to tell the AI, in the same chat, that something it said is wrong or
 didn't work. Every skill tells it to answer your problem first, then to say in one sentence
-whether the fault looks like the skill's, and why. When it is the skill's, Claude drafts a full
+whether the fault looks like the skill's, and why. When it is the skill's, it drafts a full
 report for you to paste as an issue here. Check the draft before you post it.
 
 To write one yourself, open an issue on this repository and choose *A problem with a skill*.
-Its fields ask for what Claude's draft holds: the skill and module, the version, where you used
+Its fields ask for what that draft holds: the skill and module, the version, where you used
 it, your request word for word, the line that misled, what happened, and what's right with its
 source. A fact's ID, such as `node20`, is in the module that holds it.
 

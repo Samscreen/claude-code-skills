@@ -13,6 +13,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 from skillcheck.core import (
+    any_agent,
     citations,
     content,
     drafts,
@@ -237,6 +238,8 @@ def check_repository(root: Path, project: bool = False) -> Report:
         _check_skill(skill_dir, report, needs_rationale=needs_rationale)
         found_facts += facts.check(root, skill_dir, report.add)
         reporting.check(root, skill_dir, route, report.add, required=not project)
+        if skill_dir not in carriers:
+            any_agent.check(root, skill_dir, report.add, required=not project)
     report.facts = len(found_facts)
     _check_fact_ids(found_facts, report)
     facts.check_references(root, skills, {fact.id for fact in found_facts}, report.add)

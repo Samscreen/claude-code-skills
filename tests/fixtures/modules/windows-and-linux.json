@@ -1,0 +1,9 @@
+[
+  {"query": "I wrote a small Python tool on my Fedora desktop and now a coworker wants to run it on Windows 11. What is going to break?", "should_trigger": true},
+  {"query": "Our script writes report files named with the time, like 12:30. It works on the Linux box and fails on the office PCs. Why?", "should_trigger": true},
+  {"query": "Where should my app save its settings and its API token so it's right on both Windows and Linux?", "should_trigger": true},
+  {"query": "This installer works on my own laptop, but at the office people have no admin rights and IT controls updates. What should I change?", "should_trigger": true},
+  {"query": "I use a free tool at home. Is there anything different I need to think about before telling everyone at work to install it?", "should_trigger": true},
+  {"query": "How do I sign my Windows program so SmartScreen stops warning people who download it?", "should_trigger": false},
+  {"query": "Write a systemd unit that restarts my service on this Debian server if it crashes", "should_trigger": false}
+]

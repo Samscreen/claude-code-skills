@@ -94,12 +94,13 @@ Grouped by subject; the Skill column is each module's one home.
 | `keeping-current` | `project-bootstrap-and-audit` | Sweep a repository for versions behind, end-of-life dates, deprecated APIs and stale facts; propose the updates | planned | core | R05, R21, R24, R21b |
 | `skill-builder` | `agent-engineering` | Design, write, test and tune a skill | shipped | core | done |
 | `agent-context-files` | `agent-engineering` | AGENTS.md, CLAUDE.md, rules, settings, hooks, subagents, MCP, other agents' files | shipped | core | R01, R01b |
+| `skills-across-tools` | `agent-engineering` | Skills that work in any AI tool: where each looks, what each shows its model, neutral wording, one folder for all, and testing with another maker's model | shipped | core | own practice |
 | `ai-code-review` | `agent-engineering` | AI reviewers on pull requests: which can approve, whether it counts, whose rules they read, what was measured, and where a person stays | shipped | core | R01b |
 | `review-loops` | `agent-engineering` | Agent sessions in two repositories reviewing each other's work: the few rules that end rounds, the ones that cost more than they caught, and where agents have to stop for a person | shipped | core | R26, R01b |
 | `session-reports` | `agent-engineering` | One fixed copy-and-paste block identifying a session and every skill set it can use, with versions, what loaded and didn't, findings and work | shipped | core | session reports of 2026-12-08 |
 | `agent-harness` | `agent-engineering` | Building an agent of your own on a framework or SDK: the tool loop and its step and spending limits, state and checkpoints, a person approving a step, a verifier that feeds failures back, several agents at once | shipped | standard | R31, R31b; leads in `research/runs/2026-11-30-compendium-intake.md` |
 | `model-choice` | `agent-engineering` | Choosing a local or a hosted model for each task, what data may leave the machine and each provider's terms, open-weight licenses, sizing hardware, running local model servers safely, and routing between local and hosted | shipped | core | R31, R31b |
-| `ai-running-costs` | `agent-engineering` | What AI use costs and how to cut it: plans or metered use, caching prompts, smaller models for easy steps, long sessions, several agents at once, and limits that stop a runaway | planned | standard | none yet |
+| `ai-running-costs` | `agent-engineering` | What AI use costs and how to cut it: plans or metered use, caching prompts, smaller models for easy steps, long sessions, several agents at once, and limits that stop a runaway | planned | standard | R61 |
 | `multimodal-pipelines` | `agent-engineering` | Turning speech, images, documents and video into input a model can use, and speaking its reply: transcription, vision models and OCR, frames and audio from video, text to speech, licenses and media privacy | shipped | standard | R32 |
 
 ### B. Engineering practice, for every language
@@ -130,7 +131,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `testing-patterns` | `testing` | Test doubles and contract tests, coverage, each framework's settings that fail open, frameworks per language, property-based and mutation tools | shipped | core | R06, R06b |
 | `agent-written-tests` | `testing` | Tests an AI coding agent writes, changes or runs: tests first, high-risk test diffs, gaming, holdout tests, mutation-testing what it wrote | shipped | core | R06b |
 | `acceptance-runs` | `testing` | Unattended acceptance runs on hardware: preconditions, a device lost mid-run, run tiers, evidence; fault injection for ordinary programs | shipped | core | R06c |
-| `load-testing` | `testing` | How many people a web tool can serve at once: a realistic load, finding the limit safely, and what to do about it | planned | standard | none yet |
+| `load-testing` | `testing` | How many people a web tool can serve at once: a realistic load, finding the limit safely, and what to do about it | planned | standard | R64 |
 | `test-gates` | `testing` | Proving a test, gate, checker or grader can fail: the parent commit, a planted defect, the couldn't-check path, mutating the checker | shipped | core | R06 |
 | `test-oracles` | `testing` | What a result is checked against: independent references, recorded samples, baselines, scoring by the worst case | shipped | core | R06 |
 | `flaky-tests` | `testing` | A test that passes and fails on the same code: the cause, races in the program, quarantine, keeping a fix | shipped | core | R06 |
@@ -143,7 +144,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `commits-and-pull-requests` | `git-workflows` | Commit grammar and messages, trailers, the author's address, branch names, pull requests and review comments | shipped | core | R08, R08b |
 | `commit-signing` | `git-workflows` | SSH and GPG signatures, GitHub's badge, bots, requiring signatures | shipped | core | R08b |
 | `branches-and-merging` | `git-workflows` | Branching models, protecting the default branch, merge strategies | shipped | core | R08, R08b |
-| `keeping-a-fork` | `git-workflows` | A fork that lasts: taking upstream's changes in, keeping its own few and named, sending fixes back, and saying which build made an artifact | planned | standard | none yet |
+| `keeping-a-fork` | `git-workflows` | A fork that lasts: taking upstream's changes in, keeping its own few and named, sending fixes back, and saying which build made an artifact | planned | standard | R66 |
 | `rebasing-and-recovery` | `git-workflows` | Deleting branches, rebasing, conflicts, recovering lost commits, and reading Git's output | shipped | core | R08, R08b |
 | `ci-workflows` | `git-workflows` | GitHub Actions triggers, timeouts, installs, required checks, proving a gate works | shipped | core | R08, R21, R08b, R21b |
 | `ci-speed` | `git-workflows` | How long CI takes, where suites run, caching builds, and slow tests | shipped | core | R08, R21, R08b, R21b |
@@ -173,6 +174,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `web-speed` | `performance` | Fast web pages and less traffic: Core Web Vitals, loading order, long tables, compression, sending only changes, and pages left open for weeks | shipped | standard | R59 |
 | `proving-fast-code` | `performance` | Proof that a tuned version matches the simple one, keeping a candidate away from its judge, thread orderings, tuning settings, and what tuned code costs later | shipped | standard | R60 |
 | `configuration` | `coding` | Layered config, environment variables, validation at startup, secret stores | shipped | standard | R04, R04b |
+| `windows-and-linux` | `coding` | One program or script for Windows 11 and Linux, at home and at work: names and paths, folders, line endings, secret stores, scheduled runs, editions, rights and licenses | shipped | core | own practice |
 | `architecture-and-design` | `architecture` | Principles, boundaries, decision records, diagrams, planning, refactoring | shipped | standard | R19, R19b |
 | `human-factors` | `human-factors` | The habits, notions and mindsets common to people that look odd or wasteful from outside but serve a purpose: what each is for, how to spot one before a design, an automation or an optimization removes it, and how to design with it. Loaded only by the few agents that design or change what people do; it never bends a factual finding | shipped | standard | R23, R23b, R23c |
 | `studying-work` | `human-factors` | Finding what a step is for: watching and interviewing people at their work, goals and plans, how deep to go, and the traps that bend a study | shipped | standard | R23b, R23c, R23d |
@@ -221,7 +223,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `csharp-security` | `coding` | C# deserialization, SQL, processes, batch files, paths, DLL search paths, analyzers | shipped | core | R11, R11b |
 | `windows-desktop-apps` | `coding` | Windows desktop programs: toolkits, DPI, dark mode, data folders, single instance, notifications, crashes | shipped | standard | R41 |
 | `windows-app-shipping` | `coding` | Windows desktop programs: freezing and publishing, signing, installers, updates, download warnings | shipped | standard | R41 |
-| `linux-app-shipping` | `coding` | Shipping a desktop program on Linux: AppImage, Flatpak or a distribution package, menus and icons, updates, signing, and programs that call a tool inside a container | planned | standard | none yet |
+| `linux-app-shipping` | `coding` | Shipping a desktop program on Linux: AppImage, Flatpak or a distribution package, menus and icons, updates, signing, and programs that call a tool inside a container | planned | standard | R65 |
 | `powershell-scripts` | `coding` | PowerShell 7 and Windows PowerShell 5.1 | shipped | core | R11, R11b |
 | `powershell-security` | `coding` | PowerShell credentials, `Invoke-Expression`, batch-file arguments, execution policy, signing | shipped | core | R11, R11b |
 | `bash-coding` | `coding` | Bash and POSIX sh | shipped | core | R15 |
@@ -261,6 +263,8 @@ Grouped by subject; the Skill column is each module's one home.
 | `email-authentication` | `operations` | SPF, DKIM and DMARC under the 2026 standard, moving to reject, what Gmail, Yahoo and Outlook.com require, scanners and apps, reports and headers, DNS and mail-host moves | shipped | core | R44 |
 | `payment-fraud-and-insurance` | `operations` | The first hour after a fraudulent payment, what a US bank can recover, a payment-change rule to adopt, cyber insurance applications and claims, and the lists to keep | shipped | core | R44 |
 | `shop-floor-network` | `operations` | Old Windows machine controllers: edition and end dates, isolation, program transfer, scanning, vendor access, imaging and restore, and 911 duties for shop phones | shipped | core | R44 |
+| `machine-data` | `operations` | Reading what shop machines already know: run time, starts, faults and alarms by MTConnect, OPC UA, a controller's files or a sensor, and storing them so the numbers can be trusted | planned | standard | R62 |
+| `mixed-windows-linux` | `operations` | Windows 11 and Linux side by side: one PC with both, WSL, sharing files and screens, and Linux PCs in a company run on Microsoft's tools | planned | standard | R67 |
 | `staying-up` | `operations` | Outage sheets, a second internet line and its failover test, UPS and shutdown, generators, a cloud vendor's outage and its credits, testing the plan, security questionnaires | shipped | core | R53 |
 | `business-phones` | `operations` | 911 duties by role, locations for desk, wireless and remote phones, Teams and its survivable mode, copper retirement, porting, and fire alarm, elevator and burglar alarm lines | shipped | core | R53 |
 | `excel-master` | `business-apps` | Workbooks from code: choosing openpyxl or XlsxWriter, formulas from code, cached values, validation, tables, dates, large files, checking the output | shipped | core | R16 |
@@ -269,7 +273,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `pdf-from-code` | `business-apps` | Tagged PDF and PDF/UA from code, checked with veraPDF | shipped | core | R20c |
 | `power-query-and-dax` | `business-apps` | Power Query M and the data model: sources, query folding, refresh, DAX measures and time intelligence | shipped | core | R16, R16c |
 | `office-scripts-and-add-ins` | `business-apps` | Office Scripts with Power Automate, Office JavaScript add-ins, custom functions and the unified manifest | shipped | core | R16, R16c |
-| `microsoft-365-automation` | `business-apps` | Power Automate, Microsoft Graph, SharePoint and Outlook: choosing one, the permissions it needs, who owns a flow when someone leaves, and telling when it stops | planned | standard | none yet |
+| `microsoft-365-automation` | `business-apps` | Power Automate, Microsoft Graph, SharePoint and Outlook: choosing one, the permissions it needs, who owns a flow when someone leaves, and telling when it stops | planned | standard | R63 |
 | `google-sheets-and-apps-script` | `business-apps` | Google Sheets workbooks people use and Apps Script: limits, named functions, `LET` and `LAMBDA`, protected ranges, Gemini in Sheets, triggers, quotas and `clasp` | shipped | core | R16c |
 | `word-documents` | `business-apps` | Generating and filling Word templates | shipped | core | R16, R16b, R20c |
 | `epicor-kinetic` | `business-apps` | BPM, BAQ, REST API v2, Functions, from public knowledge only | shipped | core | R16 |

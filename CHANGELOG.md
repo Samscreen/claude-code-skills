@@ -6,6 +6,32 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.83] - 2026-12-27
+
+### Added
+
+- Every skill works in any AI tool that reads Agent Skills, not in Claude alone. `skillcheck`'s new `any-agent` rule fails a
+  Claude-only name whose paragraph doesn't say whose it is, and a skill whose opening line differs from the shared one. The
+  README says how to install the skills in Codex, Copilot, Cursor, Gemini CLI, Antigravity and opencode.
+- `coding`'s `windows-and-linux`: one program or script for both systems, at home and at work. File names and folders, line
+  endings, secret stores, scheduled runs, Windows editions, no administrator rights, and tools free only for personal use.
+- `agent-engineering`'s `skills-across-tools`: where each AI tool looks for a skill and what it shows its model, one folder for all
+  of them, and how to test a skill with another maker's model.
+- Research prompts R61 to R68, on what AI use costs, data from shop machines, automating Microsoft 365, how many people a web
+  tool holds, shipping Linux programs, keeping a fork, Windows and Linux side by side, and one set of skills for every AI tool.
+
+### Changed
+
+- Each skill's opening line says "open the module file" and "read it", in place of naming Claude's Read tool.
+- `coding`, `git-workflows`, `operations`, `performance`, `testing`, `user-experience` and `house-style` say how their commands and
+  results differ between Windows and Linux, and `operations` and `user-experience` between a home PC and a company's.
+- `session-reports` covers ChatGPT, Codex, Copilot, Cursor and Gemini as well as Claude.
+
+### Fixed
+
+- `pdf-from-code`: LibreOffice's profile went to `/tmp`, a folder every user of a shared Linux PC can write to and Windows
+  doesn't have.
+
 ## [0.1.82] - 2026-12-27
 
 ### Added

@@ -3,12 +3,12 @@ name: testing
 description: "Tests: strategy, data, doubles, coverage, frameworks, checks that can fail, oracles, screenshots, flaky and agent-written tests, hardware, tests a person runs. Read it before writing or fixing tests, if wrong output passes, or for questions on tests."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-26"
+  reviewed: "2026-12-27"
 ---
 
 # Testing
 
-**This page is an index. Before you answer, use the Read tool on the module file below that fits the request** (`references/<module>.md`, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
+**This page is an index. Before you answer, open the module file below that fits the request and read it** (`references/<module>.md` in this skill's folder, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
 
 How to make a test, a CI gate or a grader worth trusting: one that can fail, checks against
 something that didn't produce the output, and is scored by what it misses. It comes from audits
@@ -39,6 +39,8 @@ the one that fits before answering.
    folder in the first command, and run the rest from inside it: `~/Downloads/output-<test>` on Linux and
    macOS, `$HOME\Downloads\output-<test>` in PowerShell. A tool with its own default folder gets this
    one as an option. End by naming the one file to send back, and say the folder can then be deleted.
+8. **A pass on one system says nothing about another.** Run on Windows and on Linux where the program
+   is for both, and name in the result which ones ran.
 
 ## Modules
 

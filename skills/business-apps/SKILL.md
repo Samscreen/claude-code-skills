@@ -3,12 +3,12 @@ name: business-apps
 description: "Word, Excel, PDF, Google Sheets, Epicor Kinetic, SOLIDWORKS: .dotx templates, .xlsx formulas, Apps Script, BPMs, BAQs, REST, revisions, methods, DMT loads, travelers, job costs, macros, DXF. Read it before such work, and before any question about it."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-26"
+  reviewed: "2026-12-27"
 ---
 
 # Business apps
 
-**This page is an index. Before you answer, use the Read tool on the module file below that fits the request** (`references/<module>.md`, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
+**This page is an index. Before you answer, open the module file below that fits the request and read it** (`references/<module>.md` in this skill's folder, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
 
 Code that produces, fills or extends what a business runs on: Word documents from templates, Excel
 workbooks written and read from code or built by hand, Power Query and the data model behind Power

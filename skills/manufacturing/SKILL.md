@@ -8,7 +8,7 @@ metadata:
 
 # Manufacturing
 
-**This page is an index. Before you answer, use the Read tool on the module file below that fits the request** (`references/<module>.md`, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
+**This page is an index. Before you answer, open the module file below that fits the request and read it** (`references/<module>.md` in this skill's folder, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
 
 Load this for the engineering side of making metal parts: what a shop, a drawing, a weld
 procedure, a mill certificate, a nesting program or an ERP screen calls a thing, what that

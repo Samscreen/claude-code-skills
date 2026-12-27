@@ -1,0 +1,9 @@
+[
+  {"query": "Will this skill work in Codex and Gemini CLI too, or only in Claude Code?", "should_trigger": true},
+  {"query": "Where do I put a skill so Copilot, Cursor and Antigravity all pick it up?", "should_trigger": true},
+  {"query": "How do I make our skills LLM agnostic?", "should_trigger": true},
+  {"query": "Codex doesn't seem to notice my skill unless I name it. Why?", "should_trigger": true},
+  {"query": "I run a local model through opencode. Can it use the skills I wrote for Claude?", "should_trigger": true},
+  {"query": "Write me a skill for formatting our sales reports.", "should_trigger": false},
+  {"query": "Which AI model should we use for summarizing contracts?", "should_trigger": false}
+]

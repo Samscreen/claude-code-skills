@@ -88,6 +88,8 @@ the agent on your laptop.
 
 ### Hooks that hold
 
+Claude Code's form, in `.claude/settings.json`:
+
 ```json
 {
   "hooks": {

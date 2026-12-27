@@ -8,7 +8,7 @@ metadata:
 
 # Linux gaming
 
-**This page is an index. Before you answer, use the Read tool on the module file below that fits the request** (`references/<module>.md`, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
+**This page is an index. Before you answer, open the module file below that fits the request and read it** (`references/<module>.md` in this skill's folder, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
 
 Running Windows games on Linux, on a desktop or a handheld PC: Steam's Proton and the community
 GE-Proton, choosing a version for one game, what ProtonDB and Steam Deck ratings measure,

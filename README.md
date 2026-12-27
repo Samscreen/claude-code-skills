@@ -1,8 +1,9 @@
 # claude-code-skills
 
-The owner's master reference for Claude Code, for Claude skills, and for coding practice in
-general: installable skills for setting up, auditing and keeping repositories current, the
-checks behind them, and the research they rest on.
+The owner's master reference for AI coding agents, their skills, and coding practice in general:
+installable skills for setting up, auditing and keeping repositories current, the checks behind
+them, and the research they rest on. The skills use the open Agent Skills format, so they work in
+Claude and in [other AI tools](#in-other-ai-tools), for Windows 11 and Linux, at home and at work.
 
 Anyone may install, test or improve it. [CONTRIBUTING.md](CONTRIBUTING.md) says what the skills
 can and can't do, how to try them on purpose, how to report a problem, and how to send a change.
@@ -38,6 +39,34 @@ On claude.ai, add this repository as a personal plugin marketplace, turn on Sync
 automatically, and install the plugins. The sync reads this repository's `main` branch, not
 its releases, so a change reaches the account at the next sync after it merges. That was seen
 on 2026-10-26, when `coding` loaded on claude.ai before any release carried it.
+
+### In other AI tools
+
+Codex, GitHub Copilot, Cursor, Gemini CLI, Antigravity and opencode all read skills from
+`.agents/skills` in your home folder (each one's documentation, read 2026-12-27). Download the latest
+release's [`skills.zip`](https://github.com/Samscreen/claude-code-skills/releases/latest/download/skills.zip)
+to `Downloads`, then unpack it there. On Linux:
+
+```bash
+mkdir -p ~/.agents/skills && unzip -o ~/Downloads/skills.zip -x release.json -d ~/.agents/skills
+```
+
+On Windows, in PowerShell:
+
+```powershell
+New-Item -ItemType Directory -Force "$HOME\.agents\skills" | Out-Null
+Expand-Archive -Force "$HOME\Downloads\skills.zip" "$HOME\.agents\skills"
+```
+
+Nothing updates this copy for you: run it again for a newer release. A skill dropped from a release
+stays until you delete its folder. Start the tool again and ask it to list its skills. Two tools need more:
+
+- **Codex** shows its model each skill's name and no description, so it may not pick one by itself. Name
+  the skill, or add `omit_skill_descriptions = false` under `[features]` in `~/.codex/config.toml`.
+- **A chat app with no skills:** attach a skill's `SKILL.md` and the module that fits the question.
+
+Codex, Gemini CLI, Copilot's command line and opencode each listed all 20 skills this way on
+2026-12-27, on Linux. The commands for Windows haven't been run on Windows.
 
 ### For an organization
 
@@ -78,8 +107,8 @@ loads in Claude Code as `<name>@synced`, beside a copy from the marketplace.
 
 ## Usage
 
-Once the plugins are installed, ask the way you normally would. Claude loads a skill when a request
-matches what it's for, in Claude Code and on claude.ai. Some requests that load one:
+Once the plugins are installed, ask the way you normally would. Your AI tool loads a skill when a
+request matches what it's for. Some requests that load one:
 
 - "Audit this repository before I release it."
 - "This page takes four seconds to load. Why?"
@@ -87,12 +116,12 @@ matches what it's for, in Claude Code and on claude.ai. Some requests that load 
 - "What preheat do I need to weld 1/2 inch AR400 to A36?"
 - "Is this vendor's claim true?"
 
-If an answer is wrong, tell Claude so in the same chat: every skill says how it should check itself
+If an answer is wrong, say so in the same chat: every skill says how it should check itself
 and draft a report for you.
 
 To start another repository, attach the latest release's
 [`KICKSTART.md`](https://github.com/Samscreen/claude-code-skills/releases/latest/download/KICKSTART.md)
-to a Claude Code session in that repository, with no message. It reads the repository, asks
+to a Claude Code session in that repository, or another coding agent's, with no message. It reads the repository, asks
 only what it can't find out, and stops twice for answers before it changes anything. It also
 reads the repository's GitHub settings, and lists each one to change with where it is. The
 same release's `ruleset-default-branch.json` and `ruleset-release-tags.json` import under
@@ -126,7 +155,7 @@ To check another repository's prose against the house style, follow the house-st
 | [`linux-gaming`](skills/linux-gaming/SKILL.md) | `personal` | Windows games on Linux: Proton, anti-cheat, Bazzite, handheld PCs and fixes for common problems |
 | [`optical-discs`](skills/optical-discs/SKILL.md) | `personal` | CDs, DVDs, Blu-rays and their drives, chiefly on Linux: ripping and proving it, rescuing, writing, and what a drive really does |
 
-Each skill is made of modules, one for each subject, and Claude reads only the ones a request
+Each skill is made of modules, one for each subject, and the AI reads only the ones a request
 needs. A skill's own page, linked above, lists its modules. [ROADMAP.md](ROADMAP.md) lists every skill and
 module, shipped or planned, and [CHANGELOG.md](CHANGELOG.md) says what each release changed. Each
 new one passes the review in [docs/authoring-a-skill.md](docs/authoring-a-skill.md).

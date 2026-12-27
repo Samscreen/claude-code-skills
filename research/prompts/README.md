@@ -97,6 +97,14 @@ How to save a report and send it back is in [Taking in a result](../README.md#ta
 | R58 | 2 | [R58-what-a-windows-program-costs.md](R58-what-a-windows-program-costs.md) | What a Windows program costs in start-up, memory, idle use and size: what R55 didn't reach | windows-program-cost | [2026-12-27](../runs/2026-12-27-R58-what-a-windows-program-costs.md) |
 | R59 | 2 | [R59-fast-web-pages-and-less-traffic.md](R59-fast-web-pages-and-less-traffic.md) | Fast web pages, and sending less over the network | web-speed | [2026-12-27](../runs/2026-12-27-R59-fast-web-pages-and-less-traffic.md) |
 | R60 | 2 | [R60-proving-optimized-code.md](R60-proving-optimized-code.md) | Proving optimized code right, and keeping it maintainable: what R56 didn't reach | proving-fast-code | [2026-12-27](../runs/2026-12-27-R60-proving-optimized-code.md) |
+| R61 | 1 | [R61-what-ai-use-costs.md](R61-what-ai-use-costs.md) | What AI use costs, and how to cut it without losing quality | ai-running-costs | not run |
+| R62 | 1 | [R62-data-from-shop-machines.md](R62-data-from-shop-machines.md) | Getting data off shop machines: run time, starts, faults and alarms | machine-data | not run |
+| R63 | 2 | [R63-automating-microsoft-365.md](R63-automating-microsoft-365.md) | Automating Microsoft 365: Power Automate, Graph, SharePoint and Outlook | microsoft-365-automation | not run |
+| R64 | 2 | [R64-how-many-people-a-web-tool-holds.md](R64-how-many-people-a-web-tool-holds.md) | How many people a web tool can serve at once | load-testing | not run |
+| R65 | 2 | [R65-shipping-linux-programs.md](R65-shipping-linux-programs.md) | Shipping a desktop program on Linux | linux-app-shipping | not run |
+| R66 | 2 | [R66-keeping-a-fork.md](R66-keeping-a-fork.md) | Keeping a fork that lasts | keeping-a-fork | not run |
+| R67 | 1 | [R67-windows-and-linux-side-by-side.md](R67-windows-and-linux-side-by-side.md) | Windows 11 and Linux side by side, at home and at work | mixed-windows-linux | not run |
+| R68 | 1 | [R68-one-set-of-skills-for-every-ai-tool.md](R68-one-set-of-skills-for-every-ai-tool.md) | One set of skills and rules for every AI tool | skills-across-tools, agent-context-files | not run |
 
 Four topics were researched in the building session, before these prompts, so none has a prompt
 here. Their results are filed with the rest:

@@ -1,6 +1,6 @@
 # Dependency map
 
-What `claude-code-skills` 0.1.82 is built from, runs on and relies on: the
+What `claude-code-skills` 0.1.83 is built from, runs on and relies on: the
 plugins it ships, the languages it's written in, its runtimes and tools, every package
 at its exact version, the GitHub Actions it pins, the services it uses, and the sources
 its skills' facts cite.
@@ -16,34 +16,34 @@ freshness run and the release workflow both run it.
 
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
-| `standards` | 0.1.82 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
-| `engineering` | 0.1.82 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-26 |
-| `engineering` | 0.1.82 | Apache-2.0 | `architecture` | reviewed 2026-12-24 |
-| `engineering` | 0.1.82 | Apache-2.0 | `business-apps` | reviewed 2026-12-26 |
-| `engineering` | 0.1.82 | Apache-2.0 | `coding` | reviewed 2026-12-27 |
-| `engineering` | 0.1.82 | Apache-2.0 | `performance` | reviewed 2026-12-27 |
-| `engineering` | 0.1.82 | Apache-2.0 | `data` | reviewed 2026-12-26 |
-| `engineering` | 0.1.82 | Apache-2.0 | `git-workflows` | reviewed 2026-12-26 |
-| `engineering` | 0.1.82 | Apache-2.0 | `house-style` | reviewed 2026-12-26 |
-| `engineering` | 0.1.82 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
-| `engineering` | 0.1.82 | Apache-2.0 | `manufacturing` | reviewed 2026-12-26 |
-| `engineering` | 0.1.82 | Apache-2.0 | `operations` | reviewed 2026-12-26 |
-| `engineering` | 0.1.82 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-26 |
-| `engineering` | 0.1.82 | Apache-2.0 | `research-and-decisions` | reviewed 2026-12-26 |
-| `engineering` | 0.1.82 | Apache-2.0 | `security` | reviewed 2026-12-26 |
-| `engineering` | 0.1.82 | Apache-2.0 | `testing` | reviewed 2026-12-26 |
-| `engineering` | 0.1.82 | Apache-2.0 | `user-experience` | reviewed 2026-12-26 |
-| `engineering` | 0.1.82 | Apache-2.0 | `visual-design` | reviewed 2026-12-26 |
-| `personal` | 0.1.82 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
-| `personal` | 0.1.82 | Apache-2.0 | `optical-discs` | reviewed 2026-12-26 |
+| `standards` | 0.1.83 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.52.3 |
+| `engineering` | 0.1.83 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-27 |
+| `engineering` | 0.1.83 | Apache-2.0 | `architecture` | reviewed 2026-12-24 |
+| `engineering` | 0.1.83 | Apache-2.0 | `business-apps` | reviewed 2026-12-27 |
+| `engineering` | 0.1.83 | Apache-2.0 | `coding` | reviewed 2026-12-27 |
+| `engineering` | 0.1.83 | Apache-2.0 | `performance` | reviewed 2026-12-27 |
+| `engineering` | 0.1.83 | Apache-2.0 | `data` | reviewed 2026-12-26 |
+| `engineering` | 0.1.83 | Apache-2.0 | `git-workflows` | reviewed 2026-12-27 |
+| `engineering` | 0.1.83 | Apache-2.0 | `house-style` | reviewed 2026-12-27 |
+| `engineering` | 0.1.83 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
+| `engineering` | 0.1.83 | Apache-2.0 | `manufacturing` | reviewed 2026-12-26 |
+| `engineering` | 0.1.83 | Apache-2.0 | `operations` | reviewed 2026-12-27 |
+| `engineering` | 0.1.83 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-26 |
+| `engineering` | 0.1.83 | Apache-2.0 | `research-and-decisions` | reviewed 2026-12-26 |
+| `engineering` | 0.1.83 | Apache-2.0 | `security` | reviewed 2026-12-26 |
+| `engineering` | 0.1.83 | Apache-2.0 | `testing` | reviewed 2026-12-27 |
+| `engineering` | 0.1.83 | Apache-2.0 | `user-experience` | reviewed 2026-12-27 |
+| `engineering` | 0.1.83 | Apache-2.0 | `visual-design` | reviewed 2026-12-26 |
+| `personal` | 0.1.83 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
+| `personal` | 0.1.83 | Apache-2.0 | `optical-discs` | reviewed 2026-12-26 |
 
 ## Languages
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 484 |
-| JSON | 221 |
-| Python | 74 |
+| Markdown | 494 |
+| JSON | 223 |
+| Python | 76 |
 | YAML | 26 |
 | Shell | 4 |
 | TOML | 2 |
@@ -139,16 +139,18 @@ again.
 | `agent-engineering` | code.claude.com | 41 |
 | `agent-engineering` | arxiv.org | 24 |
 | `agent-engineering` | raw.githubusercontent.com | 12 |
+| `agent-engineering` | developers.openai.com | 8 |
 | `agent-engineering` | platform.claude.com | 7 |
-| `agent-engineering` | developers.openai.com | 6 |
-| `agent-engineering` | agentskills.io | 5 |
+| `agent-engineering` | agentskills.io | 6 |
+| `agent-engineering` | cursor.com | 5 |
 | `agent-engineering` | cveawg.mitre.org | 5 |
 | `agent-engineering` | ai.google.dev | 4 |
-| `agent-engineering` | cursor.com | 4 |
+| `agent-engineering` | docs.github.com | 4 |
 | `agent-engineering` | docs.langchain.com | 4 |
 | `agent-engineering` | huggingface.co | 4 |
-| `agent-engineering` | docs.github.com | 3 |
+| `agent-engineering` | antigravity.google | 3 |
 | `agent-engineering` | docs.coderabbit.ai | 2 |
+| `agent-engineering` | geminicli.com | 2 |
 | `agent-engineering` | openai.com | 2 |
 | `agent-engineering` | agents.md | 1 |
 | `agent-engineering` | ai.meta.com | 1 |
@@ -159,7 +161,6 @@ again.
 | `agent-engineering` | docs.pact.io | 1 |
 | `agent-engineering` | docs.vllm.ai | 1 |
 | `agent-engineering` | ffmpeg.org | 1 |
-| `agent-engineering` | geminicli.com | 1 |
 | `agent-engineering` | git-scm.com | 1 |
 | `agent-engineering` | github.blog | 1 |
 | `agent-engineering` | github.com | 1 |
@@ -170,6 +171,7 @@ again.
 | `agent-engineering` | mistral.ai | 1 |
 | `agent-engineering` | oasdiff.com | 1 |
 | `agent-engineering` | openai.github.io | 1 |
+| `agent-engineering` | opencode.ai | 1 |
 | `agent-engineering` | pyav.basswood.io | 1 |
 | `agent-engineering` | pypi.org | 1 |
 | `agent-engineering` | simonwillison.net | 1 |
@@ -262,9 +264,9 @@ again.
 | `business-apps` | typst.app | 1 |
 | `business-apps` | workspaceupdates.googleblog.com | 1 |
 | `business-apps` | www.microsoft.com | 1 |
-| `coding` | learn.microsoft.com | 159 |
+| `coding` | learn.microsoft.com | 167 |
 | `coding` | raw.githubusercontent.com | 85 |
-| `coding` | docs.python.org | 44 |
+| `coding` | docs.python.org | 47 |
 | `coding` | developer.mozilla.org | 31 |
 | `coding` | go.dev | 25 |
 | `coding` | www.w3.org | 21 |
@@ -304,6 +306,7 @@ again.
 | `coding` | crates.io | 4 |
 | `coding` | docs.pypi.org | 4 |
 | `coding` | dotnet.microsoft.com | 4 |
+| `coding` | git-scm.com | 4 |
 | `coding` | mypy.readthedocs.io | 4 |
 | `coding` | typescript-eslint.io | 4 |
 | `coding` | www.iana.org | 4 |
@@ -315,7 +318,6 @@ again.
 | `coding` | docs.rs | 3 |
 | `coding` | docs.spring.io | 3 |
 | `coding` | eslint.org | 3 |
-| `coding` | git-scm.com | 3 |
 | `coding` | gitlab.com | 3 |
 | `coding` | peps.python.org | 3 |
 | `coding` | pydantic.dev | 3 |
@@ -346,7 +348,10 @@ again.
 | `coding` | requests.readthedocs.io | 2 |
 | `coding` | rubyonrails.org | 2 |
 | `coding` | setuptools.pypa.io | 2 |
+| `coding` | specifications.freedesktop.org | 2 |
+| `coding` | support.microsoft.com | 2 |
 | `coding` | www.cisa.gov | 2 |
+| `coding` | www.freedesktop.org | 2 |
 | `coding` | www.gitclear.com | 2 |
 | `coding` | www.open-std.org | 2 |
 | `coding` | www.shellcheck.net | 2 |
@@ -375,6 +380,7 @@ again.
 | `coding` | discovery.ucl.ac.uk | 1 |
 | `coding` | docs.basedpyright.com | 1 |
 | `coding` | docs.conan.io | 1 |
+| `coding` | docs.docker.com | 1 |
 | `coding` | docs.firegiant.com | 1 |
 | `coding` | docs.github.com | 1 |
 | `coding` | docs.gradle.org | 1 |
@@ -401,6 +407,7 @@ again.
 | `coding` | jquery.com | 1 |
 | `coding` | json-schema.org | 1 |
 | `coding` | junit.org | 1 |
+| `coding` | keyring.readthedocs.io | 1 |
 | `coding` | laravel.com | 1 |
 | `coding` | libcheck.github.io | 1 |
 | `coding` | libcxx.llvm.org | 1 |
@@ -428,11 +435,9 @@ again.
 | `coding` | services.nvd.nist.gov | 1 |
 | `coding` | signoz.io | 1 |
 | `coding` | sorbet.org | 1 |
-| `coding` | specifications.freedesktop.org | 1 |
 | `coding` | src.fedoraproject.org | 1 |
 | `coding` | starlette.dev | 1 |
 | `coding` | support.apple.com | 1 |
-| `coding` | support.microsoft.com | 1 |
 | `coding` | symfony.com | 1 |
 | `coding` | tailwindcss.com | 1 |
 | `coding` | tc39.es | 1 |
@@ -447,7 +452,6 @@ again.
 | `coding` | www.brendangregg.com | 1 |
 | `coding` | www.cnil.fr | 1 |
 | `coding` | www.edpb.europa.eu | 1 |
-| `coding` | www.freedesktop.org | 1 |
 | `coding` | www.htmhell.dev | 1 |
 | `coding` | www.kernel.org | 1 |
 | `coding` | www.nuget.org | 1 |

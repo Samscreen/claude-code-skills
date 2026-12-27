@@ -26,8 +26,8 @@ standard's *4. Agent configuration* rates installed skills in an audit.
 4. **Keep `SKILL.md` a router, with modules one level deep** (fact `sb-spec-disclosure`). It
    holds what applies everywhere and a table of which module to read for which request; each
    module stands alone and sends the reader to no other file.
-5. **Open the router with what it is:** "This page is an index. Before you answer, use the Read
-   tool on the module file below that fits the request." Its rules summarize the modules.
+5. **Open the router with what it is:** "This page is an index. Before you answer, open the
+   module file below that fits the request and read it." Its rules summarize the modules.
 6. **Every fact that can go stale carries its source, a quote, the date checked and a date to
    check again,** and the text names it by an ID instead of restating it.
 7. **Every code example runs** under its language's own tool in CI; one wrong on purpose is
@@ -69,7 +69,7 @@ standard's *4. Agent configuration* rates installed skills in an audit.
 |---|---|
 | The skill didn't load | Description: name the situation, and questions as well as tasks |
 | It loaded for a near miss | Description: say what it covers, and name the neighbor |
-| It answered from the router | Router: open by calling itself an index, naming the Read tool |
+| It answered from the router | Router: open by calling itself an index, and say to open the module file |
 | It read the wrong module | Router: the table row's request words |
 | Same score with and without | Content: cut what the model knows, add what it got wrong |
 
@@ -81,6 +81,7 @@ standard's *4. Agent configuration* rates installed skills in an audit.
   lockfile (fact `sb-plugin-copy`). Run `claude plugin validate`, which passes a missing path
   (fact `sb-validate-path`), then install as a colleague would, from a new home folder, and
   measure the copy.
+- **Other tools,** Codex, Copilot, Cursor, Gemini CLI and Antigravity: `skills-across-tools`.
 - **A claude.ai upload:** a ZIP whose root is the skill's folder, on an account with code
   execution on (fact `sb-upload-zip`).
 
@@ -92,12 +93,10 @@ standard's *4. Agent configuration* rates installed skills in an audit.
   other (fact `sb-trigger-runs`).
 - **A router whose rules answer the question.** In trigger reruns here on 2026-11-11, two of
   four misses answered from the right skill's summary rules without reading a module.
-- **Asking a model to write a skill from what it already knows.** It writes generic advice;
-  feed it your own material (fact `sb-real-expertise`).
-- **Facts with no source, and examples never run.** None of the older skills rebuilt here had
-  either, so nothing was copied from them.
-- **Rules in capitals instead of reasons.** A reason lets the model handle the case the rule
-  missed.
+- **Asking a model to write a skill from what it knows.** It writes generic advice; feed it
+  yours (fact `sb-real-expertise`).
+- **Facts with no source, and examples never run.** None of the older skills rebuilt here had either.
+- **Rules in capitals instead of reasons.** A reason covers the case the rule missed.
 
 ## Audit
 
@@ -122,8 +121,7 @@ Severity uses the standard's status words.
 ### Starting from a failure
 
 **Why.** A skill that restates what the model knows costs context on every load and changes no
-result (fact `sb-evals-first`). **Cost:** a session of plain prompting, its failures written
-down. **Choose differently** for a skill that only packages a script or a template.
+result (fact `sb-evals-first`). **Cost:** a session of plain prompting. **Choose differently** for a skill that only packages a script or a template.
 
 ### The description
 

@@ -3,6 +3,8 @@ from pathlib import Path
 
 import pytest
 
+from skillcheck.core import any_agent
+
 DEFAULT_DESCRIPTION = "A fixture skill for tests. Use when testing."
 DEFAULT_FRONTMATTER = "name: {name}\ndescription: " + DEFAULT_DESCRIPTION + "\n"
 RATIONALE_LINK = "\nWhy: [the reasons](references/why.md).\n"
@@ -90,6 +92,7 @@ class RepoBuilder:
         skill_dir = self.skill_file(
             directory,
             f"---\n{DEFAULT_FRONTMATTER.format(name=directory)}---\n\n# Title\n\n"
+            f"{any_agent.INDEX}\n\n"
             f"## Modules\n\n| Module | Read it for |\n|---|---|\n{rows}{REPORTING}",
         )
         (skill_dir / "references").mkdir()

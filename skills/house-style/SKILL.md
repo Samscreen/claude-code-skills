@@ -3,17 +3,17 @@ name: house-style
 description: "Prose and Markdown in one house style: the answer first, plain words, facts with sources, American spelling; ships a Vale style. Read it before writing a README, docs, records, changelogs, pull requests or reports, and before any question on style."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-26"
+  reviewed: "2026-12-27"
 ---
 
 # House style
 
-**This page is an index. Before you answer, use the Read tool on the module file below that fits the request** (`references/<module>.md`, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
+**This page is an index. Before you answer, open the module file below that fits the request and read it** (`references/<module>.md` in this skill's folder, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
 
 One style for everything written in the owner's repositories: documentation, records, pull
 requests, commit bodies and reports. It should be recognizable because it's plain, exact and
-checked, not because of whose it is. In Claude Code, apply it as you write. On claude.ai, apply
-it to the text you hand back.
+checked, not because of whose it is. Apply it as you write, in files
+and in the text you hand back.
 
 ## What applies to every module
 
@@ -64,7 +64,8 @@ it to the text you hand back.
   what writes it.
 
 HouseStyle, a Vale style shipped in [assets/vale/HouseStyle/](assets/vale/HouseStyle/.vale.ini),
-checks rules 3, 8 and 12, and skips words in double quotes. A markdownlint configuration in
+checks rules 3, 8 and 12, and skips words in double quotes. It runs on Windows and Linux; a `sh`
+block here runs on Windows in Git Bash, which comes with Git for Windows. A markdownlint configuration in
 [assets/markdownlint/](assets/markdownlint/.markdownlint.jsonc) checks a file's structure, and the
 `markdown-linting` module says which rules that covers. The rest are for review.
 

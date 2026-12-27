@@ -3,12 +3,12 @@ name: user-experience
 description: "How a desktop, web or command-line program behaves: layout, forms, tables, wording, shortcuts, dialogs, settings, help, release notes, crash reports, feedback. Read it before building or testing an interface, and before any question on one."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-26"
+  reviewed: "2026-12-27"
 ---
 
 # User experience
 
-**This page is an index. Before you answer, use the Read tool on the module file below that fits the request** (`references/<module>.md`, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
+**This page is an index. Before you answer, open the module file below that fits the request and read it** (`references/<module>.md` in this skill's folder, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
 
 How a program behaves for the person using it: what a current interface on its platform is
 built from, whether its status is current, whether its windows and dialogs appear when they
@@ -41,6 +41,8 @@ the one that fits before answering.
    finds candidates; it can't show timing, stacking or focus.
 7. **Easy to use comes first, with help where people need it.** How to build that help is
    `user-help`'s; read it for any question on labels, hints, tooltips, onboarding or help files.
+8. **Try it on every system and kind of PC it's for:** Windows 11 and each Linux desktop it names, at 100%
+   and 150% scaling, and as a user with no administrator rights, as many are at work.
 
 ## Modules
 

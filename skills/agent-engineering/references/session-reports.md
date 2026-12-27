@@ -4,8 +4,9 @@ Read this when someone asks a session for a "session report", or asks it who it 
 or conversation it is, or which skills, plugins and versions it can use.
 
 A session report is one copy-and-paste block that identifies an AI session and every skill set it
-can use, in the same order and with the same labels whatever the surface: a claude.ai chat, a
-Claude Code session in the cloud or on a desktop, or an agent run by an SDK. People paste these
+can use, in the same order and with the same labels whatever the surface: a chat on
+claude.ai, ChatGPT or Gemini, a coding agent such as Claude Code, Codex, Copilot or Cursor in the
+cloud or on a desktop, or an agent run by an SDK. People paste these
 into issues, pull requests and other sessions, so two reports of the same setup must read the
 same. Handoffs between sessions in a review loop are `review-loops`'; writing the skills
 themselves is `skill-builder`'s.
@@ -47,7 +48,7 @@ themselves is `skill-builder`'s.
 Report time:   2026-12-09 03:00 UTC
 Session:       <title>, <session link>
 Session ID:    <ID>, started <UTC time>
-Surface:       <claude.ai chat | Claude Code cloud | Claude Code desktop | SDK agent>
+Surface:       <product, and chat | cloud | desktop | editor | SDK agent>
 Model:         <model ID> (configured); <model ID> (last served)
 Harness:       <product and version, with the command it came from>
 Repository:    <owner/name> @ <branch>, head <full SHA> | none
@@ -138,6 +139,9 @@ Where each value comes from:
 | Installed skill manifests | The manifest file in the skills folder that installed them | The same |
 | What loaded | `/skills`, which leaves out bundled skills (fact `report-skills-command`) | The skills offered in the session |
 | Platform skills | The synced skills' manifest | The same |
+
+In another tool, read the same lines from its own version command, model picker and list of skills,
+and write `unknown (` and why `)` for a line it has no answer to. Never fill one in from this table.
 
 ### Sets named by source
 
