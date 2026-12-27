@@ -58,10 +58,10 @@ or later and an administrator prompt. Look up any build missing here on Microsof
 | Anything else | Controllers | Nothing, and log it |
 
 - **A firewall doesn't see traffic inside one VLAN.** Turn on port isolation at the switch, or one
-  infected controller reaches the rest.
+  infected PC reaches the rest.
 - **Leave the machine's inner network alone.** A second port often runs to its drives.
 - Connections start from the machine side (fact `sfn-ncsc`). Add a license server or production
-  counting one rule at a time.
+  counting (`machine-data`) one rule at a time.
 
 ### Getting programs to the machine
 

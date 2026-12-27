@@ -1,0 +1,42 @@
+[
+  {
+    "query": "Our AI bill tripled last month. How do I find out what's eating it?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is a $100 Claude plan cheaper than paying for the API if I use it three days a week?",
+    "should_trigger": true
+  },
+  {
+    "query": "I keep hitting my weekly Codex limit by Wednesday. How do I make it last?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I put a hard spending limit on a script that calls the Gemini API every night?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our prompt cache hit rate is near zero. What are we doing wrong?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should we run a local model or use a hosted one for customer contracts?",
+    "should_trigger": false,
+    "note": "model-choice"
+  },
+  {
+    "query": "Write the loop that lets our agent call a tool, fix a bad answer and give up after ten steps.",
+    "should_trigger": false,
+    "note": "agent-harness"
+  },
+  {
+    "query": "Our AGENTS.md is 600 lines. What should we cut?",
+    "should_trigger": false,
+    "note": "agent-context-files"
+  },
+  {
+    "query": "How do two AI sessions review each other's work without going around in circles?",
+    "should_trigger": false,
+    "note": "review-loops"
+  }
+]

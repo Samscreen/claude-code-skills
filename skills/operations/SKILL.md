@@ -1,6 +1,6 @@
 ---
 name: operations
-description: "Windows Server, Active Directory, Microsoft 365, email, payment fraud, in-house web tools, shop machines, outages, 911, Linux, Docker, Kubernetes, AWS, Azure, Terraform, networks, backups, leavers, logs. Read it before work or a question on any."
+description: "Windows Server, Active Directory, Microsoft 365, email, payment fraud, web tools, shop machines, outages, 911, Linux, dual boot, Docker, Kubernetes, AWS, Azure, Terraform, networks, backups, leavers, logs. Read it before work or a question on any."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-27"
@@ -57,9 +57,11 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`people-leaving`](references/people-leaving.md) | When a person leaves: the order for disabling accounts across Active Directory and Entra ID, how long each step takes, what stays signed in, their mailbox, files and devices, and a leaver who was the administrator |
 | [`backup-and-recovery`](references/backup-and-recovery.md) | Backups that restore: a copy out of an attacker's reach, what to back up in Microsoft 365, Active Directory and SQL Server, restore tests, recovery targets, and the first day of ransomware |
 | [`linux`](references/linux.md) | Linux hosts across distributions: support windows, troubleshooting in order, systemd units and the journal, updates, SSH and sudo, SELinux and AppArmor, disk full, time sync, and backups |
+| [`mixed-windows-linux`](references/mixed-windows-linux.md) | Windows 11 and Linux side by side: dual boot, BitLocker's recovery key, the 2026 Secure Boot certificates, Fast Startup and NTFS, clocks, WSL, Windows in a virtual machine, and sharing files, screens and printers between PCs |
 | [`docker-containers`](references/docker-containers.md) | Dockerfiles, Compose files and images: multi-stage builds, pinned bases, no secrets in layers, non-root and read-only containers, health checks, registries, signing and scanning, and debugging |
 | [`networking-security`](references/networking-security.md) | Networks for an office or home: default-deny firewalls applied safely, VLAN segmentation, IDS, WireGuard and other VPNs, WPA3 Wi-Fi, encrypted DNS, exposing services, and packet capture |
 | [`shop-floor-network`](references/shop-floor-network.md) | Machine controllers and cutting-table PCs on old Windows: when each edition ends, their own network, getting programs to them without USB or SMBv1, vendor remote access, backups that restore, and 911 on shop phones |
+| [`machine-data`](references/machine-data.md) | Getting run time, starts, faults and part counts off shop machines: MTConnect, OPC UA, Haas, Hypertherm, Siemens and Fanuc interfaces, or a sensor and who may fit it; a collector that records restarts and gaps, storing raw readings, and measuring machines, not people |
 | [`staying-up`](references/staying-up.md) | Working through an outage: a paper sheet for each, a second internet line and what its failover really checks, UPS sizing and shutdown, generators, a cloud vendor that's down, testing the plan, and a customer's security questionnaire |
 | [`business-phones`](references/business-phones.md) | Office and shop phones: who owes what under Kari's Law and RAY BAUM's Act, the location 911 receives, Teams phones, calls with no power or internet, a copper line being withdrawn, and moving a fire alarm, elevator, burglar alarm or fax line |
 | [`log-analysis`](references/log-analysis.md) | Reading logs as evidence: Windows event logs and `.evtx` triage, crash dumps and blue screens, the systemd journal and kernel log, IIS, JSON and CSV logs, time zones and clock skew across hosts, and reporting findings |

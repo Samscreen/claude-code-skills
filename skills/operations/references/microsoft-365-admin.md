@@ -58,7 +58,7 @@ Conditional Access, Intune and Defender, so Premium is the usual choice once PCs
 | 7 | User consent to apps | Verified publishers and low-risk permissions at most; others ask | Any |
 | 8 | App registration by users | Off | Any |
 | 9 | SharePoint and OneDrive sharing | Existing guests, or guests who sign in; links default to *Specific people* | Any |
-| 10 | SMTP AUTH | Off for the organization, on only for a mailbox that needs it. Passwords for it go off by default from January 2027 (fact `eml-smtp-jan`), so move devices first | Any |
+| 10 | SMTP AUTH | Off, except for a mailbox that needs it. Passwords for it, and EWS, are ending in 2027 (facts `eml-smtp-jan`, `m3a-ews`): move devices first | Any |
 
 Settings 4 to 10 match SCuBA's policies, with its wording softened where a small company needs guest
 sharing. Before 5 and 10, read the sign-in log for a scanner or an old app that would stop.

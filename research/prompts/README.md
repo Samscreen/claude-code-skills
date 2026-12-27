@@ -97,14 +97,24 @@ How to save a report and send it back is in [Taking in a result](../README.md#ta
 | R58 | 2 | [R58-what-a-windows-program-costs.md](R58-what-a-windows-program-costs.md) | What a Windows program costs in start-up, memory, idle use and size: what R55 didn't reach | windows-program-cost | [2026-12-27](../runs/2026-12-27-R58-what-a-windows-program-costs.md) |
 | R59 | 2 | [R59-fast-web-pages-and-less-traffic.md](R59-fast-web-pages-and-less-traffic.md) | Fast web pages, and sending less over the network | web-speed | [2026-12-27](../runs/2026-12-27-R59-fast-web-pages-and-less-traffic.md) |
 | R60 | 2 | [R60-proving-optimized-code.md](R60-proving-optimized-code.md) | Proving optimized code right, and keeping it maintainable: what R56 didn't reach | proving-fast-code | [2026-12-27](../runs/2026-12-27-R60-proving-optimized-code.md) |
-| R61 | 1 | [R61-what-ai-use-costs.md](R61-what-ai-use-costs.md) | What AI use costs, and how to cut it without losing quality | ai-running-costs | not run |
-| R62 | 1 | [R62-data-from-shop-machines.md](R62-data-from-shop-machines.md) | Getting data off shop machines: run time, starts, faults and alarms | machine-data | not run |
-| R63 | 2 | [R63-automating-microsoft-365.md](R63-automating-microsoft-365.md) | Automating Microsoft 365: Power Automate, Graph, SharePoint and Outlook | microsoft-365-automation | not run |
-| R64 | 2 | [R64-how-many-people-a-web-tool-holds.md](R64-how-many-people-a-web-tool-holds.md) | How many people a web tool can serve at once | load-testing | not run |
-| R65 | 2 | [R65-shipping-linux-programs.md](R65-shipping-linux-programs.md) | Shipping a desktop program on Linux | linux-app-shipping | not run |
-| R66 | 2 | [R66-keeping-a-fork.md](R66-keeping-a-fork.md) | Keeping a fork that lasts | keeping-a-fork | not run |
-| R67 | 1 | [R67-windows-and-linux-side-by-side.md](R67-windows-and-linux-side-by-side.md) | Windows 11 and Linux side by side, at home and at work | mixed-windows-linux | not run |
-| R68 | 1 | [R68-one-set-of-skills-for-every-ai-tool.md](R68-one-set-of-skills-for-every-ai-tool.md) | One set of skills and rules for every AI tool | skills-across-tools, agent-context-files | not run |
+| R61 | 1 | [R61-what-ai-use-costs.md](R61-what-ai-use-costs.md) | What AI use costs, and how to cut it without losing quality | ai-running-costs | [2026-12-27](../runs/2026-12-27-R61-what-ai-use-costs.md) |
+| R62 | 1 | [R62-data-from-shop-machines.md](R62-data-from-shop-machines.md) | Getting data off shop machines: run time, starts, faults and alarms | machine-data | [2026-12-27](../runs/2026-12-27-R62-data-from-shop-machines.md) |
+| R62b | 1 | [R62b-more-machines-and-what-they-report.md](R62b-more-machines-and-what-they-report.md) | What each kind of shop machine reports, and reading the ones that don't: what R62 didn't reach | machine-data, and a second module | |
+| R63 | 2 | [R63-automating-microsoft-365.md](R63-automating-microsoft-365.md) | Automating Microsoft 365: Power Automate, Graph, SharePoint and Outlook | microsoft-365-automation | [2026-12-27](../runs/2026-12-27-R63-automating-microsoft-365.md) |
+| R64 | 2 | [R64-how-many-people-a-web-tool-holds.md](R64-how-many-people-a-web-tool-holds.md) | How many people a web tool can serve at once | load-testing | [2026-12-27](../runs/2026-12-27-R64-how-many-people-a-web-tool-holds.md) |
+| R65 | 2 | [R65-shipping-linux-programs.md](R65-shipping-linux-programs.md) | Shipping a desktop program on Linux | linux-app-shipping | [2026-12-27](../runs/2026-12-27-R65-shipping-linux-programs.md) |
+| R66 | 2 | [R66-keeping-a-fork.md](R66-keeping-a-fork.md) | Keeping a fork that lasts | keeping-a-fork | [2026-12-27](../runs/2026-12-27-R66-keeping-a-fork.md) |
+| R67 | 1 | [R67-windows-and-linux-side-by-side.md](R67-windows-and-linux-side-by-side.md) | Windows 11 and Linux side by side, at home and at work | mixed-windows-linux | [2026-12-27, questions 1 to 3](../runs/2026-12-27-R67a-windows-and-linux-side-by-side.md) |
+| R67b | 1 | [R67b-linux-pcs-at-work.md](R67b-linux-pcs-at-work.md) | Linux PCs in a company that runs on Microsoft, and doing the job on them: R67's questions 4 and 5 | linux-pcs-at-work | |
+| R67c | 1 | [R67c-one-set-of-habits-on-two-systems.md](R67c-one-set-of-habits-on-two-systems.md) | One set of habits on Windows 11 and Linux, and what R67's first run left open | mixed-windows-linux | |
+| R68 | 1 | [R68-one-set-of-skills-for-every-ai-tool.md](R68-one-set-of-skills-for-every-ai-tool.md) | One set of skills and rules for every AI tool | skills-across-tools, agent-context-files | [2026-12-27](../runs/2026-12-27-R68-one-set-of-skills-for-every-ai-tool.md) |
+| R69 | 1 | [R69-small-web-apps-in-python.md](R69-small-web-apps-in-python.md) | Building a small web app in Python that one person can look after | python-web-apps | |
+| R70 | 1 | [R70-desktop-apps-with-qt-for-python.md](R70-desktop-apps-with-qt-for-python.md) | Desktop programs with Qt for Python | qt-desktop-apps | |
+| R71 | 1 | [R71-work-instructions-people-follow.md](R71-work-instructions-people-follow.md) | Work instructions, and training from them | work-instructions | |
+| R72 | 1 | [R72-stock-remnants-and-material-planning.md](R72-stock-remnants-and-material-planning.md) | Stock, plate remnants and planning what to buy | stock-and-material-planning | |
+| R73 | 2 | [R73-from-a-spreadsheet-to-a-real-tool.md](R73-from-a-spreadsheet-to-a-real-tool.md) | From a request or a spreadsheet to a working tool | from-request-to-tool | |
+| R74 | 2 | [R74-taking-in-messy-files-and-pages.md](R74-taking-in-messy-files-and-pages.md) | Taking in data from people's files, PDFs and web pages | data-intake | |
+| R75 | 2 | [R75-numbers-from-small-samples.md](R75-numbers-from-small-samples.md) | Trusting numbers from small samples | small-data-statistics | |
 
 Four topics were researched in the building session, before these prompts, so none has a prompt
 here. Their results are filed with the rest:

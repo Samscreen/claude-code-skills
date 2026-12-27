@@ -1,0 +1,11 @@
+[
+  {"query": "About 60 people will use our in-house order tool from Monday. How do I find out whether one small server can take it?", "should_trigger": true},
+  {"query": "Write me a k6 script that finds the point where our intranet app starts to slow down, without knocking it over", "should_trigger": true},
+  {"query": "My load test says 99% of requests finish in 20 ms, but people swear the page hangs for seconds. What is the test missing?", "should_trigger": true},
+  {"query": "Everyone signs in at 8 in the morning and our web app crawls for a minute. How do I reproduce that on a test copy?", "should_trigger": true},
+  {"query": "Our FastAPI tool falls over at about 15 requests a second but the processor is nearly idle. What ran out?", "should_trigger": true},
+  {"query": "Is this function really faster after my change, or is it just noise between runs?", "should_trigger": false},
+  {"query": "Our job list page with 5,000 rows is slow to open on old PCs. How do I speed it up?", "should_trigger": false},
+  {"query": "How do I keep our small Python web app running as a service on a Windows machine after a restart?", "should_trigger": false},
+  {"query": "One supplier's API hangs sometimes and takes our whole server down with it. How do I contain that?", "should_trigger": false}
+]

@@ -1,6 +1,6 @@
 ---
 name: testing
-description: "Tests: strategy, data, doubles, coverage, frameworks, checks that can fail, oracles, screenshots, flaky and agent-written tests, hardware, tests a person runs. Read it before writing or fixing tests, if wrong output passes, or for questions on tests."
+description: "Tests: strategy, data, doubles, coverage, load tests, checks that can fail, oracles, screenshots, flaky and agent-written tests, hardware, tests a person runs. Read it before writing or fixing tests, if wrong output passes, or for questions on tests."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-27"
@@ -57,6 +57,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`agent-written-tests`](references/agent-written-tests.md) | Tests an AI coding agent writes, changes or runs: tests first and seen failing, the agent told not to touch them, test diffs reviewed as high risk, gaming by special-casing, holdout tests, a way for the agent to stop, and mutation-testing what it wrote |
 | [`acceptance-runs`](references/acceptance-runs.md) | Unattended acceptance runs on real hardware: a health check before the run, a device lost mid-run, rig failures told from product failures, retries, run tiers, the evidence a run keeps; fault injection for disk, memory and network faults on Linux, Windows and macOS |
 | [`test-strategy`](references/test-strategy.md) | Choosing what to test and how: the mix of unit, integration and end-to-end tests, test sizes, testing a command-line program, test data and factories, finding what no test covers, tests always skipped, and metamorphic and differential testing where no expected output exists |
+| [`load-testing`](references/load-testing.md) | How many people a web tool can serve at once: people into requests a second, open and closed load, coordinated omission, a script that ramps up and stops at the limit, k6 and Locust, permission, sign-in rushes, what to fix when a server falls over |
 
 ## When something here is wrong
 

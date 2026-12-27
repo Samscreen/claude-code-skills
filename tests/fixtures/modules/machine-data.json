@@ -1,0 +1,11 @@
+[
+  {"query": "Can I get arc-on time and run hours off our plasma table automatically instead of asking the operator to write them down?", "should_trigger": true},
+  {"query": "Write me a small Python script that reads /current from our Haas over MTConnect and saves the status to a database", "should_trigger": true},
+  {"query": "Our Siemens control has OPC UA. How do I read alarms from it without any risk of changing something on the machine?", "should_trigger": true},
+  {"query": "The run time report says the mill was down for three hours last night but the operator swears it was cutting. How do I tell if the data just had a hole in it?", "should_trigger": true},
+  {"query": "We have an old punch press with no network port. What sensor could tell me when it's running, and can I clip it on myself?", "should_trigger": true},
+  {"query": "How should I separate our CNC machines from the office network, and let the vendor in when they need remote access?", "should_trigger": false},
+  {"query": "The plasma table loses its arc about one start in twenty. How do I find out what's causing it?", "should_trigger": false},
+  {"query": "What should a big screen on the shop wall show so people can read it from 30 feet away?", "should_trigger": false},
+  {"query": "How do I run my FastAPI tool as a Windows service so it restarts by itself after a crash?", "should_trigger": false}
+]

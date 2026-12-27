@@ -1,6 +1,6 @@
 ---
 name: agent-engineering
-description: "AI agents: AGENTS.md and CLAUDE.md, hooks, Agent Skills, prompt injection, local or hosted models, agents reviewing each other. Read it before setting them up, before any question about them, and for a session report: who you are and your skills."
+description: "AI agents: AGENTS.md, CLAUDE.md, hooks, Agent Skills, prompt injection, local or hosted models, AI costs, agents reviewing each other. Read it before setting them up, for a question on them, and for a session report: who you are and your skills."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-27"
@@ -49,6 +49,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`skill-builder`](references/skill-builder.md) | Designing, writing, testing and tuning an Agent Skill: frontmatter and descriptions, a router with modules, sourced facts, runnable examples, trigger tests with near misses, measuring with and without the skill, and distribution |
 | [`skills-across-tools`](references/skills-across-tools.md) | Making a skill work in any AI tool, not Claude alone: Codex, Copilot, Cursor, Gemini CLI, Antigravity, opencode or a local model; the folder each reads, one copy for all, neutral wording, and testing it |
 | [`model-choice`](references/model-choice.md) | Choosing a local or hosted model for a task, what each provider keeps and for how long, health data and BAAs, open-weight licenses, sizing GPU memory for a local model, running Ollama, llama.cpp or vLLM safely, and routing between local and hosted models |
+| [`ai-running-costs`](references/ai-running-costs.md) | What using AI costs and how to spend less without worse work: a plan or paying by use, a session or bill that grows too fast, prompt caching, small models for easy steps, several agents at once, batch jobs, reading usage counts, and hard spending limits that stop a runaway |
 | [`agent-harness`](references/agent-harness.md) | Building an agent on LangGraph, the Claude Agent SDK or the OpenAI Agents SDK: step and spending limits, a verifier gating the loop and how many repairs help, durable state, a person approving a step, and several agents working at once |
 | [`multimodal-pipelines`](references/multimodal-pipelines.md) | Speech, images, documents or video into a model, or a reply spoken aloud: transcription, vision limits and image tokens, OCR, frames and timestamps from video, text to speech, and the licenses and privacy of each |
 | [`session-reports`](references/session-reports.md) | A "session report": one copy-and-paste block naming the session, model, harness and repository, each skill set with its version, what loaded and didn't, findings and work, the same on every surface |

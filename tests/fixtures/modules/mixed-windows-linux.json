@@ -1,0 +1,11 @@
+[
+  {"query": "I want to put Fedora on my Windows 11 PC and keep both. What do I back up first, and how do I stop it asking for a BitLocker key?", "should_trigger": true},
+  {"query": "Linux says my Windows data drive is read-only, and I need to save files to it. Is it safe to force it?", "should_trigger": true},
+  {"query": "Every time I switch from Linux back to Windows the clock is five hours off. How do I fix it for good?", "should_trigger": true},
+  {"query": "Our Windows 11 PCs stopped opening the shared folder on the Linux box after an update, and they say guest access is blocked", "should_trigger": true},
+  {"query": "I only need a few Linux command-line tools on my work laptop. WSL, a virtual machine or dual boot, and what will IT object to?", "should_trigger": true},
+  {"query": "My Python script runs on Linux but crashes on Windows because of the file paths. How do I make it work on both?", "should_trigger": false},
+  {"query": "How do I stop SSH password logins and turn on automatic updates on this Debian server?", "should_trigger": false},
+  {"query": "Which NTFS permissions should the accounting share on our Windows file server have?", "should_trigger": false},
+  {"query": "My Steam game crashes under Proton on Bazzite with an NVIDIA card", "should_trigger": false}
+]

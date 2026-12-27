@@ -1,0 +1,11 @@
+[
+  {"query": "My PySide6 program runs fine on my own Linux PC. How do I give it to other people: AppImage, Flatpak or a .deb?", "should_trigger": true},
+  {"query": "I wrote most of my app with an AI assistant. Can I still put it on Flathub, and can the assistant open the pull request for me?", "should_trigger": true},
+  {"query": "People on Bazzite say my AppImage won't start and complains about FUSE, but it works on my old Ubuntu. What do I do?", "should_trigger": true},
+  {"query": "On GNOME my app's window shows a generic gear icon in the dock instead of mine. The .desktop file has the right icon.", "should_trigger": true},
+  {"query": "We have twelve Linux workstations at the office and I want our internal tool installed and updated on all of them without putting it on a public store", "should_trigger": true},
+  {"query": "How do I sign my Windows installer so SmartScreen stops warning people?", "should_trigger": false},
+  {"query": "How do I publish my Python library to PyPI from GitHub Actions without a stored token?", "should_trigger": false},
+  {"query": "Our Debian server's disk is full and a service won't start. Where do I look first?", "should_trigger": false},
+  {"query": "What should the release notes for my app's next version say so users understand what changed?", "should_trigger": false}
+]

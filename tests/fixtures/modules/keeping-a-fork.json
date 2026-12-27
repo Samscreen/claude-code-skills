@@ -1,0 +1,11 @@
+[
+  {"query": "We keep our own patched copy of an open source tool and they just released 1.5. How do I bring their release in without losing our changes?", "should_trigger": true},
+  {"query": "I merged upstream into my fork, no conflicts, it compiles, and now one command gives the wrong numbers. How do I catch this next time?", "should_trigger": true},
+  {"query": "We changed three files in a GPL program and want to give the build to a customer. Do the files need a note saying we changed them?", "should_trigger": true},
+  {"query": "I fixed a bug in my fork with help from an AI. How do I send just that fix back to the original project, and will they take it?", "should_trigger": true},
+  {"query": "Someone sent me a log and I can't tell if it came from our build or the original program. What should our version number say?", "should_trigger": true},
+  {"query": "Git says CONFLICT in two files while I'm rebasing my feature branch. What do I do?", "should_trigger": false},
+  {"query": "Can I use a GPL library in the closed source program we sell?", "should_trigger": false},
+  {"query": "How do I backport this fix to our 2.x release branch?", "should_trigger": false},
+  {"query": "Should our team squash pull requests or use merge commits?", "should_trigger": false}
+]

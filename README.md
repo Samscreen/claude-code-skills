@@ -58,7 +58,14 @@ New-Item -ItemType Directory -Force "$HOME\.agents\skills" | Out-Null
 Expand-Archive -Force "$HOME\Downloads\skills.zip" "$HOME\.agents\skills"
 ```
 
-Nothing updates this copy for you: run it again for a newer release. A skill dropped from a release
+Or, with GitHub's command line 2.90 or later, one command on either system does the same from the latest release, and
+`gh skill update --all` brings a newer one. GitHub calls it a preview, and it was tried here from a local copy only:
+
+```bash
+gh skill install Samscreen/claude-code-skills --all --agent universal --scope user
+```
+
+Nothing updates the unpacked copy for you: run it again for a newer release. A skill dropped from a release
 stays until you delete its folder. Start the tool again and ask it to list its skills. Two tools need more:
 
 - **Codex** shows its model each skill's name and no description, so it may not pick one by itself. Name
@@ -135,19 +142,19 @@ To check another repository's prose against the house style, follow the house-st
 | Skill | Plugin | What it helps with |
 |---|---|---|
 | [`project-bootstrap-and-audit`](skills/project-bootstrap-and-audit/SKILL.md) | `standards` | Sets up a new repository, or audits an existing one, against the PROJECT-BOOTSTRAP-AND-AUDIT standard (v0.52.3), and stops twice for your answers |
-| [`coding`](skills/coding/SKILL.md) | `engineering` | Writing, fixing and reviewing code: Python, TypeScript, HTML and CSS, C#, PowerShell, Bash, C, C++, Go, Rust, Java, Kotlin, PHP, Ruby, VBA and older languages, with errors, logging, settings, dates and languages |
+| [`coding`](skills/coding/SKILL.md) | `engineering` | Writing, fixing and reviewing code: Python, TypeScript, HTML and CSS, C#, PowerShell, Bash, C, C++, Go, Rust, Java, Kotlin, PHP, Ruby, VBA and older languages, with errors, logging, settings, dates and languages, and shipping programs on Windows and Linux |
 | [`performance`](skills/performance/SKILL.md) | `engineering` | Making programs faster, smaller and lighter: finding the slow part, every core or one, memory, start-up, web pages, caches and benchmarks, and proof that fast code still gives the same answers |
-| [`testing`](skills/testing/SKILL.md) | `engineering` | Tests that can be trusted: strategy and data, proving a check can fail, flaky and screenshot tests, tests AI agents write, and runs on real hardware |
-| [`git-workflows`](skills/git-workflows/SKILL.md) | `engineering` | Commits, branches, pull requests, conflicts, CI, hooks, leaked secrets, releases, versions, and trying a change on a few people first |
+| [`testing`](skills/testing/SKILL.md) | `engineering` | Tests that can be trusted: strategy and data, proving a check can fail, flaky and screenshot tests, load tests, tests AI agents write, and runs on real hardware |
+| [`git-workflows`](skills/git-workflows/SKILL.md) | `engineering` | Commits, branches, pull requests, conflicts, CI, hooks, leaked secrets, releases, versions, keeping a fork, and trying a change on a few people first |
 | [`architecture`](skills/architecture/SKILL.md) | `engineering` | Where files go, designing systems and APIs, recording decisions, and moving off old systems a piece at a time |
 | [`data`](skills/data/SKILL.md) | `engineering` | SQL and databases, SQL Server first, a reporting copy of an ERP's data, and searching a company's documents |
 | [`security`](skills/security/SKILL.md) | `engineering` | Threat models, sign-in, cryptography, dependencies and the supply chain, privacy law, and software licenses |
-| [`agent-engineering`](skills/agent-engineering/SKILL.md) | `engineering` | AI agents: context files, skills, hooks, prompt injection, agents that review each other, and choosing a hosted or local model |
+| [`agent-engineering`](skills/agent-engineering/SKILL.md) | `engineering` | AI agents: context files, skills, hooks, prompt injection, agents that review each other, choosing a hosted or local model, and what AI costs |
 | [`user-experience`](skills/user-experience/SKILL.md) | `engineering` | How a program behaves for the person using it: layout, wording, forms, tables, shortcuts, settings, help, wall displays, crash reports and feedback |
 | [`visual-design`](skills/visual-design/SKILL.md) | `engineering` | How interfaces, charts and documents look: color, type, dark mode, which chart fits which data, and accessibility to WCAG 2.2 AA |
 | [`house-style`](skills/house-style/SKILL.md) | `engineering` | One plain style for prose, Markdown and documentation, with the tools that check it |
-| [`operations`](skills/operations/SKILL.md) | `engineering` | Running a small company's IT: Windows Server, Microsoft 365, email, payment fraud, backups, outages, phones, networks, Linux, containers, Kubernetes and the clouds |
-| [`business-apps`](skills/business-apps/SKILL.md) | `engineering` | Word, Excel, PDF, Google Sheets, Epicor Kinetic and SOLIDWORKS: files written by code, workbooks people build, macros, data loads and reports |
+| [`operations`](skills/operations/SKILL.md) | `engineering` | Running a small company's IT: Windows Server, Microsoft 365, email, payment fraud, backups, outages, phones, networks, data from shop machines, Linux beside Windows, containers, Kubernetes and the clouds |
+| [`business-apps`](skills/business-apps/SKILL.md) | `engineering` | Word, Excel, PDF, Google Sheets, Epicor Kinetic and SOLIDWORKS: files written by code, workbooks people build, macros, data loads and reports, and automating Microsoft 365 |
 | [`manufacturing`](skills/manufacturing/SKILL.md) | `engineering` | Metal fabrication: choosing plate, cutting, bending, welding, wire and screens, drawings and DXF files, bolts and finishes, quality, a glossary, and buying, guarding and maintaining machines |
 | [`optimization-and-scheduling`](skills/optimization-and-scheduling/SKILL.md) | `engineering` | Schedules, rosters and lead times by solver or simple rule, with people's overrides, and checks that don't trust the solver |
 | [`human-factors`](skills/human-factors/SKILL.md) | `engineering` | What a habit, workaround or double check is for, before a change removes it |

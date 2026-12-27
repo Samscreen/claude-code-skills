@@ -32,10 +32,10 @@ Restoring what a leaver deleted is `backup-and-recovery`. Service accounts are
 - **Agree the minute with whoever runs the meeting.** For a dismissal, access ends as it starts.
 - **List what the person holds:** admin roles, app registrations they own, shared passwords,
   vendor portals, the domain registrar, phone numbers used for codes, keys and badges.
-- **Ask whether a dispute is likely.** If so, set the hold before touching the mailbox, and keep the
-  computer as it is: no wipe, no reuse.
-- **Move what runs under their account:** scheduled tasks, flows, scripts and services stop once
-  it's disabled.
+- **Ask whether a dispute is likely.** If so, set the hold before touching the mailbox, and don't
+  wipe or reuse the computer.
+- **Move what runs under their account:** scheduled tasks, flows
+  (`microsoft-365-automation`), scripts and services stop with it.
 
 ### The order
 

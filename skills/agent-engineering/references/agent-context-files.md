@@ -53,9 +53,9 @@ Injected instructions, vetting MCP servers, skills and plugins, and how far deny
 - **A hook that exits 1 to block.** The call goes ahead.
 - **Cursor's `globs` or `alwaysApply` in a `.claude/rules/` file.** Claude Code ignores them, and
   YAML that doesn't parse loads the rule everywhere (fact `acf-rule-paths`).
-- **A SessionStart hook that prints `AGENTS.md`,** a second copy, or a `CLAUDE.local.md` where
-  no shim imports `AGENTS.md`, which stops Claude Code reading it (fact
-  `acf-agents-workarounds`).
+- **"Claude Code can't read `AGENTS.md`."** It can, while no `CLAUDE.md` or `CLAUDE.local.md` is
+  there or above (fact `acf-agents-native`): add either and import it with `@AGENTS.md`. A
+  SessionStart hook that prints it adds a second copy (fact `acf-agents-workarounds`).
 - **Shared rules in `AGENTS.override.md`.** Codex reads it in place of that directory's
   `AGENTS.md`; Claude Code never reads it (fact `acf-override-files`).
 - **`CLAUDE_CONFIG_DIR` set, and `~/.claude` instructions expected.** Claude Code stops loading
@@ -96,17 +96,15 @@ Severity uses the standard's status words.
 
 - **How far written rules are followed:** in that same test, agents put a required one-line comment
   on 60 to 68% of the functions they wrote, and on none without the file. Compliance fell as a
-  session went on (fact `acf-structure`). It was one trivial rule in two TypeScript projects: a
-  written rule works often, not always.
+  session went on (fact `acf-structure`). One trivial rule, two projects: it
+  works often, not always.
 - **What the vendors say of style:** Anthropic moves a line that keeps being missed to a hook,
   OpenAI leaves formatting and lint to CI, and Cursor says to use a linter (fact
-  `acf-style-tools`). GitHub differs: its sample instructions for Copilot include a code style
-  section.
+  `acf-style-tools`).
 - **The reason:** a context file isn't enforced (fact `acf-not-enforced`); a hook runs every
   time (fact `acf-hooks-always`), but blocks only when written to (fact `acf-hook-exit`).
 - **What others do, and why:** Cursor and Copilot have no enforced layer, so the standard's
   *Any agent, any tool* moves the guarantee to CI and the server.
-- **What it costs:** a hook is code to test; one that misfires blocks work.
 - **When to choose differently:** where no hook runs, such as a session holding several
   repositories.
 
@@ -142,7 +140,8 @@ Severity uses the standard's status words.
 | `acf-imports` | Imports load at launch, to four hops | [Memory](https://code.claude.com/docs/en/memory) | "imported files load together with the CLAUDE.md that imports them" and "a maximum depth of four hops" | 2026-11-11 | 2027-02-11 |
 | `acf-rule-paths` | A rule reads only `paths`; bad YAML loads it unscoped | [Memory](https://code.claude.com/docs/en/memory) | "any other field is ignored without an error" and "loads the rule as if it had no paths" | 2026-11-11 | 2027-02-11 |
 | `acf-ondemand-limit` | On-demand files are cut at 40,000 characters, at 200K context | [Memory](https://code.claude.com/docs/en/memory) | "Claude receives only the start of it" and "200K context window: 40,000 characters" | 2026-11-11 | 2027-02-11 |
-| `acf-agents-workarounds` | A hook printing `AGENTS.md` duplicates it; `CLAUDE.local.md` stops native reading | [Memory](https://code.claude.com/docs/en/memory) | "the hook adds a second copy to the context" and "stops Claude from reading AGENTS.md for you" | 2026-11-11 | 2027-02-11 |
+| `acf-agents-native` | Claude Code reads `AGENTS.md` itself from 2.1.277 | [Memory](https://code.claude.com/docs/en/memory) | "only when you have no CLAUDE.md in your working directory or above it" | 2026-12-27 | 2027-03-27 |
+| `acf-agents-workarounds` | A hook printing `AGENTS.md` duplicates it | [Memory](https://code.claude.com/docs/en/memory) | "the hook adds a second copy to the context" | 2026-11-11 | 2027-02-11 |
 | `acf-override-files` | Claude Code skips `AGENTS.override.md`; Codex reads it first | [Memory](https://code.claude.com/docs/en/memory), [Codex](https://developers.openai.com/codex/guides/agents-md) | "Not read: AGENTS.local.md, AGENTS.override.md" and "it checks for AGENTS.override.md, then AGENTS.md" | 2026-11-11 | 2027-02-11 |
 | `acf-hooks-always` | Hooks run every time | [Hooks guide](https://code.claude.com/docs/en/hooks-guide) | "certain actions always happen rather than relying on the LLM to choose to run them" | 2026-11-11 | 2027-02-11 |
 | `acf-hook-exit` | Exit 2 blocks; a failing hook lets calls through unless `onFailure` blocks | [Hooks](https://code.claude.com/docs/en/hooks) | "To enforce a policy, use exit 2." and "A policy hook with a wrong path or a crashing script then lets everything through." | 2026-12-24 | 2027-03-24 |

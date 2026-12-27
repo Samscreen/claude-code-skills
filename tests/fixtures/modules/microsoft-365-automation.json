@@ -1,0 +1,11 @@
+[
+  {"query": "Every Friday I need the late orders list emailed to the buyers automatically from our Microsoft 365. Should I use Power Automate or write a script?", "should_trigger": true},
+  {"query": "Our Python job reads a shared mailbox through Graph and now gets 429 Too Many Requests all the time. How do I fix it?", "should_trigger": true},
+  {"query": "The person who built our approval flows is leaving next week. What happens to the flows, and how do I hand them over?", "should_trigger": true},
+  {"query": "I registered an app in Entra with Mail.Send and just realized it can send as anyone in the company. How do I limit it to one mailbox?", "should_trigger": true},
+  {"query": "A flow that copies files into SharePoint quietly stopped three weeks ago and nobody noticed. How do we find out sooner next time?", "should_trigger": true},
+  {"query": "Our office scanner will stop emailing scans when Microsoft turns off SMTP passwords. What do I set on it?", "should_trigger": false},
+  {"query": "Which Conditional Access policies should a 40-person company turn on in Microsoft 365 first?", "should_trigger": false},
+  {"query": "Someone was let go this morning. How do I block their account and keep their mailbox?", "should_trigger": false},
+  {"query": "Write an Office Script that formats the open worksheet and removes blank rows", "should_trigger": false}
+]
