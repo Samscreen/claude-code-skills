@@ -1,0 +1,38 @@
+[
+  {
+    "query": "Our tray app sits at 600 MB of RAM after a day. What should its limit be, and how do I find out what's holding the memory?",
+    "should_trigger": true
+  },
+  {
+    "query": "Task Manager says 40 MB but a coworker says the program really uses 300. Which number is right on Windows, and what's the equivalent on Linux?",
+    "should_trigger": true
+  },
+  {
+    "query": "The PCs here have plenty of free RAM. Can my desktop tool use more of it to go faster without hogging it when people have a lot open?",
+    "should_trigger": true
+  },
+  {
+    "query": "The laptop fan runs while our program is minimized and doing nothing. How do I find out what keeps waking the processor?",
+    "should_trigger": true
+  },
+  {
+    "query": "Every release of our app is a bit bigger than the last one. Can CI stop that, but still let us approve an increase when it's worth it?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our report takes 40 seconds to build. How do I profile it and find the slow part?",
+    "should_trigger": false
+  },
+  {
+    "query": "How long should we cache the price list before asking the ERP again, and what stops everyone refreshing it at once?",
+    "should_trigger": false
+  },
+  {
+    "query": "Turn this PySide6 program into an installer with a signed exe and automatic updates.",
+    "should_trigger": false
+  },
+  {
+    "query": "Is a 6% difference between two benchmark runs a real speedup or noise?",
+    "should_trigger": false
+  }
+]

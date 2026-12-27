@@ -1,0 +1,38 @@
+[
+  {
+    "query": "My Python script converts 4,000 WAV files to FLAC one after another and only one core is busy. How do I use all 8 without freezing my PC?",
+    "should_trigger": true
+  },
+  {
+    "query": "I switched a loop to ProcessPoolExecutor and it got slower than the plain for loop. What did I do wrong?",
+    "should_trigger": true
+  },
+  {
+    "query": "How many ffmpeg processes should I run at once on a 12-core machine, and should I set -threads?",
+    "should_trigger": true
+  },
+  {
+    "query": "The total from our Parallel.For changes in the last few digits from run to run. How do I get the same number every time?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is it worth moving this image resizing job to the graphics card, or should I stick with the CPU cores?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our report page takes nine seconds to build. How do I find out which function is eating the time?",
+    "should_trigger": false
+  },
+  {
+    "query": "My Go benchmark says the new version is 4% faster. Is that real or noise?",
+    "should_trigger": false
+  },
+  {
+    "query": "Our desktop app sits at 900 MB of memory after an hour. How do I set a limit and find where it goes?",
+    "should_trigger": false
+  },
+  {
+    "query": "The test suite takes 20 minutes on GitHub Actions. How do we split it across runners?",
+    "should_trigger": false
+  }
+]

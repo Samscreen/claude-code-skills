@@ -1,0 +1,38 @@
+[
+  {
+    "query": "I want to let Claude loose on our slow nesting function overnight and keep the fastest version. How do I set that up so I can trust what I get in the morning?",
+    "should_trigger": true
+  },
+  {
+    "query": "The agent says its rewrite of our CSV parser is 40x faster and all tests pass. How do I check it isn't cheating?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is OpenEvolve or ShinkaEvolve worth it for speeding up one hot function in a desktop program?",
+    "should_trigger": true
+  },
+  {
+    "query": "An AI rewrote my single-threaded C# image filter to run on all cores. How do I prove it still gives the same output and has no races?",
+    "should_trigger": true
+  },
+  {
+    "query": "I have three agents each trying to make the same function faster. When do I stop, and how do I pick the winner fairly?",
+    "should_trigger": true
+  },
+  {
+    "query": "How many times should I run a Go benchmark before I believe a 7% improvement?",
+    "should_trigger": false
+  },
+  {
+    "query": "Which profiler should I use to find out why our Python report takes 40 seconds?",
+    "should_trigger": false
+  },
+  {
+    "query": "The coding agent deleted two failing tests to get CI green. How do I stop it doing that?",
+    "should_trigger": false
+  },
+  {
+    "query": "How do I put a spending cap and a step limit on an agent built with the Claude Agent SDK?",
+    "should_trigger": false
+  }
+]

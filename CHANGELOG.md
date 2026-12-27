@@ -6,10 +6,29 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.81] - 2026-12-27
+
 ### Added
 
-- Research prompts R54 to R56: using every processor core, budgets for memory, size, startup and bandwidth, and AI agents
-  optimizing code with proof that it still gives the right answers.
+- `coding`'s `using-every-core`: whether heavy work is worth splitting, chunk sizes, how many workers and what each language's
+  count misses, many copies of a program such as FFmpeg at once, the same answer with any number of workers, vector code,
+  false sharing, graphics cards, and databases that run in parallel by themselves.
+- `coding`'s `resource-budgets`: limits for memory, size, start-up, idle use, traffic and disk writes, honest memory figures on
+  Windows and Linux, a cache that shrinks when RAM runs short, and a size check for CI.
+- `coding`'s `optimizing-with-agents`: AI agents making code faster, with a frozen reference, a scorer they can't cheat, race
+  detectors and ordering explorers by language, and when to stop. The scorer was run against a cheating version.
+- Research runs R54 to R56, filed with what was checked, and prompts R57 to R60 for what they didn't reach: one core and
+  graphics chips, what a Windows program costs, fast web pages, and proof for optimized code.
+
+### Changed
+
+- `benchmarking` covers comparing two versions in Node.js and on the JVM. It says to run each version in its own process:
+  bench-node's t-test called identical code faster in 10 of 10 tries when both ran in one.
+- `coding`'s module index is shorter, to make room.
+
+### Fixed
+
+- The index of research prompts was missing R52 to R56.
 
 ## [0.1.80] - 2026-12-26
 
