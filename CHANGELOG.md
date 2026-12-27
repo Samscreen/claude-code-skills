@@ -6,6 +6,11 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Research prompts R54 to R56: using every processor core, budgets for memory, size, startup and bandwidth, and AI agents
+  optimizing code with proof that it still gives the right answers.
+
 ## [0.1.80] - 2026-12-26
 
 ### Added
