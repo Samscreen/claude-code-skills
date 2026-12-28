@@ -61,6 +61,11 @@ namespace (fact `od-root`). An "operation not permitted" on `/dev/srN` there mea
 udev locks the tray each time a disc loads, so its button raises an event (fact `od-lock`). A raw
 eject then fails with sense `5/53/02`: use `eject`, or send `1E 00 00 00 00 00` first.
 
+**A program's own lock doesn't stop a hand on the button.** The press goes to udev, which unlocks the
+drive and opens it (fact `od-eject`). A read under way then fails with sense `2/3A/02`, no disc and
+the tray open (**seen once**). Stop at the first one: retrying can't help, and what was read since
+the last finished track isn't a copy.
+
 ### Reading a drive
 
 The first three change nothing. The last asks for full speed, and at times 1x, which can hold until
@@ -187,6 +192,7 @@ Versions, limits and what each source says. Checked 2026-12-26.
 |---|---|---|---|---|---|
 | `od-kernel` | Linux sorts drive commands by first byte | [scsi_ioctl.c](https://raw.githubusercontent.com/torvalds/linux/v7.0/drivers/scsi/scsi_ioctl.c) | "Anybody who can open the device can do a read-safe command" and "also GPCMD_SEND_KEY, which is a write command" and "return open_for_write;" | 2026-12-26 | 2027-12-26 |
 | `od-root` | `capable()` asks the host's own namespace | [capability.c](https://raw.githubusercontent.com/torvalds/linux/v7.0/kernel/capability.c) | "return ns_capable(&init_user_ns, cap);" | 2026-12-26 | 2027-12-26 |
+| `od-eject` | udev opens the tray on a button press | [60-cdrom_id.rules](https://raw.githubusercontent.com/systemd/systemd/main/rules.d/60-cdrom_id.rules) | "cdrom_id --eject-media $devnode" | 2026-12-28 | 2027-12-28 |
 | `od-lock` | udev locks the tray | [60-cdrom_id.rules](https://raw.githubusercontent.com/systemd/systemd/main/rules.d/60-cdrom_id.rules) | "cdrom_id --lock-media $devnode" | 2026-12-26 | 2027-12-26 |
 | `od-proc` | The kernel's speed comes from one page read | [sr.c](https://raw.githubusercontent.com/torvalds/linux/v7.0/drivers/scsi/sr.c) | "cd->cdi.speed = get_unaligned_be16(&buffer[n + 8]) / 176;" | 2026-12-26 | 2027-12-26 |
 | `od-slow` | Lower speed helps bad discs | [Kernel docs](https://raw.githubusercontent.com/torvalds/linux/v7.0/Documentation/cdrom/cdrom-standard.rst) | "reducing the speed can prevent data loss" | 2026-12-26 | 2027-12-26 |

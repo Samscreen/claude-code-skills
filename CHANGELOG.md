@@ -6,6 +6,10 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- `optical-discs`: on Linux a program's tray lock doesn't stop the drive's own eject button, and what a ripper should do when it's pressed.
+
 ## [0.1.87] - 2026-12-28
 
 ### Changed
