@@ -29,7 +29,7 @@ Errors are `error-handling`'s, `Throwable` included (fact `eh-php-throwable`); M
 7. **Leave Composer's blocking on.** Advisories and malware are blocked by default; a cooldown on
    new releases is opt-in (facts `php-composer-blocking`, `php-composer-policy`). Ignore one
    advisory by ID with a reason, never `--no-blocking` in CI.
-8. **Outside data goes through a prepared statement, JSON and `password_hash()`,** never
+8. **Outside data goes through prepared statements, JSON and `password_hash()`,** never
    string-built SQL, `unserialize()` or a hand-made hash (Security, below).
 
 ### Versions
@@ -91,8 +91,10 @@ On 2026-12-03: PHPStan 2.3.7, Psalm 7.24.1, Rector 2.9.2, Composer 2.11.3 (fact
   name can't be bound, so pick it from a fixed list.
 - **`unserialize()` never sees outside input,** whatever `allowed_classes` says (fact
   `php-unserialize`): use `json_decode()` with `JSON_THROW_ON_ERROR`.
-- **Passwords:** `password_hash($p, PASSWORD_DEFAULT)` and `password_verify()`, in a 255-character
-  column, with no `salt` option (fact `php-password-hash`). Tokens come from `random_bytes()`.
+- **Passwords:** `password_hash($p, PASSWORD_ARGON2ID)` where the build has it. `PASSWORD_DEFAULT`
+  is bcrypt, which cuts off at 72 bytes, so refuse longer ones (fact `php-password-hash`). Then
+  `password_verify()` and `password_needs_rehash()`, a 255-byte column, no `salt`. Tokens come from
+  `random_bytes()`.
 - **Commands:** `proc_open()` with an array runs no shell (fact `php-proc-open`); otherwise
   `escapeshellarg()` on each argument.
 - **Output:** `htmlspecialchars()`, or the template engine's escaping, left on.
@@ -120,13 +122,13 @@ November 2029 (fact `php-symfony`). Use the framework's validation, escaping and
 
 ## Mistakes
 
-- **PHPUnit 12 or Pest 4 for a new project,** from older examples.
+- **PHPUnit 12 or Pest 4 for a new project.**
 - **`function f(Foo $x = null)`,** deprecated since 8.4.
-- **`mysql_query()`,** removed in 7.0 (fact `php-mysql-removed`), or SQL joined with `.`.
+- **`mysql_query()`,** gone since 7.0, or SQL joined with `.`.
 - **A `salt` for `password_hash()`, or `md5()` and `sha1()` for passwords.**
 - **"PER-CS 3.1 through PHP-CS-Fixer":** no 3.1 set exists yet.
 - **`composer audit` added "to stop vulnerable installs",** which blocking already does, or
-  `--no-blocking` added to clear a red build, which turns every policy off.
+  `--no-blocking` added to clear a red build, turning every policy off.
 - **`unserialize()` on a cookie or a form field,** or testing on the developer's PHP, not the
   declared floor.
 
@@ -200,9 +202,8 @@ SQL is injection; the manual says so of both, and the safe form costs a line.
 | `php-composer-policy` | Advisory and malware blocks default on, cooldown off; `audit.block-insecure` deprecated; `--no-blocking` drops all | [Config](https://getcomposer.org/doc/06-config.md), [CLI](https://getcomposer.org/doc/03-cli.md) | "Defaults to true. When true, package versions flagged as malware are blocked." and "Defaults to null (no cooldown period)." and "Use config.policy.advisories.block instead." and "disables all policy based dependency blocking" | 2026-12-03 | 2027-06-03 |
 | `php-sql-prepared` | Prepared statements avoid SQL injection | [SQL injection](https://www.php.net/manual/en/security.database.sql-injection.php) | "binding all data via prepared statements" | 2026-12-03 | 2027-12-03 |
 | `php-unserialize` | Never `unserialize()` untrusted input | [unserialize](https://www.php.net/manual/en/function.unserialize.php) | "Do not pass untrusted user input to unserialize() regardless of the options value of allowed_classes." | 2026-12-03 | 2027-12-03 |
-| `php-password-hash` | A 255-byte column; no salt from 8.0 | [password_hash](https://www.php.net/manual/en/function.password-hash.php) | "255 bytes would be a good choice" and "Support for providing a salt explicitly has been removed in PHP 8.0.0" | 2026-12-03 | 2027-12-03 |
+| `php-password-hash` | The default is bcrypt, cut at 72 bytes; Argon2id only if built in; 255-byte column; no salt | [password_hash](https://www.php.net/manual/en/function.password-hash.php) | "Use the bcrypt algorithm (default as of PHP 5.5.0)" and "maximum length of 72 bytes" and "only available if PHP has been compiled with Argon2 support" and "255 bytes would be a good choice" | 2026-12-28 | 2027-12-28 |
 | `php-proc-open` | `proc_open()` with an array skips the shell, from 7.4 | [proc_open](https://www.php.net/manual/en/function.proc-open.php) | "As of PHP 7.4.0, command may be passed as array" and "without going through a shell" | 2026-12-03 | 2027-12-03 |
-| `php-mysql-removed` | `mysql_*` removed in 7.0 | [mysql_query](https://www.php.net/manual/en/function.mysql-query.php) | "it was removed in PHP 7.0.0" | 2026-12-03 | 2027-12-03 |
 | `php-laravel` | Laravel: 18 months' fixes, 2 years' security; 13 on 8.3 to 8.5 | [Releases](https://laravel.com/docs/master/releases) | "bug fixes are provided for 18 months and security fixes are provided for 2 years" and "13 8.3 - 8.5" | 2026-12-03 | 2027-06-03 |
 | `php-symfony` | Symfony 8.2 needs 8.4; 7.4 LTS security to 2029-11 | [Releases](https://symfony.com/releases) | "Stable Release 8.2...Requires PHP 8.4.0 or higher" and "security fixes until the end of November 2029" | 2026-12-24 | 2027-06-24 |
 

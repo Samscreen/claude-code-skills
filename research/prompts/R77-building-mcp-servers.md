@@ -1,6 +1,6 @@
 # RESEARCH RUN R77: Building an MCP server so any AI tool can reach a company's own system safely
 
-For the repository Samscreen/claude-code-skills · Prompt version 1 · Written 28 December 2026
+For the repository Samscreen/claude-code-skills · Prompt version 2 · Written 28 December 2026
 
 ## Who this is for
 
@@ -24,6 +24,7 @@ The reader is one person who builds and looks after software for a small company
 10. Open every page you cite and copy the quote from the page itself, never from a search result's summary. In our last eight runs, of 218 checked claims 30 were wrong in whole or part and 28 more couldn't be used, mostly versions, dates, and "not found" for things that exist.
 11. Give a price, a limit or a speed only with its date, its plan or hardware, and what it was measured against. Label a vendor's own figures "vendor".
 12. Depth over breadth. There are only four questions, so one run can finish them: answer each one fully before starting the next, and list what you didn't reach under "Not covered". Keep the facts table to the 40 facts that matter most, and leave out a version number that changes no advice. A quote you didn't copy from the opened page doesn't count as a source: open the page, or put the claim under "Not found".
+13. Prefer a source that opens for anyone, with no sign-in and no script needed to show its text: a session opens every link again. Where GitHub holds the page's source, give its `raw.githubusercontent.com` link. List each page that refused you, with what you hoped to find there, under "Not found".
 
 ## Output
 

@@ -20,10 +20,11 @@ hooks bent in plate or sheet.
    two classes (fact `screen-a229-classes`); A510 wire has no tensile unless ordered (fact
    `screen-a510-precedence`). Music wire's table stops at 0.283 in (7.2 mm), larger sizes by
    agreement, so 0.312 to 0.500 in is A227 Class II or A229.
-2. **Read tensile as a band for each diameter, falling as wire grows.** Each size has a minimum
-   and a maximum, interpolated between rows. From 0.030 to 0.500 in, A227 Class I loses about
-   two fifths of its strength; music wire runs about a quarter above Class I at the same size;
-   302 and 304 fall faster than carbon wire and end well below Class I at 0.500 in. Take metric values from the metric table, not by converting.
+2. **Read tensile as a band for each diameter, falling as wire grows.** Each size has a minimum and
+   a maximum, interpolated between rows. From 0.030 to 0.500 in, A227 Class I loses about two fifths
+   of its strength; music wire runs about a quarter above Class I at the same size; 302 and 304 fall
+   faster than carbon wire and end well below Class I at 0.500 in. Take metric values from the
+   metric table, not by converting.
 3. **Know what each mill test proves; none proves a hook.** Tension checks the table: A227 tests
    one coil in ten and every heat. Wrap winds close turns round a mandrel of a set multiple of
    the diameter, with no split allowed: ductility and surface for coiling, once, unloaded.
@@ -65,9 +66,9 @@ hooks bent in plate or sheet.
    form wire coated at size and drawn to size (fact `spring-a764-coated`) or zinc-coated music
    wire; use mechanical zinc (fact `spring-aga-mech-zinc`); or electroplate and bake (fact
    `spring-b1031-bake`), with bake and longest delay on the plater's order, proved on parts
-   under sustained load (fact `spring-b1031-validate`). The fastener plating standard (fact
-   `spring-iso4042-current`) requires a bake above 390 HV, roughly 1,250 MPa (180 ksi): music
-   wire and the finer hard-drawn sizes are above it, and a formed hook holds tensile stress.
+   under sustained load (fact `spring-b1031-validate`). For plated fasteners the
+   risk climbs above 39 HRC (fact `fin-he-39hrc`), roughly 1,220 MPa (177 ksi): music wire and
+   the finer hard-drawn sizes are above it, and a formed hook holds tensile stress.
 9. **Keep tool marks off the working surface, above all inside the bend.** Marks about 3 % of
    the diameter deep halved the fatigue strength of unpeened springs (fact
    `spring-jsse-tool-marks`), and marks inside a hook were worst (fact `spring-jsse-hook-marks`).

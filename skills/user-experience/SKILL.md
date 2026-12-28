@@ -3,7 +3,7 @@ name: user-experience
 description: "How a desktop, web or command-line program behaves: layout, forms, tables, wording, shortcuts, dialogs, settings, help, release notes, crash reports, feedback. Read it before building or testing an interface, and before any question on one."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-28"
 ---
 
 # User experience
@@ -41,8 +41,8 @@ the one that fits before answering.
    finds candidates; it can't show timing, stacking or focus.
 7. **Easy to use comes first, with help where people need it.** How to build that help is
    `user-help`'s; read it for any question on labels, hints, tooltips, onboarding or help files.
-8. **Try it on every system and kind of PC it's for:** Windows 11 and each Linux desktop it names, at 100%
-   and 150% scaling, and as a user with no administrator rights, as many are at work.
+8. **Try it on every system and kind of PC it's for:** Windows 11 and each Linux desktop it names,
+   at 100% and 150% scaling, and as a user with no administrator rights, as many are at work.
 
 ## Modules
 
@@ -52,7 +52,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 | Module | Read it for |
 |---|---|
 | [`usability-review`](references/usability-review.md) | Reviewing a program for what would confuse or annoy its users, with severity ratings; status and feedback that stay current; counts that say what they count; error messages; preventing and undoing destructive actions; making frequent actions faster for experts without removing options |
-| [`windows-and-dialogs`](references/windows-and-dialogs.md) | When a window or dialog should appear; modality, parents and focus; default buttons; one dialog at a time (Qt, GTK, WinUI's ContentDialog, Apple); nothing hidden behind another, and no value shown before it's true; confirmation or undo; reviewing dialog code |
+| [`windows-and-dialogs`](references/windows-and-dialogs.md) | When a window or dialog should appear; modality, parents and focus; default buttons; one dialog at a time (Qt, GNOME, WinUI's ContentDialog, Apple); nothing hidden behind another, and no value shown before it's true; confirmation or undo; reviewing dialog code |
 | [`progress-and-notifications`](references/progress-and-notifications.md) | Work that takes time: nothing, a spinner or a bar; percent and time left; Cancel or Stop; background work and closing the window; opening while data loads; notifications, sounds and taskbar progress |
 | [`settings-and-options`](references/settings-and-options.md) | Defaults and presets, progressive disclosure, hiding or graying out an option that doesn't apply, each setting in one place with one meaning, where each platform puts its settings, confirming a save with wide effects, an inventory of every setting, how many choices is too many, and power users' options |
 | [`gui-testing`](references/gui-testing.md) | Driving a GUI from tests per toolkit (Qt, GTK, web, Electron, Windows, macOS, Appium), catching windows that appear wrongly or status that goes stale, and running with no display or on a hosted Windows runner |

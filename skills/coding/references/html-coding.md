@@ -119,7 +119,7 @@ Severity uses the standard's status words.
 | Check | What to look for | Severity | Fix |
 |---|---|---|---|
 | Text alternatives and language | `<img>` with no `alt`; icon-only buttons with no name; `<html>` without `lang` | `GAP` | Facts `web-wcag-alt`, `web-alt-empty`, `web-wcag-lang` |
-| Labels and buttons | Controls with no `<label>`; a form's `<button>` with no `type` | `GAP` | Facts `web-placeholder`, `web-button-submit` |
+| Labels; buttons | No `<label>`; a form's `<button>` with no `type` | `BLOCKER`; `GAP` | Facts `web-placeholder`, `web-button-submit` |
 | Focus and contrast | `outline: none` with no `:focus-visible` style; a sticky header or footer with no `scroll-padding`; colors below the ratios | `GAP` | Facts `web-wcag-focus-visible`, `web-scroll-padding`, `web-wcag-contrast` |
 | Clickable non-controls | `onclick` on `<div>` or `<span>`, `role="button"` without key handlers | `GAP` | A `<button>` (fact `web-aria-promise`) |
 | Motion | Animations outside a reduced-motion query | `GAP` | Fact `web-media-prefs` |

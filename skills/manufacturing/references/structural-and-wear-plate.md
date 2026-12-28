@@ -2,7 +2,8 @@
 
 Read this for choosing and specifying steel plate: A36, A572 Grade 50, A514, AR grades and
 branded wear plate, what a purchase order must state, how thickness changes the guarantees, the
-EN and ISO equivalents, and where the steel was melted.
+EN and ISO equivalents, and where the steel was melted. It also holds the mills'
+heat limits.
 
 It covers plate as bought: grade, guarantees, tolerances, certificate and origin. The
 `plate-cutting-and-machining` module takes cutting and machining, `plate-and-sheet-forming`
@@ -54,6 +55,10 @@ and `screen-media` screen panels.
    count from the melt, and some producers state it (fact `plate-invincia-origin`).
 10. **Never substitute AR for structural plate, or structural for AR, without engineering.**
     Write the specification and grade, such as "ASTM A514 Grade S", never a trade name.
+11. **Heat past the mill's limit softens quenched plate for good.** Ceilings differ by mill and
+    thickness: 400 °F for TruWEAR (fact `plate-cmc-heat`), 482 °F for Hardox (fact
+    `tool-hardox-250c`), and by grade for Algoma, its A514 included (fact `plate-algoma-heat`).
+    With no figure from the mill, don't heat.
 
 ## Mistakes
 
@@ -62,7 +67,7 @@ and `screen-media` screen panels.
 - **Buying A514 as wear plate.** Its hardness is about AR235's, and only thin plate has a
   hardness requirement.
 - **Ordering "AR400" with nothing else.** Any window, depth, chemistry or certificate then
-  passes. AI assistants often write "AR400 per ASTM": no such ASTM specification exists.
+  passes. No "AR400 per ASTM" exists.
 - **Calling Hardox "the same as AR400".** Both are quenched boron steel, but the guarantees
   differ; where a drawing names the brand, only it or an approved equal passes.
 - **Reading a portable hardness test on mill scale against the certificate.** Producers test
@@ -93,9 +98,9 @@ Severity uses the standard's status words.
 - **The reason:** each family guarantees one property and leaves the other typical. A514's
   hardness sits near AR235's; AR strength is printed as typical, and one producer says its AR235
   is not for structural use (fact `plate-ar235-not-structural`).
-- **What others do, and why:** equipment builders make frames of A572 Grade 50 and bolt AR
-  liners to them, so a liner is replaced without touching the structure.
-- **What it costs:** two grades in stock, and the joints between them.
+- **What others do, and why:** equipment builders bolt AR liners to A572 Grade 50 frames, so a
+  liner is replaced without touching the structure.
+- **What it costs:** two grades in stock, and more joints.
 - **When to choose differently:** engineering may let a wear grade with guaranteed toughness
   carry modest load on its guaranteed values.
 
@@ -104,9 +109,8 @@ Severity uses the standard's status words.
 - **The advice:** write the property set on the order, not "AR400".
 - **The reason:** each mill sets its own window, test depth and chemistry, and an unstated item
   can't be rejected.
-- **What others do, and why:** some buyers name a brand or an approved list, which fixes the
-  guarantees at the cost of competition.
-- **What it costs:** a longer order, and fewer suppliers that can meet every line.
+- **What others do, and why:** some name a brand or approved list, which costs competition.
+- **What it costs:** a longer order, and fewer suppliers.
 - **When to choose differently:** a part with no life requirement may need only a window.
 
 ### Read the guarantee for the thickness
@@ -114,9 +118,8 @@ Severity uses the standard's status words.
 - **The advice:** take each value from the band the plate falls in.
 - **The reason:** thick plate cools slower in the quench and needs more alloy to harden at the
   core, and EN and A514 yields step down with thickness.
-- **What others do, and why:** some brands guarantee core hardness over their whole range;
-  others warn of softening.
-- **What it costs:** a core-hardness requirement narrows the producers and raises the price.
+- **What others do, and why:** some brands guarantee core hardness; others warn of softening.
+- **What it costs:** fewer producers and a higher price.
 - **When to choose differently:** a liner replaced before it wears deep needs no core guarantee.
 
 ### Origin is proven by the melt line
@@ -125,9 +128,8 @@ Severity uses the standard's status words.
   per heat on the certificate.
 - **The reason:** a certificate from a rolling-only mill names that mill, not the melt shop, and
   rules such as fact `plate-baba-melt` count from the melt.
-- **What others do, and why:** public-works buyers check the melt line on the mill test report,
-  not a supplier's letter.
-- **What it costs:** stock without a melt line can't be used.
+- **What others do, and why:** public-works buyers check the mill test report's melt line.
+- **What it costs:** stock with no melt line.
 - **When to choose differently:** with no origin requirement, heat number and chemistry suffice.
 
 ### No substitution without engineering
@@ -164,17 +166,16 @@ Editions and producers' guarantees, each named elsewhere in this module by its I
 | `plate-algoma100-hardness` | Algoma 100 (A514 Grade S) is typically 240–300 HBW, no minimum | [Algoma (PDF)](https://www.algoma.com/wp-content/uploads/2025/09/Heat-Treated-Steel-Plate-6-1.pdf) | "although there is no minimum hardness specified for this grade" | 2026-12-07 | 2027-12-07 |
 | `plate-s355-thickness` | S355 (EN 10025-2) yield: 355 MPa (51.5 ksi) to 16 mm, 315 MPa (45.7 ksi) at 80–100 mm | [SSAB Multisteel SN](https://www.ssab.com/en/brands-and-products/ssab-multisteel/product-offer/ssab-multisteel-sn) | "S355K2+N, S355J2+N, S355J0+N and S355JR+N according to EN 10025-2" | 2026-12-07 | 2027-12-07 |
 | `plate-invincia-origin` | Nucor states its Invincia AR plate is US melted | [Nucor](https://nucor.com/invincia) | "Invincia steel plate is melted and manufactured in the USA" | 2026-12-07 | 2027-12-07 |
+| `plate-algoma-heat` | Algoma, up to: 480 °F (250 °C) about 10 min for 400F over 1 in and 450F over 0.787 in, none thinner; 350 °F (175 °C) for 500; 1,000 °F (535 °C) for Algoma 100, 20 min | [Algoma (PDF)](https://www.algoma.com/wp-content/uploads/2025/09/Heat-Treated-Steel-Plate-6-1.pdf) | "Additional time at this temperature may result in some loss of mechanical properties." | 2026-12-28 | 2027-12-28 |
+| `plate-cmc-heat` | TruWEAR AR400F to AR500F: no heating over 400 °F (204 °C), in the shop or in service | [CMC](https://www.cmc.com/en-us/what-we-do/america/performance-steel/truwear-ar400f-plate) | "must not exceed 400° F without risk of lowering the strength and hardness" | 2026-12-28 | 2027-12-28 |
 | `plate-baba-melt` | Build America, Buy America counts steel's origin from the melt | [2 CFR 184.3](https://www.law.cornell.edu/cfr/text/2/184.3) | "from the initial melting stage through the application of coatings" | 2026-12-07 | 2027-12-07 |
 
 ## Sources
 
-Every source, with its license and how this module uses it: quoted, adapted with a notice, or
-stated in our own words with a link.
-
 | Source | Used for | License |
 |---|---|---|
-| [ASTM International](https://store.astm.org/) standard pages | Editions and scopes | Copyright ASTM; titles and short quotes only |
-| [SSAB](https://www.ssab.com/) data sheets and Hardox Guarantees | Producers' windows, test depths and guarantees | Copyright SSAB; stated in our own words with short quotes |
-| [Algoma](https://www.algoma.com/) and [Nucor](https://nucor.com/) product pages | Core softening, A514-class hardness, melt origin | Copyright of each producer; own words, short quotes |
+| [ASTM](https://store.astm.org/) standard pages | Editions, scopes | Copyright ASTM; short quotes |
+| [SSAB](https://www.ssab.com/) data sheets and Hardox Guarantees | Producers' windows, test depths and guarantees | Copyright SSAB; own words, short quotes |
+| [Algoma](https://www.algoma.com/), [CMC](https://www.cmc.com/) and [Nucor](https://nucor.com/) product pages | Heat limits, core softening, A514-class hardness, melt origin | Copyright of each producer; own words, short quotes |
 | [SAMR](https://std.samr.gov.cn/) standard record | GB/T 24186 edition and dates | Chinese government record; facts only |
 | [2 CFR 184.3](https://www.law.cornell.edu/cfr/text/2/184.3) | Melt-based origin rule | US federal regulation, public domain |

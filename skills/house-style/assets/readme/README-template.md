@@ -4,13 +4,14 @@
 
 `<Up to four badges: checks, release, license, each linked to what it reports.>`
 
-`<The problem it solves and for whom, in two or three sentences. No history, no list of tools used.>`
+`<The problem it solves and for whom, in two or three sentences. No history, no list of tools.>`
 
 `<Where it runs, and who makes and maintains it, linked.>`
 
-`<One picture: a real request and its result, or a real screen. Light and dark versions, with alt text.>`
+`<One picture: a real request and its result, or a real screen. Light and dark, with alt text.>`
 
-[Install](#install) · [Usage](#usage) · [Why trust it](#why-trust-it) · [Development](#development)
+[Install](#install) · [Usage](#usage) · [Why trust it](#why-trust-it) ·
+[Development](#development)
 
 ## Requirements
 

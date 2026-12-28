@@ -3,7 +3,7 @@ name: data
 description: "SQL and databases: schemas, migrations, indexes, transactions, row-level security, SQL Server first; a reporting copy of an ERP's data; searching a company's documents. Read it before changing or building any of these, and for a question on one."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-26"
+  reviewed: "2026-12-28"
 ---
 
 # Data

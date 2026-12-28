@@ -83,15 +83,15 @@ and dependencies. A second version of a published rule drifts from the first.
      whose opening line differs from the shared one, in `src/skillcheck/core/any_agent.py`. A module
      about one product may name its features, and says what the others have.
    - **The opening line gets the module read.** Naming Claude's Read tool there once took 35 of 70
-     requests to their module, against 27 without (`docs/decisions.md`, 2026-11-25). The line now says
-     "open the module file ... and read it", which names no tool: 47 of 56 requests did as expected in
-     each of two runs, against 48 with the old line (2026-12-27). Retest a change to it with
-     `--triggers`, and on a model that isn't Claude.
+     requests to their module, against 27 without (`docs/decisions.md`, 2026-11-25). The line now
+     says "open the module file ... and read it", which names no tool: 47 of 56 requests did as
+     expected in each of two runs, against 48 with the old line (2026-12-27). Retest a change to it
+     with `--triggers`, and on a model that isn't Claude.
    - **Windows 11 and Linux, a home PC and a company's** (the owner, same day). Where advice differs
-     between them, the module gives each, labeled, or says in its first lines which it's for. Look for
-     paths, shells, administrator rights, Windows Home against Pro, updates IT controls, licenses free
-     only for personal use, and company data. The `windows-and-linux` module holds what they share.
-     Nothing checks this; the review does.
+     between them, the module gives each, labeled, or says in its first lines which it's for. Look
+     for paths, shells, administrator rights, Windows Home against Pro, updates IT controls,
+     licenses free only for personal use, and company data. The `windows-and-linux` module holds
+     what they share. Nothing checks this; the review does.
    - **Safe commands.** A destructive one is shown with a dry run or a confirmation first, and
      nothing is fetched and run (`curl … | sh`).
    - **No network needed for the core guidance,** which claude.ai may not allow, depending on the

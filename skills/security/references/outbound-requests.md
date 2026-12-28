@@ -207,7 +207,7 @@ Severity uses the standard's status words.
 | A URL from a user reaches an HTTP client unchecked | `requests.get`, `fetch`, `HttpClient`, a renderer or image library, given input | `BLOCKER` | A host list, or the code above |
 | Redirects followed | `allow_redirects`, `redirect`, `AllowAutoRedirect` left at the default | `BLOCKER` where input picks the URL | Off, or each hop checked |
 | Checked by name or by text | A regular expression or `startswith` on the URL | `BLOCKER` | Check the connected address |
-| No size or time limit | The client's settings | `GAP` | Set both |
+| No size or time limit | The client's settings | `BLOCKER` in a request handler, else `GAP` | Set both |
 | Metadata service open to plain requests | IMDSv1 allowed | `GAP` | Require IMDSv2 |
 | No limit on what the process can reach | Egress rules for the service | `GAP` | A proxy or firewall rule |
 
@@ -216,7 +216,8 @@ Severity uses the standard's status words.
 ### Checking the connected address
 
 - **The reason:** SSRF turns your server into the attacker's browser inside your network, and it
-  sits in A01:2025 (fact `sec-a01`). Only the address the socket uses is a fact; the name is a claim.
+  sits in A01:2025 (fact `sec-a01`). Only the address the socket uses is a fact; the name is a
+  claim.
 - **What others do:** check the host name, then hand the URL to a client, which looks it up again.
 - **What it costs:** forty lines and a test per language. It refuses everything on a network
   that reaches IPv4 only through NAT64, which is the safe way to fail.

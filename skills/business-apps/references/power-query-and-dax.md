@@ -167,7 +167,8 @@ Severity uses the standard's status words.
 
 ### Measures, `VAR` and `DIVIDE`
 
-- **The reason:** measures follow the report's filters and take no storage. `VAR` evaluates once; `DIVIDE` returns blank, which visuals hide.
+- **The reason:** measures follow the report's filters and take no storage. `VAR` evaluates once;
+  `DIVIDE` returns blank, which visuals hide.
 - **When to choose differently:** a column you slice by, ideally computed in the source.
 
 ### Saying which time intelligence

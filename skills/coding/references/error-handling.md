@@ -102,7 +102,7 @@ Severity uses the standard's status words.
 | Exit codes with two meanings | One code for different outcomes; no table | `DRIFT` | Rule 3 |
 | A child's result flattened | Status defaulted to an integer; arguments or cut output lost | `GAP` | Rule 4 |
 | An unsafe retry | Non-idempotent work retried; no backoff, cap or deadline | `DRIFT` | Rule 6 |
-| No timeout | A network or process call left to its default | `GAP` | A timeout and a deadline |
+| No timeout | A network or process call left to its default | `BLOCKER` in a request handler, else `GAP` | A timeout and a deadline |
 | A cause dropped | A wrap without it; only the message logged | `DRIFT` | Rule 5 |
 
 ## Why

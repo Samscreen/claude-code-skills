@@ -77,10 +77,10 @@ if ($LASTEXITCODE -ne 0) { throw "git clone failed with exit code $LASTEXITCODE"
 
 ### Installing modules
 
-- **Use PSResourceGet,** which replaces PowerShellGet and PackageManagement (fact `ps-psresource`). It
-  comes with PowerShell 7.4 and later, and installs on 5.1.
-- **Pin the exact version, from a named repository.** Anyone can publish to the PowerShell Gallery, so
-  read the author, the project page and the name's spelling first:
+- **Use PSResourceGet,** which replaces PowerShellGet and PackageManagement (fact `ps-psresource`).
+  It comes with PowerShell 7.4 and later, and installs on 5.1.
+- **Pin the exact version, from a named repository.** Anyone can publish to the PowerShell Gallery,
+  so read the author, the project page and the name's spelling first:
 
 ```powershell
 $module = @{
@@ -94,7 +94,8 @@ Install-PSResource @module
 ```
 
 - **`-Version '6.3.0'` means exactly that one.** A minimum is `'[6.3.0, ]'` (fact
-  `ps-psresource-range`). `Install-Module` had separate parameters, so an old script needs rewriting.
+  `ps-psresource-range`). `Install-Module` had separate parameters, so an old script needs
+  rewriting.
 - **Leave the Gallery untrusted,** and pass `-TrustRepository` in the one job that needs no prompt.
 
 ## Mistakes

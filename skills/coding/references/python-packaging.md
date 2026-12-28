@@ -60,7 +60,8 @@ Those floors are the first versions that take the new license fields (fact `pkg-
 ### Moving an old license field
 
 - `license = {text = "MIT"}` becomes `license = "MIT"`.
-- `license = {file = "LICENSE"}` becomes the license's SPDX name, plus `license-files = ["LICENSE"]`.
+- `license = {file = "LICENSE"}` becomes the license's SPDX name, plus
+  `license-files = ["LICENSE"]`.
 - `tool.setuptools.license-files` becomes `project.license-files`, on the same deadline.
 - Remove the `License ::` classifiers in the same change. With both, setuptools stops the build.
 
@@ -115,8 +116,8 @@ workflow built the file, not that it's safe.
   `uv sync`.
 - **`import pkg_resources`.** setuptools 82 removed it (fact `pkg-resources-gone`). Use
   `importlib.resources` and `importlib.metadata`.
-- **The `id-token` permission at the top of the workflow.** Every job, and every action in it, can then
-  publish.
+- **The `id-token` permission at the top of the workflow.** Every job, and every action in it, can
+  then publish.
 - **A PyPI token kept "in case" after trusted publishing works.** Delete it, on PyPI and in the
   repository's secrets.
 - **Leaving a former maintainer's publisher in place.** It belongs to the project, so removing the
@@ -156,8 +157,8 @@ Severity uses the standard's status words.
   one run and lasts minutes.
 - **What it costs:** whoever can change that workflow can publish. That's why it needs an
   environment with an approver.
-- **When to choose differently:** a private index that doesn't support it still needs a token, scoped
-  to one project.
+- **When to choose differently:** a private index that doesn't support it still needs a token,
+  scoped to one project.
 
 ### The license deadline
 

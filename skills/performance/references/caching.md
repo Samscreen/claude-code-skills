@@ -8,8 +8,9 @@ cache library in Python, Node.js, .NET, Rust or Java.
 Finding what's slow and the concurrency around a cache are `performance-and-concurrency`'s, and
 proving a cache made something faster is `benchmarking`'s. Caching what a CI job builds is
 `ci-speed`'s. Retries for the call behind a cache are `error-handling`'s, and its deadline, cap and
-circuit breaker `slow-dependencies`'; emitting the hit and miss metrics is `logging-and-observability`'s. HTTP
-`Cache-Control` headers and a CDN's settings are outside it, apart from their defaults for errors.
+circuit breaker `slow-dependencies`'; emitting the hit and miss metrics is
+`logging-and-observability`'s. HTTP `Cache-Control` headers and a CDN's settings are outside it,
+apart from their defaults for errors.
 
 ## Rules
 

@@ -5,9 +5,9 @@ table or one number is better, where an axis starts, and what to do about pies, 
 gauges, 3D, uncertainty, missing data and process data.
 
 How much to put on a chart or a dashboard, and labels, order and number format, are
-`readable-charts-and-dashboards`'; color, contrast and libraries
-`data-visualization`'s; text alternatives `accessible-charts`'; screens on a wall `wall-displays`'. A company's own chart style sits on
-top of this module, in that company's repository.
+`readable-charts-and-dashboards`'; color, contrast and libraries `data-visualization`'s; text
+alternatives `accessible-charts`'; screens on a wall `wall-displays`'. A company's own chart style
+sits on top of this module, in that company's repository.
 
 ## Rules
 

@@ -8,17 +8,18 @@ The machines' network is `shop-floor-network`'s; running a service, `internal-to
 
 ## Rules
 
-1. **Write the question first,** such as "what stopped the table last week?". Run time and the longest
-   stops answer most.
+1. **Write the question first,** such as "what stopped the table last week?". Run time and the
+   longest stops answer most.
 2. **Ask the machine before fitting a sensor.** Many controls already count what you want.
-3. **Only read.** Many of these interfaces also write (facts `mdt-siemens`, `mdt-haas`, `mdt-fanuc`):
-   use an account with no write rights, and never tap the cable between a control and its supply.
+3. **Only read.** Many of these interfaces also write (facts `mdt-siemens`, `mdt-haas`,
+   `mdt-fanuc`): use an account with no write rights, and never tap the cable between a control and
+   its supply.
 4. **Run one collector** for everyone: controls allow few connections (fact `mdt-siemens`).
 5. **Store raw readings, and never overwrite one.** Work out differences in the query. A counter
    that falls was reset, or belongs to a new job.
 6. **Keep two times:** the machine's and the collector's, both UTC.
-7. **"Unknown" is a state.** `UNAVAILABLE` isn't stopped, and a gap isn't running. Show unknown hours
-   beside run hours.
+7. **"Unknown" is a state.** `UNAVAILABLE` isn't stopped, and a gap isn't running. Show unknown
+   hours beside run hours.
 8. **Prove it:** compare one shift against a person's notes before anyone uses the numbers.
 9. **Measure machines, not people,** and tell operators first what's collected, who sees it and why.
 
@@ -34,9 +35,11 @@ The machines' network is `shop-floor-network`'s; running a service, `internal-to
 | Any other | The options list from its maker | A published OPC UA model for its kind doesn't mean yours has it |
 | Nothing to read | A spare "in cycle" relay, a stack light, or a current sensor | Below |
 
-- **MTConnect answers in a browser:** `/probe` lists what a machine reports, `/current` its state now.
+- **MTConnect answers in a browser:** `/probe` lists what a machine reports, `/current` its state
+  now.
 - **OPC UA:** with uv, `uvx --from asyncua uadiscover -u opc.tcp://ADDRESS:4840` lists a server's
-  security modes (fact `mdt-asyncua`). Choose sign and encrypt, check its certificate, and subscribe.
+  security modes (fact `mdt-asyncua`). Choose sign and encrypt, check its certificate, and
+  subscribe.
 - **Files, such as a job log:** read a copy. Formats change, so stop on a line you can't read.
 - **How often:** no general safe rate was found. Take the maker's limit, else start at 5 seconds.
 
@@ -44,24 +47,25 @@ The machines' network is `shop-floor-network`'s; running a service, `internal-to
 |---|---|---|
 | Is the port open? | `Test-NetConnection ADDRESS -Port 5134` | `nc -vz ADDRESS 5134` |
 
-**At home,** practice on the public demo agent, `https://demo.mtconnect.org`. **At work,** ask whoever
-runs the network before scanning a port, and the maker about warranty. The data is the company's: keep
-it off personal accounts and unapproved AI tools.
+**At home,** practice on the public demo agent, `https://demo.mtconnect.org`. **At work,** ask whoever runs the network before
+scanning a port, and the maker about warranty. The data is the company's: keep it off personal
+accounts and unapproved AI tools.
 
 ### Sensors are electrical work
 
-- **Fitting one inside a cabinet is a qualified person's job,** with the power locked out. "Qualified"
-  means trained and shown able on that equipment (fact `mdt-osha`). At home, use an electrician too.
-- **A current sensor shows power drawn, not good work.** Warm-up and idle draw too: record each state
-  for a few minutes and set the threshold between them. It can't tell a fault from lunch.
+- **Fitting one inside a cabinet is a qualified person's job,** with the power locked out.
+  "Qualified" means trained and shown able on that equipment (fact `mdt-osha`). At home, use an
+  electrician too.
+- **A current sensor shows power drawn, not good work.** Warm-up and idle draw too: record each
+  state for a few minutes and set the threshold between them. It can't tell a fault from lunch.
 
 ### A collector that admits what it missed
 
-An agent numbers its observations and holds the newest, so a collector that was off can catch up. Two
-things break that: the agent restarts from 1 with a new `instanceId`, or its buffer rolls past your
-place (fact `mdt-agent`). This records each as a gap. It needs Python 3.11 and nothing else: run
-`python collector.py http://192.0.2.10:5000`. As a service, give `machines.db` its full path. Tested
-on Linux against the public agent and a simulated one that restarted and overran; not on Windows.
+An agent numbers its observations and holds the newest, so a collector that was off can catch up.
+Two things break that: the agent restarts from 1 with a new `instanceId`, or its buffer rolls past
+your place (fact `mdt-agent`). This records each as a gap. It needs Python 3.11 and nothing else:
+run `python collector.py http://192.0.2.10:5000`. As a service, give `machines.db` its full path. Tested on Linux against
+the public agent and a simulated one that restarted and overran; not on Windows.
 
 ```python
 """Copy an MTConnect agent's events into SQLite, noting what was missed. It only reads."""
@@ -173,8 +177,8 @@ if __name__ == "__main__":
         time.sleep(5)
 ```
 
-- **Run hours:** `sum(julianday(known_until) - julianday(start_at)) * 24` from `execution_span` where
-  `value` is `ACTIVE`. **Unknown** runs from `known_until` to `end_at`, plus `UNAVAILABLE`.
+- **Run hours:** `sum(julianday(known_until) - julianday(start_at)) * 24` from `execution_span`
+  where `value` is `ACTIVE`. **Unknown** runs from `known_until` to `end_at`, plus `UNAVAILABLE`.
 - **Clock error** is `collected_at` against `agent_at` in `position`. If it grows, fix the agent's.
 - **Jobs** go in their own table, with start and end, joined by overlapping times.
 - One SQLite file on the collector's own disk suits a few machines; keep raw rows a year or more.
@@ -187,8 +191,8 @@ if __name__ == "__main__":
 - **Comparing OEE (overall equipment effectiveness) between machines.** In one study of 884, 702 had
   100% performance, the system's default (fact `mdt-oee`).
 - **A long list of stop reasons.** Start with a few and "other".
-- **What AI assistants get wrong:** ports, option names and versions; and `from=0`, which the standard
-  allows and the public agent refused.
+- **What AI assistants get wrong:** ports, option names and versions; and `from=0`, which the
+  standard allows and the public agent refused.
 
 ## Audit
 
@@ -204,16 +208,16 @@ if __name__ == "__main__":
 
 ### Raw rows and gaps
 
-- **The reason:** a mistake in the sums can be fixed later only if the readings are there, and a hidden
-  gap reads as an idle machine.
+- **The reason:** a mistake in the sums can be fixed later only if the readings are there, and a
+  hidden gap reads as an idle machine.
 - **What it costs:** disk, and a report that says "unknown".
-- **When to choose differently:** for one weekly figure, write down the control's own hour counter. With
-  many makes and nobody to maintain a collector, buy a system that exports raw data.
+- **When to choose differently:** for one weekly figure, write down the control's own hour counter.
+  With many makes and nobody to maintain a collector, buy a system that exports raw data.
 
 ### Machines, not people
 
-- **The reason:** a review of 94 samples found no evidence that monitoring people improves their work,
-  and more stress. Being open about it went with better attitudes (fact `mdt-ravid`).
+- **The reason:** a review of 94 samples found no evidence that monitoring people improves their
+  work, and more stress. Being open about it went with better attitudes (fact `mdt-ravid`).
 - **The law:** the US labor board's counsel withdrew a memo on electronic monitoring in 2025 (fact
   `mdt-nlrb`), not the law under it, and states and other countries add rules. Ask a lawyer before
   tying data to names.

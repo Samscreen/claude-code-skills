@@ -4,9 +4,9 @@ Read this to run Windows 11 and Linux together: both on one PC (dual boot), Linu
 (WSL), Windows in a virtual machine, or files, screens and printers shared between PCs. Linux PCs in
 a company run on Microsoft's tools, joined to its accounts and management, aren't covered yet.
 
-Code that runs on both is `windows-and-linux`'s; one system's upkeep, `linux`'s or `windows-admin`'s;
-firewalls and VPNs, `networking-security`'s; domains, `active-directory-security`'s; games, the
-`linux-gaming` skill's.
+Code that runs on both is `windows-and-linux`'s; one system's upkeep, `linux`'s or
+`windows-admin`'s; firewalls and VPNs, `networking-security`'s; domains,
+`active-directory-security`'s; games, the `linux-gaming` skill's.
 
 ## Rules
 
@@ -16,8 +16,9 @@ firewalls and VPNs, `networking-security`'s; domains, `active-directory-security
 2. **Pick the smallest setup that does the job.** Linux command-line tools: WSL. A few Windows
    programs on a Linux PC: a virtual machine. Full use of the hardware by both: dual boot. On a
    company's PC, ask IT before any of them.
-3. **Give each system its own disk, and choose between them in the firmware's boot menu.** That keeps
-   an installer off the other's boot files. The firmware, Secure Boot keys and TPM stay shared.
+3. **Give each system its own disk, and choose between them in the firmware's boot menu.** That
+   keeps an installer off the other's boot files. The firmware, Secure Boot keys and TPM stay
+   shared.
 4. **Suspend BitLocker before a change to firmware, keys or partitions, then resume it** (fact
    `mwl-suspend`).
 5. **Add the 2023 Secure Boot certificates; never remove the 2011 ones** (fact `mwl-shim`).
@@ -100,8 +101,8 @@ We found no Microsoft page for the other clock fix, `RealTimeIsUniversal` in Win
 ### WSL
 
 - Keep a project on the side whose tools use it (fact `wl-wsl`).
-- Back up with `wsl --export Ubuntu D:\ubuntu.tar`. `wsl --unregister` deletes everything in it (fact
-  `mwl-wsl`).
+- Back up with `wsl --export Ubuntu D:\ubuntu.tar`. `wsl --unregister` deletes everything in it
+  (fact `mwl-wsl`).
 - A USB device needs `usbipd-win`, and Windows loses it while Linux has it.
 - At work, Intune can limit or block WSL. Windows' updates don't patch what's inside it, and
   Defender's plug-in shows only events there (fact `mwl-edr`).
@@ -110,8 +111,8 @@ We found no Microsoft page for the other clock fix, `RealTimeIsUniversal` in Win
 
 - **Turning Secure Boot off to fix a boot.** BitLocker may then ask for its key. Update the
   boot loader.
-- **`force`, or deleting `hiberfil.sys`, to get a write mount.** Either can lose Windows' data. Start
-  Windows, then choose Restart, which shuts it down fully (fact `mwl-fast`).
+- **`force`, or deleting `hiberfil.sys`, to get a write mount.** Either can lose Windows' data.
+  Start Windows, then choose Restart, which shuts it down fully (fact `mwl-fast`).
 
 ## Audit
 

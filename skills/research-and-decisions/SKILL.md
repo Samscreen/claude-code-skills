@@ -3,7 +3,7 @@ name: research-and-decisions
 description: "Checking a report, study, quote, vendor claim or AI answer at its source; sources that disagree; starting on a new subject; choosing between options. Read it before research, a recommendation or a decision, and before any question about them."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-26"
+  reviewed: "2026-12-28"
 ---
 
 # Research and decisions

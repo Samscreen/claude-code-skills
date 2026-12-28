@@ -69,8 +69,8 @@ resource "aws_db_instance" "main" {
 }
 ```
 
-Nobody can read that password again, so write it to a secret manager too, through that resource's own
-write-only argument, in the same apply.
+Nobody can read that password again, so write it to a secret manager too, through that resource's
+own write-only argument, in the same apply.
 
 Terraform has ephemeral values from 1.10 and write-only arguments from 1.11 (facts
 `iac-tf-ephemeral`, `iac-tf-writeonly`); OpenTofu has both from 1.11.0 (fact

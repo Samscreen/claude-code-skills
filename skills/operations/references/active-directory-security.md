@@ -4,16 +4,16 @@ Read this for hardening how computers and services sign in to a Windows domain: 
 signing and channel binding, matching certificates to accounts, AD CS templates, and choosing and
 migrating service accounts (gMSA and dMSA).
 
-Admin tiers, Protected Users, LAPS, Group Policy, RC4 and NTLMv1 are `windows-admin`'s. Moving domain
-controllers to a newer Windows Server is `windows-server-upgrades`'. Reading event logs in quantity
-is `log-analysis`', and sign-in for an application you write `security`'s
+Admin tiers, Protected Users, LAPS, Group Policy, RC4 and NTLMv1 are `windows-admin`'s. Moving
+domain controllers to a newer Windows Server is `windows-server-upgrades`'. Reading event logs in
+quantity is `log-analysis`', and sign-in for an application you write `security`'s
 `sign-in-and-recovery`.
 
 ## Rules
 
 1. **Audit, then enforce, one setting at a time.** Each one here logs who would break first.
-2. **Finish NTLM signing before May 2027,** when servers start refusing clients that don't sign (fact
-   `ads-ntlm-phase2`).
+2. **Finish NTLM signing before May 2027,** when servers start refusing clients that don't sign
+   (fact `ads-ntlm-phase2`).
 3. **Require LDAP signing on every domain controller,** and check after an upgrade: Server 2025
    requires it only where no policy already says otherwise (fact `ads-ldap-upgrade`).
 4. **Set LDAP channel binding to *When supported*, then *Always*.** Signing doesn't protect a simple
@@ -24,7 +24,8 @@ is `log-analysis`', and sign-in for an application you write `security`'s
    `ads-gmsa`). Choose a dMSA only on Server 2025, for a service that can't move to a gMSA.
 7. **Treat dMSAs, their link attributes and AD CS as tier 0** (facts `ads-badsuccessor`,
    `ads-esc-sensor`).
-8. **Date every exception.** A server left on a compatibility setting needs an owner and an end date.
+8. **Date every exception.** A server left on a compatibility setting needs an owner and an end
+   date.
 
 ### NTLM signing
 
@@ -168,17 +169,17 @@ Severity uses the standard's status words.
 
 ### Prefer the older managed account
 
-- **The reason:** gMSA works on every supported Windows Server and has a decade of use. dMSA keeps the
-  secret safer, and its first year brought a full domain takeover.
+- **The reason:** gMSA works on every supported Windows Server and has a decade of use. dMSA keeps
+  the secret safer, and its first year brought a full domain takeover.
 - **What it costs:** the application must accept a gMSA.
-- **When to choose differently:** hosts all on Server 2025 with Credential Guard, and an account nobody
-  dares touch.
+- **When to choose differently:** hosts all on Server 2025 with Credential Guard, and an account
+  nobody dares touch.
 
 ### What isn't settled
 
-The dates are Microsoft's and have moved before. The rules for the attributes behind BadSuccessor come
-from Akamai's testing, not from Microsoft's documents. The commands were checked against their Learn
-pages and not run on a domain.
+The dates are Microsoft's and have moved before. The rules for the attributes behind BadSuccessor
+come from Akamai's testing, not from Microsoft's documents. The commands were checked against their
+Learn pages and not run on a domain.
 
 ## Facts
 

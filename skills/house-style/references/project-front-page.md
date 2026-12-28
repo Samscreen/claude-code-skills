@@ -1,8 +1,8 @@
 # A project's front page
 
-Read this for a README that has to represent whoever publishes it: what a visitor sees first, badges,
-pictures, claims a reader can check, tone, and how to look the page over before it ships. The same
-bar holds for any page the public opens: a changelog, a security policy, a guide.
+Read this for a README that has to represent whoever publishes it: what a visitor sees first,
+badges, pictures, claims a reader can check, tone, and how to look the page over before it ships.
+The same bar holds for any page the public opens: a changelog, a security policy, a guide.
 
 The sections every README has, and their order, are `markdown-format`'s; plain words and claims,
 `writing-style`; the pages behind the README, `documentation`. Colors, contrast and charts are the
@@ -15,23 +15,24 @@ the worked example: <https://github.com/Samscreen/claude-code-skills#readme>.
 
 1. **Answer three questions on the first screen:** what it does, for whom, and who stands behind it.
    A visitor often sees the README first (fact `pf-first`) and decides there.
-2. **Show it once, with something true.** One picture of a real request and its result, a real screen
-   or real output. A logo wall, a count of features or a chart of nothing much says you had no
-   example.
+2. **Show it once, with something true.** One picture of a real request and its result, a real
+   screen or real output. A logo wall, a count of features or a chart of nothing much says you had
+   no example.
 3. **Give every claim somewhere to check it.** "Tested" links to the tests, "signed" to the release.
    A claim with nowhere to point comes out.
-4. **State the limits on the same page,** in plain words: what hasn't been tried, and what it doesn't
-   replace. It's the line that makes the rest believable.
+4. **State the limits on the same page,** in plain words: what hasn't been tried, and what it
+   doesn't replace. It's the line that makes the rest believable.
 5. **Installing takes one copy and paste,** and comes right after the first screen.
 6. **Use a badge only for something live or legal:** checks, the release, a scheduled job, the
    license. Four is plenty, and each links to what it reports.
-7. **Write a picture's words out again in its `alt` text,** and give it a light and a dark version. Where
-   its text is too small on a phone, add a narrow one.
-8. **Leave out numbers that drift,** such as how many modules or tests there are, unless a check fails
-   when they're wrong.
-9. **Sound like a capable colleague:** warm, direct and exact. No "blazing fast", no exclamation marks,
-   no joke at a reader's expense, and no emoji standing in for words.
-10. **Look at the page before it ships,** as in the list below. Correct Markdown can still look wrong.
+7. **Write a picture's words out again in its `alt` text,** and give it a light and a dark version.
+   Where its text is too small on a phone, add a narrow one.
+8. **Leave out numbers that drift,** such as how many modules or tests there are, unless a check
+   fails when they're wrong.
+9. **Sound like a capable colleague:** warm, direct and exact. No "blazing fast", no exclamation
+   marks, no joke at a reader's expense, and no emoji standing in for words.
+10. **Look at the page before it ships,** as in the list below. Correct Markdown can still look
+    wrong.
 
 ### A picture for light, dark and phone
 
@@ -64,12 +65,12 @@ Draw each on its own filled background, so it stays readable if the wrong one is
 ## Mistakes
 
 - **A page written for its author:** the history, the architecture, then how to use it.
-- **Claims with no proof:** "production-ready", "enterprise-grade", "trusted by teams". AI assistants
-  write these unasked. Say what was run instead.
+- **Claims with no proof:** "production-ready", "enterprise-grade", "trusted by teams". AI
+  assistants write these unasked. Say what was run instead.
 - **A row of badges for tools used:** they tell a visitor nothing they can act on.
 - **"Works everywhere"** where one system was tried. Say "written for" and list what was tried.
-- **A table with four columns of prose.** On a phone each word gets its own line. Two columns, one line
-  each.
+- **A table with four columns of prose.** On a phone each word gets its own line. Two columns, one
+  line each.
 - **Polishing the README and leaving what it links to.** The next click undoes the impression.
 
 ## Audit
@@ -94,14 +95,14 @@ Severity uses the standard's status words.
 - **What others do, and why:** popular tools lead with a benchmark chart, since speed is why people
   switch to them. Do that where a measured number is your reason too.
 - **What it costs:** a picture to keep true, so test it against what it shows.
-- **When to choose differently:** an internal tool with five users needs a short page with the sections and
-  no picture.
+- **When to choose differently:** an internal tool with five users needs a short page with the
+  sections and no picture.
 
 ### Few badges
 
 - **The advice:** only live or legal ones.
-- **The reason:** a badge is a claim that updates itself. One that can't change is decoration, and a red
-  one left red says nobody looks.
+- **The reason:** a badge is a claim that updates itself. One that can't change is decoration, and a
+  red one left red says nobody looks.
 - **What it costs:** most come from a third-party service, which can be down.
 - **When to choose differently:** a package on several registries may show each one's version.
 

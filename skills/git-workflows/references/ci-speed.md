@@ -42,9 +42,9 @@ on the pins, the build script's hash and the toolchain version.
   share 20 concurrent jobs (fact `concurrent-jobs`). Narrow `push` to the default and release
   branches, and open a pull request before reading a branch's CI.
 - Put fast checks, such as lint and types, in their own job, so a failure shows in a minute.
-- **Know the bill on private repositories.** Each job rounds up to a whole minute, at $0.006 on Linux,
-  $0.010 on Windows and $0.062 on macOS, and ten ten-second jobs cost ten minutes. With no payment
-  method, runs stop once the plan's allowance is gone. Public repositories are free (fact
+- **Know the bill on private repositories.** Each job rounds up to a whole minute, at $0.006 on
+  Linux, $0.010 on Windows and $0.062 on macOS, and ten ten-second jobs cost ten minutes. With no
+  payment method, runs stop once the plan's allowance is gone. Public repositories are free (fact
   `actions-price`).
 
 ### Is the run on the default branch needed?

@@ -35,8 +35,8 @@ wrote, `agent-written-tests`.
 8. **Keep the search as a test when it's right nearly every time,** and give it a floor: it fails if
    it looks at fewer places than it should. One that raises mostly false alarms stays a search you
    run by hand.
-9. **After the second bug of one family, change what allows it:** one function everyone calls, a type
-   that can't be blank, a linter rule. A third fix in a third place is the wrong answer.
+9. **After the second bug of one family, change what allows it:** one function everyone calls, a
+   type that can't be blank, a linter rule. A third fix in a third place is the wrong answer.
 
 ### How far to look
 
@@ -78,22 +78,22 @@ Severity uses the standard's status words.
 - **The advice:** after each fix, name the mistake and search for it elsewhere.
 - **The reason:** Google's Project Zero studied 18 flaws found in use by attackers in the first half
   of 2022. At least nine were variants of flaws already patched, and at least half could have been
-  prevented by fuller fixes and regression tests (fact `bf-pz-variants`). Those are security holes in
-  a few large products, not ordinary bugs, so take the lesson and not the rate.
+  prevented by fuller fixes and regression tests (fact `bf-pz-variants`). Those are security holes
+  in a few large products, not ordinary bugs, so take the lesson and not the rate.
 - **What others do, and why:** security teams call it variant analysis, and CodeQL was built for it:
   one known flaw becomes a query for the rest (fact `bf-codeql`).
-- **What it costs:** minutes for a word search, and longer where the cause has no fixed spelling. Every
-  candidate has to be read.
+- **What it costs:** minutes for a word search, and longer where the cause has no fixed spelling.
+  Every candidate has to be read.
 - **When to choose differently:** in an outage, ship the narrow fix first and search the same day. A
   true one-off needs no search.
 
 ### Prove the search, and count
 
 - **The advice:** run it on the old code first, and report how many places it looked at.
-- **The reason:** a search that finds nothing looks the same whether the code is clean or the pattern
-  is wrong.
-- **What others do, and why:** many linters print only what they found, since a count on every run is
-  noise. A search written today, for one bug, hasn't earned that trust.
+- **The reason:** a search that finds nothing looks the same whether the code is clean or the
+  pattern is wrong.
+- **What others do, and why:** many linters print only what they found, since a count on every run
+  is noise. A search written today, for one bug, hasn't earned that trust.
 - **What it costs:** one more run, on a checkout of the earlier commit.
 - **When to choose differently:** an established linter's own rule comes with tests of its own.
 

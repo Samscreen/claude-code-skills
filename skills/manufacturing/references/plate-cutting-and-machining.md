@@ -54,8 +54,8 @@ itself. Nesting and the cutting file are `cad-to-cut`.
     side of the kerf squarer, so cut outside profiles clockwise and holes counterclockwise.
 11. **Drill, tap and mill AR plate with carbide, a rigid setup and the mill's data.** HSS only
     within its limit (fact `cut-hss-limit`). Clamp on metal supports, keep the drill short, use
-    coolant, and ease the feed off a moment before breakthrough. Use coated four-flute taps where the
-    mill allows, and thread-mill the hardest grades (fact `cut-thread-mill`).
+    coolant, and ease the feed off a moment before breakthrough. Use coated four-flute taps where
+    the mill allows, and thread-mill the hardest grades (fact `cut-thread-mill`).
 12. **Ventilate when cutting galvanized plate** (fact `zinc-indoors`).
 
 ## Mistakes
@@ -158,7 +158,7 @@ Mill and maker figures, each named elsewhere by its ID. Checked 2026-12-07.
 | `cut-shear-limit` | SSAB shears and punches only Hardox 400 and 450, to 10 mm (0.39 in) | [SSAB 106](https://www.ssab.com/-/media/files/en/hardox/cutting-recommendations-for-hardox-wear-plate-106env32025.pdf) | "are limited to Hardox® 400 and Hardox® 450 up to 10 mm (0.394”) in plate thickness" | 2026-12-07 | 2027-12-07 |
 | `cut-hole-ratio` | Plasma holes: diameter at least the thickness | [Hypertherm](https://www.hypertherm.com/resources/faqs/how-can-i-cut-better-holes/) | "The general rule is to use a one-to-one thickness-to-hole ratio." | 2026-12-07 | 2027-06-07 |
 | `cut-small-hole` | A small plasma hole is under 1.5 times the thickness | [Hypertherm](https://www.hypertherm.com/resources/system-support/maintenance-and-use/cut-quality/hole-quality/) | "any hole whose diameter is less than 1.5 times the material thickness" | 2026-12-07 | 2027-06-07 |
-| `cut-true-hole` | True Hole: mild steel to 25 mm (1 in), holes 2 to 1 times the thickness | [Hypertherm](https://www.hypertherm.com/solutions/about-our-products/surecut-technology/true-hole/) | "diameter-to-material thickness ratio ranges from 2:1 to 1:1" | 2026-12-07 | 2027-06-07 |
+| `cut-true-hole` | True Hole: mild steel to 25 mm (1 in) at 300 A (fact `cutset-true-hole-rows` has more), holes 2 to 1 times the thickness | [Hypertherm](https://www.hypertherm.com/solutions/about-our-products/surecut-technology/true-hole/) | "diameter-to-material thickness ratio ranges from 2:1 to 1:1" | 2026-12-07 | 2027-06-07 |
 | `cut-iso9013-current` | ISO 9013:2017, with Amendment 1:2024, is current | [SIS](https://www.sis.se/en/produkter/manufacturing-engineering/welding-brazing-and-soldering/welding-processes/iso-90132017amd-12024/) | "ISO 9013:2017/Amd 1:2024" and "quality tolerances — Amendment 1 Status: Valid" | 2026-12-26 | 2027-12-26 |
 | `cut-c46m-adopts` | AWS C4.6M is the US adoption of ISO 9013:2002 | [AWS](https://pubs.aws.org/p/1158/c46m2006r2012iso-90132002-idt-thermal-cutting-classification-of-thermal-cuts-geometric-product-specification-and-quality-tolerances) | "This is the U.S. national adoption of ISO 9013:2002" | 2026-12-07 | 2027-12-07 |
 | `cut-hss-limit` | SSAB limits HSS drills to unstable machines and 500 HBW | [SSAB 104](https://www.ssab.com/-/media/files/en/hardox/machining-of-hardox-wear-plate104env22024.pdf) | "HSS drills are only suitable up to 500 Brinell" | 2026-12-07 | 2027-12-07 |

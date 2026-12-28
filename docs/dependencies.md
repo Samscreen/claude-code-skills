@@ -17,23 +17,23 @@ freshness run and the release workflow both run it.
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
 | `standards` | 0.1.89 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.53.0 |
-| `engineering` | 0.1.89 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-27 |
-| `engineering` | 0.1.89 | Apache-2.0 | `architecture` | reviewed 2026-12-24 |
-| `engineering` | 0.1.89 | Apache-2.0 | `business-apps` | reviewed 2026-12-27 |
+| `engineering` | 0.1.89 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-28 |
+| `engineering` | 0.1.89 | Apache-2.0 | `architecture` | reviewed 2026-12-28 |
+| `engineering` | 0.1.89 | Apache-2.0 | `business-apps` | reviewed 2026-12-28 |
 | `engineering` | 0.1.89 | Apache-2.0 | `coding` | reviewed 2026-12-28 |
-| `engineering` | 0.1.89 | Apache-2.0 | `performance` | reviewed 2026-12-27 |
-| `engineering` | 0.1.89 | Apache-2.0 | `data` | reviewed 2026-12-26 |
-| `engineering` | 0.1.89 | Apache-2.0 | `git-workflows` | reviewed 2026-12-27 |
+| `engineering` | 0.1.89 | Apache-2.0 | `performance` | reviewed 2026-12-28 |
+| `engineering` | 0.1.89 | Apache-2.0 | `data` | reviewed 2026-12-28 |
+| `engineering` | 0.1.89 | Apache-2.0 | `git-workflows` | reviewed 2026-12-28 |
 | `engineering` | 0.1.89 | Apache-2.0 | `house-style` | reviewed 2026-12-28 |
-| `engineering` | 0.1.89 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
-| `engineering` | 0.1.89 | Apache-2.0 | `manufacturing` | reviewed 2026-12-26 |
-| `engineering` | 0.1.89 | Apache-2.0 | `operations` | reviewed 2026-12-27 |
-| `engineering` | 0.1.89 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-26 |
-| `engineering` | 0.1.89 | Apache-2.0 | `research-and-decisions` | reviewed 2026-12-26 |
-| `engineering` | 0.1.89 | Apache-2.0 | `security` | reviewed 2026-12-26 |
+| `engineering` | 0.1.89 | Apache-2.0 | `human-factors` | reviewed 2026-12-28 |
+| `engineering` | 0.1.89 | Apache-2.0 | `manufacturing` | reviewed 2026-12-28 |
+| `engineering` | 0.1.89 | Apache-2.0 | `operations` | reviewed 2026-12-28 |
+| `engineering` | 0.1.89 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-28 |
+| `engineering` | 0.1.89 | Apache-2.0 | `research-and-decisions` | reviewed 2026-12-28 |
+| `engineering` | 0.1.89 | Apache-2.0 | `security` | reviewed 2026-12-28 |
 | `engineering` | 0.1.89 | Apache-2.0 | `testing` | reviewed 2026-12-28 |
-| `engineering` | 0.1.89 | Apache-2.0 | `user-experience` | reviewed 2026-12-27 |
-| `engineering` | 0.1.89 | Apache-2.0 | `visual-design` | reviewed 2026-12-26 |
+| `engineering` | 0.1.89 | Apache-2.0 | `user-experience` | reviewed 2026-12-28 |
+| `engineering` | 0.1.89 | Apache-2.0 | `visual-design` | reviewed 2026-12-28 |
 | `personal` | 0.1.89 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
 | `personal` | 0.1.89 | Apache-2.0 | `optical-discs` | reviewed 2026-12-28 |
 
@@ -41,9 +41,9 @@ freshness run and the release workflow both run it.
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 527 |
+| Markdown | 533 |
 | JSON | 233 |
-| Python | 77 |
+| Python | 78 |
 | YAML | 26 |
 | Shell | 4 |
 | TOML | 2 |
@@ -288,9 +288,9 @@ again.
 | `coding` | mesonbuild.com | 20 |
 | `coding` | nodejs.org | 20 |
 | `coding` | tiswww.case.edu | 16 |
-| `coding` | www.php.net | 16 |
 | `coding` | kotlinlang.org | 15 |
 | `coding` | man7.org | 15 |
+| `coding` | www.php.net | 15 |
 | `coding` | pypi.org | 14 |
 | `coding` | docs.astral.sh | 13 |
 | `coding` | gcc.gnu.org | 13 |
@@ -722,25 +722,26 @@ again.
 | `manufacturing` | www.hobartbrothers.com | 6 |
 | `manufacturing` | www.lincolnelectric.com | 6 |
 | `manufacturing` | www.wilatooling.com | 6 |
+| `manufacturing` | www.algoma.com | 5 |
 | `manufacturing` | www.imoa.info | 5 |
 | `manufacturing` | www.simona.de | 5 |
 | `manufacturing` | esab.com | 4 |
 | `manufacturing` | help.autodesk.com | 4 |
-| `manufacturing` | www.algoma.com | 4 |
 | `manufacturing` | www.nasa.gov | 4 |
 | `manufacturing` | wwwassets.e-ci.com | 4 |
 | `manufacturing` | blog-oh.haverboecker.com | 3 |
+| `manufacturing` | cloud.aisc.org | 3 |
 | `manufacturing` | d2mw1gqvnic7hf.cloudfront.net | 3 |
 | `manufacturing` | help.solidworks.com | 3 |
 | `manufacturing` | ntrs.nasa.gov | 3 |
 | `manufacturing` | www.buildusingsteel.org | 3 |
+| `manufacturing` | www.cmc.com | 3 |
 | `manufacturing` | www.davi.com | 3 |
 | `manufacturing` | www.galvinfo.com | 3 |
 | `manufacturing` | www.iperf.org | 3 |
 | `manufacturing` | www.komasheets.com | 3 |
 | `manufacturing` | www.law.cornell.edu | 3 |
 | `manufacturing` | www.ssina.com | 3 |
-| `manufacturing` | account.aisc.org | 2 |
 | `manufacturing` | bssa.org.uk | 2 |
 | `manufacturing` | haascnc.com | 2 |
 | `manufacturing` | kb.hyperthermcam.com | 2 |
@@ -752,7 +753,6 @@ again.
 | `manufacturing` | www.asme.org | 2 |
 | `manufacturing` | www.aws.org | 2 |
 | `manufacturing` | www.bisalloy.com | 2 |
-| `manufacturing` | www.cmc.com | 2 |
 | `manufacturing` | www.deistermachine.com | 2 |
 | `manufacturing` | www.jfe-steel.co.jp | 2 |
 | `manufacturing` | www.jstage.jst.go.jp | 2 |
@@ -768,7 +768,6 @@ again.
 | `manufacturing` | asq.org | 1 |
 | `manufacturing` | blog.ansi.org | 1 |
 | `manufacturing` | ch-delivery.lincolnelectric.com | 1 |
-| `manufacturing` | cloud.aisc.org | 1 |
 | `manufacturing` | connect.snv.ch | 1 |
 | `manufacturing` | contenthub.itwwelding.com | 1 |
 | `manufacturing` | crafter.fastenal.com | 1 |

@@ -3,7 +3,7 @@ name: human-factors
 description: "What a habit, workaround, double check or familiar tool in people's work is for, before a redesign, automation or optimization removes it. Read it before changing what people do, and before any question about it; never to bend a factual finding."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-11-16"
+  reviewed: "2026-12-28"
 ---
 
 # Human factors

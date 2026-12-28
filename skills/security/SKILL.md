@@ -3,22 +3,21 @@ name: security
 description: "Software security, privacy and licenses: threat models, authentication, cryptography, secrets, the supply chain, OWASP; GDPR, telemetry; MIT, GPL, NOTICE. Read it before handling users, data, keys or packages, and before any question about it."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-26"
+  reviewed: "2026-12-28"
 ---
 
 # Security
 
 **This page is an index. Before you answer, open the module file below that fits the request and read it** (`references/<module>.md` in this skill's folder, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
 
-How to design and review software so that it holds up against someone trying to break it:
-modeling threats, signing people in, checking what each may do, fetching what they point at,
-using cryptography correctly, and recording security events. It also covers what a project owes people and authors:
-personal data, and software licenses. Each language's dangerous calls are `coding`'s
-language security modules, and validating input and encoding output is `coding`'s
-`input-handling`; prompt injection is `agent-engineering`'s `ai-agent-security`, and locking down
-a coding agent its `coding-agent-hardening`. The standard rules on secrets (dimension 7) and dependencies
-(dimension 8); this skill cites those. What code and agents do with dependencies is
-`supply-chain-security`.
+How to design and review software so that it holds up against someone trying to break it: modeling
+threats, signing people in, checking what each may do, fetching what they point at, using
+cryptography correctly, and recording security events. It also covers what a project owes people and
+authors: personal data, and software licenses. Each language's dangerous calls are `coding`'s
+language security modules, and validating input and encoding output is `coding`'s `input-handling`;
+prompt injection is `agent-engineering`'s `ai-agent-security`, and locking down a coding agent its
+`coding-agent-hardening`. The standard rules on secrets (dimension 7) and dependencies (dimension
+8); this skill cites those. What code and agents do with dependencies is `supply-chain-security`.
 
 ## What applies to every module
 

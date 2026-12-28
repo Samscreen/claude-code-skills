@@ -4,9 +4,10 @@ Read this for help that makes a program easy to learn: hints, placeholders, tool
 buttons, links from an error to its topic, first-run tours, empty states that teach, help
 topics, F1 and Help menus, help that matches the release, and measuring it.
 
-Forms are `forms`', and a state for every empty view `interface-patterns`'; error wording, `coding`'s
-`error-responses`; `--help` and man pages, `command-line-interfaces`'; a docs site, `house-style`'s
-`documentation`; telling users what changed, `release-notes`'; tests with people, `testing-with-people`'s.
+Forms are `forms`', and a state for every empty view `interface-patterns`'; error wording,
+`coding`'s `error-responses`; `--help` and man pages, `command-line-interfaces`'; a docs site,
+`house-style`'s `documentation`; telling users what changed, `release-notes`'; tests with people,
+`testing-with-people`'s.
 
 ## Rules
 

@@ -219,7 +219,7 @@ Severity uses the standard's status words.
 |---|---|---|---|
 | AI wrote the Flathub manifest or pull request | Its history, and who opened it | `BLOCKER` | A person writes it |
 | Sandbox opened to the host | `org.freedesktop.Flatpak` in `finish-args` | `BLOCKER` | Drop it, or another format |
-| Runtime out of support | `runtime-version` against fact `las-runtime` | `BLOCKER` | Move up and test |
+| Runtime out of support | `runtime-version` against fact `las-runtime` | `GAP`; `BLOCKER` where it opens files or pages from outside | Move up and test |
 | Old AppImage runtime | `--appimage-version` doesn't name `type2-runtime` | `BLOCKER` | Rebuild |
 | IDs that differ | Desktop file, icon, metainfo, window | `DRIFT` | One ID |
 | No signature or attestation | The download page | `GAP` | Rule 6 |

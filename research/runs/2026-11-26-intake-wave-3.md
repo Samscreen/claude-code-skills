@@ -155,9 +155,8 @@ Neither is among the synced copies any more, so none of it was read.
   - nothing on .NET 6 in 2022.1, EF Core in 2026.1 or the Smart Client's end;
   - placeholder addresses and paths that break this repository's rules;
   - no source for any compatibility claim.
-- **Company detail:** it targets the one ERP 10.2 update the company runs, and its examples use
-  a part-number prefix and product group that may be the company's own numbering. Both go to
-  the private companion's planned `samscreen-epicor`; the numbering is to be confirmed first.
+- **Company detail:** its version and its examples were specific to one company, so they went to the private
+  companion.
 
 ## `solidworks-automation`
 

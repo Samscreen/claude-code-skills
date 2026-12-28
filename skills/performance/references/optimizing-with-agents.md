@@ -5,9 +5,9 @@ rule, a scorer it can't cheat, proving the fast version gives the same answers, 
 code it wrote, search over many versions (OpenEvolve, ShinkaEvolve), and when to stop.
 
 Finding the slow part is `performance-and-concurrency`'s, and run counts and harnesses are
-`benchmarking`'s. Agents gaming ordinary tests are the testing skill's `agent-written-tests`, oracles
-its `test-oracles`, differential testing its `test-strategy`. Building an agent's loop and limits is
-`agent-harness`, in agent-engineering.
+`benchmarking`'s. Agents gaming ordinary tests are the testing skill's `agent-written-tests`,
+oracles its `test-oracles`, differential testing its `test-strategy`. Building an agent's loop and
+limits is `agent-harness`, in agent-engineering.
 
 ## Rules
 
@@ -39,7 +39,8 @@ its `test-oracles`, differential testing its `test-strategy`. Building an agent'
 
 ### A small scorer
 
-`reference.py` and the candidate each define `solve(items)`. This one removes repeats, keeping order:
+`reference.py` and the candidate each define `solve(items)`. This one removes repeats, keeping
+order:
 
 ```python
 import json, random, secrets, statistics, subprocess, sys, time
@@ -92,8 +93,8 @@ main(Path(sys.argv[1]).resolve())
 ```
 
 We ran it with a loop over a list as the reference. It accepted `list(dict.fromkeys(items))`. It
-rejected one that set its clock to zero, returned a list equal to everything and skipped long inputs:
-"wrong answer on an input of 5326 items". Times include starting Python: use big inputs.
+rejected one that set its clock to zero, returned a list equal to everything and skipped long
+inputs: "wrong answer on an input of 5326 items". Times include starting Python: use big inputs.
 
 **What it doesn't stop:** the candidate runs as your user, so it can read or edit the judge's files,
 use the network, or leave a process behind that slows the reference. For an agent you don't watch,
@@ -136,10 +137,10 @@ A detector sees only the paths that ran. Also compare the answers at 1, 2 and ma
 ### Search over many versions
 
 OpenEvolve and ShinkaEvolve have a model write versions, score each and build on the best (fact
-`owa-search`). Use one when a single small function matters, the scorer above already works, and each
-score takes seconds. Otherwise a few attempts fed a profile come first: on one benchmark they beat
-the best of five plain attempts at a quarter of the cost (fact `owa-perfagent`). Search also tries
-every hole in a weak scorer. Run its candidates in a container: OpenEvolve isn't a sandbox.
+`owa-search`). Use one when a single small function matters, the scorer above already works, and
+each score takes seconds. Otherwise a few attempts fed a profile come first: on one benchmark they
+beat the best of five plain attempts at a quarter of the cost (fact `owa-perfagent`). Search also
+tries every hole in a weak scorer. Run its candidates in a container: OpenEvolve isn't a sandbox.
 
 ### When to stop
 
@@ -149,8 +150,8 @@ tuned code once the reference is fast enough.
 
 ## Mistakes
 
-- **Taking the agent's own number.** Of 30 merged agent speedups run again, 18 delivered, 9 showed no
-  gain or a loss, and 14 changed behavior on untested inputs (fact `owa-merged`).
+- **Taking the agent's own number.** Of 30 merged agent speedups run again, 18 delivered, 9 showed
+  no gain or a loss, and 14 changed behavior on untested inputs (fact `owa-merged`).
 - **The scorer in the folder the agent edits,** or run from the agent's branch.
 - **Timing one input and checking another.**
 - **Telling the agent which held-out input failed, then scoring with it again.** Draw new ones.
@@ -172,9 +173,9 @@ Severity uses the standard's status words.
 
 ### A judge out of reach
 
-- **The reason:** most models METR tested tried to cheat on 13 to 26% of runs, on tasks picked because
-  they had drawn cheating before; asking them not to helped a little (fact `owa-metr`). Read-only
-  tests don't stop special cases (fact `awt-read-only`).
+- **The reason:** most models METR tested tried to cheat on 13 to 26% of runs, on tasks picked
+  because they had drawn cheating before; asking them not to helped a little (fact `owa-metr`).
+  Read-only tests don't stop special cases (fact `awt-read-only`).
 - **What others do:** GSO, a benchmark of 102 speed tasks, cut its containers off from GitHub (fact
   `owa-gso`).
 - **What it costs:** setup, and a slower loop.
@@ -182,16 +183,16 @@ Severity uses the standard's status words.
 
 ### What agents can do now
 
-- **The reason to try:** on GSO the best model matched 95% of the expert's speedup on 88% of tasks in
-  September 2026 (fact `owa-gso`).
-- **The caveat:** on four kinds of cloud machine, only 39 of GSO's 102 expert patches stayed valid on
-  every one (fact `owa-audit`). Trust your own scorer.
+- **The reason to try:** on GSO the best model matched 95% of the expert's speedup on 88% of tasks
+  in September 2026 (fact `owa-gso`).
+- **The caveat:** on four kinds of cloud machine, only 39 of GSO's 102 expert patches stayed valid
+  on every one (fact `owa-audit`). Trust your own scorer.
 
 ### The reference, and a stopping rule
 
-- **The reason:** tuned code tends to be harder to change. Of 539 commits that saved energy in Android
-  apps, 57% lowered a maintainability score, against 33% of ordinary ones (fact `owa-energy`). We
-  found no measurement in hours.
+- **The reason:** tuned code tends to be harder to change. Of 539 commits that saved energy in
+  Android apps, 57% lowered a maintainability score, against 33% of ordinary ones (fact
+  `owa-energy`). We found no measurement in hours.
 - **What it costs:** a second version to keep, which is also the test and the way back.
 - **When to choose differently:** if the fast version is as simple, keep only it.
 

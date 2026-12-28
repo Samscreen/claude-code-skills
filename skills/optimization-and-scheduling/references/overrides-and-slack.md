@@ -89,7 +89,7 @@ planned load):
 
 | Planned load | Runs over, job times vary 20% | Runs over, job times vary 50% |
 |---|---|---|
-| 80% | under 1% of days | 7% of days, 2 minutes on average |
+| 80% | under 1% of days | 6% to 7% of days, 2 minutes on average |
 | 90% | 4%, 1 minute | 23%, 10 minutes |
 | 100% | 49%, 12 minutes | 48%, 30 minutes |
 

@@ -181,7 +181,7 @@ Severity uses the standard's status words.
 | Blurry on a second monitor | No `PerMonitorV2` in project or manifest | `GAP` | Declare it |
 | Crashes leave nothing | No unhandled-exception handler, no log file | `GAP` | Log, then close |
 | Two copies fight over a file | No lock; settings overwritten | `GAP` | One copy per user |
-| Unsupported runtime or toolkit | An ended .NET or Windows App SDK | `DRIFT` | Move up |
+| Unsupported runtime or toolkit | An ended .NET or Windows App SDK | `GAP`; `BLOCKER` where it opens outside files | Move up |
 | Starts with Windows unasked | A `Run` entry written at install | `OVER` | A setting, off by default |
 | Dark, contrast and mixed DPI | Code can't show it | `UNVERIFIABLE-HERE` | Look, on a real PC |
 

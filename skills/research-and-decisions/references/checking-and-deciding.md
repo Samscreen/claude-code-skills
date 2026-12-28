@@ -32,8 +32,8 @@ it is `ai-code-review`.
    conditions and who paid: sponsored studies lean toward the sponsor even when their methods pass
    the usual checks (fact `res-sponsor`).
 8. **Follow a citation to its first source.** Several pages repeating one number are one source.
-   Even in medical journals, a sixth of citations misstate their source, about half of them seriously (fact
-   `res-quote-error`).
+   Even in medical journals, a sixth of citations misstate their source, about half of them
+   seriously (fact `res-quote-error`).
 9. **For a study, ask five things:** what was measured, on whom, how big the effect is in plain
    units, how wide its range is, and whether anyone repeated it. Look the paper up for a
    retraction, since papers that cite a retracted one almost never say so (fact `res-retracted`).
@@ -145,8 +145,8 @@ Severity uses the standard's status words.
 - **The reason:** links work and pages are on the subject far more often than they support the
   claim. Across 14 models, the best kept links above 94% and accuracy between 39% and 77% (fact
   `res-link-not-support`). In medical answers, half to nine tenths weren't fully supported (fact
-  `res-medical`). We saw the same: in the first 23 reports this library took in from 24 December 2026,
-  sources contradicted 102 of the 494 rows we checked, though we chose which to check.
+  `res-medical`). We saw the same: in the first 23 reports this library took in from 24 December
+  2026, sources contradicted 102 of the 494 rows we checked, though we chose which to check.
 - **What others do:** fact checkers look outside the page first (fact `res-lateral`). Expertise
   alone isn't enough: specialists checking such reports unaided were right 61% of the time (fact
   `res-experts`).

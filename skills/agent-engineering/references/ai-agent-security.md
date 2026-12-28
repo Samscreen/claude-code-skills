@@ -6,12 +6,11 @@ command lines, MCP servers, skills and plugins as code you run, hidden Unicode, 
 Top 10.
 
 How a context file, settings, hooks and `.mcp.json` are written is `agent-context-files`; this
-module says what they must achieve. What a repository's own files can make the agent run, its
-safe version and enforced settings are `coding-agent-hardening`. The standard's *4. Agent configuration* rates deny rules,
-hooks, vendored context files and installed skills in an audit, and its *7. Secrets, security
-and data classification* rates committed secrets. Injection into GitHub Actions is
-`actions-security`, a leaked secret is `leaked-data`, and a script's arguments are
-`bash-security`.
+module says what they must achieve. What a repository's own files can make the agent run, its safe
+version and enforced settings are `coding-agent-hardening`. The standard's *4. Agent configuration*
+rates deny rules, hooks, vendored context files and installed skills in an audit, and its *7.
+Secrets, security and data classification* rates committed secrets. Injection into GitHub Actions is
+`actions-security`, a leaked secret is `leaked-data`, and a script's arguments are `bash-security`.
 
 ## Rules
 
@@ -76,10 +75,10 @@ tag characters show a reviewer one text and a compiler or a model another; tag c
 carry a whole instruction. OWASP names variation selectors too (fact `aisec-owasp-llm01`).
 
 This repository's `skillcheck` holds one pattern: U+00AD, U+180E, U+200B to U+200F, U+202A to
-U+202E, U+2060 to U+2064, U+2066 to U+2069, U+FEFF and U+E0000 to U+E007F. Its `unicode` rule
-reads every text file, code and tests included, and outside text, such as a server's error, is
-printed with each spelled out as `<U+202E>`. Persian text needs U+200C, and emoji need variation selectors, which the
-pattern leaves out: a scan allows such a character per file, never everywhere.
+U+202E, U+2060 to U+2064, U+2066 to U+2069, U+FEFF and U+E0000 to U+E007F. Its `unicode` rule reads
+every text file, code and tests included, and outside text, such as a server's error, is printed
+with each spelled out as `<U+202E>`. Persian text needs U+200C, and emoji need variation selectors,
+which the pattern leaves out: a scan allows such a character per file, never everywhere.
 
 ## Mistakes
 
@@ -137,20 +136,21 @@ throwaway VM with no secrets may run unprompted.
 
 ### MCP servers, skills and plugins
 
-**The reason.** A plugin runs code as you, its hooks and servers outside the sandbox, and an
-update changes what you read (fact `aisec-plugin-code`). Tool descriptions reach the model
-unseen and can change after approval (fact `aisec-tool-poisoning`). **What others do.** Anthropic's community catalog pins nearly every plugin to a commit (fact
-`aisec-plugin-trust`). **The cost.** Updates arrive by hand. **When to choose differently.**
-Your own server or skill, in your repository, is reviewed as code there.
+**The reason.** A plugin runs code as you, its hooks and servers outside the sandbox, and an update
+changes what you read (fact `aisec-plugin-code`). Tool descriptions reach the model unseen and can
+change after approval (fact `aisec-tool-poisoning`). **What others do.** Anthropic's community
+catalog pins nearly every plugin to a commit (fact `aisec-plugin-trust`). **The cost.** Updates
+arrive by hand. **When to choose differently.** Your own server or skill, in your repository, is
+reviewed as code there.
 
 ### Hidden characters
 
 **The reason.** Trojan Source showed code that reads one way and compiles another (fact
-`aisec-trojan-source`), and an instruction hidden that way reaches a model whole. Code and
-tests are scanned too: three tests here held the characters they planted literally, and one
-agent's tool turned its escape for U+202E into the character three times in a night (L53). **The cost.** Right-to-left text and
-emoji need exceptions. **When to choose differently.** A repository of right-to-left prose
-scans only code and agent files for bidirectional controls.
+`aisec-trojan-source`), and an instruction hidden that way reaches a model whole. Code and tests are
+scanned too: three tests here held the characters they planted literally, and one agent's tool
+turned its escape for U+202E into the character three times in a night (L53). **The cost.**
+Right-to-left text and emoji need exceptions. **When to choose differently.** A repository of
+right-to-left prose scans only code and agent files for bidirectional controls.
 
 ## Facts
 

@@ -105,7 +105,7 @@ Severity uses the standard's status words.
 
 | Check | What to look for | Severity | Fix |
 |---|---|---|---|
-| A known-bad version | Log4j or Monolog below its fix (facts `lo-log4j-cve`, `lo-php-monolog`) | `DRIFT` | Upgrade |
+| A known-bad version | Log4j or Monolog below its fix (facts `lo-log4j-cve`, `lo-php-monolog`) | `BLOCKER` where outside input is logged, else `GAP` | Upgrade |
 | Redaction from input | Redact paths or key lists read from a request, a database or a user setting | `BLOCKER` | A list in code |
 | No redaction step | No redact option, formatter or processor in the logger's setup | `GAP` | Add one |
 | Logs apart from traces | Tracing in use; the library's OpenTelemetry package or processor missing | `GAP` | Add it |

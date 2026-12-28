@@ -3,20 +3,20 @@ name: optimization-and-scheduling
 description: "Schedulers, rosters and shift plans by solver or rule: OR-Tools CP-SAT, HiGHS, Timefold, Gurobi; constraints, fatigue, re-planning, overrides, slack, simulation, lead times. Read it before a program plans work, and before any question on one."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-26"
+  reviewed: "2026-12-28"
 ---
 
 # Optimization and scheduling
 
 **This page is an index. Before you answer, open the module file below that fits the request and read it** (`references/<module>.md` in this skill's folder, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
 
-For plans a solver makes: production schedules, staff rosters, shift plans and lead-time quotes (routing
-only in passing), written with OR-Tools CP-SAT, HiGHS, SCIP, Timefold, Gurobi, CPLEX, Pyomo or PuLP. It
-covers choosing the solver, writing rules as constraints, checking what the solver returns, and
-the people in the plan: fatigue, learning and utilization. Whether to change what people do at
-all belongs to `human-factors`; checking results against independent references in general to
-`testing`; language idioms to `coding`. Pinning and updating a solver follows the standard's
-section 8, Dependencies.
+For plans a solver makes: production schedules, staff rosters, shift plans and lead-time quotes
+(routing only in passing), written with OR-Tools CP-SAT, HiGHS, SCIP, Timefold, Gurobi, CPLEX, Pyomo
+or PuLP. It covers choosing the solver, writing rules as constraints, checking what the solver
+returns, and the people in the plan: fatigue, learning and utilization. Whether to change what
+people do at all belongs to `human-factors`; checking results against independent references in
+general to `testing`; language idioms to `coding`. Pinning and updating a solver follows the
+standard's section 8, Dependencies.
 
 ## What applies to every module
 

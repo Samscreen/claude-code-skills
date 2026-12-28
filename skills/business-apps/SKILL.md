@@ -3,7 +3,7 @@ name: business-apps
 description: "Word, Excel, PDF, Google Sheets, Power Automate, Epicor Kinetic, SOLIDWORKS: templates, formulas, Apps Script, BPMs, BAQs, REST, revisions, methods, DMT loads, travelers, job costs, macros, DXF. Read it before such work or a question on it."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-28"
 ---
 
 # Business apps
@@ -13,11 +13,11 @@ metadata:
 Code that produces, fills or extends what a business runs on: Word documents from templates, Excel
 workbooks written and read from code or built by hand, Power Query and the data model behind Power
 BI and Excel, Office Scripts and Excel add-ins, Google Sheets workbooks and the Apps Script behind
-them, Epicor Kinetic directives, Functions, BAQs, REST API, engineering records, bulk loads,
-reports and job costs, and SOLIDWORKS
-macros, add-ins and exports. The language the code is written in is `coding`, VBA included; colors and fonts are
-`visual-design`; a company's own templates, configuration and approval rules live in that company's
-own skills, which use these for the mechanics.
+them, Epicor Kinetic directives, Functions, BAQs, REST API, engineering records, bulk loads, reports
+and job costs, and SOLIDWORKS macros, add-ins and exports. The language the code is written in is
+`coding`, VBA included; colors and fonts are `visual-design`; a company's own templates,
+configuration and approval rules live in that company's own skills, which use these for the
+mechanics.
 
 ## What applies to every module
 

@@ -176,7 +176,6 @@ Severity uses the standard's status words.
 | Clippy gated | No `cargo clippy --all-targets -- -D warnings`, or `restriction` whole | `GAP`; `DRIFT` | Gate it; pick lints singly |
 | `unsafe` unexplained | `unsafe {` with no `SAFETY:` comment; no Miri job | `GAP` | Comment, and `cargo miri test` |
 | Lockfile ignored | `Cargo.lock` in `.gitignore` with no stated reason | `GAP` | Commit it (fact `rs-lockfile`) |
-| No cooldown | No `global-min-publish-age` on a 1.100+ toolchain | `GAP` | Add one (fact `rs-cooldown`) |
 | Doctests unrun | nextest in CI, no `cargo test --doc` | `GAP` | Add the step |
 | Tokio LTS ending | A `~1.51` pin near its end (fact `rs-tokio-lts`) | `DRIFT` | Move to a later line |
 

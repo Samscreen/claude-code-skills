@@ -25,10 +25,10 @@ The `spring-wire` module holds hydrogen in wire; `plate-and-sheet-forming` and
    10.9, A354 BD) sources disagree: a bolt vendor says avoid hot-dip (fact `fin-hdg-33hrc`), a
    fastener institute's review says sound bolts are safe (fact `fin-he-39hrc`). Default to zinc
    flake; hot-dip only with the engineer's yes and an embrittlement test.
-5. **Don't electroplate 12.9 or alloy socket screws** without a bake and test plan. They pass
-   39 HRC, and a 4-hour bake is too short (fact `fin-he-39hrc`). Zinc-nickel is plating too. For
-   metric, see fact `spring-iso4042-current`. A bolt that snaps hours or days after tightening
-   suggests hydrogen: pull the lot.
+5. **Don't electroplate 12.9 or alloy socket screws** without a bake and test plan. They pass 39
+   HRC, and a 4-hour bake is too short (fact `fin-he-39hrc`). Zinc-nickel is plating too. The metric
+   standard is ISO 4042:2022 (fact `spring-iso4042-current`). A bolt that snaps hours or days after
+   tightening suggests hydrogen: pull the lot.
 6. **Treat a torque table as a starting point.** A wrench gives preload within about ±25 % (fact
    `fin-preload`), and oil, wax or zinc shifts it. Use the figure for that finish and lubricant,
    or test. RCSC withdrew its calibrated wrench method in 2025 (fact `fin-rcsc`).

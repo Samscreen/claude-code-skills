@@ -33,14 +33,15 @@ the one that fits before answering.
    otherwise. Never weaken, skip or re-run a test until it passes.
 6. **Assert the invariant, not today's output.** A test that copies the current result checks
    only that nothing changed.
-7. **A test you hand a person keeps everything in one folder,** `Downloads/output-<what it tests>`, such
-   as `output-drive-speed`: the script or file you give them, its working files, logs and the results.
-   Nothing goes into the home folder, the desktop or wherever the terminal happened to open. Make the
-   folder in the first command, and run the rest from inside it: `~/Downloads/output-<test>` on Linux and
-   macOS, `$HOME\Downloads\output-<test>` in PowerShell. A tool with its own default folder gets this
-   one as an option. End by naming the one file to send back, and say the folder can then be deleted.
-8. **A pass on one system says nothing about another.** Run on Windows and on Linux where the program
-   is for both, and name in the result which ones ran.
+7. **A test you hand a person keeps everything in one folder,** `Downloads/output-<what it tests>`,
+   such as `output-drive-speed`: the script or file you give them, its working files, logs and the
+   results. Nothing goes into the home folder, the desktop or wherever the terminal happened to
+   open. Make the folder in the first command, and run the rest from inside it:
+   `~/Downloads/output-<test>` on Linux and macOS, `$HOME\Downloads\output-<test>` in PowerShell. A
+   tool with its own default folder gets this one as an option. End by naming the one file to send
+   back, and say the folder can then be deleted.
+8. **A pass on one system says nothing about another.** Run on Windows and on Linux where the
+   program is for both, and name in the result which ones ran.
 9. **A fix looks for its relatives.** The test that fails without the fix guards one place. Name the
    mistake, search for it everywhere it could be, prove the search finds the first one in the old
    code, and say how many places it looked at (`bug-families`).

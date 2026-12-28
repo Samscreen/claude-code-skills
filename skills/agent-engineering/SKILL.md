@@ -3,23 +3,22 @@ name: agent-engineering
 description: "AI agents: AGENTS.md, CLAUDE.md, hooks, Agent Skills, prompt injection, local or hosted models, AI costs, agents reviewing each other. Read it before setting them up, for a question on them, and for a session report: who you are and your skills."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-28"
 ---
 
 # Agent engineering
 
 **This page is an index. Before you answer, open the module file below that fits the request and read it** (`references/<module>.md` in this skill's folder, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
 
-How to build and run AI agents that work with each other and with people: the context files
-that steer a session, the skills it loads, defending it against text that tries to steer it,
-AI review of pull requests, and agent sessions reviewing each other's work, within one repository or across two that
-depend on each other, choosing a local or hosted model and running a local one safely,
-building an agent of your own on a framework or SDK, and turning speech, images and video
-into a model's input.
-Driving one repository's own pull requests to green is `git-workflows`' `pr-stewardship`.
-The standard rules on agent context files' budgets and placement, and its
-*Cross-repository contracts* section sets what an audit checks between repositories; this
-skill cites both and says how the work meets them.
+How to build and run AI agents that work with each other and with people: the context files that
+steer a session, the skills it loads, defending it against text that tries to steer it, AI review of
+pull requests, and agent sessions reviewing each other's work, within one repository or across two
+that depend on each other, choosing a local or hosted model and running a local one safely, building
+an agent of your own on a framework or SDK, and turning speech, images and video into a model's
+input. Driving one repository's own pull requests to green is `git-workflows`' `pr-stewardship`. The
+standard rules on agent context files' budgets and placement, and its *Cross-repository contracts*
+section sets what an audit checks between repositories; this skill cites both and says how the work
+meets them.
 
 ## What applies to every module
 
@@ -31,8 +30,9 @@ skill cites both and says how the work meets them.
    ends a round, and what waits for a person.
 4. **A person decides what only a person can:** merges and releases they hold, a ruling between
    two agents, and anything that changes what reaches users.
-5. **Say which AI tool a feature belongs to,** and what the others have in its place. Claude Code is the
-   worked example in several modules; most of the advice holds in any tool (`skills-across-tools`).
+5. **Say which AI tool a feature belongs to,** and what the others have in its place. Claude Code is
+   the worked example in several modules; most of the advice holds in any tool
+   (`skills-across-tools`).
 
 ## Modules
 

@@ -3,9 +3,10 @@
 Read this for a Windows desktop program that's slow to start, large to install, heavy on memory or
 busy when nobody uses it; for what Defender adds; and for choosing a toolkit by what it costs.
 
-`resource-budgets` owns which figures to limit and checks in CI. `windows-app-shipping` owns signing,
-installers and freezing, `windows-desktop-apps` choosing a toolkit by need, `using-every-core`
-threads, and `benchmarking` how many runs to take. None of this ran on Windows here.
+`resource-budgets` owns which figures to limit and checks in CI. `windows-app-shipping` owns
+signing, installers and freezing, `windows-desktop-apps` choosing a toolkit by need,
+`using-every-core` threads, and `benchmarking` how many runs to take. None of this ran on Windows
+here.
 
 ## Rules
 
@@ -21,9 +22,9 @@ threads, and `benchmarking` how many runs to take. None of this ran on Windows h
 ### Find where the start goes
 
 A cold start is the first after a restart; later ones are warm. If warm is much faster, the disk is
-the likely cause (fact `wpc-cold`). Each restart gives one cold sample, so restart three times. `wpr` comes
-with Windows; `GeneralProfile` records processor samples, waits, disk, hard faults and DLL loading
-(fact `wpc-wpr`), and `FileIO` adds file opens. As an administrator:
+the likely cause (fact `wpc-cold`). Each restart gives one cold sample, so restart three times.
+`wpr` comes with Windows; `GeneralProfile` records processor samples, waits, disk, hard faults and
+DLL loading (fact `wpc-wpr`), and `FileIO` adds file opens. As an administrator:
 
 ```powershell
 wpr -start GeneralProfile -start FileIO -filemode
@@ -46,16 +47,16 @@ A splash screen covers a wait; it doesn't shorten one.
 ### What to do about Defender
 
 - **Record it in a separate launch:** it can't record while `wpr` does. The report isn't advice on
-  what to exclude (fact `wpc-mp-record`). As an administrator, run this, and open the program while it
-  records:
+  what to exclude (fact `wpc-mp-record`). As an administrator, run this, and open the program while
+  it records:
 
   ```powershell
   New-MpPerformanceRecording -RecordTo "$env:TEMP\scan.etl" -Seconds 60
   Get-MpPerformanceReport -Path "$env:TEMP\scan.etl" -TopFiles 10 -TopScansPerFile 3
   ```
 
-- **Sign every `.exe` and `.dll`.** Defender scans an unsigned one whenever it starts, and Microsoft's
-  remedy is to sign it (fact `wpc-mp-scan`).
+- **Sign every `.exe` and `.dll`.** Defender scans an unsigned one whenever it starts, and
+  Microsoft's remedy is to sign it (fact `wpc-mp-scan`).
 - **Don't unpack at each start.** Files are scanned before they're opened, and a one-file build
   writes new ones each time (fact `ship-pyi-onefile`). Ship a folder.
 - **Don't ask for an exclusion:** installed programs' folders are on Microsoft's list of what not to
@@ -80,8 +81,8 @@ warm starts, plugged in, the middle of five (fact `wpc-bench`):
 | Tauri | 142 MB, 7 processes | 561 ms | 3 MB, and WebView2 |
 | Electron | 143 MB, 4 processes | 298 ms | 357 MB |
 
-So Tauri saves disk, not memory. On battery, starts took 2.1 to 4.6 times as long. It says nothing of
-cold starts, real screens, Windows Forms, WinUI 3 or PySide6; we found no fair figure for those.
+So Tauri saves disk, not memory. On battery, starts took 2.1 to 4.6 times as long. It says nothing
+of cold starts, real screens, Windows Forms, WinUI 3 or PySide6; we found no fair figure for those.
 
 - **WebView2,** in Tauri or inside WPF, starts several browser processes. Share one environment, and
   don't use it for a splash screen or simple dialog (fact `wpc-webview2`).
@@ -90,19 +91,20 @@ cold starts, real screens, Windows Forms, WinUI 3 or PySide6; we found no fair f
   toolkit: measure them first, and keep the toolkit you have (fact `wapp-keep`).
 
 **A fair test:** build your heaviest real screen in each, as a release build, installed as users get
-it. On the slowest PC you support, on battery and plugged in, time five warm starts and three after a
-restart. Let old helper processes end between runs. Fifteen seconds after each start, add up private
-memory (`PrivateMemorySize64` in PowerShell's `Get-Process`) over your program and every child process.
+it. On the slowest PC you support, on battery and plugged in, time five warm starts and three after
+a restart. Let old helper processes end between runs. Fifteen seconds after each start, add up
+private memory (`PrivateMemorySize64` in PowerShell's `Get-Process`) over your program and every
+child process.
 
 ### Make it smaller
 
-- **PySide6 with PyInstaller:** `--exclude-module` alone does little. In our Linux build of one table
-  window, excluding five Qt modules took 193 MB to 186 MB, because plugins pull the libraries back.
-  Deleting translations, the virtual keyboard, the PDF plugin and the Qml, Quick and Pdf libraries
-  reached 165 MB; memory and start-up stayed the same. Don't promise half.
-- **.NET:** `<SatelliteResourceLanguages>en</SatelliteResourceLanguages>` keeps only the languages you
-  name. Don't compress a single file: it unpacks into private memory at each start, which can add
-  hundreds of megabytes (fact `wpc-dotnet-size`). Compress the installer.
+- **PySide6 with PyInstaller:** `--exclude-module` alone does little. In our Linux build of one
+  table window, excluding five Qt modules took 193 MB to 186 MB, because plugins pull the libraries
+  back. Deleting translations, the virtual keyboard, the PDF plugin and the Qml, Quick and Pdf
+  libraries reached 165 MB; memory and start-up stayed the same. Don't promise half.
+- **.NET:** `<SatelliteResourceLanguages>en</SatelliteResourceLanguages>` keeps only the languages
+  you name. Don't compress a single file: it unpacks into private memory at each start, which can
+  add hundreds of megabytes (fact `wpc-dotnet-size`). Compress the installer.
 - **Electron:** `electronLanguages`, in electron-builder, keeps only the languages you name.
 
 ### Hold helper programs in a job object
@@ -122,11 +124,11 @@ be stricter (fact `wpc-job`). Test at the cap: most programs crash when memory i
 
 - **Lower a background process's memory priority** with `SetProcessInformation`, and Windows trims
   its pages first. It's a hint, so measure (fact `wpc-background`).
-- **Drop caches on Windows' low-memory notice,** from `CreateMemoryResourceNotification`. Between low
-  and high, keep use steady (fact `wpc-mem-notice`).
-- **Don't call `EmptyWorkingSet` to look small:** Microsoft calls it a tool for testing and tuning. The
-  memory stays committed, and Windows compresses the pages. In one 2016 test, touching 2 GB took 0.4 s
-  the first time and 4.5 s after emptying (fact `wpc-empty-ws`). Judge by commit (fact
+- **Drop caches on Windows' low-memory notice,** from `CreateMemoryResourceNotification`. Between
+  low and high, keep use steady (fact `wpc-mem-notice`).
+- **Don't call `EmptyWorkingSet` to look small:** Microsoft calls it a tool for testing and tuning.
+  The memory stays committed, and Windows compresses the pages. In one 2016 test, touching 2 GB took
+  0.4 s the first time and 4.5 s after emptying (fact `wpc-empty-ws`). Judge by commit (fact
   `rb-commit-limit`).
 
 ### Stay quiet when idle
@@ -151,9 +153,9 @@ Two peer-reviewed studies used desktop programs; neither measured start-up.
 
 - **2024, 99 students and 12 developers, Eclipse:** they hardly noticed operations taking up to 80%
   longer. A long one stretched past 10 seconds annoyed some (fact `wpc-notice-2024`).
-- **2004, 33 people, a 2 GHz Pentium 4:** background work could take 35% of the processor before 5% of
-  them objected, and disk and memory more freely (fact `wpc-notice-2004`). Trust the order, not the
-  figures.
+- **2004, 33 people, a 2 GHz Pentium 4:** background work could take 35% of the processor before 5%
+  of them objected, and disk and memory more freely (fact `wpc-notice-2004`). Trust the order, not
+  the figures.
 
 Take the target from `resource-budgets`, and ask the program's users what they wait for.
 

@@ -3,23 +3,23 @@ name: manufacturing
 description: "Metal fabrication: plate, sheet, spring wire, tool steel, plastics; drawings, DXF, cutting, bending, welding, bolts, quality, terms; buying, guarding and upkeep of shop machines. Read it before such work, and before any question about it."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-26"
+  reviewed: "2026-12-28"
 ---
 
 # Manufacturing
 
 **This page is an index. Before you answer, open the module file below that fits the request and read it** (`references/<module>.md` in this skill's folder, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
 
-Load this for the engineering side of making metal parts: what a shop, a drawing, a weld
-procedure, a mill certificate, a nesting program or an ERP screen calls a thing, what that
-means, and what it's called in a metric or foreign file. It holds the glossary and the shop's
-practice for plate, sheet, spring wire, tool steel and plastics: drawing them, getting the file
-to the cutting table, choosing, cutting, punching, forming, rolling and welding them, bolting
-and coating what's built, protecting it from wear, checking it, and the screen media made from
-wire and plate. It also covers the machines themselves: buying them, starting them safely and keeping
-them running. `business-apps` takes the code that automates SOLIDWORKS, Excel and
-Epicor; `data` takes the databases behind them. A company's own words for these terms belong in
-its own repository, as a map onto this glossary's IDs.
+Load this for the engineering side of making metal parts: what a shop, a drawing, a weld procedure,
+a mill certificate, a nesting program or an ERP screen calls a thing, what that means, and what it's
+called in a metric or foreign file. It holds the glossary and the shop's practice for plate, sheet,
+spring wire, tool steel and plastics: drawing them, getting the file to the cutting table, choosing,
+cutting, punching, forming, rolling and welding them, bolting and coating what's built, protecting
+it from wear, checking it, and the screen media made from wire and plate. It also covers the
+machines themselves: buying them, starting them safely and keeping them running. `business-apps`
+takes the code that automates SOLIDWORKS, Excel and Epicor; `data` takes the databases behind them.
+A company's own words for these terms belong in its own repository, as a map onto this glossary's
+IDs.
 
 ## What applies to every module
 

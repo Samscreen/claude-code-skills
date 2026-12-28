@@ -46,21 +46,23 @@ module chooses plate grades, `welding-procedures` writes the hook strip's weld p
    opening and its definition (inscribed circle for wavy wire, clear gap for straight), wire
    and specification, type (diamond, triangle, zig-zag, straight), strip material and hardness,
    and each strip dimensioned from the panel centerline, so it lands on a support bar.
-6. **Draw perforated plate with hole, pattern, pitch, orientation, flow direction, margins,
-   crown and the burr or torch side.** ISO 7805 sets punched patterns and pitch ratios, ISO 7806
-   their code. Keep hole and bar at least the plate's thickness (facts `screen-ipa-min-hole`,
-   `screen-plasma-hole-ratio`), and state the crown at the centerline or its default (fact
+6. **Draw perforated plate with hole, pattern, pitch, orientation, flow direction, margins, crown
+   and the burr or torch side.** ISO 7805 sets punched patterns and pitch ratios, ISO 7806 their
+   code. Keep a hole at least the plate's thickness if punched in carbon steel or cut by plasma
+   (facts `screen-ipa-min-hole`, `screen-plasma-hole-ratio`), twice it if punched in austenitic
+   stainless (fact `punch-stainless-hole`). The bar: twice the thickness (fact `punch-spacing`), or
+   what the perforator agrees. State the crown at the centerline or its default (fact
    `screen-ipa-crown`). A plasma hole is wider on the torch side: say which face goes up.
 7. **Draw a tensioned section to its deck.** Side-tension sections are ordered over the outside
    of the hooks, end-tension over the inside. Side-tension hooks open at about 45°, end-tension
    hooks have parallel legs or a 180° U. Get the machine's make, model, deck and rail style, and
-   leave the maker's clearance between hook and side plate.
-8. **Make the hook to suit the media, and never arc-weld across tensioned high-carbon wire.**
-   Cloth takes a folded sheet shroud spot-welded at its edge (facts `screen-hook-type-a`,
-   `screen-shroud-wire`), and fine wire a double fold that can't cut it. Makers anneal
-   or induction-heat the edge of heavy wire, about 5/16 in and up, before bending it, which gives
-   up the temper at the hook: leave that to them, and bend lighter wire cold, by `spring-wire`. Light perforated plate takes a formed hook,
-   heavy plate a welded mild-steel hook strip.
+   leave the maker's side clearance.
+8. **Make the hook to suit the media, and never arc-weld across tensioned high-carbon wire.** Cloth
+   takes a folded sheet shroud spot-welded at its edge (facts `screen-hook-type-a`,
+   `screen-shroud-wire`), and fine wire a double fold that can't cut it. Makers anneal or
+   induction-heat the edge of heavy wire, about 5/16 in and up, before bending it, which gives up
+   the temper at the hook: leave that to them, and bend lighter wire cold, by `spring-wire`. Light
+   perforated plate takes a formed hook, heavy plate a welded mild-steel hook strip.
 9. **Weld a hook strip continuously, and keep the weld toe off the holes.** Stitch-weld ends are
    a far weaker fatigue detail (fact `screen-weld-category`), and a cut hole near a weld toe
    lowers its class again.
@@ -83,14 +85,13 @@ module chooses plate grades, `welding-procedures` writes the hook strip's weld p
 - **"Wire cloth, 1 in, 1/4 in wire, high carbon".** Two suppliers ship different cloth to it.
 - **A plate shop's fillet weld on wire.** Screen wire runs 0.5 to 1 % carbon: an arc weld
   leaves hard martensite beside a softened band, and the anneal that cures it removes the spring
-  temper. Assistants suggest a "small tack" to
-  hold cloth in a hook; makers fold it.
+  temper. Makers fold cloth into a hook; they don't tack it.
 - **Bending a hook in thick AR plate.** The minimum bend radius exceeds the hook. Weld a
   mild-steel strip.
 - **Blaming the hook for a deck fault.** Worn rails, missing bolts and worn crown rubber break
   most hooks.
 - **"Lasted three times longer".** Without tons, positions, feed and end of life, nobody can
-  repeat or trust it.
+  repeat it.
 
 ## Audit
 
@@ -101,7 +102,7 @@ Severity uses the standard's status words.
 | Cloth callout | Each of rule 1's items | `GAP` per missing item | Rewrite by rule 1 |
 | Wire grade | "High carbon" with no specification, class or tensile | `GAP` | Rewrite by rule 2 |
 | Gauge for wire | A gauge where a diameter belongs | `DRIFT` | Decimal inch and mm |
-| Hole against thickness | Hole or bar smaller than plate thickness | `BLOCKER` | Thinner plate or larger hole |
+| Hole against thickness | A hole under rule 6's ratio, with no perforator's yes | `GAP` | Thinner plate or larger hole |
 | Section size | No hook reference, hook angle or crown | `GAP` | Take from the machine's data |
 | Arc weld on wire | A weld on high-carbon wire in the span | `BLOCKER` | Shroud or fold |
 | Hook strip weld | Stitch weld, or toe beside a hole | `GAP` | Continuous fillet, blank margin |
@@ -172,14 +173,13 @@ Each named above by its ID. Checked 2026-12-07.
 | `screen-rail-bolt-spacing` | Clamp-rail bolts at most 12 in (305 mm) apart | [Major](https://www.majorflexmat.com/wp-content/uploads/2025/06/Pocket_Guide_2307.pdf) | "Bolts should never be more than 12\" or 305 mm apart" | 2026-12-07 | 2027-12-07 |
 | `screen-uniform-tension` | Uneven tension lets media whip and leave its support rubber | [Deister](https://www.deistermachine.com/files/page/General%20Screen%20Information.pdf) | "Uniform tension must be maintained on the screen surface to prevent whipping" | 2026-12-07 | 2027-12-07 |
 | `screen-retension-day` | Check bolts after about a day of running | [Deister](https://www.deistermachine.com/files/page/General%20Screen%20Information.pdf) | "visually checked for tightness after approximately one day of operation" | 2026-12-07 | 2027-12-07 |
-| `screen-weld-category` | AISC 360-16: continuous fillets fatigue category B, intermittent E | [AISC](https://account.aisc.org/Common/Uploaded%20files/Products/A360-16W.pdf) | "Continuous longitudinal fillet welds are stress category B; intermittent fillet welds are stress category E." | 2026-12-07 | 2027-12-07 |
+| `screen-weld-category` | AISC 360-22: continuous fillets fatigue category B, intermittent E | [AISC](https://cloud.aisc.org/ecom/A360-22W-ewr.pdf) | "intermittent fillet welds are stress category E" | 2026-12-28 | 2027-12-28 |
 | `screen-thick-panel-aperture` | Thicker panels need larger openings for the same cut | [Sandvik](https://www.rockprocessing.sandvik/en/the-knowledge-hub/screening-solutions/selecting-the-right-screening-media/how-to-select-the-right-screening-media-for-the-job/) | "thicker panels need larger apertures to achieve the same separation" | 2026-12-07 | 2027-12-07 |
 | `screen-mine-lockout` | MSHA: maintain only with power off and motion blocked | [eCFR](https://www.ecfr.gov/current/title-30/section-56.14105), [its text](https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-30?section=56.14105) | "performed only after the power is off, and the machinery or equipment blocked against hazardous motion" | 2026-12-24 | 2027-12-24 |
 
 ## Sources
 
-Every source, with its license and how this module uses it: quoted, adapted with a notice, or
-stated in our own words with a link.
+Every source, its license and how this module uses it.
 
 | Source | Used for | License |
 |---|---|---|

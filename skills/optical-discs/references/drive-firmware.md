@@ -13,7 +13,8 @@ come from one community, Redump, and forums: leads to confirm on your own unit.
    or lead-in reading. Ripping an ordinary CD or copying a data disc isn't one.
 2. **Buy by the label and the board, never by the model name.** One name covers different hardware
    (fact `df-names`).
-3. **Flash only a drive its owner can afford to lose.** New ones are getting scarce (fact `od-lg-end`).
+3. **Flash only a drive its owner can afford to lose.** New ones are getting scarce (fact
+   `od-lg-end`).
 4. **Match the image to the drive's kind.** The wrong one can brick it (fact `df-wrong`).
 5. **Never force past a program's refusal.** The refusal is the compatibility check.
 6. **Flash over SATA, not through an unknown USB adapter** (fact `df-bridge`), with the tray empty
@@ -44,9 +45,9 @@ safeguard; choosing what you run is.
 ### Buying a drive
 
 **Pioneer has left.** It transferred its drive business on 30 April 2025 and sells what's left in
-stock (fact `od-pioneer-end`). **Hitachi-LG is unclear:** its site still lists the BU40N and BH16NS60
-(fact `df-hlds`), while a forum member relays a sales contact saying its Blu-ray drives are end-of-life, and
-others report BU40N units made in March 2026 (fact `od-lg-end`).
+stock (fact `od-pioneer-end`). **Hitachi-LG is unclear:** its site still lists the BU40N and
+BH16NS60 (fact `df-hlds`), while a forum member relays a sales contact saying its Blu-ray drives are
+end-of-life, and others report BU40N units made in March 2026 (fact `od-lg-end`).
 
 | Job | Look for | Avoid |
 |---|---|---|
@@ -88,19 +89,21 @@ mechanism. The signs are USB resets in `dmesg` and the device coming back under 
 | MakeMKV's `sdftool` | The older way | Closed; on Linux use the copy in 1.17.7 (fact `df-sdf`) |
 | [freemkv-flash](https://github.com/freemkv/freemkv-firmware) | Backup, dry run, flash and recovery for MediaTek and Pioneer | Beta, tested on few drives (fact `od-flash`) |
 
-- **Two pages disagree, and the code settles it.** OmniDrive's README says `redumper` can't yet flash
-  one model with another's image (fact `od-omni`); Redump's wiki recommends it for that. Its code accepts an image for
-  another model when both boot strings are in one family, slim, older slim or desktop, and refuses
-  otherwise (fact `df-redumper`). `--force-flash` turns such checks off (fact `df-force`): don't use it.
+- **Two pages disagree, and the code settles it.** OmniDrive's README says `redumper` can't yet
+  flash one model with another's image (fact `od-omni`); Redump's wiki recommends it for that. Its
+  code accepts an image for another model when both boot strings are in one family, slim, older slim
+  or desktop, and refuses otherwise (fact `df-redumper`). `--force-flash` turns such checks off
+  (fact `df-force`): don't use it.
 - **Two images, two kinds of drive:** the ASUS 3.02 image for desktop drives and the BU40N 1.00
   image for slim ones (fact `df-wrong`).
 - **Later maker firmware resists going back.** A forum guide names LG 1.04 and up, BU40N 1.03 and
   ASUS 3.10 and up (fact `df-downgrade`). Check the version before a purchase or an update.
 - **MakeMKV 2.0 and 2.1 have trouble flashing,** by a long-running forum guide (fact `od-mkv`).
-- **Most Pioneer updates can't be reversed:** its page says so of the BDR-209DBK's 1.51, the BDR-209EBK's
-  1.52 and others (fact `od-pioneer-fw`). Wrong Pioneer images left trays unable to open (fact `od-tray`).
-- **`freemkv-flash backup`, and `flash` without `--execute`, write no firmware:** start there. If it can't
-  save a backup it asks whether to go on; the answer is no.
+- **Most Pioneer updates can't be reversed:** its page says so of the BDR-209DBK's 1.51, the
+  BDR-209EBK's 1.52 and others (fact `od-pioneer-fw`). Wrong Pioneer images left trays unable to
+  open (fact `od-tray`).
+- **`freemkv-flash backup`, and `flash` without `--execute`, write no firmware:** start there. If it
+  can't save a backup it asks whether to go on; the answer is no.
 
 ### Before, during and after
 

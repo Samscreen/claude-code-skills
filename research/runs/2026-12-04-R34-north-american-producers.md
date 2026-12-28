@@ -402,7 +402,7 @@ adds AlgoWear 400, for which no data was found.
 
 ## Melt and slab origin
 
-The owner buys only steel melted and cast in North America. The table gives, for each mill,
+For a buyer who wants steel melted and cast in North America, the table gives, for each mill,
 where its plate is melted and cast, where the slab comes from, and whether its certificates show
 the country of melt.
 

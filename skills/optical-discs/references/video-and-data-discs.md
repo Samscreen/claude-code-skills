@@ -20,8 +20,8 @@ Audio CDs are `audio-cd-ripping`'s, the drive itself is `optical-drives`', and o
    personal copy is allowed (fact `vd-us`).
 6. **Check a new disc by reading it back,** in a second drive if there is one, before the source is
    deleted.
-7. **A disc is one copy, not a backup.** Keep three copies on two kinds of media, one of them
-   somewhere else (fact `vd-three`).
+7. **A disc is one copy, not a backup.** Keep three copies on two kinds of media, one
+   elsewhere (fact `vd-three`).
 8. **Write a checksum list onto the disc and keep one off it.**
 
 ### Saving a disc to a file
@@ -40,16 +40,17 @@ cache. When the bad-sector size reaches zero, the image is complete.
 - **A second drive or a second copy of the disc is the best next step,** with the same image and map
   file: one drive may read a sector another can't (fact `vd-second`).
 - **More retries are the last step.** Raise `-r`, and lower the speed with `eject -x 4 /dev/sr0`.
-- **Version 1.30 changed `-N`** from `--no-trim` to `--no-sweep` (fact `vd-n`), so old recipes that use
-  it do something else now. Spell the long name.
+- **Version 1.30 changed `-N`** from `--no-trim` to `--no-sweep` (fact `vd-n`), so old recipes that
+  use it do something else now. Spell the long name.
 - **For a CD-ROM, `dvdisaster` can read raw sectors, which `ddrescue` can't** (fact `vd-raw`).
 - **Compare sizes.** `isoinfo -d -i disc.iso` prints the volume size in blocks: times 2,048, it
   shouldn't be larger than the file. A little padding after it is normal.
-- **Mount it to look inside:** `sudo mount -o loop,ro disc.iso /mnt`. A video DVD holds `VIDEO_TS`, and a
-  Blu-ray `BDMV`.
+- **Mount it to look inside:** `sudo mount -o loop,ro disc.iso /mnt`. A video DVD holds `VIDEO_TS`,
+  and a Blu-ray `BDMV`.
 
 **A protected DVD can look damaged:** until a player unlocks it, the drive refuses its scrambled
-sectors, `ddrescue` marks them bad, and `dmesg` says "Read of scrambled sector without authentication".
+sectors, `ddrescue` marks them bad, and `dmesg` says "Read of scrambled sector without
+authentication".
 
 ### Video discs: what each program does
 
@@ -68,8 +69,8 @@ ffmpeg -f dvdvideo -title 1 -i disc.iso -map 0 -c copy title1.mkv
 
 - **FFmpeg warns that some drives return random data for a bad sector without an error** (fact
   `vd-ff-bad`), so make the image with `ddrescue` first and give FFmpeg that.
-- **Ultra HD Blu-ray needs a drive that supports what MakeMKV calls LibreDrive** (fact `vd-uhd`). On many
-  models that means other firmware: `drive-firmware` first.
+- **Ultra HD Blu-ray needs a drive that supports what MakeMKV calls LibreDrive** (fact `vd-uhd`). On
+  many models that means other firmware: `drive-firmware` first.
 - **Keep the image or folder if quality matters.** A re-encode can't be undone.
 
 ### What the law says
@@ -82,8 +83,9 @@ ffmpeg -f dvdvideo -title 1 -i disc.iso -map 0 -c copy title1.mkv
 | Elsewhere | Not covered here. Look it up |
 
 The US exemptions are being renewed for October 2027 to October 2030, and since December 2026 the
-Register of Copyrights, not the Librarian of Congress, adopts them (fact `vd-us-new`). Discs you made,
-and discs sold without protection, raise no such question, though copyright still limits sharing.
+Register of Copyrights, not the Librarian of Congress, adopts them (fact `vd-us-new`). Discs you
+made, and discs sold without protection, raise no such question, though copyright still limits
+sharing.
 
 ### Writing a disc
 
@@ -95,18 +97,19 @@ growisofs -dry-run -dvd-compat -Z /dev/sr0=backup.iso
 growisofs -dvd-compat -Z /dev/sr0=backup.iso
 ```
 
-- **`-Z` replaces what a rewritable disc holds,** after a five-second warning that it "already carries
-  isofs". Check which disc is in first; the dry run writes nothing.
-- **`-for_backup` records a checksum for every file,** with links and permissions (fact `vd-xb`), so the
-  disc can be checked later with no other list.
-- **`growisofs` refuses to run under `sudo`** (fact `vd-grow`). Run it as a user who can open the drive.
+- **`-Z` replaces what a rewritable disc holds,** after a five-second warning that it "already
+  carries isofs". Check which disc is in first; the dry run writes nothing.
+- **`-for_backup` records a checksum for every file,** with links and permissions (fact `vd-xb`), so
+  the disc can be checked later with no other list.
+- **`growisofs` refuses to run under `sudo`** (fact `vd-grow`). Run it as a user who can open the
+  drive.
 - **Blu-ray often writes at about half its rated speed,** because the drive checks as it goes (fact
   `vd-half`). That's worth keeping for records.
-- **Slower than the maximum is kinder.** The Canadian Conservation Institute suggests 4x to 12x for a
-  52x CD-R, 4x to 8x for a 16x DVD, and 4x for Blu-ray rated above 6x (its Notes 19/1).
+- **Slower than the maximum is kinder.** The Canadian Conservation Institute suggests 4x to 12x for
+  a 52x CD-R, 4x to 8x for a 16x DVD, and 4x for Blu-ray rated above 6x (its Notes 19/1).
 - **Room for repair data:** `dvdisaster` adds error correction to an image before it's written. RS03
-  resists damage to the repair data itself; an RS01 file must be kept on other media (fact `vd-ecc`).
-  The maintained fork promises to stay compatible with older discs.
+  resists damage to the repair data itself; an RS01 file must be kept on other media (fact
+  `vd-ecc`). The maintained fork promises to stay compatible with older discs.
 
 ### Checking a disc, new or old
 
@@ -116,8 +119,9 @@ xorriso -md5 on -indev /dev/sr0 -check_md5_r sorry / --
 ```
 
 The first reads every block and reports slow or unreadable areas. The second compares each file with
-the checksum recorded in it. **Keep `-md5 on` first:** without it nothing is compared, and the command
-still succeeds, even on a damaged image (tested, xorriso 1.5.6). A disc without recorded checksums gets `sha256sum -c` against your own list.
+the checksum recorded in it. **Keep `-md5 on` first:** without it nothing is compared, and the
+command still succeeds, even on a damaged image (tested, xorriso 1.5.6). A disc without recorded
+checksums gets `sha256sum -c` against your own list.
 
 **Test a sample of stored discs every few years,** and copy a batch when one reads slowly or shows
 errors.
@@ -135,12 +139,12 @@ storage:
 | DVD-R, silver layer; pressed DVD or Blu-ray | 10 to 20 |
 | BD-R; double-layer DVD+R | 5 to 10 |
 
-- **These come from accelerated aging, which isn't a predictive test** (fact `vd-aging`). Use them to rank
-  discs, not to set a date.
+- **These come from accelerated aging, which isn't a predictive test** (fact `vd-aging`). Use them
+  to rank discs, not to set a date.
 - **A Library of Congress study also puts CD-R above DVD for archives** (fact `vd-cdr`).
 - **M-DISC's thousand years is contested.** A French laboratory got under 250 hours from three
-  discs, no better than ordinary ones (fact `vd-lne`); a US Navy test, passed on by a seller, found no
-  damage. Treat it as a DVD-R.
+  discs, no better than ordinary ones (fact `vd-lne`); a US Navy test, passed on by a seller, found
+  no damage. Treat it as a DVD-R.
 - **Store discs upright, cool, dry and dark; write on them with a soft marker without solvent, and
   never stick on a label** (fact `vd-care`).
 

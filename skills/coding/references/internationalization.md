@@ -136,7 +136,7 @@ Severity uses the standard's status words.
 
 | Check | What to look for | Severity | Fix |
 |---|---|---|---|
-| Encoding left to the platform | `open()` before Python 3.15, or a connection, with no encoding | `DRIFT` | Name UTF-8 (fact `i18-py315`) |
+| Encoding left to the platform | `open()` before Python 3.15, or a connection, with no encoding | `GAP` | Name UTF-8 (fact `i18-py315`) |
 | Future events in UTC only | A schedule table with one timestamp and no zone | `BLOCKER` where people act on it | Local time and zone name (rule 5) |
 | Zone data out of date | An image, runtime or `tzdata` before 2026e | `BLOCKER` for Canadian users, else `DRIFT` | Update; recompute stored offsets |
 | Hand-written formats | `strftime` or string joins in a user's view | `DRIFT` | The library's locale format (rule 2) |

@@ -20,7 +20,8 @@ Folding (leaf) machines are `sheet-metal-forming`'s, and hooks bent in wire `spr
    (fact `form-ci-bottoming`). Bottom or coin only thin mild sheet, force checked; never AR or
    other high-strength plate, where SSAB warns bottoming can crack the steel.
 3. **Pick the die opening from the thickness and the mill.** Mild steel: about 8t up to 1/2 in
-   (12.7 mm), up to 10t thicker (fact `form-ci-vee`), never under 6t (fact `form-mate-6t`). AR
+   (12.7 mm), up to 10t thicker (fact `form-ci-vee`), never under 6t (fact `form-mate-6t`), unless
+   the tooling maker's table for sheet allows it (`sheet-metal-forming`). AR
    plate: the mill's minimum W/t, 10t to 22t (facts `form-hardox-radius`, `form-ar400f-radius`,
    `form-ar235-radius`).
 4. **Take the minimum inside radius from the mill's table for grade, thickness and direction.**
@@ -84,7 +85,7 @@ Severity uses the standard's status words.
 | Sheet thickness | A gauge with no decimal, or galvanized at bare decimals | `GAP` | State the decimal |
 | Bend radius | Inside radius below the mill's table for grade, thickness and direction | `BLOCKER` | Raise the radius or change direction |
 | Bend direction | No bend-direction note on a plate drawing, or a nest that ignores it | `GAP` | Add the note; lock the nest's grain |
-| Die and force | Die under the mill's W/t or 6t, or force over the brake's or a tool's rating | `BLOCKER` | Wider die or bigger brake |
+| Die and force | Die under the mill's W/t, or under 6t with no tooling table behind it, or force over the brake's or a tool's rating | `BLOCKER` | Wider die or bigger brake |
 | AR edges | No grinding note for cut edges in the bend zone | `GAP` | Add the note with an in-house depth |
 | Bend method | Bottoming or coining on AR or high-strength plate | `BLOCKER` | Air bend in an acute die |
 | K-factor | A CAD gauge table with a default K and no strip record | `DRIFT` | Bend strips; record K per material and die |

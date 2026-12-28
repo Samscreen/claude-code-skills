@@ -1,17 +1,18 @@
 # Buying a shop machine
 
-Read this for buying a new or used shop machine in the United States: what the order should say, what the
-building needs, and testing it before the last payment.
+Read this for buying a new or used shop machine in the United States: what the order should say,
+what the building needs, and testing it before the last payment.
 
-Guarding, lockout, noise and fume before the first production part are `machine-safety`'. Upkeep and spares after
-that are `machine-upkeep`'. This isn't legal, tax or engineering advice: a business attorney reads the terms, an
-accountant the lease, and an electrician the power.
+Guarding, lockout, noise and fume before the first production part are `machine-safety`'. Upkeep and
+spares after that are `machine-upkeep`'. This isn't legal, tax or engineering advice: a business
+attorney reads the terms, an accountant the lease, and an electrician the power.
 
 ## Rules
 
-1. **Put it in the order.** Prints, backups, training, tests and response time cost least to ask for while the
-   seller still wants the sale.
-2. **Test twice:** at the maker's plant, and again on your floor. Hold money until the second passes.
+1. **Put it in the order.** Prints, backups, training, tests and response time cost least to ask for
+   while the seller still wants the sale.
+2. **Test twice:** at the maker's plant, and again on your floor. Hold money until the second
+   passes.
 3. **Agree on the parts, the measurements and the limits in writing before the first test.**
 4. **Check the building before signing:** power, fault current, floor, air, crane, door.
 5. **Its guards and its lockout procedure are yours to answer for,** new or used, imported or not
@@ -19,8 +20,8 @@ accountant the lease, and an electrician the power.
 
 ### What the order should say
 
-One large buyer's published terms show what a seller will accept from a customer who asks (Cummins, capital
-equipment, revision B). They're copyrighted: write your own words.
+One large buyer's published terms show what a seller will accept from a customer who asks (Cummins,
+capital equipment, revision B). They're copyrighted: write your own words.
 
 | Ask for | What Cummins asks | Add for a small shop |
 |---|---|---|
@@ -36,20 +37,22 @@ equipment, revision B). They're copyrighted: write your own words.
 
 Whose terms win when both sides send a form is a question for the attorney.
 
-**Compare quotes on the same list:** freight, rigging, foundation, electrical and air work, extraction,
-tooling, training, spares, service, software fees and taxes. Ask each seller to price or exclude every line.
+**Compare quotes on the same list:** freight, rigging, foundation, electrical and air work,
+extraction, tooling, training, spares, service, software fees and taxes. Ask each seller to price or
+exclude every line.
 
 ### Before it arrives
 
-- **Power:** voltage, phase and amps, then fault current. An industrial machine's nameplate states its
-  short-circuit current rating, and the code bars installing it where the available fault current is higher (fact
-  `buy-sccr`). Ask your electrician for the figure and put it in the request for quotes. Fixing it afterwards can
-  mean a new panel.
-- **An imported machine** may need a transformer: one press brake sold in the European version runs on 380 V
-  (fact `buy-380`).
-- **Floor:** use the maker's foundation page. Haas says 6 in of concrete usually serves a small mill (fact
-  `buy-mill-floor`), and asks for 8 in under a press brake. Keep off joints and cracks.
-- **Tipping:** press brakes are top- and front-heavy. Guard against tipping until it's anchored (fact `buy-tip`).
+- **Power:** voltage, phase and amps, then fault current. An industrial machine's nameplate states
+  its short-circuit current rating, and the code bars installing it where the available fault
+  current is higher (fact `buy-sccr`). Ask your electrician for the figure and put it in the request
+  for quotes. Fixing it afterwards can mean a new panel.
+- **An imported machine** may need a transformer: one press brake sold in the European version runs
+  on 380 V (fact `buy-380`).
+- **Floor:** use the maker's foundation page. Haas says 6 in of concrete usually serves a small mill
+  (fact `buy-mill-floor`), and asks for 8 in under a press brake. Keep off joints and cracks.
+- **Tipping:** press brakes are top- and front-heavy. Guard against tipping until it's anchored
+  (fact `buy-tip`).
 - **Air:** flow, pressure and quality. A plasma torch wants it clean, dry and free of oil.
 - **Lifting:** the crane, the forks, the rigger, and whether the machine fits the door.
 
@@ -57,9 +60,10 @@ tooling, training, spares, service, software fees and taxes. Ask each seller to 
 
 1. **At the maker's plant:** your material, your drawing, your inspector.
 2. **On your floor:** level it, then repeat the same parts and measurements after it has warmed up.
-3. **Decide how many parts beforehand.** No standard number was found. Five at each place is a modest start;
-   a process you must prove capable needs far more (`shop-quality`).
-4. **Test the safety devices too:** stop time, light curtain or laser distance, two-hand and foot controls, every mode.
+3. **Decide how many parts beforehand.** No standard number was found. Five at each place is a
+   modest start; a process you must prove capable needs far more (`shop-quality`).
+4. **Test the safety devices too:** stop time, light curtain or laser distance, two-hand and foot
+   controls, every mode.
 5. **Try the restore** from the backup you were given.
 6. **Accept with faults only in writing:** a list, a date for each and money held or taken off.
 
@@ -71,10 +75,10 @@ tooling, training, spares, service, software fees and taxes. Ask each seller to 
 
 ### Buying used
 
-All of the above, and before paying: see it run your part; read the nameplate and the electrical label; ask
-whether the maker still supports the controller; get the parameters and passwords; look for bypassed guards, leaks
-and altered wiring; price the guards it lacks. Rebuilding or altering a mechanical power press brings
-duties of its own (`machine-safety`).
+All of the above, and before paying: see it run your part; read the nameplate and the electrical
+label; ask whether the maker still supports the controller; get the parameters and passwords; look
+for bypassed guards, leaks and altered wiring; price the guards it lacks. Rebuilding or altering a
+mechanical power press brings duties of its own (`machine-safety`).
 
 ## Mistakes
 
@@ -95,15 +99,17 @@ duties of its own (`machine-safety`).
 
 ### Asking in the order
 
-**The reason:** large buyers' terms demand prints, software and spares at no extra cost, which shows sellers
-agree to it. That it's cheapest then is trade sense; no study was found. **Cost:** a longer order and some
-haggling. **Choose differently** for a cheap standard tool: take the maker's terms and read the warranty.
+**The reason:** large buyers' terms demand prints, software and spares at no extra cost, which shows
+sellers agree to it. That it's cheapest then is trade sense; no study was found. **Cost:** a longer
+order and some haggling. **Choose differently** for a cheap standard tool: take the maker's terms
+and read the warranty.
 
 ### Two tests and a holdback
 
-**The reason:** a machine is taken apart, trucked and releveled between the plant and your floor. Money still
-owed gets faults fixed. **Cost:** travel, and a seller who may price the delay. **Choose differently** for a stock
-machine with a good dealer nearby: one test on your floor, still with money held.
+**The reason:** a machine is taken apart, trucked and releveled between the plant and your floor.
+Money still owed gets faults fixed. **Cost:** travel, and a seller who may price the delay. **Choose
+differently** for a stock machine with a good dealer nearby: one test on your floor, still with
+money held.
 
 ## Facts
 

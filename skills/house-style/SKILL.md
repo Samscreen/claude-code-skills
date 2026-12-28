@@ -65,9 +65,9 @@ and in the text you hand back.
 
 HouseStyle, a Vale style shipped in [assets/vale/HouseStyle/](assets/vale/HouseStyle/.vale.ini),
 checks rules 3, 8 and 12, and skips words in double quotes. It runs on Windows and Linux; a `sh`
-block here runs on Windows in Git Bash, which comes with Git for Windows. A markdownlint configuration in
-[assets/markdownlint/](assets/markdownlint/.markdownlint.jsonc) checks a file's structure, and the
-`markdown-linting` module says which rules that covers. The rest are for review.
+block here runs on Windows in Git Bash, which comes with Git for Windows. A markdownlint
+configuration in [assets/markdownlint/](assets/markdownlint/.markdownlint.jsonc) checks a file's
+structure, and the `markdown-linting` module says which rules that covers. The rest are for review.
 
 ## Modules
 
@@ -92,10 +92,11 @@ as fact `vale-current`, and the fact's row is in whichever module holds it.
 - **How code is formatted:** each language's own formatter and linter, which
   project-bootstrap-and-audit sets up.
 - **What goes in an agent's context file,** such as `AGENTS.md`: agent-engineering's
-  `agent-context-files`, with the budgets from project-bootstrap-and-audit. The prose in it follows this style.
+  `agent-context-files`, with the budgets from project-bootstrap-and-audit. The prose in it follows
+  this style.
 
-[The README template](assets/readme/README-template.md) has every section in order, with a line on what
-each holds.
+[The README template](assets/readme/README-template.md) has every section in order, with a line on
+what each holds.
 
 ## When something here is wrong
 

@@ -76,12 +76,13 @@ run.
 
 ### The monthly update
 
-Tenants on the continuous track have two months to take each release; Flex, Life Sciences, Enterprise
-and Government Cloud tenants aren't on it (fact `edr-window`). They, and anyone who stayed on 2026.100,
-are on the maintenance track, which still gets fixes monthly (fact `edr-maintenance`): test those too. New features began with 2026.103, and
-2026.104 was to be the first required one (fact `edr-first`). Production updates to 104 and 105 were
-then postponed, and 2027.100 has no date (fact `edr-postponed`), so read both versions in the Cloud
-Management Portal. Test in Pilot:
+Tenants on the continuous track have two months to take each release; Flex, Life Sciences,
+Enterprise and Government Cloud tenants aren't on it (fact `edr-window`). They, and anyone who
+stayed on 2026.100, are on the maintenance track, which still gets fixes monthly (fact
+`edr-maintenance`): test those too. New features began with 2026.103, and 2026.104 was to be the
+first required one (fact `edr-first`). Production updates to 104 and 105 were then postponed, and
+2027.100 has no date (fact `edr-postponed`), so read both versions in the Cloud Management Portal.
+Test in Pilot:
 
 1. **Money and paper:** quote, order, job, traveler, pack slip, invoice, purchase order, check.
 2. **Every copied form,** its barcode scanned and its routed copies printed.

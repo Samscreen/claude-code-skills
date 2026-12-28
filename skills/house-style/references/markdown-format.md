@@ -26,7 +26,7 @@ is `prose-check`; checking this layout by machine, and where an alert is drawn,
 
 ### Paragraphs and line length
 
-- **Wrap prose at 100 characters.** A table row, a URL or a code line can run longer, and so
+- **Wrap prose at 100 characters.** A table row, a URL, HTML or a code line can run longer, and so
   can a line a program parses, such as a skill's frontmatter.
 - **One idea per paragraph,** led by its point (rule 1).
 - **A rule or a list item may open with its point in bold,** then the detail, as here.
@@ -122,7 +122,7 @@ Severity uses the standard's status words: `BLOCKER`, `DRIFT`, `GAP`, `OVER`, `M
 |---|---|---|---|
 | Headings pass the check | `HouseStyle.Headings` in `vale`'s output, where `prose-check` is set up | `DRIFT` per heading | Sentence case, or add a proper noun to the vocabulary |
 | The README's sections | Each README's headings, against rule 10's order | `GAP` per missing section | Add it; short is fine |
-| Lines wrap at 100 | `prose-check`'s wrap check, which skips frontmatter, code and tables, and doesn't count URLs | `DRIFT` | Rewrap the paragraph |
+| Lines wrap at 100 | `prose-check`'s wrap check, which skips frontmatter, code, tables and HTML, and doesn't count URLs | `DRIFT` | Rewrap the paragraph |
 | File names | `git ls-files` for capitals or underscores outside the usual root files | `DRIFT` | Rename, and fix the links |
 | Code blocks name a language | Fences with no language after them | `DRIFT` | Add it, or `text` |
 | Alerts fit their reader | `git grep -n '\[!' -- '*.md'` | `DRIFT` where the page is read elsewhere | Reword as a sentence |

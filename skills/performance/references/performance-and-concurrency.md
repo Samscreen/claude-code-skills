@@ -4,9 +4,9 @@ Read this for finding why code is slow: profilers, flame graphs and data structu
 concurrent code: task lifetimes, cancellation and Go's `context`, blocking an event loop, race
 detectors, free threading in Python libraries, and Java's structured concurrency.
 
-Benchmarks and comparing runs are `benchmarking`'s, and caches `caching`'s. Splitting heavy
-work over cores is `using-every-core`'s; async style, each language module's. Timeouts and retries
-are `error-handling`'s; ThreadSanitizer is `c-build`'s. A test that flakes from a race is `flaky-tests`,
+Benchmarks and comparing runs are `benchmarking`'s, and caches `caching`'s. Splitting heavy work
+over cores is `using-every-core`'s; async style, each language module's. Timeouts and retries are
+`error-handling`'s; ThreadSanitizer is `c-build`'s. A test that flakes from a race is `flaky-tests`,
 and a timing test in CI `ci-speed`.
 
 ## Rules

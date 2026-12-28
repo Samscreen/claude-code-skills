@@ -10,18 +10,19 @@ metadata:
 
 **This page is an index. Before you answer, open the module file below that fits the request and read it** (`references/<module>.md` in this skill's folder, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
 
-Optical discs and drives, for someone who prefers open tools: what a drive is and really does, how to buy, set
-and flash one, how to rip an audio CD and show the copy is right, and how to save, write and keep other
-discs. Administering the Linux host belongs to
-`operations`' `linux`, and unattended test runs on a device to `testing`'s `acceptance-runs`. The advice is
-general; the one drive it names results for is an example.
+Optical discs and drives, for someone who prefers open tools: what a drive is and really does, how
+to buy, set and flash one, how to rip an audio CD and show the copy is right, and how to save, write
+and keep other discs. Administering the Linux host belongs to `operations`' `linux`, and unattended
+test runs on a device to `testing`'s `acceptance-runs`. The advice is general; the one drive it
+names results for is an example.
 
 ## What applies to every module
 
 These summarize the modules; they hold the cases, the facts and the reasons, so read the one that
 fits before answering.
 
-1. **Ask for the model, firmware, chip and label date first.** One name can cover different hardware.
+1. **Ask for the model, firmware, chip and label date first.** One name can cover different
+   hardware.
 2. **Test what a drive claims.** Its declared speed and features are claims.
 3. **Read before changing, change without saving, and put it back.**
 4. **Never send a firmware, region or erase command to see what happens.** Linux doesn't always stop

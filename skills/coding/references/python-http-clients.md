@@ -59,8 +59,9 @@ def download(url: str) -> bytes:
     return bytes(body)
 ```
 
-Reading `raw` raises urllib3's exceptions, not requests' own, so catch `urllib3.exceptions.HTTPError`
-as well. In httpx2, `client.stream("GET", url)` with `iter_bytes()` and no size does the same job.
+Reading `raw` raises urllib3's exceptions, not requests' own, so catch
+`urllib3.exceptions.HTTPError` as well. In httpx2, `client.stream("GET", url)` with `iter_bytes()`
+and no size does the same job.
 
 ### A company certificate
 
@@ -113,7 +114,7 @@ timeout, and `S501` finds verification turned off.
 |---|---|---|---|
 | Verification off | `verify=False`, `CERT_NONE`, `S501` | `BLOCKER` | The system store, or the root's file |
 | httpx reading replies from outside | `httpx` in the lockfile, any version | `GAP` | httpx2, or requests with a cap |
-| No timeout | `S113`; `urlopen(` with no `timeout=` | `GAP` | `timeout=(3.05, 10)`, or what the service needs |
+| No timeout | `S113`; `urlopen(` with no `timeout=` | `BLOCKER` in a request handler, else `GAP` | `timeout=(3.05, 10)`, or what the service needs |
 | No size limit on a reply from outside | `.content`, `.read()` or `iter_content` with no count | `GAP` | The loop above |
 | A deadline that can't fire | A clock checked inside `iter_content(<size>)` | `DRIFT` | `raw.read1`, as above |
 | Old urllib3 | Below 2.8.1 in the lockfile, often through requests | `GAP` | Upgrade |
@@ -148,7 +149,8 @@ httpx 0.29.0 and httpx2 2.18.2:
 `remove_headers_on_redirect` takes more names (fact `http-urllib3-redirect`).
 
 - **What the loop costs:** a few lines, and urllib3's exceptions to catch.
-- **When to choose differently:** your own service on your own network needs the timeout, not the cap.
+- **When to choose differently:** your own service on your own network needs the timeout, not the
+  cap.
 
 ### The system's certificate store
 

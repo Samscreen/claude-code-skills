@@ -2,9 +2,8 @@
 
 One file for each prompt. Each links its filed result in the Result column once it's checked and
 filed, and that column is blank until then. Waiting to be run on 2026-12-28: R62b, R67b, R67c and
-R69 to R78. Each file is the whole prompt:
-paste all of it into a new claude.ai chat with Research turned on (or Web search, if Research
-isn't offered).
+R69 to R84. Each file is the whole prompt: paste all of it into a new claude.ai chat with Research
+turned on (or Web search, if Research isn't offered).
 
 How to save a report and send it back is in [Taking in a result](../README.md#taking-in-a-result).
 
@@ -117,6 +116,12 @@ How to save a report and send it back is in [Taking in a result](../README.md#ta
 | R76 | 1 | [R76-testing-features-that-use-ai.md](R76-testing-features-that-use-ai.md) | Testing a program that uses an AI model | testing-ai-features | |
 | R77 | 2 | [R77-building-mcp-servers.md](R77-building-mcp-servers.md) | Building an MCP server any AI tool can use safely | mcp-servers | |
 | R78 | 3 | [R78-what-the-last-batch-left-out.md](R78-what-the-last-batch-left-out.md) | What R61, R63, R64 and R65 left out: Linux packages, app approvals, IIS under load, three model bills | linux-app-shipping, microsoft-365-automation, load-testing, ai-running-costs | |
+| R79 | 2 | [R79-protecting-company-pcs-and-the-first-day.md](R79-protecting-company-pcs-and-the-first-day.md) | Protecting a small company's PCs, and the first day after a break-in | endpoint-protection-and-response | |
+| R80 | 3 | [R80-home-network-and-self-hosting.md](R80-home-network-and-self-hosting.md) | A home network, storage and self-hosted services | home-server-and-network | |
+| R81 | 3 | [R81-public-pages-that-represent-a-company.md](R81-public-pages-that-represent-a-company.md) | A manufacturer's website and product sheets | public-company-pages | |
+| R82 | 1 | [R82-shop-safety-beyond-the-machine.md](R82-shop-safety-beyond-the-machine.md) | Shop safety beyond the machine: lifting, hot work, chemicals, power and records | shop-safety-program | |
+| R83 | 2 | [R83-settings-for-everyday-welding-and-machining.md](R83-settings-for-everyday-welding-and-machining.md) | Starting settings for everyday welding, laser, waterjet and machining | everyday-process-settings | |
+| R84 | 2 | [R84-pricing-selling-and-shipping-metalwork.md](R84-pricing-selling-and-shipping-metalwork.md) | Pricing, selling and shipping made-to-order metalwork | quoting-and-selling | |
 
 R33 to R40, on fabrication, plate, wire and welding, were researched without a prompt here. So were
 four topics from the building session, before these prompts. Their results are filed with the rest:
