@@ -6,6 +6,28 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-28: Standard v0.53.0: a job that keeps a repository current
+
+- **Asked, by the owner:** "yes", to adding the "keeping current" section to the setup-and-audit standard, releasing it and
+  updating the private repository (2026-12-28). It's F174, applied on its own.
+- **Built from:** R05, R21, R21b and R24, each claim used checked again on 2026-12-28; their tables say which held.
+- **Where it lives:** a module of `project-bootstrap-and-audit`, `references/keeping-current.md`, not a section of the standard
+  file. That file is 418,000 characters and every audit would carry a job most don't run. Homes considered and rejected:
+  dimension 8, which rates a setup and doesn't sweep; `supply-chain-security`, which covers installing and verifying;
+  `releases-and-versions`, which is about a project's own versions.
+- **What changed in the checks:** the skill carrying the standard may now hold modules beside its own files, so this one's facts
+  are rechecked weekly like any other's, and its trigger tests run.
+- **A minor version,** because it adds a job. No phase, dimension or report field changed; the self-check's `job` takes one new name.
+- **Tried blind:** a fresh session ran the job on a made-up repository with thirteen planted faults. It found all of them and a
+  broken build nobody had planted, changed nothing and stopped at the list. It also reported fourteen faults in the instructions,
+  the worst a field that calls Node.js 14 to 20 maintained. Fixed here but for two in `--outdated`: it doesn't mark an npm package
+  its author deprecated, or date an action's release.
+- **Mutation-tested:** the two functions changed. No mutant of a changed line survived; sixteen in older lines did, and two new
+  tests close those that mattered, such as a job with no steps and a skill with no modules ahead of one that has them.
+- **Not run:** the .NET and PowerShell commands rest on Microsoft's pages, and nothing here ran on Windows.
+- **Found by checking:** the standard's own *Language toolchains* is behind on two rows, Rust and PowerShell. That's a change to
+  the standard's text of its own, so it's put to the owner, not made here.
+
 ## 2026-12-28: a longer run on the example drive goes into `optical-discs`
 
 - **What came:** the owner sent the record of a long test on the drive and damaged disc the module already describes. It was counted

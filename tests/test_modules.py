@@ -30,6 +30,16 @@ def test_a_skill_made_of_modules_passes_without_a_rationale_file(repo):
     assert "1 skill(s), 2 module(s)" in report.summary()
 
 
+def test_a_skill_with_no_modules_does_not_end_the_check(repo):
+    skill_dir = built(repo, "first")
+    (skill_dir / "references" / "first.md").unlink()
+    plain = repo.root / "skills" / "a-plain-one"
+    plain.mkdir()
+    (plain / "SKILL.md").write_text("# Plain\n", encoding="utf-8")
+    messages = [message for _, rule, message in findings(repo) if rule == "modules"]
+    assert any("`first` has no file" in message for message in messages)
+
+
 def test_a_module_may_share_its_own_skills_name(repo):
     built(repo, "demo")
     assert findings(repo) == []
@@ -221,6 +231,14 @@ def test_an_unrouted_reference_fires(repo):
             "no router row reads this file; a skill made of modules holds only modules",
         )
     ]
+
+
+def test_the_standards_own_files_sit_beside_its_modules(repo):
+    # The skill carrying the standard holds the standard file and may route a module too.
+    skill_dir = built(repo, "first")
+    reference = skill_dir / "references" / "PROJECT-BOOTSTRAP-AND-AUDIT-v0.2.0.md"
+    reference.write_text("# The standard\n", encoding="utf-8")
+    assert not [finding for finding in findings(repo) if finding[1] == "modules"]
 
 
 def test_a_module_in_two_skills_fires(repo):

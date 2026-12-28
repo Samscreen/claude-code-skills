@@ -141,7 +141,7 @@ To check another repository's prose against the house style, follow the house-st
 
 | Skill | Plugin | What it helps with |
 |---|---|---|
-| [`project-bootstrap-and-audit`](skills/project-bootstrap-and-audit/SKILL.md) | `standards` | Sets up a new repository, or audits an existing one, against the PROJECT-BOOTSTRAP-AND-AUDIT standard (v0.52.3), and stops twice for your answers |
+| [`project-bootstrap-and-audit`](skills/project-bootstrap-and-audit/SKILL.md) | `standards` | Sets up a new repository, or audits an existing one, against the PROJECT-BOOTSTRAP-AND-AUDIT standard (v0.53.0), and stops twice for your answers. Also finds what's out of date and proposes the updates |
 | [`coding`](skills/coding/SKILL.md) | `engineering` | Writing, fixing and reviewing code: Python, TypeScript, HTML and CSS, C#, PowerShell, Bash, C, C++, Go, Rust, Java, Kotlin, PHP, Ruby, VBA and older languages, with errors, logging, settings, dates and languages, and shipping programs on Windows and Linux |
 | [`performance`](skills/performance/SKILL.md) | `engineering` | Making programs faster, smaller and lighter: finding the slow part, every core or one, memory, start-up, web pages, caches and benchmarks, and proof that fast code still gives the same answers |
 | [`testing`](skills/testing/SKILL.md) | `engineering` | Tests that can be trusted: strategy and data, proving a check can fail, flaky and screenshot tests, load tests, tests AI agents write, and runs on real hardware |

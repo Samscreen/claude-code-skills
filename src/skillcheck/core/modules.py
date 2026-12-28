@@ -95,8 +95,14 @@ def router(skill_dir: Path) -> tuple[list[Module], list[str]] | None:
     return modules, problems
 
 
-def check(root: Path, skills: list[Path], skill_names: set[str], add: Add) -> list[Module]:
-    """Check every router, module file and module fixture; return every module found."""
+def check(
+    root: Path, skills: list[Path], skill_names: set[str], carriers: set[Path], add: Add
+) -> list[Module]:
+    """Check every router, module file and module fixture; return every module found.
+
+    ``carriers`` are the skills that carry the standard. Their references hold the standard and
+    its parts beside any modules, and ``skill_parts.py`` checks that SKILL.md links each one.
+    """
     found: list[Module] = []
     for skill_dir in skills:
         routed = router(skill_dir)
@@ -108,7 +114,8 @@ def check(root: Path, skills: list[Path], skill_names: set[str], add: Add) -> li
             add(where, "modules", message)
         for module in modules:
             _check_module(root, module, add)
-        _check_unrouted(root, skill_dir, {module.path for module in modules}, add)
+        if skill_dir not in carriers:
+            _check_unrouted(root, skill_dir, {module.path for module in modules}, add)
         found += modules
     _check_names(found, skill_names, add)
     return found

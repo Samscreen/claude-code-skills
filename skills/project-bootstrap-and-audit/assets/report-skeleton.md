@@ -15,7 +15,7 @@ expires: <YYYY-MM-DD>
 standard: PROJECT-BOOTSTRAP-AND-AUDIT v<metadata.version>
 tool: <agent, surface and version>
 repository: <owner/name> @ <commit>
-job: <survey | choose | set up | audit | release | prune | validate>
+job: <survey | choose | set up | audit | release | keep current | prune | validate>
 mode: <greenfield | retrofit | audit | recheck>
 tier: <T0-T3> (blast radius <B>, audience <A>, basis <current|imminent>)
 tally: {BLOCKER: 0, DRIFT: 0, GAP: 0, OVER: 0, MIRROR: 0, UNVERIFIABLE-HERE: 0, OK: 0, N/A: 0}

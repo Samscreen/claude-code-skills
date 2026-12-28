@@ -246,7 +246,7 @@ def check_repository(root: Path, project: bool = False) -> Report:
     if not project:
         _check_catalog(root, skills, report)
     names = {skill.name for skill in skills}
-    found_modules = modules.check(root, skills, names, report.add)
+    found_modules = modules.check(root, skills, names, carriers, report.add)
     report.modules = len(found_modules)
     _check_roadmap(root, names, report)
     _check_roadmap_modules(root, found_modules, report)

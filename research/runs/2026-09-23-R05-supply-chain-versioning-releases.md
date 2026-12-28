@@ -12,6 +12,9 @@ files, and dates that need action. The rest is a lead until a skill uses it.
 | Dependabot supports uv | verified in practice: its first uv, npm and github-actions runs on this repository succeeded on 2026-09-23 and opened no pull requests | Actions runs 35866855736, 35866852864, 35866852511 |
 | .NET 8 and 9 end of support on 10 November 2026; Python 3.10 end of life in October 2026 | verified | see R03's table |
 | Scorecard's checks (the report cites "the existing 19 Scorecard Checks") | verified: 19 checks run by default. **The standard's "Eighteen" is contradicted** | [Scorecard README](https://github.com/ossf/scorecard#scorecard-checks), read 2026-09-23 |
+| §4.5: endoflife.date's v1 API is unauthenticated, in beta and may break | verified on 2026-12-28, for `keeping-current` | [Its README](https://raw.githubusercontent.com/endoflife-date/endoflife.date/master/README.md), and the API read for Python and Node.js |
+| §4.5: Renovate reads endoflife.date for runtime versions in any file | verified on 2026-12-28 | [Renovate's datasource page](https://docs.renovatebot.com/modules/datasource/endoflife-date/) |
+| §4.3: how projects announce a deprecation | not used: the report didn't reach the policies themselves | — |
 | Everything else in the report | not yet checked | checked when a skill that relies on it is built (`research/README.md`) |
 
 ---

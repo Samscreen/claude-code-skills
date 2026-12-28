@@ -317,8 +317,11 @@ def _ci_tools(workflows: list[tuple[str, str, dict]]) -> list[Tool]:
                 action = step.get("uses", "").partition("@")[0]
                 if action in SETUP:
                     name, key, kind = SETUP[action]
-                    version = str((step.get("with") or {}).get(key, "the action's default"))
-                    found[(name, version, kind, "")].add(where)
+                    given = str((step.get("with") or {}).get(key, "the action's default"))
+                    # A setup action takes several versions as one value, a line to each.
+                    for version in given.split("\n"):
+                        if version.strip():
+                            found[(name, version.strip(), kind, "")].add(where)
                 for module, version in GO_INSTALL.findall(step.get("run", "")):
                     version = _expand(version, scope)
                     tool = next(

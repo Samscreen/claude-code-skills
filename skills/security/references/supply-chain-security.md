@@ -8,7 +8,7 @@ turned out to be malicious.
 Auditing a repository's dependencies (update bots, cooldowns, unused packages, Scorecard,
 licenses) is the standard's dimension 8, cited here. Actions and the publishing job are
 `git-workflows`' `action-pinning` and `actions-security`; a leaked secret is `leaked-data`;
-versions behind are the planned `keeping-current`.
+versions behind are `project-bootstrap-and-audit`'s `keeping-current`.
 
 ## Rules
 

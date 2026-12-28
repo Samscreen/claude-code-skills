@@ -20,8 +20,8 @@ Each module says why, not only what: it gives each rule's reasons, what other pr
 why, what each choice costs, and when to choose differently. Its dated facts, including what
 other projects do, are checked again by `skillcheck --due` and `skillcheck --verify`, which the
 weekly freshness workflow runs, with `skillcheck --outdated` for every dependency.
-`keeping-current` is the module that will do the same for other repositories, starting from
-`--outdated`, which already runs on any repository's path.
+`keeping-current` does the same for any other repository, starting from `--outdated`, which runs
+on any repository's path.
 
 ## How skills are structured
 
@@ -62,7 +62,7 @@ research. These rules are that structure.
 
 | Skill | Plugin | Loads when | Status |
 |---|---|---|---|
-| `project-bootstrap-and-audit` | `standards` | Setting up, retrofitting, auditing or re-checking a repository against the standard, v0.52.3 | shipped |
+| `project-bootstrap-and-audit` | `standards` | Setting up, retrofitting, auditing or re-checking a repository against the standard, and finding what's out of date in it, v0.53.0 | shipped |
 | `git-workflows` | `engineering` | Commits, branches, pull requests, CI, hooks, tags, changelogs and releases | shipped |
 | `house-style` | `engineering` | Writing prose, Markdown, READMEs and documentation | shipped |
 | `coding` | `engineering` | Writing, reviewing or fixing code in any language: the contract every change meets, then the language and the practice at hand | shipped |
@@ -91,7 +91,7 @@ Grouped by subject; the Skill column is each module's one home.
 
 | Module | Skill | Covers | Status | Coverage | Research |
 |---|---|---|---|---|---|
-| `keeping-current` | `project-bootstrap-and-audit` | Sweep a repository for versions behind, end-of-life dates, deprecated APIs and stale facts; propose the updates | planned | core | R05, R21, R24, R21b |
+| `keeping-current` | `project-bootstrap-and-audit` | Sweep a repository for versions behind, end-of-life dates, deprecated APIs and stale facts; propose the updates | shipped | core | R05, R21, R24, R21b |
 | `skill-builder` | `agent-engineering` | Design, write, test and tune a skill | shipped | core | done |
 | `agent-context-files` | `agent-engineering` | AGENTS.md, CLAUDE.md, rules, settings, hooks, subagents, MCP, other agents' files | shipped | core | R01, R01b |
 | `skills-across-tools` | `agent-engineering` | Skills that work in any AI tool: where each looks, what each shows its model, neutral wording, one folder for all, and testing with another maker's model | shipped | core | own practice |
@@ -99,6 +99,8 @@ Grouped by subject; the Skill column is each module's one home.
 | `review-loops` | `agent-engineering` | Agent sessions in two repositories reviewing each other's work: the few rules that end rounds, the ones that cost more than they caught, and where agents have to stop for a person | shipped | core | R26, R01b |
 | `session-reports` | `agent-engineering` | One fixed copy-and-paste block identifying a session and every skill set it can use, with versions, what loaded and didn't, findings and work | shipped | core | session reports of 2026-12-08 |
 | `agent-harness` | `agent-engineering` | Building an agent of your own on a framework or SDK: the tool loop and its step and spending limits, state and checkpoints, a person approving a step, a verifier that feeds failures back, several agents at once | shipped | standard | R31, R31b; leads in `research/runs/2026-11-30-compendium-intake.md` |
+| `testing-ai-features` | `agent-engineering` | Testing a program that uses a model: example sets, scoring in code, by people and by model, and catching a change that makes answers worse | planned | standard | R76 |
+| `mcp-servers` | `agent-engineering` | Building an MCP server any AI tool can use: when to, designing tools, testing, installing and guarding it | planned | standard | R77 |
 | `model-choice` | `agent-engineering` | Choosing a local or a hosted model for each task, what data may leave the machine and each provider's terms, open-weight licenses, sizing hardware, running local model servers safely, and routing between local and hosted | shipped | core | R31, R31b |
 | `ai-running-costs` | `agent-engineering` | What AI use costs and how to cut it: plans or metered use, caching prompts, smaller models for easy steps, long sessions, several agents at once, and limits that stop a runaway | shipped | standard | R61 |
 | `multimodal-pipelines` | `agent-engineering` | Turning speech, images, documents and video into input a model can use, and speaking its reply: transcription, vision models and OCR, frames and audio from video, text to speech, licenses and media privacy | shipped | standard | R32 |
@@ -543,6 +545,8 @@ Applied since the archive was cut:
   5.0% of package mentions; approved 2026-12-01.
 - **F173, in v0.52.3:** *Language toolchains*' Rust row names 1.100.1 and says what Cargo says
   about `Cargo.lock` for libraries; approved 2026-12-03.
+- **F174, in v0.53.0:** a new job, *keep current*, in the skill's `keeping-current` module;
+  approved 2026-12-28.
 
 The owner asked for one more rule, researched before it's written:
 
