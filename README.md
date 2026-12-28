@@ -62,8 +62,8 @@ Expand-Archive -Force "$HOME\Downloads\skills.zip" "$HOME\.agents\skills"
 On Linux:
 
 ```bash
-curl -fsSLo ~/Downloads/skills.zip https://github.com/Samscreen/claude-code-skills/releases/latest/download/skills.zip
-mkdir -p ~/.agents/skills && unzip -qo ~/Downloads/skills.zip -x release.json -d ~/.agents/skills
+mkdir -p ~/Downloads ~/.agents/skills && curl -fsSLo ~/Downloads/skills.zip https://github.com/Samscreen/claude-code-skills/releases/latest/download/skills.zip
+unzip -qo ~/Downloads/skills.zip -x release.json -d ~/.agents/skills
 ```
 
 Start the tool again, and ask it to list its skills: there are 20, from `agent-engineering` to
