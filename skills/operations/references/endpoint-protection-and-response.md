@@ -90,9 +90,9 @@ look for signs of entry too.
   programs and those whose version it can't read (fact `epr-winget`). Try it on two PCs first.
 - **Watch the ends of support.** Windows 11 24H2 Home and Pro ended 2026-10-13, 25H2 ends 2027-10-12
   and 26H2 ends 2028-10-10 (fact `epr-win11`). Windows 10 gets fixes only through Extended Security
-  Updates.
-- **Linux:** turn on automatic security updates, restart for a new kernel, and upgrade the release
-  before it ends. `linux` has the commands.
+  Updates, long-term (LTSC) editions aside: `shop-floor-network` dates them.
+- **Linux:** turn on automatic security updates, restart for a new kernel, and upgrade before the
+  release ends (`linux`).
 
 ### Take away the easy moves
 
@@ -104,13 +104,13 @@ look for signs of entry too.
   PsExec and WMI can break Configuration Manager.
 - **Turn on tamper protection,** so malware or a helpful user can't switch Defender off.
 - **Allowing only known programs is stronger and slower.** Smart App Control suits home PCs and the
-  smallest companies. App Control for Business needs someone to keep its policy.
+  smallest companies. App Control for Business needs a keeper.
 - **Allow one remote-support tool, by name, and block the rest.** Antivirus generally doesn't react
   to them (fact `epr-rmm`).
 - **Call back** anyone who phones for a code, a password reset or remote access, on a number you
-  already hold. Voices can be cloned.
+  already hold.
 - **Don't lean on phishing tests.** Among 19,500 hospital staff, training cut failures by about 2 in
-  100 (fact `epr-phish`). Make reporting one click, and thank those who do.
+  100 (fact `epr-phish`). Make reporting one click.
 
 ### Linux desktops
 
@@ -177,7 +177,7 @@ got odd mail from them." Ask who does what, by the sheet alone. Isolate a spare 
 | Nobody watching | No name for nights and weekends | `BLOCKER` | Name one, or buy MDR |
 | PCs without EDR | On the purchase list, missing in EDR | `BLOCKER` | Add it, or retire the PC |
 | Exposed and exploited | A KEV flaw on something facing the internet | `BLOCKER` | Fix in 3 days, and look for entry |
-| Ended systems | Windows 11 24H2 Pro, Windows 10 without extended updates, an ended Linux release | `BLOCKER` | Upgrade |
+| Ended systems | Windows 11 24H2 Pro, Windows 10 without extended updates or a live LTSC, an ended Linux release | `BLOCKER` | Upgrade |
 | Everyday administrators, or stray remote tools | The local administrators group; the program list | `GAP` | Remove them |
 | ASR off or in audit for months | `AsrRules` is 0, or all audit | `GAP` | Block the three standard rules |
 | Old rule quoted | A policy citing BOD 22-01 | `DRIFT` | Date by risk |

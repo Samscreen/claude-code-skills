@@ -1,5 +1,7 @@
 # Verification: R34 standards, naming and buying (2026-12-04)
 
+**Edited 2026-12-28:** lines that described one shop now give the general case. No finding changed.
+
 Research for a small US fabricator's engineering team on the standards behind abrasion-resistant plate worldwide, what the grade names mean, and how to buy and check it. It ran in a session on 2026-12-04,
 not from a claude.ai prompt, and is filed here because the owner allowed the general research to
 be public (`docs/decisions.md`, 2026-12-04). "The owner" in the text is that team's lead; the
@@ -343,8 +345,8 @@ The temper-leveled product (SSAB) is cut from coil.
 - **Other grades:**
   - AR400/AR450: 3/16–3 in. in 72, 96 and 120 in. widths [S10].
   - AR360: 1/4–1-1/2 in., widths to 84 in., lengths to 20 ft [S12] (2007).
-- **Pattern:** stock above 2 in. thins out in AR500. 2 to 5 in. AR400 plate, which this shop
-  uses, is a mill order (Nucor to 6 in., Hardox 400 to 130 mm) or a specialist stock. Stocked
+- **Pattern:** stock above 2 in. thins out in AR500. 2 to 5 in. AR400 plate
+  is a mill order (Nucor to 6 in., Hardox 400 to 130 mm) or a specialist stock. Stocked
   thicknesses of 2–5 in. AR400 weren't found on a primary source.
 
 **Cut-to-size and flame-cut parts:**
@@ -395,7 +397,7 @@ There is no reliable visual way. In practice:
 - **Heat number:** one melt (ladle). Chemistry is reported per heat.
 - **Plate or serial number:** identifies the individual plate. Hardness is tested per heat and
   tonnage [P4], or per plate [P12][P16].
-- **Traceability for this shop:** require the plate ID on the certificate. On cut parts, have
+- **Traceability for a small shop:** require the plate ID on the certificate. On cut parts, have
   the heat number transferred to each part, or to a tag on a bundle with the certificate.
   The solsider note on genuine Hardox makes the same point: after cutting, "the origin is proven
   by the documents and by the marking applied to the parts by whoever cuts them" [S19].
@@ -467,7 +469,7 @@ US mill's name, or a US service center's address doesn't prove that. PennDOT's i
 
 ### 6.1 What each rule means by origin
 
-| Rule | Text | What it requires | Applies to this shop's AR plate? |
+| Rule | Text | What it requires | Applies to a shop's AR plate? |
 |---|---|---|---|
 | **FHWA Buy America, 23 CFR 635.410(b)(1)(ii)** | "all manufacturing processes, including application of a coating, for these materials must occur in the United States" [P23] | US only (not Canada or Mexico), every process from the melt. State DOTs write it as "melted and manufactured in the U.S.A." [S20] | Only on federal-aid highway work. Minimal-use exception: "0.1 percent of the total contract cost or $2,500, whichever is greater" (b)(4) [P23] |
 | **Build America, Buy America (BABA), 2 CFR 184.3** | Iron or steel products: "all manufacturing processes, from the initial melting stage … through the application of coatings, occurred in the United States" [P22] | US only, from the melt | Federal financial-assistance infrastructure projects |

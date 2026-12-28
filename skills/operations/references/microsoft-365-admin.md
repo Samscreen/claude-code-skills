@@ -122,7 +122,7 @@ If the license lapses, the policies stay but can't be edited, so renew before yo
 |---|---|---|
 | 24H2 | ended 2026-10-13 | ends 2027-10-12 |
 | 25H2 | ends 2027-10-12 | ends 2028-10-10 |
-| 26H2 | ends 2028-10-09 | ends 2029-10-09 |
+| 26H2 | ends 2028-10-10 | ends 2029-10-09 |
 
 The Pro dates are fact `m365-win11`, the Enterprise ones fact `m365-win11-ent`.
 

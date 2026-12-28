@@ -55,13 +55,13 @@ module chooses plate grades, `welding-procedures` writes the hook strip's weld p
    `screen-ipa-crown`). A plasma hole is wider on the torch side: say which face goes up.
 7. **Draw a tensioned section to its deck.** Side-tension sections are ordered over the outside
    of the hooks, end-tension over the inside. Side-tension hooks open at about 45°, end-tension
-   hooks have parallel legs or a 180° U. Get the machine's make, model, deck and rail style, and
-   leave the maker's side clearance.
+   hooks have parallel legs or a 180° U. Get the machine's make, model, deck and rail style. Leave
+   the maker's side clearance.
 8. **Make the hook to suit the media, and never arc-weld across tensioned high-carbon wire.** Cloth
    takes a folded sheet shroud spot-welded at its edge (facts `screen-hook-type-a`,
    `screen-shroud-wire`), and fine wire a double fold that can't cut it. Makers anneal or
    induction-heat the edge of heavy wire, about 5/16 in and up, before bending it, which gives up
-   the temper at the hook: leave that to them, and bend lighter wire cold, by `spring-wire`. Light
+   the temper there: leave it to them; bend lighter wire cold, by `spring-wire`. Light
    perforated plate takes a formed hook, heavy plate a welded mild-steel hook strip.
 9. **Weld a hook strip continuously, and keep the weld toe off the holes.** Stitch-weld ends are
    a far weaker fatigue detail (fact `screen-weld-category`), and a cut hole near a weld toe
@@ -69,7 +69,7 @@ module chooses plate grades, `welding-procedures` writes the hook strip's weld p
 10. **Tension evenly, then retension.** A loose section whips and breaks wires (fact
     `screen-uniform-tension`); overtension levers and snaps hooks. Fit every rail bolt at the
     maker's spacing (fact `screen-rail-bolt-spacing`), tighten from the center out on both sides
-    at once, use plain bolts rather than spring-loaded ones on heavy media, and recheck after the
+    at once, use plain bolts on heavy media, and recheck after the
     first day (fact `screen-retension-day`). Ship these steps with every section.
 11. **Weigh rubber and polyurethane panels by cost per ton, not price.** They last longer and
     plug less, but a thicker panel needs a larger opening for the same cut (fact
@@ -173,7 +173,7 @@ Each named above by its ID. Checked 2026-12-07.
 | `screen-rail-bolt-spacing` | Clamp-rail bolts at most 12 in (305 mm) apart | [Major](https://www.majorflexmat.com/wp-content/uploads/2025/06/Pocket_Guide_2307.pdf) | "Bolts should never be more than 12\" or 305 mm apart" | 2026-12-07 | 2027-12-07 |
 | `screen-uniform-tension` | Uneven tension lets media whip and leave its support rubber | [Deister](https://www.deistermachine.com/files/page/General%20Screen%20Information.pdf) | "Uniform tension must be maintained on the screen surface to prevent whipping" | 2026-12-07 | 2027-12-07 |
 | `screen-retension-day` | Check bolts after about a day of running | [Deister](https://www.deistermachine.com/files/page/General%20Screen%20Information.pdf) | "visually checked for tightness after approximately one day of operation" | 2026-12-07 | 2027-12-07 |
-| `screen-weld-category` | AISC 360-22: continuous fillets fatigue category B, intermittent E | [AISC](https://cloud.aisc.org/ecom/A360-22W-ewr.pdf) | "intermittent fillet welds are stress category E" | 2026-12-28 | 2027-12-28 |
+| `screen-weld-category` | AISC 360-22: a continuous fillet is category B along the weld, C across it, as on a hook strip; intermittent ends are E | [AISC](https://cloud.aisc.org/ecom/A360-22W-ewr.pdf) | "intermittent fillet welds are stress category E" | 2026-12-28 | 2027-12-28 |
 | `screen-thick-panel-aperture` | Thicker panels need larger openings for the same cut | [Sandvik](https://www.rockprocessing.sandvik/en/the-knowledge-hub/screening-solutions/selecting-the-right-screening-media/how-to-select-the-right-screening-media-for-the-job/) | "thicker panels need larger apertures to achieve the same separation" | 2026-12-07 | 2027-12-07 |
 | `screen-mine-lockout` | MSHA: maintain only with power off and motion blocked | [eCFR](https://www.ecfr.gov/current/title-30/section-56.14105), [its text](https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-30?section=56.14105) | "performed only after the power is off, and the machinery or equipment blocked against hazardous motion" | 2026-12-24 | 2027-12-24 |
 

@@ -1,5 +1,7 @@
 # Verification: R37 AR mill welding data (2026-12-05)
 
+**Edited 2026-12-28:** lines that described one shop now give the general case. No finding changed.
+
 Research for a small US maker of replacement screen media on the preheat, interpass and heat-input limits North American AR plate producers publish, against a 3/16 in strip fillet-welded to AR400, AR450 and AR500 plate. It ran in a session on
 2026-12-05, not from a claude.ai prompt, and is filed here because the owner allowed the general
 research to be public (`docs/decisions.md`, 2026-12-04). It builds on R34 to R36, and "the
@@ -17,8 +19,8 @@ sources:
 ---
 # AR plate welding limits by producer: preheat, maximum interpass and heat input
 
-Research run of 2026-12-05 for the fabricator: 3/16 in A36 hook strips fillet-welded to AR400,
-AR450 and AR500 plate from 3/8 in to 1-1/4 in, under AWS D14.0/D14.0M:2024 with procedures kept
+Research run of 2026-12-05 for a screen fabricator: 3/16 in A36 hook strips fillet-welded to AR400,
+AR450 and AR500 plate from 3/8 in to 1-1/4 in, under AWS D14.0/D14.0M:2024 with procedures also
 qualifiable under D1.1/D1.1M:2025. It fills what the earlier runs lacked and does not repeat them:
 
 - `claude-code-skills/research/runs/2026-12-04-R34-fabrication-engineering.md` §4 (cited **R34-FE**):
@@ -282,7 +284,7 @@ rule.
    limits for Invincia, Brandenburg AR, TruWEAR and AR450F/AR500F, by thickness basis and restraint.
    Until they answer, use the most demanding published figure for the class and thickness
    (inference).
-3. **Qualify the hook-strip WPS at the heat input actually used.** The fabricator's fillets
+3. **Qualify the hook-strip WPS at the heat input actually used.** Such small fillets
    (about 13-28 kJ/in arc energy) sit below Cliffs' lowest column and SSAB's 1.0 kJ/mm floor, so
    the tables are extrapolated. A PQR fillet macroetch and HAZ hardness check at the real
    parameters, on each producer's highest-preheat plate, is the evidence (inference; D1.1

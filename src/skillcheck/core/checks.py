@@ -106,7 +106,7 @@ AGENT_FILES = ("AGENTS.md", "CLAUDE.md")
 AGENT_DIRS = (".claude", ".claude-plugin", "research")
 # The code and documents a reviewer reads, where a Trojan Source edit hides: it shows one thing to
 # the reviewer and another to the interpreter or to an agent.
-REVIEWED_DIRS = ("src", "tests", "docs", ".github")
+REVIEWED_DIRS = ("src", "tests", "docs", ".github", ".vale")
 
 # A merge's conflict markers. Nothing parses Markdown, so markers in it pass every test: a live
 # repository shipped them through nine green jobs. Git writes the opening, closing and diff3 base
@@ -699,6 +699,7 @@ def _check_catalog(root: Path, skills: list[Path], report: Report) -> None:
     report.catalog_plugins = len(plugins)
 
     listed_by: dict[str, list[str]] = {skill.name: [] for skill in skills}
+    versions: dict[str, str] = {}
     npm = (root / "package.json").is_file() and any((root / f).is_file() for f in NODE_LOCKFILES)
     for plugin in plugins:
         # Only entries whose source is this repository's root or skills/ serve skills from it.
@@ -706,6 +707,7 @@ def _check_catalog(root: Path, skills: list[Path], report: Report) -> None:
         if not isinstance(source, str) or source not in SOURCES:
             continue
         plugin_name = str(plugin.get("name", "<unnamed>"))
+        versions[plugin_name] = str(plugin.get("version"))
         if source == "./" and npm:
             report.add(
                 CATALOG,
@@ -735,6 +737,11 @@ def _check_catalog(root: Path, skills: list[Path], report: Report) -> None:
                 report.add(CATALOG, "catalog", f"{plugin_name}: {raw!r} has no SKILL.md")
             else:
                 listed_by[match.group(1)].append(plugin_name)
+
+    # They're released together, and a release refuses the mismatch only once its tag exists.
+    if len(set(versions.values())) > 1:
+        each = ", ".join(f"{name} {version}" for name, version in versions.items())
+        report.add(CATALOG, "catalog", f"the plugins' versions differ: {each}")
 
     for skill_name, owners in listed_by.items():
         where = f"{SKILLS_DIR}/{skill_name}"

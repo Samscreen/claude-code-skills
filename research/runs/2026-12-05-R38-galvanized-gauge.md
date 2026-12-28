@@ -1,5 +1,7 @@
 # Verification: R38 galvanized sheet gauge (2026-12-05)
 
+**Edited 2026-12-28:** lines that described one shop now give the general case. No finding changed.
+
 Research for a small US maker of replacement screen media on galvanized sheet gauge, thickness, tolerance and bend radius for a SOLIDWORKS gauge table. It ran in a session on
 2026-12-05, not from a claude.ai prompt, and is filed here because the owner allowed the general
 research to be public (`docs/decisions.md`, 2026-12-04). It builds on R33 to R37, and "the
@@ -13,11 +15,11 @@ fabricator" in the text is the reader. The table the text names is filed as `202
 ---
 # Galvanized sheet gauge, tolerance and bend data for a SOLIDWORKS gauge table (R38)
 
-Research for the fabricator's CAD and shop standards, 8 to 30 gauge, focused on 16, 18, 20 and 22
+Research for a fabricator's CAD and shop standards, 8 to 30 gauge, focused on 16, 18, 20 and 22
 gauge. Every source was read on 2026-12-05; IDs in brackets point to the Sources list, which gives
 each URL. `[S]` marks a secondary source, and "(inference)" or "computed" marks a value this report
 worked out, with the working shown. The companion table is
-`/tmp/claude-0/-home-user/9994d247-3b88-572a-a387-3fa481897e43/scratchpad/r38/galvanized-gauge-table.csv`.
+`2026-12-05-R38-galvanized-gauge-table.csv`, beside this file.
 
 This builds on R33 and does not repeat it: `2026-12-04-R33-galvanized-sheet.md` §1.2 (coating
 designations), §2 (gauge against thickness) and §3 (forming), and

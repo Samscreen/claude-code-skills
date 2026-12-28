@@ -39,6 +39,7 @@ def test_clean_agent_and_research_files_pass(repo):
         "tests/test_tool.py",
         "docs/notes.md",
         ".github/workflows/ci.yml",
+        ".vale/styles/Words/terms.txt",
         "ROADMAP.md",
         "README.md",
     ],

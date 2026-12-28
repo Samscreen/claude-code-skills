@@ -48,6 +48,21 @@ def test_clean_repository_passes(repo):
     )
 
 
+def test_plugins_served_from_here_that_differ_in_version_fire_alone(repo):
+    repo.skill("one-skill")
+    repo.skill("two-skill")
+    one = {**repo.plugin("one", "./skills/one-skill"), "version": "0.2.0"}
+    two = {**repo.plugin("two", "./skills/two-skill"), "version": "0.1.9"}
+    other = {"name": "other", "source": {"source": "github", "repo": "a/b"}, "version": "9.0.0"}
+    repo.catalog(one, two, other)
+    findings = check_repository(repo.root).findings
+    assert [(f.path, f.rule, f.message) for f in findings] == [
+        (CATALOG, "catalog", "the plugins' versions differ: one 0.2.0, two 0.1.9")
+    ]
+    repo.catalog(one, {**two, "version": "0.2.0"}, other)
+    assert check_repository(repo.root).findings == []
+
+
 def test_limits_are_inclusive(repo):
     name = "a" * MAX_NAME_LENGTH
     repo.skill(name, f"name: {name}\ndescription: {'d' * DESCRIPTION_CAP}\n")

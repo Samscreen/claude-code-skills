@@ -34,7 +34,9 @@ shop. Which grade to buy is the `structural-and-wear-plate` module; cutting and 
    quenched-and-tempered plate, use that brand's chart (facts `weld-ar400f-preheat`,
    `weld-hardox-heat-input-band`) on its own thickness basis, single plate or combined, and at
    the heat input it assumes. With no chart, calculate from the certificate by CET (fact
-   `weld-ssab-cet`), D1.1 Annex B or AWS D14.8M, and qualify it. Never pass the mill's maximum
+   `weld-ssab-cet`; only up to 0.32 % carbon, fact `weld-cet-range`), D1.1 Annex B or AWS D14.8M,
+   and qualify it. **A softer wear grade can need more preheat than a harder one:** AR235 may hold
+   more carbon than AR400 (fact `weld-ar235-preheat`). Never pass the mill's maximum
    interpass (fact `weld-hardox-interpass`).
 5. **Keep heat input in the window, computed as the limit was.** Too low cools too fast: hard
    HAZ, hydrogen cracks, poor fusion and lower toughness. Too high widens a soft HAZ that wears
@@ -62,7 +64,8 @@ shop. Which grade to buy is the `structural-and-wear-plate` module; cutting and 
 10. **Remove zinc from the joint or extract the fume** (fact `zinc-indoors`).
 11. **Accept welds by the named code's visual table, after cracks have had time.** Read the
     table of the edition and amendment the drawing names. On AR and quenched-and-tempered
-    plate, inspect a day or two after welding (fact `weld-crack-delay`) and record the time.
+    plate, accept no sooner than 48 hours after welding. D1.1 has asked that of A514 (fact
+    `weld-d11-a514-48h`), and SSAB looks at 16 to 48 (fact `weld-crack-delay`). Record the time.
 
 ## Mistakes
 
@@ -71,13 +74,11 @@ shop. Which grade to buy is the `structural-and-wear-plate` module; cutting and 
 - **"AWS D1.0" on a drawing.** It ended in 1972; write the D1.1 or D14.0 edition.
 - **Reading a mill chart at the wrong basis.** Combined thickness read as single plate, or a
   heavy-pass chart used for a small fillet, underheats the joint.
-- **Comparing D1.1 arc energy with an SSAB limit unconverted.** One omits k; the other has it.
 - **Matching filler to AR plate's hardness.** Strong filler raises cracking risk and buys no
   wear; a hard cap is the `wear-surfacing` module's job.
 - **H8 or H16 flux-cored wire on AR plate,** or E7018 left out overnight.
 - **Stitch-welding a vibrating part against distortion.** Each stitch end starts a crack.
 - **Preheating A36 to AR400 by the A36 table.** The AR side cracks; the harder side governs.
-- **Visual sign-off on AR plate right after welding.** Delayed cracks aren't there yet.
 
 ## Audit
 
@@ -91,7 +92,7 @@ Severity uses the standard's status words.
 | Heat input | No range, or D1.1 arc energy checked against a k-based limit | `DRIFT` | State the range and formula |
 | Hydrogen | Filler above 5 ml/100 g on AR plate; no oven log | `GAP` | H4 filler, and a cabinet with a log |
 | Cyclic joints | Intermittent fillets, or weld ends at edges or holes | `GAP` | Continuous welds, ends held back |
-| Inspection timing | AR welds accepted the same day | `DRIFT` | Inspect a day or two later; record the time |
+| Inspection timing | A514 or AR welds accepted before 48 hours | `GAP` | Wait 48 hours; record the time |
 | Galvanized fume | Indoor welding on zinc without exhaust | `GAP` | Local exhaust, or remove the zinc |
 
 ## Why
@@ -104,7 +105,6 @@ Severity uses the standard's status words.
   cracks.
 - **What others do, and why:** some shops weld AR plate on an A36 WPS because it usually holds;
   the failures show in service as toe cracks.
-- **What it costs:** a test plate and lab time per combination.
 - **When to choose differently:** work under no code may run on a written shop procedure;
   record that choice.
 
@@ -115,8 +115,6 @@ Severity uses the standard's status words.
   plate and lowers its hardness. Each mill tested its own chemistry.
 - **What others do, and why:** carbon-equivalent methods (CET, Annex B) work from the
   certificate and suit unbranded plate; SSAB finds them too conservative for its grades.
-- **What it costs:** tracing the brand and keeping charts current.
-- **When to choose differently:** where the mill publishes nothing, calculate and qualify.
 
 ### Continuous welds on vibrating parts
 
@@ -124,13 +122,8 @@ Severity uses the standard's status words.
   and holes.
 - **The reason:** a welded joint's fatigue strength is set by its geometry, and every weld end
   is a notch. A vibrating machine reaches millions of cycles quickly.
-- **What others do, and why:** static frames are stitched to save filler, as codes allow.
-- **What it costs:** more weld and more distortion control.
-- **When to choose differently:** a part off the load path, such as a cover, may be stitched.
 
 ## Facts
-
-Versions, dates and limits, each named elsewhere in this module by its ID. Checked 2026-12-07.
 
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|
@@ -141,6 +134,9 @@ Versions, dates and limits, each named elsewhere in this module by its ID. Check
 | `weld-iso15614-1-current` | ISO 15614-1:2017 with Amendment 1 is current; a revision is at final draft | [SNV](https://connect.snv.ch/en/iso-15614-1-2017-amd-1-2019) | "Now under development: ISO/FDIS 15614-1" | 2026-12-26 | 2027-06-26 |
 | `weld-d11-2025-preheat` | D1.1:2025 minimum preheat for A992: 32 °F (0 °C) to 3/4 in, 50 °F (10 °C) to 1-1/2 in, 150 °F (65 °C) to 2-1/2 in, 225 °F (110 °C) over; 70 °F when the steel is below 32 °F | [ArcelorMittal](https://amiresources.arcelormittal.com/strapidata/uploads/A913_Welding_Preheats_aa7d635685.pdf) | "For metal at temperatures below 32 deg. F, minimum preheat is 70 deg. F" | 2026-12-07 | 2027-12-07 |
 | `weld-ar400f-preheat` | SSAB AR400F: 60 °F (15 °C) to 3/4 in, 210 °F (100 °C) to 1.25 in, 300 °F (150 °C) to 2 in; filler at most 5 ml/100 g hydrogen | [SSAB](https://www.ssab.com/en-us/brands-and-products/commercial-steel/abrasion-resistant-steels/400f) | "using a maximum hydrogen potential of 5 ml/100g" | 2026-12-07 | 2027-12-07 |
+| `weld-ar235-preheat` | SSAB AR235: 300 °F (150 °C) to 1/2 in, 400 °F (205 °C) over that to 1 in; carbon to 0.40 % | [SSAB](https://www.ssab.com/en-us/brands-and-products/commercial-steel/abrasion-resistant-steels/235) | "400 [205]" | 2026-12-28 | 2027-12-28 |
+| `weld-cet-range` | The CET preheat method is stated for 0.05 to 0.32 % carbon | [Dillinger](https://service.dillinger.de/d/en/e-service/tools/welding/help/embed_index.shtml) | "0.05 - 0.32" | 2026-12-28 | 2027-12-28 |
+| `weld-d11-a514-48h` | D1.1:2000 accepted A514 welds no sooner than 48 hours after welding; the 2025 text wasn't read | [AWS D1.1:2000, 6.11](https://law.resource.org/pub/us/cfr/ibr/003/aws.d1.1.2000.pdf) | "not less than 48 hours after completion of the welds" | 2026-12-28 | 2027-12-28 |
 | `weld-hardox-interpass` | Maximum interpass for Hardox 400 to 600 plate is 225 °C (437 °F) | [SSAB](https://www.ssab.com/en/support/how-to-process/how-to-weld/preheating-and-interpass-temperature/recommended-interpass-preheating-temperature) | "225 °C (437 °F)" | 2026-12-07 | 2027-12-07 |
 | `weld-hardox-heat-input-band` | Hardox preheats hold at 1.7 kJ/mm (43.2 kJ/in) or more; add 25 °C (45 °F) at 1.0-1.69 kJ/mm; below that, WeldCalc | [SSAB, Welding of Hardox](https://www.ssab.com/-/media/files/en/hardox/welding-of-hardox-wear-plate-103env4-2026.pdf) | "Tables 4a and 4b are applicable for heat inputs of 1.7 kJ/mm" | 2026-12-07 | 2027-12-07 |
 | `weld-ssab-k` | Process factor k: GMAW 0.8, SMAW 0.8, SAW 1.0, GTAW 0.6 | [SSAB, Welding of Hardox](https://www.ssab.com/-/media/files/en/hardox/welding-of-hardox-wear-plate-103env4-2026.pdf) | "Thermal efficiency factors of different welding methods" | 2026-12-07 | 2027-12-07 |
@@ -150,7 +146,7 @@ Versions, dates and limits, each named elsewhere in this module by its ID. Check
 | `weld-h-designators` | H16, H8 and H4 mean at most 16, 8 and 4 ml diffusible hydrogen per 100 g of weld metal | [Lincoln Electric](https://www.lincolnelectric.com/en/Welding-and-Cutting-Resource-Center/Process-and-Theory/Added-Low-Hydrogen-Designators) | "corresponding to 16, 8, and 4 ml. per 100 grams of weld metal" | 2026-12-07 | 2027-12-07 |
 | `weld-e7018-oven` | Opened low-hydrogen electrodes are kept at 250-300 °F (120-150 °C) | [Lincoln Electric](https://www.lincolnelectric.com/en/Welding-and-Cutting-Resource-Center/Welding-How-Tos/Storing-and-Redrying-Electrodes) | "Opened cans should be stored in a cabinet at 250 to 300°F (120 to 150°C)" | 2026-12-07 | 2027-12-07 |
 | `weld-fatigue-grade` | A welded joint's fatigue strength doesn't depend on the parent steel's strength | [SSAB](https://www.ssab.com/en/support/how-to-design/general-design/fatigue/20-questions) | "The geometry of the weld alone determines the fatigue strength." | 2026-12-07 | 2027-12-07 |
-| `weld-dnv-edge` | DNV's lap-joint fatigue details need weld ends over 10 mm (3/8 in) from a plate edge | [DNV-RP-C203](https://rules.dnv.com/docs/pdf/DNVPM/codes/docs/2011-10/RP-C203.pdf) | "Weld termination more than 10 mm from plate edge." | 2026-12-07 | 2027-12-07 |
+| `weld-dnv-edge` | DNV's lap-joint fatigue details need weld ends over 10 mm (7/16 in, rounded up) from a plate edge | [DNV-RP-C203](https://rules.dnv.com/docs/pdf/DNVPM/codes/docs/2011-10/RP-C203.pdf) | "Weld termination more than 10 mm from plate edge." | 2026-12-07 | 2027-12-07 |
 | `weld-crack-delay` | Hydrogen cracks are looked for 16-48 h after welding | [SSAB Welding Handbook](https://www.ssab.com/-/media/Handbooks/Welding%20Handbook/ssab-welding-handbook-ed2.pdf) | "normally made 16-48 hours after the completion of welding" | 2026-12-07 | 2027-12-07 |
 
 ## Sources

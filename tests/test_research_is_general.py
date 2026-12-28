@@ -6,7 +6,10 @@ from pathlib import Path
 RUNS = Path(__file__).resolve().parent.parent / "research" / "runs"
 ONE_COMPANYS_ANSWER = re.compile(
     r"the owner(?:'s (?:answer\b(?!s)|correction)| says (?!which)| said| has chosen)"
-    r"|company's approved|the company runs|the company's cloud tenant",
+    r"|company's approved|the company runs|the company's cloud tenant"
+    r"|\b(?:for|by|at|which) this (?:shop|company)\b|\bthis (?:shop|company)'s"
+    r"|\bthe company (?:calls|has|uses|buys)\b|\bour customers\b|\bthe shop runs\b"
+    r"|\bthe fabricator's (?:DC TIG|machines)\b",
     re.IGNORECASE,
 )
 
@@ -19,10 +22,14 @@ def test_a_planted_answer_is_found_even_across_a_line_break():
     assert answers_in("one shared folder (the owner's\nanswer, 2026-12-04), by UNC path")
     assert answers_in("the owner says the shop runs 2025 or newer")
     assert answers_in("the module needs a license. The owner has chosen DXF.")
+    assert answers_in("AR400 plate, which this shop uses, is a mill order")
+    assert answers_in("music wire, which is what the company calls piano wire")
+    assert answers_in("dressing is practical with the fabricator's DC TIG machine")
 
 
 def test_general_wording_passes():
     assert answers_in("Price the middle level only after the owner says which data must sync") == []
+    assert answers_in("so measure it on the shop's brake; the fabricator needs each pattern") == []
     assert answers_in("two gate the rest and need the owner's answers first") == []
 
 

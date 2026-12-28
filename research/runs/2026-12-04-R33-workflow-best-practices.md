@@ -1,5 +1,7 @@
 # Verification: R33 workflow best practices (2026-12-04)
 
+**Edited 2026-12-28:** lines that described one shop now give the general case. No finding changed.
+
 Research for a small US fabricator's engineering team on licensing, parametric design, automation, data management, ERP links and scaling. It ran in a session on
 2026-12-04, not from a claude.ai prompt, and is filed here because the owner allowed the general
 research to be public (`docs/decisions.md`, 2026-12-04). "The owner" in the text is that
@@ -34,7 +36,7 @@ source in the list at the end. "Not found" means it was searched for and not fou
 
 ## One-page summary
 
-**What the company has.** In Dassault's license terms for SOLIDWORKS 2026 (November 2025),
+**What a customer has.** In Dassault's license terms for SOLIDWORKS 2026 (November 2025),
 "SOLIDWORKS Design Professional" is the **desktop** product (product number 5MB-SPXW). The old
 desktop "SOLIDWORKS Professional" took that name on 2025-11-15 [P-OST][S-CAD]. It can be held three
 ways: a **device license** (a perpetual license plus yearly subscription, or a term license,
@@ -168,7 +170,7 @@ SNL server fee aren't published. Resellers quote them: **not found**.
 - **Every perpetual license must reactivate yearly** or it stops until reactivated [P-OST §2.1].
   Put that date on a calendar.
 
-### 1.4 How the owner can tell which type the company has
+### 1.4 How to tell which type a company has
 
 Read *Help > Licenses* in SOLIDWORKS on each PC. A device license shows a serial number and can be
 deactivated there; an SNL client names a `port@server`; a single-user install is signed in to a

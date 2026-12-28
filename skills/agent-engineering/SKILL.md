@@ -53,6 +53,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`agent-harness`](references/agent-harness.md) | Building an agent on LangGraph, the Claude Agent SDK or the OpenAI Agents SDK: step and spending limits, a verifier gating the loop and how many repairs help, durable state, a person approving a step, and several agents working at once |
 | [`multimodal-pipelines`](references/multimodal-pipelines.md) | Speech, images, documents or video into a model, or a reply spoken aloud: transcription, vision limits and image tokens, OCR, frames and timestamps from video, text to speech, and the licenses and privacy of each |
 | [`session-reports`](references/session-reports.md) | A "session report": one copy-and-paste block naming the session, model, harness and repository, each skill set with its version, what loaded and didn't, findings and work, the same on every surface |
+| [`specialist-reviews`](references/specialist-reviews.md) | Several AI reviewers, each with one specialty, checking a release, procedure, quote or document before it goes out: when it's worth it and when to offer it, 26 specialist cards to pick from, the material each one needs, the brief, and one session that checks and fixes |
 
 ## When something here is wrong
 

@@ -52,7 +52,7 @@ filler, preheat tables and written procedures; `plate-cutting-and-machining` and
     inspection document wanted. When a purchase order requires a melt origin, ask for the
     backing plate's own mill certificate.
 12. **Control hexavalent chromium before welding or cutting chromium carbide or stainless.**
-    Exhaust the fume at the arc and measure each job's exposure. OSHA's limit is 5 µg/m³ over
+    Exhaust the fume at the arc and determine each job's exposure. OSHA's limit is 5 µg/m³ over
     eight hours (fact `wear-cr6-pel`) and its action level 2.5 (fact `wear-cr6-action`). A
     respirator adds to exhaust that can't reach the limit; it doesn't replace it.
 

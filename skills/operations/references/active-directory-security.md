@@ -65,9 +65,11 @@ the next major Windows release (fact `ads-ntlm-off`), so list what still uses it
 | Signing | Event 2887 counts unsigned binds each day, and 2889 names each client | *Require signing* on the domain controllers |
 | Channel binding | Event 3039 names clients that fail, and 3074 and 3075 those that would | *When supported*, later *Always* |
 
-- Event 2889 needs *16 LDAP Interface Events* at level 2, under
+- 2889, 3039, 3074 and 3075 need *16 LDAP Interface Events* at level 2, under
   `HKLM\SYSTEM\CurrentControlSet\Services\NTDS\Diagnostics`. Turn it back down afterward.
-- Events 3039, 3074 and 3075 are written only once channel binding isn't *Never*.
+- The last three are written only once channel binding isn't *Never*, and 3074 and 3075 only on an
+  updated Server 2019 or later (fact `ads-ldap-cbt`). **Without both settings an empty log proves
+  nothing.**
 - **After the October 2026 updates, LDAP takes only a ticket made for LDAP** (fact `ads-ldap-spn`).
   Storage that used a file-sharing ticket, such as NetApp, lost access to its shares. Update the
   device, and don't leave `LdapSPNVerificationLevel` off.
@@ -75,10 +77,9 @@ the next major Windows release (fact `ads-ntlm-off`), so list what still uses it
 ### Certificates that sign people in
 
 - A certificate from your own online template carries the account's SID, which is a strong mapping.
-  Nothing more to do.
 - One from another authority, or made offline, needs a line in the account's
   `altSecurityIdentities`. Use issuer and serial number; subject, and email address, are weak and
-  refused (fact `ads-cert-strong`).
+  refused.
 - Event 39 from *Kdcsvc* on a domain controller names a certificate that couldn't be matched.
 
 ### AD CS
@@ -163,7 +164,6 @@ Severity uses the standard's status words.
 - **The reason:** NTLM and LDAP can be relayed. An attacker passes your sign-in on to another server
   and becomes you, without your password. Signing and channel binding tie it to one conversation.
 - **What others do:** wait for the update that enforces it, and find the old scanner that morning.
-- **What it costs:** a few weeks of reading logs, and some old devices.
 - **When to choose differently:** a device that can't be updated or replaced goes on its own network
   segment, with its own account, for a fixed time.
 
@@ -191,10 +191,10 @@ Learn pages and not run on a domain.
 | `ads-ntlm-off` | NTLM off by default is aimed at the next major release | [Windows IT Pro Blog](https://techcommunity.microsoft.com/blog/windows-itpro-blog/retiring-ntlm-frequently-asked-questions/4550522) | Checked by hand, as a script gets it garbled now and then: “current target for default disablement is the next major release” | 2026-12-26 | 2027-06-26 |
 | `ads-ldap-upgrade` | An upgrade to Server 2025 keeps the old LDAP policy | [Microsoft Learn](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/ldap-signing) | "the upgrade maintains your current settings to prevent disruption" | 2026-12-26 | 2027-12-26 |
 | `ads-ldap-simple` | Signing doesn't cover simple binds | [Microsoft Learn](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/ldap-signing) | "LDAP signing doesn't protect simple binds." | 2026-12-26 | 2027-12-26 |
+| `ads-ldap-cbt` | Events 3074 and 3075 need the August 2023 update on 2022, October 2023 on 2019, and level 2 | [Microsoft Learn](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/ldap-channel-binding) | "only when you set channel binding to" | 2026-12-28 | 2027-12-28 |
 | `ads-ldap-spn` | Since October 2026 LDAP takes only an LDAP ticket, on by default | [KB5134907](https://support.microsoft.com/help/5134907) | "LDAP binds are accepted only with a ticket for the LDAP service principal name" | 2026-12-26 | 2027-06-26 |
 | `ads-cert-enforce` | Weak certificate mapping is refused by default since February 2025 | [KB5014754](https://support.microsoft.com/en-us/topic/kb5014754-certificate-based-authentication-changes-on-windows-domain-controllers-ad2c23b0-15d8-4340-a468-4d4f3b188f16) | "domain controllers will move to Full Enforcement mode" | 2026-12-26 | 2027-12-26 |
 | `ads-cert-key` | The setting that relaxed it is unsupported | [KB5014754](https://support.microsoft.com/en-us/topic/kb5014754-certificate-based-authentication-changes-on-windows-domain-controllers-ad2c23b0-15d8-4340-a468-4d4f3b188f16) | "will be unsupported after installing updates for Windows released on or after September 2025" | 2026-12-26 | 2027-12-26 |
-| `ads-cert-strong` | Three mapping forms are strong | [KB5014754](https://support.microsoft.com/en-us/topic/kb5014754-certificate-based-authentication-changes-on-windows-domain-controllers-ad2c23b0-15d8-4340-a468-4d4f3b188f16) | "create a manual mapping by using one of the strong mappings" | 2026-12-26 | 2027-12-26 |
 | `ads-gmsa` | A gMSA runs a service on many servers with no password to manage | [Microsoft Learn](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-managed-service-accounts/group-managed-service-accounts/getting-started-with-group-managed-service-accounts) | "can be used to run services on multiple servers without having to manage the password" | 2026-12-26 | 2027-12-26 |
 | `ads-dmsa-secret` | A dMSA's secret stays on the domain controller | [Microsoft Learn](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/delegated-managed-service-accounts/delegated-managed-service-accounts-overview) | "can't be retrieved or found anywhere other than on the DC" | 2026-12-26 | 2027-12-26 |
 | `ads-dmsa-nomigrate` | A gMSA can't be moved to a dMSA | [Microsoft Learn](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/delegated-managed-service-accounts/delegated-managed-service-accounts-overview) | "You can't migrate from a managed service account or a gMSA to a dMSA." | 2026-12-26 | 2027-06-26 |

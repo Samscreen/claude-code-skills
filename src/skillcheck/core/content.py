@@ -36,7 +36,17 @@ NAMES = ".github/private-names.sha256"
 TEST_DATA_ROOTS = ("skills", "tests")
 AGENT_ROOTS = ("skills", "research", ".claude")
 AGENT_FILES = ("AGENTS.md", "CLAUDE.md")
-NAME_ROOTS = ("skills", "docs", "research", "src", "tests", ".claude", ".claude-plugin", ".github")
+NAME_ROOTS = (
+    "skills",
+    "docs",
+    "research",
+    "src",
+    "tests",
+    ".claude",
+    ".claude-plugin",
+    ".github",
+    ".vale",
+)
 
 # An allowance gives its reason; one without isn't an allowance.
 ALLOWED = re.compile(r"^\s*<!--\s*content:\s*allowed\b[,:;—-]?\s*\S.*?-->\s*$")
@@ -158,12 +168,14 @@ def hash_line(name: str) -> str:
 
 def words(line: str) -> Iterator[str]:
     """Each word and compound in a line, lowercased: `a-b.v2` gives itself, `a-b`, `v2`, then `a`,
-    `b` and `v2`."""
+    `b` and `v2`. One with an underscore gives itself with hyphens too."""
     for compound in WORD.findall(line.lower()):
-        yield compound
         dotted = compound.split(".")
-        if len(dotted) > 1:
-            yield from dotted
+        for piece in [compound, *(dotted if len(dotted) > 1 else [])]:
+            yield piece
+            # A name written `repo_name`, as a folder or a module would be, is still the name.
+            if "_" in piece:
+                yield piece.replace("_", "-")
         yield from re.split(r"[-_.]", compound)
 
 

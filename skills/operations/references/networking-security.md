@@ -40,7 +40,7 @@ capture on networks you aren't authorized to inspect, and no attack tools.
 
 ### A host rule set
 
-<!-- example: unchecked, no nft checker here; passed nft -c -f (nftables 1.0.9), 2026-11-11 -->
+<!-- example: unchecked, no nft checker here; passed nft -c -f (nftables 1.0.9), 2026-12-28 -->
 ```nft
 #!/usr/sbin/nft -f
 # Replaces this table only, in one transaction; other tables stay.
@@ -56,7 +56,8 @@ table inet host {
     # IPv6 fails without these (RFC 4890).
     icmpv6 type { destination-unreachable, packet-too-big, time-exceeded,
       parameter-problem, nd-router-solicit, nd-router-advert,
-      nd-neighbor-solicit, nd-neighbor-advert, echo-request } accept
+      nd-neighbor-solicit, nd-neighbor-advert, echo-request, mld-listener-query,
+      mld-listener-report, mld-listener-done, mld2-listener-report } accept
     icmp type { destination-unreachable, time-exceeded, echo-request } accept
     ip saddr 192.0.2.0/24 tcp dport 22 accept comment "SSH, mgmt; owner ops; 2026-11-11"
     limit rate 10/minute log prefix "host drop: "
@@ -69,10 +70,11 @@ table inet host {
 Keep your session open. If the new rules cut you off, the timer restores the old ones.
 
 ```bash
-sudo nft list ruleset | sudo tee /root/nftables.good >/dev/null
-sudo nft -c -f /etc/nftables.conf
+{ echo 'flush ruleset'; sudo nft list ruleset; } | sudo tee /root/nftables.good >/dev/null
+# Both must pass, or stop here: a way back that doesn't load isn't one.
+sudo nft -c -f /root/nftables.good && sudo nft -c -f /etc/nftables.conf
 sudo systemd-run --unit=fw-rollback --on-active=5min \
-  /bin/sh -c 'nft flush ruleset && nft -f /root/nftables.good'
+  nft -f /root/nftables.good
 sudo nft -f /etc/nftables.conf
 # Open a NEW session now. Only once it works:
 sudo systemctl stop fw-rollback.timer
@@ -103,7 +105,9 @@ Casting across VLANs needs an mDNS reflector: a hole, so allow named devices onl
   SSID. With RADIUS, WPA3-Enterprise (802.1X).
 - **DNS:** a local filtering resolver (Pi-hole, AdGuard Home, Unbound) forwarding over DNS over
   TLS or HTTPS to an upstream that validates DNSSEC. Block outbound 53 and 853 except from the
-  resolver; DNS over HTTPS can't be blocked by port, so set managed browsers' DNS policy.
+  resolver; DNS over HTTPS can't be blocked by port, so set managed browsers' DNS policy. **On a
+  Windows domain, PCs and servers use only the domain controllers for DNS.** The controllers
+  forward to the resolver.
 - **IDS:** Zeek logs connections, DNS and TLS; Suricata alerts on signatures, or blocks
   inline. Feed it a mirror port, or run it on the router.
 - **Capture:** `sudo tcpdump -i eth0 -w /tmp/cap.pcap -C 100 -W 5 'host 192.0.2.10'`, read in
@@ -121,8 +125,7 @@ Casting across VLANs needs an mDNS reflector: a hole, so allow named devices onl
 - **Dropping all ICMP.** IPv6 loses neighbor discovery, and path MTU failures look like hung
   connections (fact `net-icmpv6`).
 - **Forwarding a port to RDP, a NAS, a camera or the router's admin page,** "for now".
-- **Recommending Snort 2 or Suricata 7.** Neither gets fixes (facts `net-snort2-eol`,
-  `net-suricata7-eol`).
+- **Recommending Snort 2 or Suricata 7.** Neither gets fixes (fact `net-snort2-eol`).
 - **Leaving WPS on because nobody uses the PIN.** The router answers PIN guesses anyway (fact
   `net-cisa-home`).
 - **One WireGuard key shared by several devices.** Revoking it cuts all off.
@@ -151,7 +154,6 @@ Severity uses the standard's status words.
 - **The reason:** an allow outlives its need, and with no owner nobody dares remove it.
 - **What others do, and why:** Windows blocks unsolicited inbound and allows outbound (fact
   `net-windows-default`).
-- **What it costs:** a new service waits for its rule.
 - **When to choose differently:** outbound filtering on every host costs upkeep; start with IoT
   and servers, whose destinations are few.
 
@@ -171,7 +173,6 @@ Severity uses the standard's status words.
 - **What others do, and why:** zero trust grants nothing for being on the network (fact
   `net-zta`) and checks the user and device each time. A VPN is the plain version: the gateway
   is the one exposed service.
-- **What it costs:** a client per device.
 - **When to choose differently:** a public website is exposed on purpose: patch and segment it.
 
 ### WireGuard first
@@ -214,7 +215,6 @@ Checked 2026-11-11, each named above by its ID.
 | `net-cisa-home` | CISA: turn off WPS, and UPnP when not needed | [CISA: Home network security](https://www.cisa.gov/news-events/news/home-network-security) | "Disable Wi-Fi Protected Setup (WPS)." and "Disable Universal Plug and Play (UPnP) when not needed." | 2026-11-11 | 2027-05-11 |
 | `net-sp800-81` | NIST SP 800-81r3 (March 2026) is the DNS guide | [SP 800-81r3](https://csrc.nist.gov/pubs/sp/800/81/r3/final) | "an additional layer of network security" | 2026-11-11 | 2027-05-11 |
 | `net-suricata` | Suricata 8.0.9 is current | [Suricata](https://suricata.io/download/) | "Suricata (Stable) version 8.0.9 was released December 15, 2026" | 2026-12-24 | 2027-03-24 |
-| `net-suricata7-eol` | Suricata 7 is end of life | [Suricata 7.0.17](https://suricata.io/2026/07/09/suricata-8-0-6-and-7-0-17-released/) | "Suricata 7 has reached EOL." | 2026-11-11 | 2027-05-11 |
 | `net-zeek-lts` | Zeek 9.0.2 is the current LTS | [Get Zeek](https://zeek.org/get-zeek/) | "Zeek 9.0.2" | 2026-12-24 | 2027-03-24 |
 | `net-snort2-eol` | Open-source Snort 2 is end of life | [Snort blog](https://blog.snort.org/2026/10/end-of-life-announcement-for-open.html) | "open-source Snort2 engine have now formally reached its end-of-life" | 2026-11-11 | 2027-05-11 |
 

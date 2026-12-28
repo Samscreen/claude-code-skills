@@ -1,5 +1,7 @@
 # Verification: R35 standards crosswalk (2026-12-04)
 
+**Edited 2026-12-28:** lines that described one shop now give the general case. No finding changed.
+
 Research for a small US fabricator's engineering team on the same steels across ASTM, ASME, AISC, AWS, SAE, ISO, EN, JIS, GB/T, CSA, NMX and AS/NZS, with test bases, physical properties, hardness conversion and metallurgy. It ran in a session on 2026-12-04,
 not from a claude.ai prompt, and is filed here because the owner allowed the general research to
 be public (`docs/decisions.md`, 2026-12-04). It extends R34. The company's own choices are kept
@@ -642,7 +644,7 @@ interpolated linearly by me between whole HRC or HRB numbers [S4].
 | Hardox, maximum preheat | 225 °C for 400/450/500; 200 °C for 550; 180 °C for 600 | [P38] |
 | EN 10025 (non-Q&T) stress relief | > 580 °C for > 1 h may degrade properties | [P41] |
 
-**Applied to this shop's processes** (all inference from the limits above):
+**Applied to a small shop's processes** (all inference from the limits above):
 
 - **Galvanizing (820–850 °F, 438–454 °C)** [P42]:
   - A36 and A572: no change.

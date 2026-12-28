@@ -1,5 +1,7 @@
 # Verification: R36 hooks on wire screens (2026-12-04)
 
+**Edited 2026-12-28:** lines that described one shop now give the general case. No finding changed.
+
 Research for a small US maker of replacement screen media on how tensioning hooks are attached to woven wire, self-cleaning and piano-wire screens, and what welding high-carbon screen wire does. It ran in a session on
 2026-12-04, not from a claude.ai prompt, and is filed here because the owner allowed the general
 research to be public (`docs/decisions.md`, 2026-12-04). It builds on R33, R34 and R35, and "the
@@ -14,10 +16,9 @@ session checked these at their sources:
 ---
 # Tensioning hooks on wire screen media: how makers attach them, and what high-carbon wire tolerates (2026-12-04)
 
-Research for the fabricator described in `BRIEF.md`: a small US maker of replacement screen
-media that already fillet-welds 3/16 in A36 hook strips to perforated plate with CV MIG and
-flux-core, and has adopted AWS D14.0/D14.0M:2024 as its welding code. This file covers the
-other half of its catalog: woven wire cloth, self-cleaning (independent-wire) screens and
+Research for a small US maker of replacement screen media that fillet-welds hook strips to
+perforated plate with CV MIG or flux-core. This file covers the wire side of such a
+catalog: woven wire cloth, self-cleaning (independent-wire) screens and
 piano-wire (harp) screens. All sources were read 2026-12-04. Source keys in brackets resolve in
 [Sources](#sources). `[S]` marks a secondary or commercial source, "(inference)" marks a
 conclusion drawn here, "(one source)" marks a claim only one source made.

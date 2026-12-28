@@ -124,15 +124,18 @@ Allowed by (saw the area) ____________________  Time ____:____
 
 ### What's written, and when
 
+Draft forms for most of these are in this skill's `assets/safety-forms/`.
+
 | When | What |
 |---|---|
-| Always | Hazard communication (HazCom) program, lockout, signed protective-gear assessment (1910.132); respirator program if anyone needs one, and its appendix D for anyone who chooses a dust mask (1910.134); emergency plan where a rule asks for one |
+| Always | OSHA's poster up (1903.2); hazard communication (HazCom) program, lockout, signed protective-gear assessment (1910.132); respirator program if anyone needs one, and its appendix D for anyone who chooses a dust mask (1910.134); emergency plan where a rule asks for one |
 | Monthly | Crane records; a look at each extinguisher |
-| Yearly | Extinguisher service and training; chain slings; lockout inspections |
+| Yearly | Extinguisher service and training; chain slings; lockout inspections. Where they apply: respirator fit tests and training, hearing tests and training, bloodborne training |
 | In 7 days | Each case on the 300 log and a 301 (1904.29) |
 | February 1 to April 30 | The 300A summary on the wall, certified by an executive (1904.32) |
 | By March 2 | 300A sent to OSHA: 20 people or more. From 100, in appendix B's trades (NAICS 3321, 3323 to 3328, 3331, 3335 and more), the 300 and 301 too (fact `ssp-send`) |
 | Five years | Keep the 300, 300A and 301 |
+| 30 years | Keep air samples and other exposure records (1910.1020) |
 
 - **Who keeps the logs:** a company with more than 10 people at any time last year (1904.1).
   Everyone reports deaths and the rest.
@@ -168,8 +171,6 @@ company's stay where it says.
 ## Why
 
 - **The reason:** each of these can kill in one mistake, and most checks take two minutes.
-- **What others do:** the Chemical Safety Board, after its hot-work cases, puts avoiding hot work
-  first, and asks for written permits (fact `ssp-csb`).
 - **What it costs:** hours a month for one person.
 - **When to choose differently:** ten people or fewer skip the logs, not the reports or checks.
   Where your state or insurer is stricter, follow them.
@@ -189,7 +190,6 @@ Rules link to Cornell's copy; we read the eCFR of 2026-12-22.
 | `ssp-truck` | Drivers | [1910.178](https://www.law.cornell.edu/cfr/text/29/1910.178) | "at least once every three years" and "The employer shall certify that each operator has been trained and evaluated" | 2026-12-28 | 2027-12-28 |
 | `ssp-watch` | Fire watch | [1910.252](https://www.law.cornell.edu/cfr/text/29/1910.252) | "closer than 35 feet" and "at least a half hour after completion" | 2026-12-28 | 2027-12-28 |
 | `ssp-watch60` | Its 2021 fact sheet | [NFPA](https://content.nfpa.org/-/media/project/storefront/catalog/files/code-or-topic-fact-sheets/hotworkfactsheet2021.pdf) | Checked by hand, 2026-12-28: “on site for a minimum of 60 minutes” | 2026-12-28 | 2027-06-28 |
-| `ssp-csb` | Its cases | [CSB](https://www.csb.gov/recommendations/hot-work) | "one of the most common causes of worker death among incidents it investigates" | 2026-12-28 | 2027-12-28 |
 | `ssp-gas` | Cylinders, pipes | [1910.253](https://www.law.cornell.edu/cfr/text/29/1910.253) | "a minimum distance of 20 feet" and "2,000 cubic feet" and "Flash-back protection shall be provided" | 2026-12-28 | 2027-12-28 |
 | `ssp-660` | 2025 edition | [NFPA](https://www.nfpa.org/codes-and-standards/nfpa-660-standard-development/660) | Checked by hand, 2026-12-28: “NFPA 660 is a combination of Standards” | 2026-12-28 | 2027-06-28 |
 | `ssp-dust` | No OSHA standard | [OSHA letter](https://www.osha.gov/laws-regs/standardinterpretations/2016-05-23) | Checked by hand, 2026-12-28: “does not permit indoor dry-type dust collectors for aluminum” | 2026-12-28 | 2027-12-28 |
@@ -210,6 +210,6 @@ Rules link to Cornell's copy; we read the eCFR of 2026-12-22.
 
 | Source | Used for | License |
 |---|---|---|
-| 29 CFR, OSHA, NIOSH, CSB | Rules, deaths, health | US federal work, public domain |
+| 29 CFR, OSHA, NIOSH | Rules, deaths, health | US federal work, public domain |
 | California, New York | A death; the state plan | Theirs: short quotes |
 | NFPA, ASME, Chalupka | Editions, scope, fume fever | Theirs: short quotes; the standards weren't read |

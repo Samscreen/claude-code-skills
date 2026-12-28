@@ -47,6 +47,12 @@ substitute for a safety professional who sees the machine.
   the maker's test data, which you keep, for custom-made equipment. **A CE mark isn't approval**
   (fact `mg-ce`).
 - **No age exemption was found** for an old machine's guards.
+- **Bolt it down,** if it's made for a fixed place (1910.212(b)).
+- **A holder, tongs or a push stick is extra.** It never takes the place of the guard (fact
+  `mg-tools`).
+- **A mechanical power press** also needs its clutch, brake, antirepeat and single-stroke tested at
+  least weekly, a signed record of its inspections and repairs, and every point-of-operation injury
+  reported to OSHA within 30 days (1910.217(e) and (g)). It lists a few exceptions.
 
 **Call a safety professional** when the machine is used or altered, when a guard depends on a
 stopping time you can't measure, when a robot or second machine is joined to it, or when a serious
@@ -55,13 +61,24 @@ risk is left. **OSHA's On-Site Consultation is free, confidential and separate f
 
 ### Lockout
 
+**Draft forms to start from** are in this skill's `assets/lockout/`: the program, a blank machine
+procedure, two worked examples, sign-out, handover, inspection and training sheets.
+
 - **Write the procedure for this machine,** listing every source: the main switch and any second
   supply, capacitors, hydraulic pressure, air, gas, springs, and a ram that can fall.
 - **A few simple machines need no written one,** if all eight conditions in 1910.147(c)(4)(i) hold:
   one energy source, nothing stored and no past accident are among them.
+- **In this order** (fact `mg-verify`): tell the people affected, shut down, open every isolating
+  device, put your own lock and tag on each, let out or block what's stored, **then try to start
+  it.** A qualified person tests electrical parts for dead. Work begins only when nothing moves and
+  every gauge reads zero.
+- **One person, one lock, one key.** In a group, each person's own lock goes on the box. At shift
+  change the new lock goes on before the old comes off. Take off an absent person's lock only by a
+  written procedure: they aren't in the building, every reasonable try to reach them, and they're
+  told before they work again.
 - **At least once a year, someone else inspects its use** (fact `mg-annual`): an authorized employee
-  who doesn't use that procedure. The certificate names the machine, date, people and inspector
-  (fact `mg-certify`).
+  who doesn't use that procedure, who also goes over their duties with **each** one who does. The
+  certificate names the machine, date, people and inspector (fact `mg-certify`).
 - **Minor tool changes are exempt only if** they're routine, repetitive, part of production and done
   with other effective protection (fact `mg-minor`).
 - **Contractors:** you and they tell each other your procedures. The rigger and the maker's
@@ -76,9 +93,15 @@ risk is left. **OSHA's On-Site Consultation is free, confidential and separate f
   over eight hours (fact `mg-85`). Above 90 dBA over eight hours, 100 over two or 105 over one,
   feasible controls come first, then ear protection (fact `mg-g16`). One 125 A plasma test by
   Hypertherm averaged 106.6 dBA at 1 m and 98.5 at 3 m over a minute, and it says a longer real job
-  may be much lower (fact `mg-noise`). Quote the A-weighted average, not the peak column.
-- **Stainless fume holds hexavalent chromium.** The exposure must be determined, by air samples or
-  by data that closely match your work (fact `mg-cr6`). `wear-surfacing` has the limits.
+  may be much lower (fact `mg-noise`). Quote the A-weighted average, not the peak column. The
+  program is measurements, free hearing tests and training each year, a choice of protectors, and
+  the rule posted on the wall. Measurements are kept two years, and hearing tests as long as the
+  person works there (1910.95(c) to (m)).
+- **Chromium in the metal or filler can make hexavalent chromium fume:** stainless, hardfacing,
+  overlay and wear plate that lists chromium. Determine each exposed person's exposure, by air
+  samples or by data that closely match your work (fact `mg-cr6`). The only way out is data showing
+  the job stays under 0.5 µg/m³ over eight hours (1910.1026(a)(4)). `wear-surfacing` has the
+  limits.
 - **Aluminum on a water table can build up hydrogen and explode.** Hypertherm says not to, unless
   the gas is prevented from collecting, and never aluminum-lithium with water (fact `mg-hydrogen`).
 - **Metal dust and sparks in a collector burn.** Ask the maker about spark arresting and a dust
@@ -147,6 +170,7 @@ from closely matching work already answers it; the rule allows that.
 | `mg-217` | 1910.217 leaves out press brakes | [29 CFR 1910.217](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.217) | "Press brakes, hydraulic and pneumatic power presses" | 2026-12-26 | 2027-12-26 |
 | `mg-rebuild` | Altering a power press | [29 CFR 1910.217](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.217) | "It shall be the responsibility of any person reconstructing, or modifying a mechanical power press" | 2026-12-26 | 2027-12-26 |
 | `mg-212` | Guard the point of operation | [29 CFR 1910.212](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.212) | "whose operation exposes an employee to injury, shall be guarded" | 2026-12-26 | 2027-12-26 |
+| `mg-tools` | Hand tools only supplement | [29 CFR 1910.212](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.212) | "Such tools shall not be in lieu of other guarding required by this section" | 2026-12-28 | 2027-12-28 |
 | `mg-b11` | Current editions | [B11 list](https://www.b11standards.org/current-standards) | "Following are the current editions the B11 series" | 2026-12-26 | 2027-06-26 |
 | `mg-approved-elec` | Electrical equipment approved | [29 CFR 1910.303](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.303) | "shall be acceptable only if approved" | 2026-12-26 | 2027-12-26 |
 | `mg-acceptable` | What counts as approved | [29 CFR 1910.399](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.399) | "determined to be safe for its intended use by its manufacturer on the basis of test data" | 2026-12-26 | 2027-12-26 |
@@ -154,6 +178,7 @@ from closely matching work already answers it; the rule allows that.
 | `mg-cutting` | Cutting's own rules | [29 CFR 1910.254](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.254) | "1910 Subpart Q" and "Welding, Cutting and Brazing" | 2026-12-26 | 2027-12-26 |
 | `mg-consult` | Free, confidential help | [OSHA consultation](https://www.osha.gov/consultation) | "Confidential - separate from OSHA or State Plan enforcement activities" | 2026-12-26 | 2027-12-26 |
 | `mg-annual` | Inspected yearly by another | [29 CFR 1910.147](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147) | "conduct a periodic inspection of the energy control procedure at least annually" | 2026-12-26 | 2027-06-26 |
+| `mg-verify` | Verify before work starts | [29 CFR 1910.147](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147) | "Prior to starting work on machines or equipment that have been locked out or tagged out" | 2026-12-28 | 2027-06-28 |
 | `mg-certify` | And certified | [29 CFR 1910.147](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147) | "The employer shall certify that the periodic inspections have been performed." | 2026-12-26 | 2027-06-26 |
 | `mg-minor` | The minor-work exception | [29 CFR 1910.147](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147) | "routine, repetitive, and integral to the use of the equipment for production" | 2026-12-26 | 2027-06-26 |
 | `mg-loto-plan` | A proposal is still to come | [OSHA rulemaking](https://www.osha.gov/control-hazardous-energy/rulemaking) | "The next step in the rulemaking process is for the agency to publish a proposed rule." | 2026-12-26 | 2027-03-26 |

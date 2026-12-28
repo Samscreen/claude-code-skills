@@ -140,6 +140,15 @@ def test_a_withheld_name_fails_wherever_it_appears_and_the_list_names_no_one(tmp
     assert "secret" not in (tmp_path / content.NAMES).read_text(encoding="utf-8").lower()
 
 
+@pytest.mark.parametrize("spelled", ["secret-project", "SECRET_PROJECT", "secret_project.git"])
+def test_a_withheld_name_is_found_with_underscores_and_in_the_prose_style(tmp_path, spelled):
+    written(tmp_path, content.NAMES, content.hash_line("secret-project") + "\n")
+    written(tmp_path, ".vale/styles/Words/terms.txt", f"{spelled}\n")
+    assert [(path, rule) for path, rule, _ in found(tmp_path)] == [
+        (".vale/styles/Words/terms.txt", "private-name")
+    ]
+
+
 def test_a_page_read_by_a_program_of_ones_own_is_not_fetch_and_run(tmp_path):
     lines = [
         "curl https://example.com/a.json | python3 -m json.tool",
@@ -187,6 +196,7 @@ def test_words_are_split_at_hyphens_dots_and_underscores():
         "my",
         "my",
         "repo-name_v2",
+        "repo-name-v2",
         "repo",
         "name",
         "v2",

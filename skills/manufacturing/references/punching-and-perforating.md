@@ -9,6 +9,7 @@ It covers 22 gauge (0.0299 in, 0.76 mm) to 1/4 in (6.35 mm) cold-rolled, galvani
 stainless and AR235. The `screen-media` module holds perforated plate's patterns, open area and
 crown; `tool-steel-tooling` chooses punch and die steels; `cutting-process-settings` and
 `plate-cutting-and-machining` take thermal cutting; `sheet-metal-forming` takes holes near bends.
+Guarding and lockout are `machine-safety`'s.
 
 ## Rules
 
