@@ -6,6 +6,15 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.91] - 2026-12-28
+
+### Fixed
+
+- `project-bootstrap-and-audit`, standard v0.53.1: Rust is 1.101.0; PowerShell 7.7 is a stable release, not a preview, and 7.6 is still the
+  one for new work; and the CI template no longer counts a skipped test as run. A repository that copied that step takes the new line
+  that sets `ran`, and records in `.test-baseline` how many tests run, leaving out skipped ones.
+- `coding`: `rust-coding` names Rust 1.101.0.
+
 ## [0.1.90] - 2026-12-28
 
 ### Added

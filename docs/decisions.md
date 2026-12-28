@@ -6,6 +6,19 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-28: Standard v0.53.1: two stale rows, and a test count that took skipped tests for run
+
+- **Asked, by the owner:** "yes, correct the standard and include it in the next release" (2026-12-28), of the Rust row, the PowerShell
+  row and the test-count template. They're F175, the rows, and F176, applied on their own.
+- **Rust:** 1.101.0, from the stable channel manifest and the release post. `rust-coding` had the same stale version, and is corrected.
+- **PowerShell:** 7.7.0 was released on 2026-11-10 and 7.7.1 on 2026-12-08, by its release pages. Microsoft's lifecycle page still calls
+  it a preview and gives no end date, so 2028-11-14 comes from that page's rule, that a release ends with its .NET, and .NET 11's end.
+  The advice doesn't change: 7.6 is the LTS, and both end the same day.
+- **The template:** a suite that skipped every test passed its completion guard. Fixed here and in `git-workflows` in 0.1.90, but
+  without a test. One now runs all three copies of the guard: this repository's, the one `git-workflows` ships and the standard's.
+- **Looked for more:** the table's other version rows, Python, .NET, Node.js and Go, against their release dates: none is stale.
+- **A patch version,** since no phase, dimension or report field changed. Released as 0.1.91.
+
 ## 2026-12-28: both skills repositories checked against their own rules, and each other
 
 - **Asked, by the owner:** "again recursively check youserve in both places against your own standards/rules/findings, etc. then improve

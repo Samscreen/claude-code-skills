@@ -28,7 +28,7 @@ project-bootstrap-and-audit standard's *Language toolchains*.
 
 ### Toolchain, edition and MSRV
 
-- **Current:** 1.100.1, of 2026-11-27 (fact `rs-current`). A new stable comes every six weeks
+- **Current:** 1.101.0, of 2026-12-24 (fact `rs-current`). A new stable comes every six weeks
   (fact `rs-cadence`), so a pin a few releases old already lacks fixes.
 - **`rust-toolchain.toml`** in the repository picks the toolchain for everyone who builds it
   (fact `rs-toolchain-file`).
@@ -214,7 +214,7 @@ Each named here by its ID; `error-handling` holds `eh-rust-result` and `eh-rust-
 
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|
-| `rs-current` | Rust 1.100.1, 2026-11-27 | [Rust blog](https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/) | "The Rust team has published a new point release of Rust, 1.100.1." | 2026-12-03 | 2027-03-03 |
+| `rs-current` | Rust 1.101.0, 2026-12-24 | [Rust blog](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/) | "The Rust team is happy to announce a new version of Rust, 1.101.0." | 2026-12-28 | 2027-03-28 |
 | `rs-support` | Only the latest stable gets fixes | [Cargo: rust-version](https://doc.rust-lang.org/cargo/reference/rust-version.html) | "the Rust Project only offers bug fixes and security updates for the latest version." | 2026-12-03 | 2027-06-03 |
 | `rs-cadence` | A stable release every six weeks | [The Book, appendix G](https://doc.rust-lang.org/book/appendix-07-nightly-rust.html) | "Every six weeks, it’s time to prepare a new release!" | 2026-12-03 | 2027-12-03 |
 | `rs-msrv` | Latest is the simplest MSRV; edition 2024's resolver reads `rust-version` | [Cargo: rust-version](https://doc.rust-lang.org/cargo/reference/rust-version.html), [Rust 1.85](https://blog.rust-lang.org/2025/02/20/Rust-1.85.0/) | "The simplest policy to support is to always use the latest Rust version." and "Rust-version aware resolver" | 2026-12-03 | 2027-06-03 |

@@ -99,7 +99,7 @@ research. These rules are that structure.
 
 | Skill | Plugin | Loads when | Status |
 |---|---|---|---|
-| `project-bootstrap-and-audit` | `standards` | Setting up, retrofitting, auditing or re-checking a repository against the standard, and finding what's out of date in it, v0.53.0 | shipped |
+| `project-bootstrap-and-audit` | `standards` | Setting up, retrofitting, auditing or re-checking a repository against the standard, and finding what's out of date in it, v0.53.1 | shipped |
 | `git-workflows` | `engineering` | Commits, branches, pull requests, CI, hooks, tags, changelogs and releases | shipped |
 | `house-style` | `engineering` | Writing prose, Markdown, READMEs and documentation | shipped |
 | `coding` | `engineering` | Writing, reviewing or fixing code in any language: the contract every change meets, then the language and the practice at hand | shipped |
@@ -597,6 +597,8 @@ Applied since the archive was cut:
   about `Cargo.lock` for libraries; approved 2026-12-03.
 - **F174, in v0.53.0:** a new job, *keep current*, in the skill's `keeping-current` module;
   approved 2026-12-28.
+- **F175 and F176, in v0.53.1:** *Language toolchains*' Rust and PowerShell rows, and a CI
+  template whose test count took skipped tests for run; approved 2026-12-28.
 
 The owner asked for one more rule, researched before it's written:
 
