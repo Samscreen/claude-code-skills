@@ -1,0 +1,11 @@
+[
+  {"query": "I need a small intranet tool in Python for about 20 people to track parts. Flask, FastAPI or Django?", "should_trigger": true},
+  {"query": "Our FastAPI app pulls orders from the ERP every 15 minutes from a background thread, and a restart loses the pull. What should I do instead?", "should_trigger": true},
+  {"query": "Two people edited the same order in our web form and the second save wiped out the first. How do I stop that?", "should_trigger": true},
+  {"query": "How do I add a column to the SQLite database of a Flask tool people are using, without losing anything?", "should_trigger": true},
+  {"query": "When someone types a letter in the quantity box, our FastAPI form shows raw JSON and they lose what they typed", "should_trigger": true},
+  {"query": "Since we went to two uvicorn workers, APScheduler sends every reminder email twice", "should_trigger": true},
+  {"query": "How do I run our Python web app as a Windows service so it comes back after a reboot?", "should_trigger": false, "note": "internal-tools-on-windows"},
+  {"query": "How many people can use our FastAPI tool at once before it slows down?", "should_trigger": false, "note": "load-testing"},
+  {"query": "What should the JSON body of an error look like in our API?", "should_trigger": false, "note": "error-responses"}
+]

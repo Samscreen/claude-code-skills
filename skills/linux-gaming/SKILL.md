@@ -1,6 +1,6 @@
 ---
 name: linux-gaming
-description: "Linux gaming: Proton and GE-Proton, Steam Play, ProtonDB and Deck ratings, anti-cheat, Bazzite and handheld PCs, ntsync, Lutris, Heroic, gamescope, MangoHud. Read it before fixing or setting up games on Linux, and before any question about them."
+description: "Linux gaming: Proton and GE-Proton, Steam Play, ProtonDB and Deck ratings, anti-cheat, Bazzite and handheld PCs, ntsync, Lutris, Heroic, gamescope, MangoHud. Read it before fixing or setting up games on Linux, or a question on them."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-03"

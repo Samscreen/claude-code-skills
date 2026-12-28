@@ -49,8 +49,8 @@ Give Dependabot a prefix, such as `commit-message: prefix: "deps"`, and its subj
 
 - The subject is in the imperative, saying what the change does: "fix crash on an empty
   playlist", not "fixed stuff" (fact `area-prefix`).
-- 50 characters or fewer is git's soft limit, with no full stop (fact `subject-50`). Tools that
-  show one line per commit cut a long subject.
+- 50 characters or fewer is git's soft limit, with no period at the end (fact `subject-50`). Tools
+  that show one line per commit cut a long subject.
 - A blank line follows the subject. Wrap the body near 72 columns, for a terminal.
 - The body says **why**: the cause, the effect on users, and what a reviewer or a later
   `git bisect` needs. The diff shows what changed.

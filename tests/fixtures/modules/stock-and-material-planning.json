@@ -1,0 +1,11 @@
+[
+  {"query": "Our steel counts are never right. How do we start cycle counting in a small fab shop?", "should_trigger": true},
+  {"query": "How big does a plate remnant have to be before it's worth keeping?", "should_trigger": true},
+  {"query": "MRP keeps ordering plate we already have on the floor. What accuracy do we need first?", "should_trigger": true},
+  {"query": "We use odd sizes of plate a few times a year. Should I set a reorder point or buy per job?", "should_trigger": true},
+  {"query": "Here's an export of our stock file. What should I check for bad data like negative quantities?", "should_trigger": true},
+  {"query": "Should we track sheet stock in pounds or in sheets, and should the system deduct it automatically?", "should_trigger": true},
+  {"query": "How do I nest these parts to get more out of each sheet?", "should_trigger": false, "note": "cad-to-cut: nesting"},
+  {"query": "What does a 3.1 mill certificate prove, and do I need heat traceability on this job?", "should_trigger": false, "note": "shop-quality: certificates and traceability"},
+  {"query": "How much should I charge for 20 brackets if steel goes up next month?", "should_trigger": false, "note": "quoting-and-selling: price and steel clause"}
+]

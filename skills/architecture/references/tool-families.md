@@ -7,7 +7,8 @@ repository, how a new tool starts to standard, and lining up the ones that exist
 One program's inside is `architecture-and-design`; a repository's own layout, and when to split or
 merge one, `repo-structure`; the feed's details, `api-patterns`. The look itself is
 `visual-design`'s `visual-theme` and `design-systems`. Contract files and template repositories are
-the standard's (*Cross-repository contracts*, *Standards distribution*). Written for one person or a
+the standard's (*Cross-repository contracts*, *Standards distribution*). Building the first version
+of a tool is `from-request-to-tool`'s. Written for one person or a
 small team building many small tools, with AI help or without.
 
 ## Rules
@@ -70,6 +71,7 @@ parts people compare across tools:
 | Decide once | For example |
 |---|---|
 | A date on screen, and in a file | `Fri Jan 8, 2027`; `2027-01-08` |
+| A date people retype into another program | Both: `Fri Jan 8, 2027 (1/08/27)` |
 | A time on screen, and in a feed | 12 or 24 hours; UTC with its zone |
 | Numbers | Separators, decimals, and the unit beside each |
 | Words | One name for each status, button and record |

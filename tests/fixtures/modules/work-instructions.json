@@ -1,0 +1,12 @@
+[
+  {"query": "Write a one-page work instruction for deburring laser-cut brackets that a new hire can follow", "should_trigger": true},
+  {"query": "Our setup sheets are ignored on night shift. How do I write ones people follow?", "should_trigger": true},
+  {"query": "Two of our press operators mostly read Spanish. Can I run the safety steps through Google Translate?", "should_trigger": true},
+  {"query": "What's a good way to teach someone a job at the bench, and how do I know they can do it alone?", "should_trigger": true},
+  {"query": "Is a signed 'read and understood' sheet enough to show we trained someone on lockout?", "should_trigger": true},
+  {"query": "Have the AI turn this machine manual into a procedure for the office without making up any steps", "should_trigger": true},
+  {"query": "What does ISO 9001:2026 change, and is certification worth it for a 30 person shop?", "should_trigger": false, "note": "shop-quality: ISO 9001 and whether to certify"},
+  {"query": "Which crane and sling inspections need a signed record every month?", "should_trigger": false, "note": "shop-safety-program: the records themselves"},
+  {"query": "Write a tooltip and a help topic for the export button in our program", "should_trigger": false, "note": "user-help: help inside a program"},
+  {"query": "The clerks keep a second spreadsheet beside the ERP. How do I find out what it's for before we drop it?", "should_trigger": false, "note": "studying-work: watching work to learn what a step is for"}
+]

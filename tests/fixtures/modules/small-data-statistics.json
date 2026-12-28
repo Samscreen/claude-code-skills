@@ -1,0 +1,12 @@
+[
+  {"query": "We had 8 bad jobs out of 50 before the change and 2 out of 50 after. Did it really work or did we get lucky?", "should_trigger": true},
+  {"query": "No failures in 30 tries since the fix. Can I tell my boss the failure rate is under 1%?", "should_trigger": true},
+  {"query": "Late orders went from 6 last month to 9 this month and everyone's upset. Is that a real change?", "should_trigger": true},
+  {"query": "How do I set the upper and lower limits on a weekly chart of lead times in Excel?", "should_trigger": true},
+  {"query": "This machine alarms about four times a year. How do I chart that so I can see if it's getting worse?", "should_trigger": true},
+  {"query": "statsmodels says my confidence interval is 0 to 0 with zero errors in 40 runs. Is that right?", "should_trigger": true},
+  {"query": "The plasma table wouldn't start one time in 20 before the new cable. How many good starts prove it's fixed?", "should_trigger": false, "note": "belongs to machine-upkeep"},
+  {"query": "How many parts out of a lot of 50 should I check before I ship?", "should_trigger": false, "note": "belongs to shop-quality"},
+  {"query": "Is my new parser 3% faster or is it timing noise between runs?", "should_trigger": false, "note": "belongs to benchmarking"},
+  {"query": "Should this be a bar chart or a line chart?", "should_trigger": false, "note": "belongs to choosing-charts"}
+]

@@ -139,7 +139,7 @@ Severity uses the standard's status words.
 
 ### The small team's order
 
-- **The reason:** the desk is cheap, and visits are dear. Goals drafted first aim the visits at
+- **The reason:** the desk is cheap, and visits are costly. Goals drafted first aim the visits at
   what the desk can't explain, and Polanyi's point is why the visits are still needed.
 - **What it costs:** a draft may bias what you look for. Go to each visit ready to be wrong.
 - **Choose differently** with a research team and weeks: full Contextual Design.

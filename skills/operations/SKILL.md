@@ -1,6 +1,6 @@
 ---
 name: operations
-description: "Windows Server, Active Directory, Microsoft 365, email, payment fraud, web tools, shop machines, outages, 911, Linux, dual boot, Docker, Kubernetes, AWS, Azure, Terraform, networks, backups, leavers, logs. Read it before work or a question on any."
+description: "Windows Server, Active Directory, Microsoft 365, email, fraud, break-ins, web tools, shop machines, outages, 911, Linux, dual boot, Docker, Kubernetes, AWS, Azure, Terraform, networks, backups, leavers, logs. Read it before a question on any."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-28"
@@ -13,12 +13,13 @@ metadata:
 How to run, troubleshoot and harden the systems code runs on: Windows Server and Active Directory,
 Linux hosts, containers and Kubernetes, cloud accounts and the Terraform or OpenTofu that builds
 them, and the networks between them. It also covers what a small company's IT is asked for: email
-that can't be faked, payment fraud and cyber insurance, a web tool kept running on one PC, the old
-Windows computers inside shop machines, working through an outage, and the phones and 911. Scripting
-itself is `coding`'s `powershell-scripts` and `bash-coding`, with their security modules; deploying
-from CI is `git-workflows`' `ci-cd`; application security is `security`. Reading logs and crash
-dumps is `log-analysis`, here; what a program should log is `coding`'s `logging-and-observability`.
-Bicep, Pulumi and the AWS CDK aren't covered yet.
+that can't be faked, payment fraud and cyber insurance, protecting PCs and the first hours of a
+break-in, a web tool kept running on one PC, the old Windows computers inside shop machines, working
+through an outage, and the phones and 911. Scripting itself is `coding`'s `powershell-scripts` and
+`bash-coding`, with their security modules; deploying from CI is `git-workflows`' `ci-cd`;
+application security is `security`. Reading logs and crash dumps is `log-analysis`, here; what a
+program should log is `coding`'s `logging-and-observability`. Bicep, Pulumi and the AWS CDK aren't
+covered yet.
 
 ## What applies to every module
 
@@ -54,6 +55,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`internal-tools-on-windows`](references/internal-tools-on-windows.md) | Keeping a small in-house web app running on a Windows machine: a service or IIS, Windows sign-in, HTTPS, health checks and alerts, updates and going back, SQLite backups, and the handover page |
 | [`email-authentication`](references/email-authentication.md) | Mail that arrives and can't be faked: SPF, DKIM and DMARC, moving to reject, mail in junk or refused, scanners and apps that send, and moving DNS or mail host |
 | [`payment-fraud-and-insurance`](references/payment-fraud-and-insurance.md) | Money sent to a thief and the first hour after, changed bank details, fake invoices, payroll diversion, what a bank can recall, and cyber insurance forms and claims |
+| [`endpoint-protection-and-response`](references/endpoint-protection-and-response.md) | Company PCs: EDR and who watches it, Defender for Business, a list of PCs, patching what Windows Update misses, CISA's exploited list, attack surface reduction, Linux desktops, and the first hours after an infected PC, a stolen session or a lost laptop, with who must be told |
 | [`people-leaving`](references/people-leaving.md) | When a person leaves: the order for disabling accounts across Active Directory and Entra ID, how long each step takes, what stays signed in, their mailbox, files and devices, and a leaver who was the administrator |
 | [`backup-and-recovery`](references/backup-and-recovery.md) | Backups that restore: a copy out of an attacker's reach, what to back up in Microsoft 365, Active Directory and SQL Server, restore tests, recovery targets, and the first day of ransomware |
 | [`linux`](references/linux.md) | Linux hosts across distributions: support windows, troubleshooting in order, systemd units and the journal, updates, SSH and sudo, SELinux and AppArmor, disk full, time sync, and backups |

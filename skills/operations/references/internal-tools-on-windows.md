@@ -2,7 +2,7 @@
 
 Read this for keeping a small Python or C# web app running for 5 to 50 people on one Windows
 machine: service, task or IIS, clean stops, Windows sign-in, HTTPS, health checks and alerts,
-updates, SQLite backups, and the handover page.
+updates, SQLite backups, and the handover page. Writing it is `coding`'s `python-web-apps`.
 
 gMSA setup and NTLM are `active-directory-security`; support dates and AD CS, `windows-admin`; mail
 routes, `email-authentication`; other backups, `backup-and-recovery`; IIS and event logs,

@@ -1,0 +1,11 @@
+[
+  {"query": "How do I work out a price for 5 custom welded brackets versus 50, with setup and paint minimums?", "should_trigger": true},
+  {"query": "We want a 25% margin on this fab job. Do I multiply the cost by 1.25?", "should_trigger": true},
+  {"query": "What tariff does our customer pay if we import fabricated steel parts from overseas right now?", "should_trigger": true},
+  {"query": "A customer in Canada wants a quote on steel screens. Who pays the duty and what should the quote say?", "should_trigger": true},
+  {"query": "The customer's PO has different terms than our quote. Whose terms win?", "should_trigger": true},
+  {"query": "What freight class is a skid of steel plates, and how many straps does the truck need?", "should_trigger": true},
+  {"query": "What should our purchase order say when we buy a used press brake?", "should_trigger": false, "note": "buying-machines: buying a machine, not selling a part"},
+  {"query": "The purchase order says the steel must be melted in the USA. Can I use this plate?", "should_trigger": false, "note": "structural-and-wear-plate: melt origin on a plate order"},
+  {"query": "How do I count the plate remnants on our rack and decide which ones to keep?", "should_trigger": false, "note": "stock-and-material-planning: what's on the floor"}
+]

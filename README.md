@@ -60,6 +60,7 @@ Once they're installed, ask the way you normally would. Some requests that load 
 | "This page takes four seconds to load. Why?" | `performance` |
 | "Review this C# for security." | `coding`, then `security` |
 | "What preheat do I need to weld 1/2 inch AR400 to A36?" | `manufacturing` |
+| "We had 8 rejects in 50 and now 2 in 50. Did the change work?" | `data` |
 | "Is this vendor's claim true?" | `research-and-decisions` |
 
 If an answer is wrong, say so in the same chat. Every skill tells the AI to check itself and to
@@ -89,7 +90,7 @@ Don't take our word for it. Each promise here has somewhere to check it:
 | What we do | See it for yourself |
 |---|---|
 | **Name the source.** A fact that can change carries its source, a quote and the date it was checked | [A module's facts](skills/performance/references/web-speed.md#facts) |
-| **Check again.** Every Monday a job looks for quotes at their sources and for facts now due, and opens an issue. About one in nine is on a page or PDF a program can't read, and a person checks those when they fall due | [The weekly check](.github/workflows/freshness.yml) |
+| **Check again.** Every Monday a job looks for quotes at their sources and for facts now due, and opens an issue. About one in ten is on a page or PDF a program can't read, and a person checks those when they fall due | [The weekly check](.github/workflows/freshness.yml) |
 | **Give reasons.** Each rule says why, what it costs and when to choose differently | [A module's reasons](skills/performance/references/web-speed.md#why) |
 | **Test it.** Code examples are run, compiled or linted where a tool for them exists. Each module lists requests that should reach it, and near misses that shouldn't | [The review a skill must pass](docs/authoring-a-skill.md) |
 | **Sign it.** Each release carries checksums, a signed attestation and a list of what it's built from | [The latest release](https://github.com/Samscreen/claude-code-skills/releases/latest) |
@@ -116,9 +117,9 @@ Each skill opens with a table of its modules and when to read each. The first be
 
 | Skill | What it helps with |
 |---|---|
-| [`coding`](skills/coding/SKILL.md) | Writing, fixing and reviewing code in Python, TypeScript, C#, PowerShell, Bash, C, C++, Go, Rust, Java and more, and shipping it on Windows and Linux |
-| [`architecture`](skills/architecture/SKILL.md) | Where files go, designing systems and APIs, recording decisions, making several in-house tools work as one set, and leaving old systems a piece at a time |
-| [`data`](skills/data/SKILL.md) | SQL and databases, a reporting copy of an ERP's data, and searching a company's documents |
+| [`coding`](skills/coding/SKILL.md) | Writing, fixing and reviewing code in Python, TypeScript, C#, PowerShell, Bash, C, C++, Go, Rust, Java and more, small web apps included, and shipping it on Windows and Linux |
+| [`architecture`](skills/architecture/SKILL.md) | Where files go, designing systems and APIs, recording decisions, turning a spreadsheet into a tool, making several in-house tools work as one set, and leaving old systems a piece at a time |
+| [`data`](skills/data/SKILL.md) | SQL and databases, reading other people's messy files, statistics from few records, a reporting copy of an ERP's data, and searching a company's documents |
 | [`security`](skills/security/SKILL.md) | Threat models, sign-in, cryptography, the supply chain, privacy law and software licenses |
 | [`testing`](skills/testing/SKILL.md) | Tests that can be trusted, proving a check can fail, and looking for a fixed bug's relatives |
 | [`performance`](skills/performance/SKILL.md) | Making programs faster, smaller and lighter, with proof that the answers haven't changed |
@@ -135,9 +136,9 @@ Each skill opens with a table of its modules and when to read each. The first be
 
 | Skill | What it helps with |
 |---|---|
-| [`operations`](skills/operations/SKILL.md) | A small company's IT: Windows Server, Microsoft 365, email, payment fraud, backups, networks, phones, shop machines, Linux and the clouds |
+| [`operations`](skills/operations/SKILL.md) | A small company's IT: Windows Server, Microsoft 365, email, payment fraud, protecting PCs and the first hours of a break-in, backups, networks, phones, shop machines, Linux and cloud services |
 | [`business-apps`](skills/business-apps/SKILL.md) | Word, Excel, PDF, Google Sheets, Microsoft 365, Epicor Kinetic and SOLIDWORKS |
-| [`manufacturing`](skills/manufacturing/SKILL.md) | Metal fabrication: choosing plate, cutting, bending, welding, drawings, quality, and buying, guarding and maintaining machines |
+| [`manufacturing`](skills/manufacturing/SKILL.md) | Metal fabrication: choosing plate, cutting, bending, welding, machining, drawings and quality; stock, quotes and shipping; work instructions and safety; and buying, guarding and maintaining machines |
 | [`optimization-and-scheduling`](skills/optimization-and-scheduling/SKILL.md) | Schedules, rosters and lead times by solver or simple rule, with room for people's judgment |
 
 ### Decide, and work with people
@@ -159,11 +160,11 @@ Each skill opens with a table of its modules and when to read each. The first be
 Each one is checked at its source before it goes in, and again by a set date:
 
 ```mermaid
-flowchart LR
-    prompt["Research, or a reader's report"] --> check{"Does the source say it?"}
+flowchart TB
+    prompt["Research, or a reader's report"] --> check["Does the source say it?"]
     check -->|"yes"| fact["A fact in a module: source, quote, date checked, date to check again"]
     check -->|"no"| out["Corrected, or left out"]
-    fact --> weekly{"Each Monday: is it due, and is the quote still there?"}
+    fact --> weekly["Each Monday: is it due, and is the quote still there?"]
     weekly -->|"it holds"| fact
     weekly -->|"due or gone"| issue["An issue opens"]
     issue --> check
@@ -171,9 +172,9 @@ flowchart LR
 
 ## What comes next
 
-Modules on testing features that use AI, building MCP servers, turning a spreadsheet into a tool,
-statistics from small samples, work instructions and stock planning, among others. Each waits for
-its research, so none has a date. [ROADMAP.md](ROADMAP.md#where-things-stand) says what every
+Modules on testing features that use AI, building MCP servers, desktop programs with Qt, Linux PCs
+at work, a home server and network, and a company's public pages. Each waits for its research, so
+none has a date. [ROADMAP.md](ROADMAP.md#where-things-stand) says what every
 planned item is waiting for.
 
 ## Where to look

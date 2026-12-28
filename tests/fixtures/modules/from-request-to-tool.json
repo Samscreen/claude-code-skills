@@ -1,0 +1,12 @@
+[
+  {"query": "Sales runs our quotes off a ten-year-old Excel workbook only Dana understands. How do I turn it into a small tool without losing the rules in it?", "should_trigger": true},
+  {"query": "My boss asked for an app to track fixtures. Is it worth building, or should we stay with the spreadsheet?", "should_trigger": true},
+  {"query": "The new pricing tool is ready. How do I prove it gives the same numbers as the old spreadsheet before we switch?", "should_trigger": true},
+  {"query": "How long will it take to build an in-house order tracker? My estimates always run over", "should_trigger": true},
+  {"query": "We built a job board two months ago and people still keep their own spreadsheet. What now?", "should_trigger": true},
+  {"query": "How long should we run the old sheet and the new program side by side, and which one counts?", "should_trigger": true},
+  {"query": "We need to move a 200,000-line COBOL order system to a new platform a piece at a time. Where do we start?", "should_trigger": false, "note": "legacy-modernization"},
+  {"query": "Which of our five in-house tools should own the customer list?", "should_trigger": false, "note": "tool-families"},
+  {"query": "How should I lay out inputs and formulas in a new estimating workbook?", "should_trigger": false, "note": "excel-modeling"},
+  {"query": "A supplier's CSV has dates in two formats and blank part numbers. How do I load it safely?", "should_trigger": false, "note": "data-intake"}
+]

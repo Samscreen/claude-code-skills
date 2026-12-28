@@ -1,12 +1,12 @@
 # RESEARCH RUN R76: Testing a program that uses an AI model: is it good enough, and did the last change make it worse
 
-For the repository Samscreen/claude-code-skills · Prompt version 2 · Written 28 December 2026
+For the repository Samscreen/claude-code-skills · Prompt version 3 · Written 28 December 2026, updated 28 December 2026
 
 ## Who this is for
 
 A public repository that other code repositories are set up, audited and kept current against. It holds Agent Skills, an open format that Claude, Codex, GitHub Copilot, Cursor, Gemini CLI and others read: Markdown guidance plus small scripts. Professionals in each field will judge it, so it must be current, precise and sourced. It was written on 28 December 2026: if you run it later, use the day you run it as today.
 
-It informs a new module, `testing-ai-features`, on measuring the answers a program gets from a model. The skills already hold choosing a model, building an agent's loop with limits, turning documents and speech into model input, prompt injection, what AI use costs, testing ordinary code, and agents that write tests. None says how to tell whether a model's answers are right often enough, or how to catch a change that makes them worse.
+It informs a new module, `testing-ai-features`, on measuring the answers a program gets from a model. The skills already hold choosing a model, building an agent's loop with limits, turning documents and speech into model input, prompt injection, what AI use costs, testing ordinary code, agents that write tests, checking numbers a model read from a document (sums, known lists, a person), and intervals and before-and-after tests for small samples. None says how to tell whether a model's answers are right often enough, or how to catch a change that makes them worse.
 
 The reader is one person who builds and looks after software for a small company, usually with an AI coding agent, adding one AI step to a tool people rely on: reading a supplier's document, sorting requests, drafting a reply, or answering questions from company files. They work on two kinds of PC: their own at home, where they're the administrator, and a company's, where IT controls accounts, updates and what may run. Some run Windows 11 and some run Linux (Fedora or an immutable relative such as Bazzite, Ubuntu, Debian and Arch).
 
@@ -21,7 +21,7 @@ The reader is one person who builds and looks after software for a small company
 7. **Any AI tool.** Where an answer involves an AI assistant or coding agent, give what holds for all of them first, then the differences for Claude, ChatGPT and Codex, Gemini, GitHub Copilot, Cursor, and models run on one's own PC. Don't answer for one vendor alone, and don't present one product's feature as if every tool had it.
 8. Studies: give what was measured, the sample, the effect size, the year, and whether anyone has repeated it. Link the paper or its abstract page, not an article about it.
 9. For each source, name its license and say whether an Apache-2.0 repository may quote it briefly, paraphrase it or adapt its code, and with what attribution.
-10. Open every page you cite and copy the quote from the page itself, never from a search result's summary. In our last eight runs, of 218 checked claims 30 were wrong in whole or part and 28 more couldn't be used, mostly versions, dates, and "not found" for things that exist.
+10. Open every page you cite and copy the quote from the page itself, never from a search result's summary. In our last eighteen runs, of 480 checked claims 71 were wrong in whole or part and 61 more couldn't be used, mostly versions, dates, rates, and "not found" for things that exist.
 11. Give a price, a limit or a speed only with its date, its plan or hardware, and what it was measured against. Label a vendor's own figures "vendor".
 12. Depth over breadth. There are only four questions, so one run can finish them: answer each one fully before starting the next, and list what you didn't reach under "Not covered". Keep the facts table to the 40 facts that matter most, and leave out a version number that changes no advice. A quote you didn't copy from the opened page doesn't count as a source: open the page, or put the claim under "Not found".
 13. Prefer a source that opens for anyone, with no sign-in and no script needed to show its text: a session opens every link again. Where GitHub holds the page's source, give its `raw.githubusercontent.com` link. List each page that refused you, with what you hoped to find there, under "Not found".
@@ -55,11 +55,12 @@ Then these sections, in this order:
 - A hosted model can change under the same name, so pin a dated version where the maker offers one.
 - A person approving hundreds of mostly right answers stops noticing the wrong ones.
 - The examples must be kept apart from the ones used to write the prompt.
+- The best of eight vision models got 96.5% of fields right on clean invoices and 87.5% on scanned receipts (a 2025 preprint), so about one field in 29 and in 8 is wrong.
 - The free tiers of evaluation services keep what you send them.
 
 ## Questions
 
-1. The example set: how many examples are needed to tell 90% right from 95%, worked out; choosing them from real work, hard cases and refusals included; writing down what "right" means so two people agree; keeping some hidden; personal and company data in them; and growing the set from real mistakes.
+1. The example set: how many examples are needed to tell 90% right from 95%, worked out; choosing them from real work, hard cases and refusals included; writing down what "right" means so two people agree; keeping some hidden; personal and company data in them, with what each AI service's terms say about keeping and training on files sent to it, by plan; and growing the set from real mistakes.
 2. Scoring: checks in code first, then exact and partial matches, people, and model judges, with the measured accuracy and biases of judges and how to test a judge against people; scoring each step as well as the whole; costs of each kind of mistake; and repeat runs, with how to report the spread in one plain sentence.
 3. In use: running the set before a prompt, model or library change, in CI and on one's own PC, at what cost; pinned model versions and each maker's retirement notice; watching live answers without keeping private text; when to answer "I don't know" or pass to a person; and what studies say keeps a person's check from becoming a rubber stamp.
 4. Tools: promptfoo, Inspect, DeepEval, Ragas, Langfuse, MLflow and the makers' own, compared by license, what leaves the PC, both systems, hosted and local models, and upkeep; when fifty lines of one's own are enough; and one small, complete example that reads a value from a document, scores it and fails a build when it gets worse.

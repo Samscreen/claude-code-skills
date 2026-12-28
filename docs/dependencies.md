@@ -1,6 +1,6 @@
 # Dependency map
 
-What `claude-code-skills` 0.1.94 is built from, runs on and relies on: the
+What `claude-code-skills` 0.1.95 is built from, runs on and relies on: the
 plugins it ships, the languages it's written in, its runtimes and tools, every package
 at its exact version, the GitHub Actions it pins, the services it uses, and the sources
 its skills' facts cite.
@@ -16,33 +16,33 @@ freshness run and the release workflow both run it.
 
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
-| `standards` | 0.1.94 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.53.1 |
-| `engineering` | 0.1.94 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-28 |
-| `engineering` | 0.1.94 | Apache-2.0 | `architecture` | reviewed 2026-12-28 |
-| `engineering` | 0.1.94 | Apache-2.0 | `business-apps` | reviewed 2026-12-28 |
-| `engineering` | 0.1.94 | Apache-2.0 | `coding` | reviewed 2026-12-28 |
-| `engineering` | 0.1.94 | Apache-2.0 | `performance` | reviewed 2026-12-28 |
-| `engineering` | 0.1.94 | Apache-2.0 | `data` | reviewed 2026-12-28 |
-| `engineering` | 0.1.94 | Apache-2.0 | `git-workflows` | reviewed 2026-12-28 |
-| `engineering` | 0.1.94 | Apache-2.0 | `house-style` | reviewed 2026-12-28 |
-| `engineering` | 0.1.94 | Apache-2.0 | `human-factors` | reviewed 2026-12-28 |
-| `engineering` | 0.1.94 | Apache-2.0 | `manufacturing` | reviewed 2026-12-28 |
-| `engineering` | 0.1.94 | Apache-2.0 | `operations` | reviewed 2026-12-28 |
-| `engineering` | 0.1.94 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-28 |
-| `engineering` | 0.1.94 | Apache-2.0 | `research-and-decisions` | reviewed 2026-12-28 |
-| `engineering` | 0.1.94 | Apache-2.0 | `security` | reviewed 2026-12-28 |
-| `engineering` | 0.1.94 | Apache-2.0 | `testing` | reviewed 2026-12-28 |
-| `engineering` | 0.1.94 | Apache-2.0 | `user-experience` | reviewed 2026-12-28 |
-| `engineering` | 0.1.94 | Apache-2.0 | `visual-design` | reviewed 2026-12-28 |
-| `personal` | 0.1.94 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
-| `personal` | 0.1.94 | Apache-2.0 | `optical-discs` | reviewed 2026-12-28 |
+| `standards` | 0.1.95 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.53.1 |
+| `engineering` | 0.1.95 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-28 |
+| `engineering` | 0.1.95 | Apache-2.0 | `architecture` | reviewed 2026-12-28 |
+| `engineering` | 0.1.95 | Apache-2.0 | `business-apps` | reviewed 2026-12-28 |
+| `engineering` | 0.1.95 | Apache-2.0 | `coding` | reviewed 2026-12-28 |
+| `engineering` | 0.1.95 | Apache-2.0 | `performance` | reviewed 2026-12-28 |
+| `engineering` | 0.1.95 | Apache-2.0 | `data` | reviewed 2026-12-28 |
+| `engineering` | 0.1.95 | Apache-2.0 | `git-workflows` | reviewed 2026-12-28 |
+| `engineering` | 0.1.95 | Apache-2.0 | `house-style` | reviewed 2026-12-28 |
+| `engineering` | 0.1.95 | Apache-2.0 | `human-factors` | reviewed 2026-12-28 |
+| `engineering` | 0.1.95 | Apache-2.0 | `manufacturing` | reviewed 2026-12-28 |
+| `engineering` | 0.1.95 | Apache-2.0 | `operations` | reviewed 2026-12-28 |
+| `engineering` | 0.1.95 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-28 |
+| `engineering` | 0.1.95 | Apache-2.0 | `research-and-decisions` | reviewed 2026-12-28 |
+| `engineering` | 0.1.95 | Apache-2.0 | `security` | reviewed 2026-12-28 |
+| `engineering` | 0.1.95 | Apache-2.0 | `testing` | reviewed 2026-12-28 |
+| `engineering` | 0.1.95 | Apache-2.0 | `user-experience` | reviewed 2026-12-28 |
+| `engineering` | 0.1.95 | Apache-2.0 | `visual-design` | reviewed 2026-12-28 |
+| `personal` | 0.1.95 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
+| `personal` | 0.1.95 | Apache-2.0 | `optical-discs` | reviewed 2026-12-28 |
 
 ## Languages
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 535 |
-| JSON | 235 |
+| Markdown | 556 |
+| JSON | 245 |
 | Python | 79 |
 | YAML | 26 |
 | Shell | 4 |
@@ -196,16 +196,18 @@ again.
 | `architecture` | learn.microsoft.com | 10 |
 | `architecture` | martinfowler.com | 9 |
 | `architecture` | raw.githubusercontent.com | 9 |
+| `architecture` | arxiv.org | 6 |
 | `architecture` | www.rfc-editor.org | 6 |
 | `architecture` | datatracker.ietf.org | 4 |
-| `architecture` | arxiv.org | 3 |
 | `architecture` | backstage.io | 2 |
 | `architecture` | dora.dev | 2 |
 | `architecture` | git-scm.com | 2 |
 | `architecture` | go.dev | 2 |
 | `architecture` | pypi.org | 2 |
+| `architecture` | support.microsoft.com | 2 |
 | `architecture` | abseil.io | 1 |
 | `architecture` | adr.github.io | 1 |
+| `architecture` | aisel.aisnet.org | 1 |
 | `architecture` | angular.dev | 1 |
 | `architecture` | api.nuget.org | 1 |
 | `architecture` | arc42.org | 1 |
@@ -213,6 +215,7 @@ again.
 | `architecture` | c4model.com | 1 |
 | `architecture` | cheatsheetseries.owasp.org | 1 |
 | `architecture` | cloud.google.com | 1 |
+| `architecture` | cms.simula.no | 1 |
 | `architecture` | code.claude.com | 1 |
 | `architecture` | discovery.ucl.ac.uk | 1 |
 | `architecture` | doc.rust-lang.org | 1 |
@@ -237,6 +240,7 @@ again.
 | `architecture` | pip.pypa.io | 1 |
 | `architecture` | pkg.go.dev | 1 |
 | `architecture` | pnpm.io | 1 |
+| `architecture` | profs.scienze.univr.it | 1 |
 | `architecture` | protobuf.dev | 1 |
 | `architecture` | redocly.com | 1 |
 | `architecture` | sandimetz.com | 1 |
@@ -244,6 +248,7 @@ again.
 | `architecture` | spec.graphql.org | 1 |
 | `architecture` | spec.openapis.org | 1 |
 | `architecture` | teamtopologies.com | 1 |
+| `architecture` | web-backend.simula.no | 1 |
 | `architecture` | www.anthropic.com | 1 |
 | `architecture` | www.archunit.org | 1 |
 | `architecture` | www.asyncapi.com | 1 |
@@ -285,7 +290,7 @@ again.
 | `business-apps` | typst.app | 1 |
 | `business-apps` | workspaceupdates.googleblog.com | 1 |
 | `coding` | learn.microsoft.com | 167 |
-| `coding` | raw.githubusercontent.com | 88 |
+| `coding` | raw.githubusercontent.com | 91 |
 | `coding` | docs.python.org | 47 |
 | `coding` | developer.mozilla.org | 31 |
 | `coding` | go.dev | 25 |
@@ -296,15 +301,15 @@ again.
 | `coding` | tiswww.case.edu | 16 |
 | `coding` | kotlinlang.org | 15 |
 | `coding` | man7.org | 15 |
+| `coding` | pypi.org | 15 |
 | `coding` | www.php.net | 15 |
-| `coding` | pypi.org | 14 |
 | `coding` | docs.astral.sh | 13 |
 | `coding` | gcc.gnu.org | 13 |
 | `coding` | arxiv.org | 11 |
 | `coding` | pubs.opengroup.org | 11 |
 | `coding` | doc.rust-lang.org | 9 |
 | `coding` | github.com | 9 |
-| `coding` | registry.npmjs.org | 8 |
+| `coding` | registry.npmjs.org | 9 |
 | `coding` | repo1.maven.org | 8 |
 | `coding` | www.rfc-editor.org | 8 |
 | `coding` | clang.llvm.org | 7 |
@@ -377,6 +382,7 @@ again.
 | `coding` | www.gitclear.com | 2 |
 | `coding` | www.open-std.org | 2 |
 | `coding` | www.shellcheck.net | 2 |
+| `coding` | www.sqlite.org | 2 |
 | `coding` | yaml.org | 2 |
 | `coding` | 12factor.net | 1 |
 | `coding` | adoptium.net | 1 |
@@ -384,6 +390,7 @@ again.
 | `coding` | angularjs.org | 1 |
 | `coding` | api.nuget.org | 1 |
 | `coding` | api.spring.io | 1 |
+| `coding` | apscheduler.readthedocs.io | 1 |
 | `coding` | aws.amazon.com | 1 |
 | `coding` | biomejs.dev | 1 |
 | `coding` | blog.packagist.com | 1 |
@@ -402,6 +409,7 @@ again.
 | `coding` | discovery.ucl.ac.uk | 1 |
 | `coding` | docs.basedpyright.com | 1 |
 | `coding` | docs.bazzite.gg | 1 |
+| `coding` | docs.celeryq.dev | 1 |
 | `coding` | docs.conan.io | 1 |
 | `coding` | docs.docker.com | 1 |
 | `coding` | docs.firegiant.com | 1 |
@@ -409,12 +417,14 @@ again.
 | `coding` | docs.gradle.org | 1 |
 | `coding` | docs.junit.org | 1 |
 | `coding` | docs.moderne.io | 1 |
+| `coding` | docs.sqlalchemy.org | 1 |
 | `coding` | documentation.ubuntu.com | 1 |
 | `coding` | errorprone.info | 1 |
 | `coding` | eur-lex.europa.eu | 1 |
 | `coding` | expressjs.com | 1 |
 | `coding` | fastapi.tiangolo.com | 1 |
 | `coding` | fedoraproject.org | 1 |
+| `coding` | four.htmx.org | 1 |
 | `coding` | freedesktop-sdk.gitlab.io | 1 |
 | `coding` | getcomposer.org | 1 |
 | `coding` | getrector.com | 1 |
@@ -453,6 +463,7 @@ again.
 | `coding` | phpunit.de | 1 |
 | `coding` | platformdirs.readthedocs.io | 1 |
 | `coding` | pure.tue.nl | 1 |
+| `coding` | python-rq.org | 1 |
 | `coding` | rebels.cs.uwaterloo.ca | 1 |
 | `coding` | repo.packagist.org | 1 |
 | `coding` | savannah.gnu.org | 1 |
@@ -477,6 +488,7 @@ again.
 | `coding` | wiki.debian.org | 1 |
 | `coding` | www.brendangregg.com | 1 |
 | `coding` | www.cnil.fr | 1 |
+| `coding` | www.djangoproject.com | 1 |
 | `coding` | www.edpb.europa.eu | 1 |
 | `coding` | www.ffmpeg.org | 1 |
 | `coding` | www.htmhell.dev | 1 |
@@ -570,26 +582,43 @@ again.
 | `performance` | www.w3.org | 1 |
 | `performance` | xiph.org | 1 |
 | `data` | learn.microsoft.com | 17 |
-| `data` | arxiv.org | 7 |
+| `data` | arxiv.org | 12 |
 | `data` | www.epiusers.help | 7 |
 | `data` | sqlite.org | 6 |
+| `data` | support.microsoft.com | 5 |
 | `data` | www.anthropic.com | 4 |
 | `data` | www.postgresql.org | 4 |
+| `data` | docs.scipy.org | 3 |
 | `data` | pypi.org | 3 |
+| `data` | raw.githubusercontent.com | 3 |
+| `data` | duckdb.org | 2 |
+| `data` | itl.nist.gov | 2 |
+| `data` | openpyxl.readthedocs.io | 2 |
 | `data` | pymupdf.readthedocs.io | 2 |
-| `data` | raw.githubusercontent.com | 2 |
+| `data` | cdn.ca9.uscourts.gov | 1 |
 | `data` | cormack.uwaterloo.ca | 1 |
+| `data` | cran.r-project.org | 1 |
 | `data` | docs.sqlfluff.com | 1 |
-| `data` | duckdb.org | 1 |
 | `data` | encompass-inc.com | 1 |
+| `data` | events.gwdg.de | 1 |
 | `data` | f.hubspotusercontent10.net | 1 |
+| `data` | gdpr-info.eu | 1 |
 | `data` | huggingface.co | 1 |
+| `data` | infobytes.orrick.com | 1 |
+| `data` | pandas.pydata.org | 1 |
 | `data` | platform.claude.com | 1 |
+| `data` | pure.rug.nl | 1 |
+| `data` | spcpress.com | 1 |
 | `data` | splus-dev.epicorsplus.net | 1 |
+| `data` | support.minitab.com | 1 |
 | `data` | www.epicor.com | 1 |
+| `data` | www.evanmiller.org | 1 |
 | `data` | www.kimballgroup.com | 1 |
 | `data` | www.liquibase.com | 1 |
+| `data` | www.rfc-editor.org | 1 |
+| `data` | www.spcpress.com | 1 |
 | `data` | www.sqlite.org | 1 |
+| `data` | www.statsmodels.org | 1 |
 | `git-workflows` | docs.github.com | 84 |
 | `git-workflows` | raw.githubusercontent.com | 25 |
 | `git-workflows` | git-scm.com | 19 |
@@ -710,51 +739,61 @@ again.
 | `human-factors` | www.ri.cmu.edu | 1 |
 | `human-factors` | www.scielo.br | 1 |
 | `human-factors` | www.sciencedirect.com | 1 |
-| `manufacturing` | www.ssab.com | 52 |
-| `manufacturing` | www.osha.gov | 31 |
+| `manufacturing` | www.ssab.com | 53 |
+| `manufacturing` | www.osha.gov | 32 |
+| `manufacturing` | www.law.cornell.edu | 30 |
 | `manufacturing` | store.astm.org | 22 |
 | `manufacturing` | www.hypertherm.com | 20 |
 | `manufacturing` | xnet.hypertherm.com | 13 |
 | `manufacturing` | www.uddeholm.com | 11 |
-| `manufacturing` | galvanizeit.org | 9 |
+| `manufacturing` | galvanizeit.org | 10 |
 | `manufacturing` | www.mate.com | 9 |
 | `manufacturing` | www.twi-global.com | 8 |
 | `manufacturing` | crucible.com | 7 |
 | `manufacturing` | pubs.aws.org | 7 |
 | `manufacturing` | boltcouncil.org | 6 |
+| `manufacturing` | eutils.ncbi.nlm.nih.gov | 6 |
 | `manufacturing` | www.cummins.com | 6 |
+| `manufacturing` | www.govinfo.gov | 6 |
 | `manufacturing` | www.hobartbrothers.com | 6 |
 | `manufacturing` | www.lincolnelectric.com | 6 |
 | `manufacturing` | www.wilatooling.com | 6 |
+| `manufacturing` | esab.com | 5 |
 | `manufacturing` | www.algoma.com | 5 |
 | `manufacturing` | www.imoa.info | 5 |
 | `manufacturing` | www.simona.de | 5 |
-| `manufacturing` | esab.com | 4 |
 | `manufacturing` | help.autodesk.com | 4 |
+| `manufacturing` | ntrs.nasa.gov | 4 |
+| `manufacturing` | www.hse.gov.uk | 4 |
 | `manufacturing` | www.nasa.gov | 4 |
 | `manufacturing` | wwwassets.e-ci.com | 4 |
 | `manufacturing` | blog-oh.haverboecker.com | 3 |
+| `manufacturing` | bpb-us-e1.wpmucdn.com | 3 |
+| `manufacturing` | bssa.org.uk | 3 |
 | `manufacturing` | cloud.aisc.org | 3 |
+| `manufacturing` | content.govdelivery.com | 3 |
 | `manufacturing` | d2mw1gqvnic7hf.cloudfront.net | 3 |
 | `manufacturing` | help.solidworks.com | 3 |
-| `manufacturing` | ntrs.nasa.gov | 3 |
+| `manufacturing` | static.gasandsupply.com | 3 |
+| `manufacturing` | www.asme.org | 3 |
 | `manufacturing` | www.buildusingsteel.org | 3 |
 | `manufacturing` | www.cmc.com | 3 |
 | `manufacturing` | www.davi.com | 3 |
 | `manufacturing` | www.galvinfo.com | 3 |
 | `manufacturing` | www.iperf.org | 3 |
 | `manufacturing` | www.komasheets.com | 3 |
-| `manufacturing` | www.law.cornell.edu | 3 |
+| `manufacturing` | www.millerwelds.com | 3 |
 | `manufacturing` | www.ssina.com | 3 |
-| `manufacturing` | bssa.org.uk | 2 |
+| `manufacturing` | ch-delivery.lincolnelectric.com | 2 |
 | `manufacturing` | haascnc.com | 2 |
 | `manufacturing` | kb.hyperthermcam.com | 2 |
+| `manufacturing` | learn.microsoft.com | 2 |
 | `manufacturing` | nvlpubs.nist.gov | 2 |
+| `manufacturing` | stacks.cdc.gov | 2 |
 | `manufacturing` | standards.nasa.gov | 2 |
 | `manufacturing` | support.ptc.com | 2 |
 | `manufacturing` | wdmrolls.com | 2 |
 | `manufacturing` | webstore.ansi.org | 2 |
-| `manufacturing` | www.asme.org | 2 |
 | `manufacturing` | www.aws.org | 2 |
 | `manufacturing` | www.bisalloy.com | 2 |
 | `manufacturing` | www.deistermachine.com | 2 |
@@ -763,38 +802,58 @@ again.
 | `manufacturing` | www.majorflexmat.com | 2 |
 | `manufacturing` | www.mdpi.com | 2 |
 | `manufacturing` | www.metso.com | 2 |
+| `manufacturing` | www.nfpa.org | 2 |
 | `manufacturing` | www.portlandbolt.com | 2 |
 | `manufacturing` | www.sis.se | 2 |
+| `manufacturing` | www.tax.ny.gov | 2 |
 | `manufacturing` | www.wire-mesh.eu | 2 |
 | `manufacturing` | amiresources.arcelormittal.com | 1 |
+| `manufacturing` | archive.cdc.gov | 1 |
+| `manufacturing` | archive.org | 1 |
 | `manufacturing` | armypubs.army.mil | 1 |
 | `manufacturing` | asmesections.com | 1 |
 | `manufacturing` | asq.org | 1 |
 | `manufacturing` | blog.ansi.org | 1 |
-| `manufacturing` | ch-delivery.lincolnelectric.com | 1 |
+| `manufacturing` | bystronic.com | 1 |
+| `manufacturing` | cdn.shopify.com | 1 |
 | `manufacturing` | connect.snv.ch | 1 |
+| `manufacturing` | content.nfpa.org | 1 |
 | `manufacturing` | contenthub.itwwelding.com | 1 |
 | `manufacturing` | crafter.fastenal.com | 1 |
 | `manufacturing` | cssbi.ca | 1 |
 | `manufacturing` | dml.msfc.nasa.gov | 1 |
 | `manufacturing` | doi.org | 1 |
+| `manufacturing` | dol.ny.gov | 1 |
+| `manufacturing` | educationaldatamining.org | 1 |
 | `manufacturing` | ezdxf.readthedocs.io | 1 |
 | `manufacturing` | faculty.washington.edu | 1 |
 | `manufacturing` | gallaghercorp.com | 1 |
 | `manufacturing` | global-aci.org | 1 |
+| `manufacturing` | harveytool.com | 1 |
 | `manufacturing` | hypertherm.com | 1 |
+| `manufacturing` | ia.iowadot.gov | 1 |
+| `manufacturing` | iccwbo.org | 1 |
+| `manufacturing` | ideas.repec.org | 1 |
 | `manufacturing` | indfast.org | 1 |
 | `manufacturing` | knowledge.bsigroup.com | 1 |
 | `manufacturing` | library.ctr.utexas.edu | 1 |
 | `manufacturing` | mgsrl.com | 1 |
 | `manufacturing` | nucor.com | 1 |
+| `manufacturing` | openwa.pressbooks.pub | 1 |
+| `manufacturing` | osgtool.com | 1 |
+| `manufacturing` | osha.oregon.gov | 1 |
 | `manufacturing` | piranhafab.com | 1 |
 | `manufacturing` | plaskolite.com | 1 |
+| `manufacturing` | pmc.ncbi.nlm.nih.gov | 1 |
 | `manufacturing` | preview.sist.si | 1 |
+| `manufacturing` | public-inspection.federalregister.gov | 1 |
 | `manufacturing` | pypi.org | 1 |
 | `manufacturing` | ras-systems.com | 1 |
+| `manufacturing` | ref.gs1.org | 1 |
 | `manufacturing` | rmtus.com | 1 |
 | `manufacturing` | rules.dnv.com | 1 |
+| `manufacturing` | search.r-project.org | 1 |
+| `manufacturing` | sendcutsend.com | 1 |
 | `manufacturing` | std.samr.gov.cn | 1 |
 | `manufacturing` | support.minitab.com | 1 |
 | `manufacturing` | swisssteel-group.com | 1 |
@@ -808,14 +867,20 @@ again.
 | `manufacturing` | www.atlantis-press.com | 1 |
 | `manufacturing` | www.autodesk.com | 1 |
 | `manufacturing` | www.b11standards.org | 1 |
+| `manufacturing` | www.bernardtregaskiss.com | 1 |
+| `manufacturing` | www.bis.gov | 1 |
 | `manufacturing` | www.boltscience.com | 1 |
 | `manufacturing` | www.bossard.com | 1 |
 | `manufacturing` | www.boutique.afnor.org | 1 |
 | `manufacturing` | www.brannonsteel.com | 1 |
+| `manufacturing` | www.cbsa-asfc.gc.ca | 1 |
+| `manufacturing` | www.cdph.ca.gov | 1 |
 | `manufacturing` | www.clevelandcliffs.com | 1 |
 | `manufacturing` | www.clevelandsteeltool.com | 1 |
 | `manufacturing` | www.conic.co.jp | 1 |
 | `manufacturing` | www.creusabro.com | 1 |
+| `manufacturing` | www.csb.gov | 1 |
+| `manufacturing` | www.dillonsupply.com | 1 |
 | `manufacturing` | www.dqsglobal.com | 1 |
 | `manufacturing` | www.eaton.com | 1 |
 | `manufacturing` | www.ecfr.gov | 1 |
@@ -828,31 +893,38 @@ again.
 | `manufacturing` | www.haascnc.com | 1 |
 | `manufacturing` | www.haverboecker.com | 1 |
 | `manufacturing` | www.igus.com | 1 |
+| `manufacturing` | www.irs.gov | 1 |
 | `manufacturing` | www.itl.nist.gov | 1 |
 | `manufacturing` | www.kohler-germany.com | 1 |
 | `manufacturing` | www.lrqa.com | 1 |
 | `manufacturing` | www.lvdgroup.com | 1 |
 | `manufacturing` | www.mikeholt.com | 1 |
-| `manufacturing` | www.millerwelds.com | 1 |
 | `manufacturing` | www.mitutoyo.com | 1 |
+| `manufacturing` | www.msc-les.org | 1 |
 | `manufacturing` | www.nist.gov | 1 |
+| `manufacturing` | www.odfl.com | 1 |
+| `manufacturing` | www.omax.com | 1 |
 | `manufacturing` | www.palram.com | 1 |
 | `manufacturing` | www.patientsafety.va.gov | 1 |
 | `manufacturing` | www.pfonline.com | 1 |
+| `manufacturing` | www.pjr.com | 1 |
 | `manufacturing` | www.polyvantis.com | 1 |
 | `manufacturing` | www.rockprocessing.sandvik | 1 |
 | `manufacturing` | www.roechling.com | 1 |
 | `manufacturing` | www.sandia.gov | 1 |
+| `manufacturing` | www.secotools.com | 1 |
 | `manufacturing` | www.steel.org.au | 1 |
 | `manufacturing` | www.streckerusa.com | 1 |
 | `manufacturing` | www.sullair.com | 1 |
+| `manufacturing` | www.thefabricator.com | 1 |
 | `manufacturing` | www.tjlituo.com | 1 |
 | `manufacturing` | www.tokaibane.com | 1 |
+| `manufacturing` | www.trade.gov | 1 |
 | `manufacturing` | www.uni-bell.org | 1 |
 | `manufacturing` | www.voestalpine.com | 1 |
 | `manufacturing` | www1.eere.energy.gov | 1 |
-| `operations` | learn.microsoft.com | 129 |
-| `operations` | www.law.cornell.edu | 18 |
+| `operations` | learn.microsoft.com | 137 |
+| `operations` | www.law.cornell.edu | 19 |
 | `operations` | kubernetes.io | 16 |
 | `operations` | docs.docker.com | 12 |
 | `operations` | support.microsoft.com | 11 |
@@ -860,22 +932,22 @@ again.
 | `operations` | raw.githubusercontent.com | 10 |
 | `operations` | docs.aws.amazon.com | 9 |
 | `operations` | techcommunity.microsoft.com | 8 |
+| `operations` | www.cisa.gov | 8 |
 | `operations` | www.ncsc.gov.uk | 8 |
 | `operations` | www.rfc-editor.org | 7 |
 | `operations` | docs.cloud.google.com | 6 |
+| `operations` | www.cisecurity.org | 6 |
 | `operations` | opentofu.org | 5 |
-| `operations` | www.cisa.gov | 5 |
-| `operations` | www.cisecurity.org | 5 |
 | `operations` | developer.hashicorp.com | 4 |
 | `operations` | pypi.org | 4 |
 | `operations` | www.fcc.gov | 4 |
 | `operations` | www.freedesktop.org | 4 |
+| `operations` | www.microsoft.com | 4 |
 | `operations` | www.nacha.org | 4 |
 | `operations` | csrc.nist.gov | 3 |
 | `operations` | docs.fcc.gov | 3 |
 | `operations` | ubuntu.com | 3 |
 | `operations` | www.ic3.gov | 3 |
-| `operations` | www.microsoft.com | 3 |
 | `operations` | www.se.com | 3 |
 | `operations` | docs.fedoraproject.org | 2 |
 | `operations` | man.openbsd.org | 2 |
@@ -890,6 +962,7 @@ again.
 | `operations` | www.wireguard.com | 2 |
 | `operations` | access.redhat.com | 1 |
 | `operations` | api.crossref.org | 1 |
+| `operations` | arianamirian.com | 1 |
 | `operations` | assets.new.siemens.com | 1 |
 | `operations` | blog.snort.org | 1 |
 | `operations` | cabforum.org | 1 |
@@ -923,6 +996,7 @@ again.
 | `operations` | kb.hyperthermcam.com | 1 |
 | `operations` | lists.openwall.net | 1 |
 | `operations` | netfilter.org | 1 |
+| `operations` | newyork.public.law | 1 |
 | `operations` | nssm.cc | 1 |
 | `operations` | nvlpubs.nist.gov | 1 |
 | `operations` | powersuite.cummins.com | 1 |
@@ -933,6 +1007,7 @@ again.
 | `operations` | wiki.almalinux.org | 1 |
 | `operations` | wiki.nftables.org | 1 |
 | `operations` | www.911.gov | 1 |
+| `operations` | www.acquisition.gov | 1 |
 | `operations` | www.akamai.com | 1 |
 | `operations` | www.ca4.uscourts.gov | 1 |
 | `operations` | www.dfs.ny.gov | 1 |

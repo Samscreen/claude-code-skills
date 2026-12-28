@@ -27,29 +27,20 @@ on any repository's path.
 
 As of 2026-12-28, all 20 skills have shipped, and three kinds of work are left.
 
-**16 new modules, and additions to 6 shipped ones.** Each waits for the owner to run its research
+**6 new modules, and additions to 8 shipped ones.** Each waits for the owner to run its research
 prompt. A session then checks each claim at its source and builds the module. In the order
-suggested, since the first ones serve the shop floor and tools already in use:
+suggested, since the first ones serve tools already in use and the shop floor:
 
 | Prompt to run | What it unlocks |
 |---|---|
-| [R71](research/prompts/R71-work-instructions-people-follow.md) | `work-instructions` |
-| [R72](research/prompts/R72-stock-remnants-and-material-planning.md) | `stock-and-material-planning` |
-| [R82](research/prompts/R82-shop-safety-beyond-the-machine.md) | `shop-safety-program` |
-| [R69](research/prompts/R69-small-web-apps-in-python.md) | `python-web-apps` |
-| [R67b](research/prompts/R67b-linux-pcs-at-work.md) | `linux-pcs-at-work` |
-| [R70](research/prompts/R70-desktop-apps-with-qt-for-python.md) | `qt-desktop-apps` |
-| [R73](research/prompts/R73-from-a-spreadsheet-to-a-real-tool.md) | `from-request-to-tool` |
-| [R74](research/prompts/R74-taking-in-messy-files-and-pages.md) | `data-intake` |
-| [R75](research/prompts/R75-numbers-from-small-samples.md) | `small-data-statistics` |
 | [R76](research/prompts/R76-testing-features-that-use-ai.md) | `testing-ai-features` |
 | [R77](research/prompts/R77-building-mcp-servers.md) | `mcp-servers` |
-| [R83](research/prompts/R83-settings-for-everyday-welding-and-machining.md) | `everyday-process-settings` |
-| [R84](research/prompts/R84-pricing-selling-and-shipping-metalwork.md) | `quoting-and-selling` |
 | [R62b](research/prompts/R62b-more-machines-and-what-they-report.md) | More of `machine-data`: what each kind of machine reports |
+| [R85](research/prompts/R85-holes-threads-milling-and-flux-core.md) | More of `everyday-process-settings`: drilling, tapping, milling, flux-core, and what a laser hour costs |
+| [R70](research/prompts/R70-desktop-apps-with-qt-for-python.md) | `qt-desktop-apps` |
+| [R78](research/prompts/R78-what-the-last-batch-left-out.md) | More of `linux-app-shipping`, `microsoft-365-automation`, `load-testing`, `python-web-apps` and `ai-running-costs` |
+| [R67b](research/prompts/R67b-linux-pcs-at-work.md) | `linux-pcs-at-work` |
 | [R67c](research/prompts/R67c-one-set-of-habits-on-two-systems.md) | More of `mixed-windows-linux`: one set of habits on both |
-| [R78](research/prompts/R78-what-the-last-batch-left-out.md) | More of `linux-app-shipping`, `microsoft-365-automation`, `load-testing` and `ai-running-costs` |
-| [R79](research/prompts/R79-protecting-company-pcs-and-the-first-day.md) | `endpoint-protection-and-response` |
 | [R81](research/prompts/R81-public-pages-that-represent-a-company.md) | `public-company-pages` |
 | [R80](research/prompts/R80-home-network-and-self-hosting.md) | `home-server-and-network` |
 
@@ -105,18 +96,18 @@ research. These rules are that structure.
 | `coding` | `engineering` | Writing, reviewing or fixing code in any language: the contract every change meets, then the language and the practice at hand | shipped |
 | `performance` | `engineering` | Making a program faster, smaller or lighter, and showing it still gives the same answers | shipped |
 | `testing` | `engineering` | Writing, reviewing or fixing tests, and choosing a test strategy | shipped |
-| `architecture` | `engineering` | Laying out a repository: where each file and folder goes, designing APIs, designing systems and plans, and modernizing old code | shipped |
-| `data` | `engineering` | SQL, schemas, migrations, indexes and transactions, a reporting copy of an ERP's data, and searching documents | shipped |
+| `architecture` | `engineering` | Laying out a repository: where each file and folder goes, designing APIs, designing systems and plans, modernizing old code, and turning a request or a spreadsheet into a tool | shipped |
+| `data` | `engineering` | SQL, schemas, migrations, indexes and transactions, files other people made, statistics from few records, a reporting copy of an ERP's data, and searching documents | shipped |
 | `security` | `engineering` | Threat models, authentication, authorization, cryptography, dependencies and the supply chain, privacy and licenses | shipped |
 | `agent-engineering` | `engineering` | Building skills and agent context files, agents reviewing each other, and defending agents against injection, choosing and running models, building agents, and speech, image and video pipelines | shipped |
-| `operations` | `engineering` | Running, troubleshooting or hardening Windows Server, Linux, containers, Kubernetes, cloud accounts, infrastructure as code and networks, reading their logs and crash dumps, and a small company's IT: Microsoft 365, email, payment fraud, backups, outages, phones, in-house tools and shop machines | shipped |
+| `operations` | `engineering` | Running, troubleshooting or hardening Windows Server, Linux, containers, Kubernetes, cloud accounts, infrastructure as code and networks, reading their logs and crash dumps, and a small company's IT: Microsoft 365, email, payment fraud, PC protection and break-ins, backups, outages, phones, in-house tools and shop machines | shipped |
 | `business-apps` | `engineering` | Automating or extending Excel, Word, Google Sheets, Epicor Kinetic and SOLIDWORKS (shipped: Word, Excel from code, Excel workbook modeling, Power Query and DAX, Google Sheets and Apps Script, Office Scripts and add-ins, Epicor Kinetic, its engineering data, loads and reports, SOLIDWORKS, Microsoft 365 automation, PDF from code, and Office themes and charts) | shipped |
 | `visual-design` | `engineering` | Themes, palettes, contrast, charts and accessibility | shipped |
 | `user-experience` | `engineering` | Reviewing, designing or testing how a program behaves for the person using it: status and feedback, windows and dialogs, settings and options, whether it's easy to learn and to use, help files and in-app help, and wall displays | shipped |
 | `optimization-and-scheduling` | `engineering` | Solvers, schedules and plans, with the people in them | shipped |
 | `human-factors` | `engineering` | Designing or changing what people do: the habits that look wasteful and serve a purpose. It never bends a factual finding | shipped |
 | `research-and-decisions` | `engineering` | Planning research, checking a report or a claim at its source, starting on a new subject, and choosing between options | shipped |
-| `manufacturing` | `engineering` | Metal fabrication and manufacturing terms and practice: the standard terms with their metric and foreign names, drawings, CAD to cut, plate selection, cutting, forming, welding, bolts and finishes, wear surfacing, screen media, shop quality, and buying, guarding and keeping up shop machines | shipped |
+| `manufacturing` | `engineering` | Metal fabrication and manufacturing terms and practice: the standard terms with their metric and foreign names, drawings, CAD to cut, plate selection, cutting, forming, welding, bolts and finishes, wear surfacing, screen media, shop quality, starting settings for welding and machining, stock, quoting and selling, shop safety, work instructions, and buying, guarding and keeping up shop machines | shipped |
 | `linux-gaming` | `personal` | Windows games on Linux: Proton, Steam, Bazzite and handheld PCs | shipped |
 | `optical-discs` | `personal` | Optical drives and their firmware, ripping audio CDs, and copying, writing and keeping DVD, Blu-ray and data discs | shipped |
 
@@ -183,8 +174,8 @@ Grouped by subject; the Skill column is each module's one home.
 | `sql-craftsman` | `data` | Schema design, migrations, SQL style, indexing, transactions | shipped | core | R14 |
 | `document-search` | `data` | Searching a company's documents and answering from them: FTS5, part numbers, revisions, extraction, citations checked by code, permissions, testing | shipped | standard | R48 |
 | `reporting-copy` | `data` | A second copy of a cloud ERP's data for reports: ways out, licenses, key paging, deletes, checked loads, data age, snapshots, the store, and who reads pay | shipped | standard | R52 |
-| `data-intake` | `data` | Reading people's spreadsheets, CSV files, PDFs and web pages safely: checks, quarantine, loading twice, matching records | planned | standard | R74 |
-| `small-data-statistics` | `data` | Telling a real change from luck with small samples, process behavior charts, and defining a measure | planned | standard | R75 |
+| `data-intake` | `data` | Taking in CSV, Excel, PDF and web data other people made: checked, held, loaded once, undone | shipped | standard | R74 |
+| `small-data-statistics` | `data` | Telling a real change from luck with small samples, process behavior charts, and defining a measure | shipped | standard | R75 |
 | `commits-and-pull-requests` | `git-workflows` | Commit grammar and messages, trailers, the author's address, branch names, pull requests and review comments | shipped | core | R08, R08b |
 | `commit-signing` | `git-workflows` | SSH and GPG signatures, GitHub's badge, bots, requiring signatures | shipped | core | R08b |
 | `branches-and-merging` | `git-workflows` | Branching models, protecting the default branch, merge strategies | shipped | core | R08, R08b |
@@ -221,7 +212,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `windows-and-linux` | `coding` | One program or script for Windows 11 and Linux, at home and at work: names and paths, folders, line endings, secret stores, scheduled runs, editions, rights and licenses | shipped | core | own practice |
 | `architecture-and-design` | `architecture` | Principles, boundaries, decision records, diagrams, planning, refactoring | shipped | standard | R19, R19b |
 | `tool-families` | `architecture` | Several programs of one organization: a map of who owns which fact, feeds between them, one look, shared code or not, starting and lining up tools | shipped | standard | none: built from primary sources and the owner's own tools |
-| `from-request-to-tool` | `architecture` | From a request or an old spreadsheet to a small first version: finding the rules, sizing, proving the numbers match, changing over | planned | standard | R73 |
+| `from-request-to-tool` | `architecture` | From a request or an old spreadsheet to a small tool in use: hidden rules, build or not, estimates, a first version, matching old and new numbers, switching over | shipped | standard | R73 |
 | `human-factors` | `human-factors` | The habits, notions and mindsets common to people that look odd or wasteful from outside but serve a purpose: what each is for, how to spot one before a design, an automation or an optimization removes it, and how to design with it. Loaded only by the few agents that design or change what people do; it never bends a factual finding | shipped | standard | R23, R23b, R23c |
 | `studying-work` | `human-factors` | Finding what a step is for: watching and interviewing people at their work, goals and plans, how deep to go, and the traps that bend a study | shipped | standard | R23b, R23c, R23d |
 | `cognitive-task-analysis` | `human-factors` | Finding the judgment and cues behind expert work: the Critical Decision Method, ACTA, what each produces and costs, and when it beats task analysis or a visit | shipped | standard | R23c, R23d |
@@ -270,7 +261,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `windows-desktop-apps` | `coding` | Windows desktop programs: toolkits, DPI, dark mode, data folders, single instance, notifications, crashes | shipped | standard | R41 |
 | `windows-app-shipping` | `coding` | Windows desktop programs: freezing and publishing, signing, installers, updates, download warnings | shipped | standard | R41 |
 | `linux-app-shipping` | `coding` | Shipping a desktop program on Linux: AppImage, Flatpak or a distribution package, menus and icons, updates, signing, and programs that call a tool inside a container | shipped | standard | R65, R78 |
-| `python-web-apps` | `coding` | Building a small in-house web app in Python: layout, data, scheduled work, sign-in, tests and upkeep | planned | standard | R69 |
+| `python-web-apps` | `coding` | Small in-house web apps in Python: framework, SQLite and migrations, forms, two savers, jobs that survive a restart, sign-in, tests | shipped | standard | R69 |
 | `qt-desktop-apps` | `coding` | Desktop programs with PySide6: threads, outside tools, clean closing, models and views, crashes, testing and shipping | planned | standard | R70 |
 | `powershell-scripts` | `coding` | PowerShell 7 and Windows PowerShell 5.1 | shipped | core | R11, R11b |
 | `powershell-security` | `coding` | PowerShell credentials, `Invoke-Expression`, batch-file arguments, execution policy, signing | shipped | core | R11, R11b |
@@ -314,7 +305,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `machine-data` | `operations` | Reading what shop machines already know: run time, starts, faults and alarms by MTConnect, OPC UA, a controller's files or a sensor, and storing them so the numbers can be trusted | shipped | standard | R62, R62b |
 | `mixed-windows-linux` | `operations` | Windows 11 and Linux side by side: one PC with both, WSL and virtual machines, and sharing files, screens and printers | shipped | standard | R67, R67c |
 | `linux-pcs-at-work` | `operations` | Linux desktops in a company on Active Directory and Microsoft 365: sign-in, control and proof, doing the job, and a trial | planned | standard | R67b |
-| `endpoint-protection-and-response` | `operations` | A company's PCs: EDR and what watches it, an inventory, patching programs Windows Update misses, and the first hours of a break-in | planned | standard | R79 |
+| `endpoint-protection-and-response` | `operations` | A company's PCs: EDR and who watches it, a list of PCs, patching what Windows Update misses, and the first hours of a break-in | shipped | standard | R79 |
 | `home-server-and-network` | `operations` | A home router, storage and self-hosted services, with backups and a way in from outside | planned | on request | R80 |
 | `staying-up` | `operations` | Outage sheets, a second internet line and its failover test, UPS and shutdown, generators, a cloud vendor's outage and its credits, testing the plan, security questionnaires | shipped | core | R53 |
 | `business-phones` | `operations` | 911 duties by role, locations for desk, wireless and remote phones, Teams and its survivable mode, copper retirement, porting, and fire alarm, elevator and burglar alarm lines | shipped | core | R53 |
@@ -354,11 +345,11 @@ Grouped by subject; the Skill column is each module's one home.
 | `machine-upkeep` | `manufacturing` | Finding faults that come and go, proving a fix by counted starts, plasma table grounding and noise, maintenance by hours, spares and records | shipped | standard | R47 |
 | `machine-safety` | `manufacturing` | Guarding by machine type, lockout, electrical approval and CE marks, noise, hexavalent chromium, hydrogen over water tables, who to call | shipped | standard | R46 |
 | `buying-machines` | `manufacturing` | Buying new or used shop machines: order terms, power, fault current, floor and air, factory and floor acceptance, payment held back | shipped | standard | R46 |
-| `work-instructions` | `manufacturing` | Work instructions and training people follow: detail, pictures, languages, teaching from them, and keeping them true | planned | standard | R71 |
-| `stock-and-material-planning` | `manufacturing` | Trusted stock counts, plate remnants with their heat numbers, and planning what to buy | planned | standard | R72 |
-| `shop-safety-program` | `manufacturing` | Safety beyond the machine: cranes, slings and forklifts, hot work and fire, chemicals, electricity, air, and OSHA records | planned | standard | R82 |
-| `everyday-process-settings` | `manufacturing` | Starting settings for MIG on carbon steel and stainless, laser, waterjet, drilling, milling and turning, and the test piece that proves them | planned | standard | R83 |
-| `quoting-and-selling` | `manufacturing` | Building a price, what a quote must say, tariffs, export control and sales tax, freight and packing | planned | standard | R84 |
+| `work-instructions` | `manufacturing` | Work instructions and training people follow: detail, pictures, languages, teaching from them, and keeping them true | shipped | standard | R71 |
+| `stock-and-material-planning` | `manufacturing` | Trusted stock counts, plate remnants with their heat numbers, and planning what to buy | shipped | standard | R72 |
+| `shop-safety-program` | `manufacturing` | Safety beyond the machine: cranes, slings and forklifts, hot work and fire, chemicals, electricity, air, and OSHA records | shipped | standard | R82 |
+| `everyday-process-settings` | `manufacturing` | Starting settings for MIG on carbon steel and stainless, laser, waterjet, drilling, milling and turning, and the test piece that proves them | shipped | standard | R83 |
+| `quoting-and-selling` | `manufacturing` | Building a price, what a quote must say, tariffs, export control and sales tax, freight and packing | shipped | standard | R84 |
 | `linux` | `operations` | Administration and troubleshooting across distributions | shipped | standard | R15 |
 | `networking-security` | `operations` | Firewalls, segmentation, IDS, VPN, Wi-Fi, DNS | shipped | standard | R15 |
 | `docker-containers` | `operations` | Dockerfiles, Compose, hardening, registries | shipped | standard | R15 |

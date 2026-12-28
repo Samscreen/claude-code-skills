@@ -1,12 +1,12 @@
 # RESEARCH RUN R77: Building an MCP server so any AI tool can reach a company's own system safely
 
-For the repository Samscreen/claude-code-skills · Prompt version 2 · Written 28 December 2026
+For the repository Samscreen/claude-code-skills · Prompt version 3 · Written 28 December 2026, updated 28 December 2026
 
 ## Who this is for
 
 A public repository that other code repositories are set up, audited and kept current against. It holds Agent Skills, an open format that Claude, Codex, GitHub Copilot, Cursor, Gemini CLI and others read: Markdown guidance plus small scripts. Professionals in each field will judge it, so it must be current, precise and sourced. It was written on 28 December 2026: if you run it later, use the day you run it as today.
 
-It informs a new module, `mcp-servers`, on writing, testing, running and securing servers for the Model Context Protocol. The skills already hold treating an outside MCP server as code you run, prompt injection, where each AI tool keeps its MCP settings, REST and OAuth, SQL Server and a reporting copy of an ERP, and hosting an internal tool on Windows. None says how to build a server.
+It informs a new module, `mcp-servers`, on writing, testing, running and securing servers for the Model Context Protocol. The skills already hold treating an outside MCP server as code you run, prompt injection, where each AI tool keeps its MCP settings, REST and OAuth, SQL Server and a reporting copy of an ERP, taking in other people's files, building a small web app in Python, and hosting an internal tool on Windows. None says how to build a server.
 
 The reader is one person who builds and looks after software for a small company, usually with an AI coding agent, who wants several AI tools to look things up in a database, an ERP or a folder of documents, read-only first. They work on two kinds of PC: their own at home, where they're the administrator, and a company's, where IT controls accounts, updates and what may run. Some run Windows 11 and some run Linux (Fedora or an immutable relative such as Bazzite, Ubuntu, Debian and Arch).
 
@@ -21,7 +21,7 @@ The reader is one person who builds and looks after software for a small company
 7. **Any AI tool.** Where an answer involves an AI assistant or coding agent, give what holds for all of them first, then the differences for Claude, ChatGPT and Codex, Gemini, GitHub Copilot, Cursor, and models run on one's own PC. Don't answer for one vendor alone, and don't present one product's feature as if every tool had it.
 8. Studies: give what was measured, the sample, the effect size, the year, and whether anyone has repeated it. Link the paper or its abstract page, not an article about it.
 9. For each source, name its license and say whether an Apache-2.0 repository may quote it briefly, paraphrase it or adapt its code, and with what attribution.
-10. Open every page you cite and copy the quote from the page itself, never from a search result's summary. In our last eight runs, of 218 checked claims 30 were wrong in whole or part and 28 more couldn't be used, mostly versions, dates, and "not found" for things that exist.
+10. Open every page you cite and copy the quote from the page itself, never from a search result's summary. In our last eighteen runs, of 480 checked claims 71 were wrong in whole or part and 61 more couldn't be used, mostly versions, dates, rates, and "not found" for things that exist.
 11. Give a price, a limit or a speed only with its date, its plan or hardware, and what it was measured against. Label a vendor's own figures "vendor".
 12. Depth over breadth. There are only four questions, so one run can finish them: answer each one fully before starting the next, and list what you didn't reach under "Not covered". Keep the facts table to the 40 facts that matter most, and leave out a version number that changes no advice. A quote you didn't copy from the opened page doesn't count as a source: open the page, or put the claim under "Not found".
 13. Prefer a source that opens for anyone, with no sign-in and no script needed to show its text: a session opens every link again. Where GitHub holds the page's source, give its `raw.githubusercontent.com` link. List each page that refused you, with what you hoped to find there, under "Not found".

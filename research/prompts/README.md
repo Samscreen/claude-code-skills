@@ -1,8 +1,8 @@
 # Research runs
 
 One file for each prompt. Each links its filed result in the Result column once it's checked and
-filed, and that column is blank until then. Waiting to be run on 2026-12-28: R62b, R67b, R67c and
-R69 to R84. Each file is the whole prompt: paste all of it into a new claude.ai chat with Research
+filed, and that column is blank until then. Waiting to be run on 2026-12-28: R62b, R67b, R67c, R70,
+R76 to R78, R80, R81 and R85. Each file is the whole prompt: paste all of it into a new claude.ai chat with Research
 turned on (or Web search, if Research isn't offered).
 
 How to save a report and send it back is in [Taking in a result](../README.md#taking-in-a-result).
@@ -106,22 +106,23 @@ How to save a report and send it back is in [Taking in a result](../README.md#ta
 | R67b | 1 | [R67b-linux-pcs-at-work.md](R67b-linux-pcs-at-work.md) | Linux PCs in a company that runs on Microsoft, and doing the job on them: R67's questions 4 and 5 | linux-pcs-at-work | |
 | R67c | 1 | [R67c-one-set-of-habits-on-two-systems.md](R67c-one-set-of-habits-on-two-systems.md) | One set of habits on Windows 11 and Linux, and what R67's first run left open | mixed-windows-linux | |
 | R68 | 1 | [R68-one-set-of-skills-for-every-ai-tool.md](R68-one-set-of-skills-for-every-ai-tool.md) | One set of skills and rules for every AI tool | skills-across-tools, agent-context-files | [2026-12-27](../runs/2026-12-27-R68-one-set-of-skills-for-every-ai-tool.md) |
-| R69 | 1 | [R69-small-web-apps-in-python.md](R69-small-web-apps-in-python.md) | Building a small web app in Python that one person can look after | python-web-apps | |
+| R69 | 1 | [R69-small-web-apps-in-python.md](R69-small-web-apps-in-python.md) | Building a small web app in Python that one person can look after | python-web-apps | [2026-12-28](../runs/2026-12-28-R69-small-web-apps-in-python.md) |
 | R70 | 1 | [R70-desktop-apps-with-qt-for-python.md](R70-desktop-apps-with-qt-for-python.md) | Desktop programs with Qt for Python | qt-desktop-apps | |
-| R71 | 1 | [R71-work-instructions-people-follow.md](R71-work-instructions-people-follow.md) | Work instructions, and training from them | work-instructions | |
-| R72 | 1 | [R72-stock-remnants-and-material-planning.md](R72-stock-remnants-and-material-planning.md) | Stock, plate remnants and planning what to buy | stock-and-material-planning | |
-| R73 | 2 | [R73-from-a-spreadsheet-to-a-real-tool.md](R73-from-a-spreadsheet-to-a-real-tool.md) | From a request or a spreadsheet to a working tool | from-request-to-tool | |
-| R74 | 2 | [R74-taking-in-messy-files-and-pages.md](R74-taking-in-messy-files-and-pages.md) | Taking in data from people's files, PDFs and web pages | data-intake | |
-| R75 | 2 | [R75-numbers-from-small-samples.md](R75-numbers-from-small-samples.md) | Trusting numbers from small samples | small-data-statistics | |
+| R71 | 1 | [R71-work-instructions-people-follow.md](R71-work-instructions-people-follow.md) | Work instructions, and training from them | work-instructions | [2026-12-28](../runs/2026-12-28-R71-work-instructions-people-follow.md) |
+| R72 | 1 | [R72-stock-remnants-and-material-planning.md](R72-stock-remnants-and-material-planning.md) | Stock, plate remnants and planning what to buy | stock-and-material-planning | [2026-12-28](../runs/2026-12-28-R72-stock-remnants-and-material-planning.md) |
+| R73 | 2 | [R73-from-a-spreadsheet-to-a-real-tool.md](R73-from-a-spreadsheet-to-a-real-tool.md) | From a request or a spreadsheet to a working tool | from-request-to-tool | [2026-12-28](../runs/2026-12-28-R73-from-a-spreadsheet-to-a-real-tool.md) |
+| R74 | 2 | [R74-taking-in-messy-files-and-pages.md](R74-taking-in-messy-files-and-pages.md) | Taking in data from people's files, PDFs and web pages | data-intake | [2026-12-28](../runs/2026-12-28-R74-taking-in-messy-files-and-pages.md) |
+| R75 | 2 | [R75-numbers-from-small-samples.md](R75-numbers-from-small-samples.md) | Trusting numbers from small samples | small-data-statistics | [2026-12-28](../runs/2026-12-28-R75-numbers-from-small-samples.md) |
 | R76 | 1 | [R76-testing-features-that-use-ai.md](R76-testing-features-that-use-ai.md) | Testing a program that uses an AI model | testing-ai-features | |
 | R77 | 2 | [R77-building-mcp-servers.md](R77-building-mcp-servers.md) | Building an MCP server any AI tool can use safely | mcp-servers | |
 | R78 | 3 | [R78-what-the-last-batch-left-out.md](R78-what-the-last-batch-left-out.md) | What R61, R63, R64 and R65 left out: Linux packages, app approvals, IIS under load, three model bills | linux-app-shipping, microsoft-365-automation, load-testing, ai-running-costs | |
-| R79 | 2 | [R79-protecting-company-pcs-and-the-first-day.md](R79-protecting-company-pcs-and-the-first-day.md) | Protecting a small company's PCs, and the first day after a break-in | endpoint-protection-and-response | |
+| R79 | 2 | [R79-protecting-company-pcs-and-the-first-day.md](R79-protecting-company-pcs-and-the-first-day.md) | Protecting a small company's PCs, and the first day after a break-in | endpoint-protection-and-response | [2026-12-28](../runs/2026-12-28-R79-protecting-company-pcs-and-the-first-day.md) |
 | R80 | 3 | [R80-home-network-and-self-hosting.md](R80-home-network-and-self-hosting.md) | A home network, storage and self-hosted services | home-server-and-network | |
 | R81 | 3 | [R81-public-pages-that-represent-a-company.md](R81-public-pages-that-represent-a-company.md) | A manufacturer's website and product sheets | public-company-pages | |
-| R82 | 1 | [R82-shop-safety-beyond-the-machine.md](R82-shop-safety-beyond-the-machine.md) | Shop safety beyond the machine: lifting, hot work, chemicals, power and records | shop-safety-program | |
-| R83 | 2 | [R83-settings-for-everyday-welding-and-machining.md](R83-settings-for-everyday-welding-and-machining.md) | Starting settings for everyday welding, laser, waterjet and machining | everyday-process-settings | |
-| R84 | 2 | [R84-pricing-selling-and-shipping-metalwork.md](R84-pricing-selling-and-shipping-metalwork.md) | Pricing, selling and shipping made-to-order metalwork | quoting-and-selling | |
+| R82 | 1 | [R82-shop-safety-beyond-the-machine.md](R82-shop-safety-beyond-the-machine.md) | Shop safety beyond the machine: lifting, hot work, chemicals, power and records | shop-safety-program | [2026-12-28](../runs/2026-12-28-R82-shop-safety-beyond-the-machine.md) |
+| R83 | 2 | [R83-settings-for-everyday-welding-and-machining.md](R83-settings-for-everyday-welding-and-machining.md) | Starting settings for everyday welding, laser, waterjet and machining | everyday-process-settings | [2026-12-28](../runs/2026-12-28-R83-settings-for-everyday-welding-and-machining.md) |
+| R84 | 2 | [R84-pricing-selling-and-shipping-metalwork.md](R84-pricing-selling-and-shipping-metalwork.md) | Pricing, selling and shipping made-to-order metalwork | quoting-and-selling | [2026-12-28](../runs/2026-12-28-R84-pricing-selling-and-shipping-metalwork.md) |
+| R85 | 1 | [R85-holes-threads-milling-and-flux-core.md](R85-holes-threads-milling-and-flux-core.md) | Drilling, tapping, milling and flux-core settings, and what a laser hour costs | everyday-process-settings | |
 
 R33 to R40, on fabrication, plate, wire and welding, were researched without a prompt here. So were
 four topics from the building session, before these prompts. Their results are filed with the rest:

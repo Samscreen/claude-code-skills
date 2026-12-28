@@ -1,6 +1,6 @@
 ---
 name: coding
-description: "Code in Python, TypeScript, HTML/CSS, C#, PowerShell, Bash, C, Go, Rust, PHP, Ruby, VBA, COBOL; errors, logging, shipping, time zones, locales. Read it before writing, reviewing or debugging code, and before any code question, even a quick one."
+description: "Code in Python, TypeScript, HTML/CSS, C#, PowerShell, Bash, C, Go, Rust, PHP, Ruby, VBA, COBOL; web apps, errors, logging, shipping, time zones. Read it before writing, reviewing or debugging code, and before any code question, even a quick one."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-28"
@@ -79,6 +79,7 @@ well.
 | [`python-security`](references/python-security.md) | Python code that takes outside input: `subprocess` and shells, `eval`, `pickle` and `yaml.load`, SQL placeholders, archive extraction, temporary files, confining paths, `assert`, `secrets` |
 | [`python-versions`](references/python-versions.md) | Moving to a newer Python, and what 3.15 added: `lazy import`, `frozendict`, `sentinel`, closed `TypedDict`, the profilers, and which of ty, mypy, Pyrefly, pyright and Ruff know them |
 | [`python-packaging`](references/python-packaging.md) | Building and publishing a Python library or tool: `uv_build`, hatchling or setuptools, license fields, dependency groups, and publishing to PyPI from CI with no stored token |
+| [`python-web-apps`](references/python-web-apps.md) | A small in-house web app: Flask, FastAPI or Django, SQLite and changing its tables, forms that keep what was typed, two people saving, jobs that survive a restart, sign-in, tests |
 | [`python-http-clients`](references/python-http-clients.md) | Calling an HTTP service from Python: requests, httpx, httpx2, urllib3 or `urllib.request`, time limits that work, capping a download, a company's root certificate, and what a redirect passes on |
 | [`javascript-coding`](references/javascript-coding.md) | TypeScript and JavaScript on Node.js: `tsconfig`, ES modules, Node versions and built-ins that replace packages, type stripping, Temporal and `using`, promise mistakes, lint setup |
 | [`javascript-security`](references/javascript-security.md) | Untrusted input in Node.js: `eval`, `exec` and `shell: true`, prototype pollution, path traversal, ReDoS, SQL placeholders, Node's permission model, hidden characters |
@@ -86,11 +87,11 @@ well.
 | [`web-security`](references/web-security.md) | Browser-side security: untrusted data in pages, attributes and URLs, `innerHTML` against `setHTML()` and DOMPurify, Trusted Types, Content Security Policy, Subresource Integrity, and `noopener` |
 | [`http-headers-and-cookies`](references/http-headers-and-cookies.md) | Response headers and cookies: HSTS, `nosniff`, COOP, CORP, Referrer-Policy, framing, `no-store`, `SameSite`, `__Host-`, CORS |
 | [`web-platform-features`](references/web-platform-features.md) | Browser features that replace a library: popover, `<dialog>`, anchor positioning, view transitions, `:has()`, Temporal, import maps; Baseline and fallbacks |
-| [`csharp-coding`](references/csharp-coding.md) | C# on modern .NET: the target framework and its support dates, nullable, central packages, analyzers and `dotnet format`, async and disposal, `HttpClient`, System.Text.Json, NativeAOT, trimming and P/Invoke |
+| [`csharp-coding`](references/csharp-coding.md) | C# on modern .NET: the target framework and its support dates, nullable, central packages, analyzers, async and disposal, `HttpClient`, System.Text.Json, NativeAOT and P/Invoke |
 | [`csharp-security`](references/csharp-security.md) | C# handling outside data: `BinaryFormatter` and `TypeNameHandling`, SQL parameters, processes without a shell, paths from input, DLL search paths, security analyzers |
 | [`windows-desktop-apps`](references/windows-desktop-apps.md) | How a Windows desktop program behaves, in C# or Python: WinForms, WPF, WinUI 3, Avalonia or Qt, high DPI, dark mode, where settings and logs live, one copy at a time, notifications, crashes |
 | [`windows-app-shipping`](references/windows-app-shipping.md) | Making a Windows program installable: PyInstaller, Nuitka, .NET single file, code signing, SmartScreen and antivirus warnings, Inno Setup, WiX, MSIX, Velopack, updates |
-| [`linux-app-shipping`](references/linux-app-shipping.md) | Giving people a Linux desktop program: Flatpak and Flathub's rules, its AI rule too, your own repository, AppImage and FUSE, `.deb`, `.rpm`, Snap, desktop files and AppStream, a generic icon on Wayland, updates, signing, codecs, udev rules, calling a tool on the host or in a container |
+| [`linux-app-shipping`](references/linux-app-shipping.md) | Giving people a Linux desktop program: Flatpak and Flathub's rules, AppImage and FUSE, `.deb`, `.rpm`, Snap, desktop files, a generic icon on Wayland, updates, signing, codecs, udev rules, calling a host tool |
 | [`powershell-scripts`](references/powershell-scripts.md) | PowerShell 7 or Windows PowerShell 5.1 and writing for both: encoding, advanced functions, `-WhatIf`, exit codes, strict mode, prompts in jobs, modules, PSScriptAnalyzer, Pester 6 |
 | [`powershell-security`](references/powershell-security.md) | PowerShell credentials and untrusted input: SecretManagement, plain-text passwords, `Invoke-Expression`, arguments to batch files, `-LiteralPath`, execution policy, signing |
 | [`bash-coding`](references/bash-coding.md) | Bash and POSIX `sh`: `set -euo pipefail` and its traps, quoting, globs, arrays, reading lines and file names, `mktemp` and cleanup, macOS and dash, ShellCheck, shfmt, bats |
@@ -108,7 +109,7 @@ well.
 | [`types`](references/types.md) | Adding types to untyped code behind a ratchet, whether types prevent bugs, strict modes, escape hatches such as any and casts and counting them, and parsing outside data at the boundary |
 | [`input-handling`](references/input-handling.md) | Validating input at the trust boundary, allow-lists, parsing into types, canonicalizing paths, Unicode and URLs, size limits, and encoding output for HTML, SQL, shells, logs, terminals and CSV |
 | [`configuration`](references/configuration.md) | How a program takes its settings: precedence, one name per setting, validation at startup, typed config, environment variables, secrets from a store, feature flags |
-| [`windows-and-linux`](references/windows-and-linux.md) | One program or script for Windows 11 and Linux, or for a home PC and a company's: names and paths, per-user folders, line endings, secret stores, scheduled runs, editions, no administrator rights, personal-use licenses |
+| [`windows-and-linux`](references/windows-and-linux.md) | One program or script for Windows 11 and Linux, or for a home PC and a company's: paths, per-user folders, line endings, secret stores, scheduled runs, no administrator rights, personal-use licenses |
 | [`config-formats`](references/config-formats.md) | YAML, JSON, TOML and XML: choosing a format, YAML's implicit types and safe loading, duplicate keys, large JSON numbers, schemas in CI, TOML versions, and parsing untrusted XML safely |
 | [`error-handling`](references/error-handling.md) | What to catch and where, "not found" against "couldn't look", exit codes and a child's exit status, causes in each language, retries with backoff, and timeouts |
 | [`slow-dependencies`](references/slow-dependencies.md) | One slow or failing service taking a program down: deadlines, bulkheads that reject, load shedding and circuit breakers |

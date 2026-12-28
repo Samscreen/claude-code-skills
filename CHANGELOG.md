@@ -6,6 +6,33 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.95] - 2026-12-28
+
+### Added
+
+- `manufacturing`: `work-instructions` (instructions and training people follow),
+  `stock-and-material-planning` (counts that match the floor, plate remnants, what to buy),
+  `shop-safety-program` (what US law asks of a small shop beyond the machine), `quoting-and-selling`
+  (what a job costs, quotes, tariffs, sales tax, shipping) and `everyday-process-settings` (starting
+  settings for MIG, laser, waterjet, drilling, milling and turning).
+- `data`: `data-intake`, with a tested loader that holds bad rows instead of dropping them, and
+  `small-data-statistics`, on telling a real change from luck with 10 to 1,000 records.
+- `coding`: `python-web-apps`, a small in-house web app one person can look after, with tested code
+  for the data, the forms and work that survives a restart.
+- `architecture`: `from-request-to-tool`, from a request or an old spreadsheet to a tool in use,
+  with scripts that list what a workbook hides and prove that old and new numbers match.
+- `operations`: `endpoint-protection-and-response`, on who watches a company's PCs, patching by
+  risk, and the first hours of a break-in.
+
+### Changed
+
+- `manufacturing`: `buying-machines` says that import duty can change between the order and the
+  arrival.
+- `operations`: `backup-and-recovery` says that Defender lifts a PC's isolation by itself after
+  seven days.
+- `architecture` and `visual-design`: a date people retype into another program shows both forms,
+  `Fri Jan 8, 2027 (1/08/27)`.
+
 ## [0.1.94] - 2026-12-28
 
 ### Added

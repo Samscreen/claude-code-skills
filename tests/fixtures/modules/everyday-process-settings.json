@@ -1,0 +1,12 @@
+[
+  {"query": "What wire speed and volts should I start with for MIG on 10 gauge mild steel, .035 wire and 75/25 gas?", "should_trigger": true},
+  {"query": "My MIG beads on 1/4 inch plate look fine but the bracket popped off clean. What was wrong with the settings?", "should_trigger": true},
+  {"query": "How fast do I run a 1/2 inch cobalt drill in 304 stainless, and why does it stop cutting halfway?", "should_trigger": true},
+  {"query": "Give me starting rpm and feed for a 1/2 inch four-flute carbide end mill in 4140", "should_trigger": true},
+  {"query": "We're sending parts out for laser cutting and then powder coating. What should I tell the cutter about gas and hole sizes?", "should_trigger": true},
+  {"query": "What do I start with on the lathe for a 2 inch 1018 bar with a carbide insert, and how do I tell from the insert if it's wrong?", "should_trigger": true},
+  {"query": "What amps, tip and speed should the plasma table use on 3/8 AR400?", "should_trigger": false, "note": "belongs to cutting-process-settings"},
+  {"query": "Do I need a WPS and preheat to weld 1 inch A572 to D1.1?", "should_trigger": false, "note": "belongs to welding-procedures"},
+  {"query": "How do I TIG 0.080 inch wire to a 16 gauge frame without melting it?", "should_trigger": false, "note": "belongs to wire-welding"},
+  {"query": "Should I drill, punch or plasma cut 1/2 inch holes in 3/4 inch AR500?", "should_trigger": false, "note": "belongs to plate-cutting-and-machining"}
+]

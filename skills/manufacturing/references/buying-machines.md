@@ -49,6 +49,10 @@ exclude every line.
   for quotes. Fixing it afterwards can mean a new panel.
 - **An imported machine** may need a transformer: one press brake sold in the European version runs
   on 380 V (fact `buy-380`).
+- **Import duty can move between order and arrival.** In October 2026 the President found that
+  imported industrial machinery threatens national security and ordered talks, with a report due by
+  late April 2027 (fact `buy-duty`). It set no duty then. Write who pays any new one into the order,
+  and see `quoting-and-selling` for the duties in force.
 - **Floor:** use the maker's foundation page. Haas says 6 in of concrete usually serves a small mill
   (fact `buy-mill-floor`), and asks for 8 in under a press brake. Keep off joints and cracks.
 - **Tipping:** press brakes are top- and front-heavy. Guard against tipping until it's anchored
@@ -125,6 +129,7 @@ money held.
 | `buy-380` | A 380 V press brake | [Haas HPB-170-10-CE](https://haascnc.com/pre-install-guide/hpb-170-10-ce) | "Machines use a 3-phase 380V power supply." | 2026-12-26 | 2027-12-26 |
 | `buy-mill-floor` | 6 in often serves | [Haas Mini Mill](https://www.haascnc.com/owners/pre-install-guide/mills-pre-install/minimill-install-guide.html) | "concrete floor in industrial buildings is usually sufficient" | 2026-12-26 | 2027-12-26 |
 | `buy-tip` | Tipping until anchored | [Haas HPB-170-10-CE](https://haascnc.com/pre-install-guide/hpb-170-10-ce) | "Press brakes have a high center of gravity and can become front heavy" | 2026-12-26 | 2027-12-26 |
+| `buy-duty` | Machinery imports, 2026-10-28 | [Proclamation 11077](https://www.govinfo.gov/content/pkg/FR-2026-11-02/html/2026-22385.htm) | "one of these updates within 180 days of the date of this proclamation" | 2026-12-28 | 2027-04-26 |
 | `buy-b554` | Tests are for the contract | [ASME B5.54](https://www.asme.org/codes-standards/find-codes-standards/b5-54-methods-performance-evaluation-computer-numerically-controlled-machining-centers) | "shall be the subject of contractual agreement between the Supplier and the User" | 2026-12-26 | 2027-12-26 |
 
 ## Sources
@@ -135,3 +140,5 @@ money held.
   short-circuit ratings
 - [Haas pre-installation guides](https://www.haascnc.com/owners/pre-install-guide/mills-pre-install/minimill-install-guide.html):
   what a maker's site page looks like
+- [Proclamation 11077](https://www.govinfo.gov/content/pkg/FR-2026-11-02/html/2026-22385.htm), a US
+  government work: imported machinery
