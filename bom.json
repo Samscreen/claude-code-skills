@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:1344611d-fb0b-5fa7-9e10-bdbf8f9aac76",
+  "serialNumber": "urn:uuid:bc650869-c7ad-54b3-afe2-173374b5dc97",
   "version": 1,
   "metadata": {
     "tools": {
@@ -5313,7 +5313,7 @@
           "properties": [
             {
               "name": "claude-code-skills:fact-source",
-              "value": "raw.githubusercontent.com: 37 fact(s)"
+              "value": "raw.githubusercontent.com: 38 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
