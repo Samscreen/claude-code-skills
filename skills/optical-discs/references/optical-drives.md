@@ -86,7 +86,8 @@ power-cycled, so run it last (fact `od-redumper`).
 
 ### Speed and noise
 
-- **A speed request is only a request.** A drive can accept it and change nothing (seen once).
+- **A speed request is only a request.** One drive took requests for 1x, 4x, 24x, 40x and 48x, and read the same track in
+  97 to 101 seconds each time, as it did with none.
 - **Time a read; don't quote the declared speed.** A drive read at 8.6x while declaring 40x, and at
   13.0x while declaring 14x, from the same spot on the disc (seen once).
 - **Equal declared speeds can hide different behavior.** Two quiet modes both declared 40x. One ripped at

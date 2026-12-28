@@ -6,6 +6,15 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-28: a longer run on the example drive goes into `optical-discs`
+
+- **What came:** the owner sent the record of a long test on the drive and damaged disc the module already describes. It was counted
+  here from the ripper's own records, not from the run's summary.
+- **What changed:** C2 is no longer `unknown` in the profile; the speed request has five settings behind it; the
+  12-try figures are kept, with the longer run beside them; and the damaged-disc list says to try a CTDB repair before hours of re-reads.
+- **What it doesn't show:** any other drive or disc, C2 to the exact sample, or a clean track read with C2.
+- **Left out:** the disc's name, checksums, times, the computer, and the program that ran the test. Released as 0.1.85.
+
 ## 2026-12-27 — R61 to R68 taken in: seven new modules, and two brought up to date
 
 - **Asked, by the owner (2026-12-27):** the eight results, attached. Of R67: "is needing to be split into 2 rounds, i am running 1

@@ -56,7 +56,7 @@ played through it, and it read them right and masked the serial.
 | Does its speed change later? | The baseline with `--watch 5`, right after loading | Any | The table: a few seconds can't show it |
 | What's its read offset? | Look it up, then rip a disc that's in AccurateRip | Popular audio CD | Every track matches (`audio-cd-ripping`) |
 | Does it cache audio? | `cd-paranoia -d /dev/sr0 -A` | Clean audio CD | Its verdict |
-| Are its C2 pointers right? | Rip a clean copy, then the damaged one, and compare | Two copies, or one marked after the first rip | Wrong samples flagged, right ones not |
+| Are its C2 pointers right? | Rip a clean copy, then the damaged one, and compare; or rip one damaged track many times | Two copies, or a damaged disc AccurateRip knows | Wrong samples flagged, right ones not |
 | Does it obey a speed request? | Time a read, ask for a slow speed, time it again | Any | The timing changes |
 | Does a setting do anything? | `drive-study`: an unsaved change, a reload, a comparison | Any | Timing or sound changes, after a reload |
 | Which speed reads a damaged disc right? | Rip the same bad track several times in each mode, reloading between sets, in mixed order | A damaged disc AccurateRip knows | One mode matches more often, for that disc |

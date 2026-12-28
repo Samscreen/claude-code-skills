@@ -76,7 +76,7 @@ Work down the list, and stop at the first verified rip:
 6. **Use a program that keeps the good samples between passes:** `riprip`, or `redumper disc
    --retries=100` and then `redumper refine`.
 7. **Repair from CTDB,** if the damage is small: at best one patch of half a second, or a second on popular
-   discs, and at worst only four scattered sectors. It needs every track (fact `ac-repair`). Avoid a repair against a count of 1 (fact `ac-repair1`), and check
+   discs, and at worst only four scattered sectors. **Try it before hours of re-reads,** on a copy. It needs every track (fact `ac-repair`). Avoid a repair against a count of 1 (fact `ac-repair1`), and check
    AccurateRip afterwards.
 
 **Seen once: 24 rips of two damaged tracks, on one disc and one drive.** Twelve were made in each of
@@ -88,15 +88,23 @@ the drive's two speed modes, reloading the disc for each set of four, and checke
 | B | 12 of 12 right | 0 of 12 right |
 
 - **Neither speed was the safe one.** Each mode got right a track the other got wrong.
-- **The errors repeated.** The slower mode gave one wrong checksum for track A 6 times in 12. A
-  majority vote over all 24 reads would have kept wrong data, and stopping at two that agree would have
-  kept a wrong copy in 8 of 12 tries.
+- **The errors repeated.** The slower mode gave one wrong checksum for track A 6 times in 12. Stopping
+  at two that agree would have kept a wrong copy in 8 of 12 tries.
 - **A right copy hid in wrong ones.** One mix of track A's slower reads, second by second, matched the
   database. `drive-study` has the script that finds where reads differ.
 - **Nothing warned of them.** All 33 wrong reads ended with "no error reported", and cyanrip's repair
-  counts looked the same on right and wrong ones. C2 wasn't asked for.
+  counts looked the same on right and wrong ones.
 - **All the damage sat in five separate seconds.** A checksum for each second of audio, not only each
   track, shows where to aim the next read, or whether a CTDB repair could cover it.
+
+**A longer run, same drive and disc, in its faster state only:**
+
+- **Twelve tries misled.** Track A came right in about 6 reads of 10, track B once in over 120.
+- **Re-reads cost hours, a repair seconds.** Rips read track B up to 15 more times, 21 minutes each, and
+  one of seven found a right copy. CTDB repaired it in under half a minute, to the
+  checksum the slower mode reads. When re-reads repeat the same wrong answers, repair or change the mode.
+- **C2 showed where, not whether.** Every wrong read that asked for C2 was flagged, but so were 10 of 11 right
+  ones. Each flag fell in or beside a second known to read wrong.
 
 **Read the log for what was given up.** In cyanrip, `READERR` means samples it couldn't recover were
 written as zeroes (fact `ac-readerr`): a short silence in the file. A track with one isn't a finished rip.

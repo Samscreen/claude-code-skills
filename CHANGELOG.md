@@ -6,6 +6,13 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.85] - 2026-12-28
+
+### Changed
+
+- `optical-discs`: a longer run on the example drive. C2 flags showed where a disc was damaged, but not whether a copy was wrong; the
+  drive ignored speed requests from 1x to 48x; and a CTDB repair fixed in seconds what hours of re-reads couldn't.
+
 ## [0.1.84] - 2026-12-27
 
 ### Added

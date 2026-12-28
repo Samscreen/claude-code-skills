@@ -8,7 +8,8 @@ cache can be switched off	no	reported	the drive itself, mode page 08's changeabl
 C2 pointers, feature 001E	yes	reported	the drive itself	-	2	
 C2 pointers, mode page 2A	no	reported	the drive itself	-	2	the two disagree
 C2 pointers returned	yes	measured	READ CD with C2 asked for	audio CD	several	the SATA link reset during some of these reads; cause not settled
-C2 pointers are right		unknown			0	test: a damaged disc against a clean copy; the 24 rips below didn't ask for C2
+C2 pointers mark the damaged seconds	yes	measured	cyanrip with C2, against AccurateRip	audio CD, damaged	27	all 16 wrong reads were flagged, and 10 of 11 right ones too, so a flag says where to look, not that a copy is wrong
+C2 pointers are right to the sample		unknown			0	test: a damaged disc against a clean copy, sample by sample
 accurate stream	yes	measured	repeated reads lined up	audio CD	4 of 4	
 read speed, outer edge, disc loaded in quiet mode	8.6x	measured	timed reads	audio CD	7 of 8 loads timed	it declared 40x
 read speed, outer edge, disc loaded in performance or standard	13.0x	measured	timed reads	audio CD	6 loads	it declared 14x
@@ -17,6 +18,8 @@ rip speed, disc loaded in performance	2.9x to 3.2x	measured	cyanrip, paranoia at
 rip speed, disc loaded in quiet, declaring 40x	6.9x and 7.8x	measured	older rips that recorded the mode	audio CD, damaged	2	so a declared 40x covers two behaviors
 quiet mode speeds up some time after a load		unknown			0	test: drive_baseline.py --watch 5, just after a load in each mode
 damaged track A, right by AccurateRip	3 of 12 in performance, 0 of 12 in persistent quiet	measured	cyanrip against AccurateRip	audio CD, damaged	24	the errors sat in four separate seconds
+damaged track A, right in a later, longer run	about 6 in 10	measured	cyanrip against AccurateRip	audio CD, damaged	over 40	loaded at a declared 14x; the 12 above were too few
+damaged track B, right in a later, longer run	1 in over 120	measured	cyanrip; the right copy known from AccurateRip	audio CD, damaged	over 120	loaded at a declared 14x; a CTDB repair took under half a minute
 damaged track B, right by AccurateRip	0 of 12 in performance, 12 of 12 in persistent quiet	measured	cyanrip against AccurateRip	audio CD, damaged	24	the errors sat in one second
 right copy mixed from wrong reads	1 of 16 mixes matched	measured	checksums of each second, against AccurateRip	audio CD, damaged	12	track A in persistent quiet; no whole read was right
 warning when a damaged read was wrong	none	measured	cyanrip's log	audio CD, damaged	33 wrong reads	every one said no error reported; wrong data repeated
@@ -25,7 +28,7 @@ quiet mode set by command	yes	measured	BB with byte 10 set, read back by 3C 01 F
 mode change with the disc in	no change until reload	measured	timed reads	audio CD	several	at 40x, two switches came before a drop to 14x; cause not settled
 unsaved mode after a power cut	lost	measured	read back	-	1	
 saved mode after a power cut		unknown			0	test: save, cut the power, read back
-standard speed request, SET CD SPEED	accepted, no change	measured	asked for 4x and 40x, then timed	audio CD	1 each	a BDR-209M owner found the same: https://blog.geierb.de/quiet-mode-bei-pioneer-bluray-laufwerk-abschalten/
+standard speed request, SET CD SPEED	accepted, no change	measured	asked for 1x, 4x, 24x, 40x and 48x, then timed a whole track	audio CD, damaged	1 to 6 each	a BDR-209M owner found the same: https://blog.geierb.de/quiet-mode-bei-pioneer-bluray-laufwerk-abschalten/
 speed limit, cdvdcontrol --pio-limit	accepted, no effect seen	unknown	timed reads	audio CD	1	it limits CDs to 24x, and nothing here read above 13x
 PureRead	not supported, by the drive's own flag	reported	settings page, byte 9	-	2	Real Time PureRead the same
 overread at the last track	a ripper stalled for many minutes at the lead-out	measured	a rip with overread on	audio CD	2	leave overread off; whether drive or program isn't settled
