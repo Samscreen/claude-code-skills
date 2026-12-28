@@ -1,6 +1,7 @@
 """Characters that show one thing and do another, and text from outside made safe to print."""
 
 import re
+from pathlib import Path
 
 # Characters that render as nothing or reorder the text around them, so what a reviewer sees
 # differs from what an agent reads: zero-width characters and joiners, bidirectional controls
@@ -16,6 +17,26 @@ HIDDEN = re.compile(
 # Control characters a terminal, a log viewer or an issue acts on rather than shows: escape
 # sequences, carriage returns that overwrite a line, and newlines that forge one. A tab is shown.
 CONTROL = re.compile("[\x00-\x08\x0a-\x1f\x7f-\x9f]")
+
+
+def read(path: Path) -> tuple[str, bool] | None:
+    """A file's words, and whether it's UTF-8, or None for a file that isn't text.
+
+    A check that skipped every file UTF-8 can't read would pass a name or an instruction hidden
+    beside one stray byte. So a file with no zero byte is read with its stray bytes replaced, and
+    one that starts with a UTF-16 mark as UTF-16.
+    """
+    data = path.read_bytes()
+    try:
+        return data.decode("utf-8"), True
+    except UnicodeDecodeError:
+        pass
+    if data.startswith((b"\xff\xfe", b"\xfe\xff")):
+        try:
+            return data.decode("utf-16"), False
+        except UnicodeDecodeError:
+            return None
+    return None if b"\0" in data else (data.decode("utf-8", errors="replace"), False)
 
 
 def printable(text: str) -> str:

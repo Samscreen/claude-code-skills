@@ -1,6 +1,6 @@
 # Dependency map
 
-What `claude-code-skills` 0.1.96 is built from, runs on and relies on: the
+What `claude-code-skills` 0.1.97 is built from, runs on and relies on: the
 plugins it ships, the languages it's written in, its runtimes and tools, every package
 at its exact version, the GitHub Actions it pins, the services it uses, and the sources
 its skills' facts cite.
@@ -16,34 +16,34 @@ freshness run and the release workflow both run it.
 
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
-| `standards` | 0.1.96 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.53.1 |
-| `engineering` | 0.1.96 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-28 |
-| `engineering` | 0.1.96 | Apache-2.0 | `architecture` | reviewed 2026-12-28 |
-| `engineering` | 0.1.96 | Apache-2.0 | `business-apps` | reviewed 2026-12-28 |
-| `engineering` | 0.1.96 | Apache-2.0 | `coding` | reviewed 2026-12-28 |
-| `engineering` | 0.1.96 | Apache-2.0 | `performance` | reviewed 2026-12-28 |
-| `engineering` | 0.1.96 | Apache-2.0 | `data` | reviewed 2026-12-28 |
-| `engineering` | 0.1.96 | Apache-2.0 | `git-workflows` | reviewed 2026-12-28 |
-| `engineering` | 0.1.96 | Apache-2.0 | `house-style` | reviewed 2026-12-28 |
-| `engineering` | 0.1.96 | Apache-2.0 | `human-factors` | reviewed 2026-12-28 |
-| `engineering` | 0.1.96 | Apache-2.0 | `manufacturing` | reviewed 2026-12-28 |
-| `engineering` | 0.1.96 | Apache-2.0 | `operations` | reviewed 2026-12-28 |
-| `engineering` | 0.1.96 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-28 |
-| `engineering` | 0.1.96 | Apache-2.0 | `research-and-decisions` | reviewed 2026-12-28 |
-| `engineering` | 0.1.96 | Apache-2.0 | `security` | reviewed 2026-12-28 |
-| `engineering` | 0.1.96 | Apache-2.0 | `testing` | reviewed 2026-12-28 |
-| `engineering` | 0.1.96 | Apache-2.0 | `user-experience` | reviewed 2026-12-28 |
-| `engineering` | 0.1.96 | Apache-2.0 | `visual-design` | reviewed 2026-12-28 |
-| `personal` | 0.1.96 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
-| `personal` | 0.1.96 | Apache-2.0 | `optical-discs` | reviewed 2026-12-28 |
+| `standards` | 0.1.97 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.53.1 |
+| `engineering` | 0.1.97 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-28 |
+| `engineering` | 0.1.97 | Apache-2.0 | `architecture` | reviewed 2026-12-28 |
+| `engineering` | 0.1.97 | Apache-2.0 | `business-apps` | reviewed 2026-12-28 |
+| `engineering` | 0.1.97 | Apache-2.0 | `coding` | reviewed 2026-12-28 |
+| `engineering` | 0.1.97 | Apache-2.0 | `performance` | reviewed 2026-12-28 |
+| `engineering` | 0.1.97 | Apache-2.0 | `data` | reviewed 2026-12-28 |
+| `engineering` | 0.1.97 | Apache-2.0 | `git-workflows` | reviewed 2026-12-28 |
+| `engineering` | 0.1.97 | Apache-2.0 | `house-style` | reviewed 2026-12-28 |
+| `engineering` | 0.1.97 | Apache-2.0 | `human-factors` | reviewed 2026-12-28 |
+| `engineering` | 0.1.97 | Apache-2.0 | `manufacturing` | reviewed 2026-12-28 |
+| `engineering` | 0.1.97 | Apache-2.0 | `operations` | reviewed 2026-12-28 |
+| `engineering` | 0.1.97 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-28 |
+| `engineering` | 0.1.97 | Apache-2.0 | `research-and-decisions` | reviewed 2026-12-28 |
+| `engineering` | 0.1.97 | Apache-2.0 | `security` | reviewed 2026-12-28 |
+| `engineering` | 0.1.97 | Apache-2.0 | `testing` | reviewed 2026-12-28 |
+| `engineering` | 0.1.97 | Apache-2.0 | `user-experience` | reviewed 2026-12-28 |
+| `engineering` | 0.1.97 | Apache-2.0 | `visual-design` | reviewed 2026-12-28 |
+| `personal` | 0.1.97 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
+| `personal` | 0.1.97 | Apache-2.0 | `optical-discs` | reviewed 2026-12-28 |
 
 ## Languages
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 623 |
-| JSON | 246 |
-| Python | 79 |
+| Markdown | 624 |
+| JSON | 247 |
+| Python | 80 |
 | YAML | 26 |
 | Shell | 4 |
 | TOML | 2 |
@@ -147,7 +147,7 @@ again.
 | `project-bootstrap-and-audit` | packaging.python.org | 1 |
 | `project-bootstrap-and-audit` | raw.githubusercontent.com | 1 |
 | `agent-engineering` | code.claude.com | 45 |
-| `agent-engineering` | arxiv.org | 33 |
+| `agent-engineering` | arxiv.org | 36 |
 | `agent-engineering` | developers.openai.com | 14 |
 | `agent-engineering` | platform.claude.com | 13 |
 | `agent-engineering` | raw.githubusercontent.com | 12 |
@@ -162,6 +162,7 @@ again.
 | `agent-engineering` | help.openai.com | 3 |
 | `agent-engineering` | claude.com | 2 |
 | `agent-engineering` | docs.coderabbit.ai | 2 |
+| `agent-engineering` | felixrieseberg.com | 2 |
 | `agent-engineering` | geminicli.com | 2 |
 | `agent-engineering` | github.blog | 2 |
 | `agent-engineering` | openai.com | 2 |
@@ -182,6 +183,7 @@ again.
 | `agent-engineering` | invariantlabs.ai | 1 |
 | `agent-engineering` | learn.chatgpt.com | 1 |
 | `agent-engineering` | martin.kleppmann.com | 1 |
+| `agent-engineering` | med.stanford.edu | 1 |
 | `agent-engineering` | mistral.ai | 1 |
 | `agent-engineering` | oasdiff.com | 1 |
 | `agent-engineering` | openai.github.io | 1 |
@@ -190,6 +192,8 @@ again.
 | `agent-engineering` | pypi.org | 1 |
 | `agent-engineering` | simonwillison.net | 1 |
 | `agent-engineering` | support.google.com | 1 |
+| `agent-engineering` | vanja.io | 1 |
+| `agent-engineering` | www.informs.org | 1 |
 | `agent-engineering` | www.legislation.gov.uk | 1 |
 | `agent-engineering` | www.ncsc.gov.uk | 1 |
 | `agent-engineering` | www.trychroma.com | 1 |

@@ -13,6 +13,7 @@ about.
 - What happens after a wrong entry, a lost connection, a double click.
 - Whether each message says what happened and what to do.
 - The same action named or placed two ways.
+- The first-run screens, read in order: each estimate, promise and "never" against the next one.
 - A setting against the screen it feeds: change it, save, and look at the other screen.
 - Every download, opened and compared with the screen and with the other downloads.
 - Data past the edges: a long name, a holiday, an empty day, a folder inside a folder.

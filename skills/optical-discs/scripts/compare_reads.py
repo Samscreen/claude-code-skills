@@ -12,6 +12,7 @@ Python 3.11 or later. CD-quality WAV files need nothing else; any other kind nee
 
 import argparse
 import collections
+import io
 import itertools
 import math
 import subprocess
@@ -30,10 +31,17 @@ class Unusable(Exception):
 def audio(path):
     """The file's samples: 16-bit, stereo, 44,100 a second."""
     if path.lower().endswith(".wav"):
-        with wave.open(path, "rb") as file:
+        try:
+            file = wave.open(path, "rb")
+        except EOFError:
+            raise Unusable(f"{path} is empty or cut short") from None
+        with file:
             if file.getparams()[:3] != (2, 2, 44100):
                 raise Unusable(f"{path} isn't CD audio: 16-bit, stereo, 44,100 samples a second")
-            return file.readframes(file.getnframes())
+            read = file.readframes(file.getnframes())
+        if len(read) != file.getnframes() * 4:
+            raise Unusable(f"{path} is cut short: it holds less audio than it says")
+        return read
     probe = ["ffprobe", "-v", "error", "-select_streams", "a:0", "-of", "csv=p=0"]
     probe += ["-show_entries", "stream=sample_fmt,sample_rate,channels", f"file:{path}"]
     command = ["ffmpeg", "-v", "error", "-i", f"file:{path}", "-map", "0:a:0", "-f", "s16le", "-"]
@@ -77,6 +85,10 @@ def reaching(votes, want):
 
 
 def main(arguments=None):
+    # A pipe on Windows would otherwise take the old code page, and stop at the first character
+    # it lacks.
+    if isinstance(sys.stdout, io.TextIOWrapper):
+        sys.stdout.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("files", nargs="+")
     parser.add_argument("--want", type=lambda text: int(text, 16), help="a trusted CRC-32, in hex")
@@ -86,7 +98,7 @@ def main(arguments=None):
     try:
         reads = [audio(path) for path in options.files]
         votes = seconds(reads)
-    except (Unusable, OSError, EOFError, wave.Error) as error:
+    except (Unusable, OSError, wave.Error) as error:
         print(f"Stopped: {error}.")
         return 1
     whole = [zlib.crc32(read) for read in reads]

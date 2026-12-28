@@ -271,3 +271,17 @@ def _shared_line(where: str) -> bool:
     path, number = where.rsplit(":", 1)
     line = (ROOT / path).read_text(encoding="utf-8").splitlines()[int(number) - 1]
     return line.startswith("**This page is an index.")
+
+
+def test_the_wrap_check_reads_a_file_whose_name_awk_would_take_for_a_setting(tmp_path):
+    (tmp_path / "a=b.md").write_text(LONG + "\n", encoding="utf-8")
+    run = subprocess.run(
+        ["sh", str(WRAP_CHECK), "a=b.md"], cwd=tmp_path, capture_output=True, text=True, check=False
+    )
+    assert (run.returncode, run.stdout) == (1, "a=b.md:1\n")
+
+
+def test_the_wrap_check_given_no_file_says_nothing_was_checked():
+    run = subprocess.run(["sh", str(WRAP_CHECK)], capture_output=True, text=True, check=False)
+    assert run.returncode == 2
+    assert "nothing was checked" in run.stderr

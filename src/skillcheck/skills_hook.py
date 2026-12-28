@@ -18,9 +18,11 @@ tells the session, on stdout, to have the user delete that copy.
 """
 
 import base64
+import fcntl
 import hashlib
 import io
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -44,6 +46,7 @@ ADDRESS = re.compile(r"https://github\.com/([A-Za-z0-9][A-Za-z0-9-]*/[A-Za-z0-9.
 # The release's own list of what it holds: {"version": "1.4.0", "skills": ["name", ...]}.
 MANIFEST = "release.json"
 LEDGER = ".claude-code-skills.json"
+LOCK = ".claude-code-skills.lock"
 NAME = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 # Characters that render as nothing or reorder text, so what a reviewer saw differs from what an
 # agent reads. The same as ``skillcheck.core.text.HIDDEN``, which a test keeps equal: this file
@@ -84,10 +87,18 @@ def install(data: bytes, skills: Path, bundle: bytes) -> list[str]:
 
     Returns the skills this hook now looks after.
     """
+    skills.parent.mkdir(parents=True, exist_ok=True)
+    # Two sessions starting at once would each replace the other's half-copied skills, so the
+    # second waits, then finds the release already there. The lock goes when the process does.
+    with (skills.parent / LOCK).open("w") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        return _install(data, skills, bundle)
+
+
+def _install(data: bytes, skills: Path, bundle: bytes) -> list[str]:
     archive = zipfile.ZipFile(io.BytesIO(data))
     version, names = _manifest(archive)
-    ledger = skills / LEDGER
-    owned = json.loads(ledger.read_text(encoding="utf-8")) if ledger.is_file() else {}
+    owned = _owned(skills / LEDGER)
     mine = {name for name in owned.get("skills", []) if NAME.fullmatch(name)}
     if owned.get("version") == version and all((skills / name).is_dir() for name in mine):
         return sorted(mine)
@@ -95,7 +106,12 @@ def install(data: bytes, skills: Path, bundle: bytes) -> list[str]:
     if isinstance(installed_version, str) and _order(version) < _order(installed_version):
         raise ValueError(f"{version} is older than {installed_version}, which is installed")
     _attested(data, bundle)
-    skills.mkdir(parents=True, exist_ok=True)
+    skills.mkdir(exist_ok=True)
+    # Every skill this is about to put in place is its own from here on, so a run stopped partway
+    # leaves nothing the next one would take for someone else's. The version stays the old one,
+    # which has the next run install the release again.
+    taking = sorted(mine | {name for name in names if not (skills / name).exists()})
+    _write(skills / LEDGER, {"version": installed_version, "skills": taking})
     # Unpacked beside the skills folder, not in it, so a session never lists a half-copied skill.
     staging = Path(tempfile.mkdtemp(prefix=".skills-", dir=skills.parent))
     try:
@@ -119,10 +135,33 @@ def install(data: bytes, skills: Path, bundle: bytes) -> list[str]:
         # A skill the newest release no longer ships is removed, as a release removes it.
         for name in mine - set(names):
             shutil.rmtree(skills / name, ignore_errors=True)
-        ledger.write_text(json.dumps({"version": version, "skills": installed}) + "\n", "utf-8")
+        _write(skills / LEDGER, {"version": version, "skills": installed})
     finally:
         shutil.rmtree(staging, ignore_errors=True)
     return installed
+
+
+def _owned(ledger: Path) -> dict:
+    """What the ledger says this hook installed."""
+    if not ledger.is_file():
+        return {}
+    try:
+        owned = json.loads(ledger.read_text(encoding="utf-8"))
+    except ValueError:
+        owned = None
+    if not isinstance(owned, dict):
+        raise ValueError(
+            f"{ledger} can't be read, so it isn't known which skills are this hook's. Delete "
+            "that file and the skills this release holds, and the next session installs them"
+        )
+    return owned
+
+
+def _write(ledger: Path, owned: dict) -> None:
+    """Write the ledger in one step, so a run that's stopped never leaves half of one."""
+    fresh = ledger.with_suffix(".new")
+    fresh.write_text(json.dumps(owned) + "\n", encoding="utf-8")
+    os.replace(fresh, ledger)
 
 
 def _order(version: str) -> tuple:
@@ -202,11 +241,11 @@ def _manifest(archive: zipfile.ZipFile) -> tuple[str, list[str]]:
         parts = entry.split("/")
         if entry != MANIFEST and (parts[0] not in names or ".." in parts or "\\" in entry):
             raise ValueError(f"the archive holds {entry!r}, outside its skills")
-        try:
-            text = archive.read(entry).decode("utf-8")
-        except UnicodeDecodeError:  # an image or another binary file has no text to hide in
+        data = archive.read(entry)
+        if b"\0" in data:  # an image or another binary file has no text to hide in
             continue
-        hidden = HIDDEN.search(text)
+        # A stray byte is replaced, not a reason to leave the rest of the file unread.
+        hidden = HIDDEN.search(data.decode("utf-8", errors="replace"))
         if hidden:
             raise ValueError(f"{entry!r} holds U+{ord(hidden.group()):04X}, a hidden character")
     for name in names:

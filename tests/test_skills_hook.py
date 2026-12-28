@@ -1,11 +1,13 @@
 """The cloud hook installs a release's skills, replaces only its own, and never stops a session."""
 
 import base64
+import fcntl
 import hashlib
 import io
 import json
 import runpy
 import subprocess
+import threading
 import urllib.request
 import zipfile
 from pathlib import Path
@@ -20,6 +22,12 @@ WORKFLOW = {
     "path": ".github/workflows/release.yml",
 }
 GITHUB = {"repository_id": skills_hook.GITHUB_ID}
+
+
+@pytest.fixture(autouse=True)
+def another_home(monkeypatch, tmp_path_factory):
+    """A home of the test's own: a broken copy of the hook once replaced this machine's skills."""
+    monkeypatch.setenv("HOME", str(tmp_path_factory.mktemp("home")))
 
 
 @pytest.fixture(autouse=True)
@@ -88,7 +96,7 @@ def test_a_release_installs_with_its_ledger_and_scripts_stay_runnable(tmp_path):
     assert (skills / "alpha/scripts/run.sh").stat().st_mode & 0o111
     assert not (skills / "alpha/SKILL.md").stat().st_mode & 0o111
     # Nothing is left beside the skills folder from unpacking.
-    assert sorted(p.name for p in skills.parent.iterdir()) == ["skills"]
+    assert sorted(p.name for p in skills.parent.iterdir()) == [skills_hook.LOCK, "skills"]
 
 
 def test_the_same_release_again_changes_nothing(tmp_path):
@@ -250,12 +258,16 @@ def test_with_gh_the_signature_must_check_out(tmp_path, monkeypatch, address):
     def gh(command, **kwargs):
         asked.append(command)
         assert Path(command[3]).read_bytes() == data
+        assert command[4] == "--bundle"
+        assert Path(command[5]).read_bytes() == bundle
+        assert kwargs["capture_output"] and kwargs["text"]
         return subprocess.CompletedProcess(command, 0, verified(skills_hook.GITHUB_ID), "")
 
     monkeypatch.setattr(subprocess, "run", gh)
     data = archive("1.0.0", {"alpha": skill()})
     workflow = {**WORKFLOW, "repository": f"https://github.com/{address}"}
-    install(data, tmp_path / "skills", attest(data, workflow=workflow))
+    bundle = attest(data, workflow=workflow)
+    install(data, tmp_path / "skills", bundle)
     assert (tmp_path / "skills/alpha/SKILL.md").is_file()
     assert asked[0][:3] == ["/usr/bin/gh", "attestation", "verify"]
     assert asked[0][-6:] == [
@@ -335,3 +347,83 @@ def test_a_release_after_a_pre_release_installs(tmp_path):
     install(archive("2.0.0-rc.1", {"alpha": skill()}), skills)
     install(archive("2.0.0", {"alpha": skill("Final.")}), skills)
     assert (skills / "alpha/SKILL.md").read_text(encoding="utf-8") == "Final."
+
+
+def test_a_run_stopped_partway_is_finished_by_the_next(tmp_path, monkeypatch):
+    skills = tmp_path / "skills"
+    moved = []
+
+    def stops(self, target):
+        moved.append(target)
+        if len(moved) == 2:
+            raise KeyboardInterrupt
+        return rename(self, target)
+
+    rename = Path.rename
+    monkeypatch.setattr(Path, "rename", stops)
+    with pytest.raises(KeyboardInterrupt):
+        install(archive("1.0.0", {"alpha": skill("Old."), "beta": skill("Old.")}), skills)
+    monkeypatch.setattr(Path, "rename", rename)
+    assert ledger(skills) == {"version": None, "skills": ["alpha", "beta"]}
+    install(archive("1.1.0", {"alpha": skill("New."), "beta": skill("New.")}), skills)
+    assert ledger(skills) == {"version": "1.1.0", "skills": ["alpha", "beta"]}
+    for name in ("alpha", "beta"):
+        assert (skills / name / "SKILL.md").read_text(encoding="utf-8") == "New."
+
+
+def test_someone_elses_skill_is_never_claimed_even_by_a_run_that_stops(tmp_path, monkeypatch):
+    skills = tmp_path / "skills"
+    (skills / "alpha").mkdir(parents=True)
+
+    def stops(self, target):
+        raise KeyboardInterrupt
+
+    monkeypatch.setattr(Path, "rename", stops)
+    with pytest.raises(KeyboardInterrupt):
+        install(archive("1.0.0", {"alpha": skill(), "beta": skill()}), skills)
+    assert ledger(skills)["skills"] == ["beta"]
+
+
+@pytest.mark.parametrize("text", ['{"version": "1.0', "[]"])
+def test_a_ledger_that_cant_be_read_says_what_to_do(tmp_path, text):
+    (tmp_path / LEDGER).write_text(text, encoding="utf-8")
+    with pytest.raises(ValueError, match="Delete that file and the skills this release holds"):
+        install(archive("1.0.0", {"alpha": skill()}), tmp_path)
+
+
+def test_a_second_run_waits_for_the_first(tmp_path):
+    skills = tmp_path / ".claude/skills"
+    install(archive("1.0.0", {"alpha": skill()}), skills)
+    late = threading.Thread(
+        target=install, args=(archive("1.1.0", {"alpha": skill("New.")}), skills)
+    )
+    with (skills.parent / skills_hook.LOCK).open("w") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        late.start()
+        late.join(0.3)
+        assert late.is_alive()
+        assert ledger(skills)["version"] == "1.0.0"
+    late.join(10)
+    assert ledger(skills)["version"] == "1.1.0"
+
+
+def test_a_stray_byte_does_not_hide_a_hidden_character(tmp_path):
+    buffer = io.BytesIO(archive("1.0.0", {"alpha": skill()}))
+    with zipfile.ZipFile(buffer, "a") as out:
+        out.writestr("alpha/assets/image.png", b"\xff\0")  # and nor does a picture before it
+        out.writestr("alpha/notes.md", b"caf\xe9 \xe2\x80\xae")
+    with pytest.raises(ValueError, match=r"'alpha/notes.md' holds U\+202E"):
+        install(buffer.getvalue(), tmp_path / "skills")
+
+
+def test_unpacking_happens_beside_the_skills_so_a_move_never_crosses_disks(tmp_path, monkeypatch):
+    places = []
+    made = skills_hook.tempfile.mkdtemp
+
+    def spy(*args, **kwargs):
+        places.append(kwargs["dir"])
+        return made(*args, **kwargs)
+
+    monkeypatch.setattr(skills_hook.tempfile, "mkdtemp", spy)
+    install(archive("1.0.0", {"alpha": skill()}), tmp_path / ".claude/skills")
+    assert places == [tmp_path / ".claude"]

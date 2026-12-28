@@ -391,7 +391,7 @@ def test_the_cloud_setup_lines_install_the_hook_once_and_keep_other_settings(tmp
                 other,
                 {
                     "matcher": "startup|resume",
-                    "hooks": [{"type": "command", "command": command, "timeout": 60}],
+                    "hooks": [{"type": "command", "command": command, "timeout": 180}],
                 },
             ]
         },

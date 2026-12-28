@@ -2,13 +2,14 @@
 
 import pytest
 
+from skillcheck.core import text
 from skillcheck.core.checks import check_repository
 
 
-def write(repo, relative: str, text: str) -> None:
+def write(repo, relative: str, content: str) -> None:
     path = repo.root / relative
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(text, encoding="utf-8")
+    path.write_text(content, encoding="utf-8")
 
 
 def findings(report) -> list[tuple[str, str]]:
@@ -55,7 +56,7 @@ def test_lookalikes_pass(repo, text):
 def test_a_binary_file_is_skipped(repo):
     path = repo.root / "docs" / "figure.bin"
     path.parent.mkdir(parents=True)
-    path.write_bytes(b"\xff\xfe\n<<<<<<< HEAD\n")
+    path.write_bytes(b"\xff\xfe\0\n<<<<<<< HEAD\n")
     assert check_repository(repo.root).findings == []
 
 
@@ -85,3 +86,33 @@ def test_a_marker_after_a_blank_first_line_is_on_line_2(repo):
     write(repo, "docs/guide.md", "\n<<<<<<< HEAD\n")
     [finding] = check_repository(repo.root).findings
     assert finding.message == "line 2 is a merge's conflict marker"
+
+
+def test_a_stray_byte_does_not_hide_a_marker_or_a_hidden_character(repo):
+    path = repo.root / "docs" / "plan.md"
+    path.parent.mkdir(parents=True)
+    path.write_bytes(b"caf\xe9\n<<<<<<< HEAD\n\xe2\x80\xae\n")
+    assert [
+        (f.rule, f.message.split(",")[0])
+        for f in check_repository(repo.root).findings
+        if f.path == "docs/plan.md" and f.rule != "docs"
+    ] == [
+        ("unicode", "isn't UTF-8; save it as UTF-8"),
+        ("unicode", "line 3 holds U+202E"),
+        ("conflict", "line 2 is a merge's conflict marker"),
+    ]
+
+
+@pytest.mark.parametrize(
+    ("data", "said"),
+    [
+        ("né".encode(), ("né", True)),
+        ("né".encode("utf-16-le").join([b"\xff\xfe", b""]), ("né", False)),
+        ("né".encode("utf-16-be").join([b"\xfe\xff", b""]), ("né", False)),
+        (b"n\xe9", ("n\ufffd", False)),
+        (b"n\xe9\0", None),
+    ],
+)
+def test_a_file_is_read_in_the_encoding_it_has_unless_it_is_binary(tmp_path, data, said):
+    (tmp_path / "file").write_bytes(data)
+    assert text.read(tmp_path / "file") == said

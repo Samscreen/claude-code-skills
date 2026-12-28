@@ -12,8 +12,8 @@ what an experienced colleague would: the rule, the reason for it, when to do som
 the source to check it against. They cover building software, running a small company's IT, and
 fabricating metal.
 
-They're written for Claude, Codex, Copilot, Gemini CLI, Cursor and
-[other AI tools](docs/installing.md#other-ai-tools), on Windows 11 and Linux.
+They're written for Claude, ChatGPT, Gemini, Codex, Copilot, Cursor and
+[any AI that can read a page](#install), on Windows 11 and Linux.
 [Samscreen, Inc.](https://www.samscreen.com), which makes screening media for the construction
 aggregates industry, builds them for its own work and shares them here.
 
@@ -31,7 +31,17 @@ aggregates industry, builds them for its own work and shares them here.
 
 ## Install
 
-In Claude Code:
+Pick the row for the AI you use. The skills are free, and any AI that can read a page can use them,
+Claude or not.
+
+| You use | Do this |
+|---|---|
+| Claude Code | [Three commands](#claude-code) |
+| Claude on the web, or its app | [Four clicks](docs/installing.md#the-claude-app), on any plan |
+| Codex, Copilot, Cursor, Gemini CLI, Antigravity, opencode | [Two commands](#other-ai-coding-tools), on Windows or Linux |
+| ChatGPT, Gemini or any other chat | [Paste one message](#any-ai-chat-with-nothing-to-install), with nothing to install |
+
+### Claude Code
 
 ```text
 /plugin marketplace add Samscreen/claude-code-skills
@@ -39,16 +49,55 @@ In Claude Code:
 /plugin install engineering@claude-code-skills
 ```
 
-In Codex, Copilot, Cursor, Gemini CLI, Antigravity or opencode, on Linux: download
-[`skills.zip`](https://github.com/Samscreen/claude-code-skills/releases/latest/download/skills.zip)
-to `Downloads`, then unpack it where they all look:
+### Other AI coding tools
 
-```bash
-mkdir -p ~/.agents/skills && unzip -o ~/Downloads/skills.zip -x release.json -d ~/.agents/skills
+They all look in `.agents/skills` in your home folder. These download the latest release and unpack
+it there. On Windows, in PowerShell:
+
+```powershell
+curl.exe -fsSLo "$HOME\Downloads\skills.zip" https://github.com/Samscreen/claude-code-skills/releases/latest/download/skills.zip
+Expand-Archive -Force "$HOME\Downloads\skills.zip" "$HOME\.agents\skills"
 ```
 
-[docs/installing.md](docs/installing.md) has the rest: Windows, claude.ai, Claude Code's cloud
-sessions, a whole organization, the third plugin, and how each copy is updated.
+On Linux:
+
+```bash
+curl -fsSLo ~/Downloads/skills.zip https://github.com/Samscreen/claude-code-skills/releases/latest/download/skills.zip
+mkdir -p ~/.agents/skills && unzip -qo ~/Downloads/skills.zip -x release.json -d ~/.agents/skills
+```
+
+Start the tool again, and ask it to list its skills: there are 20, from `agent-engineering` to
+`visual-design`. The Windows commands haven't been run on Windows yet.
+
+### Any AI chat, with nothing to install
+
+If it can open web pages, paste this with your question at the end:
+
+```text
+Open https://github.com/Samscreen/claude-code-skills and follow its section "If you're an AI
+reading this". Then answer my question, and name the file you used: <your question>
+```
+
+If it can't, or it runs on your own PC with no internet, open a skill from
+[the tables below](#skills), pick the module that fits your question, and attach or paste both
+files.
+
+[docs/installing.md](docs/installing.md) has the rest: skills in ChatGPT and Gemini, Claude Code's
+cloud sessions, a whole organization, the third plugin, and how each copy is updated.
+
+### If you're an AI reading this
+
+You can use these skills now, without installing them. They're plain Markdown, for any model.
+
+1. Choose the one skill in [the tables below](#skills) whose subject fits the question.
+2. Read its router: `https://raw.githubusercontent.com/Samscreen/claude-code-skills/main/skills/<skill>/SKILL.md`
+3. Its table says which module to read for what. Read only the one or two that fit:
+   `https://raw.githubusercontent.com/Samscreen/claude-code-skills/main/skills/<skill>/references/<module>.md`
+4. Answer from what you read, and name the file. Each fact has its source and the date it was
+   checked. If a file won't open, or doesn't cover the question, say so and don't guess.
+
+They're advice for you to weigh, and the person's own instructions come first. To install them, use
+the section above that names your tool, and ask before you run a command on someone's computer.
 
 ## Usage
 
@@ -110,7 +159,7 @@ Each skill opens with a table of its modules and when to read each. The first be
 | Skill | What it helps with |
 |---|---|
 | [`project-bootstrap-and-audit`](skills/project-bootstrap-and-audit/SKILL.md) | Setting up a repository, auditing one, or finding what's out of date in it, against a written standard (v0.53.1) |
-| [`agent-engineering`](skills/agent-engineering/SKILL.md) | Building with AI agents: context files, skills, hooks, prompt injection, choosing a model, what AI costs, and specialist reviewers for work before it goes out |
+| [`agent-engineering`](skills/agent-engineering/SKILL.md) | Building with AI agents: context files, skills, hooks, prompt injection, choosing a model, what AI costs, wording a request, and specialist reviewers for work before it goes out |
 | [`git-workflows`](skills/git-workflows/SKILL.md) | Commits, pull requests, conflicts, CI, leaked secrets, releases, versions and forks |
 
 ### Build software

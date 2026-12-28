@@ -20,6 +20,7 @@ nothing else.
 from __future__ import annotations
 
 import argparse
+import io
 import json
 import re
 import sys
@@ -123,7 +124,10 @@ def check_map(root: Path, map_path: Path) -> list[str]:
     """Each glossary ID a company map names in `means` that the glossary lacks."""
     entries, findings = load(root)
     ids = {e.get("id") for e in entries}
-    lines = map_path.read_text(encoding="utf-8").splitlines()
+    # Windows PowerShell and Notepad put a mark at the start of a UTF-8 file.
+    lines = map_path.read_text(encoding="utf-8-sig").splitlines()
+    if not any(line.strip() for line in lines):
+        findings.append(f"{map_path.name}: no rows, so nothing was checked")
     for n, line in enumerate(lines, start=1):
         if not line.strip():
             continue
@@ -132,7 +136,10 @@ def check_map(root: Path, map_path: Path) -> list[str]:
         except json.JSONDecodeError as err:
             findings.append(f"{map_path.name}:{n}: not JSON ({err.msg})")
             continue
-        means = row.get("means", [])
+        if not isinstance(row, dict) or "means" not in row:
+            findings.append(f"{map_path.name}:{n}: no `means`, so its terms weren't checked")
+            continue
+        means = row["means"]
         if not isinstance(means, list):
             findings.append(f"{map_path.name}:{n}: means isn't a list")
             continue
@@ -188,6 +195,10 @@ def brief(e: dict) -> str:
 
 
 def main(argv: list[str] | None = None, root: Path = HERE) -> int:
+    # A pipe on Windows would otherwise take the old code page, and stop at the first character
+    # it lacks.
+    if isinstance(sys.stdout, io.TextIOWrapper):
+        sys.stdout.reconfigure(encoding="utf-8")
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     sub = p.add_subparsers(dest="cmd", required=True)
     f = sub.add_parser("find")

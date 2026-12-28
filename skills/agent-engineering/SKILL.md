@@ -1,6 +1,6 @@
 ---
 name: agent-engineering
-description: "AI agents: AGENTS.md, CLAUDE.md, hooks, Agent Skills, prompt injection, local or hosted models, AI costs, agents reviewing each other. Read it before setting them up, for a question on them, and for a session report: who you are and your skills."
+description: "AI agents: AGENTS.md, CLAUDE.md, hooks, Agent Skills, prompt injection, model choice, AI costs, how to word a request, reviewer agents. Read it before setting them up, for a question on them, and for a session report: who you are and your skills."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-28"
@@ -54,6 +54,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`multimodal-pipelines`](references/multimodal-pipelines.md) | Speech, images, documents or video into a model, or a reply spoken aloud: transcription, vision limits and image tokens, OCR, frames and timestamps from video, text to speech, and the licenses and privacy of each |
 | [`session-reports`](references/session-reports.md) | A "session report": one copy-and-paste block naming the session, model, harness and repository, each skill set with its version, what loaded and didn't, findings and work, the same on every surface |
 | [`specialist-reviews`](references/specialist-reviews.md) | Several AI reviewers, each with one specialty, checking a release, procedure, quote or document before it goes out: when it's worth it and when to offer it, 26 specialist cards to pick from, the material each one needs, the brief, and one session that checks and fixes |
+| [`goals-and-requests`](references/goals-and-requests.md) | Asking an AI tool for something, for any work: saying the result and not the step, how high to aim and when not to, a check that isn't the AI's opinion, what must not change, a way out for a goal it can't reach, a template, and what a test of 30 runs showed |
 
 ## When something here is wrong
 

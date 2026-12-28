@@ -136,3 +136,14 @@ def test_a_number_no_quote_holds_is_named():
     quotes = ["155 N-m (114.3 lbf-ft)"]
     assert index.unsupported("Use 155 N-m, about 115 lbf-ft.", quotes) == {"115"}
     assert index.unsupported("Use 155 N-m.", quotes) == set()
+
+
+@pytest.mark.parametrize("hyphen", ["\u2010", "\u2011", "\u2013", "\u2212"])
+def test_a_part_number_printed_with_another_hyphen_is_found(db, hyphen):
+    index.add_revision(db, "saw", "A", [(9, "Blade", f"Fit blade 77{hyphen}8899/B.")])
+    assert places(index.by_code(db, "77-8899/B")) == [("saw", "A", 9)]
+    assert places(index.by_code(db, f"77{hyphen}8899/b")) == [("saw", "A", 9)]
+
+
+def test_a_word_split_at_a_windows_line_end_is_rejoined():
+    assert index.on_page("cylinder bolts to 155 N-m", PAGE.replace("\n", "\r\n"))

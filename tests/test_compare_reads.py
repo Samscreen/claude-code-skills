@@ -155,3 +155,12 @@ def test_a_missing_or_failing_ffmpeg_is_explained(monkeypatch, capsys, error, sa
 def test_one_file_is_not_a_comparison():
     with pytest.raises(SystemExit):
         compare.main(["a.wav"])
+
+
+@pytest.mark.parametrize(("keep", "says"), [(300_000, "holds less audio"), (0, "is empty or cut")])
+def test_a_file_cut_short_is_refused_by_name(tmp_path, capsys, keep, says):
+    whole, cut = files(tmp_path, RIGHT, RIGHT)
+    Path(cut).write_bytes(Path(cut).read_bytes()[:keep])
+    assert compare.main([whole, cut]) == 1
+    out = capsys.readouterr().out
+    assert says in out and cut in out

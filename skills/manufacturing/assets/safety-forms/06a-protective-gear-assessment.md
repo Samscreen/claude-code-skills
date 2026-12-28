@@ -41,7 +41,7 @@ points. Heat. Chemicals. Bright light. Dust and fume. Electricity. Falls.
 |---|---|---|
 | Eyes and face | Anything flying, splashing or too bright. Side shields for flying parts. The right shade for the arc or flame | 1910.133(a), 1910.252(b)(2) |
 | Head | Something could fall on it, or it could touch live parts | 1910.135(a) |
-| Feet | Something could fall or roll on them, or go through the sole | 1910.136(a) |
+| Feet | Something could fall or roll on them, or go through the sole, or an electrical hazard is left after everything else is done | 1910.136(a) |
 | Hands | Cuts, scrapes, punctures, burns, chemicals, heat or cold. Choose the glove for the job | 1910.138 |
 
 - **No gloves near a turning drill, spindle or roll** (good practice). They catch and pull a hand

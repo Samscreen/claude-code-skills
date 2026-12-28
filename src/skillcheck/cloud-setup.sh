@@ -22,7 +22,7 @@ starts = settings.setdefault("hooks", {}).setdefault("SessionStart", [])
 # Running this script again replaces the hook rather than adding a second one.
 starts[:] = [g for g in starts if all(h.get("command") != command for h in g.get("hooks", []))]
 starts.append(
-    {"matcher": "startup|resume", "hooks": [{"type": "command", "command": command, "timeout": 60}]}
+    {"matcher": "startup|resume", "hooks": [{"type": "command", "command": command, "timeout": 180}]}
 )
 settings["syncClaudeAiPlugins"] = False
 path.parent.mkdir(parents=True, exist_ok=True)

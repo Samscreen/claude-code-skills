@@ -31,13 +31,13 @@ press sheet too. A mechanical power press has its own rule, a weekly test and si
 | Other people nearby are safe from pinch points, turning parts, chips and sparks | 1910.212(a)(1) | |
 | Each guard is fixed to the machine, or held firmly beside it, and can't hurt anyone itself | 1910.212(a)(2) | |
 | Tongs, magnets and push sticks are extra. None takes the place of a guard | 1910.212(a)(3)(iii) | |
-| Belts, pulleys and shafts 7 ft or less from the floor are guarded. So are gears, chains, flywheels, couplings, and setscrews that stick out | 1910.219(b) to (i) | |
+| Belts, pulleys and shafts 7 ft or less from the floor are guarded. So are gears, chains, flywheels, clutches, couplings, and setscrews that stick out | 1910.219(b) to (i), (k) | |
 | Those drives were looked at within the last 60 days | 1910.219(p)(1) | |
 | A machine made for one place is bolted down | 1910.212(b) | |
 | Fan blades lower than 7 ft are covered, with gaps of 1/2 in or less | 1910.212(a)(5) | |
 | A stop is within reach of each place someone works, and it works | Good practice | |
 | No guard, switch or light curtain is tied back, taped or bypassed | 1910.212(a)(1) | |
-| The machine has its lockout procedure | 1910.147(c)(4) | |
+| The machine has its lockout procedure, or a signed test shows it needs none on paper | 1910.147(c)(4) | |
 
 ## The lines for this kind of machine
 
