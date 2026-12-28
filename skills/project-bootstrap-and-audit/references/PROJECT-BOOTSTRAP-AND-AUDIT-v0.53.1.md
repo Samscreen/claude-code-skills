@@ -2,9 +2,9 @@
 name: project-bootstrap-and-audit
 description: "Re-runnable configuration standard for one maintainer. A skill whose procedure is its SKILL.md, with this file and the other references read in ranges rather than end to end, that proposes changes to itself at the approval gate. Chooses a language and a shape for something new, sets up the repository, retrofits an existing one, or audits configuration that already exists — against a two-axis stakes model and ten dimensions, then sequences what is left. Emits a fixed schema so two runs on the same repository produce comparable output. Folds in file governance, the release and deploy currency gate, secret handling, licensing, and cross-repository contracts. Stops at a hard approval gate before changing anything."
 metadata:
-  version: "0.53.0"
+  version: "0.53.1"
   updated: "2026-12-28"
-  supersedes: "0.52.3"
+  supersedes: "0.53.0"
   reading: "Read in ranges. Start at the skill's SKILL.md, whose routing table names the sections each job takes."
   absorbs: "REPO-RECON.md, TEST-PROCEDURE.md, the standalone test procedure for this file — all deleted, their content is below"
   standards_repo: "<asked at the Phase 3 wait, recorded in the Phase 0 block — none is a valid answer>"
@@ -236,11 +236,11 @@ pinning anything — and check what answered you, per the probe rule above.**
 | Stack | Current at 2026-10 | Lockfile | Notes |
 |---|---|---|---|
 | **Python** | 3.15.x, released 2026-10-09; 3.14 still gets bug fixes, and 3.13, 3.12 and 3.11 security fixes only, until 3.11's end in 2027-10; 3.10 ended on 2026-10-01 (Python's devguide, read 2026-10-26); `uv` carries the momentum, Poetry fully supported, pip-tools for minimalists | `uv.lock` / `poetry.lock` | `ruff` for lint and format, `pytest`, `src/` layout. Dependency groups are standardized |
-| **PowerShell** | 7.6.x, LTS until 2028-11-14; 7.4 and 7.5 ended on 2026-11-10; 7.7 is a preview (Microsoft's lifecycle page, read 2026-11-16) | none exists | Pester 6.x (6.2.0 at 2026-10). Its migration guide says most v5 suites run on v6 unchanged, so a project on 5.x moves once its suite passes on 6; 5.9.1 is the newest 5.x. `PSScriptAnalyzer` for lint. **Windows PowerShell 5.1 is a component of Windows** and follows its support lifecycle; 7 installs beside it |
+| **PowerShell** | 7.6.x, the LTS for new work, until 2028-11-14; 7.7, a stable release of 2026-11-10 on .NET 11, ends with it, the same day; 7.4 and 7.5 ended on 2026-11-10 (Microsoft's lifecycle page and PowerShell's release pages, read 2026-12-28; that page still calls 7.7 a preview, and says a release's support ends with its .NET's) | none exists | Pester 6.x (6.2.0 at 2026-10). Its migration guide says most v5 suites run on v6 unchanged, so a project on 5.x moves once its suite passes on 6; 5.9.1 is the newest 5.x. `PSScriptAnalyzer` for lint. **Windows PowerShell 5.1 is a component of Windows** and follows its support lifecycle; 7 installs beside it |
 | **.NET / C#** | 10, the LTS for new work, until 2028-11-14; 11, an STS released 2026-11-10, also until 2028-11-14; 8 and 9 ended on 2026-11-10 (Microsoft's support policy and its release index, read 2026-11-16) | `packages.lock.json`, opt-in | `Directory.Build.props` for shared properties, `Directory.Packages.props` for central versions |
 | **JS / TS** | Node 26 for new work, Active LTS from 2026-10-28; 24 in maintenance since 2026-10-20; 22 ends 2027-04-30 (Node's release schedule, read 2026-10-26) | `package-lock.json` / `pnpm-lock.yaml` | Biome 2.x for a new project; ESLint plus Prettier where plugins already exist. Vitest for new tests |
 | **Go** | 1.27 | `go.mod` + `go.sum`, both committed | `go vet`, `go test -race`, `gofmt`. Pin `golangci-lint` by version in CI |
-| **Rust** | 1.100.x (1.100.1, 2026-11-27), edition 2024 (Rust's stable channel manifest and release post, read 2026-12-03) | `Cargo.lock`, committed by default for libraries too; Cargo's advice is to do what is best for the project, and to test against the latest dependencies either way | `cargo fmt --check`, `clippy -D warnings`. In 2023 Cargo changed the default, not the rule; older advice says to leave the lockfile out of libraries |
+| **Rust** | 1.101.x (1.101.0, 2026-12-24), edition 2024 (Rust's stable channel manifest and release post, read 2026-12-28) | `Cargo.lock`, committed by default for libraries too; Cargo's advice is to do what is best for the project, and to test against the latest dependencies either way | `cargo fmt --check`, `clippy -D warnings`. In 2023 Cargo changed the default, not the rule; older advice says to leave the lockfile out of libraries |
 | **C with meson** | `meson.options` is the current filename; `meson_options.txt` still works | none | Every building directory carries its own `meson.build` |
 | **Shell** | — | none | `shellcheck`, `shfmt`, `bats` |
 
@@ -3363,7 +3363,8 @@ jobs:
               sys.exit(1)
           root = ET.parse(report).getroot()
           suites = [root] if root.tag == "testsuite" else root.findall("testsuite")
-          ran = sum(int(suite.get("tests", 0)) for suite in suites)
+          # A skipped test is counted in `tests` and checked nothing, so it doesn't count here.
+          ran = sum(int(s.get("tests", 0)) - int(s.get("skipped", 0)) for s in suites)
           print(f"the report counts {ran} tests, baseline {baseline}")
           if ran < baseline:
               print(f"::error::completion guard: {ran} tests reported, below the baseline of {baseline}")
@@ -3430,7 +3431,9 @@ jobs:
   suite that stops early can still exit 0, so the test run writes a JUnit XML report as its
   session ends, and the guard fails when the report is missing or counts fewer tests than the
   same baseline. Most ecosystems' runners write one: pytest's `--junitxml`, or a reporter for
-  the others. A test that calls `os._exit(0)` after the first of three tests ends the run at
+  the others. **A skipped test isn't counted as run,** though a report's `tests` includes it, so
+  record the baseline as the tests that ran; pytest's report calls an expected failure skipped
+  too. A test that calls `os._exit(0)` after the first of three tests ends the run at
   exit 0 with no report written: the collection guard passes it, and this one doesn't.
 - **Make the gate's absence legible.** A gate that skips silently is indistinguishable from
   one that passed, and the reader has no way to tell them apart afterwards. **Write it so
@@ -4693,6 +4696,12 @@ development is for. Versions 1.0.0 through 1.12.1 are the same content as 0.1.0 
 records are append-only and are not edited for this.
 
 ## Entries
+
+**0.53.1**: **three corrections**, F175 and F176, approved by the owner on 2026-12-28. *Language
+toolchains*' Rust row names 1.101.0 (2026-12-24), and its PowerShell row calls 7.7 the stable
+release it became on 2026-11-10, with 7.6, the LTS, still the one for new work. The completion
+guard in the CI template counted skipped tests as run, so a suite that skipped everything passed
+it: it subtracts them now, and says what the baseline counts.
 
 **0.53.0**: **one new job**, F174, approved by the owner on 2026-12-28: *keep current*. It sweeps
 a repository for known vulnerabilities, ended and ending support, abandoned packages, deprecated

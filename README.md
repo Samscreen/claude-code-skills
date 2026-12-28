@@ -108,7 +108,7 @@ Each skill opens with a table of its modules and when to read each. The first be
 
 | Skill | What it helps with |
 |---|---|
-| [`project-bootstrap-and-audit`](skills/project-bootstrap-and-audit/SKILL.md) | Setting up a repository, auditing one, or finding what's out of date in it, against a written standard (v0.53.0) |
+| [`project-bootstrap-and-audit`](skills/project-bootstrap-and-audit/SKILL.md) | Setting up a repository, auditing one, or finding what's out of date in it, against a written standard (v0.53.1) |
 | [`agent-engineering`](skills/agent-engineering/SKILL.md) | Building with AI agents: context files, skills, hooks, prompt injection, choosing a model, and what AI costs |
 | [`git-workflows`](skills/git-workflows/SKILL.md) | Commits, pull requests, conflicts, CI, leaked secrets, releases, versions and forks |
 

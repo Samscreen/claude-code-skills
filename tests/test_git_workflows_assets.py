@@ -8,6 +8,7 @@ import shutil
 import stat
 import subprocess
 import sys
+import textwrap
 from pathlib import Path
 
 import pytest
@@ -15,7 +16,8 @@ import yaml
 
 from skillcheck import release
 
-ASSETS = Path(__file__).resolve().parent.parent / "skills" / "git-workflows" / "assets"
+ROOT = Path(__file__).resolve().parent.parent
+ASSETS = ROOT / "skills" / "git-workflows" / "assets"
 HOOKS = ASSETS / "githooks"
 WORKFLOWS = ASSETS / "workflows"
 RULESETS = ASSETS / "rulesets"
@@ -577,7 +579,29 @@ def test_release_stops_when_it_cannot_read_the_checks(tmp_path):
     assert checks_step(tmp_path, [], code=1).returncode != 0
 
 
-def completion_guard(tmp_path: Path, report: str | None, baseline: int):
+def guard_scripts() -> dict[str, str]:
+    """Every copy of the completion guard: the shipped one, this repository's, the standard's."""
+    [standard] = (ROOT / "skills/project-bootstrap-and-audit/references").glob("PROJECT-*.md")
+    [template] = re.findall(
+        rf"^      - name: {COMPLETION_GUARD}\n        run: \|\n((?:(?:          .*)?\n)+)",
+        standard.read_text(encoding="utf-8"),
+        re.MULTILINE,
+    )
+    own = yaml.safe_load((ROOT / ".github/workflows/ci.yml").read_text(encoding="utf-8"))
+    [ours] = [
+        step["run"]
+        for job in own["jobs"].values()
+        for step in job["steps"]
+        if step.get("name") == COMPLETION_GUARD
+    ]
+    return {
+        "shipped": step_script("tests.yml", "test", COMPLETION_GUARD),
+        "ours": ours.replace("uv run python", "python3"),
+        "standard": textwrap.dedent(template),
+    }
+
+
+def completion_guard(tmp_path: Path, copy: str, report: str | None, baseline: int):
     work = tmp_path / "work"
     runner = tmp_path / "runner"
     work.mkdir()
@@ -585,10 +609,11 @@ def completion_guard(tmp_path: Path, report: str | None, baseline: int):
     (work / ".test-baseline").write_text(f"{baseline}\n", encoding="utf-8")
     if report is not None:
         (runner / "junit.xml").write_text(report, encoding="utf-8")
-    script = step_script("tests.yml", "test", COMPLETION_GUARD)
+    script = guard_scripts()[copy]
     return run(["bash", "-e", "-c", script], work, {**os.environ, "RUNNER_TEMP": str(runner)})
 
 
+@pytest.mark.parametrize("copy", ["shipped", "ours", "standard"])
 @pytest.mark.parametrize(
     ("report", "baseline", "code"),
     [
@@ -596,7 +621,12 @@ def completion_guard(tmp_path: Path, report: str | None, baseline: int):
         ('<testsuite tests="3"/>', 5, 1),
         ('<testsuite tests="5"/>', 5, 0),
         ('<testsuites><testsuite tests="3"/><testsuite tests="4"/></testsuites>', 7, 0),
+        # A skipped test is counted in the report and checked nothing.
+        ('<testsuite tests="5" skipped="1"/>', 5, 1),
+        ('<testsuites><testsuite tests="5" skipped="1"/></testsuites>', 4, 0),
     ],
 )
-def test_completion_guard_needs_a_report_counting_enough_tests(tmp_path, report, baseline, code):
-    assert completion_guard(tmp_path, report, baseline).returncode == code
+def test_completion_guard_needs_a_report_counting_enough_tests(
+    tmp_path, copy, report, baseline, code
+):
+    assert completion_guard(tmp_path, copy, report, baseline).returncode == code

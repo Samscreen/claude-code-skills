@@ -3,15 +3,15 @@ name: project-bootstrap-and-audit
 description: "Sets up or audits a repository against the PROJECT-BOOTSTRAP-AND-AUDIT standard, or finds what's out of date in it: structure, CI, agent files, secrets, dependencies, licenses, releases. Stops for approval before changes."
 license: CC0-1.0
 metadata:
-  standard-version: "0.53.0"
-  files-sha256: "6ee51cc1c178856895e87066510223f8ac0523f95246c9040d50e9fde6ee9188"
+  standard-version: "0.53.1"
+  files-sha256: "265a6f4b2ea69d238340328f9bedb445cb87302f8adce74f83cda5324ab40b4c"
 ---
 
 # Project bootstrap and audit
 
 This is the standard's procedure: the jobs, what each reads, the two stops and the report. The
 rules it runs by are in `references/`, and
-[the standard file](references/PROJECT-BOOTSTRAP-AND-AUDIT-v0.53.0.md) holds the phases, the
+[the standard file](references/PROJECT-BOOTSTRAP-AND-AUDIT-v0.53.1.md) holds the phases, the
 dimensions and the rest.
 
 Run this to set up a repository, retrofit one, or check whether existing configuration
@@ -108,7 +108,7 @@ reads everything has paid for attention it did not use and diluted the rules it 
 and it is authoritative where a line number would only be a hint:
 
 ```
-grep -n '^# \|^## ' references/PROJECT-BOOTSTRAP-AND-AUDIT-v0.53.0.md
+grep -n '^# \|^## ' references/PROJECT-BOOTSTRAP-AND-AUDIT-v0.53.1.md
 ```
 
 Some of those matches are **inside template code blocks, not sections:** `# <project name>`
