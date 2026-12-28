@@ -1,6 +1,6 @@
 # Dependency map
 
-What `claude-code-skills` 0.1.86 is built from, runs on and relies on: the
+What `claude-code-skills` 0.1.87 is built from, runs on and relies on: the
 plugins it ships, the languages it's written in, its runtimes and tools, every package
 at its exact version, the GitHub Actions it pins, the services it uses, and the sources
 its skills' facts cite.
@@ -16,32 +16,32 @@ freshness run and the release workflow both run it.
 
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
-| `standards` | 0.1.86 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.53.0 |
-| `engineering` | 0.1.86 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-27 |
-| `engineering` | 0.1.86 | Apache-2.0 | `architecture` | reviewed 2026-12-24 |
-| `engineering` | 0.1.86 | Apache-2.0 | `business-apps` | reviewed 2026-12-27 |
-| `engineering` | 0.1.86 | Apache-2.0 | `coding` | reviewed 2026-12-27 |
-| `engineering` | 0.1.86 | Apache-2.0 | `performance` | reviewed 2026-12-27 |
-| `engineering` | 0.1.86 | Apache-2.0 | `data` | reviewed 2026-12-26 |
-| `engineering` | 0.1.86 | Apache-2.0 | `git-workflows` | reviewed 2026-12-27 |
-| `engineering` | 0.1.86 | Apache-2.0 | `house-style` | reviewed 2026-12-27 |
-| `engineering` | 0.1.86 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
-| `engineering` | 0.1.86 | Apache-2.0 | `manufacturing` | reviewed 2026-12-26 |
-| `engineering` | 0.1.86 | Apache-2.0 | `operations` | reviewed 2026-12-27 |
-| `engineering` | 0.1.86 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-26 |
-| `engineering` | 0.1.86 | Apache-2.0 | `research-and-decisions` | reviewed 2026-12-26 |
-| `engineering` | 0.1.86 | Apache-2.0 | `security` | reviewed 2026-12-26 |
-| `engineering` | 0.1.86 | Apache-2.0 | `testing` | reviewed 2026-12-27 |
-| `engineering` | 0.1.86 | Apache-2.0 | `user-experience` | reviewed 2026-12-27 |
-| `engineering` | 0.1.86 | Apache-2.0 | `visual-design` | reviewed 2026-12-26 |
-| `personal` | 0.1.86 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
-| `personal` | 0.1.86 | Apache-2.0 | `optical-discs` | reviewed 2026-12-28 |
+| `standards` | 0.1.87 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.53.0 |
+| `engineering` | 0.1.87 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-27 |
+| `engineering` | 0.1.87 | Apache-2.0 | `architecture` | reviewed 2026-12-24 |
+| `engineering` | 0.1.87 | Apache-2.0 | `business-apps` | reviewed 2026-12-27 |
+| `engineering` | 0.1.87 | Apache-2.0 | `coding` | reviewed 2026-12-27 |
+| `engineering` | 0.1.87 | Apache-2.0 | `performance` | reviewed 2026-12-27 |
+| `engineering` | 0.1.87 | Apache-2.0 | `data` | reviewed 2026-12-26 |
+| `engineering` | 0.1.87 | Apache-2.0 | `git-workflows` | reviewed 2026-12-27 |
+| `engineering` | 0.1.87 | Apache-2.0 | `house-style` | reviewed 2026-12-27 |
+| `engineering` | 0.1.87 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
+| `engineering` | 0.1.87 | Apache-2.0 | `manufacturing` | reviewed 2026-12-26 |
+| `engineering` | 0.1.87 | Apache-2.0 | `operations` | reviewed 2026-12-27 |
+| `engineering` | 0.1.87 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-26 |
+| `engineering` | 0.1.87 | Apache-2.0 | `research-and-decisions` | reviewed 2026-12-26 |
+| `engineering` | 0.1.87 | Apache-2.0 | `security` | reviewed 2026-12-26 |
+| `engineering` | 0.1.87 | Apache-2.0 | `testing` | reviewed 2026-12-27 |
+| `engineering` | 0.1.87 | Apache-2.0 | `user-experience` | reviewed 2026-12-27 |
+| `engineering` | 0.1.87 | Apache-2.0 | `visual-design` | reviewed 2026-12-26 |
+| `personal` | 0.1.87 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
+| `personal` | 0.1.87 | Apache-2.0 | `optical-discs` | reviewed 2026-12-28 |
 
 ## Languages
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 523 |
+| Markdown | 524 |
 | JSON | 231 |
 | Python | 76 |
 | YAML | 26 |

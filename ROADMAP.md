@@ -23,6 +23,37 @@ weekly freshness workflow runs, with `skillcheck --outdated` for every dependenc
 `keeping-current` does the same for any other repository, starting from `--outdated`, which runs
 on any repository's path.
 
+## Where things stand
+
+As of 2026-12-28, all 20 skills have shipped, and three kinds of work are left.
+
+**10 new modules, and additions to 6 shipped ones.** Each waits for the owner to run its research
+prompt. A session then checks each claim at its source and builds the module. In the order
+suggested, since the first ones serve the shop floor and tools already in use:
+
+| Prompt to run | What it unlocks |
+|---|---|
+| [R71](research/prompts/R71-work-instructions-people-follow.md) | `work-instructions` |
+| [R72](research/prompts/R72-stock-remnants-and-material-planning.md) | `stock-and-material-planning` |
+| [R69](research/prompts/R69-small-web-apps-in-python.md) | `python-web-apps` |
+| [R67b](research/prompts/R67b-linux-pcs-at-work.md) | `linux-pcs-at-work` |
+| [R70](research/prompts/R70-desktop-apps-with-qt-for-python.md) | `qt-desktop-apps` |
+| [R73](research/prompts/R73-from-a-spreadsheet-to-a-real-tool.md) | `from-request-to-tool` |
+| [R74](research/prompts/R74-taking-in-messy-files-and-pages.md) | `data-intake` |
+| [R75](research/prompts/R75-numbers-from-small-samples.md) | `small-data-statistics` |
+| [R76](research/prompts/R76-testing-features-that-use-ai.md) | `testing-ai-features` |
+| [R77](research/prompts/R77-building-mcp-servers.md) | `mcp-servers` |
+| [R62b](research/prompts/R62b-more-machines-and-what-they-report.md) | More of `machine-data`: what each kind of machine reports |
+| [R67c](research/prompts/R67c-one-set-of-habits-on-two-systems.md) | More of `mixed-windows-linux`: one set of habits on both |
+| [R78](research/prompts/R78-what-the-last-batch-left-out.md) | More of `linux-app-shipping`, `microsoft-365-automation`, `load-testing` and `ai-running-costs` |
+
+**The standard, split into smaller files.** Pieces 0 and 1 have shipped. Pieces 2 to 6 each wait
+for the owner's approval, and release 0.2.0 follows them:
+[*Rebuilding project-bootstrap-and-audit*](#rebuilding-project-bootstrap-and-audit).
+
+**Repository items.** Each waits for the trigger in its row under [*Repository*](#repository), such
+as the first new repository set up from this one.
+
 ## How skills are structured
 
 The owner asked on 2026-10-16 for the functionality, efficient and effective, divided however
@@ -73,7 +104,7 @@ research. These rules are that structure.
 | `security` | `engineering` | Threat models, authentication, authorization, cryptography, dependencies and the supply chain, privacy and licenses | shipped |
 | `agent-engineering` | `engineering` | Building skills and agent context files, agents reviewing each other, and defending agents against injection, choosing and running models, building agents, and speech, image and video pipelines | shipped |
 | `operations` | `engineering` | Running, troubleshooting or hardening Windows Server, Linux, containers, Kubernetes, cloud accounts, infrastructure as code and networks, reading their logs and crash dumps, and a small company's IT: Microsoft 365, email, payment fraud, backups, outages, phones, in-house tools and shop machines | shipped |
-| `business-apps` | `engineering` | Automating or extending Excel, Word, Google Sheets, Epicor Kinetic and SOLIDWORKS (shipped: Word, Excel from code, Excel workbook modeling, Power Query and DAX, Google Sheets and Apps Script, Office Scripts and add-ins, Epicor Kinetic, its engineering data, loads and reports, SOLIDWORKS, PDF from code, and Office themes and charts) | shipped |
+| `business-apps` | `engineering` | Automating or extending Excel, Word, Google Sheets, Epicor Kinetic and SOLIDWORKS (shipped: Word, Excel from code, Excel workbook modeling, Power Query and DAX, Google Sheets and Apps Script, Office Scripts and add-ins, Epicor Kinetic, its engineering data, loads and reports, SOLIDWORKS, Microsoft 365 automation, PDF from code, and Office themes and charts) | shipped |
 | `visual-design` | `engineering` | Themes, palettes, contrast, charts and accessibility | shipped |
 | `user-experience` | `engineering` | Reviewing, designing or testing how a program behaves for the person using it: status and feedback, windows and dialogs, settings and options, whether it's easy to learn and to use, help files and in-app help, and wall displays | shipped |
 | `optimization-and-scheduling` | `engineering` | Solvers, schedules and plans, with the people in them | shipped |
@@ -93,8 +124,8 @@ Grouped by subject; the Skill column is each module's one home.
 |---|---|---|---|---|---|
 | `keeping-current` | `project-bootstrap-and-audit` | Sweep a repository for versions behind, end-of-life dates, deprecated APIs and stale facts; propose the updates | shipped | core | R05, R21, R24, R21b |
 | `skill-builder` | `agent-engineering` | Design, write, test and tune a skill | shipped | core | done |
-| `agent-context-files` | `agent-engineering` | AGENTS.md, CLAUDE.md, rules, settings, hooks, subagents, MCP, other agents' files | shipped | core | R01, R01b |
-| `skills-across-tools` | `agent-engineering` | Skills that work in any AI tool: where each looks, what each shows its model, neutral wording, one folder for all, and testing with another maker's model | shipped | core | own practice |
+| `agent-context-files` | `agent-engineering` | AGENTS.md, CLAUDE.md, rules, settings, hooks, subagents, MCP, other agents' files | shipped | core | R01, R01b, R68 |
+| `skills-across-tools` | `agent-engineering` | Skills that work in any AI tool: where each looks, what each shows its model, neutral wording, one folder for all, and testing with another maker's model | shipped | core | R68 |
 | `ai-code-review` | `agent-engineering` | AI reviewers on pull requests: which can approve, whether it counts, whose rules they read, what was measured, and where a person stays | shipped | core | R01b |
 | `review-loops` | `agent-engineering` | Agent sessions in two repositories reviewing each other's work: the few rules that end rounds, the ones that cost more than they caught, and where agents have to stop for a person | shipped | core | R26, R01b |
 | `session-reports` | `agent-engineering` | One fixed copy-and-paste block identifying a session and every skill set it can use, with versions, what loaded and didn't, findings and work | shipped | core | session reports of 2026-12-08 |
@@ -102,7 +133,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `testing-ai-features` | `agent-engineering` | Testing a program that uses a model: example sets, scoring in code, by people and by model, and catching a change that makes answers worse | planned | standard | R76 |
 | `mcp-servers` | `agent-engineering` | Building an MCP server any AI tool can use: when to, designing tools, testing, installing and guarding it | planned | standard | R77 |
 | `model-choice` | `agent-engineering` | Choosing a local or a hosted model for each task, what data may leave the machine and each provider's terms, open-weight licenses, sizing hardware, running local model servers safely, and routing between local and hosted | shipped | core | R31, R31b |
-| `ai-running-costs` | `agent-engineering` | What AI use costs and how to cut it: plans or metered use, caching prompts, smaller models for easy steps, long sessions, several agents at once, and limits that stop a runaway | shipped | standard | R61 |
+| `ai-running-costs` | `agent-engineering` | What AI use costs and how to cut it: plans or metered use, caching prompts, smaller models for easy steps, long sessions, several agents at once, and limits that stop a runaway | shipped | standard | R61, R78 |
 | `multimodal-pipelines` | `agent-engineering` | Turning speech, images, documents and video into input a model can use, and speaking its reply: transcription, vision models and OCR, frames and audio from video, text to speech, licenses and media privacy | shipped | standard | R32 |
 
 ### B. Engineering practice, for every language
@@ -133,7 +164,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `testing-patterns` | `testing` | Test doubles and contract tests, coverage, each framework's settings that fail open, frameworks per language, property-based and mutation tools | shipped | core | R06, R06b |
 | `agent-written-tests` | `testing` | Tests an AI coding agent writes, changes or runs: tests first, high-risk test diffs, gaming, holdout tests, mutation-testing what it wrote | shipped | core | R06b |
 | `acceptance-runs` | `testing` | Unattended acceptance runs on hardware: preconditions, a device lost mid-run, run tiers, evidence; fault injection for ordinary programs | shipped | core | R06c |
-| `load-testing` | `testing` | How many people a web tool can serve at once: a realistic load, finding the limit safely, and what to do about it | shipped | standard | R64 |
+| `load-testing` | `testing` | How many people a web tool can serve at once: a realistic load, finding the limit safely, and what to do about it | shipped | standard | R64, R78 |
 | `test-gates` | `testing` | Proving a test, gate, checker or grader can fail: the parent commit, a planted defect, the couldn't-check path, mutating the checker | shipped | core | R06 |
 | `test-oracles` | `testing` | What a result is checked against: independent references, recorded samples, baselines, scoring by the worst case | shipped | core | R06 |
 | `flaky-tests` | `testing` | A test that passes and fails on the same code: the cause, races in the program, quarantine, keeping a fix | shipped | core | R06 |
@@ -171,7 +202,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `caching` | `performance` | In-process and shared caches: expiry and invalidation, stampedes, negative caching, bounds, and cache libraries per language | shipped | standard | R07e, R07f |
 | `benchmarking` | `performance` | Benchmark harnesses and their pitfalls, comparing runs with statistics, and catching regressions in CI | shipped | standard | R07c, R07e, R07f |
 | `using-every-core` | `performance` | Splitting heavy work across processor cores: whether it pays, dividing it, how many workers, each language's way, vector code, memory layout and graphics cards | shipped | standard | R54 |
-| `resource-budgets` | `performance` | Limits for memory, install size, startup, idle use, disk and bandwidth: measuring each honestly, using RAM only where it buys speed, and checks that stop slow growth | shipped | standard | R55 |
+| `resource-budgets` | `performance` | Limits for memory, install size, startup, idle use, disk and network traffic: measuring each honestly, using RAM only where it buys speed, and checks that stop slow growth | shipped | standard | R55 |
 | `optimizing-with-agents` | `performance` | AI agents making code faster than a person would have time to: the slow version as the reference, trying many versions, proof the answers match, and a timer the agent can't change | shipped | standard | R56 |
 | `one-core-speed` | `performance` | More speed from one core: memory layout, compiler help, vector code that runs on every PC, fast Python for numbers, and ordinary graphics chips | shipped | standard | R57 |
 | `windows-program-cost` | `performance` | What a Windows desktop program costs: start-up and Defender, desktop toolkits compared, size, job objects, and idle wake-ups | shipped | standard | R58 |
@@ -228,7 +259,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `csharp-security` | `coding` | C# deserialization, SQL, processes, batch files, paths, DLL search paths, analyzers | shipped | core | R11, R11b |
 | `windows-desktop-apps` | `coding` | Windows desktop programs: toolkits, DPI, dark mode, data folders, single instance, notifications, crashes | shipped | standard | R41 |
 | `windows-app-shipping` | `coding` | Windows desktop programs: freezing and publishing, signing, installers, updates, download warnings | shipped | standard | R41 |
-| `linux-app-shipping` | `coding` | Shipping a desktop program on Linux: AppImage, Flatpak or a distribution package, menus and icons, updates, signing, and programs that call a tool inside a container | shipped | standard | R65 |
+| `linux-app-shipping` | `coding` | Shipping a desktop program on Linux: AppImage, Flatpak or a distribution package, menus and icons, updates, signing, and programs that call a tool inside a container | shipped | standard | R65, R78 |
 | `python-web-apps` | `coding` | Building a small in-house web app in Python: layout, data, scheduled work, sign-in, tests and upkeep | planned | standard | R69 |
 | `qt-desktop-apps` | `coding` | Desktop programs with PySide6: threads, outside tools, clean closing, models and views, crashes, testing and shipping | planned | standard | R70 |
 | `powershell-scripts` | `coding` | PowerShell 7 and Windows PowerShell 5.1 | shipped | core | R11, R11b |
@@ -270,8 +301,8 @@ Grouped by subject; the Skill column is each module's one home.
 | `email-authentication` | `operations` | SPF, DKIM and DMARC under the 2026 standard, moving to reject, what Gmail, Yahoo and Outlook.com require, scanners and apps, reports and headers, DNS and mail-host moves | shipped | core | R44 |
 | `payment-fraud-and-insurance` | `operations` | The first hour after a fraudulent payment, what a US bank can recover, a payment-change rule to adopt, cyber insurance applications and claims, and the lists to keep | shipped | core | R44 |
 | `shop-floor-network` | `operations` | Old Windows machine controllers: edition and end dates, isolation, program transfer, scanning, vendor access, imaging and restore, and 911 duties for shop phones | shipped | core | R44 |
-| `machine-data` | `operations` | Reading what shop machines already know: run time, starts, faults and alarms by MTConnect, OPC UA, a controller's files or a sensor, and storing them so the numbers can be trusted | shipped | standard | R62 |
-| `mixed-windows-linux` | `operations` | Windows 11 and Linux side by side: one PC with both, WSL and virtual machines, and sharing files, screens and printers | shipped | standard | R67 |
+| `machine-data` | `operations` | Reading what shop machines already know: run time, starts, faults and alarms by MTConnect, OPC UA, a controller's files or a sensor, and storing them so the numbers can be trusted | shipped | standard | R62, R62b |
+| `mixed-windows-linux` | `operations` | Windows 11 and Linux side by side: one PC with both, WSL and virtual machines, and sharing files, screens and printers | shipped | standard | R67, R67c |
 | `linux-pcs-at-work` | `operations` | Linux desktops in a company on Active Directory and Microsoft 365: sign-in, control and proof, doing the job, and a trial | planned | standard | R67b |
 | `staying-up` | `operations` | Outage sheets, a second internet line and its failover test, UPS and shutdown, generators, a cloud vendor's outage and its credits, testing the plan, security questionnaires | shipped | core | R53 |
 | `business-phones` | `operations` | 911 duties by role, locations for desk, wireless and remote phones, Teams and its survivable mode, copper retirement, porting, and fire alarm, elevator and burglar alarm lines | shipped | core | R53 |
@@ -281,7 +312,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `pdf-from-code` | `business-apps` | Tagged PDF and PDF/UA from code, checked with veraPDF | shipped | core | R20c |
 | `power-query-and-dax` | `business-apps` | Power Query M and the data model: sources, query folding, refresh, DAX measures and time intelligence | shipped | core | R16, R16c |
 | `office-scripts-and-add-ins` | `business-apps` | Office Scripts with Power Automate, Office JavaScript add-ins, custom functions and the unified manifest | shipped | core | R16, R16c |
-| `microsoft-365-automation` | `business-apps` | Power Automate, Microsoft Graph, SharePoint and Outlook: choosing one, the permissions it needs, who owns a flow when someone leaves, and telling when it stops | shipped | standard | R63 |
+| `microsoft-365-automation` | `business-apps` | Power Automate, Microsoft Graph, SharePoint and Outlook: choosing one, the permissions it needs, who owns a flow when someone leaves, and telling when it stops | shipped | standard | R63, R78 |
 | `google-sheets-and-apps-script` | `business-apps` | Google Sheets workbooks people use and Apps Script: limits, named functions, `LET` and `LAMBDA`, protected ranges, Gemini in Sheets, triggers, quotas and `clasp` | shipped | core | R16c |
 | `word-documents` | `business-apps` | Generating and filling Word templates | shipped | core | R16, R16b, R20c |
 | `epicor-kinetic` | `business-apps` | BPM, BAQ, REST API v2, Functions, from public knowledge only | shipped | core | R16 |
@@ -413,27 +444,28 @@ palettes in `visual-design`, not in `excel-master`.
    | Wave | Research | Skills and modules | Old copies deleted when it ships | Status |
    |---|---|---|---|---|
    | 1 | R15, R09, R11, R10 | `coding` with its contract, `bash-coding`, `python-coding`, `powershell-scripts`, `csharp-coding`, `javascript-coding`, `html-coding` | the six old language skills | Shipped 2026-10-26 in release 0.1.22. The six old copies are deleted |
-   | 2 | R06, R06b, R07, R14, R19, R23, R28 | `testing`; `coding`'s `error-handling`; `operations`' `log-analysis`; `data`; `architecture`'s `api-patterns`; `human-factors`; `optimization-and-scheduling` | `testing-patterns`, `error-handling`, `log-parser`, `sql-craftsman`, `api-patterns`, `human-factor-audit` | Shipped 2026-11-11, except `data` and `api-patterns`, built 2026-12-03. Deleted: `testing-patterns`, `error-handling`, `log-parser` and `human-factor-audit`. `sql-craftsman` and `api-patterns` wait for the owner's word once their successors merge |
-   | 3 | R16, R11 | `coding`'s `vba-coding`; `business-apps`; `operations`' `windows-admin` | `vba-coding`, `excel-master`, `epicor-bpm`, `solidworks-automation`, `procedure-generator`, `windows-admin` | `windows-admin` shipped early, on 2026-11-11, and its old copy is deleted. `vba-coding`, `excel-master`, `epicor-kinetic` and `solidworks-automation` built on 2026-11-26, from the intake in [research/runs/2026-11-26-intake-wave-3.md](research/runs/2026-11-26-intake-wave-3.md); they shipped by 0.1.49. `procedure-generator`'s successor is the private companion's `samscreen-documents` |
-   | 4 | R25, R13, R15, R20 | `coding`'s `go-coding`, `rust-coding`, `php-coding`, `ruby-coding`; `operations`' `docker-containers`, `linux`, `networking-security`; `visual-design` | those seven, `linux-troubleshooting`, `my-theme` once the company palette is in the private companion, and last `code-standards` | Shipped early: `docker-containers`, `linux` and `networking-security` on 2026-11-11, and `visual-design` on 2026-11-16. Deleted: `docker-containers` and `networking-security`. No deletion of `linux-troubleshooting` is recorded, and `my-theme` stays. `php-coding`, `ruby-coding`, `go-coding` and `rust-coding` shipped on 2026-12-03, from R13 and R25; the owner deletes the old `go-coding` and `rust-coding` |
+   | 2 | R06, R06b, R07, R14, R19, R23, R28 | `testing`; `coding`'s `error-handling`; `operations`' `log-analysis`; `data`; `architecture`'s `api-patterns`; `human-factors`; `optimization-and-scheduling` | `testing-patterns`, `error-handling`, `log-parser`, `sql-craftsman`, `api-patterns`, `human-factor-audit` | Shipped 2026-11-11, except `data` and `api-patterns`, built 2026-12-03. Deleted: `testing-patterns`, `error-handling`, `log-parser` and `human-factor-audit`. The successors of `sql-craftsman` and `api-patterns` have shipped; no deletion of either is recorded |
+   | 3 | R16, R11 | `coding`'s `vba-coding`; `business-apps`; `operations`' `windows-admin` | `vba-coding`, `excel-master`, `epicor-bpm`, `solidworks-automation`, `procedure-generator`, `windows-admin` | `windows-admin` shipped early, on 2026-11-11, and its old copy is deleted. `vba-coding`, `excel-master`, `epicor-kinetic` and `solidworks-automation` built on 2026-11-26, from the intake in [research/runs/2026-11-26-intake-wave-3.md](research/runs/2026-11-26-intake-wave-3.md); they shipped 2026-11-30 in release 0.1.39. Deleted: `vba-coding`, `excel-master` and `epicor-bpm`. `procedure-generator`'s successor is the private companion's `samscreen-documents` |
+   | 4 | R25, R13, R15, R20 | `coding`'s `go-coding`, `rust-coding`, `php-coding`, `ruby-coding`; `operations`' `docker-containers`, `linux`, `networking-security`; `visual-design` | those seven, `linux-troubleshooting`, `my-theme` once the company palette is in the private companion, and last `code-standards` | Shipped early: `docker-containers`, `linux` and `networking-security` on 2026-11-11, and `visual-design` on 2026-11-16. Deleted: `docker-containers` and `networking-security`. No deletion of `linux-troubleshooting` is recorded, and `my-theme` stays. `php-coding`, `ruby-coding`, `go-coding` and `rust-coding` shipped on 2026-12-03, from R13 and R25; no deletion of the old `go-coding` and `rust-coding` is recorded |
    | When needed | R15, R15b | `linux-gaming` | `linux-gaming` | Shipped 2026-12-03, from R15b |
 
-   The Status column is as of 2026-11-16, with each deletion as `docs/decisions.md` records it
-   (2026-10-26 and 2026-11-11).
+   The Status column is as of 2026-12-28, with each deletion as `docs/decisions.md` records it
+   (2026-10-26, 2026-11-11 and 2026-11-30).
 
    Each rebuild takes the old skill's topics from the intake, writes from primary sources with
    dated facts, makes every example pass the checker, and gets a fresh review and its trigger
    tests. Before it merges, the owner deletes the old copies the table names from claude.ai, in
    their own settings and in the organization library's inventory, because the merge reaches
-   chat through the plugins' sync of `main` (2026-10-26). The owner's claude.ai tries follow
-   the merge, and the release then reaches cloud sessions through the release's hook.
-   `code-standards` goes last because the old language skills, `docker-containers` and
-   `networking-security` say they must read it first.
+   chat through the plugins' sync of `main` (2026-10-26), for an account that added this
+   repository as a personal marketplace. The organization's catalog is pinned, so the owner's
+   claude.ai tries wait until its pins move to the release. The release then reaches cloud sessions
+   through the release's hook. `code-standards` goes last because the old language skills,
+   `docker-containers` and `networking-security` say they must read it first.
 
 4. **Colleagues:** as of 2026-10-16, the organization's library installed all 28 of the
    owner's old skills then on claude.ai for everyone in the organization, where colleagues use
-   claude.ai and Claude Code. Since then the owner has deleted 13 old copies as their
-   successors shipped, on 2026-10-26 and 2026-11-11 (`docs/decisions.md`), so fewer remain.
+   claude.ai and Claude Code. Since then the owner has deleted 16 old copies as their
+   successors shipped, by 2026-11-30 (`docs/decisions.md`), so fewer remain.
    The waves table names them. Deleting an old copy takes it from colleagues too. The owner
    chose to keep deleting each old copy as its successor ships, and to have colleagues add
    this repository's plugins themselves (2026-10-16).
@@ -445,8 +477,9 @@ palettes in `visual-design`, not in `excel-master`.
   (44).
 - **`my-theme`'s palette is the owner's employer's,** so it stays on the account, and
   `visual-theme` publishes no palette from it (46).
-- **PowerPoint and PDF** are left to Anthropic's `pptx` and `pdf` skills, unless a repository
-  needs to generate them (47).
+- **PowerPoint and PDF** are left to Anthropic's `pptx` and `pdf` skills (47), apart from PDFs
+  written by code, in `pdf-from-code`, and Office themes and charts, in
+  `office-themes-and-charts`.
 - **Old copies with known dangerous examples** stay on until their successors ship (48).
 - **Every skill works in Claude Code first and on claude.ai too,** with extra effort where it
   takes some. Descriptions are capped at 250 characters (2026-10-15). The room for 100 skills
@@ -457,7 +490,7 @@ palettes in `visual-design`, not in `excel-master`.
   it into each repository's `.claude/settings.json` as `skillOverrides`, which Claude Code
   applies to synced skills, tested here on 2026-10-15. It starts with `procedure-generator`,
   `markdown-standards`, the three retired skills, and Anthropic's skills the owner doesn't use
-  in repositories. Its bootstrap step is a change to the standard, proposed on its own (2026-10-15).
+  in repositories. Its bootstrap step shipped in standard v0.45.0.
 - **Anthropic's skills:** `docx`, `xlsx`, `pptx` and `pdf` stay on. `skill-creator` stays as a
   reference, on in this repository only, unless `skill-builder` replaces it (2026-10-15).
 - **Company material,** such as the company theme, template and the Epicor and SOLIDWORKS
@@ -467,6 +500,8 @@ palettes in `visual-design`, not in `excel-master`.
   above, in a change of its own there.
 
 ## Lessons waiting for their module
+
+None is waiting on 2026-12-28.
 
 What live repositories taught that belongs to a module not built yet, or to a shipped module
 that hasn't taken it in, marked "waiting, module shipped". Each module takes its lessons in
@@ -500,6 +535,7 @@ What it becomes:
   - new projects and the starter files;
   - the configuration file map, file governance, the release gate and cross-repository
     contracts;
+  - `keeping-current`, the skill's one module, shipped in v0.53.0;
   - `other-tools.md`, which says how to use the skill with other AIs and lists each Claude
     Code-only feature with what it does.
 - **`assets/`:** the starter files as tested templates, and the run report's skeleton and schema.
@@ -585,9 +621,9 @@ before it's built:
     the owner's yes; and the catalog's version is bumped at each release.
   - **When it loads:** a description narrowed to runs that name it, since an uploaded skill
     can't carry `disable-model-invocation`. That needs the trigger evaluations the authoring
-    review asks for. The Help Center gives an uploaded skill's description 200 characters at
-    most, where the specification allows 1,024. This skill's is 217 on 2026-11-16, within this
-    repository's cap of 250 but still over the 200 for an upload.
+    review asks for. The Help Center gives an uploaded skill's description 200 characters at most,
+    where the specification allows 1,024. This repository's cap is 250. The upload route is
+    overtaken, as above, so the 200 no longer binds.
   - **A new project's recommendation:** at least two languages compared, each dependency
     checked against its registry, and each version against current release notes. Code models
     favor Python, name packages that don't exist (at least 5.2% of those from commercial
@@ -596,8 +632,8 @@ before it's built:
   - **Tests in the owner's browser** settle what's left. Three are in the first pass's section
     10: what refreshes claude.ai's copy, with Check for updates tried before any version
     change; what a same-name upload does; and whether `skillOverrides` reaches a synced skill
-    (F37). That last one is done: it does, tested here on 2026-10-15. A fourth comes with the
-    first upload: whether a description over 200 characters is accepted.
+    (F37). That last one is done: it does, tested here on 2026-10-15. The tests of an upload are
+    overtaken with that route.
 
 | Piece | What moves | Status |
 |---|---|---|
@@ -616,7 +652,7 @@ trigger.
 
 | Item | What it is | Status | Trigger |
 |---|---|---|---|
-| Weekly currency check | The Freshness workflow, each Monday: facts due or whose quote is gone (`--due`, `--verify`), and dependencies behind their newest release (`--outdated`), each kept as one open issue | shipped | done, 2026-10-20 |
+| Weekly currency check | The Freshness workflow, each Monday: facts due or whose quote is gone (`--due`, `--verify`), a stale dependency map (`--bom-check`), and dependencies behind their newest release (`--outdated`), each kept as one open issue | shipped | done, 2026-10-20 |
 | End-of-life warning | A runtime or dependency whose support ends within six months. `--due` counts a fact due when its own words date an end of support, after a word such as "ends", "ended", "to" or "until", that falls within six months or has passed since the fact was checked, so the weekly check names it | shipped | done, 2026-11-16 |
 | `copier` template | The standard's starter files, so a new repository is set up without a session | planned | the first repository set up from this one |
 | A repository's own skills | `skillcheck --project` on a consuming repository's `.claude/skills/`, without this catalog's checks; `metadata` status `draft` as the marker for a draft, named in the summary; a warning for a skill's script no test names. Both audited repositories' steward skills asked for it (`docs/decisions.md`, 2026-11-24) | shipped | done, 2026-11-24 |
@@ -625,4 +661,4 @@ trigger.
 | `upstream-defects.md` | The standard's register of upstream defects shared across repositories | planned | the first upstream defect found |
 | Map refresh on dependency updates | Dependabot's pull requests change the lockfiles but not `bom.json` or `docs/dependencies.md`. CI's `--bom-check` fails such a pull request until a session regenerates the map in its branch before merging, as the owner chose on 2026-10-13 | shipped | done |
 | Fewest dependencies here | This repository's own dependencies and pins, in `pyproject.toml`, `package.json` and CI, held to the R21 rule | planned | the rule is in the standard |
-| One archive rule for every repository | Every repository keeps what is finished but worth keeping in a consistent way, tagged by version, release or date. Identical where that serves, with an archive branch beside any `evidence` branch as one candidate form; where a repository does otherwise, the difference is deliberate, recorded with its reason, and obvious to a reader of that repository. Before the rule, each did it differently: one audited repository keeps a `docs/archive/` folder in its main branch, another deletes finished work and keeps it in history, and this repository deleted it too. The rule is in the standard from v0.49.0, in dimension 10, approved on 2026-11-03. This repository is done: on 2026-11-03 it moved finished work to an orphan `archive` branch, indexed in [docs/archive.md](docs/archive.md) (`docs/decisions.md`, 2026-11-03). The audit kit and the repositories the standard audits are still to be brought into line, by audit | planned | this repository: done, 2026-11-03. The audit kit and the audited repositories: their next audit. The owner asked on 2026-10-29 for it before the next skills release |
+| One archive rule for every repository | Every repository keeps what is finished but worth keeping in a consistent way, tagged by version, release or date. Identical where that serves, with an archive branch beside any `evidence` branch as one candidate form; where a repository does otherwise, the difference is deliberate, recorded with its reason, and obvious to a reader of that repository. Before the rule, each did it differently: one audited repository keeps a `docs/archive/` folder in its main branch, another deletes finished work and keeps it in history, and this repository deleted it too. The rule is in the standard from v0.49.0, in dimension 10, approved on 2026-11-03. This repository is done: on 2026-11-03 it moved finished work to an orphan `archive` branch, indexed in [docs/archive.md](docs/archive.md) (`docs/decisions.md`, 2026-11-03). The audit kit and the repositories the standard audits are still to be brought into line, by audit | planned | this repository: done, 2026-11-03. The audit kit and the audited repositories: their next audit. |

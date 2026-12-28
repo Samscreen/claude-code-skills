@@ -1,5 +1,5 @@
 name: A problem with a skill
-description: Advice that's wrong, out of date, fails or doesn't fit. Claude can draft this for you.
+description: Advice that's wrong, out of date, fails or doesn't fit. Your AI tool can draft this for you.
 title: "<skill>: <what went wrong>"
 body:
   - type: markdown
@@ -30,6 +30,7 @@ body:
         - Claude Code
         - claude.ai
         - Both
+        - Another AI tool
     validations:
       required: true
   - type: textarea

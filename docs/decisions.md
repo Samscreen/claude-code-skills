@@ -6,6 +6,21 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-28: every document checked against the repository, and rewritten where a reader needed it
+
+- **Asked, by the owner:** "review all document ion on both repos. update. and make it look pretty with graphs, charts, images",
+  "accurate to now and our plans for the future", "very informative and LLM friendly to read" (2026-12-28).
+- **Checked:** a separate session compared every document with the code, the records and GitHub's settings. It found 17 places out of
+  date, corrected here except the steward's two, which are in its merge rules and so are the owner's: it names two checks as not yet
+  required that are, and its own review date.
+- **Charts tried and dropped:** four charts of module counts and growth were built, and the owner said "those charts make no sense but
+  look nice", and that pictures "need to show relevent data that makese sense". They're gone, with their code. A picture stays here only
+  where it answers a reader's question: how a request finds a module, how a fact stays true, how a change reaches each copy, how
+  research becomes a rule.
+- **A new page, `docs/installing.md`.** Homes considered: the README, which it had made too long to find anything in;
+  `CONTRIBUTING.md`, which is for people changing the skills; and `docs/withdrawing-a-skill.md`, which covers removal.
+- **Not checked:** the Windows commands, and any tool but Claude Code. Released as 0.1.87.
+
 ## 2026-12-28: Standard v0.53.0: a job that keeps a repository current
 
 - **Asked, by the owner:** "yes", to adding the "keeping current" section to the setup-and-audit standard, releasing it and

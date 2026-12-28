@@ -1,9 +1,8 @@
 # Research runs
 
 One file for each prompt. Each links its filed result in the Result column once it's checked and
-filed, and is marked `not run` until then. R24 and R21b, which unblocked
-`supply-chain-security`, are in, and so are R31, R31b and R32, which unblock `model-choice`,
-`agent-harness` and `multimodal-pipelines` (the owner, 2026-12-01). Each file is the whole prompt:
+filed, and that column is blank until then. Waiting to be run on 2026-12-28: R62b, R67b, R67c and
+R69 to R78. Each file is the whole prompt:
 paste all of it into a new claude.ai chat with Research turned on (or Web search, if Research
 isn't offered).
 
@@ -119,8 +118,8 @@ How to save a report and send it back is in [Taking in a result](../README.md#ta
 | R77 | 2 | [R77-building-mcp-servers.md](R77-building-mcp-servers.md) | Building an MCP server any AI tool can use safely | mcp-servers | |
 | R78 | 3 | [R78-what-the-last-batch-left-out.md](R78-what-the-last-batch-left-out.md) | What R61, R63, R64 and R65 left out: Linux packages, app approvals, IIS under load, three model bills | linux-app-shipping, microsoft-365-automation, load-testing, ai-running-costs | |
 
-Four topics were researched in the building session, before these prompts, so none has a prompt
-here. Their results are filed with the rest:
+R33 to R40, on fabrication, plate, wire and welding, were researched without a prompt here. So were
+four topics from the building session, before these prompts. Their results are filed with the rest:
 
 - The skill-authoring rules:
   [2026-09-23-B-skill-authoring.md](../runs/2026-09-23-B-skill-authoring.md)

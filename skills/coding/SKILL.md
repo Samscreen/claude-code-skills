@@ -166,8 +166,8 @@ status words are the standard's:
 - The owner's earlier language skills, as lists of topics, checks and lessons. Nothing was
   copied from them. What each kept, dropped and why is in this skill's repository, in the
   research results of 2026-10-26.
-- Research runs R03, R04, R07 to R07e, R09, R09b, R10, R10b, R11, R11b, R12, R12b, R13, R15, R17,
-  R18, R25, R41 and R54 to R56, filed in this skill's repository. They were leads until each claim was checked
+- Research runs R03, R03b, R04, R04b, R07 to R07f, R09, R09b, R10, R10b, R11, R11b, R12, R12b, R13,
+  R15 to R18, R25, R30c, R41 and R65, filed in this skill's repository. They were leads until each claim was checked
   at its source.
 
 ## When something here is wrong

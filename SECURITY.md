@@ -1,8 +1,8 @@
 # Security policy
 
-Skills in this repository run inside other people's Claude Code sessions, with their
-permissions, and a skill can bundle scripts. A problem here can reach every repository that
-installs from it.
+Skills in this repository run inside other people's AI sessions, in Claude Code, claude.ai and
+other tools, with their permissions, and a skill can bundle scripts. A problem here can reach every
+repository that installs from it.
 
 ## Reporting a problem
 
