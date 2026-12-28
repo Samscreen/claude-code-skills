@@ -32,6 +32,8 @@ git-workflows' `ci-speed`. The standard's dimension 5,
 5. **Build test data in the test, naming only the fields it's about.** A factory holds the
    defaults, and each test overrides what it checks (fact `ts-factory-boy`). Data is made up,
    never copied from production with people's details in it.
+   Keep one data file or database that an old release wrote, never regenerated, and open it with
+   each new one: an upgrade that loses settings passes every test on fresh data.
 6. **Find what's untested from a list of what the program does, not from coverage** (fact
    `ts-google-beyonce`). Build the list from the program: its commands, options and settings.
    Tag each test with the items it exercises, and fail CI on an item with no test.

@@ -24,8 +24,8 @@ in `screen-media`, visual weld acceptance in `welding-procedures`, and what a te
    at least 300 consecutive parts (fact `qual-ppap`), so get the level, the quantity and any waiver
    in writing before quoting.
 4. **Choose what to measure by what a miss costs and how likely it is.** Three to six features a
-   part is our usual start: those that locate, fit or carry load, and those this process moves. Check a
-   feature before a later step hides it.
+   part is our usual start: those that locate, fit or carry load, and those this process moves.
+   Check a feature before a later step hides it.
 5. **Pick the gauge by its error, not its display.** A caliper that reads to 0.0005 in is allowed
    ±0.001 in outside and ±0.002 in on inside, step and depth at 4 to 6 in (fact `qual-caliper`). So
    it suits ±0.010 in, is marginal at ±0.005 in, and is wrong for ±0.002 in. Ten to one is a habit,

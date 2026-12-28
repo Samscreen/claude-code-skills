@@ -26,6 +26,10 @@ It covers what to do once the data is in history. Keeping it out in the first pl
    rotation. It rewrites every later commit, breaks everyone's clone and strands every citation.
    Rotation is the remedy; a rewrite is cleanup.
 4. **Name the secret by where it was.**
+5. **Know what the scan leaves out.** Git's log shows no change a merge commit itself made, such as
+   a value typed while settling a conflict (fact `git-log-merges`): run
+   `gitleaks git . --log-opts="--all -m"`. By default it also skips Word, Excel, PDF and picture
+   files by name (fact `gitleaks-skips`), so turn those to text and scan that.
 
 project-bootstrap-and-audit rates secret handling, push protection and the secret-scan job
 (dimension 7), and its facts give push protection's defaults.
@@ -168,6 +172,8 @@ Versions, dates and defaults, each named elsewhere by its ID.
 | `sdr-version` | GitHub's procedure for removing sensitive data needs git-filter-repo 2.47 or later, for `--sensitive-data-removal` | [Removing sensitive data](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository) | "You need a version with the `--sensitive-data-removal` flag, meaning at least version 2.47." | 2026-10-12 | 2027-04-12 |
 | `rewrite-signatures` | Rewriting history removes commit and tag signatures, so rewritten commits lose GitHub's Verified badge | [Removing sensitive data](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository) | "will simply remove the signatures" | 2026-10-12 | 2027-04-12 |
 | `pr-refs-readonly` | A push can't change or delete `refs/pull/*`, so old commits a pull request holds stay until GitHub Support removes them | [Removing sensitive data](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository) | "This command will fail to push any refs starting with `refs/pull/`, since GitHub marks those as read-only." | 2026-10-12 | 2027-04-12 |
+| `git-log-merges` | `git log -p` shows no diff for a merge commit unless told to | [git-log](https://raw.githubusercontent.com/git/git/master/Documentation/git-log.adoc) | "is explicitly given, merge commits" | 2026-12-28 | 2027-12-28 |
+| `gitleaks-skips` | gitleaks' default rules skip Office files, PDFs and pictures by file name | [gitleaks.toml](https://raw.githubusercontent.com/gitleaks/gitleaks/master/config/gitleaks.toml) | "(?i)\.(?:docx?" | 2026-12-28 | 2027-06-28 |
 
 ## Sources
 

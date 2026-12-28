@@ -146,11 +146,13 @@ Watch the clock, and check a call, a card payment, the ERP and the VPN each time
 ### Test the street side
 
 - **The reason:** most failures leave the cable to the firewall lit, so a link check sees nothing.
+- **What it costs:** a false switch when the address you test is down, so test two.
 - **What others do:** Netgate tests cable, modem and outside line apart (fact `up-monitor`).
 
 ### Shut down, don't ride through
 
 - **The reason:** runtime is short, and a long outage outlasts any small battery.
+- **What it costs:** a program on each server, tested by pulling the plug.
 - **When to choose differently:** a generator that's tested with the UPS.
 
 ## Facts

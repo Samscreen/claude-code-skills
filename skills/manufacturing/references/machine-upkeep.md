@@ -1,27 +1,31 @@
 # Keeping shop machines running
 
 Read this for a fault that comes and goes, for proving a repair worked, for grounding and electrical
-noise on a plasma table, and for deciding what to inspect, replace, stock and record on shop machines.
+noise on a plasma table, and for deciding what to inspect, replace, stock and record on shop
+machines.
 
-Cut settings and consumable life are `cutting-process-settings`'. Buying a machine, and guarding and lockout
-before first use are `buying-machines`' and `machine-safety`'. A controller's Windows and network are `operations`'.
+Cut settings and consumable life are `cutting-process-settings`'. Buying a machine, and guarding and
+lockout before first use are `buying-machines`' and `machine-safety`'. A controller's Windows and
+network are `operations`'.
 
 ## Rules
 
 1. **Write the fault down before touching anything:** code, position, moment in the cycle, program,
-   setting, time and temperature. Log the good starts too, or "one in twenty" can't be known.
+   setting, time and temperature. Log good starts too, or "one in twenty" can't be known.
 2. **Look for where faults cluster before buying a part.**
 3. **Change one thing at a time,** with the date and the start count.
-4. **Call it fixed only after enough clean starts under the same conditions.** The table below says how many.
-5. **Follow the maker's current procedure for that model,** and its own hours, not a general interval.
+4. **Call it fixed only after enough clean starts under the same conditions.** The table below says
+   how many.
+5. **Follow the maker's current procedure for that model,** and its own hours, not a general
+   interval.
 6. **Count hours or starts, not months,** for parts that wear with use.
-7. **Work inside a power supply or drive cabinet is for a qualified person,** locked out, discharged and
-   tested dead. An interlock isn't a lockout (fact `mu-interlock`).
-8. **Keep what was removed,** labeled, until the fix is proven.
+7. **Work inside a power supply or drive cabinet is for a qualified person,** locked out, discharged
+   and tested dead. An interlock isn't a lockout (fact `mu-interlock`).
+8. **Keep what you removed,** labeled, until the fix is proven.
 
 ### Finding a fault that comes and goes
 
-Put one row per fault in a sheet, then sort by each column in turn:
+Put one row per fault in a sheet, then sort by each column:
 
 | Faults cluster at | Look first at |
 |---|---|
@@ -33,14 +37,14 @@ Put one row per fault in a sheet, then sort by each column in turn:
 | Nothing at all | Too few faults logged. Keep logging |
 
 The table is reasoning from how parts fail, not a maker's rule. A cable that bends all day fails in
-its insulation or shield before it shows outside, and a broken shield looks like bad electronics (fact
-`mu-flex`).
+its insulation or shield before it shows outside, and a broken shield looks like bad electronics
+(fact `mu-flex`).
 
-- **Try to make it happen on demand.** Jog across the place, run the program cold and hot. With the power
-  locked out, flex the cable there while a meter watches continuity. A fault you can call up is
-  proven fixed in a few tries.
-- **A swap is a fair test** when it's one part, it can be swapped back, and the fault is frequent enough
-  to prove the result. In a quiet spell, any swap looks like a cure.
+- **Try to make it happen on demand.** Jog across the place, run the program cold and hot. With the
+  power locked out, flex the cable there while a meter watches continuity. A fault you can call up
+  is proven fixed in a few tries.
+- **A swap is a fair test** when it's one part, it can be swapped back, and the fault is frequent
+  enough to prove the result. In a quiet spell, any swap looks like a cure.
 - **Call the maker** when it needs measurements inside the supply, survives the ground checks, or
   touches a safety circuit. Send the log: codes, serial numbers, firmware and what was tried.
 
@@ -55,8 +59,8 @@ only 10%, 5% or 1% of the time with nothing fixed:
 | 1 in 50 | 114 | 149 | 228 |
 | 1 in 200 | 460 | 598 | 919 |
 
-For any other rate, take three times N for 95%. The formula is `ln(1 - C) / ln(1 - 1/N)`, rounded up,
-with C the confidence as a decimal.
+For any other rate, take three times N for 95%. The formula is `ln(1 - C) / ln(1 - 1/N)`, rounded
+up, with C the confidence as a decimal.
 
 - **Twenty clean starts against a 1 in 20 fault prove little:** luck gives that 36% of the time.
 - **Count only starts under the fault's own conditions.** If it came one time in 15 on hot
@@ -70,67 +74,72 @@ panel, the cutting current's path through the work lead, and the high-frequency 
 
 What Hypertherm asks for, in its 2006 bulletin and its current XPR guide:
 
-- **One bus bar on the table is the common, or star, point** (fact `mu-star`). Each cabinet has its own
-  cable to it. A second bar on the gantry collects the gantry's parts, and one heavy cable joins it
-  to the table's (fact `mu-gantry`). So a gantry isn't wrongly "daisy-chained" when it's wired that way.
-  **The ignition (high-frequency) console is the exception:** its cable runs straight to the table's bar (fact `mu-rhf`).
+- **One bus bar on the table is the common, or star, point** (fact `mu-star`). Each cabinet has its
+  own cable to it. A second bar on the gantry collects the gantry's parts, and one heavy cable joins
+  it to the table's (fact `mu-gantry`). So a gantry isn't wrongly "daisy-chained" when it's wired
+  that way. **The ignition (high-frequency) console is the exception:** its cable runs straight to
+  the table's bar (fact `mu-rhf`).
 - **Rails not welded to the table** are wired to it from both ends, by the shortest path.
 - **A ground rod within 6 m (20 ft)** (fact `mu-rod`), meeting local code.
-- **Under 1 ohm** is satisfactory for most (fact `mu-ohm`); the guide doesn't say between which points. Measure
-  the bonded joints, and leave the rod's resistance to earth to an electrician. Cable size differs by document: 4 AWG in the
-  XPR guide. Use your model's.
-- **Copper or brass hardware;** only the studs welded to the table may be steel (fact `mu-hardware`).
+- **Under 1 ohm** is satisfactory for most (fact `mu-ohm`); the guide doesn't say between which
+  points. Measure the bonded joints, and leave the rod's resistance to earth to an electrician.
+  Cable size differs by document: 4 AWG in the XPR guide. Use your model's.
+- **Copper or brass hardware;** only the studs welded to the table may be steel (fact
+  `mu-hardware`).
 - **Copper braid at least ½ in wide** from the torch breakaway to the lifter (fact `mu-braid`).
-- **The arc-voltage divider's cable has its shield joined at the plasma supply only;** other signal cables join at
-  both ends, on the connector's shell, never through a pin.
+- **The arc-voltage divider's cable has its shield joined at the plasma supply only;** other signal
+  cables join at both ends, on the connector's shell, never through a pin.
 
-**Two warnings.** The XPR guide gives the lifter's ground two routes on one page: straight to the table's
-bar, and to the gantry's bar. Ask the table's builder which it used. And Hypertherm says its practices "are not
-known to succeed in every case" (fact `mu-nocure`): good grounding rules out a cause, it doesn't promise a cure.
+**Two warnings.** The XPR guide gives the lifter's ground two routes on one page: straight to the
+table's bar, and to the gantry's bar. Ask the table's builder which it used. And Hypertherm says its
+practices "are not known to succeed in every case" (fact `mu-nocure`): good grounding rules out a
+cause, it doesn't promise a cure.
 
 **The ground rod doesn't replace the safety ground.** Earth resists too much for a fault to trip the
 breaker through it (fact `mu-earth`). Disconnecting a safety ground "to stop noise" can kill.
 
-Check each month: joints tight, bright and unpainted; cables whole; slats and the work clamp on clean metal.
+Check each month: joints tight, bright and unpainted; cables whole; slats and the work clamp on
+clean metal.
 
 ### Deciding what to maintain, and when
 
 - **Most failures don't follow age.** Across three studies NASA cites, 77% to 92% were random (fact
-  `mu-random`), mostly in aircraft and ships. Overhauling such parts on a calendar can add failures (fact
-  `mu-overhaul`).
-- **Parts that wear, tire or corrode do follow use:** contactors, relays, leads, seals, belts, filters,
-  coolant. Replace those by hours.
-- **Inspect at least three times within the warning period,** from the first sign to failure (fact `mu-three`). If a
-  bearing gives six weeks of noise, listen every two weeks. Look three to four times as often once
-  there's a sign.
+  `mu-random`), mostly in aircraft and ships. Overhauling such parts on a calendar can add failures
+  (fact `mu-overhaul`).
+- **Parts that wear, tire or corrode do follow use:** contactors, relays, leads, seals, belts,
+  filters, coolant. Replace those by hours.
+- **Inspect at least three times within the warning period,** from the first sign to failure (fact
+  `mu-three`). If a bearing gives six weeks of noise, listen every two weeks. Look three to four
+  times as often once there's a sign.
 - **Run some things to failure on purpose:** cheap, spared, harmless, quick to change.
-- **Convert a maker's calendar to your hours.** One press brake maker's table assumes one shift (fact
-  `mu-shift`), and a compressor's says every 2,000 hours or six months (fact `mu-comp`). With two shifts, the hours
-  come first; on a machine that sits, the months do.
+- **Convert a maker's calendar to your hours.** One press brake maker's table assumes one shift
+  (fact `mu-shift`), and a compressor's says every 2,000 hours or six months (fact `mu-comp`). With
+  two shifts, the hours come first; on a machine that sits, the months do.
 
-**An example by arc hours.** Hypertherm's XPR guide calls arc hours most accurate (fact `mu-arc`), and
-puts 500 a year on each daily shift (fact `mu-500`). Read the real figure from the controller (`machine-data`, in `operations`), since a
-busy table passes it. At its intervals, a shop that cuts 1,500 hours a year reaches the
-3,000-hour items in two years, not six.
+**An example by arc hours.** Hypertherm's XPR guide calls arc hours most accurate (fact `mu-arc`),
+and puts 500 a year on each daily shift (fact `mu-500`). Read the real figure from the controller
+(`machine-data`, in `operations`), since a busy table passes it. At its intervals, a shop that cuts
+1,500 hours a year reaches the 3,000-hour items in two years, not six.
 
 **Savings claims.** The US Energy Department estimates 12% to 18% saved by preventive over reactive
-maintenance (fact `mu-doe`). "Reactive costs three to five times as much" had no study behind it that could be
-found. Use your own downtime.
+maintenance (fact `mu-doe`). "Reactive costs three to five times as much" had no study behind it
+that could be found. Use your own downtime.
 
 ### Spares and records
 
-- **Stock a part when a day's stop costs more than the part, it's slow to arrive, and it does fail.** Ask the
-  maker for its critical-spares list with prices and lead times.
+- **Stock a part when a day's stop costs more than the part, it's slow to arrive, and it does
+  fail.** Ask the maker for its critical-spares list with prices and lead times.
 - **Note which serial numbers a part fits.** Boards change within one model's life.
-- **Keep one folder a machine:** serial numbers, firmware, prints, manuals with revision, settings and a
-  backup, the fault log, hours at each service, who to call and the customer number.
+- **Keep one folder a machine:** serial numbers, firmware, prints, manuals with revision, settings
+  and a backup, the fault log, hours at each service, who to call and the customer number.
 
 ### Electrical work
 
 Discharge capacitors, then test for dead: turning a machine off does neither (facts `mu-cap`,
-`mu-dead`). Hypertherm limits any work behind the power supply's covers to a qualified technician (fact
-`mu-qual`). An operator can look, clean outside, read counters and write the log. Tightening a
-ground joint, with the power locked out, is for someone trained and authorized to lock out (fact `mu-authorized`).
+`mu-dead`). Hypertherm limits any work behind the power supply's covers to a qualified technician
+(fact `mu-qual`). An operator can look, clean outside, read counters and write the log. Tightening a
+ground joint, with the power locked out, is for someone trained and authorized to lock out (fact
+`mu-authorized`).
 
 ## Mistakes
 
@@ -155,9 +164,10 @@ ground joint, with the power locked out, is for someone trained and authorized t
 
 ### Logging before swapping
 
-**The reason:** a fault that comes and goes stops by itself for a while, so a swap in a quiet
-spell gets the credit. It's reasoned practice: no study was found. **Cost:** a line for each fault and a count of starts. **Choose
-differently** when the fault is constant: then test and replace straight away.
+**The reason:** a fault that comes and goes stops by itself for a while, so a swap in a quiet spell
+gets the credit. It's reasoned practice: no study was found. **Cost:** a line for each fault and a
+count of starts. **Choose differently** when the fault is constant: then test and replace straight
+away.
 
 ### Proving by count
 

@@ -361,8 +361,15 @@ def _row(where: str, number: int, cells: list[str], problems: list[str]) -> Fact
     sources = tuple(LINK.findall(source) + COMMAND.findall(source))
     if not sources:
         wrong.append(f"the source is neither an https link nor `{LS_REMOTE}<https URL>`")
+    quotes = tuple(each.replace('\\"', '"') for each in QUOTED.findall(quote))
+    quotes = quotes or tuple(CODE.findall(quote))
     if not quote:
         wrong.append("the quote is empty")
+    elif not quotes and "by hand" not in quote.lower():
+        wrong.append(
+            'the quote has nothing in "double quotes" or `backticks` to look for at the source; '
+            "quote it, or say it's checked by hand"
+        )
     checked_on, due_on = _day(checked), _day(check_by)
     if checked_on is None or due_on is None:
         wrong.append("the dates are not both YYYY-MM-DD")
@@ -371,14 +378,13 @@ def _row(where: str, number: int, cells: list[str], problems: list[str]) -> Fact
     if wrong:
         problems.append(f"line {number}: {'; '.join(wrong)}")
         return None
-    quotes = tuple(each.replace('\\"', '"') for each in QUOTED.findall(quote))
     ends = tuple((written, day) for written in END.findall(text) if (day := _end_day(written)))
     return Fact(
         where,
         number,
         name.group(1),
         sources,
-        quotes or tuple(CODE.findall(quote)),
+        quotes,
         due_on,
         checked_on,
         ends,

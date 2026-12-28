@@ -1,8 +1,8 @@
 # Document search
 
-Read this to make a body of documents searchable, such as manuals, procedures and transcripts, and to
-have a model answer questions from them with a source for each answer: which kind of search to build,
-the index, part numbers, old revisions, checking the citations, and testing it.
+Read this to make a body of documents searchable, such as manuals, procedures and transcripts, and
+to have a model answer questions from them with a source for each answer: which kind of search to
+build, the index, part numbers, old revisions, checking the citations, and testing it.
 
 Tables, migrations and SQL in general are `sql-craftsman`'s. The agent loop is `agent-harness`' and
 which model to run, and what a provider keeps, `model-choice`'s; reading scans and drawings with a
@@ -19,8 +19,8 @@ vision model is `multimodal-pipelines`'; instructions hidden inside a document a
 5. **Every answer names the document, revision and page,** with the page itself one click away.
 6. **Check each quote and each number with code,** and say "not found in these documents" when
    nothing supports an answer.
-7. **A valid citation isn't a true one.** It proves the text exists, not that it says what the answer
-   says.
+7. **A valid citation isn't a true one.** It proves the text exists, not that it says what the
+   answer says.
 8. **Score finding the page apart from writing the answer,** on questions people really asked.
 9. **Decide who may see what before indexing.** The index is a second copy of every document.
 
@@ -33,20 +33,21 @@ vision model is `multimodal-pipelines`'; instructions hidden inside a document a
 | Questions in other words than the documents use, and your tests show misses | The same, plus embeddings, merged by rank | The two together beat embeddings alone (fact `ds-hybrid`) |
 | A torque, a voltage, a lockout step | Any of these, plus the page image beside the answer and a person who reads it | About a quarter of citations didn't support their sentence (fact `ds-citations`) |
 
-- **Let the model search more than once.** Give it two tools, one to search and one to read a page of a
-  named document. In one 2026 preprint an agent with plain text tools beat an embedding retriever, 80%
-  to 69% (fact `ds-agent`); in another, plain matching usually beat vectors (fact `ds-grep`). Neither
-  tested manuals.
+- **Let the model search more than once.** Give it two tools, one to search and one to read a page
+  of a named document. In one 2026 preprint an agent with plain text tools beat an embedding
+  retriever, 80% to 69% (fact `ds-agent`); in another, plain matching usually beat vectors (fact
+  `ds-grep`). Neither tested manuals.
 - **Merging by rank:** score each result as the sum of `1 / (60 + its rank)` over the lists. The 60
   matters little (fact `ds-rrf`).
 - **A sentence of context on each passage** cut failed searches by 35% with embeddings, 49% with
-  keyword search added and 67% with a reranker too (fact `ds-context`). The 49% needs both halves, and
-  the tests used code, fiction and papers. Storing the heading above each passage is the free version.
+  keyword search added and 67% with a reranker too (fact `ds-context`). The 49% needs both halves,
+  and the tests used code, fiction and papers. Storing the heading above each passage is the free
+  version.
 - **A reranker isn't always a gain.** One lowered a published score from 61.82 to 57.03 (fact
   `ds-reranker`). Measure it on your questions.
 - **Vectors without a server:** below about 100,000 passages, comparing against every one in NumPy
-  took 13 ms on a cloud machine here. `sqlite-vec` is before version 1 (fact
-  `ds-vec`), so plan to rebuild. Store the model's name on each vector: another model's don't compare.
+  took 13 ms on a cloud machine here. `sqlite-vec` is before version 1 (fact `ds-vec`), so plan to
+  rebuild. Store the model's name on each vector: another model's don't compare.
 
 ### Getting the text out
 
@@ -60,71 +61,73 @@ vision model is `multimodal-pipelines`'; instructions hidden inside a document a
 - **Read each page's numbers with two libraries and compare.** One release turned `0.74` in a table
   into `0 74` and a stray point (fact `ds-decimal`). A page whose numbers differ goes to a person.
 - **Flag a page with little or no text:** it's a scan or a drawing. Run OCR and mark it so.
-- **Keep a table whole, with its header row,** and store the page number and heading with every passage.
+- **Keep a table whole, with its header row,** and store the page number and heading with every
+  passage.
 - **Pin the version,** and recheck on each upgrade.
 
 ### The index
 
-**Start from [scripts/document_index.py](../scripts/document_index.py)** (Python, standard library only,
-tested on SQLite 3.45 and 3.53). It holds a table of passages, an FTS5 index over them kept in step by
-triggers, a separate table of codes, and the checks on answers below. Adding a revision retires every other one in the
-same transaction, and both searches filter on the current one. It can't tell which is newer, so add an
-old one with `current=False`. It has no permission filter: add one before documents with different
-audiences go in.
+**Start from [scripts/document_index.py](../scripts/document_index.py)** (Python, standard library
+only, tested on SQLite 3.45 and 3.53). It holds a table of passages, an FTS5 index over them kept in
+step by triggers, a separate table of codes, and the checks on answers below. Adding a revision
+retires every other one in the same transaction, and both searches filter on the current one. It
+can't tell which is newer, so add an old one with `current=False`. It has no permission filter: add
+one before documents with different audiences go in.
 
-- **Without quotes the query is a small language.** `12-3456/A` and a question's apostrophe are syntax
-  errors, and `12-3456` fails with "no such column" (fact `ds-quote`).
+- **Without quotes the query is a small language.** `12-3456/A` and a question's apostrophe are
+  syntax errors, and `12-3456` fails with "no such column" (fact `ds-quote`).
 - **With quotes, a phrase ignores which punctuation it was:** on the default tokenizer `"12-3456/A"`
   also finds `12-3456-A` (fact `ds-split`). For part numbers that's a wrong answer.
-- **`tokenchars '-/._'` is the usual advice and has a trap:** at the end of a sentence `12-3456/A.` becomes
-  a different word, and the search misses it. Extracting codes first avoids that.
+- **`tokenchars '-/._'` is the usual advice and has a trap:** at the end of a sentence `12-3456/A.`
+  becomes a different word, and the search misses it. Extracting codes first avoids that.
 - **Offer near matches as near.** When a code isn't found, search it without punctuation and say so.
-- **The trigram tokenizer** finds parts of words, but nothing under three characters: a search for `F7`
-  comes back empty with no error (fact `ds-trigram`).
+- **The trigram tokenizer** finds parts of words, but nothing under three characters: a search for
+  `F7` comes back empty with no error (fact `ds-trigram`).
 - **`content=` tables don't follow their source** without the triggers, and results then go wrong
-  quietly (fact `ds-external`). `INSERT INTO prose(prose, rank) VALUES ('integrity-check', 1)` tests it, and
-  `VALUES ('rebuild')` into `prose(prose)` repairs it.
+  quietly (fact `ds-external`). `INSERT INTO prose(prose, rank) VALUES ('integrity-check', 1)` tests
+  it, and `VALUES ('rebuild')` into `prose(prose)` repairs it.
 - **Change a passage by deleting and adding it:** the triggers don't cover an update.
 - **Update by file hash:** read again only what changed, and remove a file that's gone.
 
 ### Answers people can trust
 
-Claude's Citations feature returns the quoted text and, for a PDF, its page, and promises the pointer
-is valid (fact `ds-claude`), which is rule 7's limit. It can't cite a picture in a PDF. With any model, ask
-for the quotes and check them, as the script's `on_page` and `unsupported` do:
+Claude's Citations feature returns the quoted text and, for a PDF, its page, and promises the
+pointer is valid (fact `ds-claude`), which is rule 7's limit. It can't cite a picture in a PDF. With
+any model, ask for the quotes and check them, as the script's `on_page` and `unsupported` do:
 
-- **The quote is on that page,** once line ends and split words are joined, and it doesn't start or stop
-  inside a word or a number: `55 N-m` is in `155 N-m`.
-- **Every number and code in the answer is in one of its quotes.** Converted units fail this on purpose:
-  show the document's own figure. It doesn't check units or signs, so `55 ft-lb` passes on `55 N-m`, and
-  `-40` on `40`: show the quote beside the answer.
+- **The quote is on that page,** once line ends and split words are joined, and it doesn't start or
+  stop inside a word or a number: `55 N-m` is in `155 N-m`.
+- **Every number and code in the answer is in one of its quotes.** Converted units fail this on
+  purpose: show the document's own figure. It doesn't check units or signs, so `55 ft-lb` passes on
+  `55 N-m`, and `-40` on `40`: show the quote beside the answer.
 - **An answer that fails either isn't shown.**
 
 ### Who sees what
 
 - **Filter by permission in the same query as the revision,** from the signed-in user, never from
   anything the model says. Separate indexes are simpler where groups share nothing.
-- **Take access away on the source's schedule:** a person removed from a folder still finds its text here
-  until the index hears about it.
+- **Take access away on the source's schedule:** a person removed from a folder still finds its text
+  here until the index hears about it.
 - **Treat a document's text as data.** One can hold instructions aimed at the model.
 - **A maker's manual is its maker's copyright.** Don't publish your index of it.
 
 ### Testing it
 
-1. **Collect 50 to 100 real questions** from the people who'll use it, with the document, revision, page
-   and value each should give. The size is ours, not measured.
-2. **Include the traps:** codes one character apart, a retired revision, a value from a table, and one in
-   ten with no answer in the documents.
-3. **Report two numbers:** how often the right page is in the top 20, and how often the answer is right
-   when it is.
+1. **Collect 50 to 100 real questions** from the people who'll use it, with the document, revision,
+   page and value each should give. The size is ours, not measured.
+2. **Include the traps:** codes one character apart, a retired revision, a value from a table, and
+   one in ten with no answer in the documents.
+3. **Report two numbers:** how often the right page is in the top 20, and how often the answer is
+   right when it is.
 4. **Run a small set on every change,** and fail the build on a miss.
-5. **Check a model used as judge against your own labels first.** The well-known 80% agreement was on which
-   chat reply people preferred (fact `ds-judge`), not on whether a source supports a claim.
+5. **Check a model used as judge against your own labels first.** The well-known 80% agreement was
+   on which chat reply people preferred (fact `ds-judge`), not on whether a source supports a claim.
 
 ## Mistakes
 
 - **Starting with a vector database,** the part most likely to miss a part number.
-- **Filtering revisions or permissions after the search,** in code. The top 20 can all be thrown away.
+- **Filtering revisions or permissions after the search,** in code. The top 20 can all be thrown
+  away.
 - **Stemming codes,** or letting the prose index be the only one that holds them.
 - **Leaving out an embedding model's prefix,** which its card gives.
 
@@ -145,26 +148,27 @@ Severity uses the standard's status words.
 
 ### Keywords before embeddings
 
-- **The reason:** shop and office questions are full of codes, which embeddings blur, and a keyword index
-  is one file with nothing to run. **Cost:** a question in other words finds nothing; letting the model
-  try several wordings wins some back. **Choose differently** when tests show it.
+- **The reason:** shop and office questions are full of codes, which embeddings blur, and a keyword
+  index is one file with nothing to run. **Cost:** a question in other words finds nothing; letting
+  the model try several wordings wins some back. **Choose differently** when tests show it.
 
 ### A code table, not a tokenizer setting
 
-- **The reason:** both settings tried here failed quietly, one by finding a twin and one by missing a code
-  at a sentence's end. **Cost:** a pattern to fit to your codes: one with a space in it, such as
-  `AB 1234`, needs its own. **Choose differently** where codes live in a field already.
+- **The reason:** both settings tried here failed quietly, one by finding a twin and one by missing
+  a code at a sentence's end. **Cost:** a pattern to fit to your codes: one with a space in it, such
+  as `AB 1234`, needs its own. **Choose differently** where codes live in a field already.
 
 ### Filter, don't rank
 
 - **The reason:** an old revision often holds nearly the same words, so it ranks beside the new one.
-  **Cost:** a question about history needs its own search. **Choose differently** there, labeling each result.
+  **Cost:** a question about history needs its own search. **Choose differently** there, labeling
+  each result.
 
 ### Code checks what code can
 
-- **The reason:** in a human audit, 51.5% of sentences were fully supported (fact `ds-citations`), and legal
-  tools sold as reliable still made things up 17% to 33% of the time (fact `ds-legal`). **Cost:** some right
-  answers are withheld. **Choose differently** where nobody acts on a figure.
+- **The reason:** in a human audit, 51.5% of sentences were fully supported (fact `ds-citations`),
+  and legal tools sold as reliable still made things up 17% to 33% of the time (fact `ds-legal`).
+  **Cost:** some right answers are withheld. **Choose differently** where nobody acts on a figure.
 
 ## Facts
 

@@ -15,10 +15,9 @@ headline claims; the receiving session checked these at their sources:
 # Parametric, automatic and synced: tools, costs, limits and a staged path
 
 Research for a small US fabricator that wants its design work "parametric, automatic and synced":
-two engineers on SOLIDWORKS Design Professional 2026 without PDM, AutoCAD LT, Hypertherm ProNest
-and Epicor Kinetic in Epicor's public cloud. The shop makes made-to-order variants of a few
-standard families: perforated plate, woven and piano-wire screens with formed hooks, and plate
-weldments. Research only: nothing has been bought, installed or changed. Written 2026-12-04;
+a few engineers on SOLIDWORKS Design Professional 2026 without PDM, AutoCAD LT, Hypertherm ProNest
+and Epicor Kinetic in Epicor's public cloud. The case is a shop making made-to-order variants of a few
+standard families. Research only: nothing has been bought, installed or changed. Written 2026-12-04;
 every source was read that day.
 
 This file extends `workflow-best-practices.md` (sections 2 to 6) and `solidworks.md` in this
@@ -40,7 +39,7 @@ resolve in *Sources* at the end. "Not found" means searched for and not found.
    assemblies is "only one SOLIDWORKS configuration" per file that becomes a product; library or
    purchased parts may keep up to 20 size configurations, and above 20 "each configuration needs
    to be saved to an individual part file" [P-5STRAT]. Every configuration that has ever been
-   activated adds file size and rebuild-and-save time [P-CFGDATA]. That matches the shop's
+   activated adds file size and rebuild-and-save time [P-CFGDATA]. That matches a
    "file name = part number" rule: a **family master** that generates **one released file per
    part number**, with configurations kept for simplified views and true catalog parts.
 2. **Hole count is the perforated-plate problem, and SOLIDWORKS has the right tool.** The Fill

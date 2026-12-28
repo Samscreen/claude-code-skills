@@ -95,7 +95,8 @@ standard's *4. Agent configuration* rates installed skills in an audit.
   four misses answered from the right skill's summary rules without reading a module.
 - **Asking a model to write a skill from what it knows.** It writes generic advice; feed it
   yours (fact `sb-real-expertise`).
-- **Facts with no source, and examples never run.** None of the older skills rebuilt here had either.
+- **Facts with no source, and examples never run.** None of the older skills rebuilt here had
+  either.
 - **Rules in capitals instead of reasons.** A reason covers the case the rule missed.
 
 ## Audit
@@ -121,7 +122,8 @@ Severity uses the standard's status words.
 ### Starting from a failure
 
 **Why.** A skill that restates what the model knows costs context on every load and changes no
-result (fact `sb-evals-first`). **Cost:** a session of plain prompting. **Choose differently** for a skill that only packages a script or a template.
+result (fact `sb-evals-first`). **Cost:** a session of plain prompting. **Choose differently** for a
+skill that only packages a script or a template.
 
 ### The description
 

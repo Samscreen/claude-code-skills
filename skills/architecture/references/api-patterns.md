@@ -4,9 +4,10 @@ Read this for designing or reviewing an API: names, idempotency, pagination, ver
 long-running operations, rate limits, webhooks, OpenAPI, GraphQL, gRPC, OAuth and JWTs, and
 changing a contract two programs share.
 
-Error bodies in depth are `coding`'s error-responses; sessions and passwords are
-`security`'s sign-in-and-recovery, and authorization checks its secure-coding. Boundaries, decision records, planning and contract
-tests are `architecture-and-design`. Epicor's REST API is `business-apps`' epicor-kinetic.
+Error bodies in depth are `coding`'s error-responses; sessions and passwords are `security`'s
+sign-in-and-recovery, and authorization checks its secure-coding. Boundaries, decision records,
+planning and contract tests are `architecture-and-design`. Epicor's REST API is `business-apps`'
+epicor-kinetic.
 
 ## Rules
 

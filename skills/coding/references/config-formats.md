@@ -165,10 +165,11 @@ Severity uses the standard's status words, defined in this skill's `SKILL.md`.
 
 ### YAML's versions and its safe loader
 
-- **The reason:** YAML 1.2 removed 1.1's surprising implicit types (fact `cfmt-yaml-12`), but
-  PyYAML still parses 1.1 (fact `cfmt-pyyaml`), so tools read one file differently. `yaml.load` can construct any Python object (fact `py-yaml-load`). Aliases let a small
-  file expand into a huge one: a crafted payload made the Kubernetes API server use excessive
-  CPU or memory (fact `cfmt-yaml-bomb`).
+- **The reason:** YAML 1.2 removed 1.1's surprising implicit types (fact `cfmt-yaml-12`), but PyYAML
+  still parses 1.1 (fact `cfmt-pyyaml`), so tools read one file differently. `yaml.load` can
+  construct any Python object (fact `py-yaml-load`). Aliases let a small file expand into a huge
+  one: a crafted payload made the Kubernetes API server use excessive CPU or memory (fact
+  `cfmt-yaml-bomb`).
 - **What it costs:** quotes on values that look fine to a person.
 - **When to choose differently:** a file only a known 1.2 parser reads can leave `NO` and `on`
   bare, but not `3.10` or `0755`.

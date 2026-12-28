@@ -6,7 +6,7 @@ stack-ups, hole patterns, bend and weld notes, foreign prints, inch and metric, 
 governs when the print and the model differ.
 
 The `manufacturing-terms` module defines the words. `plate-cutting-and-machining` holds ISO 9013,
-`sheet-metal-forming` bend allowance and radii, `welding-procedures` weld sizes and codes,
+`plate-and-sheet-forming` bend allowance and radii, `welding-procedures` weld sizes and codes,
 `solidworks-automation` drawing macros, `cad-to-cut` DXF and nesting, `shop-quality` inspection, and
 `fasteners-and-finishes` bolts, hole sizes and coatings.
 
@@ -46,8 +46,8 @@ The `manufacturing-terms` module defines the words. `plate-cutting-and-machining
    ±0.040 in (1.0 mm) can drift 0.200 in (5.1 mm). Where a bolt passes through both parts, each
    hole's position zone is the smallest hole less the bolt; where one part is tapped, the two zones
    share that clearance. Check that the process holds it: ±0.040 in each way is a 0.113 in (2.9 mm)
-   zone, so a 3/4 in bolt needs a 7/8 in hole, not 13/16 in. In a structural
-   joint that hole is oversize, so ask the engineer first.
+   zone, so a 3/4 in bolt needs a hole never under 0.863 in: 15/16 in where size also varies
+   ±0.040 in, not 13/16 in. In a structural joint that hole is oversize, so ask the engineer first.
 9. **Stack tolerances worst case for one-offs and small lots.** Root-sum-square (RSS) assumes each
    dimension is centered, with ±3σ filling its tolerance (fact `drw-rss`). Use it only with
    measurements that show that.

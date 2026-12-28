@@ -162,7 +162,7 @@ Severity uses the standard's status words.
 | Fonts from elsewhere | `<link>` or `@import` to a font host | `GAP` | Host the WOFF2 files |
 | Page moves | `@font-face` with `swap` and no matched fallback | `GAP` | `size-adjust` and the overrides, then measure |
 | Text cut off | Fixed `height` with `overflow: hidden` on text | `GAP` | `min-height`; try the 1.4.12 values |
-| Lines too long | Long text with no `max-width`, or over `65ch` | `GAP` | About `55ch` |
+| Lines too long | Long text with no `max-width`, or over `60ch` | `GAP` | About `55ch` |
 | Numbers drift | Numeric columns without `tabular-nums`, or a font without `tnum` | `GAP` | Another font, or `font-kerning: none` |
 | Aptos installed? | Readers' machines | `UNVERIFIABLE-HERE` | Open it where it's missing |
 

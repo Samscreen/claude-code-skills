@@ -3,7 +3,7 @@ name: operations
 description: "Windows Server, Active Directory, Microsoft 365, email, payment fraud, web tools, shop machines, outages, 911, Linux, dual boot, Docker, Kubernetes, AWS, Azure, Terraform, networks, backups, leavers, logs. Read it before work or a question on any."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-28"
 ---
 
 # Operations
@@ -13,12 +13,12 @@ metadata:
 How to run, troubleshoot and harden the systems code runs on: Windows Server and Active Directory,
 Linux hosts, containers and Kubernetes, cloud accounts and the Terraform or OpenTofu that builds
 them, and the networks between them. It also covers what a small company's IT is asked for: email
-that can't be faked, payment fraud and cyber insurance, a web tool kept running on one PC, the
-old Windows computers inside shop machines, working through an outage, and the phones and 911. Scripting itself is `coding`'s `powershell-scripts` and
-`bash-coding`, with their security modules; deploying from CI is `git-workflows`' `ci-cd`;
-application security is `security`. Reading logs and crash dumps is `log-analysis`, here; what a
-program should log is `coding`'s `logging-and-observability`. Bicep, Pulumi and the AWS CDK aren't
-covered yet.
+that can't be faked, payment fraud and cyber insurance, a web tool kept running on one PC, the old
+Windows computers inside shop machines, working through an outage, and the phones and 911. Scripting
+itself is `coding`'s `powershell-scripts` and `bash-coding`, with their security modules; deploying
+from CI is `git-workflows`' `ci-cd`; application security is `security`. Reading logs and crash
+dumps is `log-analysis`, here; what a program should log is `coding`'s `logging-and-observability`.
+Bicep, Pulumi and the AWS CDK aren't covered yet.
 
 ## What applies to every module
 

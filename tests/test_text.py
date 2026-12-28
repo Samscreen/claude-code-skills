@@ -6,19 +6,25 @@ from skillcheck import skills_hook
 from skillcheck.core.text import HIDDEN, printable
 
 # Each run of code points HIDDEN names, first and last, written as numbers so this file holds
-# none of them: the soft hyphen, the Mongolian vowel separator, zero-width characters and marks,
-# bidirectional embeddings and overrides, invisible operators, bidirectional isolates, the
-# variation selectors, the byte-order mark, the tag characters and the supplementary variation
-# selectors.
+# none of them: the soft hyphen, the grapheme joiner, the Arabic letter mark, the Hangul and Khmer
+# letters drawn as blanks, the Mongolian vowel separator, zero-width characters and marks,
+# bidirectional embeddings, overrides and isolates, invisible operators and the old format
+# controls, the variation selectors, the byte-order mark, the tag characters and the
+# supplementary variation selectors.
 HIDDEN_RUNS = [
     (0x00AD, 0x00AD),
+    (0x034F, 0x034F),
+    (0x061C, 0x061C),
+    (0x115F, 0x1160),
+    (0x17B4, 0x17B5),
     (0x180E, 0x180E),
     (0x200B, 0x200F),
     (0x202A, 0x202E),
-    (0x2060, 0x2064),
-    (0x2066, 0x2069),
+    (0x2060, 0x206F),
+    (0x3164, 0x3164),
     (0xFE00, 0xFE0F),
     (0xFEFF, 0xFEFF),
+    (0xFFA0, 0xFFA0),
     (0xE0000, 0xE007F),
     (0xE0100, 0xE01EF),
 ]

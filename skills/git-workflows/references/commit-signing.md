@@ -4,8 +4,8 @@ Read this for signing commits and tags: SSH, GPG or S/MIME, what GitHub's *Verif
 doesn't say, checking signatures on your own machine, commits made by bots and agents, and requiring
 signatures on a branch.
 
-`Signed-off-by` lines, and the address a commit carries, are `commits-and-pull-requests`'. Release tags
-and provenance are `releases-and-versions`', and what rewriting history does to signatures is
+`Signed-off-by` lines, and the address a commit carries, are `commits-and-pull-requests`'. Release
+tags and provenance are `releases-and-versions`', and what rewriting history does to signatures is
 `leaked-data`'s.
 
 ## Rules
@@ -13,14 +13,14 @@ and provenance are `releases-and-versions`', and what rewriting history does to 
 1. **Decide what signing is for before turning it on.** Anyone can put any name and address on a
    commit. A signature shows that a key you know made it. It says nothing about whether the code is
    good.
-2. **Sign with SSH unless you have a reason not to.** It needs a key you may already have, and Git 2.34
-   or later (fact `sig-ssh-git`).
+2. **Sign with SSH unless you have a reason not to.** It needs a key you may already have, and Git
+   2.34 or later (fact `sig-ssh-git`).
 3. **Use a separate key for signing,** and add it on GitHub as a *signing* key. A key added only for
    signing in doesn't verify commits.
 4. **Set the allowed-signers file too,** or your own machine calls every SSH signature missing.
 5. **Require signatures only once everyone, bots included, can sign.** An unsigned push is refused.
-6. **Protect the account first.** Signing doesn't help when the attacker has the laptop: branch rules,
-   review and two-factor sign-in come before it.
+6. **Protect the account first.** Signing doesn't help when the attacker has the laptop: branch
+   rules, review and two-factor sign-in come before it.
 
 ### Setting up SSH signing
 
@@ -37,14 +37,13 @@ git config --global gpg.ssh.allowedSignersFile ~/.ssh/allowed_signers
 
 RSA-3072 is the security skill's stopgap until Git hosts take a post-quantum key; an Ed25519 key you
 already sign with can stay, listed to be replaced. Give the key a passphrase, and let `ssh-agent`
-hold it. Then add `signing.pub` on GitHub, under *SSH and
-GPG keys*, with the type *Signing key*. The address on the commit must be one GitHub has verified for
-the account.
+hold it. Then add `signing.pub` on GitHub, under *SSH and GPG keys*, with the type *Signing key*.
+The address on the commit must be one GitHub has verified for the account.
 
 - **Check:** `git log --format='%h %G? %GS %s'`. `G` is good, `N` is none, `B` is bad.
 - **Sign a tag:** `git tag -s v1.2.3 -m "v1.2.3"`, and check it with `git verify-tag v1.2.3`.
-- **Leave `tag.gpgsign` alone** where scripts make lightweight tags. With it on, `git tag name` wants a
-  message, and fails where there's no editor.
+- **Leave `tag.gpgsign` alone** where scripts make lightweight tags. With it on, `git tag name`
+  wants a message, and fails where there's no editor.
 
 ### What the badge says
 
@@ -55,8 +54,8 @@ the account.
 | **Unverified** | The signature failed, or someone in vigilant mode didn't sign |
 | Nothing | It isn't signed, and nobody asked for more |
 
-- **It stays,** even if the key is later revoked or expires (fact `sig-persistent`). So a stolen key's
-  old commits keep their badge. Read the dates.
+- **It stays,** even if the key is later revoked or expires (fact `sig-persistent`). So a stolen
+  key's old commits keep their badge. Read the dates.
 - **Vigilant mode** marks your own unsigned commits *Unverified*, which shows up somebody using your
   name. Turn it on once every machine you use signs (fact `sig-vigilant`).
 - **GitHub signs what you do on its website,** merges included, with its own key.
@@ -66,8 +65,8 @@ the account.
 - A GitHub App's commit is verified when it's made through the API and sets no author, committer or
   signature of its own (fact `sig-bots`). A bot that runs `git commit` and pushes gets no badge.
 - Never copy a person's signing key into CI. Give the job its own identity.
-- Gitsign, which signs with a short-lived identity and no key, isn't shown as *Verified* by GitHub (fact
-  `sig-gitsign`). Use it only where you check it yourself.
+- Gitsign, which signs with a short-lived identity and no key, isn't shown as *Verified* by GitHub
+  (fact `sig-gitsign`). Use it only where you check it yourself.
 
 ### Requiring signatures
 
@@ -88,9 +87,10 @@ gets stopped.
   allowed-signers file.
 - **Requiring signatures while the release job still pushes unsigned.** The release stops.
 - **A signing key with no passphrase on a shared machine.** It signs for anyone there.
-- **Rewriting history and expecting the badges to survive.** Each new commit needs a new signature. A
-  rebase on your own machine signs again; one that somebody else runs doesn't sign as you.
-- **Deleting an old key from GitHub to tidy up.** Revoke a stolen one; keep one you've only replaced.
+- **Rewriting history and expecting the badges to survive.** Each new commit needs a new signature.
+  A rebase on your own machine signs again; one that somebody else runs doesn't sign as you.
+- **Deleting an old key from GitHub to tidy up.** Revoke a stolen one; keep one you've only
+  replaced.
 
 ## Audit
 
@@ -108,8 +108,8 @@ Severity uses the standard's status words, defined in this skill's `SKILL.md`.
 
 ### SSH over GPG
 
-- **The reason:** most people already use SSH keys, so there's one tool to learn. GitHub calls it the
-  simplest too.
+- **The reason:** most people already use SSH keys, so there's one tool to learn. GitHub calls it
+  the simplest too.
 - **What others do:** many open-source projects use GPG, older and known everywhere.
 - **What it costs:** an SSH key has no expiry date, and can't be revoked for everyone at once.
 - **When to choose differently:** GPG where keys must expire or be revoked, or where the project
@@ -122,8 +122,8 @@ Severity uses the standard's status words, defined in this skill's `SKILL.md`.
 - **What it costs:** until it's required, a missing badge proves nothing.
 - **When to choose differently:** software others install, or a contract that asks for it.
 
-Run on 2026-12-26 with Git 2.43: signing, checking with and without the allowed-signers file, a signed
-tag, a lightweight tag with `tag.gpgsign` on, and a rebase that signs again.
+Run on 2026-12-26 with Git 2.43: signing, checking with and without the allowed-signers file, a
+signed tag, a lightweight tag with `tag.gpgsign` on, and a rebase that signs again.
 
 ## Facts
 

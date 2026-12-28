@@ -3,7 +3,7 @@ name: architecture
 description: "Layout, design and APIs: where files go, monorepos, boundaries, decision records, C4, plans, refactoring, legacy systems; REST, GraphQL, gRPC, versioning, OAuth. Read before designing or reorganizing code or an API, and for any question on one."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-24"
+  reviewed: "2026-12-28"
 ---
 
 # Architecture

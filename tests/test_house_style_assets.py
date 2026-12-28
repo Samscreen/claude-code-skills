@@ -238,3 +238,36 @@ def test_a_rule_after_the_first_line_is_not_frontmatter(tmp_path):
 def test_the_wrap_check_reads_windows_line_endings_as_the_same_lines(tmp_path):
     text = f"---\r\ndescription: {LONG}\r\n---\r\n```text\r\n{LONG}\r\n```\r\n{LONG}\r\n"
     assert wrap_check(tmp_path, text) == (1, [7])
+
+
+def test_the_wrap_check_skips_html(tmp_path):
+    assert wrap_check(tmp_path, f'<img alt="{LONG}">\n\n{LONG}\n') == (1, [3])
+
+
+def test_this_repository_keeps_its_own_wrap_rule():
+    """The skills and the documents wrap at 100; records and research stay as they were written."""
+    listed = subprocess.run(
+        ["git", "ls-files", "*.md"], cwd=ROOT, capture_output=True, text=True, check=True
+    ).stdout.split()
+    exempt = (
+        "research/prompts/",
+        "research/runs/",
+        "docs/decisions.md",
+        "docs/archive",
+        "CHANGELOG.md",
+        "skills/project-bootstrap-and-audit/",  # it changes only through its own proposals
+    )
+    pages = [p for p in listed if not p.startswith(exempt)]
+    assert len(pages) > 250
+    named = subprocess.run(
+        ["sh", str(WRAP_CHECK), *pages], cwd=ROOT, capture_output=True, text=True, check=False
+    ).stdout.split()
+    long = [where for where in named if not _shared_line(where)]
+    assert long == []
+
+
+def _shared_line(where: str) -> bool:
+    """The line every router shares, which another check holds to one exact line."""
+    path, number = where.rsplit(":", 1)
+    line = (ROOT / path).read_text(encoding="utf-8").splitlines()[int(number) - 1]
+    return line.startswith("**This page is an index.")

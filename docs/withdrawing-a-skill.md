@@ -1,6 +1,7 @@
 # Withdrawing a bad skill
 
-If a skill in this repository gives wrong or harmful instructions, take it out of circulation in this order.
+If a skill in this repository gives wrong or harmful instructions, take it out of circulation in
+this order.
 
 1. **Stop new installs.** In one pull request, fix the skill or remove it.
    - To remove it:
@@ -9,8 +10,8 @@ If a skill in this repository gives wrong or harmful instructions, take it out o
        skill, remove the whole plugin entry, because an entry whose paths all miss loads every
        skill;
      - remove its row from the [README's skill table](../README.md#skills);
-     - set its status in `ROADMAP.md`, and that of each of its modules, to `building`, and record the
-       removal in [module moves](module-moves.md).
+     - set its status in `ROADMAP.md`, and that of each of its modules, to `building`, and record
+       the removal in [module moves](module-moves.md).
    - Either way:
      - bump `version` in every catalog entry, because installed copies update only when the
        version changes. A fix is a patch release. A removal is a breaking change, and under

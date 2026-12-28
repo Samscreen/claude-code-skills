@@ -1,9 +1,9 @@
 # Proving fast code
 
 Read this for showing that a tuned function gives the same answers as the simple one: trying every
-input, random tests, proof tools (CBMC, Kani, CrossHair) and what their bound leaves out; for keeping
-a candidate away from the files that judge it; for tools that try thread orderings; for letting a tool
-search settings; and for what tuned code costs later.
+input, random tests, proof tools (CBMC, Kani, CrossHair) and what their bound leaves out; for
+keeping a candidate away from the files that judge it; for tools that try thread orderings; for
+letting a tool search settings; and for what tuned code costs later.
 
 The scorer, how agents cheat, numeric tolerance and race detectors per language are
 `optimizing-with-agents`'; run counts are `benchmarking`'s. The testing skill has oracles in
@@ -14,10 +14,10 @@ The scorer, how agents cheat, numeric tolerance and race detectors per language 
 1. **Keep the simple version,** readable and tested. It says what's right.
 2. **Try every input if there are 4 billion or fewer.** It checks the compiled program itself and
    needs no tool.
-3. **Prove a small function on whole numbers or short arrays** when inputs are too many to try and the
-   fast version has rare paths: bit tricks, leftover items, overflow.
-4. **State what a proof covers:** the bound, the input types, every assumption and the tool's version.
-   "Proved" alone claims too much.
+3. **Prove a small function on whole numbers or short arrays** when inputs are too many to try and
+   the fast version has rare paths: bit tricks, leftover items, overflow.
+4. **State what a proof covers:** the bound, the input types, every assumption and the tool's
+   version. "Proved" alone claims too much.
 5. **Break the fast version on purpose first.** If the check still passes, it isn't checking.
 6. **Compare on random and recorded inputs as well,** using the shipped build. A source-level proof
    doesn't cover the compiler, its flags or the libraries it calls.
@@ -95,15 +95,16 @@ cbmc sum.c --unwind 8 --unwinding-assertions
 ```
 
 - **Pass both options.** `--unwind` is one more than the longest loop runs, which is 7 times here.
-  `--unwinding-assertions` fails the run when that isn't enough. We made `fast` skip the last item and
-  ran only `--unwind 2`: CBMC 5.95.1, Ubuntu 24.04's package, warned, then said `VERIFICATION SUCCESSFUL`. CBMC 6
-  turns the second option on itself (fact `pfc-cbmc`), and said `FAILED`.
-- **Time grows fast with the bound:** 11 s for 6 items, 44 s for 8. Stop once past the special cases,
-  such as two full steps plus the leftovers.
+  `--unwinding-assertions` fails the run when that isn't enough. We made `fast` skip the last item
+  and ran only `--unwind 2`: CBMC 5.95.1, Ubuntu 24.04's package, warned, then said
+  `VERIFICATION SUCCESSFUL`. CBMC 6 turns the second option on itself (fact `pfc-cbmc`), and said
+  `FAILED`.
+- **Time grows fast with the bound:** 11 s for 6 items, 44 s for 8. Stop once past the special
+  cases, such as two full steps plus the leftovers.
 
 **Kani** does this for Rust with `#[kani::proof]` and `#[kani::unwind(n)]`, and fails a bound that's
-too low. It proved a two-at-a-time sum for up to 8 items in 16 s. An `assume` that's never true makes
-any proof pass (fact `pfc-kani`). On Windows, use WSL 2.
+too low. It proved a two-at-a-time sum for up to 8 items in 16 s. An `assume` that's never true
+makes any proof pass (fact `pfc-kani`). On Windows, use WSL 2.
 
 ### Python: search, not proof
 
@@ -111,8 +112,9 @@ any proof pass (fact `pfc-kani`). On Windows, use WSL 2.
 crosshair diffbehavior fast.simple fast.tuned --max_uninteresting_iterations 50
 ```
 
-At the default of 5, CrossHair missed a fault we planted at the value 4711; at 50 it found it in 3.4 s.
-"No differences found" isn't a proof (fact `pfc-crosshair`). It runs your code: give it pure functions.
+At the default of 5, CrossHair missed a fault we planted at the value 4711; at 50 it found it in 3.4
+s. "No differences found" isn't a proof (fact `pfc-crosshair`). It runs your code: give it pure
+functions.
 
 Hypothesis, at its default 100 examples, found it in 9 of 10 runs, because it reads constants out of
 the source (fact `pfc-hypothesis`). With the trigger hidden behind a multiplication, it missed it in
@@ -137,9 +139,9 @@ bwrap --ro-bind /usr /usr --symlink usr/bin /bin --symlink usr/lib /lib \
 ```
 
 We put this in front of the command in `optimizing-with-agents`' scorer. A candidate that ran the
-reference's own code gave right answers unboxed; boxed, it couldn't open the file. The box added about
-3 ms a start: box the reference too, so both pay. A program in your home folder, or linked through
-`/etc/alternatives`, isn't there: name the real file under `/usr`.
+reference's own code gave right answers unboxed; boxed, it couldn't open the file. The box added
+about 3 ms a start: box the reference too, so both pay. A program in your home folder, or linked
+through `/etc/alternatives`, isn't there: name the real file under `/usr`.
 
 For Windows Sandbox, save this as `try.wsb`. It's from Microsoft's pages; we haven't run it:
 
@@ -154,9 +156,9 @@ For Windows Sandbox, save this as `try.wsb`. It's from Microsoft's pages; we hav
 </Configuration>
 ```
 
-Both folders land on its desktop. The value is `Disable`, though one Microsoft page writes `Disabled`:
-check from inside that the network is off. Map a portable copy of any program it needs. `wsb exec`, from
-Windows 11 24H2, returns no output, so read the answers folder.
+Both folders land on its desktop. The value is `Disable`, though one Microsoft page writes
+`Disabled`: check from inside that the network is off. Map a portable copy of any program it needs.
+`wsb exec`, from Windows 11 24H2, returns no output, so read the answers folder.
 
 ### Thread orderings
 
@@ -176,19 +178,19 @@ These add to the table in `optimizing-with-agents`. A clean run is a hint, not a
 ### Let a tool search settings
 
 - **Start by hand,** with three values each. Use Optuna when several settings affect each other.
-- **The winner looks better than it is.** With 5% noise, the best of 50 equal settings looks about 11%
-  faster. Time it again against the old one.
+- **The winner looks better than it is.** With 5% noise, the best of 50 equal settings looks about
+  11% faster. Time it again against the old one.
 - **Profile-guided builds** need a run like real use, or they gain little. Go claims 2 to 14%. BOLT
   rearranges a finished program, on Linux only (fact `pfc-pgo`).
-- **One machine's best isn't another's** (fact `owa-audit`). Ship a setting the oldest PC also likes,
-  or work it out at startup.
+- **One machine's best isn't another's** (fact `owa-audit`). Ship a setting the oldest PC also
+  likes, or work it out at startup.
 
 ### What tuned code costs later
 
-This is our own policy; we found no published rule. Above the fast version write the simple one's name,
-the test that compares them, before and after, machine, input, compiler and date. CI runs that test. At
-each major compiler or library upgrade, time both, and delete the fast one when nobody would notice the
-difference. The simple one stays.
+This is our own policy; we found no published rule. Above the fast version write the simple one's
+name, the test that compares them, before and after, machine, input, compiler and date. CI runs that
+test. At each major compiler or library upgrade, time both, and delete the fast one when nobody
+would notice the difference. The simple one stays.
 
 ## Mistakes
 
@@ -211,7 +213,8 @@ Severity uses the standard's status words.
 
 ### A proof, and its bound
 
-- **The reason:** Kani's own authors count eleven bugs that tests and fuzzing missed (fact `pfc-kani`).
+- **The reason:** Kani's own authors count eleven bugs that tests and fuzzing missed (fact
+  `pfc-kani`).
 - **The limit:** of 65 loop rewrites a proof tool approved at its default bound, 46 failed a deeper
   check (fact `pfc-shallow`).
 - **What it costs:** a harness per function and a wait in CI. We found no published hours.
@@ -221,8 +224,8 @@ Severity uses the standard's status words.
 
 - **What others do:** CPython makes its C code pass the Python version's tests, and FFmpeg and dav1d
   check assembly against C with checkasm (fact `pfc-reference`).
-- **What it costs:** two versions to change. Where speed fixes harmed anything else in one study, it was
-  maintainability, readability or simplicity (fact `pfc-later`).
+- **What it costs:** two versions to change. Where speed fixes harmed anything else in one study, it
+  was maintainability, readability or simplicity (fact `pfc-later`).
 - **When to choose differently:** if the fast version is as simple, keep only that.
 
 ## Facts

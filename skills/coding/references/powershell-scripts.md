@@ -156,7 +156,7 @@ Severity uses the standard's status words.
 | No `-WhatIf` | `UseShouldProcessForStateChangingFunctions`, `ShouldProcess` | `GAP` | Add (fact `ps-shouldprocess`) |
 | Edition undeclared | No `#Requires`, `CompatiblePSEditions` | `GAP` | Add (facts `ps-requires`, `ps-editions`) |
 | Code its edition can't run | `&&`, `??`, `Get-WmiObject`; compatibility rules | `DRIFT` | Rewrite, or raise `#Requires` |
-| Unsupported version | 7.4 or 7.5 in CI, images, installs | `DRIFT` from 2026-11-10 | 7.6 (fact `ps-lifecycle-74-75`) |
+| Unsupported version | 7.4 or 7.5 in CI, images, installs | `GAP` from 2026-11-10 | 7.6 (fact `ps-lifecycle-74-75`) |
 | Strict mode | Unset, or `Latest` | `GAP` if unset, `DRIFT` if `Latest` | `3.0` (fact `ps-strict`) |
 | Prompts in jobs | `Read-Host`, `Get-Credential` | `GAP` | Parameter, vault (fact `ps-noninteractive`) |
 | No encoding | Writes without `-Encoding` on 5.1 | `GAP` | `-Encoding` (fact `ps-encoding`) |

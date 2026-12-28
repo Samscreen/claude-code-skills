@@ -208,6 +208,7 @@ the last restore test; end dates for the runtime and certificate; who gets alert
 
 - **The reason:** a window ends when its owner signs out, and an update restarts the PC at night.
 - **What others do:** a scheduled task at startup, which works until its third day.
+- **What it costs:** an account to manage, and logs instead of a window to watch.
 - **When to choose differently:** a Python app needs sign-in: IIS.
 
 ### What isn't settled

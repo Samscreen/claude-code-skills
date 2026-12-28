@@ -45,14 +45,14 @@ The contract every change meets:
    the standard's *Language toolchains*, or the project's own pins, and check the source when a
    fact is past its check-by date.
 8. **Prove it before you say it's done.** Run the project's own lint, format, type check and tests,
-   as its context file lists them. After a bug fix, search for the same mistake elsewhere and say what
-   you searched (the `testing` skill's `bug-families`). Report what failed, with the output, and never skip, disable or
-   loosen a check to get to green. There are two exceptions. A single finding you've checked by hand
-   can be suppressed on its own line, with a comment saying what was checked. A rule that flags
-   calls even when they're safe, such as Ruff's `S607`, can be ignored for a directory no outside
-   input reaches, with a dated comment in the linter's config saying what was checked, and each new
-   call there gets the same review. Rules that catch a shell, `eval` or unsafe deserialization stay
-   on.
+   as its context file lists them. After a bug fix, search for the same mistake elsewhere and say
+   what you searched (the `testing` skill's `bug-families`). Report what failed, with the output,
+   and never skip, disable or loosen a check to get to green. There are two exceptions. A single
+   finding you've checked by hand can be suppressed on its own line, with a comment saying what was
+   checked. A rule that flags calls even when they're safe, such as Ruff's `S607`, can be ignored
+   for a directory no outside input reaches, with a dated comment in the linter's config saying what
+   was checked, and each new call there gets the same review. Rules that catch a shell, `eval` or
+   unsafe deserialization stay on.
 9. **Show a destructive command before running it,** with its dry run or a confirmation: deleting
    files, dropping data, force-pushing, or anything a typo turns into a disaster.
 10. **Say which system, and whose PC, a command or a path is for.** Where Windows 11 and Linux
@@ -69,8 +69,9 @@ other module a request spans. Each holds its rules,
 mistakes, audit checks, reasons, dated facts and sources. A module names a fact by its ID, and
 the fact's row is in whichever module holds it.
 
-**Speed, memory, and code that runs at once are the `performance` skill's:** slow code, asyncio tasks
-and Go contexts, threads and processes, caches, and helper programs left running. Open it as well.
+**Speed, memory, and code that runs at once are the `performance` skill's:** slow code, asyncio
+tasks and Go contexts, threads and processes, caches, and helper programs left running. Open it as
+well.
 
 | Module | Read it for |
 |---|---|
@@ -168,8 +169,8 @@ status words are the standard's:
   copied from them. What each kept, dropped and why is in this skill's repository, in the
   research results of 2026-10-26.
 - Research runs R03, R03b, R04, R04b, R07 to R07f, R09, R09b, R10, R10b, R11, R11b, R12, R12b, R13,
-  R15 to R18, R25, R30c, R41 and R65, filed in this skill's repository. They were leads until each claim was checked
-  at its source.
+  R15 to R18, R25, R30c, R41 and R65, filed in this skill's repository. They were leads until each
+  claim was checked at its source.
 
 ## When something here is wrong
 

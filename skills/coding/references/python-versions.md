@@ -22,7 +22,8 @@ fixes is the project-bootstrap-and-audit standard's *Language toolchains*; Pytho
 5. **Accept `Mapping`, not `dict`, in a parameter you only read.** A `frozendict` isn't a `dict`
    (fact `py315-frozendict`).
 6. **Use `sentinel` where `None` is a real value,** and compare it with `is`. It's true in an `if`.
-7. **Check that your type checker knows a feature before you rely on it** (*What each checker does*).
+7. **Check that your type checker knows a feature before you rely on it** (*What each checker
+   does*).
 
 ### New in 3.15
 
@@ -61,8 +62,8 @@ import sqlite3
   `PYTHON_LAZY_IMPORTS`. It's a test of what breaks, not a setting to ship.
 - **`frozendict`** keeps its order, ignores it when comparing, and can be a dictionary key when its
   values can. `json`, `pickle` and `copy` take it.
-- **`sentinel`** stays the same object through `copy` and `pickle`, and works in a type hint, such as
-  `int | MISSING` (fact `py315-sentinel`).
+- **`sentinel`** stays the same object through `copy` and `pickle`, and works in a type hint, such
+  as `int | MISSING` (fact `py315-sentinel`).
 - **A closed `TypedDict`** refuses keys you didn't declare, and `extra_items=str` types the rest
   (fact `py315-typeddict`). `typing_extensions` has both for older versions.
 - **`profiling`** holds the profilers: `profiling.sampling` for a running program, and `cProfile`

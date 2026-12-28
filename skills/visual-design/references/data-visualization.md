@@ -17,10 +17,11 @@ and Word files `business-apps`' `office-themes-and-charts`.
    shape, a line style or a pattern, so the chart still reads in grayscale (fact
    `dv-wcag-use-of-color`).
 2. **Use one categorical palette, exported from the theme's tokens, in a fixed order.** With no
-   theme, use Okabe-Ito (facts `dv-wong-2011`, `dv-mpl-palettes`); for ordered values, viridis
-   (fact `dv-viridis`). Past eight categories, group the rest as "Other" or split the chart. In
-   matplotlib, pass the list to `axes.prop_cycle` with `cycler(color=palette)`; from 3.11,
-   `cycler(color="okabe_ito")` names the default.
+   theme, use Okabe-Ito (facts `dv-wong-2011`, `dv-mpl-palettes`); for ordered values, viridis (fact
+   `dv-viridis`). Eight is as many as it holds: past that, group the rest as "Other". One chart
+   reads best with four or fewer, as `readable-charts-and-dashboards` says. In matplotlib, pass the
+   list to `axes.prop_cycle` with `cycler(color=palette)`; from 3.11, `cycler(color="okabe_ito")`
+   names the default.
 3. **State the takeaway in words, and offer the data.** The title says what the chart shows,
    the text alternative says it again with the key numbers, and a table or CSV of the plotted
    values sits beside it.

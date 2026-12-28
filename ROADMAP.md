@@ -27,7 +27,7 @@ on any repository's path.
 
 As of 2026-12-28, all 20 skills have shipped, and three kinds of work are left.
 
-**10 new modules, and additions to 6 shipped ones.** Each waits for the owner to run its research
+**16 new modules, and additions to 6 shipped ones.** Each waits for the owner to run its research
 prompt. A session then checks each claim at its source and builds the module. In the order
 suggested, since the first ones serve the shop floor and tools already in use:
 
@@ -35,6 +35,7 @@ suggested, since the first ones serve the shop floor and tools already in use:
 |---|---|
 | [R71](research/prompts/R71-work-instructions-people-follow.md) | `work-instructions` |
 | [R72](research/prompts/R72-stock-remnants-and-material-planning.md) | `stock-and-material-planning` |
+| [R82](research/prompts/R82-shop-safety-beyond-the-machine.md) | `shop-safety-program` |
 | [R69](research/prompts/R69-small-web-apps-in-python.md) | `python-web-apps` |
 | [R67b](research/prompts/R67b-linux-pcs-at-work.md) | `linux-pcs-at-work` |
 | [R70](research/prompts/R70-desktop-apps-with-qt-for-python.md) | `qt-desktop-apps` |
@@ -43,9 +44,14 @@ suggested, since the first ones serve the shop floor and tools already in use:
 | [R75](research/prompts/R75-numbers-from-small-samples.md) | `small-data-statistics` |
 | [R76](research/prompts/R76-testing-features-that-use-ai.md) | `testing-ai-features` |
 | [R77](research/prompts/R77-building-mcp-servers.md) | `mcp-servers` |
+| [R83](research/prompts/R83-settings-for-everyday-welding-and-machining.md) | `everyday-process-settings` |
+| [R84](research/prompts/R84-pricing-selling-and-shipping-metalwork.md) | `quoting-and-selling` |
 | [R62b](research/prompts/R62b-more-machines-and-what-they-report.md) | More of `machine-data`: what each kind of machine reports |
 | [R67c](research/prompts/R67c-one-set-of-habits-on-two-systems.md) | More of `mixed-windows-linux`: one set of habits on both |
 | [R78](research/prompts/R78-what-the-last-batch-left-out.md) | More of `linux-app-shipping`, `microsoft-365-automation`, `load-testing` and `ai-running-costs` |
+| [R79](research/prompts/R79-protecting-company-pcs-and-the-first-day.md) | `endpoint-protection-and-response` |
+| [R81](research/prompts/R81-public-pages-that-represent-a-company.md) | `public-company-pages` |
+| [R80](research/prompts/R80-home-network-and-self-hosting.md) | `home-server-and-network` |
 
 **The standard, split into smaller files.** Pieces 0 and 1 have shipped. Pieces 2 to 6 each wait
 for the owner's approval, and release 0.2.0 follows them:
@@ -146,6 +152,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `prose-check` | `house-style` | The Vale check: the HouseStyle package, `.vale.ini`, the CI job with its canary, a repository's vocabulary, files left alone | shipped | core | R02, R02b |
 | `project-front-page` | `house-style` | A README that represents whoever publishes it: the first screen, badges, pictures, claims with proof, tone, a template, and the look-over before it ships | shipped | core | on request |
 | `documentation` | `house-style` | Docs sites, diagrams, checks against the code and citation files, beyond the README sections `markdown-format` covers and the records and prose `writing-style` covers | shipped | core | R02, R02b |
+| `public-company-pages` | `house-style` | A manufacturer's website and product sheets: what buyers need, what may be claimed, being found, and upkeep | planned | on request | R81 |
 | `docs-for-people-and-agents` | `house-style` | Page length and splitting for people and for agents, agents' file-reading limits, `llms.txt`, wrapping, and documentation written by AI | shipped | standard | R02b |
 | `markdown-linting` | `house-style` | Checking Markdown's structure beside Vale: markdownlint-cli2 or rumdl, a configuration matching the house rules, the CI job, link checks, and where GitHub's alerts are drawn | shipped | standard | R02b |
 | `code-style` | `coding` | Naming, Booleans and units, formatting, comments and docstrings, and what checks them | shipped | core | R03, R03b |
@@ -306,6 +313,8 @@ Grouped by subject; the Skill column is each module's one home.
 | `machine-data` | `operations` | Reading what shop machines already know: run time, starts, faults and alarms by MTConnect, OPC UA, a controller's files or a sensor, and storing them so the numbers can be trusted | shipped | standard | R62, R62b |
 | `mixed-windows-linux` | `operations` | Windows 11 and Linux side by side: one PC with both, WSL and virtual machines, and sharing files, screens and printers | shipped | standard | R67, R67c |
 | `linux-pcs-at-work` | `operations` | Linux desktops in a company on Active Directory and Microsoft 365: sign-in, control and proof, doing the job, and a trial | planned | standard | R67b |
+| `endpoint-protection-and-response` | `operations` | A company's PCs: EDR and what watches it, an inventory, patching programs Windows Update misses, and the first hours of a break-in | planned | standard | R79 |
+| `home-server-and-network` | `operations` | A home router, storage and self-hosted services, with backups and a way in from outside | planned | on request | R80 |
 | `staying-up` | `operations` | Outage sheets, a second internet line and its failover test, UPS and shutdown, generators, a cloud vendor's outage and its credits, testing the plan, security questionnaires | shipped | core | R53 |
 | `business-phones` | `operations` | 911 duties by role, locations for desk, wireless and remote phones, Teams and its survivable mode, copper retirement, porting, and fire alarm, elevator and burglar alarm lines | shipped | core | R53 |
 | `excel-master` | `business-apps` | Workbooks from code: choosing openpyxl or XlsxWriter, formulas from code, cached values, validation, tables, dates, large files, checking the output | shipped | core | R16 |
@@ -346,6 +355,9 @@ Grouped by subject; the Skill column is each module's one home.
 | `buying-machines` | `manufacturing` | Buying new or used shop machines: order terms, power, fault current, floor and air, factory and floor acceptance, payment held back | shipped | standard | R46 |
 | `work-instructions` | `manufacturing` | Work instructions and training people follow: detail, pictures, languages, teaching from them, and keeping them true | planned | standard | R71 |
 | `stock-and-material-planning` | `manufacturing` | Trusted stock counts, plate remnants with their heat numbers, and planning what to buy | planned | standard | R72 |
+| `shop-safety-program` | `manufacturing` | Safety beyond the machine: cranes, slings and forklifts, hot work and fire, chemicals, electricity, air, and OSHA records | planned | standard | R82 |
+| `everyday-process-settings` | `manufacturing` | Starting settings for MIG on carbon steel and stainless, laser, waterjet, drilling, milling and turning, and the test piece that proves them | planned | standard | R83 |
+| `quoting-and-selling` | `manufacturing` | Building a price, what a quote must say, tariffs, export control and sales tax, freight and packing | planned | standard | R84 |
 | `linux` | `operations` | Administration and troubleshooting across distributions | shipped | standard | R15 |
 | `networking-security` | `operations` | Firewalls, segmentation, IDS, VPN, Wi-Fi, DNS | shipped | standard | R15 |
 | `docker-containers` | `operations` | Dockerfiles, Compose, hardening, registries | shipped | standard | R15 |
@@ -512,13 +524,13 @@ number still resolves: the 52 of L1 to L57 taken in by 2026-11-16 are on the `ar
 branch at `archive:2026-11-16/roadmap-lessons-taken-in.md`, and the 26 taken in by 2026-12-03,
 L21, L22, L33, L34, L51 and L59 to L79, at `archive:2026-12-03/roadmap-lessons-taken-in.md`.
 
-- **L58, `wall-displays`, taken in 2026-12-05 (moves to the archive with the next batch):** a screen nobody touches sizes every element that changes a decision
-  by viewing distance, not only the headline number; fits without scrolling at 1280x720,
-  1366x768, 1920x1080 and 3840x2160, operating-system scaling included; carries no meaning in a
-  hover tooltip; shows no seconds or countdowns in the periphery; keys every coded mark on the
-  same screen; and comes back by itself after a reboot. One audited display showed 5 of its 10
-  rows at 1366x768, put its unit only in a tooltip, and needed a password typed after every
-  reboot.
+- **L58, `wall-displays`, taken in 2026-12-05 (moves to the archive with the next batch):** a screen
+  nobody touches sizes every element that changes a decision by viewing distance, not only the
+  headline number; fits without scrolling at 1280x720, 1366x768, 1920x1080 and 3840x2160,
+  operating-system scaling included; carries no meaning in a hover tooltip; shows no seconds or
+  countdowns in the periphery; keys every coded mark on the same screen; and comes back by itself
+  after a reboot. One audited display showed 5 of its 10 rows at 1366x768, put its unit only in a
+  tooltip, and needed a password typed after every reboot.
 
 ## Rebuilding `project-bootstrap-and-audit`
 

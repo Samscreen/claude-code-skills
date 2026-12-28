@@ -84,10 +84,10 @@ Severity uses the standard's status words.
 | Unmanaged local Administrator passwords | Computers with no Windows LAPS password in AD | `GAP` | A Windows LAPS policy per OU |
 | Service accounts in Protected Users | Members with an SPN, or computer objects | `DRIFT` | Remove them; use a group managed service account |
 | Dangerous certificate templates | Defender for Identity's AD CS assessments, or each template's EKUs, subject and ACL | `BLOCKER` for ESC1 or ESC4 | Turn off "Supply in the request", narrow the ACL, or unpublish |
-| SMB signing off or SMBv1 on | The checks above, on every server but a transfer PC kept for an old machine (`shop-floor-network`) | `DRIFT` | Signing on; SMBv1 removed |
+| SMB signing off or SMBv1 on | The checks above, on every server but a transfer PC kept for an old machine (`shop-floor-network`) | `GAP` | Signing on; SMBv1 removed |
 | No recorded update path, or WSUS on WID | Each server's update source; the WSUS database | `GAP` | Record the path; plan off WID (fact `win-wsus`) |
 | No baseline, or drift from it | Policy Analyzer, or OSConfig on 2025 | `GAP` | The baseline for each role (fact `win-baselines`) |
-| Firewall off in a profile | `Get-NetFirewallProfile` | `DRIFT` | On by Group Policy, with rules per role |
+| Firewall off in a profile | `Get-NetFirewallProfile` | `BLOCKER` | On by Group Policy, with rules per role |
 | One DNS server, or DHCP without failover | DNS servers in scope options; `Get-DhcpServerv4Failover` | `GAP` | A second DNS server; a failover partner |
 
 ## Why

@@ -13,8 +13,8 @@ cache's expiry `caching`'s. Installers and publishing are `windows-app-shipping`
 1. **Write the budgets down before the first release,** each with its number and command.
 2. **Take the numbers from the weakest PC that must run it,** with what people keep open on it.
 3. **Budget commit on Windows and PSS on Linux,** and record the peak.
-4. **Spend RAM only where it buys a measured speedup.** Each large use has a byte limit, shrinks when
-   the PC runs short, and goes when nobody is using it.
+4. **Spend RAM only where it buys a measured speedup.** Each large use has a byte limit, shrinks
+   when the PC runs short, and goes when nobody is using it.
 5. **Let the system's file cache work first.** Cache slow results, not copies of files.
 6. **Read in pieces** anything whose size you don't choose.
 7. **Do no work when idle.** Wait for an event; a hidden window needs no refresh.
@@ -140,7 +140,8 @@ It's for one thread; add a lock for more.
 ### Size and start-up
 
 - **Python:** ship a folder, not one file, which unpacks at every start (fact `ship-pyi-onefile`). A
-  small program took 85 ms to start as a folder and 239 ms as one file here. `python -X importtime app.py` shows which import is slow.
+  small program took 85 ms to start as a folder and 239 ms as one file here.
+  `python -X importtime app.py` shows which import is slow.
 - **.NET:** Windows Forms and WPF can't be trimmed (fact `cs-trim-ui`). `PublishReadyToRun` cuts
   start-up work, and makes each assembly two to three times larger (fact `rb-r2r`).
 - **A browser inside:** most Electron apps pass 100 MB; Tauri borrows Windows' web view, saving
@@ -150,19 +151,19 @@ It's for one thread; add a lock for more.
 
 ### Idle, network and disk
 
-- **Idle:** use a file watcher or a push from the server, not a timer that looks. Timers firing every
-  few seconds keep the processor awake (fact `rb-idle`). Stop them when the window is hidden.
-- **Measure it on Windows,** minimized, as administrator: `wpr -start power -filemode`, five minutes,
-  `wpr -stop idle.etl`. In Windows Performance Analyzer the program's `Cswitch` count should be near
-  zero (fact `rb-idle`). `powercfg /energy` reports on the whole PC. On Linux, run this twice, a
-  minute apart; the number should barely move:
+- **Idle:** use a file watcher or a push from the server, not a timer that looks. Timers firing
+  every few seconds keep the processor awake (fact `rb-idle`). Stop them when the window is hidden.
+- **Measure it on Windows,** minimized, as administrator: `wpr -start power -filemode`, five
+  minutes, `wpr -stop idle.etl`. In Windows Performance Analyzer the program's `Cswitch` count
+  should be near zero (fact `rb-idle`). `powercfg /energy` reports on the whole PC. On Linux, run
+  this twice, a minute apart; the number should barely move:
 
 ```sh
 awk '/^voluntary/ {n += $2} END {print n}' /proc/1234/task/*/status
 ```
 
-- **Compression:** 1,000 orders as JSON went from 125 KB to 15 KB with gzip. nginx leaves it off, and
-  then compresses only HTML until `gzip_types` names the rest (fact `rb-nginx`). `web-speed` has
+- **Compression:** 1,000 orders as JSON went from 125 KB to 15 KB with gzip. nginx leaves it off,
+  and then compresses only HTML until `gzip_types` names the rest (fact `rb-nginx`). `web-speed` has
   each server's settings, and what to leave out.
 - **Unchanged data:** send an `ETag`, compare it with `If-None-Match`, and answer 304 with no body.
   A list that polls asks only for rows changed since the last answer.
@@ -224,8 +225,8 @@ Severity uses the standard's status words.
 
 ### The weakest PC, and the right figure
 
-- **The reason:** a developer's PC hides every problem here. Commit and PSS compare between versions;
-  the working set moves with whatever else is running.
+- **The reason:** a developer's PC hides every problem here. Commit and PSS compare between
+  versions; the working set moves with whatever else is running.
 
 ### Budgets in CI
 

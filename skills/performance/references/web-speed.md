@@ -53,8 +53,9 @@ With few users, show the count beside the percentile: 12 visits prove little.
 - **Images:** always `width` and `height`; `loading="lazy"` below the fold. The one main image gets
   `fetchpriority="high"` and is never lazy.
 - **Hashed files,** such as `app.3f9c.js`: `Cache-Control: max-age=31536000, immutable`.
-- **Links people follow next:** speculation rules can prefetch them. Safari does since 27.3, prefetch
-  only (fact `ws-safari-spec`); Firefox ignores them. Never prerender a page that changes anything.
+- **Links people follow next:** speculation rules can prefetch them. Safari does since 27.3,
+  prefetch only (fact `ws-safari-spec`); Firefox ignores them. Never prerender a page that changes
+  anything.
 
 ### Long tables
 
@@ -106,16 +107,16 @@ We compressed 738 KB of JSON, 5,000 rows, on the same server:
 
 Compress in one place, the proxy or the app. zstd needs Safari 26.3 on macOS 26.3 (fact `ws-zstd`).
 
-**Leave uncompressed** images, video, zip files and any large download: compressing as you send loses
-`Accept-Ranges`, so a broken download can't resume. **Also leave** a page that repeats a visitor's
-input beside a secret, which its size on HTTPS can leak (fact `ws-breach`).
+**Leave uncompressed** images, video, zip files and any large download: compressing as you send
+loses `Accept-Ranges`, so a broken download can't resume. **Also leave** a page that repeats a
+visitor's input beside a secret, which its size on HTTPS can leak (fact `ws-breach`).
 
 ### Polling, or server-sent events
 
 Traffic doesn't decide it. We counted a poll with no changes at 0.8 KB, so 50 pages polling every 10
 seconds send 4 KB a second. SSE sent 4 bytes a second a page. **Connections decide it:** on HTTP/1.1
-a browser opens six per site, across all tabs (fact `ws-sse`). In our run a seventh tab wouldn't load,
-and HTTP/2 cured it. Browsers speak HTTP/2 only over TLS (fact `ws-h2`).
+a browser opens six per site, across all tabs (fact `ws-sse`). In our run a seventh tab wouldn't
+load, and HTTP/2 cured it. Browsers speak HTTP/2 only over TLS (fact `ws-h2`).
 
 | Your tool | Use |
 |---|---|
@@ -218,15 +219,15 @@ downloads. In a page, `navigator.connection` is Chrome and Edge only, so offer a
 | Live updates | `EventSource` on an `http://` tool | `GAP` | Poll, or HTTPS with HTTP/2 |
 | Compression | A JSON answer over 1,000 bytes with no `Content-Encoding`, asked for at the real address | `GAP` | The table above |
 | Level | gzip 9 or Brotli 11 on answers built per request | `OVER` | gzip 5, Brotli 4 |
-| Caching | A response without `Cache-Control` | `GAP` | `no-cache` with an `ETag`, or `immutable` |
+| Caching | A response without `Cache-Control` | `GAP` | `no-cache` with an `ETag`, or `immutable`; `no-store` for one person's data |
 | Long tables | Over 1,000 rows drawn at once | `GAP` | Page them, or group them |
 | Timing | No server times on slow pages | `GAP` | `Server-Timing` |
 
 ## Why
 
 **Reason:** people wait for the server, the wire or the drawing, and each has its own fix. **What
-others do:** public sites work on bytes and distance; an office has fast wires and old PCs. **What it
-costs:** a change counter, and groups lose the one table's shared column widths. **When to choose
+others do:** public sites work on bytes and distance; an office has fast wires and old PCs. **What
+it costs:** a change counter, and groups lose the one table's shared column widths. **When to choose
 differently:** chat or live machine readings justify SSE or WebSocket at once.
 
 ## Facts

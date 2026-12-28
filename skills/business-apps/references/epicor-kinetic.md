@@ -4,11 +4,12 @@ Read this for server-side work on Epicor Kinetic or ERP 10.2.x: BPM method, data
 BAQ directives, C# in directives and Epicor Functions, BAQs, REST API v2 and its keys, and
 upgrading from 10.2.x.
 
-Parts, revisions, methods and job snapshots are `epicor-engineering-data`'s. C# itself is
-`coding`'s `csharp-coding`; SQL outside Epicor is `data`; API design is
-`architecture`'s `api-patterns`. A company's own directives, UD fields, servers and release
-belong in its own skills. This module rests on Epicor's public pages and its user forum, as
-Epicor's help is for customers: check each pattern against the help on the release in use. Its C# compiles only inside Kinetic, so it's unchecked and not yet proven on a named release.
+Parts, revisions, methods and job snapshots are `epicor-engineering-data`'s. C# itself is `coding`'s
+`csharp-coding`; SQL outside Epicor is `data`; API design is `architecture`'s `api-patterns`. A
+company's own directives, UD fields, servers and release belong in its own skills. This module rests
+on Epicor's public pages and its user forum, as Epicor's help is for customers: check each pattern
+against the help on the release in use. Its C# compiles only inside Kinetic, so it's unchecked and
+not yet proven on a named release.
 
 ## Rules
 
@@ -118,6 +119,8 @@ COMPANY = os.environ["KINETIC_COMPANY"]
 session = requests.Session()
 session.auth = (os.environ["KINETIC_USER"], os.environ["KINETIC_PASSWORD"])
 session.headers.update({"x-api-key": os.environ["KINETIC_API_KEY"], "Accept": "application/json"})
+if "KINETIC_LICENSE" in os.environ:  # else it takes a person's license
+    session.headers["License"] = os.environ["KINETIC_LICENSE"]
 
 
 def baq_rows(baq_id, order_by, page=500):
@@ -129,10 +132,10 @@ def baq_rows(baq_id, order_by, page=500):
         response = session.get(url, params=query, timeout=60)
         response.raise_for_status()
         rows = response.json()["value"]
+        if not rows:
+            return  # a short page isn't the end
         yield from rows
-        if len(rows) < page:
-            return
-        skip += page
+        skip += len(rows)
 ```
 
 A Function is `session.post(f"{BASE}/efx/{COMPANY}/{library}/{function}", json=inputs)`.

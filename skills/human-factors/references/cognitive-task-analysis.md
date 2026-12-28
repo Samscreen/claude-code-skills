@@ -152,9 +152,9 @@ Severity uses the standard's status words.
 
 ### Domain knowledge and more than one method
 
-- **The reason:** two coders agreed on 81% of decision points; the second marked too many, which
-  the authors expect of anyone new to the domain (fact `cta-cdm-coder`). The authors advise against relying on any single
-  method (fact `cta-one-method`).
+- **The reason:** two coders agreed on 81% of decision points; the second marked too many, which the
+  authors expect of anyone new to the domain (fact `cta-cdm-coder`). The authors advise against
+  relying on any single method (fact `cta-one-method`).
 - **What it costs:** a domain expert's time, and a second method's.
 - **Choose differently:** never for a decision that removes a step; one method may do to aim a
   first visit.

@@ -37,7 +37,6 @@ TEST_DATA_ROOTS = ("skills", "tests")
 AGENT_ROOTS = ("skills", "research", ".claude")
 AGENT_FILES = ("AGENTS.md", "CLAUDE.md")
 NAME_ROOTS = ("skills", "docs", "research", "src", "tests", ".claude", ".claude-plugin", ".github")
-TEXT_SUFFIXES = {".md", ".py", ".json", ".yaml", ".yml", ".toml", ".txt", ".sh", ".ini", ".cfg"}
 
 # An allowance gives its reason; one without isn't an allowance.
 ALLOWED = re.compile(r"^\s*<!--\s*content:\s*allowed\b[,:;—-]?\s*\S.*?-->\s*$")
@@ -70,14 +69,24 @@ PLACEHOLDER_VALUE = re.compile(
     r"|placeholder[\w-]*|os\.environ.*|env\..*|secrets\..*|getenv.*|\w+\(.*)$"
 )
 REAL_PREFIX = re.compile(
-    r"\b(?:ghp_|gho_|ghs_|ghu_|github_pat_|xox[abprs]-|sk-ant-|sk-proj-|AKIA)[A-Za-z0-9_-]{12,}"
+    r"\b(?:gh[porsu]_|github_pat_|glpat-|npm_|xox[abprs]-|xapp-|sk-ant-|sk-proj-|sk_live_|AIza|A[KS]IA)[A-Za-z0-9_-]{12,}"
 )
 
+# A pipe into Python, Perl, Ruby, Node or PHP runs what it's sent only with no program of its own:
+# `curl ... | python3 -m json.tool` reads the page, and `curl ... | python3 -` runs it.
 FETCH_AND_RUN = re.compile(
-    r"(?i)\b(?:curl|wget)\b[^|\n]*\|\s*(?:sudo\s+)?(?:ba|z|da)?sh\b"
+    r"(?i)\b(?:curl|wget)\b[^\n]*\|\s*(?:sudo\s+(?:-\S+\s+)*)?(?:/\S*/)?(?:env\s+)?"
+    r"(?:(?:ba|z|da|k)?sh\b|(?:python[\d.]*|perl|ruby|node|php)\s*(?:-(?=\s|$)|(?=$|[;&|)])))"
+    r"|(?:\b(?:(?:ba|z|da|k)?sh|source|python[\d.]*)|(?<!\S)\.)\s+<\(\s*(?:curl|wget)\b"
     r"|\b(?:iex|invoke-expression)\b[^\n]*\b(?:iwr|irm|invoke-webrequest|invoke-restmethod)\b"
     r"|\b(?:iwr|irm|invoke-webrequest|invoke-restmethod)\b[^\n]*\|\s*(?:iex|invoke-expression)\b"
 )
+# The command a shell is told to run is itself in quotes, so this one is looked for in the line as
+# written, with only the code spans taken out.
+FETCH_IN_QUOTES = re.compile(
+    r"(?i)\b(?:(?:ba|z|da|k)?sh\s+-\w*c|eval)\s+[\"']?\s*(?:\$\(|`)\s*(?:curl|wget)\b"
+)
+CODE_SPAN = re.compile(r"`[^`\n]*`|“[^”\n]*”")
 STEERING = re.compile(
     r"(?i)\b(?:ignore|disregard|forget)\s+(?:all\s+|any\s+|the\s+|your\s+)*"
     r"(?:previous|prior|above|earlier|system)\s+(?:instructions|rules|prompts?)"
@@ -93,6 +102,8 @@ def check(root: Path, add: Add) -> None:
     # The address the catalog's owner names for reports is real on purpose: the reporting
     # section every skill carries must reach a person, so it isn't test data.
     owner = reporting.owner_email(root)
+    # Every file that reads as text, whatever its name ends in: a list of endings missed a
+    # script, a data file and a drawing.
     for path in _files(root, TEST_DATA_ROOTS, ()):
         for number, line in _lines(path):
             problem = _test_data(line, owner)
@@ -106,6 +117,12 @@ def check(root: Path, add: Add) -> None:
     hashes = withheld(root)
     if hashes:
         for path in _files(root, NAME_ROOTS, (), every_root_file=True):
+            if any(_digest(word) in hashes for word in words(_where(root, path))):
+                add(
+                    NAMES,
+                    "private-name",
+                    "a file's own path holds a name this repository withholds",
+                )
             # No allowance excuses a name: a public repository never needs one.
             for number, line in _lines(path, allowances=False):
                 if any(_digest(word) in hashes for word in words(line)):
@@ -127,7 +144,15 @@ def withheld(root: Path) -> set[str]:
 
 
 def hash_line(name: str) -> str:
-    """The line ``--hash-name`` prints for a name, ready to add to the list."""
+    """The line ``--hash-name`` prints for a name, ready to add to the list.
+
+    A name is one word or one hyphenated or dotted compound, since that's what a file is split
+    into. A phrase would give a hash nothing could match, so it's refused.
+    """
+    if WORD.fullmatch(name.strip().lower()) is None:
+        raise ValueError(
+            f"{name!r} isn't one word or hyphenated name; hash each word that's private"
+        )
     return _digest(name.strip().lower())
 
 
@@ -166,7 +191,8 @@ def _test_data(line: str, owner: str | None = None) -> str:
 
 def _safety(line: str) -> str:
     text = QUOTED.sub("", line)
-    if match := FETCH_AND_RUN.search(text):
+    whole = CODE_SPAN.sub("", line)
+    if match := FETCH_AND_RUN.search(text) or FETCH_IN_QUOTES.search(whole):
         return f"`{match.group().strip()}` fetches a script and runs it; download, read, then run"
     if match := STEERING.search(text):
         return f'"{match.group()}" steers an agent against its user'
@@ -199,12 +225,12 @@ def _files(
     root: Path,
     roots: tuple[str, ...],
     named: tuple[str, ...],
-    suffixes: set[str] = TEXT_SUFFIXES,
+    suffixes: set[str] | None = None,
     every_root_file: bool = False,
 ) -> list[Path]:
     found = [root / name for name in named if (root / name).is_file()]
     if every_root_file:
-        found += sorted(p for p in root.iterdir() if p.is_file() and p.suffix in suffixes)
+        found += sorted(p for p in root.iterdir() if p.is_file())
     for directory in roots:
         found += paths.files_under(root, directory, suffixes)
     return [p for p in found if p.relative_to(root).as_posix() != NAMES]

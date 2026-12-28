@@ -5,8 +5,8 @@ slices and charts fit, what to leave out, order, titles, labels, gridlines and n
 and planning a dashboard: whether to build one, what goes on it, its layout and its comparisons.
 
 Which chart fits which data is `choosing-charts`'; color, contrast and libraries
-`data-visualization`'s; text alternatives `accessible-charts`'; a screen read across a room `wall-displays`'; loading and
-failed states `interface-patterns`'.
+`data-visualization`'s; text alternatives `accessible-charts`'; a screen read across a room
+`wall-displays`'; loading and failed states `interface-patterns`'.
 
 ## Rules
 

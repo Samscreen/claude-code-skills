@@ -14,7 +14,8 @@ to get past; say so once if it matters.
    share one error (fact `ac-same`). Match AccurateRip or the CUETools database (CTDB).
 2. **Set the drive's read offset before the first rip,** and confirm it on a disc in the database. A
    wrong one shifts every track, and nothing reports an error.
-3. **Say which check passed, and with how many others.** "Accurate" with no database and number is a guess.
+3. **Say which check passed, and with how many others.** "Accurate" with no database and number is a
+   guess.
 4. **No match isn't a bad rip.** The disc may be rare or another pressing. Say "not verified".
 5. **Clean the disc before raising retries.** Then try another drive.
 6. **Never let a filter touch the archive copy.** De-emphasis and HDCD decoding change the samples.
@@ -40,8 +41,8 @@ cyanrip -f
 cyanrip -s 667 -o flac
 ```
 
-`-I` shows the disc and rips nothing. `-f` finds the offset, with a disc the database knows in the drive.
-Compare it with AccurateRip's list before trusting it.
+`-I` shows the disc and rips nothing. `-f` finds the offset, with a disc the database knows in the
+drive. Compare it with AccurateRip's list before trusting it.
 
 ### What each check proves
 
@@ -54,11 +55,11 @@ Compare it with AccurateRip's list before trusting it.
 | `flac -t` | The file is what was encoded (fact `ac-flac`) | That the rip was right |
 | A log's checksum | The log wasn't edited by accident | That the log was honest |
 
-- **Count the others.** CTDB's own page treats 2 or more as probably good (fact `ac-conf`). A count of 1
-  may be your own earlier rip.
+- **Count the others.** CTDB's own page treats 2 or more as probably good (fact `ac-conf`). A count
+  of 1 may be your own earlier rip.
 - **AccurateRip's numbers are weighted sums, not CRCs.** Version 1 misses about 3% of the data, and
-  how much better version 2 is has been questioned (fact `ac-ar3`). A v1 or v2 match is strong either way,
-  because errors rarely agree across strangers' drives.
+  how much better version 2 is has been questioned (fact `ac-ar3`). A v1 or v2 match is strong
+  either way, because errors rarely agree across strangers' drives.
 - **CTDB ignores the offset, so it can't tell you yours is wrong.** AccurateRip can.
 
 ### A damaged disc
@@ -68,19 +69,21 @@ Work down the list, and stop at the first verified rip:
 1. **Clean it,** from the inside edge straight outward (fact `ac-clean`).
 2. **Rip again at another speed, slower first, then faster:** cyanrip's `-S`, where the drive obeys
    it, or the drive's own quiet and performance modes. Keep each track from whichever read verified.
-3. **Require agreement:** `-Z 2` repeats a track until its checksums match twice. That's consistency, so
-   the database check still decides: see below.
+3. **Require agreement:** `-Z 2` repeats a track until its checksums match twice. That's
+   consistency, so the database check still decides: see below.
 4. **Raise retries with `-r`, in multiples of 5.** libcdio-paranoia tests its limit only on every
    fifth retry (fact `ac-retry5`), so 12 may never stop where you expect.
 5. **Try another drive,** of a different make. It often reads what the first couldn't.
 6. **Use a program that keeps the good samples between passes:** `riprip`, or `redumper disc
    --retries=100` and then `redumper refine`.
-7. **Repair from CTDB,** if the damage is small: at best one patch of half a second, or a second on popular
-   discs, and at worst only four scattered sectors. **Try it before hours of re-reads,** on a copy. It needs every track (fact `ac-repair`). Avoid a repair against a count of 1 (fact `ac-repair1`), and check
-   AccurateRip afterwards.
+7. **Repair from CTDB,** if the damage is small: at best one patch of half a second, or a second on
+   popular discs, and at worst only four scattered sectors. **Try it before hours of re-reads,** on
+   a copy. It needs every track (fact `ac-repair`). Avoid a repair against a count of 1 (fact
+   `ac-repair1`), and check AccurateRip afterwards.
 
 **Seen once: 24 rips of two damaged tracks, on one disc and one drive.** Twelve were made in each of
-the drive's two speed modes, reloading the disc for each set of four, and checked against AccurateRip:
+the drive's two speed modes, reloading the disc for each set of four, and checked against
+AccurateRip:
 
 | Track | Slower mode | Faster mode |
 |---|---|---|
@@ -88,50 +91,53 @@ the drive's two speed modes, reloading the disc for each set of four, and checke
 | B | 12 of 12 right | 0 of 12 right |
 
 - **Neither speed was the safe one.** Each mode got right a track the other got wrong.
-- **The errors repeated.** The slower mode gave one wrong checksum for track A 6 times in 12. Stopping
-  at two that agree would have kept a wrong copy in 8 of 12 tries.
-- **A right copy hid in wrong ones.** One mix of track A's slower reads, second by second, matched the
-  database. `drive-study` has the script that finds where reads differ.
-- **Nothing warned of them.** All 33 wrong reads ended with "no error reported", and cyanrip's repair
-  counts looked the same on right and wrong ones.
-- **All the damage sat in five separate seconds.** A checksum for each second of audio, not only each
-  track, shows where to aim the next read, or whether a CTDB repair could cover it.
+- **The errors repeated.** The slower mode gave one wrong checksum for track A 6 times in 12.
+  Stopping at two that agree would have kept a wrong copy in 8 of 12 tries.
+- **A right copy hid in wrong ones.** One mix of track A's slower reads, second by second, matched
+  the database. `drive-study` has the script that finds where reads differ.
+- **Nothing warned of them.** All 33 wrong reads ended with "no error reported", and cyanrip's
+  repair counts looked the same on right and wrong ones.
+- **All the damage sat in five separate seconds.** A checksum for each second of audio, not only
+  each track, shows where to aim the next read, or whether a CTDB repair could cover it.
 
 **A longer run, same drive and disc, in its faster state only:**
 
 - **Twelve tries misled.** Track A came right in about 6 reads of 10, track B once in over 120.
-- **Re-reads cost hours, a repair seconds.** Rips read track B up to 15 more times, 21 minutes each, and
-  one of seven found a right copy. CTDB repaired it in under half a minute, to the
-  checksum the slower mode reads. When re-reads repeat the same wrong answers, repair or change the mode.
-- **C2 showed where, not whether.** Every wrong read that asked for C2 was flagged, but so were 10 of 11 right
-  ones. Each flag fell in or beside a second known to read wrong.
+- **Re-reads cost hours, a repair seconds.** Rips read track B up to 15 more times, 21 minutes each,
+  and one of seven found a right copy. CTDB repaired it in under half a minute, to the checksum the
+  slower mode reads. When re-reads repeat the same wrong answers, repair or change the mode.
+- **C2 showed where, not whether.** Every wrong read that asked for C2 was flagged, but so were 10
+  of 11 right ones. Each flag fell in or beside a second known to read wrong.
 
 **Read the log for what was given up.** In cyanrip, `READERR` means samples it couldn't recover were
-written as zeroes (fact `ac-readerr`): a short silence in the file. A track with one isn't a finished rip.
+written as zeroes (fact `ac-readerr`): a short silence in the file. A track with one isn't a
+finished rip.
 
 ### Gaps, hidden tracks and CD-Text
 
-- **A pregap belongs to the track before it by default,** in cyanrip as in EAC; the gap before track 1
-  is ignored unless asked for (fact `ac-pregap`). `-p 1=track` saves a hidden track there as track 0. Try it when
-  track 1 starts later than two seconds in.
-- **On Linux, cyanrip may not know where the gaps are.** libcdio's Linux driver has no pregap lookup (its
-  code, read 2026-12-26), and without one cyanrip's `-p` does nothing (fact `ac-pregap-none`). The audio is all
-  there; the CUE sheet's index marks aren't.
-- **`cdrdao read-toc` looks for them by reading the disc.** Leave out `--fast-toc`, which skips them.
-- **A damaged spot can return the neighbor's position data,** valid checksum included. A
-  change proposed to cyanrip describes it (fact `ac-q`). Compare two methods before correcting a gap.
-- **"No CD-Text" can mean a failed read.** libcdio gives the same answer for none, a read failure and
-  a parse failure (its code, read 2026-12-26). Say "none reported".
-- **A disc ID comes from the table of contents,** and MusicBrainz leaves out data tracks (fact `ac-mbid`). Different
-  pressings can share one, so check the tags against the sleeve.
+- **A pregap belongs to the track before it by default,** in cyanrip as in EAC; the gap
+  before track 1 is ignored unless asked for (fact `ac-pregap`). `-p 1=track` saves a hidden track
+  there as track 0. Try it when track 1 starts later than two seconds in.
+- **On Linux, cyanrip may not know where the gaps are.** libcdio's Linux driver has no pregap lookup
+  (its code, read 2026-12-26), and without one cyanrip's `-p` does nothing (fact `ac-pregap-none`).
+  The audio is all there; the CUE sheet's index marks aren't.
+- **`cdrdao read-toc` looks for them by reading the disc.** Leave out `--fast-toc`, which skips
+  them.
+- **A damaged spot can return the neighbor's position data,** valid checksum included. A change
+  proposed to cyanrip describes it (fact `ac-q`). Compare two methods before correcting a gap.
+- **"No CD-Text" can mean a failed read.** libcdio gives the same answer for none, a read failure
+  and a parse failure (its code, read 2026-12-26). Say "none reported".
+- **A disc ID comes from the table of contents,** and MusicBrainz leaves out data tracks (fact
+  `ac-mbid`). Different pressings can share one, so check the tags against the sleeve.
 
 ### Pre-emphasis, HDCD and data tracks
 
-- **Pre-emphasis:** cyanrip corrects a flagged disc by default, which changes the samples. `-W` keeps them
-  as they are (fact `ac-w`). Use it for the archive, note the flag, and correct a listening copy.
+- **Pre-emphasis:** cyanrip corrects a flagged disc by default, which changes the samples. `-W`
+  keeps them as they are (fact `ac-w`). Use it for the archive, note the flag, and correct a
+  listening copy.
 - **HDCD:** leave `-H` off for the archive. Decode a copy.
-- **A mixed disc's data track** comes out as a raw `.bin`, each sector tested against its own checksum. The read
-  offset doesn't apply to it.
+- **A mixed disc's data track** comes out as a raw `.bin`, each sector tested against its own
+  checksum. The read offset doesn't apply to it.
 
 ### What to keep
 
@@ -154,9 +160,10 @@ flac -t *.flac
 - **"The CRCs differ, so one is bad."** Two pressings differ by offset alone.
 - **Ripping a whole shelf before checking the offset once.**
 - **A perfect log score read as a perfect rip.** Log scorers grade settings.
-- **The cache left out of account.** A second read may come from the drive's memory; `cd-paranoia -A` tests
-  how the drive behaves (`optical-drives`).
-- **A `--force-split` image from `redumper` called verified.** Its page says it isn't (fact `ac-red-split`).
+- **The cache left out of account.** A second read may come from the drive's memory;
+  `cd-paranoia -A` tests how the drive behaves (`optical-drives`).
+- **A `--force-split` image from `redumper` called verified.** Its page says it isn't (fact
+  `ac-red-split`).
 
 ## Audit
 
@@ -174,14 +181,14 @@ Severity uses the standard's status words.
 
 ### An outside match over repeated reads
 
-- **The reason:** one drive's error repeats, and strangers' drives rarely make the same one. **Cost:** a rare
-  disc can't be proved. **Choose differently** for one: two drives of different makes that agree is the
-  best left, and say that's what it is.
+- **The reason:** one drive's error repeats, and strangers' drives rarely make the same one.
+  **Cost:** a rare disc can't be proved. **Choose differently** for one: two drives of different
+  makes that agree is the best left, and say that's what it is.
 
 ### Untouched samples in the archive
 
-- **The reason:** a filter can be applied later and never removed. **Cost:** a flagged disc sounds bright
-  until it's corrected on playback. **Choose differently** for a listening copy.
+- **The reason:** a filter can be applied later and never removed. **Cost:** a flagged disc sounds
+  bright until it's corrected on playback. **Choose differently** for a listening copy.
 
 ### Cleaning and a second drive before more retries
 

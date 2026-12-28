@@ -445,6 +445,13 @@ def test_a_value_any_baseline_run_gave_is_not_a_difference():
 # The command line
 
 
+def test_a_relative_destination_builds_there(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    work = parity.materialize(small_sample(), Path("out"))
+    assert work.parent == tmp_path / "out"
+    assert (work / ".git").is_dir()
+
+
 def test_cli_materializes_a_sample(tmp_path, capsys):
     path = tmp_path / "small.yaml"
     path.write_text(yaml.safe_dump(small_sample()), encoding="utf-8")

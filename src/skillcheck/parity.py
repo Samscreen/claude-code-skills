@@ -79,6 +79,9 @@ def check_sample(sample: dict) -> None:
 def materialize(sample: dict, dest: Path) -> Path:
     """Build the sample as a git repository under dest, with a bare remote beside it."""
     check_sample(sample)
+    dest = (
+        dest.resolve()
+    )  # git runs inside the repository, where a relative path means another place
     work = dest / sample["name"]
     remote = dest / f"{sample['name']}.git"
     for path in (work, remote):

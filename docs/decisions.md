@@ -6,6 +6,34 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-28: both skills repositories checked against their own rules, and each other
+
+- **Asked, by the owner:** "again recursively check youserve in both places against your own standards/rules/findings, etc. then improve
+  yourself what you can and update all research requirements" (2026-12-28), and, to be clear, both the public and the private one,
+  with the owner's other repositories to read for ideas.
+- **How:** five read-only reviews: the software modules, the shop modules, this repository's rules against its checks, the private
+  repository, and the two side by side. Each finding was checked in place before it was fixed. One was wrong: the 184 facts with no
+  quote a program can search all say they were checked by hand, but for 4, now quoted.
+- **The worst of it was here:** rules that said a check enforced them, where the check let the fault through. Each one is planted in a
+  test that failed before its fix. The same fault was in the workflow `git-workflows` ships, and is fixed there. It's also in the
+  standard's own template, and waits for the standard's next change.
+- **Company answers in public research:** nine files of research runs held one company's own answers. The words are out of the current
+  files and stay in the history, by the rule against rewriting it. They were of low sensitivity. The private record has the list.
+- **A new rule tried on the other repository before release:** "every document is linked" would have failed the private one 72 times,
+  though its index pages name each file. A name in an index now counts, as a link does. It was found by running the unreleased
+  checks there, which is now a line of the release steps in `CONTRIBUTING.md`.
+- **Names withheld:** nine more private repositories. One, `audit-reports`, isn't: these records have named it since October, the owner's
+  own words among them.
+- **Research:** R79 to R84 written; nineteen prompts wait. R69 to R78 and the parts left of R62 and R67 are version 2, for sources
+  anyone can open.
+- **Homes considered** for the new tests: each went into its rule's own test file. `test_research_is_general.py` is new, since no other
+  test reads research runs.
+- **Left for the owner:** two lines of the steward's *Merging* that disagree with practice, which only the owner merges.
+- **The mutation run** took the check functions this changed: 393 of 425 planted faults were caught. Tests added for the rest catch 14
+  more, the pages agents read among them, and a second run of three functions agreed. The other 18 change nothing a test could see,
+  such as another spelling of UTF-8.
+- Released as 0.1.90.
+
 ## 2026-12-28: the README represents the company, and is the model for the others
 
 - **Asked, by the owner:** "this needs to represent the company, show competence, show we know what we are doing, be nice, be pretty,

@@ -141,7 +141,7 @@ Severity uses the standard's status words.
 | IoT and guests unsegmented | One VLAN, or inter-VLAN traffic allowed | `GAP` | The segment table |
 | Wi-Fi | WPA2-only, TKIP, WPS on, PMF off | `GAP` | WPA3, WPS off, PMF required |
 | Resolver bypass | Outbound 53 or 853 open from clients | `GAP` | Allow only the resolver |
-| IDS release | Suricata 7, Snort 2, Zeek out of support | `DRIFT` | Upgrade |
+| IDS release | Suricata 7, Snort 2, Zeek out of support | `GAP` | Upgrade |
 
 ## Why
 

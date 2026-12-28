@@ -101,10 +101,11 @@ values are punch radii, and the bend can end tighter. Blank: not published or no
 | AlgoTuf 450F (`roll-algoma-radius`) | 6 / | 6 / | 6 / | 8 / |
 | Hardox 450 (`roll-hardox450-radius`) | 3 / 3.5 | 3.5 / 4.5 | 3.5 / 4.5 | 4.5 / 5 |
 | CMC AR500F (`roll-cmc-radius`) | 3.5 / 4 | | | |
-| AlgoTuf 500 (`roll-algoma-radius`) | 10 / | 10 / | 10 / | |
+| AlgoTuf 500, only if unavoidable (`roll-algoma-radius`) | 10 / | 10 / | 10 / | |
 | Hardox 500 (`form-hardox-radius`) | 3.5 / 4.5 | 4 / 4.5 | 4.5 / 5 | 5.5 / 6 |
 
-AR500 at 1/2 in runs from 4t to 10t by mill: take the radius from the mill on the certificate.
+AR500 at 1/2 in runs from 4t to 10t by mill, and Algoma recommends not forming its 500 at all: take
+the radius from the mill on the certificate, and ask before bending any 500.
 
 ## Mistakes
 
@@ -175,7 +176,7 @@ Values from makers, mills and OSHA, named above by ID. Checked 2026-12-09.
 | `roll-aisi-edges` | Watch edges transverse to the bend; machine or soften flame-cut hardenable edges | [AISI RP98-1](https://www.buildusingsteel.org/wp-content/uploads/2022/05/AISI-RP98-1-Fabrication-Guidelines-for-Cold-Bending-republished-May-2022.pdf) | "Flame-cut edges of hardenable steels should be machined or softened" | 2026-12-09 | 2027-12-09 |
 | `roll-cmc-radius` | CMC AR400F to AR500F radii, "transverse" meaning along rolling; made to 0.500 in (12.7 mm) | [CMC](https://www.cmc.com/steel-products/impact-metals/truwear/ar450-plate) | "Transverse radius is the bend line parallel to rolling direction." | 2026-12-09 | 2027-12-09 |
 | `roll-cmc-yield` | Typical yields: AR400F 175, AR450F 181, AR500F 220 ksi; untested unless ordered | [CMC](https://www.cmc.com/steel-products/impact-metals/truwear/ar500-plate) | "listed for information only" | 2026-12-09 | 2027-12-09 |
-| `roll-algoma-radius` | AlgoTuf 400F 3t / 4t to 0.787 in (20 mm), 6t over; 450F 6t, 8t over; 500 10t or more | [Algoma](https://www.algoma.com/wp-content/uploads/2025/09/Heat-Treated-Steel-Plate-6-1.pdf) | "forming of AlgoTuf 500 is not recommended" | 2026-12-09 | 2027-12-09 |
+| `roll-algoma-radius` | AlgoTuf 400F 3t / 4t to 0.787 in (20 mm), 6t over; 450F 6t, 8t over; 500 10t across, to 0.787 in, only if essential | [Algoma](https://www.algoma.com/wp-content/uploads/2025/09/Heat-Treated-Steel-Plate-6-1.pdf) | "forming of AlgoTuf 500 is not recommended" | 2026-12-09 | 2027-12-09 |
 | `roll-hardox450-radius` | Hardox 450 punch R/t across / along: 3.0 / 3.5 under 8 mm, 3.5 / 4.5 to 20 mm, 4.5 / 5.0 over | [SSAB](https://www.ssab.com/-/media/files/en/hardox/bending-hardox-wear-plate-105-en-v3-2024.pdf) | "R/t stands for punch radius (R) divided by sheet thickness (t)." | 2026-12-09 | 2027-12-09 |
 | `roll-osha-forming-rolls` | 29 CFR 1910.212 lists forming rolls for point-of-operation guarding | [OSHA](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.212/) | "Forming rolls and calenders" | 2026-12-09 | 2027-12-09 |
 | `roll-osha-3170-nip` | In-running nips: the most common amputation hazard on roll benders | [OSHA 3170](https://www.osha.gov/sites/default/files/publications/OSHA3170.pdf) | "point of operation hazards created by in-running nip points" | 2026-12-09 | 2027-12-09 |

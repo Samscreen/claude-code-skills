@@ -5,8 +5,8 @@ upgrade, a new server or a migration, which jumps are allowed, what each role su
 domain controllers, paying for Extended Security Updates, and the way back.
 
 Which versions are supported, and running them day to day, is `windows-admin`'s. Signing and
-certificate settings to check after a new domain controller are `active-directory-security`'s. Backups
-and restores of Linux hosts are `linux`'s.
+certificate settings to check after a new domain controller are `active-directory-security`'s.
+Backups and restores of Linux hosts are `linux`'s.
 
 ## Rules
 
@@ -52,8 +52,8 @@ From Microsoft's table, on 2026-12-26:
 | IIS, WSUS, Remote Desktop | Yes | No |
 | **Print** | **No** (fact `wsu-print`) | No; move the queues with `printbrm.exe` |
 
-SQL Server, backup agents and line-of-business programs have their own lists. Check each maker's page
-for the exact version before booking the window.
+SQL Server, backup agents and line-of-business programs have their own lists. Check each maker's
+page for the exact version before booking the window.
 
 ### In place, step by step
 
@@ -70,8 +70,8 @@ for the exact version before booking the window.
 
 ### Replacing domain controllers
 
-1. Check that replication is clean and the forest is at 2008 level or higher (fact `wsu-forest-2008`).
-   SYSVOL must be on DFS Replication.
+1. Check that replication is clean and the forest is at 2008 level or higher (fact
+   `wsu-forest-2008`). SYSVOL must be on DFS Replication.
 2. Join a clean 2025 server, promote it, and let it replicate. Promoting the first one extends the
    schema, so back up a domain controller first.
 3. Check it, then move the five operations master roles.
@@ -90,8 +90,8 @@ $roles = 'PDCEmulator', 'RIDMaster', 'InfrastructureMaster', 'SchemaMaster', 'Do
 Move-ADDirectoryServerOperationMasterRole -Identity DC03 -OperationMasterRole $roles -WhatIf
 ```
 
-Afterward read LDAP signing, NTLM and certificate mapping in `active-directory-security`: a new forest
-and an old one get different defaults.
+Afterward read LDAP signing, NTLM and certificate mapping in `active-directory-security`: a new
+forest and an old one get different defaults.
 
 ### If 2016 has to stay a while
 
@@ -113,11 +113,12 @@ Microsoft's preview now carries the name **Windows Server 2028**, with no releas
 ## Mistakes
 
 - **Planning to finish in the last week.** The hardest server is the one left.
-- **A snapshot of a domain controller as the way back.** Use a system state backup, and keep a second
-  domain controller.
+- **A snapshot of a domain controller as the way back.** Use a system state backup, and keep a
+  second domain controller.
 - **Demoting before finding who still asks for the old address.**
 - **Moving a print server in place.** The role doesn't support it.
-- **Raising the functional level the same day.** Wait until the old controllers have been gone a while.
+- **Raising the functional level the same day.** Wait until the old controllers have been gone a
+  while.
 - **Upgrading, then finding the application isn't supported.** Ask its maker first, in writing.
 - **Quoting a price from a web page whose table shows no figure.** Get a quote.
 
@@ -143,8 +144,8 @@ Severity uses the standard's status words.
   it on again.
 - **What others do:** upgrade in place, because it's one evening. Microsoft supports that for most
   roles.
-- **What it costs:** a second machine for a while, a data copy, and finding every place that uses the
-  old name.
+- **What it costs:** a second machine for a while, a data copy, and finding every place that uses
+  the old name.
 - **When to choose differently:** an application nobody can reinstall, on a virtual machine you can
   copy and rehearse on.
 
@@ -162,8 +163,8 @@ Severity uses the standard's status words.
 - **When to choose differently:** a server that will be switched off within weeks can be isolated
   instead.
 
-The steps come from Microsoft's pages, and the commands were checked there. Nothing here was run on a
-live domain.
+The steps come from Microsoft's pages, and the commands were checked there. Nothing here was run on
+a live domain.
 
 ## Facts
 

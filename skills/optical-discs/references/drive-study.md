@@ -1,7 +1,7 @@
 # Studying a drive
 
-Read this to work out an undocumented drive: which commands it takes, what its settings do, and how to
-find that out without harming it. It holds the method, what's the same on every drive, which
+Read this to work out an undocumented drive: which commands it takes, what its settings do, and how
+to find that out without harming it. It holds the method, what's the same on every drive, which
 files are worth having, how risky each step is, and how to find the second of audio that's wrong.
 
 Recording what you learn is `drive-profiles`'. The commands, the ones never to send, and Linux's
@@ -10,11 +10,13 @@ from one full study, of a Pioneer BDR-209D with one damaged audio CD.
 
 ## Rules
 
-1. **Search before testing.** Read the owner's old logs, then open source, then the maker's help file.
-   Half of what one study "found" was already on file (seen once).
-2. **Judge a setting by something outside the drive:** a clock, a checksum database, a clean copy, an ear.
-3. **Two settings are the same only when they match on the job you care about.** Equal declared values
-   aren't a match: two modes declared 40x, and one ripped at a third of the other's speed (seen once).
+1. **Search before testing.** Read the owner's old logs, then open source, then the maker's help
+   file. Half of what one study "found" was already on file (seen once).
+2. **Judge a setting by something outside the drive:** a clock, a checksum database, a clean copy,
+   an ear.
+3. **Two settings are the same only when they match on the job you care about.** Equal declared
+   values aren't a match: two modes declared 40x, and one ripped at a third of the other's speed
+   (seen once).
 4. **Time for minutes, not seconds.** A drive can start slow and speed up later. Watch it for five
    minutes, or time a whole rip.
 5. **Confirm each command in two independent sources** before sending it.
@@ -28,14 +30,14 @@ from one full study, of a Pioneer BDR-209D with one damaged audio CD.
 |---|---|---|
 | Identify, `12`; features, `46`; settings pages, `5A`; table of contents, `43`; read, `28` and `BE`; speed request, `BB`; tray, `1B`, and its lock, `1E` | Read offset, cache, whether C2 pointers are right, reach outside the tracks, whether it obeys a speed request | Quiet and speed modes, error scans, raw reads, firmware writing |
 
-The standard is MMC, SCSI's commands for these drives. It leaves room on purpose for makers' own options
-(fact `st-room`).
+The standard is MMC, SCSI's commands for these drives. It leaves room on purpose for makers' own
+options (fact `st-room`).
 
-- **No driver is needed.** Linux and Windows each supply one for all of them (fact `st-windriver`). A
-  maker's program sends ordinary commands through it, and so can yours.
-- **`C0` and up belong to makers** (fact `st-vendor`), and one byte can mean different things: `F1` reads the
-  cache on MediaTek chips, reads the settings chip on Plextor, and starts a scan on a BenQ DVD-ROM (facts
-  `st-f1-mtk`, `st-f1-plx`, `st-f1-benq`).
+- **No driver is needed.** Linux and Windows each supply one for all of them (fact `st-windriver`).
+  A maker's program sends ordinary commands through it, and so can yours.
+- **`C0` and up belong to makers** (fact `st-vendor`), and one byte can mean different things: `F1`
+  reads the cache on MediaTek chips, reads the settings chip on Plextor, and starts a scan on a BenQ
+  DVD-ROM (facts `st-f1-mtk`, `st-f1-plx`, `st-f1-benq`).
 - **A standard first byte doesn't make a command standard.** Pioneer's quiet mode rides on `BB`.
 - **The same job takes a different command on each make.** To count a disc's errors, QPxTool sends:
 
@@ -51,14 +53,14 @@ The standard is MMC, SCSI's commands for these drives. It leaves room on purpose
 Stop as soon as the question is answered.
 
 1. **Search** the owner's records and `drive-profiles`' sources.
-2. **Name the unit:** model, firmware and chip. The chip's name can sit in a maker's buffer, in a firmware
-   file's name, or in redumper's drive table.
+2. **Name the unit:** model, firmware and chip. The chip's name can sit in a maker's buffer, in a
+   firmware file's name, or in redumper's drive table.
 3. **Run the baseline,** `drive_baseline.py`. It's in `drive-profiles`.
 4. **Read open source for that chip:** QPxTool, redumper, and projects for one make.
-5. **Read the maker's help file.** `7z x` opens an installer, and a `.chm` file inside it, without running
-   anything.
-6. **Look inside the maker's program only for what's still missing.** Read its license first: many forbid it,
-   and the law differs by country. Don't publish bytes known only from there.
+5. **Read the maker's help file.** `7z x` opens an installer, and a `.chm` file inside it, without
+   running anything.
+6. **Look inside the maker's program only for what's still missing.** Read its license first: many
+   forbid it, and the law differs by country. Don't publish bytes known only from there.
 7. **Confirm** each command (rule 5), then **test** it (rule 2).
 8. **Fill in the profile,** what wasn't tested included.
 
@@ -96,18 +98,20 @@ unless they want it kept with its SHA-256.
 
 **A level 3 script needs all of these:**
 
-- **An allow list of whole commands,** not first bytes. It refuses the rest before the drive sees them.
+- **An allow list of whole commands,** not first bytes. It refuses the rest before the drive sees
+  them.
 - **The drive to itself,** with every ripping program closed.
 - **A restore after success, error, Ctrl+C and a closed terminal,** then a comparison of the whole
   settings page with the start.
 - **A retry after "disc changed",** which isn't a refusal, and an unlock before opening the tray.
-- **A run against a simulated drive** that refuses, sticks, jams and locks, then one in QEMU. Neither has a
-  desktop's udev, so copy its tray lock (fact `od-lock`).
-- **Random order, and a disc reload after each change,** since a setting may apply only at the next load.
+- **A run against a simulated drive** that refuses, sticks, jams and locks, then one in QEMU.
+  Neither has a desktop's udev, so copy its tray lock (fact `od-lock`).
+- **Random order, and a disc reload after each change,** since a setting may apply only at the next
+  load.
 - **One output folder, one file to send back,** with the serial number masked in text and in hex.
 
-**Stop if** a reply makes no sense, a saved value moves unasked, the drive drops off the system, or it makes a new
-noise.
+**Stop if** a reply makes no sense, a saved value moves unasked, the drive drops off the system, or
+it makes a new noise.
 
 ### Does it speed up later?
 
@@ -115,8 +119,9 @@ noise.
 python3 scripts/drive_baseline.py /dev/sr0 --watch 5
 ```
 
-Reload the disc, then run it at once. It reads one part of the disc for five minutes and logs the speed every
-ten seconds. Run it once for each mode, and compare the whole tables. It changes nothing.
+Reload the disc, then run it at once. It reads one part of the disc for five minutes and logs the
+speed every ten seconds. Run it once for each mode, and compare the whole tables. It changes
+nothing.
 
 ### Which second is wrong?
 
@@ -126,17 +131,17 @@ Rip one damaged track several times, then compare the files from any ripper:
 python3 scripts/compare_reads.py read1.flac read2.flac read3.flac
 ```
 
-It lists each second where the reads differ, and how many reads gave each version. It only reads files. FLAC
-needs `ffmpeg`; CD-quality WAV doesn't. Add `--want` with the track's known CRC-32, as in another
-person's EAC or cyanrip log, and it says which mix of these reads reaches it. An AccurateRip number is a
-different sum and never matches.
+It lists each second where the reads differ, and how many reads gave each version. It only reads
+files. FLAC needs `ffmpeg`; CD-quality WAV doesn't. Add `--want` with the track's known CRC-32, as
+in another person's EAC or cyanrip log, and it says which mix of these reads reaches it. An
+AccurateRip number is a different sum and never matches.
 
-- **The damage can be tiny.** In 24 rips of each of two tracks, it was one second of one and four of the
-  other (seen once).
-- **A right copy can hide in wrong ones.** Twelve reads of a track were all wrong, yet each second was right in
-  at least one. Of the 16 possible mixes, exactly one matched the database (seen once).
-- **Accept a mix only when an outside source confirms the whole track.** The script stops at 5,000 mixes, for time; each one
-  tried also makes a chance match a little likelier.
+- **The damage can be tiny.** In 24 rips of each of two tracks, it was one second of one and four of
+  the other (seen once).
+- **A right copy can hide in wrong ones.** Twelve reads of a track were all wrong, yet each second
+  was right in at least one. Of the 16 possible mixes, exactly one matched the database (seen once).
+- **Accept a mix only when an outside source confirms the whole track.** The script stops at 5,000
+  mixes, for time; each one tried also makes a chance match a little likelier.
 - **If no read holds the right second,** no mix can work. Change the mode or the drive.
 
 ## Mistakes
@@ -146,10 +151,11 @@ Each of these happened in one study:
 - **Treating two modes as one** because they declared the same speed (rule 3).
 - **"Changing the mode does nothing,"** said before the disc was reloaded.
 - **Calling a feature available because its page answered,** or reading `FF` as "off".
-- **"The mode decides the speed."** It matched in every trial, and older records still held exceptions.
+- **"The mode decides the speed."** It matched in every trial, and older records still held
+  exceptions.
 - **Calling a setting permanent because its saved value changed.** Nobody had cut the power.
-- **A search that couldn't fail:** an empty pattern matched every file. Give each search one thing it must find and
-  one it mustn't.
+- **A search that couldn't fail:** an empty pattern matched every file. Give each search one thing
+  it must find and one it mustn't.
 - **"It's nowhere public," after checking only the main branch.** List every branch first.
 - **Sending on a raw log** with the serial in hex, and a username in the archive's headers.
 - **Promising an hour for a test that took 92 minutes.** Time the slowest mode first.
@@ -173,21 +179,21 @@ Severity uses the standard's status words.
 
 ### Old records first
 
-- **The reason:** they hold more trials than any new test can, made before anyone had a theory. **Cost:** an
-  hour's reading, and gaps where a log didn't record the setting. **Choose differently** when there are none:
-  start at the baseline.
+- **The reason:** they hold more trials than any new test can, made before anyone had a theory.
+  **Cost:** an hour's reading, and gaps where a log didn't record the setting. **Choose
+  differently** when there are none: start at the baseline.
 
 ### A damaged disc, and an outside judge
 
-- **The reason:** every mode reads a clean disc alike, and a drive returns wrong data as readily as right.
-  **Cost:** a disc somebody has to find, and hours of rips. **Choose differently** for noise or speed alone,
-  where any disc will do.
+- **The reason:** every mode reads a clean disc alike, and a drive returns wrong data as readily as
+  right. **Cost:** a disc somebody has to find, and hours of rips. **Choose differently** for noise
+  or speed alone, where any disc will do.
 
 ### Whole commands on the allow list
 
-- **The reason:** one first byte can ask a harmless question or change a setting, depending on the bytes
-  after it. **Cost:** a longer list. **Choose differently** for a script that sends only level 0 and 1
-  commands, whose first bytes change nothing in any form.
+- **The reason:** one first byte can ask a harmless question or change a setting, depending on the
+  bytes after it. **Cost:** a longer list. **Choose differently** for a script that sends only level
+  0 and 1 commands, whose first bytes change nothing in any form.
 
 ## Facts
 
@@ -203,7 +209,8 @@ What others' sources say. Checked 2026-12-26.
 | `st-f1-benq` | `F1` on a BenQ DVD-ROM | [QPxTool](https://raw.githubusercontent.com/speed47/qpxtool/master/plugins/benq_dvdrom/qscan_cmd.cpp) | "cmd_scan_init()" and "cmd[0] = 0xF1;" | 2026-12-26 | 2027-12-26 |
 | `st-pio-scan` | Its Pioneer scan sends `3B` | [QPxTool](https://raw.githubusercontent.com/speed47/qpxtool/master/plugins/pioneer/qscan_cmd.cpp) | "cmd[0] = 0x3B;" | 2026-12-26 | 2027-12-26 |
 
-The other makers' bytes are in the same project, in `plugins/<maker>/qscan_cmd.cpp`, read 2026-12-26.
+The other makers' bytes are in the same project, in `plugins/<maker>/qscan_cmd.cpp`, read
+2026-12-26.
 
 ## Sources
 

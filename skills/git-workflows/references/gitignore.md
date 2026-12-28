@@ -44,8 +44,8 @@ It covers what Git tracks. A secret that was already committed is `leaked-data`.
 
 ### Large files
 
-- **The limits:** GitHub refuses a file over 100 MiB and warns above 50 MiB (fact `large-limits`). It
-  asks that a repository stay under 1 GB.
+- **The limits:** GitHub refuses a file over 100 MiB and warns above 50 MiB (fact `large-limits`).
+  It asks that a repository stay under 1 GB.
 - **Deleting it in a new commit doesn't help.** It stays in history, and the push is still refused.
   Find the largest files ever committed:
 
@@ -66,8 +66,8 @@ git lfs track "*.psd"
 git add .gitattributes
 ```
 
-- **It has a quota,** 10 GiB of storage and 10 GiB of download a month on Free and Pro, and 250 GiB of
-  each on Team (fact `lfs-quota`). Every clone and CI run that fetches the files counts. With the
+- **It has a quota,** 10 GiB of storage and 10 GiB of download a month on Free and Pro, and 250 GiB
+  of each on Team (fact `lfs-quota`). Every clone and CI run that fetches the files counts. With the
   budget at $0, LFS stops for the rest of the month.
 - **It isn't for** GitHub Pages or template repositories (fact `lfs-pages`). One file can be 2 GB on
   Free and Pro, and 4 GB on Team.

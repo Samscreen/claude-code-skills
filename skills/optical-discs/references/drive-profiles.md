@@ -12,16 +12,19 @@ to buy, and flashing, are `drive-firmware`'s.
 
 1. **Give every claim one of four statuses,** and never state it without its status:
    - `measured`: a test on this drive showed it.
-   - `reported`: someone else says so, the maker and the drive's own declaration included. Not tested here.
-   - `wrong here`: reported, but this drive showed otherwise. Keep it, so nobody retries it. Never use it.
+   - `reported`: someone else says so, the maker and the drive's own declaration included. Not
+     tested here.
+   - `wrong here`: reported, but this drive showed otherwise. Keep it, so nobody retries it. Never
+     use it.
    - `unknown`: nobody has settled it. Leave it open and name the test that would.
-2. **A profile belongs to one unit:** model, firmware and controller. A twin's results are `reported`.
-3. **Measured beats reported, for this drive alone.** One drive's result doesn't make the report false
-   for the others.
+2. **A profile belongs to one unit:** model, firmware and controller. A twin's results are
+   `reported`.
+3. **Measured beats reported, for this drive alone.** One drive's result doesn't make the report
+   false for the others.
 4. **Write a conflict down with both firmware versions.** Two honest reports can differ because an
    update took an ability away (fact `dp-firmware`).
-5. **Record the disc, the runs and the conditions** beside each value. A result with none of them is a
-   report, even your own.
+5. **Record the disc, the runs and the conditions** beside each value. A result with none of them is
+   a report, even your own.
 6. **"It accepted the command" and "it did it" are two rows.** The first is common; only a read-back
    or a timing gives the second.
 7. **Count independent sources.** Ten posts repeating one table are one source.
@@ -63,10 +66,10 @@ played through it, and it read them right and masked the serial.
 | Does it slow down for films? | Time a film and a data disc of the same kind | Both; not a protected DVD, whose reads the drive refuses | A gap on this drive, in the same mode |
 | Does it read outside the tracks? | `redumper drive::test`, last: it can hang a drive (fact `od-redumper`) | Mixed-mode CD | Its report |
 
-- **C2 needs its own test.** Three drives gave counts of about 2,000, 800 and 200 for one track of one
-  damaged disc (fact `dp-c2-counts`), and a drive can report support it lacks (fact `dp-c2-claims`).
-  redumper can compare a damaged disc with a clean dump, and find pointers that arrive shifted (fact
-  `dp-c2-shift`).
+- **C2 needs its own test.** Three drives gave counts of about 2,000, 800 and 200 for one track of
+  one damaged disc (fact `dp-c2-counts`), and a drive can report support it lacks (fact
+  `dp-c2-claims`). redumper can compare a damaged disc with a clean dump, and find pointers that
+  arrive shifted (fact `dp-c2-shift`).
 - **Rule out the path before blaming the drive.** One drive "stuck at 2x" was held back by how a
   virtual machine passed its USB port through (fact `dp-path`). Two unlike drives misbehaving the
   same way on one computer also points to the computer.
@@ -89,8 +92,8 @@ played through it, and it read them right and masked the serial.
 
 ### What open software can set, by maker
 
-QPxTool's `cdvdcontrol` covers these. **It saves to the drive unless told not to:** Pioneer's options
-need `--pio-nosave`, and Plextor's Silent Mode `--sm-nosave` (fact `dp-saves`).
+QPxTool's `cdvdcontrol` covers these. **It saves to the drive unless told not to:** Pioneer's
+options need `--pio-nosave`, and Plextor's Silent Mode `--sm-nosave` (fact `dp-saves`).
 
 | Maker | What it reaches | Notes |
 |---|---|---|
@@ -147,8 +150,8 @@ Severity uses the standard's status words.
 
 - **The reason:** most of what's written about a drive is true of some other unit, and a flat list
   hides which lines were ever tested. Keeping the refuted ones stops the same dead end being tried
-  twice. **Cost:** a longer file, mostly `unknown` at first. **Choose differently** for one rip of one
-  disc: the offset and a checksum match are enough.
+  twice. **Cost:** a longer file, mostly `unknown` at first. **Choose differently** for one rip of
+  one disc: the offset and a checksum match are enough.
 
 ### Read-only first, the risky probe last
 
@@ -157,8 +160,8 @@ Severity uses the standard's status words.
 
 ### One profile for each firmware
 
-- **The reason:** a later firmware can add or remove an ability (fact `dp-firmware`). **Cost:** testing again after an
-  update. **Choose differently** by copying old rows over as `reported`.
+- **The reason:** a later firmware can add or remove an ability (fact `dp-firmware`). **Cost:**
+  testing again after an update. **Choose differently** by copying old rows over as `reported`.
 
 ## Facts
 

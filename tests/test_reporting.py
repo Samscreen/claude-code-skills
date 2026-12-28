@@ -42,6 +42,17 @@ def test_a_skill_without_the_section_fires_alone(repo):
     ]
 
 
+def test_a_section_after_it_fires(repo):
+    published(repo, "\n" + reporting.section(ISSUES) + "\n## Notes\n\nMore.\n")
+    assert findings(repo) == [
+        (
+            "skills/example-skill/SKILL.md",
+            "reporting",
+            "'Notes' comes after the 'When something here is wrong' section, which ends the file",
+        )
+    ]
+
+
 def test_a_section_that_differs_from_the_shared_text_fires(repo):
     published(repo, "\n" + reporting.section(ISSUES).replace("one sentence", "a paragraph"))
     assert findings(repo) == [

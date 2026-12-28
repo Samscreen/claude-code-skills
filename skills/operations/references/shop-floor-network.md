@@ -72,9 +72,9 @@ or later and an administrator prompt. Look up any build missing here on Microsof
 | Not Windows | What its manual lists: SMB, FTP, NFS or serial |
 | No network, or not trusted | A USB stick, as below |
 
-- **The transfer PC** is current and patched, holds copies only, and isn't in the domain. The
-  office writes to it; each controller reads one folder through its own account. Windows 11 24H2 and
-  later refuses a control that can't sign SMB; Windows Server 2025 accepts one (fact `sfn-sign`). Test
+- **The transfer PC** is current and patched, holds copies only, and isn't in the domain. The office
+  writes to it; each controller reads one folder through its own account. Windows 11 24H2 and later
+  refuses a control that can't sign SMB; Windows Server 2025 accepts one (fact `sfn-sign`). Test
   each, and don't turn signing off on office machines.
 - **To find who uses SMBv1,** run `Set-SmbServerConfiguration -AuditSmb1Access $true` and read event
   3000 in *Microsoft-Windows-SMBServer/Audit*. Then remove it everywhere else. Windows Server 2028's

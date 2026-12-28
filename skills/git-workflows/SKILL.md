@@ -3,7 +3,7 @@ name: git-workflows
 description: "Git and GitHub: commits, branches, forks, pull requests and agents tending them, issues, merges, conflicts, CI, hooks, leaked secrets, releases, rollouts, changelogs, versions. Read it before doing or fixing any, and before a question on them."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-28"
 ---
 
 # Git workflows

@@ -1,9 +1,10 @@
 # Authoring a skill
 
-Every new or rebuilt skill, and every new module, passes this review, one per change. Record the
-outcome in `docs/decisions.md`: the skill or module, what it was built from, the sources it
-rests on, and anything reused under another license. How skills and modules divide is in the
-roadmap's [*How skills are structured*](../ROADMAP.md#how-skills-are-structured).
+Every new or rebuilt skill, and every new module, passes this review, one by one even when a pull
+request holds several. Record the outcome in `docs/decisions.md`: the skill or module, what it was
+built from, the sources it rests on, and anything reused under another license. How skills and
+modules divide is in the roadmap's
+[*How skills are structured*](../ROADMAP.md#how-skills-are-structured).
 
 The owner's old claude.ai skills are a list of topics, checks and lessons. Nothing is copied from
 them.
@@ -66,11 +67,12 @@ and dependencies. A second version of a published rule drifts from the first.
    - `CHANGEME` for secrets. Never use a realistic fake, because secret scanners can't tell one
      from a real key.
 
-   `skillcheck`'s `test-data` rule holds every file in `skills/` and `tests/` to these, and to
-   reserved email domains. Its `content-safety` rule fails fetch-and-run commands, and text that
-   steers an agent against its user, in what agents read. A test that must plant a realistic
-   value builds it from pieces; a Markdown line or block that must show one takes
-   `<!-- content: allowed, <reason> -->` on the line before it.
+   `skillcheck`'s `test-data` rule holds every text file in `skills/` and `tests/` to the last two,
+   and to reserved email domains. It doesn't check hosts, since most links here are real sources.
+   Its `content-safety` rule fails fetch-and-run commands, and text that steers an agent against its
+   user, in what agents read. A test that must plant a realistic value builds it from pieces; a
+   Markdown line or block that must show one takes `<!-- content: allowed, <reason> -->` on the line
+   before it.
 
    Company-specific versions of a skill live in that company's repositories, under
    `.claude/skills/`.
@@ -83,15 +85,15 @@ and dependencies. A second version of a published rule drifts from the first.
      whose opening line differs from the shared one, in `src/skillcheck/core/any_agent.py`. A module
      about one product may name its features, and says what the others have.
    - **The opening line gets the module read.** Naming Claude's Read tool there once took 35 of 70
-     requests to their module, against 27 without (`docs/decisions.md`, 2026-11-25). The line now says
-     "open the module file ... and read it", which names no tool: 47 of 56 requests did as expected in
-     each of two runs, against 48 with the old line (2026-12-27). Retest a change to it with
-     `--triggers`, and on a model that isn't Claude.
+     requests to their module, against 27 without (`docs/decisions.md`, 2026-11-25). The line now
+     says "open the module file ... and read it", which names no tool: 47 of 56 requests did as
+     expected in each of two runs, against 48 with the old line (2026-12-27). Retest a change to it
+     with `--triggers`, and on a model that isn't Claude.
    - **Windows 11 and Linux, a home PC and a company's** (the owner, same day). Where advice differs
-     between them, the module gives each, labeled, or says in its first lines which it's for. Look for
-     paths, shells, administrator rights, Windows Home against Pro, updates IT controls, licenses free
-     only for personal use, and company data. The `windows-and-linux` module holds what they share.
-     Nothing checks this; the review does.
+     between them, the module gives each, labeled, or says in its first lines which it's for. Look
+     for paths, shells, administrator rights, Windows Home against Pro, updates IT controls,
+     licenses free only for personal use, and company data. The `windows-and-linux` module holds
+     what they share. Nothing checks this; the review does.
    - **Safe commands.** A destructive one is shown with a dry run or a confirmation first, and
      nothing is fetched and run (`curl … | sh`).
    - **No network needed for the core guidance,** which claude.ai may not allow, depending on the

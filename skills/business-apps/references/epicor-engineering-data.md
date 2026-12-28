@@ -74,9 +74,9 @@ A nesting program reads released jobs, not the part's method. It returns materia
 
 ### Open jobs with a later approved revision
 
-Build this as a BAQ. It lists each later revision, a row apiece: one not yet in effect on the date the
-job is needed doesn't put it behind. The job's header alone misses subassemblies. A method edited without a new
-revision won't show, nor will a revision that isn't in `PartRev`.
+Build this as a BAQ. It lists each later revision, a row apiece: one not yet in effect on the date
+the job is needed doesn't put it behind. The job's header alone misses subassemblies. A method
+edited without a new revision won't show, nor will a revision that isn't in `PartRev`.
 
 <!-- example: unchecked, its logic ran on made-up tables in SQLite, not on Kinetic -->
 ```sql

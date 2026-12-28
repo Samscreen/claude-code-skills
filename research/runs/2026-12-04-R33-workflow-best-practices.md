@@ -65,7 +65,7 @@ Standard [P-DC][P-TSL][P-MX].
    expects an ODBC link to the ERP database won't work unchanged: DriveWorks Pro's ODBC rules,
    for one [P-DW], and possibly ProNest Data Sync, whose link method Hypertherm doesn't publish.
    Ask each vendor how their product reaches Kinetic in the cloud.
-4. **The company's "file name = part number" rule collides with configurations.** One
+4. **A "file name = part number" rule collides with configurations.** One
    multi-configuration part holds many part numbers in one file. In 3DEXPERIENCE, configurations
    also become "CAD family" objects with their own lifecycle rules [P-CFG][P-CADF].
    SOLIDWORKS 2026 can split configurations into one file each [P-SPLIT]. The owner must choose
@@ -294,7 +294,7 @@ Hypertherm's brochures in this folder:
   direct database access, must be asked of Hypertherm.
 - **Prices:** Hypertherm publishes none; modules are quoted [P-PN3]. **Not found.**
 - **The SOLIDWORKS interface module** imports `.sldprt` directly but needs a SOLIDWORKS license
-  on the ProNest PC [P-PN18]. The owner has chosen DXF.
+  on the ProNest PC [P-PN18]. DXF export avoids that.
 
 ---
 
@@ -327,7 +327,7 @@ integration is retested monthly or bought from a vendor who does that.
 
 | Route | What it syncs | Needs | Cloud Kinetic | Cost |
 |---|---|---|---|---|
-| **Manual entry, checked at release** (the company's approved standard today) | Whatever the engineer keys | Discipline; a release checklist | Yes | Time |
+| **Manual entry, checked at release** (the simplest) | Whatever the engineer keys | Discipline; a release checklist | Yes | Time |
 | **SOLIDWORKS macro → CSV → Epicor DMT** | Parts, revisions, BOMs as CSV loads (a user describes a VB macro that exports the BOM to CSV, then DMT imports it) | DMT license (not checked); a person to run it | DMT works against the cloud: not confirmed | Not found |
 | **Macro or small program → Kinetic REST** (or an Epicor Function called by REST) | Part, PartRev, BOM (ECO) and attachment links, as designed | API key; company code; testing after monthly updates | Yes [P-REST] | Development time |
 | **Epicor Automation Studio** (Workato) | Recipes between Kinetic and 1,000+ apps; an on-premises agent reaches office folders "without having to open ports" | Automation Studio subscription | Yes [P-AS] | Not found |
@@ -484,7 +484,7 @@ Admin time and risk below are this review's judgment, not measured or quoted fig
 - A documented link from Kinetic's built-in Product Configurator to SOLIDWORKS.
 - Cloud Services' included storage per user (a reseller says 5 GB in 3DDrive; not confirmed).
 - eDrawings Professional's tier placement in the 2026 matrix.
-- Whether Epicor DMT is licensed for, and works against, the company's cloud tenant.
+- Whether Epicor DMT is licensed for, and works against, a cloud tenant.
 - Whether PDM Professional's AutoCAD add-in works with AutoCAD LT.
 
 ## Sources

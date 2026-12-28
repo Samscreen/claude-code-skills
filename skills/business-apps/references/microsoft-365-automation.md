@@ -194,6 +194,7 @@ Severity uses the standard's status words.
 - **The advice:** a service principal with narrow rights owns the job.
 - **The reason:** people leave and change passwords, and a stolen credential reaches whatever its
   permissions allow.
+- **What it costs:** an administrator's hour, and a secret to renew.
 - **When to choose differently:** a personal reminder can run as its owner.
 
 ## Facts

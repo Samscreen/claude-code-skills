@@ -65,11 +65,11 @@ def test_a_directory_outside_the_scan_is_not_checked(repo):
 
 
 def test_markers_at_the_root_and_in_each_directory_are_all_found(repo):
-    for relative in ("README.md", "docs/guide.md", ".vale/accept.txt"):
+    for relative in ("README.md", "docs/guide.txt", ".vale/accept.txt"):
         write(repo, relative, "<<<<<<< HEAD\n")
     assert findings(check_repository(repo.root)) == [
         ("README.md", "conflict"),
-        ("docs/guide.md", "conflict"),
+        ("docs/guide.txt", "conflict"),
         (".vale/accept.txt", "conflict"),
     ]
 

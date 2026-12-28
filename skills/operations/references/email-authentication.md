@@ -37,8 +37,9 @@ _dmarc.example.net.                TXT  "v=DMARC1; p=reject"
   `include`, `a`, `mx`, `ptr`, `exists` and `redirect` count; `ip4` and `ip6` don't. More than two
   that find nothing also break it. The result is *permerror*, so SPF can't pass. Don't replace
   Microsoft's include with addresses.
-- **DKIM:** don't build the CNAME from an old guide. It changed for new domains in May
-  2025; working old records stay (fact `eml-dkim`). Keep both selectors, or keys can't rotate. Each subdomain that sends needs its own.
+- **DKIM:** don't build the CNAME from an old guide. It changed for new domains in May 2025; working
+  old records stay (fact `eml-dkim`). Keep both selectors, or keys can't rotate. Each subdomain that
+  sends needs its own.
 - **`~all` or `-all`:** Microsoft's SPF page recommends `-all`. The standard warns it can get mail
   refused before DMARC sees a good signature (fact `eml-reject`). Use `~all` where you send, and
   `-all` where you don't.

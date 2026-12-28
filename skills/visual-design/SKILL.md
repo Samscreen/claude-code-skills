@@ -3,20 +3,20 @@ name: visual-design
 description: "How interfaces, charts and documents look and who can use them: tokens, palettes, fonts, dark mode, contrast, accessibility and WCAG, charts, dashboards. Read it before styling, charting or checking accessibility, and before any question about them."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-26"
+  reviewed: "2026-12-28"
 ---
 
 # Visual design
 
 **This page is an index. Before you answer, open the module file below that fits the request and read it** (`references/<module>.md` in this skill's folder, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
 
-How a program, a chart or a document looks: its colors, spacing and type kept as design tokens
-and built for every place they land, dark mode, contrast, and choosing, building and planning charts and dashboards.
-How the program behaves (status, dialogs, settings) belongs to `user-experience`; markup and the
-HTML side of accessibility to `coding`'s `html-coding`; diagrams and documentation to
-`house-style`. Accessibility, from WCAG and the law to testing, is `accessibility`'s. A company's own palette and
-template belong in that company's repository, never in this one. Pinning the libraries named
-here follows the project-bootstrap-and-audit standard's dimension 8, *Dependencies*.
+How a program, a chart or a document looks: its colors, spacing and type kept as design tokens and
+built for every place they land, dark mode, contrast, and choosing, building and planning charts and
+dashboards. How the program behaves (status, dialogs, settings) belongs to `user-experience`; markup
+and the HTML side of accessibility to `coding`'s `html-coding`; diagrams and documentation to
+`house-style`. Accessibility, from WCAG and the law to testing, is `accessibility`'s. A company's
+own palette and template belong in that company's repository, never in this one. Pinning the
+libraries named here follows the project-bootstrap-and-audit standard's dimension 8, *Dependencies*.
 
 ## What applies to every module
 
@@ -29,7 +29,8 @@ that fits before answering.
 3. **Measure contrast on the color that ships,** and never round a ratio up to pass.
 4. **Color never carries meaning alone:** pair it with a label, a shape, a pattern or text.
 5. **A chart states its takeaway in words and offers its data.** Its type fits the comparison it
-   makes, every number has something to compare it with, and what the point doesn't need is left out.
+   makes, every number has something to compare it with, and what the point doesn't need is left
+   out.
 6. **Take each standard's status and each library's version from the Facts.** Several popular
    charting libraries haven't released in years, and a token format can be stable without being
    a W3C standard.

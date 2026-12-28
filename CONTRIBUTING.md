@@ -24,8 +24,9 @@ try them, how to report a problem, and how to send a change.
   writing and the rest, with each rule's reason, what other projects do instead, and what each
   choice costs, so you can decide whether a rule fits.
 - **Name their sources.** Every version, date and default carries its source, a quote, the
-  date it was checked and a date to check it again by. A weekly job looks for each quote at its
-  source again.
+  date it was checked and a date to check it again by. A weekly job looks for the quote
+  again. About one in nine is on a page or PDF a program can't read, and is checked by a person
+  when it falls due.
 - **Check themselves.** CI runs the tests, `skillcheck`, the prose check, a secret scan and
   Claude Code's own validator on every pull request.
 
@@ -190,7 +191,9 @@ Parity runs check how the skill behaves on sample repositories, before and after
 2. Before the release, a session runs mutation testing on `src/skillcheck/core/`, as the owner
    decided on 2026-11-16, unless nothing there has changed since the last run. Each mutant that
    survives gets a test that kills it, or a line in `docs/decisions.md` saying why it changes
-   nothing that matters. That run's entry says how it was set up, for the next one.
+   nothing that matters. That run's entry says how it was set up, for the next one. When a check
+   is new or stricter, run the unreleased `skillcheck` on the private companion too: its CI takes
+   the new check when its pins move, and one would have failed it 72 times.
 3. Once the pull request merges and CI passes on `main`, run the Release workflow from the
    Actions tab, with the version and the merge commit's full SHA.
 4. Check the tag, the release page, and `gh attestation verify` on one of its files. Then move

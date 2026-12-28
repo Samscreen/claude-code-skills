@@ -119,6 +119,11 @@ def check(root: Path, skill_dir: Path, route: str | None, add: Add, *, required:
                 "issues page, or remove the section",
             )
         return
+    last = list(modules.sections((skill_dir / "SKILL.md").read_text(encoding="utf-8")))[-1]
+    if last != HEADING:
+        add(
+            where, "reporting", f"'{last}' comes after the '{HEADING}' section, which ends the file"
+        )
     if route is None:
         return
     if found != text(route).strip():

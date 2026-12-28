@@ -60,9 +60,10 @@ hardfacing, `wear-surfacing`; choosing and heat treating tool steel, `tool-steel
     (fact `cut-weld-oxide`); some mills grind deeper (fact `cut-weld-grind`). Air and nitrogen
     plasma nitride causes porosity (fact `tsw-air-plasma-nitride`). Hypertherm calls oxygen
     plasma weld-ready on carbon steel, but on wear plate the mill's removal rule still applies.
-12. **Inspect oxyfuel-cut bevels on thick AR plate before welding.** Edge cracks show from 48
-    hours to several weeks later (fact `cut-crack-delay`), so wait two days at least. Use the mill's cutting preheat, slow-cool cut parts
-    stacked under a blanket, and check bevels by MT or PT before fit-up.
+12. **Inspect oxyfuel-cut bevels on thick AR plate before welding.** Edge cracks show from 48 hours
+    to several weeks later (fact `cut-crack-delay`), so wait two days at least. Use the mill's
+    cutting preheat, slow-cool cut parts stacked under a blanket, and check bevels by MT or PT
+    before fit-up.
 
 ## Mistakes
 

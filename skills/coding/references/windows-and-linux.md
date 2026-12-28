@@ -36,9 +36,9 @@ encodings are `python-coding`'s, a program's settings `configuration`'s, and a l
 |---|---|---|---|
 | File names | Case ignored; `<>:"/\|?*`, `NUL`, `CON`, `COM1` and a trailing dot or space refused | Case counts; only `/` and the zero byte refused | Check names when they're made |
 | Path length | 260 characters unless the PC and the program both allow more (fact `wl-maxpath`) | Far longer | Keep folders shallow |
-| Settings | `%APPDATA%\app`, or `%LOCALAPPDATA%\app` for caches and logs | `$XDG_CONFIG_HOME/app`, else `~/.config/app`; state and caches have their own (fact `wl-xdg`) | One function, both cases tested |
+| Settings | `%LOCALAPPDATA%\app`; `%APPDATA%` for the few that must roam | `$XDG_CONFIG_HOME/app`, else `~/.config/app`; state and caches have their own (fact `wl-xdg`) | One function, both cases tested |
 | Rename over a file | Python's `os.rename` fails | It replaces the file | `os.replace`, which does on both (fact `wl-rename`) |
-| Ask a program to stop | No polite signal to another program: `os.kill` ends it at once (fact `wl-kill`) | SIGTERM, which it can catch | A way of its own to stop, such as a message or a file, then the kill |
+| Ask a program to stop | No polite signal to another program: `os.kill` ends it at once (fact `wl-kill`) | SIGTERM, which it can catch | Its own way to stop, such as a message or a file, then the kill |
 | Secrets | Credential Manager, or DPAPI, tied to the user and usually the PC (fact `wl-dpapi`) | The Secret Service: GNOME Keyring or KWallet, unlocked at sign-in | `keyring` in Python covers each (fact `wl-keyring`) |
 | Scheduled runs | Task Scheduler; a missed run is skipped unless `StartWhenAvailable` is on (fact `wl-task`) | A systemd timer; the same unless `Persistent=true` (fact `wl-timer`) | Turn it on for work that must catch up |
 | Shell | Windows PowerShell 5.1 comes with it, PowerShell 7 doesn't | `sh`, usually Bash | Give the command for each, tagged with its shell |
@@ -81,7 +81,7 @@ REFUSED = set('<>:"/\\|?*') | {chr(code) for code in range(32)}
 def settings_dir(app: str, env: Mapping[str, str] = os.environ, system: str = sys.platform) -> Path:
     """Where this user's settings for ``app`` go."""
     if system == "win32":
-        return Path(env["APPDATA"]) / app
+        return Path(env["LOCALAPPDATA"]) / app
     base = env.get("XDG_CONFIG_HOME", "")
     return (Path(base) if base.startswith("/") else Path(env["HOME"], ".config")) / app
 
@@ -134,10 +134,11 @@ A `.gitattributes` for a repository both systems clone:
 - **Plain text as the quiet fallback for a missing secret store.** A Linux server or a container has
   none. Say so and stop, or take the secret from the environment.
 - **A setup that needs an administrator for a program one person uses.** It fails at work.
-- **"Turn off" a protection in instructions:** antivirus, Smart App Control or certificate checks. At
-  work it's refused, and at home it leaves the PC open. Sign the program, or name the exact setting.
-- **What AI assistants get wrong:** `/tmp`, `~/.config`, `chmod` and `sudo` for Windows; `&&` in Windows
-  PowerShell 5.1, which has none; and a personal-use tool recommended at work.
+- **"Turn off" a protection in instructions:** antivirus, Smart App Control or certificate checks.
+  At work it's refused, and at home it leaves the PC open. Sign the program, or name the exact
+  setting.
+- **What AI assistants get wrong:** `/tmp`, `~/.config`, `chmod` and `sudo` for Windows; `&&` in
+  Windows PowerShell 5.1, which has none; and a personal-use tool recommended at work.
 
 ## Audit
 
@@ -158,8 +159,8 @@ Severity uses the standard's status words.
 ### Say which system, and whose PC
 
 - **The advice:** find out, or answer for each.
-- **The reason:** the same request has different right answers. Windows Sandbox is a fine way to try a
-  file on a work PC with Pro, and doesn't exist on Home.
+- **The reason:** the same request has different right answers. Windows Sandbox is a fine way to try
+  a file on a work PC with Pro, and doesn't exist on Home.
 - **What others do:** many document Linux first, with a note on WSL, which is fair for a server.
 - **What it costs:** longer instructions, and a second CI job.
 - **When to choose differently:** a program for one system. Say which, in the first lines of its
@@ -167,8 +168,8 @@ Severity uses the standard's status words.
 
 ### One program, or two
 
-- **The advice:** one code base, with the differences in a few small functions that take the system as
-  an argument, so both cases are tested on either.
+- **The advice:** one code base, with the differences in a few small functions that take the system
+  as an argument, so both cases are tested on either.
 - **The reason:** checks for the system spread through the code are each tested on one side only.
 - **What others do:** a script for each system, which suits a few lines and drifts past that.
 - **What it costs:** a language both systems have, which for Windows means shipping it.

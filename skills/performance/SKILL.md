@@ -3,7 +3,7 @@ name: performance
 description: "Program speed and cost: slow code, start-up or web pages, memory, size, traffic, threads, async tasks, multicore, cache, benchmarks, AI-tuned code. Read it before making a thing faster or smaller, or for questions on it."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-28"
 ---
 
 # Performance
@@ -19,18 +19,18 @@ oracles.
 
 1. **Find out where the time or memory goes before changing anything.** A guess at the slow part is
    often wrong, and a change there adds code for nothing.
-2. **Write the goal first,** as a number a person would notice, on the slowest PC that has to run it.
-   Stop when it's met.
+2. **Write the goal first,** as a number a person would notice, on the slowest PC that has to run
+   it. Stop when it's met.
 3. **Keep the simple version** as the one that says what's right, and check the fast one against it.
-4. **Take the cheap wins first:** less work, a better algorithm, no repeated work, data read in order.
-   Then every core, then vector code or a graphics chip.
+4. **Take the cheap wins first:** less work, a better algorithm, no repeated work, data read in
+   order. Then every core, then vector code or a graphics chip.
 5. **Spend memory, cores and bandwidth only where a measurement shows it buys something.** The rest
    belongs to the other programs on the PC.
 6. **Measure before and after the same way,** with the hardware, versions, input and number of runs
    written beside the result. A gain smaller than the noise isn't a gain: take the change out.
-7. **A number holds for the system it was taken on.** Windows 11 and Linux start programs, scan files and
-   schedule cores differently, and a company's PC runs more security software than a home one. Measure
-   on each that matters, and say which one a figure is from.
+7. **A number holds for the system it was taken on.** Windows 11 and Linux start programs, scan
+   files and schedule cores differently, and a company's PC runs more security software than a home
+   one. Measure on each that matters, and say which one a figure is from.
 
 ## Modules
 

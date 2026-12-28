@@ -25,7 +25,7 @@ figure comes from memory and no source was found, it says **[not verified]**. Wh
 **not found**. Standards are paywalled; tolerance values are quoted only where a free page shows them.
 
 General drawing practice, dimensioning and GD&T (ASME Y14.5, ISO GPS) are another researcher's. This file
-covers welding, structural steel, materials, thermal cutting and the company's own products.
+covers welding, structural steel, materials, thermal cutting and screening products.
 
 ---
 
@@ -417,7 +417,7 @@ Designation: three digits, u range, Rz5 range, tolerance class: "ISO 9013-231" m
 tolerance class 1 (MetronQ and LaserSpecHub, https://www.laserspechub.com/guides/iso-9013-practical-guide
 [secondary]). The dimensional tolerance tables for classes 1 and 2: **not found** in a free source.
 
-**What Hypertherm says plasma achieves** (the company's cutting vendor; vendor claims): X-Definition plasma
+**What Hypertherm says plasma achieves** (vendor claims): X-Definition plasma
 "delivers ISO Range 2 cuts on material less than 10 mm (3/8") thick and Range 3 cut quality on thicker
 material" (https://www.hypertherm.com/solutions/technology/plasma-technology/plasma-vs-laser/); conventional
 plasma is "primarily an ISO range 4 and 5 cutting technology and high definition is primarily a range 3 and 4"
@@ -429,12 +429,12 @@ choice for "small holes (with a less than 1:1 thickness to diameter ratio)"
 (https://www.hypertherm.com/resources/more-resources/articles/plasma-viable-alternative-to-laser/).
 
 **What to put on plasma-cut parts and perforated plate:** see section 7. The numbers proposed there are a starting
-point to confirm by measuring the company's own table; the vendor's figures assume ideal motion and fresh
+point to confirm by measuring one's own table; the vendor's figures assume ideal motion and fresh
 consumables.
 
 ---
 
-## 6. The company's own products
+## 6. Screening products
 
 ### 6.1 Woven wire, piano wire and shaped wire screens
 
@@ -476,7 +476,7 @@ calibration grades) (https://store.astm.org/e0011-24.html via search; BSI listin
 IPA points worth knowing (from the PDF, primary for IPA): flatness tables by gauge and width for Commercial and
 Superior quality; camber "always expressed in 8 ft", 1/8 in. commercial up to 4 ft; minimum hole "should not be
 less than the thickness of the material" for carbon steel; for stainless "drop at least one thickness gage thinner
-than hole diameter". These are for **punched** perforation; the company's plasma-cut perforated plate is a
+than hole diameter". These are for **punched** perforation; plasma-cut perforated plate is a
 thermal cut and falls under ISO 9013 for hole and edge quality.
 
 Hole pattern: 60 degree staggered is the industry default (supplier pages [secondary], for example

@@ -20,13 +20,14 @@ BDR-209D, firmware 1.51: a lead to test, not a fact about your drive.
 4. **Read everything first, then change one setting, unsaved, and read it back.** Put it back at
    the end, and prove it by comparing the whole settings page.
 5. **Reload the disc before judging a setting.** Some may apply only when a disc loads.
-6. **Don't save a setting to the drive unless its owner decides to.** Saving writes permanent memory.
+6. **Don't save a setting to the drive unless its owner decides to.** Saving writes permanent
+   memory.
 7. **Never send a command whose bytes you can't account for in two sources,** and never scan
    opcodes to see what answers (fact `od-sg-raw`).
 8. **Firmware is the last resort,** for a named need, on a drive its owner can afford to lose. Read
    `drive-firmware` before any flash.
-9. **Mask the serial number before sharing a log.** Standard tools print it (fact `od-serial`). It also
-   hides in hex, in feature `0108` of a saved GET CONFIGURATION reply, so search both forms.
+9. **Mask the serial number before sharing a log.** Standard tools print it (fact `od-serial`). It
+   also hides in hex, in feature `0108` of a saved GET CONFIGURATION reply, so search both forms.
 10. **Keep scripts and logs in one folder,** `Downloads/output-<what it tests>`.
 
 ### Never send these
@@ -51,20 +52,20 @@ first byte alone (fact `od-kernel`):
 | The device open for writing | `1E`, `55`, `B6`, `BB`, and every disc-writing command |
 | Real root | Everything else, `3B` and `BD` among them |
 
-**`/dev/sgN` opened for writing has no such filter:** any command goes through, `3B` included, with no
-root (fact `df-sg`). A desktop gives the logged-in user that access (fact `df-uaccess`), so treat it as
-the power to rewrite firmware. Prefer `/dev/srN` for anything that only reads.
+**`/dev/sgN` opened for writing has no such filter:** any command goes through, `3B` included, with
+no root (fact `df-sg`). A desktop gives the logged-in user that access (fact `df-uaccess`), so treat
+it as the power to rewrite firmware. Prefer `/dev/srN` for anything that only reads.
 
-Root inside a rootless container isn't real root: the check is against the host's own user
-namespace (fact `od-root`). An "operation not permitted" on `/dev/srN` there means run it on the host.
+Root inside a rootless container isn't real root: the check is against the host's own user namespace
+(fact `od-root`). An "operation not permitted" on `/dev/srN` there means run it on the host.
 
 udev locks the tray each time a disc loads, so its button raises an event (fact `od-lock`). A raw
 eject then fails with sense `5/53/02`: use `eject`, or send `1E 00 00 00 00 00` first.
 
-**A program's own lock doesn't stop a hand on the button.** The press goes to udev, which unlocks the
-drive and opens it (fact `od-eject`). A read under way then fails with sense `2/3A/02`, no disc and
-the tray open (**seen once**). Stop at the first one: retrying can't help, and what was read since
-the last finished track isn't a copy.
+**A program's own lock doesn't stop a hand on the button.** The press goes to udev, which unlocks
+the drive and opens it (fact `od-eject`). A read under way then fails with sense `2/3A/02`, no disc
+and the tray open (**seen once**). Stop at the first one: retrying can't help, and what was read
+since the last finished track isn't a copy.
 
 ### Reading a drive
 
@@ -91,14 +92,15 @@ power-cycled, so run it last (fact `od-redumper`).
 
 ### Speed and noise
 
-- **A speed request is only a request.** One drive took requests for 1x, 4x, 24x, 40x and 48x, and read the same track in
-  97 to 101 seconds each time, as it did with none.
+- **A speed request is only a request.** One drive took requests for 1x, 4x, 24x, 40x and 48x, and
+  read the same track in 97 to 101 seconds each time, as it did with none.
 - **Time a read; don't quote the declared speed.** A drive read at 8.6x while declaring 40x, and at
   13.0x while declaring 14x, from the same spot on the disc (seen once).
-- **Equal declared speeds can hide different behavior.** Two quiet modes both declared 40x. One ripped at
-  about 2x, and older rips that declared 40x ran at 6x to 8x (seen once). Time a whole rip.
-- **Slower can be better for a damaged disc** (fact `od-slow`), but not always: on one disc each speed
-  mode read a track the other got wrong (`audio-cd-ripping`). Compare checksums, not speeds.
+- **Equal declared speeds can hide different behavior.** Two quiet modes both declared 40x. One
+  ripped at about 2x, and older rips that declared 40x ran at 6x to 8x (seen once). Time a whole
+  rip.
+- **Slower can be better for a damaged disc** (fact `od-slow`), but not always: on one disc each
+  speed mode read a track the other got wrong (`audio-cd-ripping`). Compare checksums, not speeds.
 
 **Pioneer's Quiet Mode, from Linux.** QPxTool publishes both commands (fact `od-qpx-code`), and
 one drive took both, the second sent by a script:
@@ -110,10 +112,10 @@ sg_raw /dev/sr0 BB 04 FF FF 00 00 00 00 00 00 81 00
 
 The first reads the settings page: byte 2 is the mode now, byte 3 the saved one, and byte 9 is
 whether PureRead exists. The second sets a mode without saving: the `81` is `80` plus the mode, 0
-standard, 1 performance, 2 quiet, 3 persistent quiet. Adding `40` changes the saved value
-too; whether that outlasts a power cut wasn't tested. **Keep the two `FF` bytes:** QPxTool sends `00 00`
-there to turn a speed limit on. `pioneer-optical` sends `BB 00 FF FF FF FF` instead, with the same mode
-byte (fact `od-f4`). The trials below set the mode with another form of the command.
+standard, 1 performance, 2 quiet, 3 persistent quiet. Adding `40` changes the saved value too;
+whether that outlasts a power cut wasn't tested. **Keep the two `FF` bytes:** QPxTool sends `00 00`
+there to turn a speed limit on. `pioneer-optical` sends `BB 00 FF FF FF FF` instead, with the same
+mode byte (fact `od-f4`). The trials below set the mode with another form of the command.
 
 Seen once, on one disc:
 
@@ -134,22 +136,22 @@ speeds up is open.
   quiet doesn't guarantee 40x. Whether a later change matters isn't settled: at 14x it did nothing;
   at 40x, two switches to performance came before a drop to 14x, cause unproven.
 - **An unsaved mode survived a reload** and was gone after a power cut.
-- **The declared speed sometimes fell with a disc in,** and never rose. It held through all 24 rips of
-  a later test. Read it before and after a long job.
+- **The declared speed sometimes fell with a disc in,** and never rose. It held through all 24 rips
+  of a later test. Read it before and after a long job.
 - **PureRead was reported unsupported.** Read byte 9 first.
 
 ### Scanning disc quality
 
-QPxTool counts C1, C2, PI and PO errors on drives with a matching plugin. Its maintained fork adds
-a test mode for some LG drives, such as the BU40N (fact `od-qpx-fork`). Compare scans only from
-the same drive, speed and program. Its code also sends
-settings commands, so scan with a drive its list names. **On a Pioneer, its scan sends `3B`** (fact
-`st-pio-scan`), the command that also writes firmware: with other bytes after it, but never one to try by hand.
+QPxTool counts C1, C2, PI and PO errors on drives with a matching plugin. Its maintained fork adds a
+test mode for some LG drives, such as the BU40N (fact `od-qpx-fork`). Compare scans only from the
+same drive, speed and program. Its code also sends settings commands, so scan with a drive its list
+names. **On a Pioneer, its scan sends `3B`** (fact `st-pio-scan`), the command that also writes
+firmware: with other bytes after it, but never one to try by hand.
 
 ### Studying an undocumented drive
 
-`drive-study` has the method, the risk of each step and which files help. `drive-profiles` has the script that
-collects every read-only answer, and what to record.
+`drive-study` has the method, the risk of each step and which files help. `drive-profiles` has the
+script that collects every read-only answer, and what to record.
 
 ## Mistakes
 

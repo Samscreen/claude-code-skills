@@ -68,7 +68,7 @@ Severity uses the standard's status words.
 
 | Check | Look for | Severity | Fix |
 |---|---|---|---|
-| Toolkit out of support, or within six months of it | Windows App SDK 1.x; 2.0 | `BLOCKER`; `DRIFT` | The current 2.x line |
+| Toolkit out of support, or within six months of it | Windows App SDK 1.x; 2.0 | `GAP`; `DRIFT` | The current 2.x line |
 | Custom control where a stock one exists | Hand-drawn sidebars, buttons, switches | `GAP` | The stock widget |
 | Layout by device | "tablet" or "phone" checks, not window width | `GAP` | Size classes |
 | Options lost at narrow widths | Resize; count the reachable options | `GAP` | Panes behind a button; every option kept |

@@ -1,19 +1,23 @@
 # Guarding, lockout, noise and fume on shop machines
 
-Read this before a shop machine makes its first production part in the United States, or after it's moved or
-altered: guarding, lockout, electrical approval, noise, fume, and who to call.
+Read this before a shop machine makes its first production part in the United States, or after it's
+moved or altered: guarding, lockout, electrical approval, noise, fume, and who to call.
 
 What the order and the acceptance test should say is `buying-machines`'. Work on a live fault is
-`machine-upkeep`'. States with their own OSHA plan can ask for more; check yours. This is no substitute for a
-safety professional who sees the machine.
+`machine-upkeep`'. States with their own OSHA plan can ask for more; check yours. This is no
+substitute for a safety professional who sees the machine.
 
 ## Rules
 
-1. **The employer answers for guarding,** new or used, imported or not (facts `mg-employer`, `mg-origin`).
-2. **No production until** the guards are checked, the lockout procedure is written and people are trained.
-3. **Name the rule that applies.** Press brakes and hydraulic presses aren't under the power press rule.
+1. **The employer answers for guarding,** new or used, imported or not (facts `mg-employer`,
+   `mg-origin`).
+2. **No production until** the guards are checked, the lockout procedure is written and people are
+   trained.
+3. **Name the rule that applies.** Press brakes and hydraulic presses aren't under the power press
+   rule.
 4. **Nothing is "OSHA approved".** OSHA approves no products (fact `mg-approve`).
-5. **Measure noise and fume in your own work.** A maker's figure tells you to look, not what you'll find.
+5. **Measure noise and fume in your own work.** A maker's figure tells you to look, not what you'll
+   find.
 6. **Read the regulation, not a summary.** The text is free, and summaries drop the conditions.
 7. **Don't sign off a guard you can't test.** Call someone who can.
 
@@ -28,69 +32,75 @@ safety professional who sees the machine.
 | Machining center | 1910.212 | ANSI B11.23, 2002 (R2020) |
 | Plasma or oxyfuel table | 1910.212, and the cutting rules, 1910.252 to 1910.254 | None found in the B11 list |
 
-- **The cutting rules** cover fire, ventilation, fuel gas and arc equipment (fact `mg-cutting`). **Belts, chains,
-  gears and shafts** on any machine have their own rule, 1910.219.
-- **1910.217 excludes press brakes and hydraulic presses** (fact `mg-217`), so its distance formula isn't law for
-  them. The point of operation must still be guarded (fact `mg-212`).
-- **Editions are from the B11 committee's own list,** read 2026-12-26 (fact `mg-b11`). The standards are sold,
-  not free, and weren't read for this module.
-- **A laser guard on a hydraulic press brake can be acceptable.** OSHA's 2004 letter withdrew a 2003 memo that
-  had ruled it out (fact `mg-laser`). It must protect people as used on that machine. The page prints the old
-  memo below the letter, so it's easy to quote the wrong one.
-- **Electrical equipment must be "approved"** (fact `mg-approved-elec`): marked by a nationally recognized testing
-  laboratory. Two other routes exist (fact `mg-acceptable`): an inspection by the authority that enforces the
-  electrical code, for a kind of equipment no such laboratory lists, and the maker's test data, which you keep,
-  for custom-made equipment. **A CE mark isn't approval** (fact `mg-ce`).
+- **The cutting rules** cover fire, ventilation, fuel gas and arc equipment (fact `mg-cutting`).
+  **Belts, chains, gears and shafts** on any machine have their own rule, 1910.219.
+- **1910.217 excludes press brakes and hydraulic presses** (fact `mg-217`), so its distance formula
+  isn't law for them. The point of operation must still be guarded (fact `mg-212`).
+- **Editions are from the B11 committee's own list,** read 2026-12-26 (fact `mg-b11`). The standards
+  are sold, not free, and weren't read for this module.
+- **A laser guard on a hydraulic press brake can be acceptable.** OSHA's 2004 letter withdrew a 2003
+  memo that had ruled it out (fact `mg-laser`). It must protect people as used on that machine. The
+  page prints the old memo below the letter, so it's easy to quote the wrong one.
+- **Electrical equipment must be "approved"** (fact `mg-approved-elec`): marked by a nationally
+  recognized testing laboratory. Two other routes exist (fact `mg-acceptable`): an inspection by the
+  authority that enforces the electrical code, for a kind of equipment no such laboratory lists, and
+  the maker's test data, which you keep, for custom-made equipment. **A CE mark isn't approval**
+  (fact `mg-ce`).
 - **No age exemption was found** for an old machine's guards.
 
-**Call a safety professional** when the machine is used or altered, when a guard depends on a stopping time you
-can't measure, when a robot or second machine is joined to it, or when a serious risk is left. **OSHA's On-Site
-Consultation is free, confidential and separate from enforcement** (fact `mg-consult`). It's a good first call.
+**Call a safety professional** when the machine is used or altered, when a guard depends on a
+stopping time you can't measure, when a robot or second machine is joined to it, or when a serious
+risk is left. **OSHA's On-Site Consultation is free, confidential and separate from enforcement**
+(fact `mg-consult`). It's a good first call.
 
 ### Lockout
 
-- **Write the procedure for this machine,** listing every source: the main switch and any second supply, capacitors,
-  hydraulic pressure, air, gas, springs, and a ram that can fall.
-- **A few simple machines need no written one,** if all eight conditions in 1910.147(c)(4)(i) hold: one energy
-  source, nothing stored and no past accident are among them.
-- **At least once a year, someone else inspects its use** (fact `mg-annual`): an authorized employee who doesn't use
-  that procedure. The certificate names the machine, date, people and inspector (fact `mg-certify`).
-- **Minor tool changes are exempt only if** they're routine, repetitive, part of production and done with other
-  effective protection (fact `mg-minor`).
-- **Contractors:** you and they tell each other your procedures. The rigger and the maker's technician count.
-- **A stop button or selector switch isn't an isolating device.** OSHA plans to reconsider this for computer
-  controls. The proposal was due in November 2026, and none was in the Federal Register on 2026-12-26 (fact `mg-loto-plan`).
+- **Write the procedure for this machine,** listing every source: the main switch and any second
+  supply, capacitors, hydraulic pressure, air, gas, springs, and a ram that can fall.
+- **A few simple machines need no written one,** if all eight conditions in 1910.147(c)(4)(i) hold:
+  one energy source, nothing stored and no past accident are among them.
+- **At least once a year, someone else inspects its use** (fact `mg-annual`): an authorized employee
+  who doesn't use that procedure. The certificate names the machine, date, people and inspector
+  (fact `mg-certify`).
+- **Minor tool changes are exempt only if** they're routine, repetitive, part of production and done
+  with other effective protection (fact `mg-minor`).
+- **Contractors:** you and they tell each other your procedures. The rigger and the maker's
+  technician count.
+- **A stop button or selector switch isn't an isolating device.** OSHA plans to reconsider this for
+  computer controls. The proposal was due in November 2026, and none was in the Federal Register on
+  2026-12-26 (fact `mg-loto-plan`).
 
 ### Air, noise and fire
 
-- **Noise:** measure at the operator's ear in real work. A hearing program starts at 85 dBA averaged over eight
-  hours (fact `mg-85`). Above 90 dBA over eight hours, 100 over two or 105 over one, feasible
-  controls come first, then ear protection (fact `mg-g16`). One 125 A plasma test by Hypertherm averaged
-  106.6 dBA at 1 m and 98.5 at 3 m over a minute, and it says a longer real job may be much lower (fact
-  `mg-noise`). Quote the A-weighted average, not the peak column.
-- **Stainless fume holds hexavalent chromium.** The exposure must be determined, by air samples or by data
-  that closely match your work (fact `mg-cr6`). `wear-surfacing` has the limits.
-- **Aluminum on a water table can build up hydrogen and explode.** Hypertherm says not to, unless the gas is
-  prevented from collecting, and never aluminum-lithium with water (fact `mg-hydrogen`).
-- **Metal dust and sparks in a collector burn.** Ask the maker about spark arresting and a dust hazard analysis,
-  and which edition of the combustible-dust standard its answer uses.
+- **Noise:** measure at the operator's ear in real work. A hearing program starts at 85 dBA averaged
+  over eight hours (fact `mg-85`). Above 90 dBA over eight hours, 100 over two or 105 over one,
+  feasible controls come first, then ear protection (fact `mg-g16`). One 125 A plasma test by
+  Hypertherm averaged 106.6 dBA at 1 m and 98.5 at 3 m over a minute, and it says a longer real job
+  may be much lower (fact `mg-noise`). Quote the A-weighted average, not the peak column.
+- **Stainless fume holds hexavalent chromium.** The exposure must be determined, by air samples or
+  by data that closely match your work (fact `mg-cr6`). `wear-surfacing` has the limits.
+- **Aluminum on a water table can build up hydrogen and explode.** Hypertherm says not to, unless
+  the gas is prevented from collecting, and never aluminum-lithium with water (fact `mg-hydrogen`).
+- **Metal dust and sparks in a collector burn.** Ask the maker about spark arresting and a dust
+  hazard analysis, and which edition of the combustible-dust standard its answer uses.
 
 ### Changing a machine later
 
-Moving it, adding a robot, changing a guard or its controls puts you back at the start: check the guards, the
-stop time and the lockout steps again. Whoever rebuilds or alters a mechanical power press must do it to the rule's
-construction section (fact `mg-rebuild`).
+Moving it, adding a robot, changing a guard or its controls puts you back at the start: check the
+guards, the stop time and the lockout steps again. Whoever rebuilds or alters a mechanical power
+press must do it to the rule's construction section (fact `mg-rebuild`).
 
 ### What to keep for each machine
 
-The lockout procedure, each yearly certificate, the guard checks with stop times, noise and air results, training
-dates, and the prints. Keep them where the night shift can find them.
+The lockout procedure, each yearly certificate, the guard checks with stop times, noise and air
+results, training dates, and the prints. Keep them where the night shift can find them.
 
 ## Mistakes
 
 - **Quoting 1910.217 for a press brake.** It excludes them.
 - **"CE marked, so it's fine here,"** or "OSHA approved".
-- **Calling the yearly lockout inspection a review of the paperwork.** It checks that people follow the procedure.
+- **Calling the yearly lockout inspection a review of the paperwork.** It checks that people follow
+  the procedure.
 - **Citing the 2003 laser memo as OSHA's position.** The letter above it changed it.
 - **Locking out the main switch only,** with the plasma supply on another, or the ram still up.
 - **"It's old, so it's exempt."**
@@ -110,21 +120,21 @@ dates, and the prints. Keep them where the night shift can find them.
 
 ### Guarding before production
 
-**The reason:** the danger is there from the first part, and a new machine is the one people know least.
-**Cost:** days between delivery and output, so schedule them. **Choose differently:** never for the guards; the paint
-and the floor marks can wait.
+**The reason:** the danger is there from the first part, and a new machine is the one people know
+least. **Cost:** days between delivery and output, so schedule them. **Choose differently:** never
+for the guards; the paint and the floor marks can wait.
 
 ### Naming the rule
 
-**The reason:** a wrong rule gives a wrong distance or a false comfort, and an inspector will know. **Cost:** a few
-minutes with the free text. **Choose differently** where the state plan or your insurer asks for more: follow the
-stricter one.
+**The reason:** a wrong rule gives a wrong distance or a false comfort, and an inspector will know.
+**Cost:** a few minutes with the free text. **Choose differently** where the state plan or your
+insurer asks for more: follow the stricter one.
 
 ### Measuring here
 
-**The reason:** noise and fume depend on the metal, the settings, the room and the hours. **Cost:** a survey, which the
-consultation program can do free. **Choose differently** for chromium when data from closely matching work already
-answers it; the rule allows that.
+**The reason:** noise and fume depend on the metal, the settings, the room and the hours. **Cost:**
+a survey, which the consultation program can do free. **Choose differently** for chromium when data
+from closely matching work already answers it; the rule allows that.
 
 ## Facts
 

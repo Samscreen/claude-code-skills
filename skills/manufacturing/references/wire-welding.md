@@ -134,7 +134,7 @@ Limits, settings and scopes, each named elsewhere in this module by its ID. Chec
 
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|
-| `wirew-aisc-flare-small-radius` | AISC 360-16 Table J2.2 gives no flare-bevel throat for a radius under 3/8 in (10 mm) | [AISC 360-16](https://account.aisc.org/Common/Uploaded%20files/Products/A360-16W.pdf) | "use only reinforcing fillet weld on filled flush joint" | 2026-12-09 | 2027-12-09 |
+| `wirew-aisc-flare-small-radius` | AISC 360-22 Table J2.2 gives no flare-bevel throat for a radius under 3/8 in (10 mm) | [AISC 360-22](https://cloud.aisc.org/ecom/A360-22W-ewr.pdf) | "use only reinforcing fillet weld on filled flush joint" | 2026-12-28 | 2027-12-28 |
 | `wirew-tungsten-ranges` | DCEN in argon: 0.020 in (0.5 mm) 5-20 A; 0.040 in (1 mm) 15-80 A; 1/16 in (1.6 mm) 70-150 A; 3/32 in (2.4 mm) 150-250 A; argon 10-25 cfh (4.7-11.8 L/min) | [Miller OM-270536](https://contenthub.itwwelding.com/api/public/content/miller-electric-mfg-llc%2Fowners-manual%2F4f5530-o270536h_mil.pdf?v=271e1058) | "Typical argon shielding gas flow rates are 10 to 25 CFH" | 2026-12-09 | 2027-12-09 |
 | `wirew-pulse-background` | Miller starts pulsed TIG background at 25-40% of peak | [Miller](https://www.millerwelds.com/en-us/resources/knowledge-hub/tig-welding/how-to/understanding-tig-pulse-settings-with-ron-covell) | "A good starting place is between 25% and 40%." | 2026-12-09 | 2027-12-09 |
 | `wirew-er70s2` | ER70S-2 is triple deoxidized for sound welds on mild steel | [Lincoln Electric](https://www.lincolnelectric.com/en/products/lincolner70s2_gtaw) | "Produces x-ray quality welds over most surface conditions." | 2026-12-09 | 2027-12-09 |
@@ -159,7 +159,7 @@ stated in our own words with a link.
 
 | Source | Used for | License |
 |---|---|---|
-| [AWS](https://www.aws.org/) previews of B2.1:2026, D1.3:2025 and D9.1:2026; [AISC](https://www.aisc.org/) 360-16 | Code scopes, flare throat | Copyright each; short quotes, the rest in our own words |
+| [AWS](https://www.aws.org/) previews of B2.1:2026, D1.3:2025 and D9.1:2026; [AISC](https://www.aisc.org/) 360-22 | Code scopes, flare throat | Copyright each; short quotes, the rest in our own words |
 | [Miller](https://www.millerwelds.com/), [Lincoln Electric](https://www.lincolnelectric.com/) and [Hobart](https://www.hobartbrothers.com/) guides, manuals and product pages | Tungsten, current, pulse, chill bars, filler, autogenous stainless | Each maker's copyright; short quotes, values with a link |
 | [TWI](https://www.twi-global.com/) Job Knowledge and papers | Hardening, preheat, sensitization, laser welds | Copyright TWI; short quotes |
 | [IMOA](https://www.imoa.info/) and [SSINA](https://www.ssina.com/wp-content/uploads/2019/06/fabricate.pdf) guides | Cold work, copper, heat tint, tools | Copyright each; short quotes |
