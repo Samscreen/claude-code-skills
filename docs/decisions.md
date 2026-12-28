@@ -22,6 +22,8 @@ the last section lists each that still stands or is cited.
   broken build nobody had planted, changed nothing and stopped at the list. It also reported fourteen faults in the instructions,
   the worst a field that calls Node.js 14 to 20 maintained. Fixed here but for two in `--outdated`: it doesn't mark an npm package
   its author deprecated, or date an action's release.
+- **Routing:** seven of nine requests did as they should, twice. The two that missed ran in a folder with no project to sweep: one
+  loaded this skill and stopped, and one, on deprecated calls, went to `coding`. The blind trial's similar request reached it.
 - **Mutation-tested:** the two functions changed. No mutant of a changed line survived; sixteen in older lines did, and two new
   tests close those that mattered, such as a job with no steps and a skill with no modules ahead of one that has them.
 - **Not run:** the .NET and PowerShell commands rest on Microsoft's pages, and nothing here ran on Windows.
