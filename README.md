@@ -128,7 +128,7 @@ Each skill opens with a table of its modules and when to read each. The first be
 | Skill | What it helps with |
 |---|---|
 | [`user-experience`](skills/user-experience/SKILL.md) | How a program behaves: layout, wording, forms, tables, settings, help, wall displays and feedback |
-| [`visual-design`](skills/visual-design/SKILL.md) | How it looks: color, type, dark mode, charts, and accessibility to WCAG 2.2 AA |
+| [`visual-design`](skills/visual-design/SKILL.md) | How it looks: a ready-made look to copy, color, type, dark mode, charts, and accessibility to WCAG 2.2 AA |
 | [`house-style`](skills/house-style/SKILL.md) | Plain, consistent writing for documents and READMEs such as this one, with the tools that check it |
 
 ### Run a company and its shop floor

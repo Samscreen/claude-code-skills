@@ -2,15 +2,15 @@
   <title id="t">How a request reaches the right module</title>
   <desc id="d">You ask why a page takes four seconds to load. Your AI tool opens the performance skill and its web-speed module. You get a target of 2.5 seconds, with its source.</desc>
   <style>
-    :root { --card: #ffffff; --line: #c9d1d9; --ink: #1f2328; --soft: #59636e; --accent: #0f766e; --key: #0f766e; --on: #ffffff; }
-    text { font-family: -apple-system, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    :root { --card: #ffffff; --line: #d4d6db; --ink: #1a1a1a; --soft: #55595f; --accent: #1a5fb4; --key: #1a5fb4; --on: #ffffff; }
+    text { font-family: "Segoe UI", system-ui, sans-serif; }
     .card { fill: var(--card); stroke: var(--line); stroke-width: 1.5; }
     .key { fill: var(--key); }
     .step { fill: var(--accent); font-size: 14px; font-weight: 700; letter-spacing: 1.2px; }
     .big { fill: var(--ink); font-size: 21px; font-weight: 600; }
     .body { fill: var(--ink); font-size: 18px; }
     .soft { fill: var(--soft); font-size: 15.5px; }
-    .code { font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace; font-size: 18px; font-weight: 600; }
+    .code { font-family: ui-monospace, Consolas, "DejaVu Sans Mono", monospace; font-size: 18px; font-weight: 600; }
     .on { fill: var(--on); }
     .arrow { stroke: var(--accent); stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
   </style>

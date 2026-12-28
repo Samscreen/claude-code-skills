@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sample of the default look</title>
+<link rel="stylesheet" href="look.css">
+</head>
+<body>
+<main>
+<h1>Backups</h1>
+<p>This page shows every part of the default look once. The words and numbers are made up. <a href="#jobs">Skip to the jobs</a>.</p>
+
+<div class="panel">
+<p><span class="status ok">Done:</span> 3 folders copied.</p>
+<p><span class="status warn">Warning:</span> the disk is 91% full.</p>
+<p><span class="status error">Failed:</span> Photos wasn't copied. Plug in the disk, then try again.</p>
+<small>Checked Fri Jan 8, 2027, 2:05 PM EST (19:05 UTC)</small>
+</div>
+
+<h2 id="jobs">Jobs</h2>
+<div class="scroll">
+<table>
+<caption>Last night's copies</caption>
+<thead><tr><th scope="col">Folder</th><th scope="col">Next copy</th><th scope="col" class="number">Files</th><th scope="col" class="number">Size (GB)</th></tr></thead>
+<tbody>
+<tr><th scope="row">Documents</th><td class="whole">Sat Jan 9, 2027</td><td class="number">12,480</td><td class="number">3.10</td></tr>
+<tr><th scope="row">Music</th><td class="whole">Sat Jan 9, 2027</td><td class="number">1,911</td><td class="number">48.25</td></tr>
+<tr><th scope="row">Photos</th><td class="whole">Mon Jan 11, 2027</td><td class="number">207</td><td class="number">0.75</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>Add a folder</h2>
+<form>
+<div class="field"><label for="folder">Folder</label><input id="folder" value="Recipes"></div>
+<div class="field"><label for="often">How often</label><select id="often"><option>Every night</option><option>Every week</option></select><small>You can change this later.</small></div>
+<p><label><input type="checkbox" checked>Check each copy after it's made</label></p>
+<div class="actions"><button type="button" class="main">Add folder</button>
+<button type="button">Cancel</button>
+<button type="button" class="danger">Remove folder</button>
+<button type="button" disabled>Copy now</button></div>
+</form>
+
+<h3>From a command line</h3>
+<pre>copy-folder Recipes --check</pre>
+<p>The same names are used in the menu, the help and <code>--help</code>.</p>
+</main>
+</body>
+</html>

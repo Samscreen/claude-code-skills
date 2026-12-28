@@ -1,0 +1,34 @@
+[
+  {
+    "query": "Our three open-source tools all look different. Give them one look that's easy to read.",
+    "should_trigger": true
+  },
+  {
+    "query": "What fonts can I use that everyone already has on Windows, Mac and Linux, with nothing to download?",
+    "should_trigger": true
+  },
+  {
+    "query": "I'm starting a small public web app and don't have a brand. What colors, sizes and spacing should I use?",
+    "should_trigger": true
+  },
+  {
+    "query": "Style this plain HTML status page so it looks decent in light and dark.",
+    "should_trigger": true
+  },
+  {
+    "query": "Which button on this form should be the filled one, and how should Delete look?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I name our design tokens and build them with Style Dictionary?",
+    "should_trigger": false
+  },
+  {
+    "query": "What gray should raised cards be in dark mode on Android?",
+    "should_trigger": false
+  },
+  {
+    "query": "Which chart should show how our build times changed this year?",
+    "should_trigger": false
+  }
+]
