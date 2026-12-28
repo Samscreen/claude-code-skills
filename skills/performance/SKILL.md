@@ -39,12 +39,12 @@ mistakes, audit checks, reasons, dated facts and sources.
 
 | Module | Read it for |
 |---|---|
-| [`performance-and-concurrency`](references/performance-and-concurrency.md) | Slow code, and code that runs at once: reading a profile or flame graph, the wrong data structure, asyncio tasks that vanish, Go contexts and cancellation, a blocked event loop, races, free-threaded Python and the GIL |
+| [`performance-and-concurrency`](references/performance-and-concurrency.md) | Slow code, and code that runs at once: reading a profile or flame graph, a job that slows as it goes, the wrong data structure, asyncio tasks that vanish, Go contexts and cancellation, a blocked event loop, races, free-threaded Python and the GIL |
 | [`using-every-core`](references/using-every-core.md) | Heavy work on one core: whether to split it, chunks, how many workers, processes or threads per language, many copies of a tool at once, vector code, false sharing, graphics cards |
 | [`one-core-speed`](references/one-core-speed.md) | More from one core: memory layout, compiler flags and profiles, vector code that runs on every PC, NumPy, Numba and Cython, and small graphics chips |
 | [`benchmarking`](references/benchmarking.md) | Benchmarking code: harnesses, warm-up and sinks, how many runs, medians and significance tests, baselines, and catching regressions in CI on noisy runners |
 | [`caching`](references/caching.md) | Adding or reviewing a cache: an owner, invalidation and a bound, TTLs with jitter, atomic loaders, stampedes, negative caching, keys, hit rates, and libraries per language |
-| [`resource-budgets`](references/resource-budgets.md) | Too much memory, disk, network traffic or work while idle, or a slow start: setting limits, measuring memory on Windows and Linux, spending spare RAM, package size, idle use, size checks in CI |
+| [`resource-budgets`](references/resource-budgets.md) | Too much memory, disk, network traffic or work while idle, or a slow start: setting limits, measuring memory on Windows and Linux, spending spare RAM, work lost when a long job dies, package size, idle use, size checks in CI |
 | [`windows-program-cost`](references/windows-program-cost.md) | A Windows desktop program that starts slowly, idles busily or ships large: Defender, toolkits compared, helper programs that outlive yours (job objects), timers and wake-ups |
 | [`web-speed`](references/web-speed.md) | A slow web page, or a server that sends too much: Core Web Vitals, long tables, turning on compression in FastAPI, nginx, IIS and others, polling or live updates, pages left open for weeks |
 | [`optimizing-with-agents`](references/optimizing-with-agents.md) | Having AI agents make code faster or smaller: a frozen reference, a timer they can't touch, how they cheat, proving equal answers and parallel code, search tools, when to stop |

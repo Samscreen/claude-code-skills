@@ -6,6 +6,22 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-28: two rules for `performance`, from trying it on two programs
+
+- **Asked, by the owner:** "add both to the skill and release public and private" (2026-12-28), after the skill was tried on two of the
+  owner's programs. It led to what was slow in both. It had no rule for two of the things found.
+- **Test at full size:** a time-left estimate re-added its past timings at every step, and took most of the processor time. The first
+  part of the job ran quickest, so a short test shows less of it. Three runs of each version, alternated, on Linux: 24.6 s became
+  8.3 s, with the same output. In `performance-and-concurrency`, rule 1 and a section of its own.
+- **Write finished work out:** a program held every finished file in memory until the last one was done. Killed with six reported done,
+  it left six empty files; with the setting that needed the wait turned off, the six were whole. In `resource-budgets`, rule 6, a point
+  under *Use RAM on purpose* and an audit row.
+- **Both modules were at their size limit.** What went is said elsewhere in the skill: nginx's defaults and the size of Electron and
+  Tauri, each in its own module, and the audit row that repeated the rule on the GIL. The note on Java's `Map.copyOf` and the pointer
+  to the size-limit package went as the least used.
+- **Reviewed** by `docs/authoring-a-skill.md`: our own measurements, marked as ours and as Linux. Neither rule depends on an AI tool or
+  an operating system. Not measured on Windows. One trigger question was added for each module. Released as 0.1.92.
+
 ## 2026-12-28: Standard v0.53.1: two stale rows, and a test count that took skipped tests for run
 
 - **Asked, by the owner:** "yes, correct the standard and include it in the next release" (2026-12-28), of the Rust row, the PowerShell

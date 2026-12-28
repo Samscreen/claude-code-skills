@@ -11,8 +11,8 @@ and a timing test in CI `ci-speed`.
 
 ## Rules
 
-1. **Measure before you change anything for speed,** and keep the number from before to compare with
-   the one after.
+1. **Measure before you change anything for speed,** on the largest real job, not a sample: a step
+   that looks back over the work so far costs little at first. Keep the number to compare.
 2. **Profile with a sampler first:** its overhead is bounded, and it attaches to a running process.
    A tracing profiler, which inflates small, hot calls, is for exact call counts.
 3. **Choose wall-clock or CPU mode from the symptom:** wall-clock, which counts waiting, for slow
@@ -30,6 +30,14 @@ and a timing test in CI `ci-speed`.
    pool, blocking calls to the runtime's blocking pool.
 9. **Run the race detector in CI, with tests that reach the concurrent paths.**
 10. **Check that the GIL is off before counting on free threading** (fact `pc-py-gil-check`).
+
+### Costs a short run hides
+
+- **Time the first, middle and last parts of a long job.** If later ones take longer for the same
+  work, some step grows with the run: a list searched again, a total re-added.
+- **Suspect the reporting:** progress bars, time-left estimates, logs. One program re-added
+  thousands of past timings at every step to show the time left; a running total cut the job from
+  24.6 to 8.3 s here (Linux), with the same output.
 
 ### Profilers per language
 
@@ -49,7 +57,7 @@ and a timing test in CI `ci-speed`.
 - **A hash map or set for lookups,** whose O(1) is an average: O(n) when keys collide (fact
   `pc-py-complexity`).
 - **Built once, read often:** .NET's `FrozenDictionary` costs more to create and is quicker to read
-  (fact `pc-dotnet-frozen`). Java's `Map.copyOf` is unmodifiable, and refuses nulls.
+  (fact `pc-dotnet-frozen`).
 - **Shared between threads:** `ConcurrentDictionary` or `ConcurrentHashMap`, not a lock you might
   forget. .NET's `GetOrAdd` can run its factory more than once (fact `pc-dotnet-getoradd`).
 
@@ -71,22 +79,18 @@ and a timing test in CI `ci-speed`.
 ### Free threading in libraries
 
 - **A `cp314t` wheel doesn't keep the GIL off:** an extension that isn't ready turns it back on, so
-  check `sys._is_gil_enabled()` (fact `pc-py-gil-check`). Nor is it thread safety.
-- **Library support:** NumPy builds `abi3t` from 2.5.0, and pandas ships free-threaded wheels for
-  Windows from 3.0.0 (fact `pc-ft-wheels`). PyO3 extensions support free threading unless they opt
-  out (fact `pc-pyo3-ft`).
+  check `sys._is_gil_enabled()` (fact `pc-py-gil-check`).
+- **Library support:** NumPy and pandas ship it (fact `pc-ft-wheels`); PyO3 extensions do unless
+  they opt out (fact `pc-pyo3-ft`).
 
 ## Mistakes
 
 - **Pointing Tachyon at a 3.14 process.** It needs the target's minor version: use py-spy.
 - **`except asyncio.CancelledError: pass` in a coroutine.** Task groups and timeouts break.
 - **`time.sleep` in `async def`, `std::thread::sleep` in a tokio task.** That thread stalls.
-
-Assistants still write these two, from older code and articles:
-
 - **A `context.Context` struct field,** or `_` for the `CancelFunc`.
-- **`new StructuredTaskScope.ShutdownOnFailure()` with `throwIfFailed()`,** the JDK 21 to 24
-  preview, or calling it final in JDK 27. Write the JDK 27 shape.
+- **`new StructuredTaskScope.ShutdownOnFailure()`,** the JDK 21 to 24 preview, or calling it final
+  in JDK 27. Write the JDK 27 shape.
 
 ## Audit
 
@@ -101,7 +105,6 @@ Severity uses the standard's status words.
 | Context misuse | `go vet`'s `lostcancel`; a `context.Context` struct field | `DRIFT` | `defer cancel()`; a parameter |
 | Blocking in async code | `time.sleep`, synchronous I/O or `.Result` there | `DRIFT` | Await, or the blocking pool |
 | No race detector | A Go module's CI without `-race` | `GAP` | `go test -race ./...` |
-| Free threading on trust | No GIL check in a free-threaded deployment | `GAP` | `sys._is_gil_enabled()` |
 
 ## Why
 
@@ -116,7 +119,7 @@ Severity uses the standard's status words.
 - **The reason:** a task nobody waits for loses its error or never ends (fact `pc-go-leak`). Code
   that never checks its token never stops (fact `pc-dotnet-async`), and a context never canceled
   leaks (fact `pc-go-context`).
-- **What it costs:** fire-and-forget gets harder, on purpose.
+- **What it costs:** fire-and-forget gets harder.
 - **When to choose differently:** work that outlives a request gets a long-lived owner that stops it
   at shutdown.
 
@@ -127,8 +130,7 @@ Severity uses the standard's status words.
 - **Event loops:** tasks share a thread, so one blocking call stalls every task on it (facts
   `pc-node-workers`, `pc-rust-async`).
 - **Race detectors:** a silent run says nothing about code that didn't run (fact `pc-go-race`).
-- **Free threading:** optional, and slower for one thread (fact `pc-py-free-threading`). One import
-  turns the GIL back on, and nothing fails (fact `pc-py-gil-check`): check at startup.
+- **Free threading:** optional, and slower for one thread (fact `pc-py-free-threading`).
 
 ## Facts
 
@@ -144,7 +146,7 @@ Each named elsewhere in this module by its ID; `pc-rust-bench` is in `benchmarki
 | `pc-py-gil-check` | An unready extension turns the GIL on; `sys._is_gil_enabled()` checks | [Free-threaded Python](https://docs.python.org/3/howto/free-threading-python.html) | "will re-enable the GIL." and "check whether the GIL is actually disabled in the running process." | 2026-11-16 | 2027-05-16 |
 | `pc-py-taskgroup` | TaskGroup cancels the rest, `gather` doesn't; a swallowed `CancelledError` breaks it | [asyncio](https://docs.python.org/3/library/asyncio-task.html) | "TaskGroup will, while gather will not, cancel the remaining scheduled tasks." and "misbehave if a coroutine swallows the exception" | 2026-12-24 | 2027-06-24 |
 | `pc-py-complexity` | A list costs most at the front; a dict's O(1) is O(n) when keys collide | [Time complexity](https://docs.python.org/3/builtins/time-complexity.html) | "If you need to add or remove at both ends, consider using a collections.deque instead." and "instead takes O(n) time." | 2026-11-16 | 2027-05-16 |
-| `pc-ft-wheels` | NumPy 2.5.5 (2026-11-15), `abi3t` from 2.5.0; pandas wheels for Windows from 3.0.0 (2026-01-21) | [NumPy 2.5.0](https://numpy.org/doc/2.5/release/2.5.0-notes.html), [PyPI](https://pypi.org/pypi/numpy/json), [pandas 3.0.0](https://pandas.pydata.org/docs/whatsnew/v3.0.0.html) | "supports the stable ABI for free-threaded Python" and "Wheels are now available for free-threading Python builds on Windows" | 2026-11-16 | 2027-02-16 |
+| `pc-ft-wheels` | NumPy 2.5.5 (2026-11-15), `abi3t` from 2.5.0; pandas wheels for Windows from 3.0.0 (2026-01-21) | [NumPy 2.5.0](https://numpy.org/doc/2.5/release/2.5.0-notes.html), [PyPI](https://pypi.org/pypi/numpy/json), [pandas 3.0.0](https://pandas.pydata.org/docs/whatsnew/v3.0.0.html) | "supports the stable ABI for free-threaded Python" and "available for free-threading Python builds on Windows" | 2026-11-16 | 2027-02-16 |
 | `pc-pyo3-ft` | PyO3 0.30.1 (2026-10-14), as 0.30.0 failed to publish; opt-out from 0.28.0; `abi3t` from 0.29.0 | [CHANGELOG](https://raw.githubusercontent.com/PyO3/pyo3/v0.30.1/CHANGELOG.md) | "is now opt-out rather than opt-in." and "Support the new PEP 803 abi3t ABI" and "0.30.0 failed to push to crates.io" | 2026-11-16 | 2027-02-16 |
 | `pc-node-cpu-prof` | `--cpu-prof` writes a V8 CPU profile | [Node CLI](https://nodejs.org/api/cli.html) | "writes the CPU profile to disk before exit." | 2026-11-11 | 2027-05-11 |
 | `pc-clinic` | clinic.js is unmaintained | [README](https://raw.githubusercontent.com/clinicjs/node-clinic/main/README.md) | "Clinic.js is not being actively maintained." | 2026-11-11 | 2027-02-11 |
@@ -166,7 +168,7 @@ Each named elsewhere in this module by its ID; `pc-rust-bench` is in `benchmarki
 
 | Source | Used for | License |
 |---|---|---|
-| [Python](https://docs.python.org/3/), [Node.js](https://nodejs.org/api/) | Profilers, async, complexity, workers | PSF-2.0; MIT: quoted |
+| [Python](https://docs.python.org/3/), [Node.js](https://nodejs.org/api/) | Profilers, async, workers | PSF-2.0; MIT: quoted |
 | [Learn](https://learn.microsoft.com/en-us/dotnet/), [Go](https://go.dev/doc/), [context](https://pkg.go.dev/context) | .NET and Go | CC BY 4.0; BSD-style: quoted with attribution |
 | [Rust std](https://doc.rust-lang.org/std/), [tokio](https://docs.rs/tokio/) | Collections, `Send`, blocking | MIT or Apache-2.0; MIT: quoted |
 | [NumPy](https://numpy.org/doc/), [pandas](https://pandas.pydata.org/docs/), [PyO3](https://github.com/PyO3/pyo3) | Free-threaded support | BSD-3-Clause; MIT or Apache-2.0: quoted |

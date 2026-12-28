@@ -6,6 +6,14 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.92] - 2026-12-28
+
+### Added
+
+- `performance`: measure the largest real job, not a sample, and suspect the progress bar and the time-left estimate. Some steps cost
+  little at first and more as the run goes on.
+- `performance`: write each finished piece of a long job to disk, so a crash near the end doesn't lose the pieces already done.
+
 ## [0.1.91] - 2026-12-28
 
 ### Fixed

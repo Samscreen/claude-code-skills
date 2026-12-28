@@ -24,6 +24,10 @@
     "should_trigger": true
   },
   {
+    "query": "Our importer is quick on a 1,000-row test file but gets slower and slower through the real one. How do I find which step is growing?",
+    "should_trigger": true
+  },
+  {
     "query": "Write a Go benchmark comparing these two string-joining functions, and tell me how many runs I need before I can say one is faster.",
     "should_trigger": false
   },
