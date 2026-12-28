@@ -3,7 +3,7 @@ name: optical-discs
 description: "CDs, DVDs, Blu-rays and their drives, chiefly on Linux: ripping audio CDs and proving it, copying, rescuing, writing and storing discs, drive settings, buying, firmware. Read it before advising on a disc or drive, and for any question on one."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-26"
+  reviewed: "2026-12-28"
 ---
 
 # Optical discs
