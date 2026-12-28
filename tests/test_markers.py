@@ -2,13 +2,14 @@
 
 import pytest
 
+from skillcheck.core import text
 from skillcheck.core.checks import check_repository
 
 
-def write(repo, relative: str, text: str) -> None:
+def write(repo, relative: str, content: str) -> None:
     path = repo.root / relative
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(text, encoding="utf-8")
+    path.write_text(content, encoding="utf-8")
 
 
 def findings(report) -> list[tuple[str, str]]:
@@ -100,3 +101,18 @@ def test_a_stray_byte_does_not_hide_a_marker_or_a_hidden_character(repo):
         ("unicode", "line 3 holds U+202E"),
         ("conflict", "line 2 is a merge's conflict marker"),
     ]
+
+
+@pytest.mark.parametrize(
+    ("data", "said"),
+    [
+        ("né".encode(), ("né", True)),
+        ("né".encode("utf-16-le").join([b"\xff\xfe", b""]), ("né", False)),
+        ("né".encode("utf-16-be").join([b"\xfe\xff", b""]), ("né", False)),
+        (b"n\xe9", ("n\ufffd", False)),
+        (b"n\xe9\0", None),
+    ],
+)
+def test_a_file_is_read_in_the_encoding_it_has_unless_it_is_binary(tmp_path, data, said):
+    (tmp_path / "file").write_bytes(data)
+    assert text.read(tmp_path / "file") == said

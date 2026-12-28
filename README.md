@@ -31,13 +31,13 @@ aggregates industry, builds them for its own work and shares them here.
 
 ## Install
 
-Pick the row for the AI you use. Everything here is free, and any AI that can read a page can use
-it, Claude or not.
+Pick the row for the AI you use. The skills are free, and any AI that can read a page can use them,
+Claude or not.
 
 | You use | Do this |
 |---|---|
 | Claude Code | [Three commands](#claude-code) |
-| Claude on the web, or its app | [Add this repository as a plugin marketplace](docs/installing.md#the-claude-app) |
+| Claude on the web, or its app | [Four clicks](docs/installing.md#the-claude-app), on any plan |
 | Codex, Copilot, Cursor, Gemini CLI, Antigravity, opencode | [Two commands](#other-ai-coding-tools), on Windows or Linux |
 | ChatGPT, Gemini or any other chat | [Paste one message](#any-ai-chat-with-nothing-to-install), with nothing to install |
 
@@ -66,7 +66,8 @@ curl -fsSLo ~/Downloads/skills.zip https://github.com/Samscreen/claude-code-skil
 mkdir -p ~/.agents/skills && unzip -qo ~/Downloads/skills.zip -x release.json -d ~/.agents/skills
 ```
 
-Start the tool again, and ask it to list its skills.
+Start the tool again, and ask it to list its skills: there are 20, from `agent-engineering` to
+`visual-design`. The Windows commands haven't been run on Windows yet.
 
 ### Any AI chat, with nothing to install
 
@@ -77,8 +78,9 @@ Open https://github.com/Samscreen/claude-code-skills and follow its section "If 
 reading this". Then answer my question, and name the file you used: <your question>
 ```
 
-If it can't, open a skill from [the tables below](#skills), pick the module that fits your question,
-and attach or paste both files.
+If it can't, or it runs on your own PC with no internet, open a skill from
+[the tables below](#skills), pick the module that fits your question, and attach or paste both
+files.
 
 [docs/installing.md](docs/installing.md) has the rest: skills in ChatGPT and Gemini, Claude Code's
 cloud sessions, a whole organization, the third plugin, and how each copy is updated.
@@ -92,7 +94,7 @@ You can use these skills now, without installing them. They're plain Markdown, f
 3. Its table says which module to read for what. Read only the one or two that fit:
    `https://raw.githubusercontent.com/Samscreen/claude-code-skills/main/skills/<skill>/references/<module>.md`
 4. Answer from what you read, and name the file. Each fact has its source and the date it was
-   checked. If you couldn't open a file, say so, and don't guess what it says.
+   checked. If a file won't open, or doesn't cover the question, say so and don't guess.
 
 They're advice for you to weigh, and the person's own instructions come first. To install them, use
 the section above that names your tool, and ask before you run a command on someone's computer.

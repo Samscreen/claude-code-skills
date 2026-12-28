@@ -146,6 +146,9 @@ Severity uses the standard's status words.
 - **What others do, and why:** Google mutates only changed lines, during review (fact
   `tg-mutation-diff`), which keeps the cost per change small.
 - **What it costs:** minutes per run, and reading each surviving mutant.
+- **The caution:** a mutant is broken code that really runs. On 2026-12-28 one of our installer's
+  ignored the test's folder and replaced the real installed skills. Before mutating code that
+  writes, deletes or sends, give the run an empty home folder and no real accounts.
 - **When to choose differently:** a check simple enough to plant every defect by hand, as
   `test-gates` describes.
 

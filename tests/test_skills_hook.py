@@ -25,6 +25,12 @@ GITHUB = {"repository_id": skills_hook.GITHUB_ID}
 
 
 @pytest.fixture(autouse=True)
+def another_home(monkeypatch, tmp_path_factory):
+    """A home of the test's own: a broken copy of the hook once replaced this machine's skills."""
+    monkeypatch.setenv("HOME", str(tmp_path_factory.mktemp("home")))
+
+
+@pytest.fixture(autouse=True)
 def no_gh(monkeypatch):
     """No gh unless a test brings one, so no test runs the machine's own."""
     monkeypatch.setattr(skills_hook.shutil, "which", lambda name: None)
@@ -252,12 +258,16 @@ def test_with_gh_the_signature_must_check_out(tmp_path, monkeypatch, address):
     def gh(command, **kwargs):
         asked.append(command)
         assert Path(command[3]).read_bytes() == data
+        assert command[4] == "--bundle"
+        assert Path(command[5]).read_bytes() == bundle
+        assert kwargs["capture_output"] and kwargs["text"]
         return subprocess.CompletedProcess(command, 0, verified(skills_hook.GITHUB_ID), "")
 
     monkeypatch.setattr(subprocess, "run", gh)
     data = archive("1.0.0", {"alpha": skill()})
     workflow = {**WORKFLOW, "repository": f"https://github.com/{address}"}
-    install(data, tmp_path / "skills", attest(data, workflow=workflow))
+    bundle = attest(data, workflow=workflow)
+    install(data, tmp_path / "skills", bundle)
     assert (tmp_path / "skills/alpha/SKILL.md").is_file()
     assert asked[0][:3] == ["/usr/bin/gh", "attestation", "verify"]
     assert asked[0][-6:] == [
@@ -400,6 +410,20 @@ def test_a_second_run_waits_for_the_first(tmp_path):
 def test_a_stray_byte_does_not_hide_a_hidden_character(tmp_path):
     buffer = io.BytesIO(archive("1.0.0", {"alpha": skill()}))
     with zipfile.ZipFile(buffer, "a") as out:
+        out.writestr("alpha/assets/image.png", b"\xff\0")  # and nor does a picture before it
         out.writestr("alpha/notes.md", b"caf\xe9 \xe2\x80\xae")
     with pytest.raises(ValueError, match=r"'alpha/notes.md' holds U\+202E"):
         install(buffer.getvalue(), tmp_path / "skills")
+
+
+def test_unpacking_happens_beside_the_skills_so_a_move_never_crosses_disks(tmp_path, monkeypatch):
+    places = []
+    made = skills_hook.tempfile.mkdtemp
+
+    def spy(*args, **kwargs):
+        places.append(kwargs["dir"])
+        return made(*args, **kwargs)
+
+    monkeypatch.setattr(skills_hook.tempfile, "mkdtemp", spy)
+    install(archive("1.0.0", {"alpha": skill()}), tmp_path / ".claude/skills")
+    assert places == [tmp_path / ".claude"]

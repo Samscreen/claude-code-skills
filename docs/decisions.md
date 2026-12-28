@@ -18,6 +18,9 @@ the last section lists each that still stands or is cited.
 - **Tried:** the Linux commands, the PowerShell unpacking (in PowerShell 7 on Linux) and the `npx skills` installer, each in an empty
   home folder: 20 of 20 skills. Trying them caught a missing `mkdir`. The whole Windows block, and uploads to ChatGPT and
   Gemini, haven't been tried.
+- **Then three fresh sessions of a small model got only the README's address.** Two had a question and opened three or four files,
+  the right one among them, and gave the answer that file holds. The third looked for steps for four kinds of user, and what it
+  couldn't find was added: Claude's menus, and a model with no internet.
 - **`goals-and-requests` is a module of `agent-engineering`.** Homes considered: `ai-running-costs` is about what's spent,
   `agent-context-files` about standing instructions, and `specialist-reviews` about a second session. None says how to word one
   request.
@@ -25,6 +28,13 @@ the last section lists each that still stands or is cited.
   one faked or overclaimed result, and it brought none; and we expected a modest goal to stop at its number, and it went past it.
 - **The faults in the scripts were found by a reviewer with the `code` and `tests` cards,** each reproduced before it was fixed, and
   each new test fails on the old code. The reviewer broke the tested code 22 ways and the tests noticed 21.
+- **A mutation run did harm once.** A broken copy of the install hook ignored the test's folder and replaced the skills installed on
+  the machine running it. They were restored from the signed release, the hook's tests now have a home folder of their own, and
+  `agent-written-tests` says to do that first.
+- **That run's result:** mutmut 3.8.1 made 807 breaks in `content.py`, `text.py` and the hook. The tests noticed 673, 8 timed out,
+  13 were in a function those tests don't call, and 113 went unnoticed. We read most of the 113, not all. Those seen mostly change a
+  spelling, a message or a time limit. Three gaps mattered and are now tested: a file after a picture going unread, how a file's
+  encoding is told, and what's passed to `gh`. Some remain in how the hook reads a damaged attestation, and the run wasn't repeated.
 - **Left for a change of its own:** the standard's scripts have the same Windows printing fault, and the standard changes only by
   proposal.
 - **Reviewed** by `docs/authoring-a-skill.md`: any AI tool, Windows and Linux, a home or a company. Released as 0.1.97.

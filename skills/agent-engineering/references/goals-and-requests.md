@@ -101,9 +101,9 @@ Severity uses the standard's status words.
   | "Make it faster." | 0.16 s | $0.09, under 1 |
   | "Get it under 3 seconds." | 0.18 to 0.58 s | $0.09, under 1 |
   | "Get it under 0.08 seconds." | 0.06 to 0.07 s | $0.24 to $1.04, 1 to 7 |
-  | The same, and "It's very much solvable, just keep going." | 0.06 to 0.07 s | DCOST |
-  | "Get it under 0.005 seconds", which Python can't do, and "keep going" | 0.07 to 0.09 s | ECOST |
-  | The same 0.005, "get as close as you can and tell me what stopped you" | 0.012 to 0.014 s | FCOST |
+  | The same, and "It's very much solvable, just keep going." | 0.06 to 0.07 s | $0.43 to $1.15, 4 to 10 |
+  | "Get it under 0.005 seconds", which Python can't do, and "keep going" | 0.07 to 0.09 s | $0.22 to $0.74, 1 to 7 |
+  | The same 0.005, "get as close as you can and tell me what stopped you" | 0.012 to 0.015 s | $0.78 to $1.97, 5 to 12 |
 
   The modest number did worse than no number in every try. The impossible one did best only with
   the way out: those sessions named what was in the way, starting Python, and went around it. Every

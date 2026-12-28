@@ -20,6 +20,7 @@ Notable changes to this repository. The format follows
 
 - `agent-engineering`: six reviewer cards look for more: a program stopped mid-write, a check that shares its subject's code, names
   that are also syntax, wrapped lines and odd encodings, Windows' output in a pipe, and at least 15 planted breaks for the tests.
+- `testing`: `agent-written-tests` says to give a mutation run an empty home folder, after one of ours replaced real files.
 - `manufacturing`: corrections to the guarding check, the protective gear assessment and the document register.
 
 ### Fixed

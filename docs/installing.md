@@ -56,10 +56,18 @@ uploaded to claude.ai first, or it loads beside them under a prefix.
 
 ## The Claude app
 
-On claude.ai, or in the app, add this repository as a personal plugin marketplace, turn on Sync
-automatically, and install the plugins. The sync reads this repository's `main` branch, not
-its releases, so a change reaches the account at the next sync after it merges. That was seen
-on 2026-10-26, when `coding` loaded on claude.ai before any release carried it.
+Plugins work on every plan, the free one included. On claude.ai or in the app
+([Claude's help](https://support.claude.com/en/articles/13837440-use-plugins-in-claude), read
+2026-12-28):
+
+1. Open **Customize**, then the **Plugins** tab.
+2. Click **Add**, then **Add marketplace**, then **Add from a repository**.
+3. Enter `Samscreen/claude-code-skills`, and turn on **Sync automatically** if it's offered.
+4. On the **Discover** tab, select `engineering`, then **Add**. Do the same for `standards`.
+
+A company's administrator can limit which marketplaces members add. The sync reads this repository's
+`main` branch, not its releases, so a change reaches the account at the next sync after it merges.
+That was seen on 2026-10-26, when `coding` loaded on claude.ai before any release carried it.
 
 ## Other AI tools
 
@@ -99,9 +107,9 @@ Both take one skill at a time, as a ZIP file. Each release has one for every ski
 [`coding.zip`](https://github.com/Samscreen/claude-code-skills/releases/latest/download/coding.zip):
 change the name in the address for another.
 
-- **ChatGPT** takes them on Business, Enterprise, Healthcare and Edu plans, if the workspace allows
-  it ([OpenAI's help](https://help.openai.com/en/articles/20001066-skills-in-chatgpt), read
-  2026-12-27). On another plan, use the next section.
+- **ChatGPT:** in the sidebar, **Plugins**, then **Skills**, **Add** and **Upload from your
+  computer**. It takes them on Business, Enterprise, Healthcare and Edu plans, if the workspace
+  allows it ([OpenAI's help](https://help.openai.com/en/articles/20001066-skills-in-chatgpt), read 2026-12-27). On another plan, use the next section.
 - **Gemini** takes them from anyone over 18 who's signed in. It refuses some kinds of file, and
   gives a skill's scripts no internet
   ([Google's help](https://support.google.com/gemini/answer/18977944?hl=en), read 2026-12-27).
@@ -117,8 +125,11 @@ Nothing to install, and it works with any model:
   at the end. The page tells the AI which files to read.
 - **It can't:** open the skill that fits, read its table, and attach or paste two files: that
   `SKILL.md`, and the one module that fits the question. Each file is short enough to paste.
-- **It runs on your own PC:** the same two files. A small model does better with one module than
-  with a long list of skills to choose from.
+- **It runs on your own PC with no internet:** download
+  [`skills.zip`](https://github.com/Samscreen/claude-code-skills/releases/latest/download/skills.zip)
+  while you're online and unpack it anywhere. Each skill is a folder: give the model its `SKILL.md`
+  and one file from its `references` folder. A small model does better with one module than with a
+  long list of skills to choose from.
 
 ## An organization
 
