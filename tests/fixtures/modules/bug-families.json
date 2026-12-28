@@ -1,0 +1,30 @@
+[
+  {
+    "query": "I fixed a crash caused by a blank ship date in one report. How do I find out whether the same mistake is anywhere else in the program?",
+    "should_trigger": true
+  },
+  {
+    "query": "You keep fixing one bug at a time and writing a test for that exact bug. Do your tests catch similar errors, or errors in the same family?",
+    "should_trigger": true
+  },
+  {
+    "query": "We've fixed the same kind of null check in three different files this month. Is there a better way than fixing the fourth?",
+    "should_trigger": true
+  },
+  {
+    "query": "I grepped for the pattern after my fix and got zero hits. Can I tell my reviewer there are no more of these?",
+    "should_trigger": true
+  },
+  {
+    "query": "My new regression test passes. How do I prove it would have failed before the fix?",
+    "should_trigger": false
+  },
+  {
+    "query": "Which functions in our command-line tool have no test at all?",
+    "should_trigger": false
+  },
+  {
+    "query": "A test fails about one run in twenty with no code change. How do I track it down?",
+    "should_trigger": false
+  }
+]

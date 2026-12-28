@@ -6,8 +6,11 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.88] - 2026-12-28
+
 ### Added
 
+- `testing`: `bug-families`, for after a fix: where else the same mistake is, how to search for it, and proving the search works. The `testing` and `coding` skills now ask for it on every fix.
 - `optical-discs`: on Linux a program's tray lock doesn't stop the drive's own eject button, and what a ripper should do when it's pressed.
 
 ## [0.1.87] - 2026-12-28
