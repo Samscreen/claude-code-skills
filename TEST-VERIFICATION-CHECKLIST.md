@@ -19,6 +19,9 @@ Run before claiming any task complete. Answer from output, not from memory.
 - [ ] Where this fixes a mistake, I named it, searched for the same mistake elsewhere and proved the
       search finds the first one in the old version. The pull request says how many places it
       looked at and what it found.
+- [ ] After a find-and-replace or a scripted edit, `git status` lists the files I meant and no
+      others.
+- [ ] Where a rule says a check enforces it, I planted the fault and saw the check fail.
 
 ## Did the gates run
 

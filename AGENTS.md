@@ -42,7 +42,7 @@ sessions in other repositories, some reaching production, so a change here chang
   `tests/fixtures/modules/<module>.json`, and its moves in `docs/module-moves.md`.
 - **Plugin grouping:** `.claude-plugin/marketplace.json`, one entry per plugin,
   `source: "./skills"`, `strict: false`, listing `./<name>` paths, so an install copies `skills/`
-  alone, not the root's npm tools. Regrouping edits this file only.
+  alone, not the root's npm tools. Regrouping edits it and the roadmap's Plugin column.
 - **Research:** prompts in `research/prompts/`, results in `research/runs/<date>-<run>.md`.
 - **Fixtures:** parity runs' in `tests/fixtures/standard/`; a skill's in `tests/fixtures/skills/`.
 
@@ -51,8 +51,8 @@ sessions in other repositories, some reaching production, so a change here chang
 The standard's and the Agent Skills spec's figures: targets are smells, limits are enforced.
 Split by the standard's recipe, logs and finished work first, to [`archive`](docs/archive.md).
 
-- `AGENTS.md`: under 150 lines; `CLAUDE.md`: about 30; a rule file: about 50. `skillcheck`
-  holds `AGENTS.md` and `CLAUDE.md` within 300 lines and 32 KiB each, and every `docs/` file linked.
+- `AGENTS.md`: under 150 lines; `CLAUDE.md`: about 30; a rule file: about 50. `skillcheck` holds
+  the first two within 300 lines and 32 KiB each, and every `docs/` file linked or named.
 - `SKILL.md`: under 500 lines and 20,000 characters, references one level deep; a module: 16,000
   characters, past which claude.ai drops its middle. `skillcheck` enforces each.
 

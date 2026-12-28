@@ -30,6 +30,9 @@ about real incidents, are the `cognitive-task-analysis` module's.
 7. **Study before the design is fixed, and write down first what would change it.** Money and
    effort already spent make a team continue (fact `sw-sunk-cost`).
 8. **Label each purpose by its evidence:** seen, told or inferred, and by whom.
+9. **Sort each rule before a program takes it over:** arithmetic, a person's judgment, or never
+   settled. Automate the first, leave the second a control, and ask about the third. Keep the
+   answers word for word: a summary drops the exceptions.
 
 ### Contextual inquiry
 

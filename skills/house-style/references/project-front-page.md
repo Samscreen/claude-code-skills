@@ -26,7 +26,8 @@ the worked example: <https://github.com/Samscreen/claude-code-skills#readme>.
 6. **Use a badge only for something live or legal:** checks, the release, a scheduled job, the
    license. Four is plenty, and each links to what it reports.
 7. **Write a picture's words out again in its `alt` text,** and give it a light and a dark version.
-   Where its text is too small on a phone, add a narrow one.
+   Look at it 360 pixels wide: where its smallest words are smaller than the page's own text, add
+   a narrow version.
 8. **Leave out numbers that drift,** such as how many modules or tests there are, unless a check
    fails when they're wrong.
 9. **Sound like a capable colleague:** warm, direct and exact. No "blazing fast", no exclamation
@@ -36,8 +37,8 @@ the worked example: <https://github.com/Samscreen/claude-code-skills#readme>.
 
 ### A picture for light, dark and phone
 
-GitHub picks the version that matches the reader. Use the project's own files, by relative path
-(fact `pf-relative`):
+A `picture` element lists the versions, and GitHub shows the one that matches the reader's theme
+(fact `pf-picture`). Use the project's own files, by relative path (fact `pf-relative`):
 
 ```html
 <p>
@@ -55,8 +56,9 @@ Draw each on its own filled background, so it stays readable if the wrong one is
 ### Before it ships
 
 - [ ] Read it on GitHub on your branch: light theme, dark theme, and a phone's width.
-- [ ] A person who doesn't know the project says what it does after one screen.
-- [ ] Every command was run as written, on each system named.
+- [ ] A person who doesn't know the project says what it does after one screen. An AI session with
+      nobody to ask gives a fresh session that screen alone, asks it, and says that's what it did.
+- [ ] Every command was run as written, on each system named. The page says which weren't.
 - [ ] Every link opens, section links included, signed out where the page is public.
 - [ ] Every claim was followed to its proof.
 - [ ] No private name, path, host or customer, in the words or the pictures.
@@ -92,8 +94,8 @@ Severity uses the standard's status words.
 - **The advice:** one true example, claims with links, and the limits.
 - **The reason:** a visitor can't judge the code in a minute, and can judge whether a page tells the
   truth. This is our judgment, from rewriting our own; we haven't measured it.
-- **What others do, and why:** popular tools lead with a benchmark chart, since speed is why people
-  switch to them. Do that where a measured number is your reason too.
+- **What others do, and why:** a tool sold on speed often opens with a benchmark chart, as uv's does
+  (fact `pf-uv`). Do that where a measured number is your reason too.
 - **What it costs:** a picture to keep true, so test it against what it shows.
 - **When to choose differently:** an internal tool with five users needs a short page with the
   sections and no picture.
@@ -114,6 +116,8 @@ What GitHub does, each named elsewhere in this module by its ID. Checked 2026-12
 |---|---|---|---|---|---|
 | `pf-first` | GitHub: visitors often see the README first | [About READMEs](https://raw.githubusercontent.com/github/docs/main/content/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes.md) | "A README is often the first item a visitor will see when visiting your repository." | 2026-12-28 | 2027-12-28 |
 | `pf-relative` | GitHub: relative links for the repository's own images | [Basic formatting](https://raw.githubusercontent.com/github/docs/main/content/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax.md) | "When you want to display an image that is in your repository, use relative links instead of absolute links." | 2026-12-28 | 2027-12-28 |
+| `pf-picture` | GitHub supports `picture` with `prefers-color-scheme` | [Basic formatting](https://raw.githubusercontent.com/github/docs/main/content/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax.md) | "HTML element is supported." | 2026-12-28 | 2027-12-28 |
+| `pf-uv` | uv's README opens with a benchmark chart | [uv](https://raw.githubusercontent.com/astral-sh/uv/main/README.md) | "Shows a bar chart with benchmark results." | 2026-12-28 | 2027-12-28 |
 
 ## Sources
 

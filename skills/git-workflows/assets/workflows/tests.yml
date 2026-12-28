@@ -48,7 +48,8 @@ jobs:
               sys.exit(1)
           root = ET.parse(report).getroot()
           suites = [root] if root.tag == "testsuite" else root.findall("testsuite")
-          ran = sum(int(suite.get("tests", 0)) for suite in suites)
+          # A skipped test is counted in `tests` and checked nothing, so it doesn't count here.
+          ran = sum(int(s.get("tests", 0)) - int(s.get("skipped", 0)) for s in suites)
           print(f"the report counts {ran} tests, baseline {baseline}")
           if ran < baseline:
               print(f"::error::completion guard: {ran} tests reported, below the baseline of {baseline}")

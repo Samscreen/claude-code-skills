@@ -143,7 +143,7 @@ Versions, dates and defaults, each named elsewhere in this module by its ID. Che
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|
 | `whispercpp-tag` | whisper.cpp's newest tag is v1.9.6 | `git ls-remote --tags https://github.com/ggml-org/whisper.cpp` | `refs/tags/v1.9.6` | 2026-12-01 | 2027-03-01 |
-| `faster-whisper` | faster-whisper's newest release is 1.2.1, of 2025-10-31 | [PyPI](https://pypi.org/project/faster-whisper/) | version 1.2.1, uploaded 2025-10-31 | 2026-12-01 | 2027-03-01 |
+| `faster-whisper` | faster-whisper's newest release is 1.2.1, of 2025-10-31 | [PyPI](https://pypi.org/pypi/faster-whisper/json) | `"version":"1.2.1"` | 2026-12-28 | 2027-03-01 |
 | `parakeet-license` | Parakeet TDT 0.6B v3 is CC-BY-4.0 | [Model card](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md) | "license: cc-by-4.0" | 2026-12-01 | 2027-06-01 |
 | `openai-stt-removal` | OpenAI's transcription models go on 2027-02-26 | [Deprecations](https://developers.openai.com/api/docs/deprecations) | "gpt-live-transcribe or gpt-transcribe" | 2026-12-01 | 2027-02-26 |
 | `sr-google` | `recognize_google` sends audio to Google on a shared key | [Source](https://raw.githubusercontent.com/Uberi/speech_recognition/master/speech_recognition/recognizers/google.py) | "may be revoked by Google at any time" | 2026-12-01 | 2027-06-01 |

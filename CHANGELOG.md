@@ -6,6 +6,33 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.90] - 2026-12-28
+
+### Added
+
+- `manufacturing`: how hot each abrasion-resistant plate may get, from the mills' own sheets, which one module pointed to and none held.
+- `testing`: ask what a fix now lets through, test an upgrade on data an old release wrote, and plant the fault a rule says it catches.
+- `git-workflows`: what a secret scan leaves out, merge commits' own changes and Office files among them, and a check for a find-and-replace
+  that went too wide.
+- `human-factors`, `research-and-decisions` and `coding`: sort rules before automating them, repeat a number by its author's method, and
+  say which failure "fail safe" avoids.
+- Six research prompts, R79 to R84, for subjects the review found nothing on.
+
+### Changed
+
+- The waiting research prompts ask for sources anyone can open.
+- Research files no longer hold one company's own answers, and a test looks for them.
+
+### Fixed
+
+- Advice that was wrong or disagreed with another module. The ones that matter most: AlgoTuf 500 shown as an ordinary bend; hole and bar
+  limits for screen plate; a bolt hole that failed its own tolerance; a plating hardness limit with no source; the AISC edition; a PHP
+  password default that ignores everything past 72 bytes; and an Epicor Kinetic sample that stopped at the first short page.
+- `skillcheck` passed things its rules forbid: a document nothing links to or names, a missing or old version in the roadmap, a skill under the
+  wrong plugin, a fact with no quote to search for, blank-looking letters, a section after the last one, more ways to fetch and run a
+  script, and test data or a withheld name in a file type it didn't read. The CI templates' test count no longer includes skipped tests.
+- The secret scan here now reads what merge commits changed. Scanned again from the first commit: nothing found.
+
 ## [0.1.89] - 2026-12-28
 
 ### Added

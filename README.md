@@ -89,9 +89,9 @@ Don't take our word for it. Each promise here has somewhere to check it:
 | What we do | See it for yourself |
 |---|---|
 | **Name the source.** A fact that can change carries its source, a quote and the date it was checked | [A module's facts](skills/performance/references/web-speed.md#facts) |
-| **Check again.** Every Monday a job looks for each quote at its source and for facts now due, and opens an issue | [The weekly check](.github/workflows/freshness.yml) |
+| **Check again.** Every Monday a job looks for quotes at their sources and for facts now due, and opens an issue. About one in nine is on a page or PDF a program can't read, and a person checks those when they fall due | [The weekly check](.github/workflows/freshness.yml) |
 | **Give reasons.** Each rule says why, what it costs and when to choose differently | [A module's reasons](skills/performance/references/web-speed.md#why) |
-| **Test it.** Code examples run, and each module is tried with real requests, near misses included | [The review a skill must pass](docs/authoring-a-skill.md) |
+| **Test it.** Code examples are run, compiled or linted where a tool for them exists. Each module lists requests that should reach it, and near misses that shouldn't | [The review a skill must pass](docs/authoring-a-skill.md) |
 | **Sign it.** Each release carries checksums, a signed attestation and a list of what it's built from | [The latest release](https://github.com/Samscreen/claude-code-skills/releases/latest) |
 | **Say what we got wrong.** Corrections are listed with the release that made them | [The changelog](CHANGELOG.md) |
 

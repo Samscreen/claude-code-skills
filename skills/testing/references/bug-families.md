@@ -37,6 +37,11 @@ wrote, `agent-written-tests`.
    run by hand.
 9. **After the second bug of one family, change what allows it:** one function everyone calls, a
    type that can't be blank, a linter rule. A third fix in a third place is the wrong answer.
+10. **Ask what the fix now lets through.** Code that used to stop early goes on, and what comes next
+    meets values it has never seen. When a fix changes which of two things decides, retry each
+    check built around the old one, for what it now wrongly accepts and what it wrongly refuses.
+11. **A rule that says a check enforces it is a claim: plant the fault and watch.** List such rules,
+    break each one once, and either repair the check or stop saying it checks.
 
 ### How far to look
 
@@ -58,6 +63,8 @@ wrote, `agent-written-tests`.
 - **Reading "0 found" as good news** without running the search on the old code. On this repository
   a first search over 219 table rows found nothing. Run on the old text it missed both errors it was
   written for.
+- **Believing a rule because it names its check.** We broke this repository's own rules one by one
+  on 2026-12-28. Twelve kinds of fault they forbid went through, though every run was green.
 - **Turning every search into a gate.** The second search found both. On today's text it flagged 63
   of 219 rows, and none of those read by hand was a fault, so it stays a search.
 

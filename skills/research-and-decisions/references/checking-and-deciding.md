@@ -43,7 +43,8 @@ it is `ai-code-review`.
 ### When sources disagree
 
 11. **First check that they answer the same question:** the same edition, year, unit, material,
-    country and definition. Most conflicts end there.
+    country and definition. Most conflicts end there. If your own count differs from someone's,
+    repeat theirs their way before calling it wrong: the method usually differs, not the number.
 12. **Then rank by who is placed to know, how directly they measured, and how recent it is.** Don't
     count votes and don't average. If it stays open, write "contested", give both sides, and say
     what would settle it.

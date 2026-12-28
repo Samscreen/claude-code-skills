@@ -16,7 +16,8 @@ stopping the rest, with bulkheads, load shedding and circuit breakers, is `slow-
    that raises it. The rest reaches one boundary, such as `main` or a request handler, that reports
    it and fails. An error inside a validator or a check fails the check.
 2. **Keep "not found" apart from "couldn't look".** A lookup has three outcomes: found, absent, and
-   failed. Never infer absence from an empty result.
+   failed. Never infer absence from an empty result. Where code must pick one when it can't tell,
+   name the failure that pick avoids and the one it allows: "fail safe" alone names neither.
 3. **One meaning per exit code,** in a table the program documents.
 4. **Record a child process's result whole:** the exit code, the signal, or "not finished" as its
    own state; the arguments as run; long output as head and tail, with a count of what was cut.

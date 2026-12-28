@@ -13,7 +13,9 @@ branches to keep, `rebasing-and-recovery`; changelogs and versions, `releases-an
 2. **The subject is in the imperative, 50 characters is the soft limit, and the body says
    why.**
 3. **Facts that tools read go in trailers.**
-4. **One change per commit,** and the build passes at each one.
+4. **One change per commit,** and the build passes at each one. Before a find-and-replace or a
+   scripted edit, list the files it should touch; before committing, compare that with
+   `git status`. A pattern that's too wide shows up there and nowhere else.
 5. **Commit with the account's noreply address** in a public repository.
 6. **Never amend, squash or rebase a commit once it's pushed to a shared branch or cited
    anywhere,** such as a pull request body, a decision record or a report. Add a new commit
