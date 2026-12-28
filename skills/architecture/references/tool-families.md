@@ -123,6 +123,32 @@ Agree on owners with the people behind each tool before changing either. For a t
 replaced, do 1 to 3 only. Keep the reading of an outside system in one place in each tool, so a
 replacement changes one file (fact `lm-acl` has the pattern's cost).
 
+### Ready to run beside a larger system, or move into it
+
+Often nobody has decided which. Keep a tool ready for both, since most of it is good practice
+anyway:
+
+- **The calculation stands alone:** plain values in and out, with no web page, database, file or
+  clock of its own. Prove it by loading it with those libraries blocked.
+- **Each outside system plugs in as its own part,** which turns that system's names into the
+  tool's. Nothing else knows them, and a setting picks the part.
+- **The answer goes out as a feed,** so the larger system can show it unchanged.
+- **Worked cases as data:** inputs, settings, the day and the right answer in JSON, with made-up
+  records. A rewrite in any language is right when it gives the same answers. A checksum of the
+  output shows only that something changed.
+- **Settings come out in one file,** each with its unit; the rules are written down outside the
+  code.
+
+Don't rewrite in the other system's language before somebody decides.
+
+**During a phased switch, a tool may read the old and the new system at once:**
+
+- Each record comes from the one system that owns it that day, and is counted once.
+- If either can't be read, the whole reading fails and the last good one stays, marked with its
+  age. Half the orders looks like a quiet week.
+- The age shown is the older of the two.
+- First run the new one beside the old: show the old one's answer, and list where they differ.
+
 ## Mistakes
 
 - **One shared database,** because it's quick. Each tool then breaks when another changes a table
@@ -191,6 +217,12 @@ somebody is waiting for.
 A template costs a new tool minutes. Adding the same checks, look and pages later is a release of
 its own, tested against people's habits. The template drifts too, so change it in the same week a
 tool teaches you something.
+
+### Ready to move, not moved
+
+What outlives a rewrite is the rules, the cases and the data, seldom the code. Keeping those apart
+costs little and helps the tool's own tests now. A rewrite made early is work done twice if the
+decision goes the other way.
 
 ## Facts
 
