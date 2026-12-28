@@ -43,7 +43,8 @@ status wording `usability-review`'s; loading and failed states `interface-patter
 9. **Show the time,** hours and minutes, with its zone where readers or data span zones. A
    stopped clock shows a stopped page; an age shown by the same frozen script can't.
 10. **Refresh in place:** fetch and update the values, keep the last good ones, marked, when a
-    fetch fails, and reload the page only on a schedule, after the server answers.
+    fetch fails. Reload the page, once the server answers, on a schedule and whenever its version
+    changes: new values alone leave old styles and scripts after an upgrade.
 11. **Come back after a reboot or power cut with nobody there:** firmware set to power on after
     power loss, the TV to wake on its input, a kiosk account signed in by the OS, the browser in
     kiosk mode (below), and a scheduled restart (fact `wall-chromeos-kiosk`). The board reads with

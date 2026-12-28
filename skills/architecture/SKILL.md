@@ -1,6 +1,6 @@
 ---
 name: architecture
-description: "Layout, design and APIs: where files go, monorepos, boundaries, decision records, C4, plans, refactoring, legacy systems; REST, GraphQL, gRPC, versioning, OAuth. Read before designing or reorganizing code or an API, and for any question on one."
+description: "Layout, design and APIs: where files go, monorepos, tools sharing data, boundaries, decision records, C4, plans, refactoring, legacy systems; REST, gRPC, OAuth. Read before designing or reorganizing code or an API, and for any question on one."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-28"
@@ -12,7 +12,8 @@ metadata:
 
 How a codebase is arranged so the next person can find things and change them: its layout,
 where each kind of file goes, when to split or merge repositories, the APIs its parts and other
-programs call, and its design: boundaries, decisions, diagrams, plans and refactoring. The
+programs call, its design (boundaries, decisions, diagrams, plans and refactoring), and how several
+programs of one organization fit together. The
 standard rules on a repository's root files and layouts by project shape (*Project shapes and
 layout*); this skill cites it and covers the choices it leaves. What a legacy
 language does is `coding`'s `legacy-languages`.
@@ -36,6 +37,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`api-patterns`](references/api-patterns.md) | Designing or reviewing an API: resource names, idempotency and QUERY, status codes, pagination, versioning, long-running operations, ETags, rate limits, webhooks, OpenAPI, AsyncAPI, GraphQL, gRPC, OAuth and JWTs, and changing a contract two programs share |
 | [`architecture-and-design`](references/architecture-and-design.md) | Choosing an architecture, a modular monolith or services, module boundaries and checks that enforce them, decision records, C4, arc42 and diagrams as code, planning work for an AI agent, contract tests, expand and contract, and refactoring |
 | [`legacy-modernization`](references/legacy-modernization.md) | Old code nobody understands: tests that pin what it does, retire, keep, wrap, upgrade or rewrite, the strangler fig, running old and new side by side, cutting over and rolling back, and judging a tool or model that translates code |
+| [`tool-families`](references/tool-families.md) | Several programs of one organization: a map of who owns which data, one tool reading another's, the same list typed twice, one look and one date form across them, whether to make a shared repository, what to check before starting a new tool, and lining up the ones that exist |
 
 ## When something here is wrong
 

@@ -1,0 +1,37 @@
+[
+  {
+    "query": "We've built four little internal web apps over the year and they each have their own holiday list, their own colors and their own date format. How do we get them working as one set?",
+    "should_trigger": true
+  },
+  {
+    "query": "Two of our in-house tools need the same capacity numbers. Should one read the other's database, or do we make a shared one?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is it worth making a separate repo for our scheduling rules so every tool can call it instead of rebuilding them?",
+    "should_trigger": true
+  },
+  {
+    "query": "I'm about to start another small tool for the shop. What should I check first so I don't redo something we already have?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I make one page that shows which of our programs owns which data and who reads it?",
+    "should_trigger": true
+  },
+  {
+    "query": "We have three TypeScript packages in three repos and every change needs a PR in all of them. Should we combine them?",
+    "should_trigger": false,
+    "note": "repo-structure"
+  },
+  {
+    "query": "What status code should our API return when a record already exists?",
+    "should_trigger": false,
+    "note": "api-patterns"
+  },
+  {
+    "query": "Pick an accessible color palette for our dashboard.",
+    "should_trigger": false,
+    "note": "visual-design"
+  }
+]

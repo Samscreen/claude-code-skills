@@ -1,6 +1,6 @@
 # Dependency map
 
-What `claude-code-skills` 0.1.92 is built from, runs on and relies on: the
+What `claude-code-skills` 0.1.93 is built from, runs on and relies on: the
 plugins it ships, the languages it's written in, its runtimes and tools, every package
 at its exact version, the GitHub Actions it pins, the services it uses, and the sources
 its skills' facts cite.
@@ -16,33 +16,33 @@ freshness run and the release workflow both run it.
 
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
-| `standards` | 0.1.92 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.53.1 |
-| `engineering` | 0.1.92 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-28 |
-| `engineering` | 0.1.92 | Apache-2.0 | `architecture` | reviewed 2026-12-28 |
-| `engineering` | 0.1.92 | Apache-2.0 | `business-apps` | reviewed 2026-12-28 |
-| `engineering` | 0.1.92 | Apache-2.0 | `coding` | reviewed 2026-12-28 |
-| `engineering` | 0.1.92 | Apache-2.0 | `performance` | reviewed 2026-12-28 |
-| `engineering` | 0.1.92 | Apache-2.0 | `data` | reviewed 2026-12-28 |
-| `engineering` | 0.1.92 | Apache-2.0 | `git-workflows` | reviewed 2026-12-28 |
-| `engineering` | 0.1.92 | Apache-2.0 | `house-style` | reviewed 2026-12-28 |
-| `engineering` | 0.1.92 | Apache-2.0 | `human-factors` | reviewed 2026-12-28 |
-| `engineering` | 0.1.92 | Apache-2.0 | `manufacturing` | reviewed 2026-12-28 |
-| `engineering` | 0.1.92 | Apache-2.0 | `operations` | reviewed 2026-12-28 |
-| `engineering` | 0.1.92 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-28 |
-| `engineering` | 0.1.92 | Apache-2.0 | `research-and-decisions` | reviewed 2026-12-28 |
-| `engineering` | 0.1.92 | Apache-2.0 | `security` | reviewed 2026-12-28 |
-| `engineering` | 0.1.92 | Apache-2.0 | `testing` | reviewed 2026-12-28 |
-| `engineering` | 0.1.92 | Apache-2.0 | `user-experience` | reviewed 2026-12-28 |
-| `engineering` | 0.1.92 | Apache-2.0 | `visual-design` | reviewed 2026-12-28 |
-| `personal` | 0.1.92 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
-| `personal` | 0.1.92 | Apache-2.0 | `optical-discs` | reviewed 2026-12-28 |
+| `standards` | 0.1.93 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.53.1 |
+| `engineering` | 0.1.93 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-28 |
+| `engineering` | 0.1.93 | Apache-2.0 | `architecture` | reviewed 2026-12-28 |
+| `engineering` | 0.1.93 | Apache-2.0 | `business-apps` | reviewed 2026-12-28 |
+| `engineering` | 0.1.93 | Apache-2.0 | `coding` | reviewed 2026-12-28 |
+| `engineering` | 0.1.93 | Apache-2.0 | `performance` | reviewed 2026-12-28 |
+| `engineering` | 0.1.93 | Apache-2.0 | `data` | reviewed 2026-12-28 |
+| `engineering` | 0.1.93 | Apache-2.0 | `git-workflows` | reviewed 2026-12-28 |
+| `engineering` | 0.1.93 | Apache-2.0 | `house-style` | reviewed 2026-12-28 |
+| `engineering` | 0.1.93 | Apache-2.0 | `human-factors` | reviewed 2026-12-28 |
+| `engineering` | 0.1.93 | Apache-2.0 | `manufacturing` | reviewed 2026-12-28 |
+| `engineering` | 0.1.93 | Apache-2.0 | `operations` | reviewed 2026-12-28 |
+| `engineering` | 0.1.93 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-28 |
+| `engineering` | 0.1.93 | Apache-2.0 | `research-and-decisions` | reviewed 2026-12-28 |
+| `engineering` | 0.1.93 | Apache-2.0 | `security` | reviewed 2026-12-28 |
+| `engineering` | 0.1.93 | Apache-2.0 | `testing` | reviewed 2026-12-28 |
+| `engineering` | 0.1.93 | Apache-2.0 | `user-experience` | reviewed 2026-12-28 |
+| `engineering` | 0.1.93 | Apache-2.0 | `visual-design` | reviewed 2026-12-28 |
+| `personal` | 0.1.93 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
+| `personal` | 0.1.93 | Apache-2.0 | `optical-discs` | reviewed 2026-12-28 |
 
 ## Languages
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 533 |
-| JSON | 233 |
+| Markdown | 534 |
+| JSON | 234 |
 | Python | 78 |
 | YAML | 26 |
 | Shell | 4 |
@@ -194,11 +194,13 @@ again.
 | `agent-engineering` | www.ncsc.gov.uk | 1 |
 | `agent-engineering` | www.trychroma.com | 1 |
 | `architecture` | learn.microsoft.com | 10 |
+| `architecture` | martinfowler.com | 9 |
 | `architecture` | raw.githubusercontent.com | 9 |
-| `architecture` | martinfowler.com | 6 |
 | `architecture` | www.rfc-editor.org | 6 |
 | `architecture` | datatracker.ietf.org | 4 |
 | `architecture` | arxiv.org | 3 |
+| `architecture` | backstage.io | 2 |
+| `architecture` | dora.dev | 2 |
 | `architecture` | git-scm.com | 2 |
 | `architecture` | go.dev | 2 |
 | `architecture` | pypi.org | 2 |
@@ -214,9 +216,9 @@ again.
 | `architecture` | code.claude.com | 1 |
 | `architecture` | discovery.ucl.ac.uk | 1 |
 | `architecture` | doc.rust-lang.org | 1 |
+| `architecture` | docs.github.com | 1 |
 | `architecture` | docs.npmjs.com | 1 |
 | `architecture` | docs.pact.io | 1 |
-| `architecture` | dora.dev | 1 |
 | `architecture` | evolutionaryarchitecture.com | 1 |
 | `architecture` | github.com | 1 |
 | `architecture` | google.aip.dev | 1 |
@@ -232,17 +234,21 @@ again.
 | `architecture` | packaging.python.org | 1 |
 | `architecture` | pages.cs.wisc.edu | 1 |
 | `architecture` | peps.python.org | 1 |
+| `architecture` | pip.pypa.io | 1 |
 | `architecture` | pkg.go.dev | 1 |
 | `architecture` | pnpm.io | 1 |
 | `architecture` | protobuf.dev | 1 |
 | `architecture` | redocly.com | 1 |
+| `architecture` | sandimetz.com | 1 |
 | `architecture` | shopify.engineering | 1 |
 | `architecture` | spec.graphql.org | 1 |
 | `architecture` | spec.openapis.org | 1 |
+| `architecture` | teamtopologies.com | 1 |
 | `architecture` | www.anthropic.com | 1 |
 | `architecture` | www.archunit.org | 1 |
 | `architecture` | www.asyncapi.com | 1 |
 | `architecture` | www.cognitect.com | 1 |
+| `architecture` | www.designtokens.org | 1 |
 | `architecture` | www.domainlanguage.com | 1 |
 | `architecture` | www.fca.org.uk | 1 |
 | `architecture` | www.joelonsoftware.com | 1 |

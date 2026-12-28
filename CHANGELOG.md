@@ -6,6 +6,15 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.93] - 2026-12-28
+
+### Added
+
+- `architecture`: `tool-families`, for an organization with several programs of its own. It covers a map of which one owns which fact,
+  one tool reading another's data, one look and one date form across them, when a shared repository is worth making, six questions
+  before starting a new tool, and lining up the ones that exist.
+- `user-experience`: a wall display reloads itself when the program behind it has been upgraded, not only on a schedule.
+
 ## [0.1.92] - 2026-12-28
 
 ### Added
