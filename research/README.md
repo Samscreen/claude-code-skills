@@ -2,9 +2,22 @@
 
 The facts the skills rest on, with their sources.
 
-- `prompts/`: one prompt per research run. The owner pastes a prompt into a claude.ai chat with
+- `prompts/`: one prompt per research run, except the few its README names. The owner pastes a prompt into a claude.ai chat with
   Research turned on and saves the report the chat produces.
-- `runs/`: dated results, `<date>-<run>.md`, each with a verification table on top.
+- `runs/`: dated results, `<date>-<run>.md`, each with a verification table on top, and the data
+  files that came with some (`.jsonl`, `.csv`).
+
+How a question becomes a rule an AI reads:
+
+```mermaid
+flowchart LR
+    gap["A gap, or a question a live repository raised"] --> prompt["A prompt in prompts/"]
+    prompt --> run["The owner runs it in a chat with Research"]
+    run --> read["A session opens each cited source"]
+    read -->|"the quote is there"| fact["A fact row in the module"]
+    read -->|"it says otherwise, or can't be opened"| kept["Recorded in the run's table, and kept out"]
+    read --> filed["The report, filed in runs/ unedited"]
+```
 
 ## Taking in a result
 

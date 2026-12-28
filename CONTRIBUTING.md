@@ -8,9 +8,9 @@ try them, how to report a problem, and how to send a change.
 
 ## What's here
 
-- **Skills** for Claude and other AI tools, shipped as three plugins and a ZIP file. A skill is a
-  set of instructions the AI loads when a request matches what it's for. The README's
-  [skill table](README.md#skills) lists each one and what it covers.
+- **Skills** for Claude and other AI tools, shipped as three plugins, one ZIP file of every
+  skill and one for each. A skill is a set of instructions the AI loads when a request matches what
+  it's for. The README's [skill table](README.md#skills) lists each one and what it covers.
 - **`skillcheck`**, the Python tool that checks the skills, the catalog and the records.
 - **Research:** the prompts, and the dated results the skills' facts come from.
 - **The plan,** in [ROADMAP.md](ROADMAP.md): every skill and module, shipped or planned.
@@ -38,7 +38,7 @@ try them, how to report a problem, and how to send a change.
 - **They assume GitHub and GitHub Actions.** Other forges have the same ideas under other names,
   which the skills don't spell out.
 - **Some planned modules don't exist yet.** [ROADMAP.md](ROADMAP.md) marks each one `planned`,
-  such as `linux-app-shipping`. Until one ships, the AI answers those requests without it.
+  such as `python-web-apps`. Until one ships, the AI answers those requests without it.
 - **On claude.ai, commands run in Claude's own sandbox, never on your computer.** A skill gives you
   the ones to run there yourself. Custom skills need code execution turned on in the account's
   settings.
@@ -51,7 +51,7 @@ The shipped skills are ready for real work. Use them the way you'd work anyway, 
 goes wrong.
 
 1. Install the plugins, as the README's [Install](README.md#install) section says, in Claude
-   Code, on claude.ai, or both.
+   Code, on claude.ai or in another AI tool.
 2. Use them on your own repositories, code and writing. Ask the way you normally would: "audit
    this repository", "why is my required check stuck", "review this C# for security" or "tidy
    this README" each load the skill that covers it.
@@ -80,8 +80,8 @@ Please don't open a public issue for one.
 ### Set up
 
 1. Fork the repository, and clone your fork.
-2. Install what the README's [Development](README.md#development) section lists, and run its
-   commands once, to see them pass before you change anything.
+2. Install what [Development](#development) lists, and run its commands once, to see them pass
+   before you change anything.
 3. Make a branch named `<kind>/<topic>`, such as `fix/gitignore-example`.
 
 ### Make the change
@@ -98,10 +98,11 @@ Please don't open a public issue for one.
 
 ### What CI checks
 
-CI runs the commands in the README's [Development](README.md#development) section: the tests at
-100% coverage with none missing, `ruff`, `skillcheck`, the prose check, the dependency map and
-Claude Code's catalog validator. Run them before you push. It also checks that each commit
-subject reads "area: summary", such as `git-workflows: fix the hook example`.
+CI runs the commands in [Development](#development): the tests at 100% coverage with none missing,
+`ruff`, `skillcheck`, every example, the dependency map, the prose check and Claude Code's catalog
+validator. Run them before you push. It also scans for secrets with gitleaks, checks that each
+commit subject reads "area: summary", such as `git-workflows: fix the hook example`, and fails
+while the pull request is on hold. GitHub's own CodeQL scan runs beside it.
 
 ### What nothing checks, so please keep to it
 
@@ -128,6 +129,77 @@ with a merge commit, the only method allowed, so your commits keep their IDs.
 session follows the same rules you do. Ask it to run the checks above before it pushes, and read
 its diff before you open the pull request. `.claude/settings.json` turns off the plugins' copies
 of this repository's own skills, so a session works on the files here, not on an installed copy.
+
+## Development
+
+You need [uv](https://docs.astral.sh/uv/) 0.14.0 or later, the version CI pins in
+`.github/workflows/ci.yml`. It installs the Python version named in `.python-version`. You also
+need Node.js, to run Claude Code's own catalog validator.
+
+```sh
+uv sync --locked
+uv run pytest
+uv run ruff check
+uv run ruff format --check
+uv run skillcheck .
+uv run skillcheck --project
+uv run skillcheck --examples   # needs pwsh and clang
+uv run skillcheck --bom-check
+npm ci
+npx --no-install claude plugin validate --strict .
+```
+
+The prose check runs [Vale](https://vale.sh) with the house-style skill's own style, from its
+source here. Install Vale at the version `.github/workflows/prose.yml` names, then:
+
+```sh
+vale sync
+git ls-files -z '*.md' | xargs -0 vale
+```
+
+Each skill's dated facts carry their source and a date to check them again by.
+`uv run skillcheck --due` lists the facts that are due, and `uv run skillcheck --verify` looks
+for each quote at its source, over the network. The Freshness workflow runs both every Monday,
+with the dependency map's check below, and keeps one issue open while anything is due.
+
+Dependencies are kept on their newest release. `uv run skillcheck --outdated` names each one that
+has fallen behind, measured against its registry: the packages in the lockfiles, the GitHub Actions,
+the tool and runtime versions the workflows name, `.python-version`, and the ranges in
+`pyproject.toml`. A release counts once it has been out three days, the wait Dependabot also keeps.
+The Freshness workflow runs it every Monday too, in an issue of its own. Give it another
+repository's path to check that one.
+
+[docs/dependencies.md](docs/dependencies.md) maps what the repository is built from, runs on
+and relies on: its languages, runtimes, tools, packages at their exact versions, GitHub Actions,
+services, and the sources its facts cite. [bom.json](bom.json) holds the same map in CycloneDX
+1.7, for other tools to read. `uv run skillcheck --bom` writes both, and
+`uv run skillcheck --bom-check` names one that no longer matches. CI runs that check on every
+pull request, so a Dependabot update fails it until a session regenerates the map in its branch.
+The Freshness and Release workflows run it too.
+
+Parity runs check how the skill behaves on sample repositories, before and after a change.
+[docs/testing-the-skill.md](docs/testing-the-skill.md) says how to run one.
+
+## Releasing
+
+1. In the pull request, set the new version in every catalog entry, and add its section to
+   `CHANGELOG.md`. Its merge is what reaches Claude Code plugin installs, which take `main` once
+   the version changes; the release that follows reaches cloud sessions with the hook. Record the
+   release in `docs/decisions.md`, and run `uv run skillcheck --bom` last: a stale dependency map
+   stops the release.
+2. Before the release, a session runs mutation testing on `src/skillcheck/core/`, as the owner
+   decided on 2026-11-16, unless nothing there has changed since the last run. Each mutant that
+   survives gets a test that kills it, or a line in `docs/decisions.md` saying why it changes
+   nothing that matters. That run's entry says how it was set up, for the next one.
+3. Once the pull request merges and CI passes on `main`, run the Release workflow from the
+   Actions tab, with the version and the merge commit's full SHA.
+4. Check the tag, the release page, and `gh attestation verify` on one of its files. Then move
+   the private companion's pins to the release: the organization's claude.ai marketplace gets
+   nothing until that merges.
+5. After each release of the standard, and at least every three months, a session re-checks
+   this repository against the standard, with the newest release's kickstart file, and sends
+   the owner its report (the owner, 2026-11-16). What it raises waits for the owner's
+   answers, as in any other run, and the release doesn't wait for it.
 
 ## License
 

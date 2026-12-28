@@ -53,6 +53,9 @@ If a skill in this repository gives wrong or harmful instructions, take it out o
 
      If the plugin itself was removed, ask them to run
      `claude plugin uninstall <plugin>@claude-code-skills` instead.
+   - **Other AI tools:** a copy in `~/.agents/skills` doesn't update itself. Ask users to delete
+     the withdrawn skill's folder there, then unpack the new release's `skills.zip`, or run
+     `gh skill update --all` where they installed with `gh`.
    - **Committed copies:** each repository with a copy in `.claude/skills/` removes or replaces
      it.
 4. **If it was a security problem,** publish a security advisory from the Security tab, naming

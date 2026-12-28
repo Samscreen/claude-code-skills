@@ -8,7 +8,7 @@ Run before claiming any task complete. Answer from output, not from memory.
 - [ ] The collection count matches or exceeds the baseline in `.test-baseline`.
 - [ ] No test was skipped that was not skipped before.
 - [ ] `uv run skillcheck .` exited zero, and its summary names the number of skills I expected.
-      So did `--project`, `--bom-check` and `--examples`, which needs `pwsh`.
+      So did `--project`, `--bom-check` and `--examples`, which needs `pwsh` and `clang`.
 - [ ] After `npm ci`, `npx --no-install claude plugin validate --strict .` exited zero.
 
 ## Did it test the change

@@ -152,8 +152,9 @@ Workflows may end in `.yml` or `.yaml`, so every search covers both.
   was copied from it. Where it advised against a lesson here, such as squash-merging feature
   branches, bulk-deleting merged branches, `--no-verify` or a status section in `CLAUDE.md`,
   the advice was dropped.
-- Research runs R08 and R08b (Git, GitHub, CI/CD), R05 (versioning, releases) and R21 (dependencies and
-  versions), filed in this skill's repository. They were leads until each claim was checked.
+- Research runs R08 and R08b (Git, GitHub, CI/CD), R05 (versioning, releases), R21, R21b and R24
+  (dependencies and versions), R30b and R30c (from a reported problem to its fix) and R66 (keeping
+  a fork), filed in this skill's repository. They were leads until each claim was checked.
 - A cold review by a second reader on 2026-09-30, and the split into modules on 2026-10-16,
   recorded in this skill's repository.
 

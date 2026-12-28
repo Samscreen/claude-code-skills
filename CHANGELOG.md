@@ -6,6 +6,21 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.87] - 2026-12-28
+
+### Changed
+
+- The README is shorter and says how the skills work before it lists them. Skills are grouped by the kind of work, two diagrams show
+  how a request finds its module and how a fact stays true, and a table sends each question to the file that answers it.
+- Every way to install and update the skills is on one page, `docs/installing.md`, with what reaches each copy and when.
+- `ROADMAP.md` opens with what's left and what each piece waits for: 13 research prompts, each beside the module it unlocks.
+- `CONTRIBUTING.md` holds the development commands and the steps of a release.
+
+### Fixed
+
+- Documents that had fallen behind: which old skills were deleted, when a change can be tried on claude.ai, finished work still listed
+  as open, and wording that named Claude Code where any AI tool applies.
+
 ## [0.1.86] - 2026-12-28
 
 ### Added

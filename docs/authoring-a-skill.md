@@ -101,9 +101,10 @@ and dependencies. A second version of a published rule drifts from the first.
    claude.ai's sync of this repository as a personal marketplace reads `main`, so merging ships a
    skill there (the owner, 2026-10-26); the organization's catalog is pinned, and takes it when the
    private companion's pin moves.
-   Before the merge, `uv run skillcheck --triggers` checks the routing in Claude Code. Right
-   after it, the owner tries requests on claude.ai, each in a new chat, and a miss is fixed or
-   the merge reverted at once. The session gives the owner the requests to try: for each
+   Before the merge, `uv run skillcheck --triggers` checks the routing in Claude Code. Once
+   the private companion's pins have moved to the release and its marketplace shows the new commit
+   synced, the owner tries requests on claude.ai, each in a new chat, and a miss is fixed or
+   the pins moved back at once. The session gives the owner the requests to try: for each
    changed module, a request worded as a person would ask, the skill and module it should
    reach, and what a pass looks like, plus one near miss it shouldn't take.
    `uv run skillcheck --tries <module>` writes the list from the module's trigger tests, and
@@ -118,14 +119,14 @@ and dependencies. A second version of a published rule drifts from the first.
    only their names, so the name says what the skill is for. `skillcheck` enforces the cap, and
    holds the whole listing to room for 20 skills: coverage grows by modules.
 7. **Shape.** A skill is a router and its modules.
-   - **`SKILL.md`,** under 500 lines: the situations it loads for, what applies to every module,
-     and a section headed `Modules` with a table, `Module | Read it for`, one row per module,
-     each starting with a link to `references/<module>.md`. It ends with the section every
-     skill shares, `When something here is wrong`, which tells the model to say in a sentence
-     whether a problem a person raises is the skill's fault, and to draft a full report when it
-     is. The text lives once, in `src/skillcheck/core/reporting.py`; `--new` writes it. It
-     reports to the catalog's issues page, or, where the catalog's `owner` names an email
-     address, by email to it: a company catalog's readers often can't open its issues.
+   - **`SKILL.md`,** under 500 lines and 20,000 characters: the situations it loads for, what
+     applies to every module, and a section headed `Modules` with a table, `Module | Read it for`,
+     one row per module, each starting with a link to `references/<module>.md`. It ends with the
+     section every skill shares, `When something here is wrong`, which tells the model to say in a
+     sentence whether a problem a person raises is the skill's fault, and to draft a full report
+     when it is. The text lives once, in `src/skillcheck/core/reporting.py`; `--new` writes it. It
+     reports to the catalog's issues page, or, where the catalog's `owner` names an email address,
+     by email to it: a company catalog's readers often can't open its issues.
    - **A module,** `references/<module>.md`, stands alone, and holds every part of its story
      under these headings, so it can move to another skill whole: `Rules`, `Mistakes`, `Audit`
      (each check, what to look for, its severity in the standard's status words, and the fix),
@@ -145,7 +146,8 @@ and dependencies. A second version of a published rule drifts from the first.
 
    `skillcheck` checks the headings, the limit and the one home, and that no section is empty; a
    reviewer checks the rest. Every skill is made of modules except the
-   standard's, which keeps the standard in one versioned file.
+   standard's, which keeps the standard in one versioned file beside its reference files, and has
+   one module, `keeping-current`.
 8. **Every link resolves and every example works.** Each code example compiles, lints or runs
    under its language's own tools: `uv run skillcheck --examples`, which CI runs, covers the
    languages its docstring lists, and the author runs any other by hand. A block that's
