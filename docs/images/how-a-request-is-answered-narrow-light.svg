@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" role="img" aria-labelledby="t d">
+  <title id="t">How a request reaches the right module</title>
+  <desc id="d">You ask why a page takes four seconds to load. Your AI tool opens the performance skill and its web-speed module. You get a target of 2.5 seconds, with its source.</desc>
+  <style>
+    :root { --card: #ffffff; --line: #c9d1d9; --ink: #1f2328; --soft: #59636e; --accent: #0f766e; --key: #0f766e; --on: #ffffff; }
+    text { font-family: -apple-system, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .card { fill: var(--card); stroke: var(--line); stroke-width: 1.5; }
+    .key { fill: var(--key); }
+    .step { fill: var(--accent); font-size: 14px; font-weight: 700; letter-spacing: 1.2px; }
+    .big { fill: var(--ink); font-size: 21px; font-weight: 600; }
+    .body { fill: var(--ink); font-size: 18px; }
+    .soft { fill: var(--soft); font-size: 15.5px; }
+    .code { font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace; font-size: 18px; font-weight: 600; }
+    .on { fill: var(--on); }
+    .arrow { stroke: var(--accent); stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <rect class="card" x="1" y="1" width="358" height="150" rx="14"/>
+  <text class="step" x="22" y="34">1  YOU ASK</text>
+  <text class="big" x="22" y="72">“This page takes four</text>
+  <text class="big" x="22" y="100">seconds to load. Why?”</text>
+  <text class="soft" x="22" y="132">In your own words.</text>
+  <path class="arrow" d="M180 160v22m-9 -9l9 9l9 -9"/>
+  <rect class="card" x="1" y="193" width="358" height="216" rx="14"/>
+  <text class="step" x="22" y="226">2  YOUR AI TOOL READS</text>
+  <text class="soft" x="22" y="256">one skill</text>
+  <rect class="key" x="22" y="266" width="316" height="36" rx="8"/>
+  <text class="code on" x="36" y="290">performance</text>
+  <text class="soft" x="22" y="328">and the module that answers</text>
+  <rect class="key" x="22" y="338" width="316" height="36" rx="8"/>
+  <text class="code on" x="36" y="362">web-speed</text>
+  <text class="soft" x="22" y="397">Everything else stays closed.</text>
+  <path class="arrow" d="M180 418v22m-9 -9l9 9l9 -9"/>
+  <rect class="card" x="1" y="451" width="358" height="188" rx="14"/>
+  <text class="step" x="22" y="484">3  YOU GET</text>
+  <text class="big" x="22" y="518">Measure, then fix</text>
+  <text class="body" x="22" y="548">The main content should show within</text>
+  <text class="body" x="22" y="573">2.5 seconds for three visits in four.</text>
+  <text class="soft" x="22" y="604">Source: web.dev, quoted, dated, and</text>
+  <text class="soft" x="22" y="625">checked again on a set day.</text>
+</svg>

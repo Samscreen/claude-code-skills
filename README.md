@@ -1,45 +1,33 @@
 # claude-code-skills
 
-This repository teaches AI coding tools how to do a piece of work well: write code, review it, run
-a small company's IT, weld plate, plan a schedule, or set up a repository from nothing. Each
-subject is a module of rules, the reason for each rule, and dated facts that name their source.
-They work in Claude, Codex, Copilot, Gemini CLI, Cursor and
-[other AI tools](docs/installing.md#other-ai-tools), on Windows 11 and Linux, at home and at work.
+**Working knowledge for AI coding tools: tested, sourced and kept current.**
 
-It's the owner's master reference, and anyone may use, test or improve it.
+[![Checks](https://img.shields.io/github/actions/workflow/status/Samscreen/claude-code-skills/ci.yml?branch=main&label=checks)](https://github.com/Samscreen/claude-code-skills/actions/workflows/ci.yml?query=branch%3Amain)
+[![Weekly fact check](https://img.shields.io/github/actions/workflow/status/Samscreen/claude-code-skills/freshness.yml?branch=main&label=weekly%20fact%20check)](https://github.com/Samscreen/claude-code-skills/actions/workflows/freshness.yml)
+[![Latest release](https://img.shields.io/github/v/release/Samscreen/claude-code-skills?label=release&color=blue)](https://github.com/Samscreen/claude-code-skills/releases/latest)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 
-**On this page:** [How it works](#how-it-works) · [Install](#install) · [Usage](#usage) ·
-[Skills](#skills) · [What comes next](#what-comes-next) · [Where to look](#where-to-look) ·
-[Development](#development) · [Operations](#operations) · [Security](#security) ·
-[License](#license)
+AI tools are quick, and confident even when they're wrong or out of date. These skills give them
+what an experienced colleague would: the rule, the reason for it, when to do something else, and
+the source to check it against. They cover building software, running a small company's IT, and
+fabricating metal.
 
-## How it works
+They're written for Claude, Codex, Copilot, Gemini CLI, Cursor and
+[other AI tools](docs/installing.md#other-ai-tools), on Windows 11 and Linux.
+[Samscreen, Inc.](https://www.samscreen.com), which makes screening media for the construction
+aggregates industry, builds them for its own work and shares them here.
 
-You ask the way you always do. Your AI tool sees one short description of each skill, opens the
-skill that fits, and reads the module that answers. The rest stays unread, so a large collection
-doesn't fill the AI's memory.
+<p>
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/images/how-a-request-is-answered-narrow-dark.svg">
+    <source media="(max-width: 600px)" srcset="docs/images/how-a-request-is-answered-narrow-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/how-a-request-is-answered-dark.svg">
+    <img alt="You ask why a page takes four seconds to load. Your AI tool opens the performance skill and reads its web-speed module, and nothing else. You get an answer with a target, 2.5 seconds, and its source." src="docs/images/how-a-request-is-answered-light.svg">
+  </picture>
+</p>
 
-```mermaid
-flowchart LR
-    ask["You ask: why is this page slow?"] --> list["Your AI tool compares it with each skill's description"]
-    list --> skill["It opens one skill: performance"]
-    skill --> table["The skill's table names the module to read"]
-    table --> module["It reads that module: rules, reasons and sourced facts"]
-    module --> answer["It answers, or does the work"]
-```
-
-Facts go stale, so each one is checked at its source before it goes in, and again by a set date:
-
-```mermaid
-flowchart LR
-    prompt["Research, or a reader's report"] --> check{"Does the source say it?"}
-    check -->|"yes"| fact["A fact in a module: source, quote, date checked, date to check again"]
-    check -->|"no"| out["Corrected, or left out"]
-    fact --> weekly{"Each Monday: is it due, and is the quote still there?"}
-    weekly -->|"it holds"| fact
-    weekly -->|"due or gone"| issue["An issue opens"]
-    issue --> check
-```
+[Install](#install) · [Usage](#usage) · [Why trust them](#why-trust-them) · [Skills](#skills) ·
+[What comes next](#what-comes-next) · [Where to look](#where-to-look) · [Contributing](#development)
 
 ## Install
 
@@ -74,81 +62,119 @@ Once they're installed, ask the way you normally would. Some requests that load 
 | "What preheat do I need to weld 1/2 inch AR400 to A36?" | `manufacturing` |
 | "Is this vendor's claim true?" | `research-and-decisions` |
 
-If an answer is wrong, say so in the same chat: every skill says how it should check itself
-and draft a report for you.
+If an answer is wrong, say so in the same chat. Every skill tells the AI to check itself and to
+draft a report for you to send.
 
-**To set up or audit a repository,** attach the latest release's
-[`KICKSTART.md`](https://github.com/Samscreen/claude-code-skills/releases/latest/download/KICKSTART.md)
-to a Claude Code session in that repository, or another coding agent's, with no message. It reads
-the repository, asks only what it can't find out, and stops twice for answers before it changes
-anything. It also reads the repository's GitHub settings, and lists each one to change with where
-it is. The same release's `ruleset-default-branch.json` and `ruleset-release-tags.json` import
+### Set up or audit a repository
+
+1. Download the latest release's
+   [`KICKSTART.md`](https://github.com/Samscreen/claude-code-skills/releases/latest/download/KICKSTART.md),
+   the whole standard in one file.
+2. Attach it to an AI coding session in that repository, with no message.
+3. Answer its questions. It asks only what it can't find out, and stops twice before it changes
+   anything.
+
+It also reads the repository's GitHub settings and lists each one to change, with where it is. Two
+rulesets in the same release, `ruleset-default-branch.json` and `ruleset-release-tags.json`, import
 under Settings, Rules, Rulesets, from the New ruleset menu.
 
-**To check a repository's prose** against the house style, follow the house-style skill's
-[`prose-check` module](skills/house-style/references/prose-check.md).
+### Check your own prose
+
+Follow the house-style skill's [`prose-check` module](skills/house-style/references/prose-check.md).
+
+## Why trust them
+
+Don't take our word for it. Each promise here has somewhere to check it:
+
+| What we do | See it for yourself |
+|---|---|
+| **Name the source.** A fact that can change carries its source, a quote and the date it was checked | [A module's facts](skills/performance/references/web-speed.md#facts) |
+| **Check again.** Every Monday a job looks for each quote at its source and for facts now due, and opens an issue | [The weekly check](.github/workflows/freshness.yml) |
+| **Give reasons.** Each rule says why, what it costs and when to choose differently | [A module's reasons](skills/performance/references/web-speed.md#why) |
+| **Test it.** Code examples run, and each module is tried with real requests, near misses included | [The review a skill must pass](docs/authoring-a-skill.md) |
+| **Sign it.** Each release carries checksums, a signed attestation and a list of what it's built from | [The latest release](https://github.com/Samscreen/claude-code-skills/releases/latest) |
+| **Say what we got wrong.** Corrections are listed with the release that made them | [The changelog](CHANGELOG.md) |
+
+**The limits:** they've been tried most in Claude Code. Other tools read the same files but have been
+tried less, and much of the Windows advice rests on Microsoft's documentation rather than on a run.
+A skill informs the work, and doesn't replace the engineer, the lawyer or the certified welder.
 
 ## Skills
 
-Find the kind of work you're doing. Each skill's page lists its modules and when to read each.
+Each skill opens with a table of its modules and when to read each. The first belongs to the
+`standards` plugin and the last two to `personal`; the rest are in `engineering`.
 
 ### Set up a repository and work with AI agents
 
-| Skill | Plugin | What it helps with |
-|---|---|---|
-| [`project-bootstrap-and-audit`](skills/project-bootstrap-and-audit/SKILL.md) | `standards` | Sets up a new repository, or audits an existing one, against the PROJECT-BOOTSTRAP-AND-AUDIT standard (v0.53.0), and stops twice for your answers. Also finds what's out of date and proposes the updates |
-| [`agent-engineering`](skills/agent-engineering/SKILL.md) | `engineering` | AI agents: context files, skills, hooks, prompt injection, agents that review each other, choosing a hosted or local model, and what AI costs |
-| [`git-workflows`](skills/git-workflows/SKILL.md) | `engineering` | Commits, branches, pull requests, conflicts, CI, hooks, leaked secrets, releases, versions, keeping a fork, and trying a change on a few people first |
+| Skill | What it helps with |
+|---|---|
+| [`project-bootstrap-and-audit`](skills/project-bootstrap-and-audit/SKILL.md) | Setting up a repository, auditing one, or finding what's out of date in it, against a written standard (v0.53.0) |
+| [`agent-engineering`](skills/agent-engineering/SKILL.md) | Building with AI agents: context files, skills, hooks, prompt injection, choosing a model, and what AI costs |
+| [`git-workflows`](skills/git-workflows/SKILL.md) | Commits, pull requests, conflicts, CI, leaked secrets, releases, versions and forks |
 
 ### Build software
 
-| Skill | Plugin | What it helps with |
-|---|---|---|
-| [`coding`](skills/coding/SKILL.md) | `engineering` | Writing, fixing and reviewing code: Python, TypeScript, HTML and CSS, C#, PowerShell, Bash, C, C++, Go, Rust, Java, Kotlin, PHP, Ruby, VBA and older languages, with errors, logging, settings, dates and languages, and shipping programs on Windows and Linux |
-| [`architecture`](skills/architecture/SKILL.md) | `engineering` | Where files go, designing systems and APIs, recording decisions, and moving off old systems a piece at a time |
-| [`data`](skills/data/SKILL.md) | `engineering` | SQL and databases, SQL Server first, a reporting copy of an ERP's data, and searching a company's documents |
-| [`security`](skills/security/SKILL.md) | `engineering` | Threat models, sign-in, cryptography, dependencies and the supply chain, privacy law, and software licenses |
-| [`testing`](skills/testing/SKILL.md) | `engineering` | Tests that can be trusted: strategy and data, proving a check can fail, flaky and screenshot tests, load tests, tests AI agents write, and runs on real hardware |
-| [`performance`](skills/performance/SKILL.md) | `engineering` | Making programs faster, smaller and lighter: finding the slow part, every core or one, memory, start-up, web pages, caches and benchmarks, and proof that fast code still gives the same answers |
+| Skill | What it helps with |
+|---|---|
+| [`coding`](skills/coding/SKILL.md) | Writing, fixing and reviewing code in Python, TypeScript, C#, PowerShell, Bash, C, C++, Go, Rust, Java and more, and shipping it on Windows and Linux |
+| [`architecture`](skills/architecture/SKILL.md) | Where files go, designing systems and APIs, recording decisions, and leaving old systems a piece at a time |
+| [`data`](skills/data/SKILL.md) | SQL and databases, a reporting copy of an ERP's data, and searching a company's documents |
+| [`security`](skills/security/SKILL.md) | Threat models, sign-in, cryptography, the supply chain, privacy law and software licenses |
+| [`testing`](skills/testing/SKILL.md) | Tests that can be trusted, proving a check can fail, and looking for a fixed bug's relatives |
+| [`performance`](skills/performance/SKILL.md) | Making programs faster, smaller and lighter, with proof that the answers haven't changed |
 
 ### Make it clear and usable
 
-| Skill | Plugin | What it helps with |
-|---|---|---|
-| [`user-experience`](skills/user-experience/SKILL.md) | `engineering` | How a program behaves for the person using it: layout, wording, forms, tables, shortcuts, settings, help, wall displays, crash reports and feedback |
-| [`visual-design`](skills/visual-design/SKILL.md) | `engineering` | How interfaces, charts and documents look: color, type, dark mode, which chart fits which data, and accessibility to WCAG 2.2 AA |
-| [`house-style`](skills/house-style/SKILL.md) | `engineering` | One plain style for prose, Markdown and documentation, with the tools that check it |
+| Skill | What it helps with |
+|---|---|
+| [`user-experience`](skills/user-experience/SKILL.md) | How a program behaves: layout, wording, forms, tables, settings, help, wall displays and feedback |
+| [`visual-design`](skills/visual-design/SKILL.md) | How it looks: color, type, dark mode, charts, and accessibility to WCAG 2.2 AA |
+| [`house-style`](skills/house-style/SKILL.md) | Plain, consistent writing for documents and READMEs such as this one, with the tools that check it |
 
 ### Run a company and its shop floor
 
-| Skill | Plugin | What it helps with |
-|---|---|---|
-| [`operations`](skills/operations/SKILL.md) | `engineering` | Running a small company's IT: Windows Server, Microsoft 365, email, payment fraud, backups, outages, phones, networks, data from shop machines, Linux beside Windows, containers, Kubernetes and the clouds |
-| [`business-apps`](skills/business-apps/SKILL.md) | `engineering` | Word, Excel, PDF, Google Sheets, Epicor Kinetic and SOLIDWORKS: files written by code, workbooks people build, macros, data loads and reports, and automating Microsoft 365 |
-| [`manufacturing`](skills/manufacturing/SKILL.md) | `engineering` | Metal fabrication: choosing plate, cutting, bending, welding, wire and screens, drawings and DXF files, bolts and finishes, quality, a glossary, and buying, guarding and maintaining machines |
-| [`optimization-and-scheduling`](skills/optimization-and-scheduling/SKILL.md) | `engineering` | Schedules, rosters and lead times by solver or simple rule, with people's overrides, and checks that don't trust the solver |
+| Skill | What it helps with |
+|---|---|
+| [`operations`](skills/operations/SKILL.md) | A small company's IT: Windows Server, Microsoft 365, email, payment fraud, backups, networks, phones, shop machines, Linux and the clouds |
+| [`business-apps`](skills/business-apps/SKILL.md) | Word, Excel, PDF, Google Sheets, Microsoft 365, Epicor Kinetic and SOLIDWORKS |
+| [`manufacturing`](skills/manufacturing/SKILL.md) | Metal fabrication: choosing plate, cutting, bending, welding, drawings, quality, and buying, guarding and maintaining machines |
+| [`optimization-and-scheduling`](skills/optimization-and-scheduling/SKILL.md) | Schedules, rosters and lead times by solver or simple rule, with room for people's judgment |
 
 ### Decide, and work with people
 
-| Skill | Plugin | What it helps with |
-|---|---|---|
-| [`research-and-decisions`](skills/research-and-decisions/SKILL.md) | `engineering` | Checking a report, quote or AI answer at its source, and choosing between options |
-| [`human-factors`](skills/human-factors/SKILL.md) | `engineering` | What a habit, workaround or double check is for, before a change removes it |
+| Skill | What it helps with |
+|---|---|
+| [`research-and-decisions`](skills/research-and-decisions/SKILL.md) | Checking a report, quote or AI answer at its source, and choosing between options |
+| [`human-factors`](skills/human-factors/SKILL.md) | What a habit, workaround or double check is for, before a change removes it |
 
 ### At home
 
-| Skill | Plugin | What it helps with |
-|---|---|---|
-| [`linux-gaming`](skills/linux-gaming/SKILL.md) | `personal` | Windows games on Linux: Proton, anti-cheat, Bazzite, handheld PCs and fixes for common problems |
-| [`optical-discs`](skills/optical-discs/SKILL.md) | `personal` | CDs, DVDs, Blu-rays and their drives, chiefly on Linux: ripping and proving it, rescuing, writing, and what a drive really does |
+| Skill | What it helps with |
+|---|---|
+| [`linux-gaming`](skills/linux-gaming/SKILL.md) | Windows games on Linux: Proton, anti-cheat, Bazzite and handheld PCs |
+| [`optical-discs`](skills/optical-discs/SKILL.md) | CDs, DVDs, Blu-rays and their drives: ripping and proving it, rescuing, and writing |
+
+## How a fact stays right
+
+Each one is checked at its source before it goes in, and again by a set date:
+
+```mermaid
+flowchart LR
+    prompt["Research, or a reader's report"] --> check{"Does the source say it?"}
+    check -->|"yes"| fact["A fact in a module: source, quote, date checked, date to check again"]
+    check -->|"no"| out["Corrected, or left out"]
+    fact --> weekly{"Each Monday: is it due, and is the quote still there?"}
+    weekly -->|"it holds"| fact
+    weekly -->|"due or gone"| issue["An issue opens"]
+    issue --> check
+```
 
 ## What comes next
 
-The next modules cover testing features that use AI, building MCP servers, small web and desktop
-programs in Python, taking in messy files, statistics from small samples, turning a spreadsheet
-into a tool, Linux PCs at work, work instructions, and stock planning. Each waits for its research
-to be run, so none has a date. [ROADMAP.md](ROADMAP.md#where-things-stand) says what each planned
-item is waiting for.
+Modules on testing features that use AI, building MCP servers, turning a spreadsheet into a tool,
+statistics from small samples, work instructions and stock planning, among others. Each waits for
+its research, so none has a date. [ROADMAP.md](ROADMAP.md#where-things-stand) says what every
+planned item is waiting for.
 
 ## Where to look
 
@@ -169,7 +195,7 @@ For a person or an AI agent with a question this page doesn't answer:
 
 ## Development
 
-You need [uv](https://docs.astral.sh/uv/) and Node.js. These run the main checks:
+Corrections and questions are welcome. To work on the skills you need [uv](https://docs.astral.sh/uv/) and Node.js. These run the main checks:
 
 ```sh
 uv sync --locked

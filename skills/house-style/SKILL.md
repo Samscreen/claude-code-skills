@@ -3,7 +3,7 @@ name: house-style
 description: "Prose and Markdown in one house style: the answer first, plain words, facts with sources, American spelling; ships a Vale style. Read it before writing a README, docs, records, changelogs, pull requests or reports, and before any question on style."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-28"
 ---
 
 # House style
@@ -83,6 +83,7 @@ as fact `vale-current`, and the fact's row is in whichever module holds it.
 | [`documentation`](references/documentation.md) | Docs beyond the README: the four kinds of page, reference generated from code, one place per fact, docs checked in CI, diagrams as text, docs sites, a citation file, and docs in the same pull request |
 | [`docs-for-people-and-agents`](references/docs-for-people-and-agents.md) | how long a page should be and splitting one, how much of a file each agent reads, `llms.txt`, where to break lines, and documentation an AI wrote: checking it, and projects' policies |
 | [`markdown-linting`](references/markdown-linting.md) | checking Markdown's structure by machine: markdownlint or rumdl, its configuration and CI job, which rule holds which house rule, broken links, and alerts such as `> [!NOTE]` and where they're drawn |
+| [`project-front-page`](references/project-front-page.md) | a README or other public page that has to represent a company or a person: its first screen, badges, pictures for light and dark, claims with proof, limits, tone, a template, and looking it over before it ships |
 
 ## What this doesn't cover
 
@@ -92,6 +93,9 @@ as fact `vale-current`, and the fact's row is in whichever module holds it.
   project-bootstrap-and-audit sets up.
 - **What goes in an agent's context file,** such as `AGENTS.md`: agent-engineering's
   `agent-context-files`, with the budgets from project-bootstrap-and-audit. The prose in it follows this style.
+
+[The README template](assets/readme/README-template.md) has every section in order, with a line on what
+each holds.
 
 ## When something here is wrong
 
