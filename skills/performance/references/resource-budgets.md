@@ -16,7 +16,8 @@ cache's expiry `caching`'s. Installers and publishing are `windows-app-shipping`
 4. **Spend RAM only where it buys a measured speedup.** Each large use has a byte limit, shrinks
    when the PC runs short, and goes when nobody is using it.
 5. **Let the system's file cache work first.** Cache slow results, not copies of files.
-6. **Read in pieces** anything whose size you don't choose.
+6. **Read in pieces** anything whose size you don't choose, and **write each finished piece to
+   disk** before starting the next.
 7. **Do no work when idle.** Wait for an event; a hidden window needs no refresh.
 8. **Send nothing twice:** compress text, and answer an unchanged request with a 304.
 9. **Hold the budgets in CI,** in a file that only a reviewed change can raise.
@@ -64,8 +65,8 @@ program ends. Measure a process pool or an Electron app with all its processes.
 
 ### Use RAM on purpose
 
-Free RAM is worth spending. For each large use, write beside the code what it holds, what it saves,
-its limit, and when it shrinks.
+For each large use, write beside the code what it holds, what it saves, its limit, and when it
+shrinks.
 
 1. **Time the work again without your cache.** Both systems already keep read files in spare RAM and
    give it up on demand (fact `rb-filecache`). If the second run is fast enough, add nothing.
@@ -119,6 +120,9 @@ It's for one thread; add a lock for more.
   `Private_Dirty` stayed at 3 MB here, against 203 MB once loaded.
 - **A large file read once:** pieces of about 1 MB. Hashing 600 MB in Python peaked at 14 MB here,
   against 611 MB read whole, and was no slower.
+- **Finished work held until the end** grows with the job, and a crash loses all of it. We killed a
+  program that had reported six files done: all six were empty. If a total is known only at the end,
+  add it to each file then. Test by killing the job halfway and opening its files.
 - **One huge job in a long-lived program:** run it in a child process. Its exit gives it all back.
 
 ### Find what holds the memory
@@ -144,8 +148,7 @@ It's for one thread; add a lock for more.
   `python -X importtime app.py` shows which import is slow.
 - **.NET:** Windows Forms and WPF can't be trimmed (fact `cs-trim-ui`). `PublishReadyToRun` cuts
   start-up work, and makes each assembly two to three times larger (fact `rb-r2r`).
-- **A browser inside:** most Electron apps pass 100 MB; Tauri borrows Windows' web view, saving
-  disk, not memory (facts `rb-electron`, `wpc-bench`).
+- **A browser inside,** as in Electron and Tauri: `windows-program-cost` has what each costs.
 - **Show the window first, then load.** Move update checks and network calls after it. Time the
   first start after a reboot too: it's the slow one.
 
@@ -162,9 +165,8 @@ It's for one thread; add a lock for more.
 awk '/^voluntary/ {n += $2} END {print n}' /proc/1234/task/*/status
 ```
 
-- **Compression:** 1,000 orders as JSON went from 125 KB to 15 KB with gzip. nginx leaves it off,
-  and then compresses only HTML until `gzip_types` names the rest (fact `rb-nginx`). `web-speed` has
-  each server's settings, and what to leave out.
+- **Compression:** 1,000 orders as JSON went from 125 KB to 15 KB with gzip. `web-speed` has each
+  server's settings, and what to leave out.
 - **Unchanged data:** send an `ETag`, compare it with `If-None-Match`, and answer 304 with no body.
   A list that polls asks only for rows changed since the last answer.
 - **Disk:** put a batch of writes in one transaction, since each commit waits for the drive. Write
@@ -192,7 +194,6 @@ sys.exit(failed)
 
 - **To raise a limit on purpose,** change `budgets.json` in the same pull request and say what the
   growth buys. Lower it when the program shrinks.
-- **For JavaScript,** the size-limit package checks the compressed size.
 - **Peak memory** can fail a build too, with 10% to spare. Time on a shared runner can't.
 
 ## Mistakes
@@ -209,6 +210,7 @@ Severity uses the standard's status words.
 |---|---|---|---|
 | No budgets | No file naming figures and limits | `GAP` | Rules 1 and 2 |
 | A cache with no byte limit, or no measured gain | A dict that only grows; no numbers beside it | `GAP` | Rule 4 |
+| Finished work only in memory | Files written after the last item | `GAP` | Write each when done |
 | Whole-file reads | `read()` or `ReadAllBytes` on a file someone else chose | `GAP` | Pieces, or a map |
 | Work when idle | A short timer that never stops; voluntary switches climbing | `DRIFT` | Events; stop when hidden |
 | Growth nobody approved | No size check | `GAP` | The CI check |
@@ -219,7 +221,7 @@ Severity uses the standard's status words.
 
 - **The reason:** empty RAM helps nobody, and the system fills it with files it can drop. What a
   program holds privately can only be paged out, which slows every program on the PC.
-- **What it costs:** a measurement per cache, and a slower first use after it empties.
+- **What it costs:** a slower first use after it empties.
 - **When to choose differently:** keep a cache that takes many seconds to rebuild, and count it in
   the idle budget. A service alone on its machine can take a fixed share.
 
@@ -248,7 +250,6 @@ Severity uses the standard's status words.
 | `rb-go` | Soft, and not for a CLI or desktop program | [GC guide](https://go.dev/doc/gc-guide) | "the memory limit is defined to be soft" and "Don't use the memory limit when deploying to an execution environment you don't control" | 2026-12-27 | 2027-06-27 |
 | `rb-systemd` | Slowed first, killed last | [systemd](https://www.freedesktop.org/software/systemd/man/latest/systemd.resource-control.html) | "use MemoryMax= as the last line of defense" | 2026-12-27 | 2027-12-27 |
 | `rb-r2r` | ReadyToRun: quicker start, larger files | [ReadyToRun](https://learn.microsoft.com/dotnet/core/deploying/ready-to-run) | "two to three times larger" | 2026-12-27 | 2027-06-27 |
-| `rb-electron` | What each carries | [Electron](https://www.electronjs.org/docs/latest/why-electron), [Tauri](https://v2.tauri.app/start/) | "most apps are >100MB" and "doesn't need to bundle a browser engine" | 2026-12-27 | 2027-06-27 |
 | `rb-idle` | Timers, and how to see them | [Power](https://learn.microsoft.com/windows/win32/power/about-power-management), [tracing](https://learn.microsoft.com/windows/apps/develop/performance/power) | "Timers that fire every few seconds keep the CPU active." and "Ideally these are as close to 0 as possible" | 2026-12-27 | 2027-12-27 |
 | `rb-nginx` | Off, and HTML only | [gzip](https://nginx.org/en/docs/http/ngx_http_gzip_module.html) | "Default: gzip off;" and "Default: gzip_types text/html;" | 2026-12-27 | 2027-12-27 |
 
@@ -258,6 +259,6 @@ Severity uses the standard's status words.
 |---|---|---|
 | Microsoft Learn; Edge blog | Windows, .NET, compression | CC BY 4.0; all rights reserved: short quotes |
 | [Kernel's /proc page](https://www.kernel.org/doc/Documentation/filesystems/proc.rst), systemd | PSS, limits | GPL-2.0; LGPL-2.1: short quotes |
-| Node.js, Go, .NET source, Electron, Tauri, nginx | Each one's facts | MIT, BSD or Apache-2.0: short quotes |
+| Node.js, Go, .NET source, nginx | Each one's facts | MIT, BSD or Apache-2.0: short quotes |
 | [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html), [SQLite](https://www.sqlite.org/faq.html) | 304, commits | IETF Trust; public domain: short quotes |
 | This repository's own runs, 2026-12-27, on Linux | What was timed or sized here | Our own words |
