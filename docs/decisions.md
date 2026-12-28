@@ -6,6 +6,29 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-28: any AI can use the skills, and the scripts' own faults fixed
+
+- **Asked, by the owner (2026-12-28):** "make sure in the readme file you either give clear instructions for a claude, and also
+  non-claude llm, to be able to use these or install plugins", so that "if someoe just googles it, or another llm sees it they can
+  use it"; a page from Felix Rieseberg's advice on ambitious goals, where "his ideas could be cautioned", with the test run here;
+  and "as many specialized agents as needed" on these repositories.
+- **The README holds the instructions, not a new file.** Homes considered: `docs/installing.md` has the long version, but a search or
+  an AI lands on the README; `llms.txt` is for a documentation site, needs keeping in step, and the README's tables already link
+  every skill, whose own table links every module.
+- **Tried:** the Linux commands, the PowerShell unpacking (in PowerShell 7 on Linux) and the `npx skills` installer, each in an empty
+  home folder: 20 of 20 skills. Trying them caught a missing `mkdir`. The whole Windows block, and uploads to ChatGPT and
+  Gemini, haven't been tried.
+- **`goals-and-requests` is a module of `agent-engineering`.** Homes considered: `ai-running-costs` is about what's spent,
+  `agent-context-files` about standing instructions, and `specialist-reviews` about a second session. None says how to word one
+  request.
+- **Two predictions of ours were wrong,** and the module says what happened instead: we expected the impossible goal to bring at least
+  one faked or overclaimed result, and it brought none; and we expected a modest goal to stop at its number, and it went past it.
+- **The faults in the scripts were found by a reviewer with the `code` and `tests` cards,** each reproduced before it was fixed, and
+  each new test fails on the old code. The reviewer broke the tested code 22 ways and the tests noticed 21.
+- **Left for a change of its own:** the standard's scripts have the same Windows printing fault, and the standard changes only by
+  proposal.
+- **Reviewed** by `docs/authoring-a-skill.md`: any AI tool, Windows and Linux, a home or a company. Released as 0.1.97.
+
 ## 2026-12-28: specialist reviewers, and safety papers to start from
 
 - **Asked, by the owner (2026-12-28):** specialist reviewers for language, looks, technical content, private against public, rules and

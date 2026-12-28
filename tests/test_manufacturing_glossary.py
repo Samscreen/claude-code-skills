@@ -179,3 +179,17 @@ def test_the_command_line(root, capsys, tmp_path):
     assert g.main(["check-map", str(company)], root) == 1
     out = capsys.readouterr().out
     assert "WLD-gone" in out and "means isn't a list" in out and "not JSON" in out
+
+
+def test_a_map_that_checks_nothing_is_a_finding(root, tmp_path):
+    company = tmp_path / "map.jsonl"
+    company.write_text("\n", encoding="utf-8")
+    assert "nothing was checked" in g.check_map(root, company)[0]
+    company.write_text('{"mean": ["WLD-throat"]}\n["WLD-throat"]\n', encoding="utf-8")
+    assert [f.split(":")[1] for f in g.check_map(root, company)] == ["1", "2"]
+
+
+def test_a_map_saved_by_windows_with_a_mark_at_its_start_is_read(root, tmp_path):
+    company = tmp_path / "map.jsonl"
+    company.write_text('{"means": ["WLD-throat"]}\n', encoding="utf-8-sig")
+    assert g.check_map(root, company) == []

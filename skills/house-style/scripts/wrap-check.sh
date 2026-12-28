@@ -8,6 +8,16 @@
 # dropping UTF-8's continuation bytes leaves one per character.
 LC_ALL=C
 export LC_ALL
+if [ $# -eq 0 ]; then
+  echo "wrap-check.sh: no file given, so nothing was checked" >&2
+  exit 2
+fi
+# awk takes a name holding "=", such as a=b.md, for a setting, and skips that file.
+for file do
+  shift
+  case $file in /*) ;; *) file=./$file ;; esac
+  set -- "$@" "$file"
+done
 exec awk '
   { sub(/\r$/, "") }
   FNR == 1 { fence = ""; front = /^---$/; if (front) next }
@@ -20,6 +30,6 @@ exec awk '
   }
   fence != "" || /^ *[|<]/ { next }
   { line = $0; gsub(/https?:\/\/[^ )>]+/, "", line); gsub(/[\200-\277]/, "", line) }
-  length(line) > 100 { print FILENAME ":" FNR; found = 1 }
+  length(line) > 100 { name = FILENAME; sub(/^\.\//, "", name); print name ":" FNR; found = 1 }
   END { exit found }
 ' "$@"

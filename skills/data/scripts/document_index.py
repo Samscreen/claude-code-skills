@@ -30,6 +30,9 @@ CREATE TRIGGER IF NOT EXISTS chunk_ad AFTER DELETE ON chunk BEGIN
 END;
 """
 CODE = re.compile(r"[A-Za-z0-9]+(?:[-/._][A-Za-z0-9]+)*")
+# A PDF prints a part number's hyphen, a minus or a range with any of these.
+DASHES = "\u2010\u2011\u2012\u2013\u2014\u2015\u2212"
+PLAIN = str.maketrans(dict.fromkeys(DASHES, "-"))
 
 
 def open_index(path: str) -> sqlite3.Connection:
@@ -41,7 +44,8 @@ def open_index(path: str) -> sqlite3.Connection:
 
 def codes(text: str) -> set[str]:
     """Every run holding a digit, uppercase, without the punctuation around it."""
-    return {c.upper() for c in CODE.findall(text) if any(ch.isdigit() for ch in c)}
+    found = CODE.findall(text.translate(PLAIN))
+    return {c.upper() for c in found if any(ch.isdigit() for ch in c)}
 
 
 def add_revision(db: sqlite3.Connection, doc: str, revision: str, pages: list[tuple[int, str, str]],
@@ -66,7 +70,7 @@ def by_code(db: sqlite3.Connection, code: str) -> list[tuple]:
     """Current passages holding exactly this code, in either case."""
     return db.execute(
         "SELECT c.doc_id, c.revision, c.page, c.body FROM code JOIN chunk c ON c.id = code.chunk_id"
-        " WHERE code.code = ? AND c.is_current = 1", (code.strip().upper(),)).fetchall()
+        " WHERE code.code = ? AND c.is_current = 1", (code.strip().translate(PLAIN).upper(),)).fetchall()
 
 
 def remove(db: sqlite3.Connection, doc: str) -> None:
@@ -88,12 +92,12 @@ def by_words(db: sqlite3.Connection, question: str, limit: int = 20) -> list[tup
 
 
 NUMBER = re.compile(r"\d+(?:[.,/]\d+)*")
-DASH = r"\-\u2010-\u2015\u2212"  # manuals print a minus or a range with any of these
+DASH = rf"\-{DASHES}"
 
 
 def flat(text: str) -> str:
     """One line, with words split at a line end rejoined."""
-    return re.sub(r"\s+", " ", re.sub(r"(?<=[a-z])-\n(?=[a-z])", "", text)).strip()
+    return re.sub(r"\s+", " ", re.sub(r"(?<=[a-z])-\r?\n(?=[a-z])", "", text)).strip()
 
 
 def on_page(quote: str, page: str) -> bool:

@@ -26,7 +26,7 @@ from skillcheck.core import (
     times,
 )
 from skillcheck.core.paths import WORKTREES
-from skillcheck.core.text import HIDDEN
+from skillcheck.core.text import HIDDEN, read
 
 SKILLS_DIR = "skills"
 CATALOG = ".claude-plugin/marketplace.json"
@@ -620,13 +620,17 @@ def _files_under(directory: Path) -> list[Path]:
 
 def _check_hidden_characters(root: Path, files: list[Path], report: Report) -> None:
     for path in files:
-        try:
-            text = path.read_text(encoding="utf-8")
-        except UnicodeDecodeError:
+        got = read(path)
+        if got is None:
             continue  # binary assets carry no hidden text instructions
+        words, utf8 = got
+        if not utf8:
+            report.add(
+                path.relative_to(root).as_posix(), "unicode", "isn't UTF-8; save it as UTF-8"
+            )
         hits = [
             (number, match.group())
-            for number, line in enumerate(text.split("\n"), 1)
+            for number, line in enumerate(words.split("\n"), 1)
             for match in HIDDEN.finditer(line)
         ]
         if not hits:
@@ -646,10 +650,10 @@ def _check_conflict_markers(root: Path, report: Report) -> None:
         if (root / directory).is_dir():
             files += _files_under(root / directory)
     for path in files:
-        try:
-            text = path.read_text(encoding="utf-8")
-        except UnicodeDecodeError:
+        got = read(path)
+        if got is None:
             continue  # a binary file is merged whole, never marked
+        text = got[0]
         match = CONFLICT_MARKER.search(text)
         if match:
             number = text.count("\n", 0, match.start()) + 1

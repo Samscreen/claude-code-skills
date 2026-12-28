@@ -1,0 +1,37 @@
+[
+  {
+    "query": "How should I word a request to Claude so I get what I actually want back?",
+    "should_trigger": true
+  },
+  {
+    "query": "If I ask the AI for something nearly impossible, do I get a better result than asking for what I need?",
+    "should_trigger": true
+  },
+  {
+    "query": "I told it to get the page under 3 seconds and it stopped at 2.9. How do I get more out of it?",
+    "should_trigger": true
+  },
+  {
+    "query": "Give me a template for telling an AI what I want done, what it can't touch and when to ask me.",
+    "should_trigger": true
+  },
+  {
+    "query": "Is 'keep going, you can do it' any use in a prompt?",
+    "should_trigger": true
+  },
+  {
+    "query": "Make this script faster.",
+    "should_trigger": false,
+    "note": "performance"
+  },
+  {
+    "query": "Our AGENTS.md is 600 lines. What should stay in it?",
+    "should_trigger": false,
+    "note": "agent-context-files"
+  },
+  {
+    "query": "Set quarterly sales goals for my team.",
+    "should_trigger": false,
+    "note": "people's goals, not a request to an AI tool"
+  }
+]

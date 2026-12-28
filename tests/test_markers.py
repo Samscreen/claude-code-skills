@@ -55,7 +55,7 @@ def test_lookalikes_pass(repo, text):
 def test_a_binary_file_is_skipped(repo):
     path = repo.root / "docs" / "figure.bin"
     path.parent.mkdir(parents=True)
-    path.write_bytes(b"\xff\xfe\n<<<<<<< HEAD\n")
+    path.write_bytes(b"\xff\xfe\0\n<<<<<<< HEAD\n")
     assert check_repository(repo.root).findings == []
 
 
@@ -85,3 +85,18 @@ def test_a_marker_after_a_blank_first_line_is_on_line_2(repo):
     write(repo, "docs/guide.md", "\n<<<<<<< HEAD\n")
     [finding] = check_repository(repo.root).findings
     assert finding.message == "line 2 is a merge's conflict marker"
+
+
+def test_a_stray_byte_does_not_hide_a_marker_or_a_hidden_character(repo):
+    path = repo.root / "docs" / "plan.md"
+    path.parent.mkdir(parents=True)
+    path.write_bytes(b"caf\xe9\n<<<<<<< HEAD\n\xe2\x80\xae\n")
+    assert [
+        (f.rule, f.message.split(",")[0])
+        for f in check_repository(repo.root).findings
+        if f.path == "docs/plan.md" and f.rule != "docs"
+    ] == [
+        ("unicode", "isn't UTF-8; save it as UTF-8"),
+        ("unicode", "line 3 holds U+202E"),
+        ("conflict", "line 2 is a merge's conflict marker"),
+    ]

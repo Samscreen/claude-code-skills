@@ -6,6 +6,37 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.97] - 2026-12-28
+
+### Added
+
+- The README now says how to use the skills with any AI, Claude or not: two commands for coding tools on Windows or Linux, one
+  message to paste into any chat that can open web pages, and a section written for an AI that finds the page by itself.
+  `docs/installing.md` adds ChatGPT, Gemini, chats with no skills, and a one-command installer for people with Node.js.
+- `agent-engineering`: `goals-and-requests`, on wording a request to an AI tool: aim past what you need, allow a miss, name what
+  must hold, and have someone else judge. It rests on a test of 30 runs, and says where a high goal costs more than it brings.
+
+### Changed
+
+- `agent-engineering`: six reviewer cards look for more: a program stopped mid-write, a check that shares its subject's code, names
+  that are also syntax, wrapped lines and odd encodings, Windows' output in a pipe, and at least 15 planted breaks for the tests.
+- `manufacturing`: corrections to the guarding check, the protective gear assessment and the document register.
+
+### Fixed
+
+- `git-workflows`: `pr_verdict.py` could call a commit green when two workflows had a job of the same name and only one passed.
+  It now judges both.
+- The cloud install hook, stopped partway, left skills it no longer knew were its own, and never updated them again. It now records
+  what it's about to change first, waits for another copy of itself to finish, and says what to do about a damaged record. Its
+  time limit is 180 seconds, not 60; an environment set up before this keeps the old limit until its lines are replaced.
+- `house-style`: `wrap-check.sh` skipped a file with `=` in its name, and passed when given no file at all.
+- `optical-discs`: `compare_reads.py` compared a WAV cut short as if it were whole. It now names the file and stops.
+- `data`: `document_index.py` didn't find a part number printed with a typographic hyphen.
+- `manufacturing`: `glossary.py check-map` passed an empty map, or one whose rows were misspelled.
+- Three scripts stopped with an error on Windows when they printed a character its old code page lacks into a file or a pipe.
+- This repository's own checks skipped a file that wasn't UTF-8. They now read it and report it, and find a withheld name inside a
+  longer one, steering text that wraps onto the next line, and PowerShell's older way to fetch and run a script.
+
 ## [0.1.96] - 2026-12-28
 
 ### Added

@@ -54,7 +54,7 @@ Kept by: ____________________ Read over each month by: ____________________
 | Document, and its rule | Who signs | How often, and how long to keep it | Applies? | Last done: date | Next due: date |
 |---|---|---|---|---|---|
 | Lockout program, 147(c)(1) | None | Keep current | | | |
-| Lockout procedure, one for each machine, 147(c)(4) | None | Before the work, and when the machine changes | | | |
+| Lockout procedure, one for each machine that needs one, 147(c)(4) | None | Before the work, and when the machine changes. | | | |
 | Electrical lockout procedures, 333(b)(2)(i) | None | Keep at hand for employees | | | |
 | Hazard program and chemical list, 1200(e) | None | Keep current | | | |
 | A safety data sheet for each chemical, 1200(g) | None | Always at hand. The sheet, or a record of the chemical, 30 years | | | |

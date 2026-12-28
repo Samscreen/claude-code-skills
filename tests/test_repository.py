@@ -125,7 +125,8 @@ def test_a_document_an_index_names_counts_as_found(repo):
     # A page that isn't text throughout is still read for what it names.
     (repo.root / "docs/next.md").write_bytes(b"\xff [Told](told.md)\n")
     (repo.root / "docs/told.md").write_text("# Told\n", encoding="utf-8")
-    assert sorted(f.path for f in check_repository(repo.root).findings) == [
+    found = [f for f in check_repository(repo.root).findings if f.rule != "unicode"]
+    assert sorted(f.path for f in found) == [
         "docs/other/plan.md",
         "docs/reports/files/README.md",
         "docs/reports/files/lost.md",

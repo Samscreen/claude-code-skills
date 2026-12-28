@@ -401,3 +401,10 @@ def test_the_watch_lands_in_both_files(tmp_path, capsys, monkeypatch):
 def test_the_optional_features_a_blu_ray_writer_lists_have_names():
     codes = (0x04, 0x20, 0x21, 0x23, 0x26, 0x2C, 0x33, 0x37, 0x38, 0x103, 0x105, 0x10A, 0x10B)
     assert [code for code in codes if code not in baseline.FEATURES] == []
+
+
+@pytest.mark.parametrize(
+    ("errors", "sub", "flags"), [(0, 0, [0xF8, 0]), (1, 0, [0xFA, 0]), (0, 1, [0xF8, 1])]
+)
+def test_the_error_and_sub_channel_bits_sit_where_the_standard_puts_them(errors, sub, flags):
+    assert baseline.read_cd(errors, sub)(0x010203, 5) == [0xBE, 0, 0, 1, 2, 3, 0, 0, 5, *flags, 0]

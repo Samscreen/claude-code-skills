@@ -48,6 +48,7 @@ from __future__ import annotations
 
 import argparse
 import http.client
+import io
 import json
 import os
 import re
@@ -213,20 +214,29 @@ def gather(api: GitHub, pr: int | None = None, sha: str = "", branch: str | None
         raise Unreadable(f"an answer wasn't the shape GitHub documents ({error!r})") from error
 
 
-def newest(check_runs: list[dict[str, Any]]) -> dict[str, dict[str, Any]]:
-    """The newest run of each check name. GitHub numbers runs in the order it makes them."""
-    latest: dict[str, dict[str, Any]] = {}
+def newest(
+    check_runs: list[dict[str, Any]], workflow_runs: list[dict[str, Any]]
+) -> list[dict[str, Any]]:
+    """The newest run of each check, by name. GitHub numbers runs in the order it makes them.
+
+    A re-run supersedes the run before it only in the same workflow: two workflows may each have
+    a job called `test`, and one passing says nothing of the other.
+    """
+    workflows = {run.get("check_suite_id"): run.get("workflow_id") for run in workflow_runs}
+    latest: dict[tuple[str, Any], dict[str, Any]] = {}
     for run in check_runs:
-        name = run["name"]
-        if name not in latest or run["id"] > latest[name]["id"]:
-            latest[name] = run
-    return latest
+        suite = (run.get("check_suite") or {}).get("id")
+        source = workflows.get(suite) or (run.get("app") or {}).get("slug")
+        key = (run["name"], source)
+        if key not in latest or run["id"] > latest[key]["id"]:
+            latest[key] = run
+    return sorted(latest.values(), key=lambda run: (run["name"], run["id"]))
 
 
 def judge(commit: Commit) -> Verdict:
     """The verdict and its lines, worst first. Pure: it reads only what `gather` returned."""
     try:
-        latest = newest(commit.check_runs)
+        latest = newest(commit.check_runs, commit.workflow_runs)
         workflows_done = all(run["status"] == "completed" for run in commit.workflow_runs)
         found = list(_check_lines(latest, commit.required))
         found += _missing_lines(latest, commit.required, workflows_done)
@@ -247,8 +257,9 @@ def judge(commit: Commit) -> Verdict:
     return Verdict(name, lines)
 
 
-def _check_lines(latest: dict[str, dict[str, Any]], required: set[str]):
-    for name, run in sorted(latest.items()):
+def _check_lines(latest: list[dict[str, Any]], required: set[str]):
+    for run in latest:
+        name = run["name"]
         label = f"{name} (required)" if name in required else name
         status, conclusion = run["status"], run.get("conclusion")
         if status != "completed":
@@ -271,8 +282,8 @@ def _check_lines(latest: dict[str, dict[str, Any]], required: set[str]):
             )
 
 
-def _missing_lines(latest: dict[str, dict[str, Any]], required: set[str], done: bool):
-    for name in sorted(required - latest.keys()):
+def _missing_lines(latest: list[dict[str, Any]], required: set[str], done: bool):
+    for name in sorted(required - {run["name"] for run in latest}):
         if done:
             yield (
                 BLOCKED,
@@ -326,7 +337,8 @@ def job_id(run: dict[str, Any]) -> int | None:
 def log_lines(api: GitHub, commit: Commit) -> list[str]:
     """Each failed job's failing lines, under its name. A log that can't be read is said so."""
     out = []
-    for name, run in sorted(newest(commit.check_runs).items()):
+    for run in newest(commit.check_runs, commit.workflow_runs):
+        name = run["name"]
         if run["status"] != "completed" or run.get("conclusion") in PASSED | CANCELED:
             continue
         job = job_id(run)
@@ -372,6 +384,10 @@ def arguments(argv: list[str] | None) -> argparse.Namespace:
 
 
 def main(argv: list[str] | None = None, fetch: Fetch | None = None) -> int:
+    # A pipe on Windows would otherwise take the old code page, and stop at the first character
+    # it lacks.
+    if isinstance(sys.stdout, io.TextIOWrapper):
+        sys.stdout.reconfigure(encoding="utf-8")
     args = arguments(argv)
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     api = GitHub(args.repo, fetch or http_fetch(token))
@@ -382,9 +398,10 @@ def main(argv: list[str] | None = None, fetch: Fetch | None = None) -> int:
         print(f"{UNREADABLE}: {error}")
         print("No verdict. This is not green: read the checks again, or report it.")
         return EXIT[UNREADABLE]
+    reported = len(newest(commit.check_runs, commit.workflow_runs))
     print(
         f"{verdict.name}: {args.repo} {commit.sha[:12]}, against {commit.branch}'s rules "
-        f"({len(commit.required)} required, {len(newest(commit.check_runs))} reported)"
+        f"({len(commit.required)} required, {reported} reported)"
     )
     for line in verdict.lines:
         print(f"  {line}")

@@ -450,3 +450,34 @@ def test_the_script_is_executable_and_uses_the_standard_library_only():
         for alias in node.names
     } | {node.module.split(".")[0] for node in ast.walk(tree) if isinstance(node, ast.ImportFrom)}
     assert imported <= set(sys.stdlib_module_names) | {"__future__"}
+
+
+def of(run: dict, suite: int) -> dict:
+    return {**run, "check_suite": {"id": suite}}
+
+
+def ran(suite: int, ident: int, name: str = "CI", conclusion: str = "success") -> dict:
+    return {**workflow(name, conclusion=conclusion), "check_suite_id": suite, "workflow_id": ident}
+
+
+def test_a_job_passing_in_one_workflow_does_not_hide_its_namesake_failing_in_another():
+    checks = [of(check(1, "test", "failure"), 10), of(check(2, "test"), 20)]
+    runs = [ran(10, 100, "CI", "failure"), ran(20, 200, "Docs")]
+    verdict = pv.judge(commit(["test"], checks, runs))
+    assert verdict.name == "FAILED"
+    assert "/job/1" in verdict.lines[0]
+
+
+def test_a_newer_run_of_the_same_workflow_still_supersedes_the_old_one():
+    checks = [of(check(1, "test", "failure"), 10), of(check(2, "test"), 20)]
+    runs = [ran(10, 100, conclusion="failure"), ran(20, 100)]
+    assert pv.judge(commit(["test"], checks, runs)).name == "GREEN"
+
+
+def test_a_check_named_with_a_sign_windows_lacks_is_printed(monkeypatch):
+    out = io.TextIOWrapper(io.BytesIO(), encoding="cp1252")
+    monkeypatch.setattr(sys, "stdout", out)
+    table = answers(["test"], [check(1, "test \u2713", "failure")])
+    assert pv.main(["--repo", REPO, "--pr", "42"], fetch=Fake(table)) == pv.EXIT["FAILED"]
+    out.flush()
+    assert "test \u2713: failure" in out.buffer.getvalue().decode("utf-8")

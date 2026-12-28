@@ -18,6 +18,8 @@ exceptions:
   - CLI
   - Claude
   - Claude Code
+  - ChatGPT
+  - Gemini
   - CodeQL
   - Credential Guard
   - DHCP

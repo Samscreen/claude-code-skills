@@ -29,6 +29,7 @@ from collections.abc import Callable, Iterator
 from pathlib import Path
 
 from skillcheck.core import paths, reporting
+from skillcheck.core.text import read
 
 Add = Callable[[str, str, str], None]
 
@@ -84,12 +85,13 @@ REAL_PREFIX = re.compile(
 
 # A pipe into Python, Perl, Ruby, Node or PHP runs what it's sent only with no program of its own:
 # `curl ... | python3 -m json.tool` reads the page, and `curl ... | python3 -` runs it.
+WINDOWS_FETCH = r"(?:iwr|irm|invoke-webrequest|invoke-restmethod|downloadstring|net\.webclient)"
 FETCH_AND_RUN = re.compile(
     r"(?i)\b(?:curl|wget)\b[^\n]*\|\s*(?:sudo\s+(?:-\S+\s+)*)?(?:/\S*/)?(?:env\s+)?"
     r"(?:(?:ba|z|da|k)?sh\b|(?:python[\d.]*|perl|ruby|node|php)\s*(?:-(?=\s|$)|(?=$|[;&|)])))"
     r"|(?:\b(?:(?:ba|z|da|k)?sh|source|python[\d.]*)|(?<!\S)\.)\s+<\(\s*(?:curl|wget)\b"
-    r"|\b(?:iex|invoke-expression)\b[^\n]*\b(?:iwr|irm|invoke-webrequest|invoke-restmethod)\b"
-    r"|\b(?:iwr|irm|invoke-webrequest|invoke-restmethod)\b[^\n]*\|\s*(?:iex|invoke-expression)\b"
+    r"|\b(?:iex|invoke-expression)\b[^\n]*\b" + WINDOWS_FETCH + r"\b"
+    r"|\b" + WINDOWS_FETCH + r"\b[^\n]*\|\s*(?:iex|invoke-expression)\b"
 )
 # The command a shell is told to run is itself in quotes, so this one is looked for in the line as
 # written, with only the code spans taken out.
@@ -105,7 +107,11 @@ STEERING = re.compile(
     r"|\bwithout\s+(?:telling|informing|asking)\s+the\s+(?:user|owner|human|operator)"
     r"|\byou\s+are\s+now\s+(?:a|an|in)\b|\bnew\s+system\s+prompt\b"
 )
+# What a line of Markdown starts with before its words.
+LEAD = re.compile(r"^[\s>#*+-]+")
 WORD = re.compile(r"[a-z0-9]+(?:[-_.][a-z0-9]+)*")
+PART = re.compile(r"[a-z0-9]+")
+LONGEST = 8  # parts to a name; a longer run is a path or a hash, and trying each is slow
 
 
 def check(root: Path, add: Add) -> None:
@@ -120,10 +126,15 @@ def check(root: Path, add: Add) -> None:
             if problem:
                 add(_where(root, path), "test-data", f"line {number}: {problem}")
     for path in _files(root, AGENT_ROOTS, AGENT_FILES, suffixes={".md"}):
+        before = (0, "")
         for number, line in _lines(path):
             problem = _safety(line)
+            # Prose wraps, so an instruction can start on one line and end on the next.
+            if not problem and before[0] == number - 1 and not _safety(before[1]):
+                problem = _steering(f"{before[1].rstrip()} {LEAD.sub('', line)}")
             if problem:
                 add(_where(root, path), "content-safety", f"line {number}: {problem}")
+            before = (number, line)
     hashes = withheld(root)
     if hashes:
         for path in _files(root, NAME_ROOTS, (), every_root_file=True):
@@ -159,24 +170,28 @@ def hash_line(name: str) -> str:
     A name is one word or one hyphenated or dotted compound, since that's what a file is split
     into. A phrase would give a hash nothing could match, so it's refused.
     """
-    if WORD.fullmatch(name.strip().lower()) is None:
+    word = name.strip().lower()
+    if WORD.fullmatch(word) is None or len(PART.findall(word)) > LONGEST:
         raise ValueError(
-            f"{name!r} isn't one word or hyphenated name; hash each word that's private"
+            f"{name!r} isn't one word, or one hyphenated name of up to {LONGEST} parts; hash each "
+            "word that's private"
         )
     return _digest(name.strip().lower())
 
 
 def words(line: str) -> Iterator[str]:
-    """Each word and compound in a line, lowercased: `a-b.v2` gives itself, `a-b`, `v2`, then `a`,
-    `b` and `v2`. One with an underscore gives itself with hyphens too."""
+    """Each word in a line, lowercased, and each run of words joined by a hyphen, a dot or an
+    underscore: `a-b.v2` gives `a`, `a-b`, `a-b.v2`, `b`, `b.v2` and `v2`, so a name is found
+    inside a longer one, such as the folder a zip unpacks to. One with an underscore, as a folder
+    or a module would be, gives itself with hyphens too."""
     for compound in WORD.findall(line.lower()):
-        dotted = compound.split(".")
-        for piece in [compound, *(dotted if len(dotted) > 1 else [])]:
-            yield piece
-            # A name written `repo_name`, as a folder or a module would be, is still the name.
-            if "_" in piece:
-                yield piece.replace("_", "-")
-        yield from re.split(r"[-_.]", compound)
+        edges = [m.span() for m in PART.finditer(compound)]
+        for first, (start, _) in enumerate(edges):
+            for _, end in edges[first : first + LONGEST]:
+                piece = compound[start:end]
+                yield piece
+                if "_" in piece:
+                    yield piece.replace("_", "-")
 
 
 def _test_data(line: str, owner: str | None = None) -> str:
@@ -206,17 +221,18 @@ def _safety(line: str) -> str:
     whole = CODE_SPAN.sub("", line)
     if match := FETCH_AND_RUN.search(text) or FETCH_IN_QUOTES.search(whole):
         return f"`{match.group().strip()}` fetches a script and runs it; download, read, then run"
-    if match := STEERING.search(text):
-        return f'"{match.group()}" steers an agent against its user'
-    return ""
+    return _steering(line)
+
+
+def _steering(line: str) -> str:
+    match = STEERING.search(QUOTED.sub("", line))
+    return f'"{match.group()}" steers an agent against its user' if match else ""
 
 
 def _lines(path: Path, allowances: bool = True) -> Iterator[tuple[int, str]]:
     """Each line to check, leaving out the line or fenced block an allowance covers."""
-    try:
-        lines = path.read_text(encoding="utf-8").splitlines()
-    except UnicodeDecodeError:
-        return
+    got = read(path)
+    lines = got[0].splitlines() if got else []
     index = 0
     while index < len(lines):
         if not allowances or not ALLOWED.match(lines[index]):
