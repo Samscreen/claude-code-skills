@@ -1,6 +1,6 @@
 # Dependency map
 
-What `claude-code-skills` 0.1.88 is built from, runs on and relies on: the
+What `claude-code-skills` 0.1.89 is built from, runs on and relies on: the
 plugins it ships, the languages it's written in, its runtimes and tools, every package
 at its exact version, the GitHub Actions it pins, the services it uses, and the sources
 its skills' facts cite.
@@ -16,34 +16,34 @@ freshness run and the release workflow both run it.
 
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
-| `standards` | 0.1.88 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.53.0 |
-| `engineering` | 0.1.88 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-27 |
-| `engineering` | 0.1.88 | Apache-2.0 | `architecture` | reviewed 2026-12-24 |
-| `engineering` | 0.1.88 | Apache-2.0 | `business-apps` | reviewed 2026-12-27 |
-| `engineering` | 0.1.88 | Apache-2.0 | `coding` | reviewed 2026-12-28 |
-| `engineering` | 0.1.88 | Apache-2.0 | `performance` | reviewed 2026-12-27 |
-| `engineering` | 0.1.88 | Apache-2.0 | `data` | reviewed 2026-12-26 |
-| `engineering` | 0.1.88 | Apache-2.0 | `git-workflows` | reviewed 2026-12-27 |
-| `engineering` | 0.1.88 | Apache-2.0 | `house-style` | reviewed 2026-12-27 |
-| `engineering` | 0.1.88 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
-| `engineering` | 0.1.88 | Apache-2.0 | `manufacturing` | reviewed 2026-12-26 |
-| `engineering` | 0.1.88 | Apache-2.0 | `operations` | reviewed 2026-12-27 |
-| `engineering` | 0.1.88 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-26 |
-| `engineering` | 0.1.88 | Apache-2.0 | `research-and-decisions` | reviewed 2026-12-26 |
-| `engineering` | 0.1.88 | Apache-2.0 | `security` | reviewed 2026-12-26 |
-| `engineering` | 0.1.88 | Apache-2.0 | `testing` | reviewed 2026-12-28 |
-| `engineering` | 0.1.88 | Apache-2.0 | `user-experience` | reviewed 2026-12-27 |
-| `engineering` | 0.1.88 | Apache-2.0 | `visual-design` | reviewed 2026-12-26 |
-| `personal` | 0.1.88 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
-| `personal` | 0.1.88 | Apache-2.0 | `optical-discs` | reviewed 2026-12-28 |
+| `standards` | 0.1.89 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.53.0 |
+| `engineering` | 0.1.89 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-27 |
+| `engineering` | 0.1.89 | Apache-2.0 | `architecture` | reviewed 2026-12-24 |
+| `engineering` | 0.1.89 | Apache-2.0 | `business-apps` | reviewed 2026-12-27 |
+| `engineering` | 0.1.89 | Apache-2.0 | `coding` | reviewed 2026-12-28 |
+| `engineering` | 0.1.89 | Apache-2.0 | `performance` | reviewed 2026-12-27 |
+| `engineering` | 0.1.89 | Apache-2.0 | `data` | reviewed 2026-12-26 |
+| `engineering` | 0.1.89 | Apache-2.0 | `git-workflows` | reviewed 2026-12-27 |
+| `engineering` | 0.1.89 | Apache-2.0 | `house-style` | reviewed 2026-12-28 |
+| `engineering` | 0.1.89 | Apache-2.0 | `human-factors` | reviewed 2026-11-16 |
+| `engineering` | 0.1.89 | Apache-2.0 | `manufacturing` | reviewed 2026-12-26 |
+| `engineering` | 0.1.89 | Apache-2.0 | `operations` | reviewed 2026-12-27 |
+| `engineering` | 0.1.89 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-26 |
+| `engineering` | 0.1.89 | Apache-2.0 | `research-and-decisions` | reviewed 2026-12-26 |
+| `engineering` | 0.1.89 | Apache-2.0 | `security` | reviewed 2026-12-26 |
+| `engineering` | 0.1.89 | Apache-2.0 | `testing` | reviewed 2026-12-28 |
+| `engineering` | 0.1.89 | Apache-2.0 | `user-experience` | reviewed 2026-12-27 |
+| `engineering` | 0.1.89 | Apache-2.0 | `visual-design` | reviewed 2026-12-26 |
+| `personal` | 0.1.89 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
+| `personal` | 0.1.89 | Apache-2.0 | `optical-discs` | reviewed 2026-12-28 |
 
 ## Languages
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 525 |
-| JSON | 232 |
-| Python | 76 |
+| Markdown | 527 |
+| JSON | 233 |
+| Python | 77 |
 | YAML | 26 |
 | Shell | 4 |
 | TOML | 2 |
@@ -643,7 +643,7 @@ again.
 | `git-workflows` | www.conventionalcommits.org | 1 |
 | `git-workflows` | www.ime.usp.br | 1 |
 | `git-workflows` | www.netbsd.org | 1 |
-| `house-style` | raw.githubusercontent.com | 16 |
+| `house-style` | raw.githubusercontent.com | 18 |
 | `house-style` | developers.google.com | 8 |
 | `house-style` | arxiv.org | 6 |
 | `house-style` | docs.github.com | 4 |

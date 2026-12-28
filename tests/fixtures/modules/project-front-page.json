@@ -1,0 +1,30 @@
+[
+  {
+    "query": "Our public repo's README has to represent the company and look polished. How should the first screen be laid out?",
+    "should_trigger": true
+  },
+  {
+    "query": "Which badges are worth having at the top of a project README, and which are noise?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can you give me a README template our team can copy so all our repositories look equally professional?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I make the image in my README switch between dark and light mode on GitHub, and still read on a phone?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should headings in our Markdown files be title case or sentence case?",
+    "should_trigger": false
+  },
+  {
+    "query": "Should we set up a docs site or keep Markdown files in a docs folder?",
+    "should_trigger": false
+  },
+  {
+    "query": "How do I write alt text for a chart on our internal dashboard?",
+    "should_trigger": false
+  }
+]

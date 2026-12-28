@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 292" role="img" aria-labelledby="t d">
+  <title id="t">How a request reaches the right module</title>
+  <desc id="d">You ask why a page takes four seconds to load. Your AI tool opens the performance skill and its web-speed module. You get a target of 2.5 seconds, with its source.</desc>
+  <style>
+    :root { --card: #151b23; --line: #3d444d; --ink: #f0f6fc; --soft: #9aa4b0; --accent: #5eead4; --key: #115e59; --on: #ffffff; }
+    text { font-family: -apple-system, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .card { fill: var(--card); stroke: var(--line); stroke-width: 1.5; }
+    .key { fill: var(--key); }
+    .step { fill: var(--accent); font-size: 14px; font-weight: 700; letter-spacing: 1.2px; }
+    .big { fill: var(--ink); font-size: 21px; font-weight: 600; }
+    .body { fill: var(--ink); font-size: 18px; }
+    .soft { fill: var(--soft); font-size: 15.5px; }
+    .code { font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace; font-size: 18px; font-weight: 600; }
+    .on { fill: var(--on); }
+    .arrow { stroke: var(--accent); stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <rect class="card" x="1" y="1" width="272" height="290" rx="14"/>
+  <text class="step" x="24" y="40">1  YOU ASK</text>
+  <text class="big" x="24" y="92">“This page takes</text>
+  <text class="big" x="24" y="122">four seconds to</text>
+  <text class="big" x="24" y="152">load. Why?”</text>
+  <text class="soft" x="24" y="240">In your own words.</text>
+  <text class="soft" x="24" y="262">No command to learn.</text>
+  <path class="arrow" d="M287 146h26m-9 -9l9 9l-9 9"/>
+  <rect class="card" x="327" y="1" width="272" height="290" rx="14"/>
+  <text class="step" x="350" y="40">2  YOUR AI TOOL READS</text>
+  <text class="soft" x="350" y="82">one skill</text>
+  <rect class="key" x="350" y="92" width="226" height="38" rx="8"/>
+  <text class="code on" x="364" y="117">performance</text>
+  <text class="soft" x="350" y="160">and the module that answers</text>
+  <rect class="key" x="350" y="170" width="226" height="38" rx="8"/>
+  <text class="code on" x="364" y="195">web-speed</text>
+  <text class="soft" x="350" y="240">Everything else stays</text>
+  <text class="soft" x="350" y="262">closed.</text>
+  <path class="arrow" d="M613 146h26m-9 -9l9 9l-9 9"/>
+  <rect class="card" x="653" y="1" width="306" height="290" rx="14"/>
+  <text class="step" x="676" y="40">3  YOU GET</text>
+  <text class="big" x="676" y="82">Measure, then fix</text>
+  <text class="body" x="676" y="116">The main content should show</text>
+  <text class="body" x="676" y="142">within 2.5 seconds for three</text>
+  <text class="body" x="676" y="168">visits in four.</text>
+  <text class="soft" x="676" y="240">Source: web.dev, quoted, dated,</text>
+  <text class="soft" x="676" y="262">and checked again on a set day.</text>
+</svg>

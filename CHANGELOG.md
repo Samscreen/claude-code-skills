@@ -6,6 +6,16 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.89] - 2026-12-28
+
+### Added
+
+- `house-style`: `project-front-page`, for a README or other public page that has to represent whoever publishes it, with a template to start from.
+
+### Changed
+
+- This repository's README, as the example of it: who makes the skills, a picture of a request being answered, a proof beside each claim, the limits, and shorter tables.
+
 ## [0.1.88] - 2026-12-28
 
 ### Added

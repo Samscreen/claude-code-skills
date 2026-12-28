@@ -6,6 +6,22 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-28: the README represents the company, and is the model for the others
+
+- **Asked, by the owner:** "this needs to represent the company, show competence, show we know what we are doing, be nice, be pretty,
+  be correct, be technical when needed, and be a standard by which all other of our readmes and public facing documents should be,
+  especially from a polish perspective" (2026-12-28).
+- **Built:** the README again, and `project-front-page` in `house-style`, with a template. Homes considered for the rules:
+  `markdown-format`, which owns the section order and keeps it; `writing-style`, which owns the words; `documentation`, which starts
+  past the README. None is about how the page looks or what it claims.
+- **Samscreen is named on the page,** by those words, with what its public website says it makes. Its logo and colors aren't used:
+  they're in the private repository, and putting them here is the owner's to say.
+- **One picture,** of a real request and the target its module gives, in light, dark and phone versions. A test fails when the module
+  it names, the figure or the source changes, or when a link on the page leads nowhere.
+- **"Written for", not "work in",** for the other AI tools: most have been tried little or not at all.
+- **Checked:** every relative link and section link on the 378 Markdown pages, 5,558 links, none broken. Seven of seven requests
+  reached the new module. Released as 0.1.89.
+
 ## 2026-12-28: after a fix, look for its relatives
 
 - **Asked, by the owner:** "i feel that you fix and then test for, and revert test for, things you already done specifically. do you
