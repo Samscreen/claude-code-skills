@@ -117,7 +117,7 @@ Each skill opens with a table of its modules and when to read each. The first be
 | Skill | What it helps with |
 |---|---|
 | [`coding`](skills/coding/SKILL.md) | Writing, fixing and reviewing code in Python, TypeScript, C#, PowerShell, Bash, C, C++, Go, Rust, Java and more, and shipping it on Windows and Linux |
-| [`architecture`](skills/architecture/SKILL.md) | Where files go, designing systems and APIs, recording decisions, and leaving old systems a piece at a time |
+| [`architecture`](skills/architecture/SKILL.md) | Where files go, designing systems and APIs, recording decisions, making several in-house tools work as one set, and leaving old systems a piece at a time |
 | [`data`](skills/data/SKILL.md) | SQL and databases, a reporting copy of an ERP's data, and searching a company's documents |
 | [`security`](skills/security/SKILL.md) | Threat models, sign-in, cryptography, the supply chain, privacy law and software licenses |
 | [`testing`](skills/testing/SKILL.md) | Tests that can be trusted, proving a check can fail, and looking for a fixed bug's relatives |

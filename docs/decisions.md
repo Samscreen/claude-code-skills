@@ -6,6 +6,25 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-28: a module on several in-house tools working as one set
+
+- **Asked, by the owner:** "how do 1) make them follow standards from day 1 ... 2) fit in with eachother and talk to eachother and no
+  overlap", and "if we need to create a seperate repo ... so all other can call on that and not all rebuild with different rules"
+  (2026-12-28). The skill covered one program and one repository, and nothing covered a family of small ones.
+- **Built:** `architecture`'s `tool-families`. Homes considered: `architecture-and-design` is one program's inside and at its size limit;
+  `repo-structure` is one repository's layout; the standard's *Cross-repository contracts* covers how two repositories agree, not who
+  should own what, and changes to it go on their own.
+- **Built from** Fowler on shared databases and on one word with two meanings, Backstage's catalog, Team Topologies, DORA, Sandi Metz, the
+  Design Tokens group, GitHub and pip, each quote found on its page the same day; and from mapping the owner's own programs by reading
+  their code. The owner kept that map private: "the general data on what to do can be public".
+- **Our own judgment, not a source's:** the order for lining up tools, sharing code on the third need, and the table of what to share how.
+- **Two web programs were also timed.** Three of the four general lessons were in the skills already: send `Cache-Control`, don't
+  block an async route, and test at full size. The fourth is new, in `wall-displays` rule 10: a page left open kept its old styles
+  after an upgrade, because it fetched only values.
+- **Reviewed** by `docs/authoring-a-skill.md`: any AI tool, either system, a person or a company; no company detail. The description
+  drops GraphQL and versioning to stay within the listing's budget; the router's rows still name both. All 8
+  routing requests went where they should, once each, in Claude Code. Released as 0.1.93.
+
 ## 2026-12-28: two rules for `performance`, from trying it on two programs
 
 - **Asked, by the owner:** "add both to the skill and release public and private" (2026-12-28), after the skill was tried on two of the
