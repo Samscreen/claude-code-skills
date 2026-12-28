@@ -6,6 +6,11 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- `architecture`: `tool-families` covers keeping a tool ready to run beside a larger system or move into it, before anyone has decided which,
+  and reading the old system and the new one at once during a phased switch.
+
 ## [0.1.93] - 2026-12-28
 
 ### Added
