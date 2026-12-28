@@ -6,10 +6,21 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.94] - 2026-12-28
+
 ### Added
 
-- `architecture`: `tool-families` covers keeping a tool ready to run beside a larger system or move into it, before anyone has decided which,
-  and reading the old system and the new one at once during a phased switch.
+- `visual-design`: `default-look`, one plain look for a public app, page, document or picture with
+  no brand of its own. It comes with a stylesheet to copy and a sample page: fonts every system
+  already has, five text sizes, five spaces, and light and dark colors measured for contrast. It
+  says what carries over to a desktop program, a command line, a document and a README.
+- `architecture`: `tool-families` covers keeping a tool ready to run beside a larger system or move
+  into it, before anyone has decided which, and reading the old system and the new one at once
+  during a phased switch.
+
+### Changed
+
+- The README's pictures use the default look's colors and fonts.
 
 ## [0.1.93] - 2026-12-28
 

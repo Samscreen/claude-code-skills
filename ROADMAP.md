@@ -384,6 +384,7 @@ Grouped by subject; the Skill column is each module's one home.
 
 | Module | Skill | Covers | Status | Coverage | Research |
 |---|---|---|---|---|---|
+| `default-look` | `visual-design` | One ready-made look for public apps, pages, documents and pictures: a stylesheet and a sample | shipped | standard | The owner's request, 2026-12-28 |
 | `visual-theme` | `visual-design` | Design tokens, palettes, contrast, Office colors | shipped | standard | R20, R20b, R20c |
 | `dark-mode` | `visual-design` | Dark surfaces per platform, accents and shadows, following the system, reading and eye-strain evidence, WCAG 3 and APCA | shipped | standard | R20, R20b |
 | `type-and-fonts` | `visual-design` | Font stacks, web fonts without layout shift, size, line length and spacing, tabular figures, the Open Font License | shipped | standard | R20, R20b |

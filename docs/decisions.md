@@ -6,6 +6,28 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-28: one ready-made look for public projects
+
+- **Asked, by the owner:** "in public apps/repos we should also have a consistent format, text,
+  font, size, colors, style, etc. these should be efficient, easy to read and use, and use common
+  fonts and such that everyone will have by default" (2026-12-28).
+- **Built:** `visual-design`'s `default-look`, with `look.css` and `sample.html` in the skill's
+  assets. Homes considered: `visual-theme` is how tokens are built, and `type-and-fonts` and
+  `dark-mode` how to choose; none hands over a finished set, and the last two are at their size
+  limit. `design-systems` is how to keep many screens alike.
+- **Plain CSS, not a token file with a build:** one target, and a person can read it whole. A test
+  keeps the module's table, the stylesheet, the sample and this repository's own pictures the same,
+  and measures each color pair.
+- **Neutral on purpose.** An organization with its own look uses that; nobody's brand is here.
+- **The date and number forms** are for American English, and the module says to use the reader's
+  locale otherwise.
+- **Checked:** in Chromium on Linux: light, dark, 360 pixels wide and forced colors, which found
+  dates breaking over four lines and wrapped buttons touching. Not seen on Windows, on macOS or in
+  another browser.
+- **Reviewed** by `docs/authoring-a-skill.md`: any AI tool, either system, a person or a company;
+  three facts read at their makers' pages the same day; eight trigger questions, five that should
+  load it. Released as 0.1.94.
+
 ## 2026-12-28: a module on several in-house tools working as one set
 
 - **Asked, by the owner:** "how do 1) make them follow standards from day 1 ... 2) fit in with eachother and talk to eachother and no
