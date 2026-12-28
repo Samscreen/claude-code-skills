@@ -1,5 +1,7 @@
 # Verification: R33 drawing standards (2026-12-04)
 
+**Edited 2026-12-28:** lines that described one shop now give the general case. No finding changed.
+
 Research for a small US fabricator's engineering team on drawing practice in ASME Y14, ISO, DIN and JIS: tolerancing, GD&T, revisions. It ran in a session on
 2026-12-04, not from a claude.ai prompt, and is filed here because the owner allowed the general
 research to be public (`docs/decisions.md`, 2026-12-04). "The owner" in the text is that
@@ -179,7 +181,7 @@ drawing number, title, company, responsible signatures, date, scale and **projec
 [S: J10].
 
 **Where they differ:** ASME uses letter sizes (A = 8.5 × 11 in, etc.); ISO and JIS use A-series
-(A4 = 210 × 297 mm). Our customers abroad will print our B- and D-size sheets on A3/A1; set
+(A4 = 210 × 297 mm). Customers abroad will print B- and D-size sheets on A3/A1; set
 SOLIDWORKS sheet scale so text stays legible when a D-size sheet is printed on A3.
 
 ## 3. Lines and lettering

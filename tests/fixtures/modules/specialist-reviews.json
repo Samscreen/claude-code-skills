@@ -1,0 +1,37 @@
+[
+  {
+    "query": "We publish the new handbook Friday. Can you have a few different agents each check one thing, like the wording, the numbers and anything private?",
+    "should_trigger": true
+  },
+  {
+    "query": "I want 5 subagents who specialize to go over this release before it ships. How should I set them up?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is it worth using specialized agents to review our procedures, or is one AI enough?",
+    "should_trigger": true
+  },
+  {
+    "query": "My three reviewer agents each edited the document and now it's a mess. How should this have been run?",
+    "should_trigger": true
+  },
+  {
+    "query": "What should I tell each AI reviewer so I don't get a pile of nitpicks back?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should CodeRabbit or Copilot review our pull requests?",
+    "should_trigger": false,
+    "note": "ai-code-review"
+  },
+  {
+    "query": "Two agent sessions keep sending the same change back and forth. How do we end it?",
+    "should_trigger": false,
+    "note": "review-loops"
+  },
+  {
+    "query": "Fix the typo in the README's second line.",
+    "should_trigger": false,
+    "note": "a small job, no review needed"
+  }
+]

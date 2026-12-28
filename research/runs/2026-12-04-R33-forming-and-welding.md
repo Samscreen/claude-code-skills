@@ -1,5 +1,7 @@
 # Verification: R33 forming and welding (2026-12-04)
 
+**Edited 2026-12-28:** lines that described one shop now give the general case. No finding changed.
+
 Research for a small US fabricator's engineering team on bending and welding A227, A228, 304, 316 wire and A36 and AR plate. It ran in a session on
 2026-12-04, not from a claude.ai prompt, and is filed here because the owner allowed the general
 research to be public (`docs/decisions.md`, 2026-12-04). "The owner" in the text is that
@@ -22,7 +24,7 @@ the search did not turn up a source, not that the fact does not exist.
 ## Assumptions about the request
 
 - **"a227, a227"** is read as **ASTM A227** (hard-drawn mechanical spring wire) and **ASTM
-  A228** (music wire, which is what the company calls piano wire). A229 (oil-tempered) and
+  A228** (music wire, which the trade also calls piano wire). A229 (oil-tempered) and
   A401 (chrome-silicon) are covered in passing.
 - **"304/306"** is read as **304/304L and 316/316L**. No common 306 grade exists. For wire,
   the spring-temper specification is ASTM A313. Annealed or "general" stainless wire is a

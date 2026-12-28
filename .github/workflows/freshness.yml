@@ -20,7 +20,7 @@ permissions:
 jobs:
   facts:
     runs-on: ubuntu-latest
-    # --verify took 10 to 17 minutes for 1,900 sources in December 2026, and there are 2,700 now.
+    # --verify took 10 to 17 minutes for 1,900 sources in December 2026, and there were 3,700 by 2026-12-28.
     # A run cut off here opens no issue, so the limit is well above the usual time.
     timeout-minutes: 60
     permissions:

@@ -41,8 +41,8 @@ the `welding-procedures` module takes the weld.
    times the thickness (fact `cut-true-hole`) and no water at the plate. Its 1-1/4 and 1-1/2 in
    rows are 460 A, so a 300 A machine stops at 1 in (fact `cutset-true-hole-rows`). The
    MAXPRO200 has no True Hole; follow `plate-cutting-and-machining`'s hole rules.
-7. **Hold a quality claim to its words.** The XPR claims ISO 9013 range 2 on thin plate, range
-   3 extended (fact `cutset-xpr-iso`); the MAXPRO200 none. Measure a test part
+7. **Hold a quality claim to its words.** Hypertherm's XPR300 page claims ISO 9013 range 2 on
+   thin mild steel, range 3 extended; the MAXPRO200 none. Measure a test part
    before promising a range, and name the standard on the drawing (fact `cut-iso9013-current`).
 8. **Bevel within the torch's tilt:** 0 to 52 degrees on the XPR (fact `cutset-xpr-chart`), and
    on the MAXPRO200 45 or 66.5 degrees by consumable set (fact `cutset-mp200-bevel`).
@@ -88,7 +88,7 @@ Severity uses the standard's status words.
 |---|---|---|---|
 | Pierce limit | Production pierced past the pierce rating | `GAP` | Edge start, argon assist or oxyfuel |
 | Chart row | Settings with no gas, amperage or category | `DRIFT` | Record the row, category 1 first |
-| Kerf | Parts drifting oversize | `DRIFT` | Raise kerf compensation, or change parts |
+| Kerf | Outside sizes drifting small and holes large, as the nozzle wears (fact `cutset-kerf-wear`) | `DRIFT` | Change the worn parts, or raise kerf compensation |
 | Gas for welded parts | Air plasma edges welded as cut | `GAP` | Oxygen plasma on carbon steel; grind AR |
 | O2 plasma on thick Hardox | No preheat check at the table's thresholds | `GAP` | Apply the mill's table |
 | True Hole | Used on plate over 1 in at 300 A, or on untested AR | `GAP` | Drill, or test a coupon |
@@ -101,7 +101,6 @@ Severity uses the standard's status words.
 
 - **The advice:** plan plasma to the pierce rating; edge start or switch process past it.
 - **The reason:** past it the arc throws molten metal at the torch, and the cut is slow and rough.
-- **When to choose differently:** a one-off part whose edge doesn't matter.
 
 ### Oxygen plasma for welded edges
 
@@ -121,7 +120,6 @@ Severity uses the standard's status words.
 
 - **The advice:** propane or natural gas for long thick cuts, acetylene for many pierces.
 - **The reason:** cutting oxygen sets thick-plate speed; flame heat shortens the pierce.
-- **What it costs:** propane pierces slower.
 - **When to choose differently:** many small parts.
 
 ## Facts
@@ -134,7 +132,7 @@ Severity uses the standard's status words.
 | `cutset-mp200-limits` | MAXPRO200: pierce 32 mm (1-1/4 in), sever 75 mm (3 in); 200 A O2/air cuts 1-1/4 in at 32 ipm (air/air 25 ipm), 2 in at 10 ipm | [Hypertherm](https://www.hypertherm.com/hypertherm/longlife/maxpro200/) | "severed at approximately 125 mm/min (5 ipm) with reduced cut quality" | 2026-12-09 | 2027-06-09 |
 | `cutset-mp200-bevel` | MAXPRO200: 45 degrees on 200 A parts (data sheet rev 5); 66.5 degrees with extreme-bevel parts | [Hypertherm](https://www.hypertherm.com/hypertherm/longlife/maxpro200/) | "66.5° maximum torch tilt angle" | 2026-12-09 | 2027-06-09 |
 | `cutset-true-hole-rows` | True Hole runs to 38 mm (1-1/2 in), but only 460 A covers 32 and 38 mm; 300 A ends at 25 mm (1 in) | [Hypertherm 897200](https://xnet.hypertherm.com/Xnet/library/download/?file=HYP179051) | "For use with mild steel, up to 38mm" | 2026-12-09 | 2027-06-09 |
-| `cutset-xpr-iso` | XPR: ISO range 2 on thin mild steel, range 3 extended | [Hypertherm](https://www.hypertherm.com/hypertherm/xpr/xpr300/) | "Consistent ISO range 2 results on thin mild steel" | 2026-12-09 | 2027-06-09 |
+| `cutset-kerf-wear` | A worn nozzle widens the kerf, so the part comes out small | [Hypertherm](https://www.hypertherm.com/resources/system-support/maintenance-and-use/cut-quality/cut-angularity/) | "Kerf too wide (part too small) This problem can be caused by a worn nozzle" | 2026-12-28 | 2027-12-28 |
 | `cutset-ramp-down` | Ramp-down errors cut consumable life about 50 % on most systems, under 10 % on XPR300 | [Hypertherm](https://www.hypertherm.com/resources/more-resources/articles/more-profitable-with-xpr300/) | "the rate in the XPR300 is less than 10 percent" | 2026-12-09 | 2027-06-09 |
 | `cutset-air-porosity` | Air plasma nitrides the edge, which can cause weld porosity | [Hypertherm](https://www.hypertherm.com/resources/more-resources/articles/guide-to-plasma-gas-selection/) | "this can cause porosity in welds" | 2026-12-09 | 2027-06-09 |
 | `cutset-o2-weld-ready` | Oxygen plasma is preferred for weld-ready carbon steel | [Hypertherm](https://www.hypertherm.com/resources/more-resources/blogs/weld-ready-meaning/) | "oxygen plasma is the preferred choice when weld-ready edges are required" | 2026-12-09 | 2027-06-09 |

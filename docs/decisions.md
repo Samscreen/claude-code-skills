@@ -6,6 +6,34 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-28: specialist reviewers, and safety papers to start from
+
+- **Asked, by the owner (2026-12-28):** specialist reviewers for language, looks, technical content, private against public, rules and
+  safety, "and add more as needed"; then "make as many specialized agents as needed", with "but we need to be able to direct and know
+  first".
+- **Built:** `specialist-reviews` in `agent-engineering`, with 26 cards and one brief in its assets, and two sets of draft papers in
+  `manufacturing`'s assets: `lockout/` and `safety-forms/`.
+- **Cards and a brief, not 26 agent definitions.** A definition works in one tool, and each description takes space in every session.
+  Any tool that can open a second chat can use a card. A definition can be added later for one that's used every day.
+- **Homes considered:** `ai-code-review` covers one reviewer on pull requests and `review-loops` two sessions over many rounds, and
+  both are near their size limit. The forms aren't modules because nobody reads a form to decide something: the two safety pages point
+  to them.
+- **Tested before it was written up:** 24 planted mistakes, 50 reviews, in the module's Why. Freshness costs nothing for plain
+  language; without the house rules or the figures a reviewer misses about half of what those rules decide.
+- **Then used:** nine reviewers over ten repositories. Their findings changed the cards: compare a setting with the screen it feeds,
+  open every download, compare a model's numbers with the source, ask what a browser sends by itself, and what a scanner skips.
+- **What the reviewers had right about this repository, checked at each source before the change:** the kerf row was backwards; a
+  firewall rollback that wouldn't load on top of the live rules; events that stay empty without a setting; an encrypted database's
+  backup without its key; and a softer wear plate that needs more preheat.
+- **Changed in the checks:** `private-name` reads names written with underscores, and reads `.vale/`; the catalog check fails when the
+  three plugins' versions differ.
+  mutmut 3.8.1 on the two changed functions, `words` and `_check_catalog`: 216 mutants, 214 killed and 2 survived, both a different
+  spelling of UTF-8 that a test here can't see.
+- **Not tested:** no safety professional, engineer or welding inspector has read the forms or the pages. Every form says DRAFT and who
+  must check it. Nothing here was run on Windows or on a domain controller.
+- **Reviewed** by `docs/authoring-a-skill.md`: any AI tool, Windows and Linux, a home or a company. Quotes were found again at their
+  sources the same day. The 2025 text of AWS D1.1 wasn't read: the 48-hour row says which edition it comes from. Released as 0.1.96.
+
 ## 2026-12-28: ten research results taken in, ten new modules
 
 - **Asked, by the owner (2026-12-28):** the results of R69, R71 to R75, R79 and R82 to R84, attached.

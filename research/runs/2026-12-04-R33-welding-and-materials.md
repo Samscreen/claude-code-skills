@@ -1,5 +1,7 @@
 # Verification: R33 welding and materials (2026-12-04)
 
+**Edited 2026-12-28:** lines that described one shop now give the general case. No finding changed.
+
 Research for a small US fabricator's engineering team on weld symbols and codes, structural steel, material designations, thermal cutting, screening media. It ran in a session on
 2026-12-04, not from a claude.ai prompt, and is filed here because the owner allowed the general
 research to be public (`docs/decisions.md`, 2026-12-04). "The owner" in the text is that
@@ -503,7 +505,7 @@ holes is about 90.7 d2/p2 percent (d = hole diameter, p = pitch) [secondary, Ita
 
 ## 7. What we should adopt
 
-### 7.1 Defaults for this company's drawings
+### 7.1 Defaults for a small shop's drawings
 
 | Item | Default (US, inch) | Note to put on the drawing | Why |
 |---|---|---|---|

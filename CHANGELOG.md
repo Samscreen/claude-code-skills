@@ -6,6 +6,35 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.96] - 2026-12-28
+
+### Added
+
+- `agent-engineering`: `specialist-reviews`, on when a second AI session with one specialty is worth its cost, what to hand it, and
+  what to do with its report. It comes with 26 reviewer cards and one brief, for any AI tool: language, format, look, facts, safety,
+  welding, drawings, prices, security, code, tests, speed, networks and more.
+- `manufacturing`: 16 lockout templates, one for each kind of shop machine, and 20 safety forms and lists: guarding, power presses,
+  cranes, slings, forklifts, hot work, gas cylinders, protective gear, hazard communication, injury reports, and a register of what
+  US law asks for. Each says which boxes the rule requires and which are good practice. They're drafts: an authorized person checks
+  each one at the machine before anyone uses it.
+
+### Changed
+
+- `manufacturing`: `machine-safety` and `shop-safety-program` were read against the federal text. They add the order of a lockout
+  and testing before work, one lock for each person, hand tools as an extra and never a guard, what a mechanical power press needs
+  every week, and what noise and chromium call for. The pages on plastics, wear surfacing and punching carry the matching points.
+- `manufacturing`: a softer wear plate can need more preheat than a harder one, with one mill's figures for its 235 grade.
+  `welding-procedures` gives the limits of the preheat formula, and when A514's 48-hour wait before inspection applies.
+- `operations`: `networking-security` ships a firewall file that a mistake can't leave half loaded, with its rollback.
+  `windows-server-upgrades` covers RC4 before the first Windows Server 2025 domain controller. `active-directory-security` separates
+  the LDAP events that log from those that block. `backup-and-recovery` adds the certificate an encrypted SQL Server backup needs.
+
+### Fixed
+
+- `manufacturing`: `cutting-process-settings` had one audit row the wrong way around: a worn nozzle widens the kerf, which makes holes
+  bigger and outside edges smaller.
+- `manufacturing`: the press brake lockout example never reopened the hydraulic valve when it put the machine back in service.
+
 ## [0.1.95] - 2026-12-28
 
 ### Added

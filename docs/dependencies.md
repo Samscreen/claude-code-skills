@@ -1,6 +1,6 @@
 # Dependency map
 
-What `claude-code-skills` 0.1.95 is built from, runs on and relies on: the
+What `claude-code-skills` 0.1.96 is built from, runs on and relies on: the
 plugins it ships, the languages it's written in, its runtimes and tools, every package
 at its exact version, the GitHub Actions it pins, the services it uses, and the sources
 its skills' facts cite.
@@ -16,33 +16,33 @@ freshness run and the release workflow both run it.
 
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
-| `standards` | 0.1.95 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.53.1 |
-| `engineering` | 0.1.95 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-28 |
-| `engineering` | 0.1.95 | Apache-2.0 | `architecture` | reviewed 2026-12-28 |
-| `engineering` | 0.1.95 | Apache-2.0 | `business-apps` | reviewed 2026-12-28 |
-| `engineering` | 0.1.95 | Apache-2.0 | `coding` | reviewed 2026-12-28 |
-| `engineering` | 0.1.95 | Apache-2.0 | `performance` | reviewed 2026-12-28 |
-| `engineering` | 0.1.95 | Apache-2.0 | `data` | reviewed 2026-12-28 |
-| `engineering` | 0.1.95 | Apache-2.0 | `git-workflows` | reviewed 2026-12-28 |
-| `engineering` | 0.1.95 | Apache-2.0 | `house-style` | reviewed 2026-12-28 |
-| `engineering` | 0.1.95 | Apache-2.0 | `human-factors` | reviewed 2026-12-28 |
-| `engineering` | 0.1.95 | Apache-2.0 | `manufacturing` | reviewed 2026-12-28 |
-| `engineering` | 0.1.95 | Apache-2.0 | `operations` | reviewed 2026-12-28 |
-| `engineering` | 0.1.95 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-28 |
-| `engineering` | 0.1.95 | Apache-2.0 | `research-and-decisions` | reviewed 2026-12-28 |
-| `engineering` | 0.1.95 | Apache-2.0 | `security` | reviewed 2026-12-28 |
-| `engineering` | 0.1.95 | Apache-2.0 | `testing` | reviewed 2026-12-28 |
-| `engineering` | 0.1.95 | Apache-2.0 | `user-experience` | reviewed 2026-12-28 |
-| `engineering` | 0.1.95 | Apache-2.0 | `visual-design` | reviewed 2026-12-28 |
-| `personal` | 0.1.95 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
-| `personal` | 0.1.95 | Apache-2.0 | `optical-discs` | reviewed 2026-12-28 |
+| `standards` | 0.1.96 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.53.1 |
+| `engineering` | 0.1.96 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-28 |
+| `engineering` | 0.1.96 | Apache-2.0 | `architecture` | reviewed 2026-12-28 |
+| `engineering` | 0.1.96 | Apache-2.0 | `business-apps` | reviewed 2026-12-28 |
+| `engineering` | 0.1.96 | Apache-2.0 | `coding` | reviewed 2026-12-28 |
+| `engineering` | 0.1.96 | Apache-2.0 | `performance` | reviewed 2026-12-28 |
+| `engineering` | 0.1.96 | Apache-2.0 | `data` | reviewed 2026-12-28 |
+| `engineering` | 0.1.96 | Apache-2.0 | `git-workflows` | reviewed 2026-12-28 |
+| `engineering` | 0.1.96 | Apache-2.0 | `house-style` | reviewed 2026-12-28 |
+| `engineering` | 0.1.96 | Apache-2.0 | `human-factors` | reviewed 2026-12-28 |
+| `engineering` | 0.1.96 | Apache-2.0 | `manufacturing` | reviewed 2026-12-28 |
+| `engineering` | 0.1.96 | Apache-2.0 | `operations` | reviewed 2026-12-28 |
+| `engineering` | 0.1.96 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-28 |
+| `engineering` | 0.1.96 | Apache-2.0 | `research-and-decisions` | reviewed 2026-12-28 |
+| `engineering` | 0.1.96 | Apache-2.0 | `security` | reviewed 2026-12-28 |
+| `engineering` | 0.1.96 | Apache-2.0 | `testing` | reviewed 2026-12-28 |
+| `engineering` | 0.1.96 | Apache-2.0 | `user-experience` | reviewed 2026-12-28 |
+| `engineering` | 0.1.96 | Apache-2.0 | `visual-design` | reviewed 2026-12-28 |
+| `personal` | 0.1.96 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
+| `personal` | 0.1.96 | Apache-2.0 | `optical-discs` | reviewed 2026-12-28 |
 
 ## Languages
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 556 |
-| JSON | 245 |
+| Markdown | 623 |
+| JSON | 246 |
 | Python | 79 |
 | YAML | 26 |
 | Shell | 4 |
@@ -146,8 +146,8 @@ again.
 | `project-bootstrap-and-audit` | nodejs.org | 1 |
 | `project-bootstrap-and-audit` | packaging.python.org | 1 |
 | `project-bootstrap-and-audit` | raw.githubusercontent.com | 1 |
-| `agent-engineering` | code.claude.com | 44 |
-| `agent-engineering` | arxiv.org | 28 |
+| `agent-engineering` | code.claude.com | 45 |
+| `agent-engineering` | arxiv.org | 33 |
 | `agent-engineering` | developers.openai.com | 14 |
 | `agent-engineering` | platform.claude.com | 13 |
 | `agent-engineering` | raw.githubusercontent.com | 12 |
@@ -166,6 +166,7 @@ again.
 | `agent-engineering` | github.blog | 2 |
 | `agent-engineering` | openai.com | 2 |
 | `agent-engineering` | support.claude.com | 2 |
+| `agent-engineering` | www.anthropic.com | 2 |
 | `agent-engineering` | agents.md | 1 |
 | `agent-engineering` | ai.meta.com | 1 |
 | `agent-engineering` | blog.google | 1 |
@@ -189,7 +190,6 @@ again.
 | `agent-engineering` | pypi.org | 1 |
 | `agent-engineering` | simonwillison.net | 1 |
 | `agent-engineering` | support.google.com | 1 |
-| `agent-engineering` | www.anthropic.com | 1 |
 | `agent-engineering` | www.legislation.gov.uk | 1 |
 | `agent-engineering` | www.ncsc.gov.uk | 1 |
 | `agent-engineering` | www.trychroma.com | 1 |
@@ -739,8 +739,8 @@ again.
 | `human-factors` | www.ri.cmu.edu | 1 |
 | `human-factors` | www.scielo.br | 1 |
 | `human-factors` | www.sciencedirect.com | 1 |
-| `manufacturing` | www.ssab.com | 53 |
-| `manufacturing` | www.osha.gov | 32 |
+| `manufacturing` | www.ssab.com | 54 |
+| `manufacturing` | www.osha.gov | 34 |
 | `manufacturing` | www.law.cornell.edu | 30 |
 | `manufacturing` | store.astm.org | 22 |
 | `manufacturing` | www.hypertherm.com | 20 |
@@ -836,6 +836,7 @@ again.
 | `manufacturing` | ideas.repec.org | 1 |
 | `manufacturing` | indfast.org | 1 |
 | `manufacturing` | knowledge.bsigroup.com | 1 |
+| `manufacturing` | law.resource.org | 1 |
 | `manufacturing` | library.ctr.utexas.edu | 1 |
 | `manufacturing` | mgsrl.com | 1 |
 | `manufacturing` | nucor.com | 1 |
@@ -854,6 +855,7 @@ again.
 | `manufacturing` | rules.dnv.com | 1 |
 | `manufacturing` | search.r-project.org | 1 |
 | `manufacturing` | sendcutsend.com | 1 |
+| `manufacturing` | service.dillinger.de | 1 |
 | `manufacturing` | std.samr.gov.cn | 1 |
 | `manufacturing` | support.minitab.com | 1 |
 | `manufacturing` | swisssteel-group.com | 1 |
@@ -879,7 +881,6 @@ again.
 | `manufacturing` | www.clevelandsteeltool.com | 1 |
 | `manufacturing` | www.conic.co.jp | 1 |
 | `manufacturing` | www.creusabro.com | 1 |
-| `manufacturing` | www.csb.gov | 1 |
 | `manufacturing` | www.dillonsupply.com | 1 |
 | `manufacturing` | www.dqsglobal.com | 1 |
 | `manufacturing` | www.eaton.com | 1 |
@@ -887,6 +888,7 @@ again.
 | `manufacturing` | www.emcoplastics.com | 1 |
 | `manufacturing` | www.emplastic.com | 1 |
 | `manufacturing` | www.eugenefast.com | 1 |
+| `manufacturing` | www.geon.com | 1 |
 | `manufacturing` | www.goengineer.com | 1 |
 | `manufacturing` | www.graco.com | 1 |
 | `manufacturing` | www.groupe-tma.com | 1 |
@@ -923,13 +925,13 @@ again.
 | `manufacturing` | www.uni-bell.org | 1 |
 | `manufacturing` | www.voestalpine.com | 1 |
 | `manufacturing` | www1.eere.energy.gov | 1 |
-| `operations` | learn.microsoft.com | 137 |
+| `operations` | learn.microsoft.com | 140 |
 | `operations` | www.law.cornell.edu | 19 |
 | `operations` | kubernetes.io | 16 |
 | `operations` | docs.docker.com | 12 |
-| `operations` | support.microsoft.com | 11 |
 | `operations` | github.com | 10 |
 | `operations` | raw.githubusercontent.com | 10 |
+| `operations` | support.microsoft.com | 10 |
 | `operations` | docs.aws.amazon.com | 9 |
 | `operations` | techcommunity.microsoft.com | 8 |
 | `operations` | www.cisa.gov | 8 |
@@ -953,7 +955,6 @@ again.
 | `operations` | man.openbsd.org | 2 |
 | `operations` | man7.org | 2 |
 | `operations` | support.google.com | 2 |
-| `operations` | suricata.io | 2 |
 | `operations` | www.att.com | 2 |
 | `operations` | www.debian.org | 2 |
 | `operations` | www.insurancejournal.com | 2 |
@@ -1004,6 +1005,7 @@ again.
 | `operations` | senders.yahooinc.com | 1 |
 | `operations` | starlink.com | 1 |
 | `operations` | substrate.office.com | 1 |
+| `operations` | suricata.io | 1 |
 | `operations` | wiki.almalinux.org | 1 |
 | `operations` | wiki.nftables.org | 1 |
 | `operations` | www.911.gov | 1 |

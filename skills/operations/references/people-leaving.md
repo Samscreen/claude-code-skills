@@ -83,7 +83,7 @@ Get-MgUserRegisteredDevice -UserId $upn -All |
 Connect-ExchangeOnline
 Set-Mailbox -Identity $upn -AccountDisabled:$true @preview
 Set-CASMailbox -Identity $upn -ActiveSyncEnabled $false @preview
-Get-InboxRule -Mailbox $upn | Format-Table Name, Enabled, ForwardTo, RedirectTo
+Get-InboxRule -Mailbox $upn -IncludeHidden | Format-List Name, Enabled, RedirectTo, Forward*
 ```
 
 Check the device list before disabling: a shared PC they registered is on it too. Blocking an
@@ -112,7 +112,7 @@ For a hostile leaver, don't wait 10 hours. Close their open sessions on each fil
   mailbox back, unlicensed, and its contents can be lost after 30 days. Run
   `Set-RemoteMailbox -Type Shared` on-premises and `Set-Mailbox -Type Shared` online (fact
   `leave-hybrid`).
-- **Look for forwarding before you hand it over.** Inbox rules survive the conversion.
+- **Look for forwarding before you hand it over.** Rules survive it.
 - **Copy the OneDrive files someone needs before you remove the license,** or within 60 days of it.
   Unlicensed, a OneDrive turns read-only at 60 days and is archived at 93, out of everyone's reach
   until you pay, even while the blocked account exists (fact `leave-onedrive-unlicensed`). Delete

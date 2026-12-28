@@ -44,8 +44,8 @@ Two copies in one cloud service are one copy for this purpose (fact `bak-oneclou
 | System | What | Mind |
 |---|---|---|
 | File servers | Data, share and NTFS permissions | Restore to a new place, then compare |
-| Active Directory | System state and one full server backup, from two domain controllers, daily | Useless after 180 days by default (fact `bak-tombstone`); keep the restore-mode password as long as the backups (fact `bak-dsrm`) |
-| SQL Server | Every database, with `master`, `msdb` and `model`; log backups in the full recovery model | The simple model loses everything since the last backup (fact `bak-sql-simple`) |
+| Active Directory | System state and one full server backup, from two domain controllers, daily | Useless after 180 days (fact `bak-tombstone`); keep the restore-mode password as long as the backups (fact `bak-dsrm`) |
+| SQL Server | Every database, with `master`, `msdb` and `model`; log backups in the full recovery model. **If a database or backup is encrypted, the certificate and its private key,** kept apart | The simple model loses everything since the last backup (fact `bak-sql-simple`). Without the key an encrypted one can't be opened on another server (fact `bak-sql-tde`) |
 | Virtual machines | Whole machines, application-aware | A crash-consistent copy may not hold a usable database |
 | Microsoft 365 | Mail, OneDrive, SharePoint and Teams files | Below |
 | Entra ID | Conditional Access policies, groups, app registrations | Below |
@@ -113,7 +113,8 @@ files you made; a backup file from a stranger can carry harm.
    that takes orders, then the rest.
 9. **Rebuild clean, scan the backup, then restore onto a clean network** (fact `bak-clean`). Pick a
    point before the attacker arrived, which can be weeks before the encryption.
-10. **Reset every password again once it's clean,** and find how they got in before reconnecting.
+10. **Reset every password again once it's clean,** service accounts and `krbtgt` (twice, by
+    `people-leaving`) included, and find how they got in before reconnecting.
 
 NCSC resets credentials early; CISA does it after the environment is clean. Do both: the early one
 slows the attacker, and the late one catches what they took meanwhile. Paying doesn't guarantee your
@@ -127,11 +128,9 @@ the restore-mode password, the last two sealed.
 
 - **The backup server in the domain, opened by the everyday admin account.** One password
   takes both.
-- **Trusting a green tick.** It says the job ran, not that the data comes back.
 - **Every rotated disk plugged in at once** (fact `bak-offline`).
-- **Counting sync or a recycle bin as a backup.** Both pass on a deletion, sooner or later.
+- **Counting sync or a recycle bin as a backup.** Both pass on a deletion.
 - **Restoring over the live system to test it.** Restore beside it, under another name.
-- **Wiping machines at once.** You lose how they got in, and they come back the same way.
 - **The plan kept on the file server** that is now encrypted.
 
 ## Audit
@@ -154,7 +153,6 @@ Severity uses the standard's status words.
   have to pay. In a survey Sophos paid for, 94% of organizations hit said the attackers tried, and
   57% of the attempts worked (fact `bak-sophos`). That's a vendor's survey: read it as direction.
 - **What others do:** one backup to a NAS in the domain, watched by email, never restored.
-- **What it costs:** a second place to keep copies, a few hours a quarter, and a person who owns it.
 - **When to choose differently:** data you can rebuild from elsewhere needs a tested rebuild, not a
   backup. A company wholly in the cloud skips Active Directory and still needs a copy elsewhere.
 
@@ -180,6 +178,7 @@ Severity uses the standard's status words.
 | `bak-dsrm` | Keep old restore-mode passwords | [AD forest recovery](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-determine-how-to-recover) | "DSRM password history in a safe place for as long as the backups are valid" | 2026-12-26 | 2027-12-26 |
 | `bak-sql-test` | Test every kind of SQL Server backup | [Back up and restore](https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/back-up-and-restore-of-sql-server-databases) | "You must test restoring every type of backup that you intend to use." | 2026-12-26 | 2027-12-26 |
 | `bak-sql-verify` | VERIFYONLY isn't a test | [VERIFYONLY](https://learn.microsoft.com/en-us/sql/t-sql/statements/restore-statements-verifyonly-transact-sql) | "does not attempt to verify the structure of the data" | 2026-12-26 | 2027-12-26 |
+| `bak-sql-tde` | An encrypted database needs its certificate and key | [TDE](https://learn.microsoft.com/en-us/sql/relational-databases/security/encryption/transparent-data-encryption) | "you must have backups of both the certificate and the private key" | 2026-12-28 | 2027-12-28 |
 | `bak-sql-simple` | The simple model | [Recovery models](https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/recovery-models-sql-server) | "Changes since the most recent backup aren't protected." | 2026-12-26 | 2027-12-26 |
 
 ## Sources

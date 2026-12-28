@@ -26,8 +26,9 @@ profile's supplier and a shop trial settle them.
    them at a recorded temperature. No maker gives a hard cold limit: test on the coldest shop day.
 5. **Hot-bend PVC-U in the makers' band, measured on the sheet:** 110 to 140 °C (230 to 284 °F),
    never at or below 90 °C (194 °F), and under 180 °C (356 °F), where it discolors, then degrades
-   (facts `plastic-oven-time`, `plastic-pvc-hot-band`). Read the surface with an IR thermometer
-   checked against a contact probe, or temperature strips. Ventilate. CPVC forms hotter: ask.
+   (facts `plastic-oven-time`, `plastic-pvc-hot-band`) and gives off hydrogen chloride, an acid gas
+   (fact `plastic-hcl`): exhaust it, and if it yellows or stings, heat off and leave. Read the
+   surface with a checked IR thermometer, or temperature strips. CPVC forms hotter: ask.
 6. **Time the heat by thickness, then confirm it.** Start a strip or radiant heater at 25 to
    40 s per mm (fact `plastic-strip-time`), and heat both sides from 3 mm (0.12 in) (fact
    `plastic-both-sides`); oven 3 min per mm (fact `plastic-oven-time`). For 1/8 in (3.2 mm): about
@@ -83,10 +84,7 @@ profile's supplier and a shop trial settle them.
 ## Mistakes
 
 - **Steel rules on plastic.** A steel R/t or springback formula fails: plastic creeps back.
-- **The heater's dial as the sheet temperature.** Measure the sheet.
 - **A cold-curve limit read as a cold-bend radius.** 250t is for a strip held curved.
-- **One angle reading, at release.** It moves for days.
-- **Cast urethane treated like TPU.** Heat chars a thermoset; it doesn't soften it.
 
 ## Audit
 
@@ -117,8 +115,6 @@ Severity uses the standard's status words.
 
 - **The advice:** hot-bend at a measured 110 to 140 °C.
 - **The reason:** too cold leaves a stressed, fragile bend; too hot discolors and fumes.
-- **What others do, and why:** Palram holds its clear sheet at 95 to 105 °C (203 to 221 °F) (fact
-  `plastic-both-sides`).
 - **What it costs:** a thermometer and the time to use it.
 - **When to choose differently:** the grade's maker gives another band.
 
@@ -139,6 +135,7 @@ Values from makers' guides, standards pages and papers, named above by ID. Check
 |---|---|---|---|---|---|
 | `plastic-strain-limit` | Strain (%) = 50·s/r; tolerable: PVC-U 0.20 %, CPVC 0.10 %, PE-HD 1.00 % | [Simona](https://www.simona.de/fileadmin/user_upload/Medien/Mediacenter/Technische_Informationen/technical.Handbook_SIMONA_Plastics.pdf) | "Tolerable surface-layer strain" | 2026-12-09 | 2027-12-09 |
 | `plastic-pipe-cold` | PVC pipe at 32 °F (0 °C) keeps 70 to 90 % of its 73 °F (23 °C) impact strength | [Uni-Bell](https://www.uni-bell.org/portals/0/ResourceFile/cold-weather-no-practical-effect-on-pvc-pipe-installation-and-use.pdf) | "the pipe still maintains 70% to 90% of its strength at 73°F" | 2026-12-09 | 2027-12-09 |
+| `plastic-hcl` | Overheated PVC | [Geon](https://www.geon.com/hubfs/Content/BC_Building-and-Construction/PG_Processing-Guide/PG0019BC_GEON-Pvc-Molding-Formulations-Injection-Guide.pdf) | "generating gaseous hydrogen chloride" | 2026-12-28 | 2027-12-28 |
 | `plastic-pvc-hot-band` | PVC-U sheet bends at 120 to 140 °C, never at or below 90 °C; above 180 °C it discolors, then degrades | [Kömmerling](https://www.komasheets.com/cms16/files/Koemmerling-PVC-U-sheets-in-use-brochure-24211700600826-web.pdf) | "must not be formed at and below the softening temperature" | 2026-12-09 | 2027-12-09 |
 | `plastic-hot-geometry` | Hot bend radius at least 2 to 3t; heated zone at least 5t; legs of 20t don't warp | [Kömmerling](https://www.komasheets.com/cms16/files/Koemmerling-PVC-U-sheets-in-use-brochure-24211700600826-web.pdf) | "The heated zone should have a width of at least five times the thickness of the sheet." | 2026-12-09 | 2027-12-09 |
 | `plastic-oven-time` | Oven: PVC-U 110 to 140 °C, 3 min/mm; PE-HD 125 to 150 °C, 6 min/mm; PVC-U elongation lowest at 135 °C | [Simona](https://www.simona.de/fileadmin/user_upload/Medien/Mediacenter/Verarbeitungshinweise/work.info_Thermoforming__Hot-Forming__Bending.pdf) | "The elongation at break of PVC-U has a minimum at 135 °C." | 2026-12-09 | 2027-12-09 |

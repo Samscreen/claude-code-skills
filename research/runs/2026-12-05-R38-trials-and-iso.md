@@ -1,5 +1,7 @@
 # Verification: R38 field trials and ISO 9001 (2026-12-05)
 
+**Edited 2026-12-28:** lines that described one shop now give the general case. No finding changed.
+
 Research for a small US maker of replacement screen media on running a fair paired field trial of screen media, and what ISO 9001 certification takes for a small fabricator. It ran in a session on
 2026-12-05, not from a claude.ai prompt, and is filed here because the owner allowed the general
 research to be public (`docs/decisions.md`, 2026-12-04). It builds on R33 to R37, and "the
@@ -375,7 +377,7 @@ titles and R33-HFSQ §4, which quotes 7.5, 8.3, 8.6, 8.7 and 7.1.5):
   - NIST MEP success stories: a 12-person plastics firm certified with "48 hours of assistance
     over six days" [P30a]; a kitting firm "in under 10 months" [P30b].
   - Wisconsin MEP (2026): "Typical implementations take six to twelve months" [P30c].
-- **Estimate for the fabricator (inference):** at 30 to 45 effective personnel, one site,
+- **Worked estimate (inference):** taking 30 to 45 effective personnel on one site,
   4 initial audit days at $1,200 to $2,500 = $4,800 to $10,000, plus fees and travel; about
   $2,000 to $4,000 a year in surveillance; the largest cost is internal time (a quality lead at
   a large fraction of a person for 6 to 12 months) and any consultant days.

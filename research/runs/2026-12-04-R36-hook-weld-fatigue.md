@@ -1,5 +1,7 @@
 # Verification: R36 hook-weld fatigue (2026-12-04)
 
+**Edited 2026-12-28:** lines that described one shop now give the general case. No finding changed.
+
 Research for a small US maker of replacement screen media on fillet-welding a 3/16 in A36 hook strip to A36 or AR perforated plate on a vibrating screen: fatigue, stitch against continuous welds, weld size, preheat and heat input. It ran in a session on
 2026-12-04, not from a claude.ai prompt, and is filed here because the owner allowed the general
 research to be public (`docs/decisions.md`, 2026-12-04). It builds on R33, R34 and R35, and "the
@@ -84,7 +86,7 @@ brief lists under /home/user/claude-code-skills/research/runs/.
    [F10]. D1.1 bases acceptance on A514-class steel on inspection at least 48 h after welding
    [R35-practice §6.3].
 9. **Toe treatment on these joints has limits.** On the AR-plate side, burr grinding or TIG
-   dressing is practical with the fabricator's DC TIG machine. SSAB says its steels "can be
+   dressing is practical with a DC TIG machine. SSAB says its steels "can be
    TIG-dressed without preheating" [F10]. On the strip side, grinding is barely possible: the
    minimum depth of 0.5 mm exceeds 7 % of 4.8 mm [F14][F10]. HFMI does not fit this joint. Its
    rules cover plate from 5 mm, call load-carrying lap joints "not considered suitable", and allow
@@ -345,7 +347,7 @@ staying under B and C. The continuous weld is therefore the one that tolerates a
 | Method | Typical gain | Limits | Practical here? |
 |---|---|---|---|
 | Burr grinding | "typical increase in FAT of 30%" [F10]. IIW: factor 1.3 for details of FAT 90 or below, at most FAT 112 [F14] | Depth at least 0.5 mm, at most 2 mm or 7 % of t (5 % over 40 mm); tool diameter at least 0.25t [F14][F10]. Only toe cracks; can push the crack to the root [F14] | **AR side: yes.** Strip side: 7 % of 4.8 mm is 0.33 mm, under the 0.5 mm minimum, so no (arithmetic) |
-| TIG dressing | 30 % on FAT [F10] | 12-17 V DC, torch 0.2-1.5 mm in front of the toe; start and stop in weld metal. "Steels from SSAB can be TIG-dressed without preheating" [F10] | Yes, with the fabricator's DC TIG. The dressing pass makes a new HAZ in the AR plate (inference), so qualify it |
+| TIG dressing | 30 % on FAT [F10] | 12-17 V DC, torch 0.2-1.5 mm in front of the toe; start and stop in weld metal. "Steels from SSAB can be TIG-dressed without preheating" [F10] | Yes, with a DC TIG machine. The dressing pass makes a new HAZ in the AR plate (inference), so qualify it |
 | Hammer and needle peening | IIW covers both [F15] | D1.1:2000 5.27 bans peening of the surface layer. It allows toe peening for tubular connections and as an engineer-approved repair (8.4) [F3]. Not for joints under dominant compression [F10] | Only as a written, approved repair (inference) |
 | HFMI | +4 FAT classes for yield under 355 MPa, +1 per 200 MPa above, up to 8; studied to 1300 MPa yield [F15]. S700 cruciforms gained a factor of 1.59 against 1.35 for S355 [F16] | Plate 5-50 mm; load-carrying lap joints "not considered suitable"; no credit above R = 0.52 without testing [F15] | No. The strip is 4.8 mm, the joint is a load-carrying lap, and the clamp preload raises R (inference) |
 | Weld profiling (whole face) | as grinding [F14] | [F14] | Not worth it on a 3/16 in fillet (inference) |
@@ -404,7 +406,7 @@ bigger fillet, which the strip edge cannot take (inference).
 | Burn-through and undercut on the 3/16 in strip | Lincoln's 3/16 in horizontal fillet (GMAW-S) runs 12.5-13.9 kJ/in arc energy; spray fillets on 5/16 in plate run about 28 kJ/in [R35-practice §4.1] | **Upper end about 0.9 kJ/mm (23 kJ/in heat input, about 29 kJ/in arc energy)** (inference) |
 | Lack of fusion on the thick plate | Short-circuit transfer: "danger of 'cold lapping' on thicker metals" [W4]; usable to about 0.20 in and prone to incomplete fusion [W5]; "not a good choice for thicker base materials" [W7]; not prequalified in D1.1 [F3 3.2.1] | **Lower end about 0.5 kJ/mm (13 kJ/in) with a spray-type mode**: pulsed GMAW, metal-cored or gas-shielded FCAW (inference) |
 
-**The fabricator's machines.** The Flextec 500X has "basic pulse MIG capability" as standard,
+**An example machine.** The Flextec 500X has "basic pulse MIG capability" as standard,
 but its synergic pulse modes need an ArcLink-capable feeder such as a Power Feed [W6]. Pulsed
 spray is "more resistant to lack of fusion defects" than other GMAW modes [W5]. Measure pulsed
 heat input with instantaneous energy or power, not volts times amps [R35-practice §5.1].

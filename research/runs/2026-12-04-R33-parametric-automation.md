@@ -1,5 +1,7 @@
 # Verification: R33 parametric automation (2026-12-04)
 
+**Edited 2026-12-28:** lines that described one shop now give the general case. No finding changed.
+
 Research for a small US fabricator's engineering team on parametric design, configurators, PDM and automation for a small shop. It ran in a session on
 2026-12-04, not from a claude.ai prompt, and is filed here because the owner allowed the general
 research to be public (`docs/decisions.md`, 2026-12-04). "The owner" in the text is that
@@ -56,7 +58,7 @@ resolve in *Sources* at the end. "Not found" means searched for and not found.
    Standard [P-DWCMP]. A reseller puts most DriveWorks projects at **$12,000 to $60,000**,
    implementation included [S-GEDWBG]. DriveWorks 23 SP1 and later support SOLIDWORKS 2026
    [P-DWVER].
-4. **Epicor CPQ drives SOLIDWORKS, but not yet the release the shop runs.** Its CAD outputs run
+4. **Epicor CPQ drives SOLIDWORKS, but not yet the newest release.** Its CAD outputs run
    on an "Output Builder" installed on the customer's own Windows CAD workstation. Its
    qualified-versions table (updated 2026-07-14) lists SOLIDWORKS only up to **2024 SP5,
    supported until December 2026**; 2025 and 2026 aren't listed [P-CPQCAD]. It connects to

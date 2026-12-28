@@ -85,7 +85,7 @@ channel 24.250 in inside. The nominal gap is 0.250 in.
 | Plates A and B, plasma, each | 0.040 | 1.02 |
 | Weld fit-up and shrinkage | 0.0625 | 1.59 |
 | **Worst case** (sum) | **0.205** | **5.21** |
-| **RSS** (root of the sum of squares) | **0.105** | **2.66** |
+| **RSS** (root of the sum of squares) | **0.105** | **2.67** |
 
 Worst case, the gap runs 0.045 to 0.455 in, so every set fits. RSS suggests 0.105 in nominal would
 do. In 400,000 simulated sets, that gap jams 0.14 % with processes centered, and 47 % with each

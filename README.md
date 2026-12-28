@@ -110,7 +110,7 @@ Each skill opens with a table of its modules and when to read each. The first be
 | Skill | What it helps with |
 |---|---|
 | [`project-bootstrap-and-audit`](skills/project-bootstrap-and-audit/SKILL.md) | Setting up a repository, auditing one, or finding what's out of date in it, against a written standard (v0.53.1) |
-| [`agent-engineering`](skills/agent-engineering/SKILL.md) | Building with AI agents: context files, skills, hooks, prompt injection, choosing a model, and what AI costs |
+| [`agent-engineering`](skills/agent-engineering/SKILL.md) | Building with AI agents: context files, skills, hooks, prompt injection, choosing a model, what AI costs, and specialist reviewers for work before it goes out |
 | [`git-workflows`](skills/git-workflows/SKILL.md) | Commits, pull requests, conflicts, CI, leaked secrets, releases, versions and forks |
 
 ### Build software
@@ -138,7 +138,7 @@ Each skill opens with a table of its modules and when to read each. The first be
 |---|---|
 | [`operations`](skills/operations/SKILL.md) | A small company's IT: Windows Server, Microsoft 365, email, payment fraud, protecting PCs and the first hours of a break-in, backups, networks, phones, shop machines, Linux and cloud services |
 | [`business-apps`](skills/business-apps/SKILL.md) | Word, Excel, PDF, Google Sheets, Microsoft 365, Epicor Kinetic and SOLIDWORKS |
-| [`manufacturing`](skills/manufacturing/SKILL.md) | Metal fabrication: choosing plate, cutting, bending, welding, machining, drawings and quality; stock, quotes and shipping; work instructions and safety; and buying, guarding and maintaining machines |
+| [`manufacturing`](skills/manufacturing/SKILL.md) | Metal fabrication: choosing plate, cutting, bending, welding, machining, drawings and quality; stock, quotes and shipping; work instructions; safety, with draft lockout and safety forms; and buying, guarding and maintaining machines |
 | [`optimization-and-scheduling`](skills/optimization-and-scheduling/SKILL.md) | Schedules, rosters and lead times by solver or simple rule, with room for people's judgment |
 
 ### Decide, and work with people

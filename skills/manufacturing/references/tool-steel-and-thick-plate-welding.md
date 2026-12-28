@@ -51,11 +51,11 @@ hardfacing, `wear-surfacing`; choosing and heat treating tool steel, `tool-steel
    `tsw-hardox-600-austenitic`, `tsw-hardox-extreme`). SSAB notes such joints can't be flame cut
    later, and allows stress relief on Hardox HiTuf alone.
 10. **The heat's chemistry sets preheat, not the grade name.** Two mills' "AR500" are two steels
-    with two tables, and North American mills publish little for thick joints. Use the mill on
-    the certificate; with no table, calculate from its chemistry (facts `tsw-algoma-mtr-ce`,
-    `weld-ssab-cet`) and qualify by test. Hydrogen follows the mill: SSAB 5 ml/100 g (fact
-    `weld-ar400f-preheat`), Algoma H8 with more preheat above it; on thick restrained joints use
-    the lower limit.
+    with two tables, and North American mills publish little for thick joints. Use the mill on the
+    certificate; with no table, calculate from its chemistry, up to 0.32 % carbon (facts
+    `tsw-algoma-mtr-ce`, `weld-ssab-cet`, `weld-cet-range`), and qualify by test. Hydrogen follows
+    the mill: SSAB 5 ml/100 g (fact `weld-ar400f-preheat`), Algoma H8 with more preheat above it; on
+    thick restrained joints use the lower limit.
 11. **Grind a thermal-cut joint face to bright metal.** Hardox cuts carry an oxide or nitride skin
     (fact `cut-weld-oxide`); some mills grind deeper (fact `cut-weld-grind`). Air and nitrogen
     plasma nitride causes porosity (fact `tsw-air-plasma-nitride`). Hypertherm calls oxygen

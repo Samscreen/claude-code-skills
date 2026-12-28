@@ -72,12 +72,15 @@ page for the exact version before booking the window.
 
 1. Check that replication is clean and the forest is at 2008 level or higher (fact
    `wsu-forest-2008`). SYSVOL must be on DFS Replication.
-2. Join a clean 2025 server, promote it, and let it replicate. Promoting the first one extends the
+2. **Find what still uses RC4,** from events 4768 and 4769 on today's domain controllers, and fix or
+   replace it. A 2025 domain controller issues no RC4 sign-in tickets, so an old device that knows
+   nothing else can't sign in there (fact `wsu-rc4`).
+3. Join a clean 2025 server, promote it, and let it replicate. Promoting the first one extends the
    schema, so back up a domain controller first.
-3. Check it, then move the five operations master roles.
-4. Point DNS clients, DHCP options and anything with a typed address at the new servers. **This is
+4. Check it, then move the five operations master roles.
+5. Point DNS clients, DHCP options and anything with a typed address at the new servers. **This is
    what breaks**: printers, switches and applications that name the old server.
-5. Turn an old one off for two weeks. If nothing complains, turn it on and demote it properly.
+6. Turn an old one off for two weeks. If nothing complains, turn it on and demote it properly.
 6. Raise the functional level only when no older domain controller is left. The 2025 level takes
    Server 2025 controllers alone (fact `wsu-level`), and there's no simple way back.
 
@@ -178,6 +181,7 @@ a live domain.
 | `wsu-license` | Each version needs its own license | [Microsoft Learn](https://learn.microsoft.com/en-us/windows-server/get-started/install-upgrade-migrate) | "each Windows Server upgrade requires a separate license" | 2026-12-26 | 2027-12-26 |
 | `wsu-dc-inplace` | Don't upgrade a domain controller in place | [Microsoft Learn](https://learn.microsoft.com/en-us/windows-server/get-started/upgrade-in-place) | "Don't use in-place upgrade for servers that run Active Directory Domain Services (AD DS)." | 2026-12-26 | 2027-12-26 |
 | `wsu-dc-clean` | Promote clean servers instead | [Microsoft Learn](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/upgrade-domain-controllers) | "The recommended way to upgrade a domain is to use a clean OS install to promote new servers to DCs" | 2026-12-26 | 2027-12-26 |
+| `wsu-rc4` | Domain controllers on Server 2025 issue no RC4 sign-in tickets | [Microsoft Learn](https://learn.microsoft.com/en-us/windows-server/security/kerberos/detect-remediate-rc4-kerberos) | "domain controllers don't issue RC4 Ticket Granting Tickets" | 2026-12-28 | 2027-12-28 |
 | `wsu-panther` | Setup's logs | [Microsoft Learn](https://learn.microsoft.com/en-us/windows-server/get-started/upgrade-in-place) | "analyze the Setup log files in the C:\Windows\Panther directory" | 2026-12-26 | 2027-12-26 |
 | `wsu-print` | Print can't be upgraded in place | [Microsoft Learn](https://learn.microsoft.com/en-us/windows-server/get-started/upgrade-migrate-roles-features) | "Print and Fax Services No Yes" | 2026-12-26 | 2027-12-26 |
 | `wsu-forest-2008` | 2019 and later need a 2008 forest level | [Microsoft Learn](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/upgrade-domain-controllers) | "requires a Windows Server 2008 forest functional level as a minimum" | 2026-12-26 | 2027-12-26 |
