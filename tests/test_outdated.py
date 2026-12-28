@@ -246,6 +246,22 @@ def test_the_report_names_what_needs_action_and_fails_on_it(tmp_path, monkeypatc
     assert code == 1
 
 
+def test_a_setup_action_given_several_versions_reads_each(tmp_path, monkeypatch):
+    # setup-python takes one version to a line; blank lines name none.
+    tags(monkeypatch, {})
+    workflow = (
+        "jobs:\n  test:\n    runs-on: ubuntu-24.04\n    steps:\n"
+        f"      - uses: actions/setup-python@{PIN} # v7.0.0\n"
+        "        with:\n          python-version: |\n            3.14\n\n            3.15\n"
+    )
+    path = tmp_path / ".github/workflows/ci.yml"
+    path.parent.mkdir(parents=True)
+    path.write_text(workflow, encoding="utf-8")
+    results = outdated.scan(tmp_path, fake_fetch(REGISTRY), TODAY)
+    runtimes = {(r.used, r.state) for r in results if r.kind == "runtime"}
+    assert runtimes == {("3.14", "behind"), ("3.15", "current")}
+
+
 def test_pinned_requirements_and_moving_tags_are_read(tmp_path, monkeypatch):
     tags(monkeypatch, {})
     files = {

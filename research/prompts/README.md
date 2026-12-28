@@ -115,6 +115,9 @@ How to save a report and send it back is in [Taking in a result](../README.md#ta
 | R73 | 2 | [R73-from-a-spreadsheet-to-a-real-tool.md](R73-from-a-spreadsheet-to-a-real-tool.md) | From a request or a spreadsheet to a working tool | from-request-to-tool | |
 | R74 | 2 | [R74-taking-in-messy-files-and-pages.md](R74-taking-in-messy-files-and-pages.md) | Taking in data from people's files, PDFs and web pages | data-intake | |
 | R75 | 2 | [R75-numbers-from-small-samples.md](R75-numbers-from-small-samples.md) | Trusting numbers from small samples | small-data-statistics | |
+| R76 | 1 | [R76-testing-features-that-use-ai.md](R76-testing-features-that-use-ai.md) | Testing a program that uses an AI model | testing-ai-features | |
+| R77 | 2 | [R77-building-mcp-servers.md](R77-building-mcp-servers.md) | Building an MCP server any AI tool can use safely | mcp-servers | |
+| R78 | 3 | [R78-what-the-last-batch-left-out.md](R78-what-the-last-batch-left-out.md) | What R61, R63, R64 and R65 left out: Linux packages, app approvals, IIS under load, three model bills | linux-app-shipping, microsoft-365-automation, load-testing, ai-running-costs | |
 
 Four topics were researched in the building session, before these prompts, so none has a prompt
 here. Their results are filed with the rest:

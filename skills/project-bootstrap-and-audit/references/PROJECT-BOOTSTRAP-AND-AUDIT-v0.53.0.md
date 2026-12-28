@@ -2,9 +2,9 @@
 name: project-bootstrap-and-audit
 description: "Re-runnable configuration standard for one maintainer. A skill whose procedure is its SKILL.md, with this file and the other references read in ranges rather than end to end, that proposes changes to itself at the approval gate. Chooses a language and a shape for something new, sets up the repository, retrofits an existing one, or audits configuration that already exists — against a two-axis stakes model and ten dimensions, then sequences what is left. Emits a fixed schema so two runs on the same repository produce comparable output. Folds in file governance, the release and deploy currency gate, secret handling, licensing, and cross-repository contracts. Stops at a hard approval gate before changing anything."
 metadata:
-  version: "0.52.3"
-  updated: "2026-12-03"
-  supersedes: "0.52.2"
+  version: "0.53.0"
+  updated: "2026-12-28"
+  supersedes: "0.52.3"
   reading: "Read in ranges. Start at the skill's SKILL.md, whose routing table names the sections each job takes."
   absorbs: "REPO-RECON.md, TEST-PROCEDURE.md, the standalone test procedure for this file — all deleted, their content is below"
   standards_repo: "<asked at the Phase 3 wait, recorded in the Phase 0 block — none is a valid answer>"
@@ -4693,6 +4693,13 @@ development is for. Versions 1.0.0 through 1.12.1 are the same content as 0.1.0 
 records are append-only and are not edited for this.
 
 ## Entries
+
+**0.53.0**: **one new job**, F174, approved by the owner on 2026-12-28: *keep current*. It sweeps
+a repository for known vulnerabilities, ended and ending support, abandoned packages, deprecated
+calls, platform changes, old versions and expired facts, orders them by what goes wrong if they're
+left, and stops with one list. Its procedure is a module of the skill, `keeping-current`, not a
+section here, so no phase, dimension or schema field changed; the self-check's `job` takes the new
+name. Dimension 8 still rates a repository's dependencies during an audit.
 
 **0.52.3**: **one correction**, F173, approved by the owner on 2026-12-03 after R25: *Language
 toolchains*' Rust row names 1.100.1 (2026-11-27), not 1.99.1, and its lockfile cell says what

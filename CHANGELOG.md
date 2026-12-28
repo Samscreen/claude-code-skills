@@ -6,6 +6,19 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.86] - 2026-12-28
+
+### Added
+
+- `project-bootstrap-and-audit`'s `keeping-current`, and standard v0.53.0: a new job that finds what's out of date in a repository,
+  from known vulnerabilities and ending support to deprecated calls and expired facts, puts the riskiest first, and stops with one
+  list to approve.
+- Research prompts R76 to R78: testing features that use AI, building MCP servers, and what R61, R63, R64 and R65 left out.
+
+### Fixed
+
+- `skillcheck --outdated` reads each version when a setup action is given several, instead of printing them as one.
+
 ## [0.1.85] - 2026-12-28
 
 ### Changed

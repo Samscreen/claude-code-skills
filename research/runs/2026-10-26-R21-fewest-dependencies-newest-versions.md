@@ -20,6 +20,7 @@ standard, and dates that need action. The rest is a lead until a skill uses it.
 | PowerShell 7.4 and 7.5 end on 2026-11-10; 7.6 LTS on 2028-11-14 | verified; the current 7.6 patch, contested in the report, is 7.6.6 per Microsoft | [PowerShell support lifecycle](https://learn.microsoft.com/en-us/powershell/scripting/install/powershell-support-lifecycle?view=powershell-7.6) |
 | .NET 8 and 9 end on 2026-11-10; .NET 10 on 2028-11-14 | verified | [.NET support policy](https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core) |
 | Python 3.10 reached end of life on 2026-10-01 | verified | [Status of Python versions](https://devguide.python.org/versions/) |
+| Q4: newest means the newest supported line at its newest patch | used in `keeping-current` on 2026-12-28 as rule 4, with each line's dates read from endoflife.date that day | [endoflife.date](https://endoflife.date/api/v1/products/python/) |
 | Everything else in the report | not yet checked | checked when a skill that relies on it is built (`research/README.md`) |
 
 ---

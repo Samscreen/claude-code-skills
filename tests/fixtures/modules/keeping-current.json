@@ -1,0 +1,42 @@
+[
+  {
+    "query": "What's out of date in this repository? Check the packages, Python and Node versions, and anything losing support.",
+    "should_trigger": true
+  },
+  {
+    "query": "We haven't touched this project in a year. Find what needs updating and tell me what to do first.",
+    "should_trigger": true
+  },
+  {
+    "query": "Which of our repositories run on something that reaches end of life in the next six months?",
+    "should_trigger": true
+  },
+  {
+    "query": "Do a quarterly maintenance sweep of this repo and give me a list to approve before you change anything.",
+    "should_trigger": true
+  },
+  {
+    "query": "Are we calling any deprecated APIs that are about to be removed?",
+    "should_trigger": true
+  },
+  {
+    "query": "Audit this repository's setup against our standard.",
+    "should_trigger": false,
+    "note": "project-bootstrap-and-audit's audit job"
+  },
+  {
+    "query": "Add a date-parsing library to this Python project and pin it.",
+    "should_trigger": false,
+    "note": "supply-chain-security"
+  },
+  {
+    "query": "Pin the actions in our GitHub workflows to commit SHAs.",
+    "should_trigger": false,
+    "note": "action-pinning"
+  },
+  {
+    "query": "Upstream released a new version of the project we forked. How do we take it in?",
+    "should_trigger": false,
+    "note": "keeping-a-fork"
+  }
+]

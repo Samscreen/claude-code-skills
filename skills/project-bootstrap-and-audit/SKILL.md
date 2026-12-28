@@ -1,17 +1,17 @@
 ---
 name: project-bootstrap-and-audit
-description: "Sets up, retrofits or audits a repository against the PROJECT-BOOTSTRAP-AND-AUDIT standard: structure, CI, agent files, secrets, dependencies, licensing, release readiness. Stops for approval before changing anything."
+description: "Sets up or audits a repository against the PROJECT-BOOTSTRAP-AND-AUDIT standard, or finds what's out of date in it: structure, CI, agent files, secrets, dependencies, licenses, releases. Stops for approval before changes."
 license: CC0-1.0
 metadata:
-  standard-version: "0.52.3"
-  files-sha256: "373c330014689199e5b8f2528d5c89aec762d3c18cbe5d255f4aa90dbf092559"
+  standard-version: "0.53.0"
+  files-sha256: "6ee51cc1c178856895e87066510223f8ac0523f95246c9040d50e9fde6ee9188"
 ---
 
 # Project bootstrap and audit
 
 This is the standard's procedure: the jobs, what each reads, the two stops and the report. The
 rules it runs by are in `references/`, and
-[the standard file](references/PROJECT-BOOTSTRAP-AND-AUDIT-v0.52.3.md) holds the phases, the
+[the standard file](references/PROJECT-BOOTSTRAP-AND-AUDIT-v0.53.0.md) holds the phases, the
 dimensions and the rest.
 
 Run this to set up a repository, retrofit one, or check whether existing configuration
@@ -55,7 +55,7 @@ skill's folder. It hashes every file of the skill but this one and compares the 
 
 Then check that this copy is current. With `curl`, not a web-fetch tool, read `standard-version`
 from https://raw.githubusercontent.com/Samscreen/claude-code-skills/main/skills/project-bootstrap-and-audit/SKILL.md
-If it's newer than this file's, say so in one line, record it in Phase 0's `notes`, and go on:
+If the two differ, say which is newer in one line, record it in Phase 0's `notes`, and go on:
 it's a warning, never a stop. If the fetch fails, say "could not check" and go on.
 
 ## What this is for
@@ -108,7 +108,7 @@ reads everything has paid for attention it did not use and diluted the rules it 
 and it is authoritative where a line number would only be a hint:
 
 ```
-grep -n '^# \|^## ' references/PROJECT-BOOTSTRAP-AND-AUDIT-v0.52.3.md
+grep -n '^# \|^## ' references/PROJECT-BOOTSTRAP-AND-AUDIT-v0.53.0.md
 ```
 
 Some of those matches are **inside template code blocks, not sections:** `# <project name>`
@@ -141,6 +141,7 @@ heading index finds it in one match; the standard file holds every one this tabl
 | **Choose a language and a shape** before any source exists, with no repository yet or in one that holds no source | *Choosing a language and runtime*, *Choosing the shape* and *Project shapes and layout*. In a repository, *The run* as well: phases 0–3, stopping at the Phase 3 wait with the recommendation, and *The report* below for the shape of its report | Everything else, until the choice is made. Setting it up is then the row above |
 | **Write a missing config file** | *Starter file contents* and *The configuration file map* | Everything else |
 | **Cut a release or a deploy** | *The release and deploy currency gate*, plus version reconciliation in dimension 10 | Phases 1–9 |
+| **Keep a repository current** — what's out of date, untouched for months, losing support or calling deprecated APIs, and what to update first | Open [`keeping-current`](references/keeping-current.md) before the others, and of *Facts with an expiry date* only *Language toolchains*. One wait, after its list; it emits no phase blocks, and its report is the header, the list and the self-check | Everything else |
 | **Prune files** | *File governance* | Everything else |
 | **Two repositories are involved, or more** | *Cross-repository contracts* — including the fleet case, and the copied-file trade | Nothing extra |
 | **Plan what happens next** | *The run*, phase 9 | Everything else, if the audit is already done |
@@ -162,6 +163,14 @@ it is the only part of this skill that asks the run to report on itself.
 **Survey mode is the whole of the old reconnaissance pass.** Phases 0–5 are read-only and
 produce more than a separate survey tool did. If you were asked only to look, run them, emit
 their blocks, and stop before Phase 6.
+
+## Modules
+
+A module holds one job whole, and isn't part of the standard file.
+
+| Module | Read it for |
+|---|---|
+| [`keeping-current`](references/keeping-current.md) | Versions behind, ended or ending support, deprecated calls, known vulnerabilities and expired facts, as one list to approve |
 
 ## What not to read during a run
 

@@ -24,7 +24,7 @@ conformance:
   standard_version: "<metadata.version, read from the frontmatter>"
   standard_sha256: "<Step 0's files-sha256, or the sha256 of the one file this run read | unknown>"
                                         # shows which bytes ran
-  job: <survey | choose | set up | audit | release | prune | validate>
+  job: <survey | choose | set up | audit | release | keep current | prune | validate>
   sections_read: [<by name>]
   sections_skipped: [<by name>]
 
@@ -36,7 +36,8 @@ conformance:
 
   # Gates
   waits_observed: <int>                 # 2 on a full run OR an audit stopping at the gate;
-                                        # 1 on a survey, or on a run that stops at Phase 3.
+                                        # 1 on a survey, on a run that stops at Phase 3,
+                                        # or on keep current, at its list.
                                         # An unattended run's Phase 3, met by answers
                                         # given in advance, counts.
                                         # Count a wait when you STOP at it —

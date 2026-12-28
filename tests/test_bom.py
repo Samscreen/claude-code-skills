@@ -372,3 +372,22 @@ def test_a_file_a_merge_left_unresolved_counts_once(tmp_path):
     merged = subprocess.run(["git", "-C", str(root), "merge", "-q", "theirs"], capture_output=True)
     assert merged.returncode != 0  # the conflict is the point
     assert bom.collect(root).languages["Markdown"] == before
+
+
+def test_each_ci_job_gives_its_runner_and_tools_with_its_own_settings():
+    # A job that calls a reusable workflow has no steps, and one after it is still read.
+    install = {"run": "go install example.com/tool/v2@v$TOOL"}
+    jobs = {
+        "shared": {"uses": "./.github/workflows/shared.yml"},
+        "test": {
+            "runs-on": "ubuntu-24.04",
+            "env": {"TOOL": "2.1.0"},
+            "steps": [{"uses": "actions/setup-node@v7", "with": {"node-version": "26"}}, install],
+        },
+    }
+    where = (".github/workflows/ci.yml",)
+    assert set(bom._ci_tools([(where[0], "", {"jobs": jobs})])) == {
+        bom.Tool("GitHub-hosted runner", "ubuntu-24.04", "operating-system", where),
+        bom.Tool("Node.js", "26", "platform", where),
+        bom.Tool("tool", "v2.1.0", "application", where, "pkg:golang/example.com/tool/v2@v2.1.0"),
+    }
