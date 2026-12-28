@@ -3,7 +3,7 @@ name: testing
 description: "Tests: strategy, data, doubles, coverage, load tests, checks that can fail, oracles, screenshots, flaky and agent-written tests, hardware, tests a person runs. Read it before writing or fixing tests, if wrong output passes, or for questions on tests."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-28"
 ---
 
 # Testing
@@ -41,6 +41,9 @@ the one that fits before answering.
    one as an option. End by naming the one file to send back, and say the folder can then be deleted.
 8. **A pass on one system says nothing about another.** Run on Windows and on Linux where the program
    is for both, and name in the result which ones ran.
+9. **A fix looks for its relatives.** The test that fails without the fix guards one place. Name the
+   mistake, search for it everywhere it could be, prove the search finds the first one in the old
+   code, and say how many places it looked at (`bug-families`).
 
 ## Modules
 
@@ -58,6 +61,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`acceptance-runs`](references/acceptance-runs.md) | Unattended acceptance runs on real hardware: a health check before the run, a device lost mid-run, rig failures told from product failures, retries, run tiers, the evidence a run keeps; fault injection for disk, memory and network faults on Linux, Windows and macOS |
 | [`test-strategy`](references/test-strategy.md) | Choosing what to test and how: the mix of unit, integration and end-to-end tests, test sizes, testing a command-line program, test data and factories, finding what no test covers, tests always skipped, and metamorphic and differential testing where no expected output exists |
 | [`load-testing`](references/load-testing.md) | How many people a web tool can serve at once: people into requests a second, open and closed load, coordinated omission, a script that ramps up and stops at the limit, k6 and Locust, permission, sign-in rushes, what to fix when a server falls over |
+| [`bug-families`](references/bug-families.md) | After a fix: where else the same mistake is, naming it, searching for its relatives, proving the search would have found the first one, whether to keep the search as a test, and when to change what allows the bug |
 
 ## When something here is wrong
 

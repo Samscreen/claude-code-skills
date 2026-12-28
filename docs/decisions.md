@@ -6,6 +6,21 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-28: after a fix, look for its relatives
+
+- **Asked, by the owner:** "i feel that you fix and then test for, and revert test for, things you already done specifically. do you
+  include these tests to look for similar errors, or errors in  the same family?" (2026-12-28).
+- **Found:** the standard had the rule ("A fix to one instance is followed by a sweep for its shape"), and neither the `testing` nor
+  the `coding` skill did, nor this repository's per-task checklist. So sessions here followed it at times and not always.
+- **Built:** `bug-families`, a rule in both routers and a line in the checklist. Homes considered for the module: `test-gates`,
+  `test-strategy` and `flaky-tests`, each within 800 characters of the 16,000 limit.
+- **Tried on today's own fixes:** two router rows had promised topics their modules didn't hold. A search over all 219 rows flagged
+  63; the likeliest 43 were read by hand, and none was a fault. A first version of the search had found nothing, and missed both known
+  errors when run on the old text. It isn't kept as a check: too many false alarms.
+- **Routing, tried once:** six of seven requests did as they should, the owner's own question among them. The seventh, about a third
+  null check, stopped at `coding`, whose rule names the module. `test-gates` kept seven of its eight.
+- **Not changed:** the standard, which already says it. Released as 0.1.88.
+
 ## 2026-12-28: every document checked against the repository, and rewritten where a reader needed it
 
 - **Asked, by the owner:** "review all document ion on both repos. update. and make it look pretty with graphs, charts, images",

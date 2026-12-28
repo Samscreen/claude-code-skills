@@ -16,6 +16,9 @@ Run before claiming any task complete. Answer from output, not from memory.
 - [ ] A test exists that fails without this change. **I ran it against the old code and
       watched it fail**, rather than assuming it would.
 - [ ] The assertion checks the value, not merely that something was returned.
+- [ ] Where this fixes a mistake, I named it, searched for the same mistake elsewhere and proved the
+      search finds the first one in the old version. The pull request says how many places it
+      looked at and what it found.
 
 ## Did the gates run
 

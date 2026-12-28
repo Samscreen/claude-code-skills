@@ -170,6 +170,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `flaky-tests` | `testing` | A test that passes and fails on the same code: the cause, races in the program, quarantine, keeping a fix | shipped | core | R06 |
 | `screenshot-tests` | `testing` | Screenshot tests: what they catch, one environment, tolerances measured, reviewing changed pictures, Playwright and Qt | shipped | standard | R30c |
 | `test-strategy` | `testing` | The mix of tests by size and scope, a command-line program's tests, test data and factories, what no test covers, skipped tests, metamorphic and differential testing | shipped | core | R06c |
+| `bug-families` | `testing` | After a fix: naming the mistake, searching for its relatives, proving the search, and when it becomes a test | shipped | core | on request |
 | `api-patterns` | `architecture` | REST, OpenAPI, GraphQL, gRPC, auth flows, pagination, versioning, webhooks | shipped | core | R19 |
 | `sql-craftsman` | `data` | Schema design, migrations, SQL style, indexing, transactions | shipped | core | R14 |
 | `document-search` | `data` | Searching a company's documents and answering from them: FTS5, part numbers, revisions, extraction, citations checked by code, permissions, testing | shipped | standard | R48 |

@@ -3,7 +3,7 @@ name: coding
 description: "Code in Python, TypeScript, HTML/CSS, C#, PowerShell, Bash, C, Go, Rust, PHP, Ruby, VBA, COBOL; errors, logging, shipping, time zones, locales. Read it before writing, reviewing or debugging code, and before any code question, even a quick one."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-28"
 ---
 
 # Coding
@@ -45,7 +45,8 @@ The contract every change meets:
    the standard's *Language toolchains*, or the project's own pins, and check the source when a
    fact is past its check-by date.
 8. **Prove it before you say it's done.** Run the project's own lint, format, type check and tests,
-   as its context file lists them. Report what failed, with the output, and never skip, disable or
+   as its context file lists them. After a bug fix, search for the same mistake elsewhere and say what
+   you searched (the `testing` skill's `bug-families`). Report what failed, with the output, and never skip, disable or
    loosen a check to get to green. There are two exceptions. A single finding you've checked by hand
    can be suppressed on its own line, with a comment saying what was checked. A rule that flags
    calls even when they're safe, such as Ruff's `S607`, can be ignored for a directory no outside
