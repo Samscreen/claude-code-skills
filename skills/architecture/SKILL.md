@@ -1,6 +1,6 @@
 ---
 name: architecture
-description: "Layout, design and APIs: where files go, monorepos, tools sharing data, boundaries, decision records, C4, plans, refactoring, legacy systems; REST, gRPC, OAuth. Read before designing or reorganizing code or an API, and for any question on one."
+description: "Layout, design and APIs: where files go, monorepos, tools sharing data, a spreadsheet made a tool, boundaries, decision records, C4, plans, refactoring, legacy systems; REST, gRPC, OAuth. Read before designing code or an API, or a question on one."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-28"
@@ -10,13 +10,12 @@ metadata:
 
 **This page is an index. Before you answer, open the module file below that fits the request and read it** (`references/<module>.md` in this skill's folder, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
 
-How a codebase is arranged so the next person can find things and change them: its layout,
-where each kind of file goes, when to split or merge repositories, the APIs its parts and other
-programs call, its design (boundaries, decisions, diagrams, plans and refactoring), and how several
-programs of one organization fit together. The
-standard rules on a repository's root files and layouts by project shape (*Project shapes and
-layout*); this skill cites it and covers the choices it leaves. What a legacy
-language does is `coding`'s `legacy-languages`.
+How a codebase is arranged so the next person can find things and change them: its layout, where
+each kind of file goes, when to split or merge repositories, the APIs its parts and other programs
+call, its design (boundaries, decisions, diagrams, plans and refactoring), how several programs of
+one organization fit together, and how a request becomes a tool people use. The standard rules on a
+repository's root files and layouts by project shape (*Project shapes and layout*); this skill cites
+it and covers the choices it leaves. What a legacy language does is `coding`'s `legacy-languages`.
 
 ## What applies to every module
 
@@ -38,6 +37,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`architecture-and-design`](references/architecture-and-design.md) | Choosing an architecture, a modular monolith or services, module boundaries and checks that enforce them, decision records, C4, arc42 and diagrams as code, planning work for an AI agent, contract tests, expand and contract, and refactoring |
 | [`legacy-modernization`](references/legacy-modernization.md) | Old code nobody understands: tests that pin what it does, retire, keep, wrap, upgrade or rewrite, the strangler fig, running old and new side by side, cutting over and rolling back, and judging a tool or model that translates code |
 | [`tool-families`](references/tool-families.md) | Several programs of one organization: a map of who owns which data, one tool reading another's, the same list typed twice, one look and one date form across them, whether to make a shared repository, what to check before starting a new tool, and lining up the ones that exist |
+| [`from-request-to-tool`](references/from-request-to-tool.md) | Turning a request or an old spreadsheet into a small tool: finding hidden rules in formulas, notes and colors, whether to build at all, estimating, a first version, proving old and new numbers match, running both, switching over, and a tool nobody uses |
 
 ## When something here is wrong
 

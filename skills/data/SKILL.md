@@ -1,6 +1,6 @@
 ---
 name: data
-description: "SQL and databases: schemas, migrations, indexes, transactions, row-level security, SQL Server first; a reporting copy of an ERP's data; searching a company's documents. Read it before changing or building any of these, and for a question on one."
+description: "SQL and databases: schemas, migrations, indexes, transactions, SQL Server first; messy Excel, CSV and PDF files; statistics from few records; reporting copies; document search. Read it before any of these, and for any question on one."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-28"
@@ -10,14 +10,12 @@ metadata:
 
 **This page is an index. Before you answer, open the module file below that fits the request and read it** (`references/<module>.md` in this skill's folder, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
 
-Relational databases and the SQL that runs on them, a reporting copy of a cloud ERP's data, and
-searching documents: designing tables and keys, migrations,
-SQL style and linting, indexes, window functions, transactions and retries, tenant filters, and
-connecting safely. SQL Server's T-SQL comes first and PostgreSQL second, with SQLite and DuckDB
-where they differ. Injection in each language belongs to `coding`'s security modules, secrets in
-connection strings to `security`, and Epicor Kinetic's BAQs and company filters to
-`business-apps`' `epicor-kinetic`. Data formats, validation libraries and ORMs are not covered
-yet.
+Relational databases and the SQL that runs on them, files other people made, statistics from few
+records, a reporting copy of a cloud ERP's data, and searching documents. SQL Server's T-SQL comes
+first and PostgreSQL second, with SQLite and DuckDB where they differ. Injection in each language
+belongs to `coding`'s security modules, secrets in connection strings to `security`, and Epicor
+Kinetic's BAQs and company filters to `business-apps`' `epicor-kinetic`. ORMs get a few lines in
+`coding`'s `python-web-apps`, and no module of their own yet.
 
 ## What applies to every module
 
@@ -31,6 +29,8 @@ fits before answering. The first three are about databases.
 4. **Take every version and support date from the module's Facts or its source,** never from
    memory.
 5. **An answer from a document shows where it came from:** the document, its revision and the page.
+6. **A wrong row is held and reported,** never dropped, fixed or guessed at.
+7. **A percentage comes with its count:** 2 of 50, not only 4%.
 
 ## Modules
 
@@ -40,7 +40,9 @@ mistakes, audit checks, reasons, dated facts and sources.
 | Module | Read it for |
 |---|---|
 | [`sql-craftsman`](references/sql-craftsman.md) | Designing tables, keys and constraints; writing or reviewing T-SQL or PostgreSQL; parameterized queries in each language; migrations and their tools; SQLFluff; indexes; window frames; compatibility levels; isolation and retries; row-level security; driver encryption |
+| [`data-intake`](references/data-intake.md) | Taking in files other people made: CSV and Excel files checked against a contract, bad rows held with a reason, loading twice safely and undoing, dates, money, leading zeros and encodings, numbers from PDFs and AI models, web pages and robots.txt, matching names and part numbers |
 | [`document-search`](references/document-search.md) | Searching a company's own documents and answering from them with sources: full-text search with SQLite's FTS5, part numbers, old revisions, PDF text and tables, embeddings and rerankers, checking citations, permissions, test questions |
+| [`small-data-statistics`](references/small-data-statistics.md) | Telling a real change from luck with 10 to 1,000 records: ranges, zero failures, XmR charts and run rules, rare faults, when to stop looking, defining a measure, and defaults in Excel, SciPy and statsmodels that mislead |
 | [`reporting-copy`](references/reporting-copy.md) | A second copy of a cloud ERP's data for reports, dashboards and small tools, with Epicor Kinetic as the example: ways out, licenses, paging, deletes, a bad load that never replaces a good one, the data's age, daily snapshots, where to keep it, and who may read costs and pay |
 
 ## When something here is wrong

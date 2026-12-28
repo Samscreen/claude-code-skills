@@ -18,7 +18,7 @@ is `prose-check`; checking this layout by machine, and where an alert is drawn,
   content goes", not "Where New Content Goes".
 - **One `#` heading per file,** as its title, then `##` and `###` in order, none skipped and
   none deeper than `####`. A file that needs a fifth level wants splitting.
-- **A heading names what follows,** with no trailing full stop, and is never used for emphasis.
+- **A heading names what follows,** with no period at its end, and is never used for emphasis.
 - **A colon, not a dash, joins a label to its title,** and the word after it is capitalized:
   "Decision 30: Choose a database". Words after a dash continue the heading, in lowercase.
 - **A name lowercase by nature,** such as a repository or a command, goes in code formatting or

@@ -38,7 +38,7 @@ Each was planted in a bad file and caught by both tools, except where noted
 | House rule | Rule |
 |---|---|
 | One `#` heading; no level skipped | MD025, MD001 |
-| Headings: blank lines around, no trailing full stop, not repeated under one parent | MD022, MD026, MD024 |
+| Headings: blank lines around, no period at the end, not repeated under one parent | MD022, MD026, MD024 |
 | Bold isn't a heading | MD036 |
 | `-` bullets, a nested one two spaces in | MD004, MD007 |
 | Lines wrap at 100; tables and code don't count | MD013 |

@@ -8,7 +8,8 @@ a tool or a model that translates old code.
 What a legacy language does and which versions have support is `coding`'s `legacy-languages`.
 Refactoring steps, expand and contract, and choosing services or a monolith are
 `architecture-and-design`. Kinds of oracle and differential tests in depth are `testing`'s
-`test-oracles` and `test-strategy`; moving a schema is `data`'s.
+`test-oracles` and `test-strategy`; moving a schema is `data`'s. An old spreadsheet turned into a
+small tool is `from-request-to-tool`'s.
 
 ## Rules
 

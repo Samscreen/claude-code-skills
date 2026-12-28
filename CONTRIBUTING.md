@@ -25,7 +25,7 @@ try them, how to report a problem, and how to send a change.
   choice costs, so you can decide whether a rule fits.
 - **Name their sources.** Every version, date and default carries its source, a quote, the
   date it was checked and a date to check it again by. A weekly job looks for the quote
-  again. About one in nine is on a page or PDF a program can't read, and is checked by a person
+  again. About one in ten is on a page or PDF a program can't read, and is checked by a person
   when it falls due.
 - **Check themselves.** CI runs the tests, `skillcheck`, the prose check, a secret scan and
   Claude Code's own validator on every pull request.
@@ -39,7 +39,7 @@ try them, how to report a problem, and how to send a change.
 - **They assume GitHub and GitHub Actions.** Other forges have the same ideas under other names,
   which the skills don't spell out.
 - **Some planned modules don't exist yet.** [ROADMAP.md](ROADMAP.md) marks each one `planned`,
-  such as `python-web-apps`. Until one ships, the AI answers those requests without it.
+  such as `mcp-servers`. Until one ships, the AI answers those requests without it.
 - **On claude.ai, commands run in Claude's own sandbox, never on your computer.** A skill gives you
   the ones to run there yourself. Custom skills need code execution turned on in the account's
   settings.

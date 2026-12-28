@@ -1,0 +1,41 @@
+[
+  {
+    "query": "A clerk's PC has malware on it. Should we turn it off, wipe it, or leave it running?",
+    "should_trigger": true
+  },
+  {
+    "query": "We have 40 PCs and only Microsoft Defender Antivirus. Do we need EDR or an MDR service?",
+    "should_trigger": true
+  },
+  {
+    "query": "How fast do we have to patch a flaw that's on CISA's exploited list?",
+    "should_trigger": true
+  },
+  {
+    "query": "Which attack surface reduction rules can I turn on without breaking Office?",
+    "should_trigger": true
+  },
+  {
+    "query": "A salesperson's laptop was stolen from their car. What do we do today, and who do we have to tell in New York?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I keep Chrome, the PDF reader and the VPN client patched on every PC in the office?",
+    "should_trigger": true
+  },
+  {
+    "query": "Every file on the server has a new extension and there's a ransom note.",
+    "should_trigger": false,
+    "note": "backup-and-recovery"
+  },
+  {
+    "query": "Accounts payable wired money to a fake supplier an hour ago.",
+    "should_trigger": false,
+    "note": "payment-fraud-and-insurance"
+  },
+  {
+    "query": "The laser cutter's controller runs Windows 7 and can't be updated.",
+    "should_trigger": false,
+    "note": "shop-floor-network"
+  }
+]

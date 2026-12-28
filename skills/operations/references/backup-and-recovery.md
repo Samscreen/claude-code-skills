@@ -96,7 +96,8 @@ files you made; a backup file from a stranger can carry harm.
 ### The first day of ransomware
 
 1. **Isolate.** Unplug the affected machines from the network, Wi-Fi too. If several are hit, take
-   the network down at the switch (fact `bak-isolate`).
+   the network down at the switch (fact `bak-isolate`). Defender's own isolation ends by itself
+   after seven days (fact `epr-seven`).
 2. **Leave them powered on if they're off the network.** Turning one off destroys what was in
    memory, so do it only where you can't disconnect it.
 3. **Disconnect the backups,** and check from a clean machine that the unreachable copy is whole.

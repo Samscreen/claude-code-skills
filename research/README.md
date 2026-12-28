@@ -10,7 +10,7 @@ The facts the skills rest on, with their sources.
 How a question becomes a rule an AI reads:
 
 ```mermaid
-flowchart LR
+flowchart TB
     gap["A gap, or a question a live repository raised"] --> prompt["A prompt in prompts/"]
     prompt --> run["The owner runs it in a chat with Research"]
     run --> read["A session opens each cited source"]

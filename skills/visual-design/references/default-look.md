@@ -81,6 +81,7 @@ are in `rem`, so they follow the reader's own setting.
 |---|---|---|
 | Buttons, headings, labels | `Add folder` | Capital on the first word only; a button starts with its verb |
 | A date | `Fri Jan 8, 2027` | No order to guess, unlike `1/8/2027` |
+| A date people retype into another program | `Fri Jan 8, 2027 (1/08/27)` | The second in the form that program takes |
 | A time | `2:05 PM` | With its zone when readers may be in another |
 | A date in a file name or data | `2027-01-08` | Sorts by itself |
 | A number in a table | `12,480` | Right-aligned, the unit in the heading |

@@ -1,6 +1,6 @@
 ---
 name: manufacturing
-description: "Metal fabrication: plate, sheet, spring wire, tool steel, plastics; drawings, DXF, cutting, bending, welding, bolts, quality, terms; buying, guarding and upkeep of shop machines. Read it before such work, and before any question about it."
+description: "Metal fabrication: plate, sheet, wire, tool steel, plastics; drawings, DXF, cutting, bending, machining, welding, bolts, quality; stock, quotes, tariffs, work instructions, OSHA, cranes, machines. Read it before such work, and for any question on it."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-28"
@@ -16,7 +16,9 @@ called in a metric or foreign file. It holds the glossary and the shop's practic
 spring wire, tool steel and plastics: drawing them, getting the file to the cutting table, choosing,
 cutting, punching, forming, rolling and welding them, bolting and coating what's built, protecting
 it from wear, checking it, and the screen media made from wire and plate. It also covers the
-machines themselves: buying them, starting them safely and keeping them running. `business-apps`
+machines themselves, buying them, starting them safely and keeping them running, and running the
+shop around them: stock, quotes and shipping, safety and its records, and instructions people
+follow, in an office too. `business-apps`
 takes the code that automates SOLIDWORKS, Excel and Epicor; `data` takes the databases behind them.
 A company's own words for these terms belong in its own repository, as a map onto this glossary's
 IDs.
@@ -60,12 +62,17 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`punching-and-perforating`](references/punching-and-perforating.md) | Punching force and press share, die clearance, minimum hole and spacing, nibbling, perforating hit order and warp, galling, stainless, burr, sharpening, punched-hole fatigue, when to cut instead |
 | [`plastics-forming`](references/plastics-forming.md) | Cold and hot bending of rigid PVC: strain limits, cold weather, temperatures, heat times, radii, memory, whitening, a bend test plan; HDPE, UHMW-PE, urethane and polycarbonate |
 | [`cutting-process-settings`](references/cutting-process-settings.md) | Setting plasma and oxyfuel by thickness: reading cut charts, gas and amperage, pierce limits, kerf, True Hole, bevel, consumable life, oxyfuel tips and fuel gas, preheat and postheat for thick AR |
+| [`everyday-process-settings`](references/everyday-process-settings.md) | The first setting to try, and the test piece that proves it: MIG and flux-core on carbon steel, stainless, galvanized and aluminum; drill, mill, lathe and saw speeds and feeds with the rpm sums; what to tell a laser or waterjet shop |
 | [`wire-welding`](references/wire-welding.md) | Welding 0.030 to 0.250 in wire to steel by TIG: wire-to-plate joints and pull tests, tungsten, current, pulse, filler (309L, never 308, to carbon), spring wire, 304 HAZ, stainless care, which code |
 | [`tool-steel-and-thick-plate-welding`](references/tool-steel-and-thick-plate-welding.md) | Repair and build-up welding of hardened or annealed tool steel (D2, A2, H13, prehard), thick AR and Hardox preheat windows and austenitic-only grades, and welding plasma- or oxyfuel-cut edges |
 | [`fasteners-and-finishes`](references/fasteners-and-finishes.md) | Bolt grades and swaps, torque, loosening, galvanized bolts, hot-dip galvanizing, paint, powder, pickling |
 | [`shop-quality`](references/shop-quality.md) | First-piece checks, AS9102 and PPAP, gauges and calibration, mill certificates at receiving, nonconforming parts, root cause, sampling, records, ISO 9001 |
 | [`machine-upkeep`](references/machine-upkeep.md) | Faults that come and go, how many clean starts prove a fix, plasma table grounding and electrical noise, what to maintain by hours, spares and machine records |
 | [`machine-safety`](references/machine-safety.md) | Before a machine runs: guarding by machine and the rule that applies, press brake lasers, lockout, CE marks, noise, chromium, hydrogen over water, free OSHA help |
+| [`shop-safety-program`](references/shop-safety-program.md) | Shop dangers beyond the machine, and OSHA's records: cranes, slings, shop-made lifters, forklifts, hot-work permits, gas, dust, air, chemicals, cords, injuries |
+| [`work-instructions`](references/work-instructions.md) | Work instructions, procedures and checklists people follow, shop or office: detail, pictures, translation, teaching a job, sign-off, keeping pages true, AI drafts |
+| [`stock-and-material-planning`](references/stock-and-material-planning.md) | Trusting plate and hardware counts: cycle counting, tolerances, units, which remnants to keep, buying for steady or uneven demand, labels, and a script that checks a stock export |
+| [`quoting-and-selling`](references/quoting-and-selling.md) | Pricing a custom job by quantity, margin or markup, what a quote says, whose terms win, steel tariffs in and out, export control, sales tax certificates, freight class, damage claims, tie-down |
 | [`buying-machines`](references/buying-machines.md) | Buying a new or used shop machine: what the order says, power and fault current, floor and air, acceptance tests, holding back payment |
 
 ## When something here is wrong

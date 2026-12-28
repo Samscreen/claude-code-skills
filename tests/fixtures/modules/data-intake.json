@@ -1,0 +1,11 @@
+[
+  {"query": "A customer sends us a price list as a CSV every month. Write a Python script that loads it into SQLite and doesn't let bad rows through.", "should_trigger": true},
+  {"query": "Our part numbers lost their leading zeros and one turned into 1.23E+05 after someone opened the export in Excel. How do we stop that?", "should_trigger": true},
+  {"query": "Dates from a supplier's workbook come out four years off when I read them with openpyxl. Why?", "should_trigger": true},
+  {"query": "I read a CSV with pandas and dtype=str, and the part called NA still turns into a missing value. What's going on?", "should_trigger": true},
+  {"query": "I want an AI model to pull the line items out of supplier PDF invoices. How do I catch a number it made up?", "should_trigger": true},
+  {"query": "How do I match our customer list to another system's when the company names are spelled differently and there's no shared ID?", "should_trigger": true},
+  {"query": "How do I build a search over two thousand PDF manuals that answers questions and shows the page?", "should_trigger": false, "note": "document-search"},
+  {"query": "The totals in the workbook my Python script writes show as 0 until I open it in Excel. How do I fix that?", "should_trigger": false, "note": "excel-master"},
+  {"query": "How do I copy our cloud ERP's open orders into a database every night for reports?", "should_trigger": false, "note": "reporting-copy"}
+]

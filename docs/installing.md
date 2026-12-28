@@ -14,7 +14,7 @@ Every way to install the skills, and how each copy is updated. The README has
 A change reaches each place by its own route:
 
 ```mermaid
-flowchart LR
+flowchart TB
     main["A change merges to main"] --> chat["claude.ai, for an account that added this repository"]
     main -->|"once the version changes"| code["Claude Code plugins"]
     main --> release["A signed release"]
@@ -32,7 +32,7 @@ flowchart LR
 /plugin install engineering@claude-code-skills
 ```
 
-The third plugin, `personal`, holds the owner's own skills, `linux-gaming` and `optical-discs`.
+The third plugin, `personal`, holds two skills for home use, `linux-gaming` and `optical-discs`.
 Install it with `/plugin install personal@claude-code-skills` if you want them.
 
 Before 0.1.1 the marketplace was called `rmccann-skills`. If you added it under that name,
@@ -78,7 +78,7 @@ New-Item -ItemType Directory -Force "$HOME\.agents\skills" | Out-Null
 Expand-Archive -Force "$HOME\Downloads\skills.zip" "$HOME\.agents\skills"
 ```
 
-Or, with GitHub's command line 2.90 or later, one command on either system does the same from the
+Or, with GitHub CLI (`gh`) 2.90 or later, one command on either system does the same from the
 latest release, and `gh skill update --all` brings a newer one. GitHub calls it a preview, and it
 was tried here from a local copy only:
 
@@ -86,7 +86,8 @@ was tried here from a local copy only:
 gh skill install Samscreen/claude-code-skills --all --agent universal --scope user
 ```
 
-Nothing updates the unpacked copy for you: run it again for a newer release. A skill dropped from a
+Nothing updates the unpacked copy for you: for a newer release, download `skills.zip` and unpack it
+again. A skill dropped from a
 release stays until you delete its folder. Start the tool again and ask it to list its skills. Two
 tools need more:
 

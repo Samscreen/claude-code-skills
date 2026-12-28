@@ -1,6 +1,6 @@
 ---
 name: visual-design
-description: "How interfaces, charts and documents look and who can use them: tokens, palettes, fonts, dark mode, contrast, accessibility and WCAG, charts, dashboards. Read it before styling, charting or checking accessibility, and before any question about them."
+description: "How interfaces, charts and documents look and who can use them: tokens, palettes, fonts, dark mode, contrast, accessibility and WCAG, charts, dashboards. Read it before styling, charting or checking accessibility, or a question on them."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-28"

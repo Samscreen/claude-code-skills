@@ -6,6 +6,41 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-28: ten research results taken in, ten new modules
+
+- **Asked, by the owner (2026-12-28):** the results of R69, R71 to R75, R79 and R82 to R84, attached.
+- **Taken in:** of 262 claims checked, 188 were verified, 41 were contradicted or corrected in whole or part, and 33 couldn't be
+  verified or weren't used, and aren't stated as fact. 46 more rows are gaps the reports left, filled from a source or a run here.
+  Each run's table, in `research/runs/2026-12-28-*`, says which.
+- **What the reports had wrong, where it matters most:** crusher and screen parts carry a 15% tariff until the end of 2027, not 50%;
+  Canada has two lists of US steel, at 25% and 50%; the data loader took `Infinity` and `1E+5` as prices; a web page can say "saved"
+  when the save failed; Defender lifts a PC's isolation by itself after seven days; and going from 8 rejects in 50 to 2 in 50 isn't
+  proof of a change.
+- **Built:** `work-instructions`, `stock-and-material-planning`, `shop-safety-program`, `quoting-and-selling`,
+  `everyday-process-settings`, `data-intake`, `small-data-statistics`, `python-web-apps`, `from-request-to-tool` and
+  `endpoint-protection-and-response`, by five separate sessions, and each reviewed whole by this one.
+- **Homes considered:** each was `planned` in the roadmap as a module of the skill it's in, since the listing budget holds no 21st
+  skill. The nearest modules, named in each session's report, were at their size limit or cover another question. The ten run files
+  go where every result goes.
+- **Left out:** a tested reader for whole workbooks, since the module's few lines cover the case and a script needs upkeep.
+- **Research prompts:** the nine left were brought up to date, and R85, on holes, threads, milling and flux-core, asks what R83 couldn't
+  reach. Its home is `research/prompts/`, where every prompt goes.
+- **Nine skills' descriptions were reworded** so the listing stays within its 5,200 characters with the new subjects in it.
+- **Not tested:** nothing ran on Windows, in Excel or against a Microsoft tenant; no weld or cut was made; and no safety
+  professional, customs broker, lawyer or accountant has read the modules on their subjects. The modules send the
+  reader to one where it matters.
+- **A date people retype into another program shows both forms,** also from the owner the same day: "for some erp systems they need
+  the numbers". One row in `tool-families` and one in `default-look`.
+- **Reviewed** by `docs/authoring-a-skill.md`: any AI tool, Windows and Linux, a home or a company; every quote that a program can
+  open found again at its source the same day. Six separate reviews, asked for by the owner, read the release: language, looks,
+  technical facts, private against public, the rules, and OSHA safety. Their findings were checked at source before anything
+  changed. They caught a missing 50% duty on listed Canadian goods, a tie-down rule that gave a chain hooked to the load its full
+  strength instead of half, trades missing from OSHA's reporting list, and a line that let a reader reset a tripped breaker once
+  before finding out why (29 CFR 1910.334(b)(2)).
+- **Routing, tested with `--triggers`:** 81 of 95 requests did as expected. Of six of the other 14 asked again, two opened the page,
+  and four searched a skill's files for the line they needed and answered. The test counts only a page opened whole.
+- **No mutation run:** nothing under `src/skillcheck/core/` changed. Released as 0.1.95.
+
 ## 2026-12-28: one ready-made look for public projects
 
 - **Asked, by the owner:** "in public apps/repos we should also have a consistent format, text,

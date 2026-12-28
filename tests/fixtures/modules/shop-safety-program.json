@@ -1,0 +1,12 @@
+[
+  {"query": "How often do our overhead crane hooks and chain slings have to be inspected, and which of those needs a signed record?", "should_trigger": true},
+  {"query": "One of our guys took a forklift class at his last job. Can he drive ours, and who signs his certificate?", "should_trigger": true},
+  {"query": "We need to weld a bracket in the warehouse next to pallets of cardboard. Give me a hot work permit and tell me how long the fire watch stays", "should_trigger": true},
+  {"query": "A press operator got three stitches at urgent care and came back to work. Does that go on the OSHA 300 log?", "should_trigger": true},
+  {"query": "Someone lost a fingertip this morning. Who do I have to call, and how fast?", "should_trigger": true},
+  {"query": "We bought a new urethane adhesive and have no safety data sheet for it. What do the 2026 hazard communication dates mean for a 40 person shop?", "should_trigger": true},
+  {"query": "Our welder made a plate lifting clamp from scrap. Can we use it on the crane?", "should_trigger": true},
+  {"query": "We're putting in a used press brake. What guarding and lockout does OSHA expect before the first part?", "should_trigger": false, "note": "machine-safety: guarding and lockout on a machine"},
+  {"query": "The plasma table faults at random and I suspect the drive cabinet. How do I check it with the power on?", "should_trigger": false, "note": "machine-upkeep: finding a fault that comes and goes"},
+  {"query": "How do I write a one-page setup sheet the night shift will follow without me there?", "should_trigger": false, "note": "work-instructions: writing and teaching a procedure"}
+]
