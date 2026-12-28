@@ -37,6 +37,8 @@ ROADMAP = "ROADMAP.md"
 README = "README.md"
 ROADMAP_STATUSES = ("shipped", "building", "researching", "planned")
 TICKED = re.compile(r"`([^`]+)`")
+# A page or a folder named in `backticks`, as an index writes it.
+NAMED_PAGE = re.compile(r"`([^`\n\0]+(?:\.md|/))`")
 
 # The Agent Skills spec's fields (agentskills.io/specification). claude.ai rejects an upload that
 # carries any other field, and claude.ai is how skills reach cloud sessions.
@@ -144,7 +146,8 @@ RATIONALE = "references/why.md"
 
 # The version the README and the roadmap state for the standard, in the rows of the skill that
 # ships it. A copy kept by hand drifts, so each is compared with the standard file's own.
-STANDARD_VERSION = re.compile(r"standard\W{0,3}v(\d+\.\d+\.\d+)", re.IGNORECASE)
+STANDARD_VERSION = re.compile(r"\bv(\d+\.\d+\.\d+)")
+DOCS = "docs"
 
 
 @dataclass(frozen=True)
@@ -253,6 +256,9 @@ def check_repository(root: Path, project: bool = False) -> Report:
     _check_readme(root, names, report)
     _check_agent_files(root, report)
     _check_conflict_markers(root, report)
+    if not project:
+        _check_docs_linked(root, report)
+        _check_roadmap_plugins(root, report)
     times.check(root, report.add)
     if not project:
         report.commits = citations.check(root, report.add)
@@ -663,7 +669,10 @@ def _check_version_copies(root: Path, skill: str, version: str, report: Report) 
             for row_name, cells in table:
                 if row_name != skill:
                     continue
-                for stated in STANDARD_VERSION.findall(" | ".join(cells.values())):
+                found = STANDARD_VERSION.findall(" | ".join(cells.values()))
+                if not found:
+                    report.add(name, "standard", f"the `{skill}` row doesn't state v{version}")
+                for stated in found:
                     if stated != version:
                         report.add(
                             name,
@@ -850,6 +859,63 @@ def _check_roadmap_modules(root: Path, found: list[modules.Module], report: Repo
             report.add(where, "roadmap", f"module `{name}` is not listed as shipped in {ROADMAP}")
         elif homes[name] != module.skill:
             report.add(where, "roadmap", f"{ROADMAP} gives module `{name}` another skill")
+
+
+def _check_roadmap_plugins(root: Path, report: Report) -> None:
+    # The roadmap's skills table says which plugin ships each skill; the catalog decides it.
+    path, catalog = root / ROADMAP, root / CATALOG
+    if not path.is_file() or not catalog.is_file():
+        return
+    try:
+        ships = {
+            Path(listed).name: plugin["name"]
+            for plugin in json.loads(catalog.read_text(encoding="utf-8"))["plugins"]
+            for listed in plugin["skills"]
+        }
+    except ValueError, KeyError, TypeError:
+        return  # _check_catalog names what's wrong with it
+    for table in _skill_tables(path.read_text(encoding="utf-8")):
+        for name, cells in table:
+            said = _ticked(cells.get("Plugin", ""))
+            if said and name in ships and said != ships[name]:
+                report.add(
+                    ROADMAP,
+                    "roadmap",
+                    f"`{name}` is given plugin `{said}`; the catalog ships it in `{ships[name]}`",
+                )
+
+
+def _check_docs_linked(root: Path, report: Report) -> None:
+    # A document nothing points to is one nobody reads or updates. A link from the root's files,
+    # another document or an agent's file counts, and so does its name in `backticks`, as an index
+    # of a folder's files writes it. A reader starts at the README, so a repository without one
+    # isn't held to this.
+    if not (root / README).is_file():
+        return
+    pages = {p.resolve(): p for p in _files_under(root / DOCS) if p.suffix == ".md"}
+    found = set()
+    for page in [*sorted(root.glob("*.md")), *pages.values(), *_agent_pages(root)]:
+        text = page.read_text(encoding="utf-8", errors="replace")
+        places = {page.parent / target.split("#")[0] for target in LINK.findall(text)}
+        for name in NAMED_PAGE.findall(text):
+            places |= {root / name, page.parent / name}
+            # An index may name a file in a folder below it by the file's name alone. Every folder
+            # has a README, so that name alone says nothing about which.
+            if name != README:
+                places |= {
+                    p for p in pages if p.name == name and page.resolve().parent in p.parents
+                }
+        reached = {place.resolve() for place in places}
+        reached |= {place / README for place in reached}
+        found |= reached - {page.resolve()}
+    for path, page in pages.items():
+        if path not in found:
+            where = page.relative_to(root).as_posix()
+            report.add(where, "docs", "no other document links to it or names it")
+
+
+def _agent_pages(root: Path) -> list[Path]:
+    return [p for p in _files_under(root / ".claude") if p.suffix == ".md"]
 
 
 def _ticked(cell: str) -> str:

@@ -264,6 +264,7 @@ ROADMAP_ROW = "| Skill | Covers | Status |\n|---|---|---|\n| `standard-skill` | 
     [
         ("README.md", README_ROW, "Runs the synthetic standard (v0.1.0)"),
         ("ROADMAP.md", ROADMAP_ROW, "the standard, v0.1.0"),
+        ("ROADMAP.md", ROADMAP_ROW, "auditing against the standard, and what is out of it, v0.1.0"),
     ],
 )
 def test_a_stale_copy_of_the_version_fires(repo, name, table, cell):
@@ -271,6 +272,17 @@ def test_a_stale_copy_of_the_version_fires(repo, name, table, cell):
     (repo.root / name).write_text(table.format(cell), encoding="utf-8")
     assert [(f.path, f.rule, f.message) for f in check_repository(repo.root).findings] == [
         (name, "standard", "the `standard-skill` row says standard v0.1.0; the file is v0.2.0")
+    ]
+
+
+@pytest.mark.parametrize(
+    ("name", "table"), [("README.md", README_ROW), ("ROADMAP.md", ROADMAP_ROW)]
+)
+def test_a_row_that_states_no_version_fires(repo, name, table):
+    add_standard(repo)
+    (repo.root / name).write_text(table.format("Runs the standard"), encoding="utf-8")
+    assert [(f.path, f.rule, f.message) for f in check_repository(repo.root).findings] == [
+        (name, "standard", "the `standard-skill` row doesn't state v0.2.0")
     ]
 
 

@@ -33,6 +33,12 @@ def facts_skill(repo, table: str, body: str = "Body.\n"):
     return skill_dir
 
 
+UNQUOTED = (
+    'the quote has nothing in "double quotes" or `backticks` to look for at the source; '
+    "quote it, or say it's checked by hand"
+)
+
+
 def findings(repo) -> list[tuple[str, str, str]]:
     return [(f.path, f.rule, f.message) for f in check_repository(repo.root).findings]
 
@@ -48,7 +54,7 @@ def test_well_formed_facts_pass_and_are_counted(repo):
             "`git ls-remote --tags https://example.com/repo`",
             "`0123abcd refs/tags/v1.0.0`",
         )
-        + row("`by-hand`", quote="version 1.2.3, uploaded 2026-01-01")
+        + row("`by-hand`", quote="By hand: the page refuses programs")
         + "\nProse between two tables.\n\n"
         + HEADER
         + row("`later`")
@@ -95,6 +101,10 @@ def test_well_formed_facts_pass_and_are_counted(repo):
             "the source is neither an https link nor `git ls-remote --tags <https URL>`",
         ),
         (row(quote=""), "the quote is empty"),
+        # Typographic quotes and plain words both read as quoted to a person, and neither was ever
+        # looked for: four rows had none a search could use.
+        (row(quote="“a quote”"), UNQUOTED),
+        (row(quote="version 1.2.3, uploaded 2026-01-01"), UNQUOTED),
         (row(checked="30/09/2026"), "the dates are not both YYYY-MM-DD"),
         (row(check_by="20261231"), "the dates are not both YYYY-MM-DD"),
         (row(check_by="2026-02-30"), "the dates are not both YYYY-MM-DD"),

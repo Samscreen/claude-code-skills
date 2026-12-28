@@ -154,7 +154,10 @@ def main(argv: list[str] | None = None) -> int:
         return _time(*args.time)
     if args.hash_name:
         for name in args.hash_name:
-            print(content.hash_line(name))
+            try:
+                print(content.hash_line(name))
+            except ValueError as exc:
+                parser.error(str(exc))
         return 0
     if args.due is not None:
         return _due(args.root, args.due)

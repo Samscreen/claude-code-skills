@@ -85,3 +85,74 @@ def test_every_tracked_shell_script_passes_shellcheck():
         text=True,
     )
     assert linted.returncode == 0, linted.stdout
+
+
+def test_a_document_nothing_links_to_fires(repo):
+    (repo.root / "docs").mkdir()
+    pages = {
+        "README.md": "[Used](docs/used.md#part)\n",
+        "docs/used.md": "[Next](next.md)\n",
+        "docs/next.md": "Linked from a page.\n",
+        "docs/alone.md": "# Alone\n\n[Itself](#alone) and [again](alone.md)\n",
+    }
+    for name, text in pages.items():
+        (repo.root / name).write_text(text, encoding="utf-8")
+    assert [(f.path, f.rule, f.message) for f in check_repository(repo.root).findings] == [
+        ("docs/alone.md", "docs", "no other document links to it or names it")
+    ]
+    # With no README there's no page a reader starts from, so nothing is held to it.
+    (repo.root / "README.md").unlink()
+    assert check_repository(repo.root).findings == []
+
+
+def test_a_document_an_index_names_counts_as_found(repo):
+    pages = {
+        "README.md": "The reports are in `docs/reports/`; read `docs/plan.md` first.\n",
+        "docs/plan.md": "Its sibling is `next.md`.\n",
+        "docs/next.md": "# Next\n",
+        ".claude/skills/steward/notes.md": "Read `docs/merging.md` first.\n",
+        "docs/merging.md": "# Merging\n",
+        "docs/reports/README.md": "| `one report.md` | sent |\n\nEach folder has a `README.md`.\n",
+        "docs/reports/files/one report.md": "This is `one report.md`; see `plan.md`.\n",
+        # Named only from a folder that doesn't hold it, by itself, or as every folder's README.
+        "docs/reports/files/lost.md": "This is `lost.md`.\n",
+        "docs/other/plan.md": "# Another plan\n",
+        "docs/reports/files/README.md": "# Files\n",
+    }
+    for name, text in pages.items():
+        (repo.root / name).parent.mkdir(parents=True, exist_ok=True)
+        (repo.root / name).write_text(text, encoding="utf-8")
+    # A page that isn't text throughout is still read for what it names.
+    (repo.root / "docs/next.md").write_bytes(b"\xff [Told](told.md)\n")
+    (repo.root / "docs/told.md").write_text("# Told\n", encoding="utf-8")
+    assert sorted(f.path for f in check_repository(repo.root).findings) == [
+        "docs/other/plan.md",
+        "docs/reports/files/README.md",
+        "docs/reports/files/lost.md",
+    ]
+
+
+def test_a_roadmap_naming_another_plugin_than_the_catalog_fires(repo):
+    repo.skill("one-skill")
+    repo.skill("two-skill")
+    repo.catalog(repo.plugin("tools", "./skills/one-skill", "./skills/two-skill"))
+    rows = "| Skill | Plugin | Status |\n|---|---|---|\n| `one-skill` | `tools` | shipped |\n"
+    rows += "| `two-skill` | `other` | shipped |\n"
+    (repo.root / "ROADMAP.md").write_text(rows, encoding="utf-8")
+    assert [(f.path, f.rule, f.message) for f in check_repository(repo.root).findings] == [
+        (
+            "ROADMAP.md",
+            "roadmap",
+            "`two-skill` is given plugin `other`; the catalog ships it in `tools`",
+        )
+    ]
+
+
+def test_a_broken_catalog_is_reported_once_beside_a_roadmap(repo):
+    repo.skill("one-skill")
+    repo.catalog_text("{}")
+    rows = "| Skill | Plugin | Status |\n|---|---|---|\n| `one-skill` | `tools` | shipped |\n"
+    (repo.root / "ROADMAP.md").write_text(rows, encoding="utf-8")
+    assert [(f.path, f.rule) for f in check_repository(repo.root).findings] == [
+        (".claude-plugin/marketplace.json", "catalog")
+    ]
