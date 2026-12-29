@@ -6,6 +6,14 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.100] - 2026-12-29
+
+### Added
+
+- `agent-engineering`: `saved-assistants`, on an assistant set up once in a chat app and used many times: a Gemini Gem or skill, a
+  ChatGPT project or custom GPT, a Claude project or a Copilot agent. It has instructions to start from and five questions to test
+  it with, and says which kinds are being withdrawn and what replaces them.
+
 ## [0.1.99] - 2026-12-29
 
 ### Added

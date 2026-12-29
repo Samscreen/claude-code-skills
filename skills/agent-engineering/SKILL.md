@@ -1,6 +1,6 @@
 ---
 name: agent-engineering
-description: "AI agents: AGENTS.md, CLAUDE.md, hooks, Agent Skills, prompt injection, model choice, AI costs, how to word a request, reviewer agents. Read it before setting them up, for a question on them, and for a session report: who you are and your skills."
+description: "AI agents: AGENTS.md, CLAUDE.md, hooks, Agent Skills, prompt injection, model choice, AI costs, wording requests, Gems, reviewer agents. Read it before setting them up, for a question on them, and for a session report: who you are and your skills."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-29"
@@ -55,6 +55,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`session-reports`](references/session-reports.md) | A "session report": one copy-and-paste block naming the session, model, harness and repository, each skill set with its version, what loaded and didn't, findings and work, the same on every surface |
 | [`specialist-reviews`](references/specialist-reviews.md) | Several AI reviewers, each with one specialty, checking a release, procedure, quote or document before it goes out: when it's worth it and when to offer it, 26 specialist cards to pick from, the material each one needs, the brief, and one session that checks and fixes |
 | [`goals-and-requests`](references/goals-and-requests.md) | Asking an AI tool for something, for any work: saying the result and not the step, how high to aim and when not to, a check that isn't the AI's opinion, what must not change, a way out for a goal it can't reach, a template, and what a test of 30 runs showed |
+| [`saved-assistants`](references/saved-assistants.md) | An assistant you set up once in a chat app and reuse or share: a Gemini Gem or skill, a ChatGPT project or custom GPT, a Claude project, a Copilot agent. Its standing instructions with a template, the files it answers from, moving one that's being retired, and five questions to test it |
 
 ## When something here is wrong
 

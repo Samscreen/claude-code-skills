@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:b599bf7d-f42e-5fdb-b2ef-7848dfc67162",
+  "serialNumber": "urn:uuid:e7cb7b87-b6d0-5d55-ad46-a1629b1cd685",
   "version": 1,
   "metadata": {
     "tools": {
@@ -18,7 +18,7 @@
       "type": "application",
       "bom-ref": "claude-code-skills",
       "name": "claude-code-skills",
-      "version": "0.1.99",
+      "version": "0.1.100",
       "licenses": [
         {
           "expression": "Apache-2.0"
@@ -33,11 +33,11 @@
       "properties": [
         {
           "name": "claude-code-skills:language",
-          "value": "Markdown: 666 file(s)"
+          "value": "Markdown: 667 file(s)"
         },
         {
           "name": "claude-code-skills:language",
-          "value": "JSON: 286 file(s)"
+          "value": "JSON: 287 file(s)"
         },
         {
           "name": "claude-code-skills:language",
@@ -466,9 +466,9 @@
     },
     {
       "type": "application",
-      "bom-ref": "plugin:engineering@0.1.99",
+      "bom-ref": "plugin:engineering@0.1.100",
       "name": "engineering",
-      "version": "0.1.99",
+      "version": "0.1.100",
       "description": "A Claude Code plugin from this repository's catalog.",
       "licenses": [
         {
@@ -493,7 +493,11 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "arxiv.org: 36 fact(s)"
+              "value": "arxiv.org: 38 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "platform.claude.com: 16 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -501,15 +505,15 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "platform.claude.com: 13 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
               "value": "raw.githubusercontent.com: 12 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "ai.google.dev: 8 fact(s)"
+              "value": "ai.google.dev: 10 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "help.openai.com: 7 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -518,6 +522,10 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "cursor.com: 6 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "support.google.com: 6 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -537,11 +545,11 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "antigravity.google: 3 fact(s)"
+              "value": "support.claude.com: 4 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "help.openai.com: 3 fact(s)"
+              "value": "antigravity.google: 3 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -561,15 +569,19 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "genai.owasp.org: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "github.blog: 2 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "openai.com: 2 fact(s)"
+              "value": "learn.microsoft.com: 2 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "support.claude.com: 2 fact(s)"
+              "value": "openai.com: 2 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -629,6 +641,10 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "knowledge.workspace.google.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "learn.chatgpt.com: 1 fact(s)"
             },
             {
@@ -666,10 +682,6 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "simonwillison.net: 1 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "support.google.com: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -6399,9 +6411,9 @@
     },
     {
       "type": "application",
-      "bom-ref": "plugin:personal@0.1.99",
+      "bom-ref": "plugin:personal@0.1.100",
       "name": "personal",
-      "version": "0.1.99",
+      "version": "0.1.100",
       "description": "A Claude Code plugin from this repository's catalog.",
       "licenses": [
         {
@@ -6852,9 +6864,9 @@
     },
     {
       "type": "application",
-      "bom-ref": "plugin:standards@0.1.99",
+      "bom-ref": "plugin:standards@0.1.100",
       "name": "standards",
-      "version": "0.1.99",
+      "version": "0.1.100",
       "description": "A Claude Code plugin from this repository's catalog.",
       "licenses": [
         {
@@ -7120,9 +7132,9 @@
         "pkg:golang/github.com/vale-cli/vale/v3/cmd/vale@v3.33.1",
         "pkg:golang/github.com/zricethezav/gitleaks/v8@v8.30.1",
         "pkg:npm/%40anthropic-ai/claude-code@2.1.353",
-        "plugin:engineering@0.1.99",
-        "plugin:personal@0.1.99",
-        "plugin:standards@0.1.99",
+        "plugin:engineering@0.1.100",
+        "plugin:personal@0.1.100",
+        "plugin:standards@0.1.100",
         "project:skillcheck@0.0.0",
         "tool:GitHub-hosted runner@ubuntu-latest",
         "tool:Go@1.27",
