@@ -1,0 +1,54 @@
+[
+  {
+    "query": "Build me a plan for my first sprint triathlon in 14 weeks.",
+    "should_trigger": true
+  },
+  {
+    "query": "Is a wetsuit allowed if the lake is 74 °F?",
+    "should_trigger": true
+  },
+  {
+    "query": "How fast can I add running miles without getting hurt?",
+    "should_trigger": true
+  },
+  {
+    "query": "I panic when I swim in open water. What do I do?",
+    "should_trigger": true
+  },
+  {
+    "query": "How much should I drink during a race?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is polarized training better?",
+    "should_trigger": true
+  },
+  {
+    "query": "How long should I taper?",
+    "should_trigger": true
+  },
+  {
+    "query": "I took a triathlon class years ago and want to race again at 50. Where do I start?",
+    "should_trigger": true
+  },
+  {
+    "query": "Plan the shifts for our weekend crew.",
+    "should_trigger": false,
+    "note": "optimization-and-scheduling"
+  },
+  {
+    "query": "What are OSHA’s rules for heat in our shop?",
+    "should_trigger": false,
+    "note": "shop-safety-program"
+  },
+  {
+    "query": "Is this supplement study any good?",
+    "should_trigger": false,
+    "note": "checking-and-deciding"
+  },
+  {
+    "query": "Chart my weekly mileage.",
+    "should_trigger": false,
+    "note": "visual-design"
+  }
+]

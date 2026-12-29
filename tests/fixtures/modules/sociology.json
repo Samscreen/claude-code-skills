@@ -1,0 +1,54 @@
+[
+  {
+    "query": "Night shift never files near-miss reports. Why?",
+    "should_trigger": true
+  },
+  {
+    "query": "Was the Stanford prison experiment real science?",
+    "should_trigger": true
+  },
+  {
+    "query": "Why does everyone here ignore the sign-out sheet?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can I trust this online poll of 1,200 people?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I manage Gen Z employees?",
+    "should_trigger": true
+  },
+  {
+    "query": "Do 70% of change programs fail?",
+    "should_trigger": true
+  },
+  {
+    "query": "What is psychological safety, and does it matter in a shop?",
+    "should_trigger": true
+  },
+  {
+    "query": "What did the Milgram experiment actually show?",
+    "should_trigger": true
+  },
+  {
+    "query": "Operators keep a paper list beside the new screen. Should we remove it?",
+    "should_trigger": false,
+    "note": "human-factors"
+  },
+  {
+    "query": "Is a difference of 3 in 20 meaningful?",
+    "should_trigger": false,
+    "note": "small-data-statistics"
+  },
+  {
+    "query": "How do I convince my manager to change the policy?",
+    "should_trigger": false,
+    "note": "making-a-case"
+  },
+  {
+    "query": "Is the vendor’s customer survey a fair source?",
+    "should_trigger": false,
+    "note": "checking-and-deciding"
+  }
+]

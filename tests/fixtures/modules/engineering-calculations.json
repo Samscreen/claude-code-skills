@@ -1,0 +1,54 @@
+[
+  {
+    "query": "How do I write up this calculation so someone else can check it?",
+    "should_trigger": true
+  },
+  {
+    "query": "What safety factor should I use?",
+    "should_trigger": true
+  },
+  {
+    "query": "Do I need a professional engineer to stamp this?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can I trust ChatGPT's stress calculation?",
+    "should_trigger": true
+  },
+  {
+    "query": "What density do I put in an inch-pound FEA model?",
+    "should_trigger": true
+  },
+  {
+    "query": "How many digits should I give for this stress?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I combine the uncertainty of my caliper and load cell?",
+    "should_trigger": true
+  },
+  {
+    "query": "Check this engineering calculation for mistakes",
+    "should_trigger": true
+  },
+  {
+    "query": "Is this vendor's claim backed by the study they cite?",
+    "should_trigger": false,
+    "note": "checking-and-deciding"
+  },
+  {
+    "query": "Will this bracket hold 2,000 pounds?",
+    "should_trigger": false,
+    "note": "statics-and-strength"
+  },
+  {
+    "query": "How do I check our gauges are repeatable?",
+    "should_trigger": false,
+    "note": "shop-quality"
+  },
+  {
+    "query": "Which test shows one process is better?",
+    "should_trigger": false,
+    "note": "small-data-statistics"
+  }
+]

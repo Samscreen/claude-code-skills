@@ -1,0 +1,54 @@
+[
+  {
+    "query": "The temperature loop keeps oscillating, how do I tune it?",
+    "should_trigger": true
+  },
+  {
+    "query": "I copied the PID numbers from the old controller and it went wild",
+    "should_trigger": true
+  },
+  {
+    "query": "My FFT shows a peak that isn't there",
+    "should_trigger": true
+  },
+  {
+    "query": "What sample rate do I need?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should the shield be grounded at one end or both?",
+    "should_trigger": true
+  },
+  {
+    "query": "The encoder gets noise when the plasma fires",
+    "should_trigger": true
+  },
+  {
+    "query": "What does integral windup look like?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I read vibration amplitude from a spectrum?",
+    "should_trigger": true
+  },
+  {
+    "query": "The EtherCAT coupler drops out",
+    "should_trigger": false,
+    "note": "plc-and-machine-networks"
+  },
+  {
+    "query": "The fan shakes at 1,200 rpm",
+    "should_trigger": false,
+    "note": "dynamics-and-vibration"
+  },
+  {
+    "query": "Which control chart fits this data?",
+    "should_trigger": false,
+    "note": "shop-quality"
+  },
+  {
+    "query": "What size reactor for a long motor lead?",
+    "should_trigger": false,
+    "note": "circuits-and-motors"
+  }
+]

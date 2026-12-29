@@ -6,6 +6,32 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-29: engineering at about fifth-year level, and a humanities skill
+
+- **Asked, by the owner (2026-12-29):** "lets look at the electrical and mechanical engineering and those skills. we need college level
+  calc 400 level", with trigonometry, ordinary and partial differential equations, heat transfer, thermodynamics, kinematics and
+  statics; then "make sure enginering skills also are about 500 level here, and fill in humanities", with sociology, four semesters
+  of German and one of triathlon.
+- **Nine engineering modules join `mechanical-and-electrical-engineering`.** Homes considered: `manufacturing` says how a part is made
+  and `data` how to read a small sample; neither works out whether a frame holds or a motor stalls.
+- **Eight humanities modules make a new skill in the `personal` plugin.** Homes considered: `human-factors` is about one job's habits,
+  `research-and-decisions` about whether a claim is true, `house-style` about how a page reads, and `optical-discs` about copying a
+  disc, not listening to it.
+- **They hold method, not a textbook.** We first gave current models 34 problems. They solve textbook ones already, so each
+  module says which method fits, where it stops, what's commonly wrong, and a second way to check, with worked numbers solved twice.
+- **An independent reviewer recomputed about 100 engineering numbers and nearly all agreed.** The rest led to changes, two of which
+  could have hurt someone: a weld-life program that ignored rare overloads and answered "forever", and a fault-current shortcut
+  that left out the motors. Six quotes didn't support their sentence and were replaced or reworded.
+- **Another read the humanities as a German translator, a sports doctor, a historian and a librarian,** and made some 25 findings. The
+  gravest were in triathlon: chest pain in the water led to "get out" and no emergency call, and an example gave a next distance to
+  someone with a tight chest. Others: a rule that would have marked lethal German signs as minor, a comma rule with no exception, and
+  two lessons that said the opposite of the report they cited. A few wording points were left.
+- **Eight questions put to fresh sessions** opened the right skill each time, and the answers used what it holds.
+- **Released as 0.1.98,** with the schematics modules and the `agent-harness` lesson in the entry below.
+- **Not done:** no licensed engineer, doctor, lawyer, coach or native speaker of German has reviewed these. Several studies were read as
+  abstracts, and some publishers refuse automated reading, so those quotes were matched against the copy read that day.
+- **Reviewed** by `docs/authoring-a-skill.md`: any AI tool, Windows and Linux, a home or a company.
+
 ## 2026-12-29: a skill for machine schematics and faults, and room for 22 skills
 
 - **Asked, by the owner (2026-12-29):** "do you know how to read schematics? you need for like 4 different skills for this". Built as

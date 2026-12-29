@@ -9,8 +9,8 @@
 
 AI tools are quick, and confident even when they're wrong or out of date. These skills give them
 what an experienced colleague would: the rule, the reason for it, when to do something else, and
-the source to check it against. They cover building software, running a small company's IT, and
-fabricating metal.
+the source to check it against. They cover building software, running a small company's IT,
+fabricating metal, and the engineering behind the machines that do it.
 
 They're written for Claude, ChatGPT, Gemini, Codex, Copilot, Cursor and
 [any AI that can read a page](#install), on Windows 11 and Linux.
@@ -147,12 +147,13 @@ Don't take our word for it. Each promise here has somewhere to check it:
 
 **The limits:** they've been tried most in Claude Code. Other tools read the same files but have
 been tried less, and much of the Windows advice rests on Microsoft's documentation rather than on a
-run. A skill informs the work, and doesn't replace the engineer, the lawyer or the certified welder.
+run. A skill informs the work, and doesn't replace the engineer, the lawyer, the doctor or the
+certified welder.
 
 ## Skills
 
 Each skill opens with a table of its modules and when to read each. The first belongs to the
-`standards` plugin and the last two to `personal`; the rest are in `engineering`.
+`standards` plugin and the last three to `personal`; the rest are in `engineering`.
 
 ### Set up a repository and work with AI agents
 
@@ -188,7 +189,7 @@ Each skill opens with a table of its modules and when to read each. The first be
 | [`operations`](skills/operations/SKILL.md) | A small company's IT: Windows Server, Microsoft 365, email, payment fraud, protecting PCs and the first hours of a break-in, backups, networks, phones, shop machines, Linux and cloud services |
 | [`business-apps`](skills/business-apps/SKILL.md) | Word, Excel, PDF, Google Sheets, Microsoft 365, Epicor Kinetic and SOLIDWORKS |
 | [`manufacturing`](skills/manufacturing/SKILL.md) | Metal fabrication: choosing plate, cutting, bending, welding, machining, drawings and quality; stock, quotes and shipping; work instructions; safety, with draft lockout and safety forms; and buying, guarding and maintaining machines |
-| [`mechanical-and-electrical-engineering`](skills/mechanical-and-electrical-engineering/SKILL.md) | Reading a machine's electrical, hydraulic, air and gas drawings, its PLC and network, and finding why it stopped |
+| [`mechanical-and-electrical-engineering`](skills/mechanical-and-electrical-engineering/SKILL.md) | Machine drawings, PLCs and faults, and engineering at about fifth-year level: math, strength, vibration, motors, heat, fluids and controls |
 | [`optimization-and-scheduling`](skills/optimization-and-scheduling/SKILL.md) | Schedules, rosters and lead times by solver or simple rule, with room for people's judgment |
 
 ### Decide, and work with people
@@ -198,11 +199,12 @@ Each skill opens with a table of its modules and when to read each. The first be
 | [`research-and-decisions`](skills/research-and-decisions/SKILL.md) | Checking a report, quote or AI answer at its source, and choosing between options |
 | [`human-factors`](skills/human-factors/SKILL.md) | What a habit, workaround or double check is for, before a change removes it |
 
-### At home
+### Beyond work
 
 | Skill | What it helps with |
 |---|---|
 | [`linux-gaming`](skills/linux-gaming/SKILL.md) | Windows games on Linux: Proton, anti-cheat, Bazzite and handheld PCs |
+| [`humanities`](skills/humanities/SKILL.md) | Ethics at work, making a case, sociology, the history of technology, German, music and triathlon |
 | [`optical-discs`](skills/optical-discs/SKILL.md) | CDs, DVDs, Blu-rays and their drives: ripping and proving it, rescuing, and writing |
 
 ## How a fact stays right

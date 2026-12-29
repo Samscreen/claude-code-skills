@@ -1,0 +1,54 @@
+[
+  {
+    "query": "My boss wants me to leave a safety problem out of the report. What do I do?",
+    "should_trigger": true
+  },
+  {
+    "query": "How long do I have to file a whistleblower complaint with OSHA after being fired?",
+    "should_trigger": true
+  },
+  {
+    "query": "Who is responsible if the AI wrote the calculation and it was wrong?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can I refuse a job I think is dangerous?",
+    "should_trigger": true
+  },
+  {
+    "query": "Explain Kant and Mill with a real decision at work.",
+    "should_trigger": true
+  },
+  {
+    "query": "Is it enough to disclose that the vendor is my cousin?",
+    "should_trigger": true
+  },
+  {
+    "query": "Do we have to tell a client that AI drafted the drawings?",
+    "should_trigger": true
+  },
+  {
+    "query": "What does an engineering code of ethics say when you are overruled?",
+    "should_trigger": true
+  },
+  {
+    "query": "Write the argument that gets the budget approved.",
+    "should_trigger": false,
+    "note": "making-a-case"
+  },
+  {
+    "query": "What records does OSHA want us to keep?",
+    "should_trigger": false,
+    "note": "shop-safety-program"
+  },
+  {
+    "query": "Is this vendor claim true?",
+    "should_trigger": false,
+    "note": "checking-and-deciding"
+  },
+  {
+    "query": "Can we ship code under the GPL?",
+    "should_trigger": false,
+    "note": "security"
+  }
+]

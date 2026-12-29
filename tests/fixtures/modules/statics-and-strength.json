@@ -1,0 +1,54 @@
+[
+  {
+    "query": "Will this W8 beam hold 5 tons at mid-span?",
+    "should_trigger": true
+  },
+  {
+    "query": "What's the tension in each leg of a four-leg sling at 45 degrees?",
+    "should_trigger": true
+  },
+  {
+    "query": "The FEA stress keeps rising as I refine the mesh at the corner",
+    "should_trigger": true
+  },
+  {
+    "query": "Why did the weld crack when the stress is far under yield?",
+    "should_trigger": true
+  },
+  {
+    "query": "How much outside load opens this bolted joint?",
+    "should_trigger": true
+  },
+  {
+    "query": "Will this post buckle?",
+    "should_trigger": true
+  },
+  {
+    "query": "What wall do I need for a 60 inch tank at 15 psi?",
+    "should_trigger": true
+  },
+  {
+    "query": "How long will this welded bracket last under cycling load?",
+    "should_trigger": true
+  },
+  {
+    "query": "The screen shakes the whole building",
+    "should_trigger": false,
+    "note": "dynamics-and-vibration"
+  },
+  {
+    "query": "What are the inspection rules for our overhead crane?",
+    "should_trigger": false,
+    "note": "shop-safety-program"
+  },
+  {
+    "query": "What torque for a 3/4 grade 8 bolt?",
+    "should_trigger": false,
+    "note": "fasteners-and-finishes"
+  },
+  {
+    "query": "Which steel wears longest?",
+    "should_trigger": false,
+    "note": "structural-and-wear-plate"
+  }
+]

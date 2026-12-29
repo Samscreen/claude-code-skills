@@ -1,0 +1,54 @@
+[
+  {
+    "query": "I took four semesters of German years ago. How do I get back to B1?",
+    "should_trigger": true
+  },
+  {
+    "query": "Why is it “weil ich keine Zeit habe” and not “weil ich habe keine Zeit”?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I know if a German noun is der, die or das?",
+    "should_trigger": true
+  },
+  {
+    "query": "Check this German email to a Swiss customer.",
+    "should_trigger": true
+  },
+  {
+    "query": "When do I use the Perfekt and when the Präteritum?",
+    "should_trigger": true
+  },
+  {
+    "query": "How long does it take to reach B1?",
+    "should_trigger": true
+  },
+  {
+    "query": "Which German exam should I take?",
+    "should_trigger": true
+  },
+  {
+    "query": "ChatGPT wrote this letter in German. What should I check?",
+    "should_trigger": true
+  },
+  {
+    "query": "What does this warning in the German machine manual say?",
+    "should_trigger": false,
+    "note": "technical-german"
+  },
+  {
+    "query": "Translate the title block on this DIN drawing.",
+    "should_trigger": false,
+    "note": "technical-german"
+  },
+  {
+    "query": "Clean up the style of this English README.",
+    "should_trigger": false,
+    "note": "house-style"
+  },
+  {
+    "query": "Set the date format for German users in the app.",
+    "should_trigger": false,
+    "note": "user-experience"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "query": "What G is a screen with 10 mm stroke at 900 rpm?",
+    "should_trigger": true
+  },
+  {
+    "query": "Why does the machine shake hard just before it stops?",
+    "should_trigger": true
+  },
+  {
+    "query": "Which spring mounts do I need under this fan?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I balance a fan with one trial weight?",
+    "should_trigger": true
+  },
+  {
+    "query": "The floor shakes more since we put in softer mounts",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I find the natural frequency of this frame?",
+    "should_trigger": true
+  },
+  {
+    "query": "How fast does the crank slider accelerate at top dead center?",
+    "should_trigger": true
+  },
+  {
+    "query": "Where should I put the accelerometer and how do I mount it?",
+    "should_trigger": true
+  },
+  {
+    "query": "The frame cracked at the gusset weld",
+    "should_trigger": false,
+    "note": "statics-and-strength"
+  },
+  {
+    "query": "My FFT peak is lower than the real amplitude",
+    "should_trigger": false,
+    "note": "controls-and-signals"
+  },
+  {
+    "query": "How often should we grease the bearings?",
+    "should_trigger": false,
+    "note": "machine-upkeep"
+  },
+  {
+    "query": "Solve this oscillator equation in Python",
+    "should_trigger": false,
+    "note": "differential-equations"
+  }
+]

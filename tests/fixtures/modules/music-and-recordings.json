@@ -1,0 +1,54 @@
+[
+  {
+    "query": "Does 24-bit/192 kHz sound better than CD?",
+    "should_trigger": true
+  },
+  {
+    "query": "Which remaster of this album should I buy?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I learn to hear the structure of a song?",
+    "should_trigger": true
+  },
+  {
+    "query": "How should I tag a classical album with a conductor and two soloists?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is a 1926 jazz record in the public domain?",
+    "should_trigger": true
+  },
+  {
+    "query": "What LUFS should I master to?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I run a fair ABX test between FLAC and MP3?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I tell which pressing of the CD I have?",
+    "should_trigger": true
+  },
+  {
+    "query": "My ripped CD has read errors on track 4.",
+    "should_trigger": false,
+    "note": "optical-discs"
+  },
+  {
+    "query": "Can we ship this MIT-licensed audio library?",
+    "should_trigger": false,
+    "note": "security"
+  },
+  {
+    "query": "Which color palette suits this waveform chart?",
+    "should_trigger": false,
+    "note": "visual-design"
+  },
+  {
+    "query": "How do I translate the German lyrics?",
+    "should_trigger": false,
+    "note": "german"
+  }
+]
