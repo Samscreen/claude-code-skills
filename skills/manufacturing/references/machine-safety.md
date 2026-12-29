@@ -90,8 +90,10 @@ procedure, two worked examples, sign-out, handover, inspection and training shee
 ### Air, noise and fire
 
 - **Noise:** measure at the operator's ear in real work. A hearing program starts at 85 dBA averaged
-  over eight hours (fact `mg-85`). Above 90 dBA over eight hours, 100 over two or 105 over one,
-  feasible controls come first, then ear protection (fact `mg-g16`). One 125 A plasma test by
+  over eight hours, counting everything from 80 up and ignoring ear protection (fact `mg-85`). Above
+  90 dBA over eight hours, 100 over two or 105 over one, feasible controls come first, then ear
+  protection (fact `mg-g16`). Never over 115, or 140 dB peak. `noise-control` in
+  `audio-and-acoustics` has the sums. One 125 A plasma test by
   Hypertherm averaged 106.6 dBA at 1 m and 98.5 at 3 m over a minute, and it says a longer real job
   may be much lower (fact `mg-noise`). Quote the A-weighted average, not the peak column. The
   program is measurements, free hearing tests and training each year, a choice of protectors, and

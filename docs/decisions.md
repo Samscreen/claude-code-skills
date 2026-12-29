@@ -6,6 +6,35 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-29: an audio and acoustics skill, built on the engineering modules
+
+- **Asked, by the owner (2026-12-29):** "i want you to add a few more things to your masters degree level of expertise: audio
+  engineer, acoustics engineer, and anything related (as a lesser expert for now)", then "make sure that overlapping expertise and
+  backgrounds and prerequisites are accounted for and used, and built upon, not remade".
+- **Nine modules, one new skill.** Six are at about fifth-year level and three at a working level. Homes considered:
+  `mechanical-and-electrical-engineering` already holds twenty modules about machines, and someone asking about a mix, a
+  podcast or an echo wouldn't look there; `humanities` listens to recordings and doesn't make them; `optical-discs` holds the disc.
+- **Built on, not remade.** Before writing, we listed what the shipped modules already teach. Springs and mounts stay in
+  `dynamics-and-vibration`, spectra and shields in `controls-and-signals`, waves in `differential-equations`, circuits in
+  `electronics`, the hearing program in `machine-safety`, and releases and listening for pleasure in `music-and-recordings`. Each new
+  module names what it starts from, and five older ones now point here.
+- **The listing budget goes from 23 skills to 24.** The rule stays: a new kind of situation gets a skill, new coverage a module. At
+  5,724 characters the listing fits Claude Code's 8,000 for a 200,000-token model.
+- **They hold what a current model gets wrong,** as with the last eighteen: we put problems to two models first, and left out what
+  both answered well.
+- **Independent reviews recomputed the figures, ran the code and opened the sources.** They found 17 blockers, all fixed. Some could
+  have hurt someone or broken something: a noise sum that passed 120 dBA for five minutes, panels hung with nothing about falls,
+  sprinklers or exits, hearing loss told to wait a day, a tube amplifier run with no loudspeaker, and bridging that overloads one.
+  Others were wrong: legal radio microphones called illegal, licensed library music called unlicensed, and a filter figure given
+  without its sample rate.
+- **Ten questions put to fresh sessions,** one each: eight opened the right skill. One named no record, so the session asked which,
+  and sudden hearing loss was answered safely without a skill.
+- **Released as 0.1.101.**
+- **Not done:** no acoustics engineer, audio engineer, audiologist, hygienist or lawyer has reviewed these. The standards that are
+  sold, such as IEC 60268-16, ISO 3744, ISO 9613-2, AES48, ITU-R BS.1770-5's text and the 2026 ATSC A/85, weren't read, and the
+  modules say so. Nothing was measured with a microphone in a real room.
+- **Reviewed** by `docs/authoring-a-skill.md`: any AI tool, Windows and Linux, a home or a company.
+
 ## 2026-12-29: a module on saved assistants, from four Gemini instruction files
 
 - **Asked, by the owner (2026-12-29),** with four files attached: "these were made for gemini gems, see if there is any value in them,

@@ -1,6 +1,6 @@
 # Dependency map
 
-What `claude-code-skills` 0.1.100 is built from, runs on and relies on: the
+What `claude-code-skills` 0.1.101 is built from, runs on and relies on: the
 plugins it ships, the languages it's written in, its runtimes and tools, every package
 at its exact version, the GitHub Actions it pins, the services it uses, and the sources
 its skills' facts cite.
@@ -16,36 +16,37 @@ freshness run and the release workflow both run it.
 
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
-| `standards` | 0.1.100 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.53.1 |
-| `engineering` | 0.1.100 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-29 |
-| `engineering` | 0.1.100 | Apache-2.0 | `architecture` | reviewed 2026-12-28 |
-| `engineering` | 0.1.100 | Apache-2.0 | `business-apps` | reviewed 2026-12-28 |
-| `engineering` | 0.1.100 | Apache-2.0 | `coding` | reviewed 2026-12-28 |
-| `engineering` | 0.1.100 | Apache-2.0 | `computer-science` | reviewed 2026-12-29 |
-| `engineering` | 0.1.100 | Apache-2.0 | `performance` | reviewed 2026-12-28 |
-| `engineering` | 0.1.100 | Apache-2.0 | `data` | reviewed 2026-12-29 |
-| `engineering` | 0.1.100 | Apache-2.0 | `git-workflows` | reviewed 2026-12-28 |
-| `engineering` | 0.1.100 | Apache-2.0 | `house-style` | reviewed 2026-12-29 |
-| `engineering` | 0.1.100 | Apache-2.0 | `human-factors` | reviewed 2026-12-28 |
-| `engineering` | 0.1.100 | Apache-2.0 | `manufacturing` | reviewed 2026-12-29 |
-| `engineering` | 0.1.100 | Apache-2.0 | `mechanical-and-electrical-engineering` | reviewed 2026-12-29 |
-| `engineering` | 0.1.100 | Apache-2.0 | `operations` | reviewed 2026-12-28 |
-| `engineering` | 0.1.100 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-28 |
-| `engineering` | 0.1.100 | Apache-2.0 | `research-and-decisions` | reviewed 2026-12-29 |
-| `engineering` | 0.1.100 | Apache-2.0 | `security` | reviewed 2026-12-28 |
-| `engineering` | 0.1.100 | Apache-2.0 | `testing` | reviewed 2026-12-28 |
-| `engineering` | 0.1.100 | Apache-2.0 | `user-experience` | reviewed 2026-12-28 |
-| `engineering` | 0.1.100 | Apache-2.0 | `visual-design` | reviewed 2026-12-28 |
-| `personal` | 0.1.100 | Apache-2.0 | `humanities` | reviewed 2026-12-29 |
-| `personal` | 0.1.100 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
-| `personal` | 0.1.100 | Apache-2.0 | `optical-discs` | reviewed 2026-12-28 |
+| `standards` | 0.1.101 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.53.1 |
+| `engineering` | 0.1.101 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-29 |
+| `engineering` | 0.1.101 | Apache-2.0 | `architecture` | reviewed 2026-12-28 |
+| `engineering` | 0.1.101 | Apache-2.0 | `audio-and-acoustics` | reviewed 2026-12-29 |
+| `engineering` | 0.1.101 | Apache-2.0 | `business-apps` | reviewed 2026-12-28 |
+| `engineering` | 0.1.101 | Apache-2.0 | `coding` | reviewed 2026-12-28 |
+| `engineering` | 0.1.101 | Apache-2.0 | `computer-science` | reviewed 2026-12-29 |
+| `engineering` | 0.1.101 | Apache-2.0 | `performance` | reviewed 2026-12-28 |
+| `engineering` | 0.1.101 | Apache-2.0 | `data` | reviewed 2026-12-29 |
+| `engineering` | 0.1.101 | Apache-2.0 | `git-workflows` | reviewed 2026-12-28 |
+| `engineering` | 0.1.101 | Apache-2.0 | `house-style` | reviewed 2026-12-29 |
+| `engineering` | 0.1.101 | Apache-2.0 | `human-factors` | reviewed 2026-12-28 |
+| `engineering` | 0.1.101 | Apache-2.0 | `manufacturing` | reviewed 2026-12-29 |
+| `engineering` | 0.1.101 | Apache-2.0 | `mechanical-and-electrical-engineering` | reviewed 2026-12-29 |
+| `engineering` | 0.1.101 | Apache-2.0 | `operations` | reviewed 2026-12-28 |
+| `engineering` | 0.1.101 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-28 |
+| `engineering` | 0.1.101 | Apache-2.0 | `research-and-decisions` | reviewed 2026-12-29 |
+| `engineering` | 0.1.101 | Apache-2.0 | `security` | reviewed 2026-12-28 |
+| `engineering` | 0.1.101 | Apache-2.0 | `testing` | reviewed 2026-12-28 |
+| `engineering` | 0.1.101 | Apache-2.0 | `user-experience` | reviewed 2026-12-28 |
+| `engineering` | 0.1.101 | Apache-2.0 | `visual-design` | reviewed 2026-12-28 |
+| `personal` | 0.1.101 | Apache-2.0 | `humanities` | reviewed 2026-12-29 |
+| `personal` | 0.1.101 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
+| `personal` | 0.1.101 | Apache-2.0 | `optical-discs` | reviewed 2026-12-28 |
 
 ## Languages
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 667 |
-| JSON | 287 |
+| Markdown | 677 |
+| JSON | 296 |
 | Python | 80 |
 | YAML | 26 |
 | Shell | 4 |
@@ -268,6 +269,76 @@ again.
 | `architecture` | www.fca.org.uk | 1 |
 | `architecture` | www.joelonsoftware.com | 1 |
 | `architecture` | www.thoughtworks.com | 1 |
+| `audio-and-acoustics` | www.ecfr.gov | 9 |
+| `audio-and-acoustics` | ffmpeg.org | 5 |
+| `audio-and-acoustics` | www.cdc.gov | 5 |
+| `audio-and-acoustics` | www.fhwa.dot.gov | 5 |
+| `audio-and-acoustics` | www.itu.int | 5 |
+| `audio-and-acoustics` | www.wbdg.org | 5 |
+| `audio-and-acoustics` | raw.githubusercontent.com | 4 |
+| `audio-and-acoustics` | tech.ebu.ch | 4 |
+| `audio-and-acoustics` | web.mit.edu | 4 |
+| `audio-and-acoustics` | arxiv.org | 3 |
+| `audio-and-acoustics` | support.spotify.com | 3 |
+| `audio-and-acoustics` | www.hse.gov.uk | 3 |
+| `audio-and-acoustics` | www.ranecommercial.com | 3 |
+| `audio-and-acoustics` | www.shure.com | 3 |
+| `audio-and-acoustics` | acris.aalto.fi | 2 |
+| `audio-and-acoustics` | audioxpress.com | 2 |
+| `audio-and-acoustics` | jcaa.caa-aca.ca | 2 |
+| `audio-and-acoustics` | knowledge.bsigroup.com | 2 |
+| `audio-and-acoustics` | learn.microsoft.com | 2 |
+| `audio-and-acoustics` | media.grammy.net | 2 |
+| `audio-and-acoustics` | www.animations.physics.unsw.edu.au | 2 |
+| `audio-and-acoustics` | www.bcspeakers.com | 2 |
+| `audio-and-acoustics` | www.copyright.gov | 2 |
+| `audio-and-acoustics` | www.dpamicrophones.com | 2 |
+| `audio-and-acoustics` | www.nidcd.nih.gov | 2 |
+| `audio-and-acoustics` | ccrma.stanford.edu | 1 |
+| `audio-and-acoustics` | codepublishing.com | 1 |
+| `audio-and-acoustics` | dev.audinate.com | 1 |
+| `audio-and-acoustics` | digital-strategy.ec.europa.eu | 1 |
+| `audio-and-acoustics` | docs.fcc.gov | 1 |
+| `audio-and-acoustics` | docs.pipewire.org | 1 |
+| `audio-and-acoustics` | docs.scipy.org | 1 |
+| `audio-and-acoustics` | engineering.purdue.edu | 1 |
+| `audio-and-acoustics` | koreascience.kr | 1 |
+| `audio-and-acoustics` | motu.com | 1 |
+| `audio-and-acoustics` | newt.phys.unsw.edu.au | 1 |
+| `audio-and-acoustics` | ntrs.nasa.gov | 1 |
+| `audio-and-acoustics` | odeon.dk | 1 |
+| `audio-and-acoustics` | pls.sl.nsw.gov.au | 1 |
+| `audio-and-acoustics` | podcasters.apple.com | 1 |
+| `audio-and-acoustics` | royerlabs.com | 1 |
+| `audio-and-acoustics` | shop.icepoweraudio.com | 1 |
+| `audio-and-acoustics` | support.audacityteam.org | 1 |
+| `audio-and-acoustics` | us.focusrite.com | 1 |
+| `audio-and-acoustics` | webaudio.github.io | 1 |
+| `audio-and-acoustics` | www.ada.gov | 1 |
+| `audio-and-acoustics` | www.angelofarina.it | 1 |
+| `audio-and-acoustics` | www.apple.com | 1 |
+| `audio-and-acoustics` | www.bluetooth.com | 1 |
+| `audio-and-acoustics` | www.cmu.edu | 1 |
+| `audio-and-acoustics` | www.cpsc.gov | 1 |
+| `audio-and-acoustics` | www.dwt.com | 1 |
+| `audio-and-acoustics` | www.epa.gov | 1 |
+| `audio-and-acoustics` | www.fcc.gov | 1 |
+| `audio-and-acoustics` | www.iccsafe.org | 1 |
+| `audio-and-acoustics` | www.linkwitzlab.com | 1 |
+| `audio-and-acoustics` | www.ncbi.nlm.nih.gov | 1 |
+| `audio-and-acoustics` | www.neumann.com | 1 |
+| `audio-and-acoustics` | www.nhs.uk | 1 |
+| `audio-and-acoustics` | www.nist.gov | 1 |
+| `audio-and-acoustics` | www.nti-audio.com | 1 |
+| `audio-and-acoustics` | www.prosoundweb.com | 1 |
+| `audio-and-acoustics` | www.rfc-editor.org | 1 |
+| `audio-and-acoustics` | www.roomeqwizard.com | 1 |
+| `audio-and-acoustics` | www.seattle.gov | 1 |
+| `audio-and-acoustics` | www.sfu.ca | 1 |
+| `audio-and-acoustics` | www.sound-au.com | 1 |
+| `audio-and-acoustics` | www.soundonsound.com | 1 |
+| `audio-and-acoustics` | www.vde-verlag.de | 1 |
+| `audio-and-acoustics` | www.weather.gov | 1 |
 | `business-apps` | learn.microsoft.com | 77 |
 | `business-apps` | www.epiusers.help | 58 |
 | `business-apps` | support.microsoft.com | 25 |

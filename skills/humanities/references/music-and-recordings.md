@@ -4,8 +4,9 @@ Read this for listening closely to a piece, comparing two files or masters, hi-r
 loudness, which release of an album you have, tagging classical and jazz, and whether an old
 recording is free to use.
 
-`optical-discs` takes ripping, copying and storing the disc itself, and `security` software
-licenses. Ringing, pain or lost hearing is for an audiologist: turn it down now.
+`optical-discs` takes ripping, copying and storing the disc itself, `audio-and-acoustics` making and
+mixing a recording, and how loudspeakers and rooms change it, and `security` software licenses.
+Ringing, pain or lost hearing is for an audiologist: turn it down now.
 
 ## Rules
 

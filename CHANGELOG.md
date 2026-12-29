@@ -6,6 +6,22 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.101] - 2026-12-29
+
+### Added
+
+- `audio-and-acoustics`, a new skill with nine modules. Six are at about fifth-year level: `acoustics`, `room-acoustics`,
+  `noise-control`, `digital-audio`, `recording-and-mixing` and `loudspeakers-and-microphones`. Three are at a working level:
+  `live-sound`, `hearing-and-perception` and `sound-for-video-and-podcasts`. They start from the math, vibration, controls and
+  electronics modules already here, and don't repeat them.
+
+### Changed
+
+- `manufacturing`: `machine-safety` now says what a hearing program's noise sum counts, and that no sum excuses more than 115 dBA
+  or a 140 dB bang.
+- `controls-and-signals`, `numerical-methods`, `multimodal-pipelines` and `music-and-recordings` point to the new modules where a
+  question crosses over. Balanced audio is an exception to the rule on shields earthed at one end.
+
 ## [0.1.100] - 2026-12-29
 
 ### Added

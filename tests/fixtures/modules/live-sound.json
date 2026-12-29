@@ -1,0 +1,50 @@
+[
+  {
+    "query": "our mic squeals every time the pastor steps off the stage, what do i do",
+    "should_trigger": true
+  },
+  {
+    "query": "are my old 600 mhz wireless mics still legal in the us",
+    "should_trigger": true
+  },
+  {
+    "query": "people on teams hear themselves echo when they talk to our conference room",
+    "should_trigger": true
+  },
+  {
+    "query": "where should i put 2 subs for an outdoor show, theres no bass on the sides",
+    "should_trigger": true
+  },
+  {
+    "query": "how much delay do i put on the speakers halfway back in the field",
+    "should_trigger": true
+  },
+  {
+    "query": "wireless mics cut out when all 6 are turned on at once",
+    "should_trigger": true
+  },
+  {
+    "query": "how loud can we run the band before its bad for the crowd and the crew",
+    "should_trigger": true
+  },
+  {
+    "query": "make me a checklist for sound for a 200 person company meeting with a panel",
+    "should_trigger": true
+  },
+  {
+    "query": "The hall is so echoey nobody can follow the speaker",
+    "should_trigger": false
+  },
+  {
+    "query": "Neighbors complain about the music from our building at night",
+    "should_trigger": false
+  },
+  {
+    "query": "Which mic pattern and distance should I use on an acoustic guitar?",
+    "should_trigger": false
+  },
+  {
+    "query": "There's a 60 Hz hum when I connect the laptop to the mixer",
+    "should_trigger": false
+  }
+]

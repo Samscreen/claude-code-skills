@@ -1,0 +1,50 @@
+[
+  {
+    "query": "Our fan reads 78 with it on and 75.5 with it off. How loud is the fan by itself?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can I trust the decibel app on my phone for this or do I need a real meter?",
+    "should_trigger": true
+  },
+  {
+    "query": "One compressor's brochure says LwA 95 and the other says 82 dBA at 1 m. Which one is quieter?",
+    "should_trigger": true
+  },
+  {
+    "query": "What's the difference between LAeq and LAFmax, and which one goes in the report?",
+    "should_trigger": true
+  },
+  {
+    "query": "The calibrator read 0.8 dB off when I got back from the site. Can I add it to my readings?",
+    "should_trigger": true
+  },
+  {
+    "query": "It's 80 dB at 2 m from the machine. What will it be at the fence 150 m away?",
+    "should_trigger": true
+  },
+  {
+    "query": "How much would a 3 m fence cut the road noise in our yard?",
+    "should_trigger": true
+  },
+  {
+    "query": "What note will a 2 liter bottle with a short neck make, and how do I work it out?",
+    "should_trigger": true
+  },
+  {
+    "query": "Why does my 1 kHz tone show up in two bins in the FFT?",
+    "should_trigger": false
+  },
+  {
+    "query": "The meter in my editor says -14 LUFS and the peaks hit -0.3 dBFS. What do those mean?",
+    "should_trigger": false
+  },
+  {
+    "query": "How much sag do the springs under a 900 rpm machine need?",
+    "should_trigger": false
+  },
+  {
+    "query": "Can people actually hear a 1 dB difference in a blind test?",
+    "should_trigger": false
+  }
+]

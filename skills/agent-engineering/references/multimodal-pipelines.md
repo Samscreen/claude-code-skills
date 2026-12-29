@@ -5,8 +5,9 @@ its reply: transcription, vision models and OCR, frames and audio from video, te
 the licenses and privacy rules that come with each.
 
 Choosing a local or hosted model, and what a provider keeps of text, is `model-choice`; the agent
-loop around a pipeline is `agent-harness`. Personal data in general is the
-security skill's `privacy-and-compliance`.
+loop around a pipeline is `agent-harness`. Personal data in general is the security skill's
+`privacy-and-compliance`. Recording clear speech in the first place, and why cleaning it up can make
+a transcript worse, is `sound-for-video-and-podcasts` in `audio-and-acoustics`.
 
 ## Rules
 

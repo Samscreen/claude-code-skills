@@ -1,0 +1,50 @@
+[
+  {
+    "query": "audio slowly goes out of sync with the video over an hour",
+    "should_trigger": true
+  },
+  {
+    "query": "what lufs should my podcast be for apple",
+    "should_trigger": true
+  },
+  {
+    "query": "can i use 20 seconds of a song in our product video if i give credit",
+    "should_trigger": true
+  },
+  {
+    "query": "voice sounds hollow when i use the lav and the boom together",
+    "should_trigger": true
+  },
+  {
+    "query": "found a box of old reel tapes, one squeals when it plays, how do i copy them",
+    "should_trigger": true
+  },
+  {
+    "query": "can we clone our narrators voice for the new training videos",
+    "should_trigger": true
+  },
+  {
+    "query": "get rid of the air conditioner noise in this interview without wrecking it",
+    "should_trigger": true
+  },
+  {
+    "query": "do we have to caption the videos on our town website",
+    "should_trigger": true
+  },
+  {
+    "query": "Which speech-to-text model should our app call for meeting notes?",
+    "should_trigger": false
+  },
+  {
+    "query": "Rip my CDs and prove the copies are exact",
+    "should_trigger": false
+  },
+  {
+    "query": "How should I set the compressor on a lead vocal?",
+    "should_trigger": false
+  },
+  {
+    "query": "What does dither do when I go from 24 to 16 bits?",
+    "should_trigger": false
+  }
+]

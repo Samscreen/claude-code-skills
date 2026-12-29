@@ -1,0 +1,50 @@
+[
+  {
+    "query": "how far apart should i put two mics on an acoustic guitar",
+    "should_trigger": true
+  },
+  {
+    "query": "will 48v phantom power kill my ribbon mic",
+    "should_trigger": true
+  },
+  {
+    "query": "my drum mix sounds hollow when i add the parallel compressor",
+    "should_trigger": true
+  },
+  {
+    "query": "stems i exported don't add up to the mix, there's a bus compressor on the master",
+    "should_trigger": true
+  },
+  {
+    "query": "is AI mastering good enough for our album",
+    "should_trigger": true
+  },
+  {
+    "query": "recording choir with 24 tracks at 96k and the wav stopped at 4gb",
+    "should_trigger": true
+  },
+  {
+    "query": "spotify made my song quieter than others, should i master it louder",
+    "should_trigger": true
+  },
+  {
+    "query": "best way to archive old recording sessions so i can open them in 10 years",
+    "should_trigger": true
+  },
+  {
+    "query": "the vocal mic howls through the stage monitors",
+    "should_trigger": false
+  },
+  {
+    "query": "how loud should dialog be in my youtube video",
+    "should_trigger": false
+  },
+  {
+    "query": "my mixing room booms at 50 hz, where do bass traps go",
+    "should_trigger": false
+  },
+  {
+    "query": "how do i blind test two masters fairly",
+    "should_trigger": false
+  }
+]

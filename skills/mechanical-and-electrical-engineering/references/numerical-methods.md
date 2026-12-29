@@ -96,6 +96,7 @@ and `benchmarking` speed. It builds on linear algebra, multivariable calculus an
 20. **An optimizer that returns its start may be blind.** With a float32 objective and no
     gradient given, BFGS, L-BFGS-B and SLSQP all returned the starting point as a success. Their
     step of 10⁻⁸ is below what float32 can see. Return float64 all the way through.
+    Low-frequency filters fail the same way: `digital-audio` in `audio-and-acoustics`.
 21. **Only convexity promises that a local best is best.** From two starts, one smooth function gave
     0.29 and −0.31, both successes. Run ten or more and report how many agree. With constraints,
     check that the answer obeys each one, and say which are tight.

@@ -1,0 +1,50 @@
+[
+  {
+    "query": "Our meeting room is so echoey that people on calls can't follow us. What do we put up?",
+    "should_trigger": true
+  },
+  {
+    "query": "Sabine says 0.36 seconds for the classroom, but we measured 0.9. What went wrong?",
+    "should_trigger": true
+  },
+  {
+    "query": "There's one bass note that booms in my living room and it's gone if I move a meter.",
+    "should_trigger": true
+  },
+  {
+    "query": "Is 2 inch foam enough to treat my little home studio?",
+    "should_trigger": true
+  },
+  {
+    "query": "The panel datasheet lists an absorption coefficient of 1.10. How can it be over 1?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is this acoustic foam safe to put up in our bar? The seller says it passes FMVSS 302.",
+    "should_trigger": true
+  },
+  {
+    "query": "Room correction added 12 dB at 95 Hz and the hole is still there. Why?",
+    "should_trigger": true
+  },
+  {
+    "query": "The announcements in the hall are loud but nobody understands them. Is it echo or noise?",
+    "should_trigger": true
+  },
+  {
+    "query": "I can hear my neighbor's TV through the bedroom wall. Will foam panels stop it?",
+    "should_trigger": false
+  },
+  {
+    "query": "How far from the singer should I put the microphone?",
+    "should_trigger": false
+  },
+  {
+    "query": "The monitors squeal every time the singer walks forward. How do I stop it?",
+    "should_trigger": false
+  },
+  {
+    "query": "Which bookshelf speaker has the flatter response according to these measurements?",
+    "should_trigger": false
+  }
+]
