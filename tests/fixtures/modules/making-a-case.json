@@ -1,0 +1,54 @@
+[
+  {
+    "query": "Help me write a one-page case for buying a spare controller.",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I answer my manager’s best objection?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should I make the first offer in a salary negotiation?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is it true that communication is 93% nonverbal?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I change someone’s mind who believes something false?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I argue a position I disagree with, fairly?",
+    "should_trigger": true
+  },
+  {
+    "query": "My slide deck has a safety warning on page 9. Is that all right?",
+    "should_trigger": true
+  },
+  {
+    "query": "What is steelmanning, and does it work?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is the statistic in this article correct?",
+    "should_trigger": false,
+    "note": "checking-and-deciding"
+  },
+  {
+    "query": "Fix the wording and style of this report.",
+    "should_trigger": false,
+    "note": "house-style"
+  },
+  {
+    "query": "Should I report my employer?",
+    "should_trigger": false,
+    "note": "ethics-and-responsibility"
+  },
+  {
+    "query": "Which chart suits this data?",
+    "should_trigger": false,
+    "note": "visual-design"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "query": "solve_ivp says success but the amplitude grows, what's wrong?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I solve a stiff system in Python?",
+    "should_trigger": true
+  },
+  {
+    "query": "My finite-difference heat solution explodes after a few hundred steps",
+    "should_trigger": true
+  },
+  {
+    "query": "How long does a flywheel take to coast down with drag that depends on speed?",
+    "should_trigger": true
+  },
+  {
+    "query": "Solve the beam deflection equation with these end conditions",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I show my mesh is fine enough?",
+    "should_trigger": true
+  },
+  {
+    "query": "The solver ignores a short impact load",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I check my PDE code is right when there's no exact answer?",
+    "should_trigger": true
+  },
+  {
+    "query": "How long does this plate take to cool in still air?",
+    "should_trigger": false,
+    "note": "heat-transfer"
+  },
+  {
+    "query": "Which mount isolates this fan?",
+    "should_trigger": false,
+    "note": "dynamics-and-vibration"
+  },
+  {
+    "query": "Fit a curve to these points",
+    "should_trigger": false,
+    "note": "applied-mathematics"
+  },
+  {
+    "query": "Tune this PID loop",
+    "should_trigger": false,
+    "note": "controls-and-signals"
+  }
+]

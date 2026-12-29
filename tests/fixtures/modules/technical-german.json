@@ -1,0 +1,54 @@
+[
+  {
+    "query": "What does “ist gegen Wiedereinschalten zu sichern” mean in this manual?",
+    "should_trigger": true
+  },
+  {
+    "query": "Translate this German maintenance section and check it.",
+    "should_trigger": true
+  },
+  {
+    "query": "Is VORSICHT the same as WARNING?",
+    "should_trigger": true
+  },
+  {
+    "query": "What is a Druckbegrenzungsventil?",
+    "should_trigger": true
+  },
+  {
+    "query": "The print says QA1 where the old one says K1. Same part?",
+    "should_trigger": true
+  },
+  {
+    "query": "What does DIN EN ISO mean on this drawing?",
+    "should_trigger": true
+  },
+  {
+    "query": "Do we get an English manual with a machine from Germany?",
+    "should_trigger": true
+  },
+  {
+    "query": "The torque says 22,5 Nm. How much is that?",
+    "should_trigger": true
+  },
+  {
+    "query": "Conjugate this verb and explain the case.",
+    "should_trigger": false,
+    "note": "german"
+  },
+  {
+    "query": "Trace this contactor circuit.",
+    "should_trigger": false,
+    "note": "reading-electrical-prints"
+  },
+  {
+    "query": "What tolerance does H7 give on 20 mm?",
+    "should_trigger": false,
+    "note": "engineering-drawings"
+  },
+  {
+    "query": "Which lockout steps does OSHA require?",
+    "should_trigger": false,
+    "note": "machine-safety"
+  }
+]

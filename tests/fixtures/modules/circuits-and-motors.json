@@ -1,0 +1,54 @@
+[
+  {
+    "query": "What size wire for a 25 hp 460 V motor?",
+    "should_trigger": true
+  },
+  {
+    "query": "The motor runs hot on the new drive, why?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can I run this motor at 90 Hz?",
+    "should_trigger": true
+  },
+  {
+    "query": "Voltages are 470, 480 and 492: is that too unbalanced?",
+    "should_trigger": true
+  },
+  {
+    "query": "Half the lights got bright and half dim when the compressor started",
+    "should_trigger": true
+  },
+  {
+    "query": "Can I put power factor capacitors in with our VFDs?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I work out the fault current at this panel?",
+    "should_trigger": true
+  },
+  {
+    "query": "Why do the motor bearings pit since we added a drive?",
+    "should_trigger": true
+  },
+  {
+    "query": "The contactor won't pull in, where do I put the meter?",
+    "should_trigger": false,
+    "note": "tracing-a-machine-fault"
+  },
+  {
+    "query": "What does this symbol on the one-line mean?",
+    "should_trigger": false,
+    "note": "reading-electrical-prints"
+  },
+  {
+    "query": "Do we need an arc flash label?",
+    "should_trigger": false,
+    "note": "machine-safety"
+  },
+  {
+    "query": "The drive loop hunts",
+    "should_trigger": false,
+    "note": "controls-and-signals"
+  }
+]

@@ -25,7 +25,7 @@ on any repository's path.
 
 ## Where things stand
 
-As of 2026-12-29, all 21 skills have shipped, and three kinds of work are left.
+As of 2026-12-29, all 22 skills have shipped, and three kinds of work are left.
 
 **6 new modules, and additions to 8 shipped ones.** Each waits for the owner to run its research
 prompt. A session then checks each claim at its source and builds the module. In the order
@@ -108,8 +108,9 @@ research. These rules are that structure.
 | `human-factors` | `engineering` | Designing or changing what people do: the habits that look wasteful and serve a purpose. It never bends a factual finding | shipped |
 | `research-and-decisions` | `engineering` | Planning research, checking a report or a claim at its source, starting on a new subject, and choosing between options | shipped |
 | `manufacturing` | `engineering` | Metal fabrication and manufacturing terms and practice: the standard terms with their metric and foreign names, drawings, CAD to cut, plate selection, cutting, forming, welding, bolts and finishes, wear surfacing, screen media, shop quality, starting settings for welding and machining, stock, quoting and selling, shop safety, work instructions, and buying, guarding and keeping up shop machines | shipped |
-| `mechanical-and-electrical-engineering` | `engineering` | How machines are drawn, wired, controlled and found faulty: electrical prints, fluid power, gas and air drawings, PLCs, drives and machine networks, and tracing a fault | shipped |
+| `mechanical-and-electrical-engineering` | `engineering` | How machines are drawn, wired, controlled and found faulty: electrical prints, fluid power, gas and air drawings, PLCs, drives and machine networks, tracing a fault, and the engineering under them: math, strength, vibration, motors, heat, fluids and controls | shipped |
 | `linux-gaming` | `personal` | Windows games on Linux: Proton, Steam, Bazzite and handheld PCs | shipped |
+| `humanities` | `personal` | Humanities put to use: ethics, argument, sociology, the history of technology and failure, German, music and triathlon | shipped |
 | `optical-discs` | `personal` | Optical drives and their firmware, ripping audio CDs, and copying, writing and keeping DVD, Blu-ray and data discs | shipped |
 
 ## Modules
@@ -357,6 +358,15 @@ Grouped by subject; the Skill column is each module's one home.
 | `reading-fluid-schematics` | `mechanical-and-electrical-engineering` | Air, hydraulic, gas and coolant drawings: valve boxes and ports, cylinders, check valves and accumulators, P&IDs, and what stays under pressure | shipped | on request | owner |
 | `plc-and-machine-networks` | `mechanical-and-electrical-engineering` | Wires to PLC addresses, ladder contacts, sinking and sourcing, forces and saved programs, safe torque off, emergency stops, and EtherCAT faults | shipped | on request | owner |
 | `tracing-a-machine-fault` | `mechanical-and-electrical-engineering` | Who may test, proving a circuit dead, splitting a circuit in half, what a reading means, stray voltage, tripped breakers, and marking up a print | shipped | on request | owner |
+| `applied-mathematics` | `mechanical-and-electrical-engineering` | Angles between plates, valleys and rotations, flat patterns, vector and multivariable calculus, matrices, curve and circle fits, optimizing and integrating, and a math library that reports success with a wrong answer | shipped | on request | owner |
+| `differential-equations` | `mechanical-and-electrical-engineering` | Ordinary and partial differential equations by hand or code: choosing a solver, stiffness, tolerances, impacts and events, boundary-value problems, stability limits, grid convergence, and proving your own code | shipped | on request | owner |
+| `engineering-calculations` | `mechanical-and-electrical-engineering` | Making a calculation others can rely on: units, pound-force and pound-mass, significant digits, uncertainty, safety factors, independent checks, what to record, when a licensed engineer must sign, and AI tools doing engineering | shipped | on request | owner |
+| `statics-and-strength` | `mechanical-and-electrical-engineering` | Will it hold: reactions, frames, slings, beams, columns and shells that buckle, combined stress, bolt preload, weld fatigue, and whether a finite-element stress can be believed | shipped | on request | owner |
+| `dynamics-and-vibration` | `mechanical-and-electrical-engineering` | Things that move or shake: linkages, cams, gears and inertia, natural frequency, mounts and springs, vibrating screens, G and stroke, coasting through resonance, balancing a fan, and measuring vibration | shipped | on request | owner |
+| `circuits-and-motors` | `mechanical-and-electrical-engineering` | Three-phase power and motors: wire and overload sizing, voltage unbalance, a motor that runs hot, drives above base speed, long motor leads, bearing currents, open neutrals, harmonics, capacitors, and fault current | shipped | on request | owner |
+| `heat-transfer` | `mechanical-and-electrical-engineering` | How hot, how fast: cooling plate or castings, preheat and weld cooling time, quenching, radiation and emissivity, infrared thermometers that read wrong, insulation, and surfaces people may touch | shipped | on request | owner |
+| `thermodynamics-and-fluids` | `mechanical-and-electrical-engineering` | Compressed air, leaks and their cost, receivers, pressure and leak testing, stored energy, pumps and cavitation, cylinder gases, flames, steam and humid air, and property programs | shipped | on request | owner |
+| `controls-and-signals` | `mechanical-and-electrical-engineering` | Loops that hunt or overshoot, PID tuning and units, scan time, windup, filters, sampling and aliasing, vibration spectra, shield grounding, and noise from drives and plasma starts | shipped | on request | owner |
 | `linux` | `operations` | Administration and troubleshooting across distributions | shipped | standard | R15 |
 | `networking-security` | `operations` | Firewalls, segmentation, IDS, VPN, Wi-Fi, DNS | shipped | standard | R15 |
 | `docker-containers` | `operations` | Dockerfiles, Compose, hardening, registries | shipped | standard | R15 |
@@ -368,6 +378,14 @@ Grouped by subject; the Skill column is each module's one home.
 | `overrides-and-slack` | `optimization-and-scheduling` | People changing a plan, recorded and learned from; load limits, buffers and quoted dates | shipped | standard | R23d |
 | `simulation` | `optimization-and-scheduling` | Testing a planner on a simulated shop, with paired repeats and planted faults | shipped | standard | R23d |
 | `linux-gaming` | `linux-gaming` | Proton, Steam, handhelds | shipped | on request | R15, R15b |
+| `ethics-and-responsibility` | `humanities` | A hard choice at work: a danger kept quiet, an overruled safety concern, whistleblower deadlines, refusing dangerous work, conflicts of interest, who answers for AI work, and using an ethical theory | shipped | on request | owner |
+| `making-a-case` | `humanities` | Getting a decision: a one-page argument, answering the best objection, changing a mind, negotiating a price or pay, warnings buried in slides, and what persuasion research really shows | shipped | on request | owner |
+| `history-of-technology-and-failure` | `humanities` | What accident reports really found, from Hyatt Regency and Challenger to Therac-25 and the 737 MAX, where standards and factories came from, and five questions for any change | shipped | on request | owner |
+| `sociology` | `humanities` | Why a group behaves as it does: ignored rules, unreported near misses, shifts that don’t talk, surveys, generations, and which famous experiments held up | shipped | on request | owner |
+| `german` | `humanities` | Learning and using German to B1: four semesters, word order, gender, cases, tenses, the 2024 spelling rules, Austria and Switzerland, exams, and checking German an AI tool wrote | shipped | on request | owner |
+| `technical-german` | `humanities` | German on a machine: manuals, warning words, parts lists, electrical and DIN drawings, EU manual rules from 2027, a shop word list, and checking a translation | shipped | on request | owner |
+| `music-and-recordings` | `humanities` | Listening closely, comparing files and masters, hi-res and loudness claims, which release you have, tagging classical and jazz, and when an old recording is free to use | shipped | on request | owner |
+| `triathlon` | `humanities` | A first triathlon or the next one: a 14-week plan, how hard and how much, open-water safety, wetsuit rules, fueling, tapering, and training advice that failed its tests | shipped | on request | owner |
 | `optical-drives` | `optical-discs` | Drives as hardware from Linux: identifying, settings, permissions, quality scans | shipped | on request | R49 |
 | `drive-profiles` | `optical-discs` | Testing any drive and recording what it does: a baseline script, a status for each claim, where drive data lives, and a finished example | shipped | on request | owner, R49 |
 | `drive-study` | `optical-discs` | Working out an undocumented drive: the method, risk levels, which files help, what every drive shares, and scripts that watch a speed and compare rips | shipped | on request | owner |

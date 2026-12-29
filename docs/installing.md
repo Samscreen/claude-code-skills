@@ -34,8 +34,8 @@ flowchart TB
 /plugin install engineering@claude-code-skills
 ```
 
-The third plugin, `personal`, holds two skills for home use, `linux-gaming` and `optical-discs`.
-Install it with `/plugin install personal@claude-code-skills` if you want them.
+The third plugin, `personal`, holds three skills for home use: `humanities`, `linux-gaming` and
+`optical-discs`. Install it with `/plugin install personal@claude-code-skills` if you want them.
 
 Before 0.1.1 the marketplace was called `rmccann-skills`. If you added it under that name,
 run `/plugin marketplace remove rmccann-skills`, then add it again as above.

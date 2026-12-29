@@ -1,0 +1,54 @@
+[
+  {
+    "query": "How long until this 1 inch plate is cool enough to handle?",
+    "should_trigger": true
+  },
+  {
+    "query": "Why does my infrared gun read low on hot steel?",
+    "should_trigger": true
+  },
+  {
+    "query": "What's the t8/5 cooling time for this weld?",
+    "should_trigger": true
+  },
+  {
+    "query": "How much heat does this uninsulated steam pipe lose?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is a 140 degree surface safe to touch?",
+    "should_trigger": true
+  },
+  {
+    "query": "How fast will the core of a 4 inch block cool in oil?",
+    "should_trigger": true
+  },
+  {
+    "query": "What convection coefficient do I use for still air?",
+    "should_trigger": true
+  },
+  {
+    "query": "How big a heater to bring this plate to 300 F?",
+    "should_trigger": true
+  },
+  {
+    "query": "What preheat does A514 need?",
+    "should_trigger": false,
+    "note": "welding-procedures"
+  },
+  {
+    "query": "How much does this air leak cost?",
+    "should_trigger": false,
+    "note": "thermodynamics-and-fluids"
+  },
+  {
+    "query": "My heat equation code goes unstable",
+    "should_trigger": false,
+    "note": "differential-equations"
+  },
+  {
+    "query": "The control cabinet overheats and the drive trips",
+    "should_trigger": false,
+    "note": "circuits-and-motors"
+  }
+]

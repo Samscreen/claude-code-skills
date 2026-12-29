@@ -6,11 +6,20 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.98] - 2026-12-29
+
 ### Added
 
-- `mechanical-and-electrical-engineering`, a new skill for a machine's drawings and faults, with four modules:
+- `mechanical-and-electrical-engineering`, a new skill for a machine's drawings and faults, first with four modules:
   `reading-electrical-prints`, `reading-fluid-schematics`, `plc-and-machine-networks` and `tracing-a-machine-fault`. They cover
   US and IEC styles, say what stays live after a stop, and give an AI tool a way to read a print without inventing wires.
+- `mechanical-and-electrical-engineering`: nine modules on the engineering itself, at about fifth-year level:
+  `applied-mathematics`, `differential-equations`, `engineering-calculations`, `statics-and-strength`, `dynamics-and-vibration`,
+  `circuits-and-motors`, `heat-transfer`, `thermodynamics-and-fluids` and `controls-and-signals`. Each says which method fits,
+  where it stops and how to catch a wrong answer, with worked numbers solved two ways and a program that runs.
+- `humanities`, a new skill in the `personal` plugin, with eight modules: `ethics-and-responsibility`, `making-a-case`,
+  `history-of-technology-and-failure`, `sociology`, `german`, `technical-german`, `music-and-recordings` and `triathlon`.
+  Each gives what holds up, what's repeated and wrong, and a method with a worked example.
 
 ### Changed
 

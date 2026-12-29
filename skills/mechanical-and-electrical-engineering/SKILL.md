@@ -1,6 +1,6 @@
 ---
 name: mechanical-and-electrical-engineering
-description: "Machine schematics and faults: electrical prints, ladder diagrams, hydraulic, air and gas drawings, PLCs, drives, EtherCAT, meter readings. Read it before reading a schematic or finding why a machine stopped, and for any question on one."
+description: "Mechanical and electrical engineering: machine schematics, faults, PLCs, motors, statics, vibration, heat, fluids, controls, and the math. Read it before such a calculation, reading a print or finding a fault, and for any question on one."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-29"
@@ -10,9 +10,10 @@ metadata:
 
 **This page is an index. Before you answer, open the module file below that fits the request and read it** (`references/<module>.md` in this skill's folder, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
 
-How machines are drawn, wired, controlled and found faulty, for the person at the machine and for
-an AI tool reading its prints. Part drawings, processes, upkeep and lockout belong to
-`manufacturing`, and machines on the office network, or their data in a database, to `operations`.
+How machines are drawn, wired, controlled and found faulty, and the engineering under them at about
+fifth-year level: which method fits, where it stops, and how to catch a wrong answer. Part drawings,
+processes, upkeep and lockout belong to `manufacturing`, and machines on the office network, or
+their data in a database, to `operations`.
 
 ## What applies to every module
 
@@ -31,7 +32,9 @@ fits before answering.
    find a fault.
 6. **Measure before replacing.** Give the next reading to take and what each result would mean,
    not a list of parts.
-7. **The maker's manual for that model wins** over anything here.
+7. **The maker's manual for that model wins** over anything here, and so does the adopted code.
+8. **For a calculation, give the assumptions, the units and a second check with the answer,** and
+   say when it needs a licensed engineer. Compute in code where you can run it.
 
 ## Modules
 
@@ -44,6 +47,15 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`reading-fluid-schematics`](references/reading-fluid-schematics.md) | Air, hydraulic, gas and coolant drawings: valve boxes, ports and positions, cylinders, check valves, accumulators, pilot and drain lines; what moves or stays under pressure when power or air is lost; a cylinder that won't move |
 | [`plc-and-machine-networks`](references/plc-and-machine-networks.md) | Matching a wire to a PLC address, ladder contacts against real switches, sinking and sourcing, forces, saved programs, safe torque off, emergency stops in control systems, and EtherCAT devices that drop out |
 | [`tracing-a-machine-fault`](references/tracing-a-machine-fault.md) | Why a machine won't start or drops out: who may test, proving a circuit and a drive dead, where to put the meter, a motor that hums or trips, splitting a circuit in half, open or short, stray voltages, tripped breakers, and marking up a print |
+| [`applied-mathematics`](references/applied-mathematics.md) | Angles between plates, valleys and rotations, flat patterns, vector and multivariable calculus, matrices, curve and circle fits, optimizing and integrating, and a math library that reports success with a wrong answer |
+| [`differential-equations`](references/differential-equations.md) | Ordinary and partial differential equations by hand or code: choosing a solver, stiffness, tolerances, impacts and events, boundary-value problems, stability limits, grid convergence, and proving your own code |
+| [`engineering-calculations`](references/engineering-calculations.md) | Making a calculation others can rely on: units, pound-force and pound-mass, significant digits, uncertainty, safety factors, independent checks, what to record, when a licensed engineer must sign, and AI tools doing engineering |
+| [`statics-and-strength`](references/statics-and-strength.md) | Will it hold: reactions, frames, slings, beams, columns and shells that buckle, combined stress, bolt preload, weld fatigue, and whether a finite-element stress can be believed |
+| [`dynamics-and-vibration`](references/dynamics-and-vibration.md) | Things that move or shake: linkages, cams, gears and inertia, natural frequency, mounts and springs, vibrating screens, G and stroke, coasting through resonance, balancing a fan, and measuring vibration |
+| [`circuits-and-motors`](references/circuits-and-motors.md) | Three-phase power and motors: wire and overload sizing, voltage unbalance, a motor that runs hot, drives above base speed, long motor leads, bearing currents, open neutrals, harmonics, capacitors, and fault current |
+| [`heat-transfer`](references/heat-transfer.md) | How hot, how fast: cooling plate or castings, preheat and weld cooling time, quenching, radiation and emissivity, infrared thermometers that read wrong, insulation, and surfaces people may touch |
+| [`thermodynamics-and-fluids`](references/thermodynamics-and-fluids.md) | Compressed air, leaks and their cost, receivers, pressure and leak testing, stored energy, pumps and cavitation, cylinder gases, flames, steam and humid air, and property programs |
+| [`controls-and-signals`](references/controls-and-signals.md) | Loops that hunt or overshoot, PID tuning and units, scan time, windup, filters, sampling and aliasing, vibration spectra, shield grounding, and noise from drives and plasma starts |
 
 ## When something here is wrong
 

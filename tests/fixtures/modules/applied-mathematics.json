@@ -1,0 +1,54 @@
+[
+  {
+    "query": "What brake angle do I bend for the corner of a hopper whose two walls slope 65 and 50 degrees?",
+    "should_trigger": true
+  },
+  {
+    "query": "The robot's angles are right but the tool points the wrong way on the other controller",
+    "should_trigger": true
+  },
+  {
+    "query": "curve_fit returns garbage with infinite covariance, why?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I get the radius of a rolled shell from a few probe points?",
+    "should_trigger": true
+  },
+  {
+    "query": "Find the minimum weight of this bracket with two constraints",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I lay out a square-to-round transition?",
+    "should_trigger": true
+  },
+  {
+    "query": "My polynomial fit on years 2000 to 2026 blows up",
+    "should_trigger": true
+  },
+  {
+    "query": "What's the angle between these two planes in 3D?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is the difference between these two shifts' scrap rates real?",
+    "should_trigger": false,
+    "note": "small-data-statistics"
+  },
+  {
+    "query": "Solve this heat equation numerically",
+    "should_trigger": false,
+    "note": "differential-equations"
+  },
+  {
+    "query": "How many significant digits should I report?",
+    "should_trigger": false,
+    "note": "engineering-calculations"
+  },
+  {
+    "query": "What's the bend allowance for 3/16 plate?",
+    "should_trigger": false,
+    "note": "plate-and-sheet-forming"
+  }
+]

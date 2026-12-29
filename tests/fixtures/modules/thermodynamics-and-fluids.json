@@ -1,0 +1,54 @@
+[
+  {
+    "query": "How much is a quarter inch air leak costing us?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is it safe to test this tank with air at 150 psi?",
+    "should_trigger": true
+  },
+  {
+    "query": "The pump sounds like gravel, is it cavitating?",
+    "should_trigger": true
+  },
+  {
+    "query": "How big an air receiver do we need?",
+    "should_trigger": true
+  },
+  {
+    "query": "How much nitrogen is left in the cylinder at 900 psi?",
+    "should_trigger": true
+  },
+  {
+    "query": "Why is there water in our air lines?",
+    "should_trigger": true
+  },
+  {
+    "query": "What does CoolProp want for pressure units?",
+    "should_trigger": true
+  },
+  {
+    "query": "How far back do people stand for a pneumatic test?",
+    "should_trigger": true
+  },
+  {
+    "query": "What does this symbol on the hydraulic drawing mean?",
+    "should_trigger": false,
+    "note": "reading-fluid-schematics"
+  },
+  {
+    "query": "How fast will the tank cool down?",
+    "should_trigger": false,
+    "note": "heat-transfer"
+  },
+  {
+    "query": "Which gas and pressure for cutting half inch plate?",
+    "should_trigger": false,
+    "note": "cutting-process-settings"
+  },
+  {
+    "query": "What are the rules for storing oxygen cylinders?",
+    "should_trigger": false,
+    "note": "machine-safety"
+  }
+]

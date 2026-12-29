@@ -1,0 +1,54 @@
+[
+  {
+    "query": "What really caused the Challenger disaster?",
+    "should_trigger": true
+  },
+  {
+    "query": "Did resonance destroy the Tacoma Narrows bridge?",
+    "should_trigger": true
+  },
+  {
+    "query": "What can a machine shop learn from Therac-25?",
+    "should_trigger": true
+  },
+  {
+    "query": "Who actually invented interchangeable parts?",
+    "should_trigger": true
+  },
+  {
+    "query": "We want to remove an interlock because the software handles it now. Any history on that?",
+    "should_trigger": true
+  },
+  {
+    "query": "Where did the Toyota Production System come from?",
+    "should_trigger": true
+  },
+  {
+    "query": "Why did the Hyatt Regency walkways fall?",
+    "should_trigger": true
+  },
+  {
+    "query": "Did Deming say you can’t manage what you can’t measure?",
+    "should_trigger": true
+  },
+  {
+    "query": "Calculate the load on this hanger rod.",
+    "should_trigger": false,
+    "note": "statics-and-strength"
+  },
+  {
+    "query": "What guarding does OSHA require on a press brake?",
+    "should_trigger": false,
+    "note": "machine-safety"
+  },
+  {
+    "query": "I found a danger and my boss says ship it.",
+    "should_trigger": false,
+    "note": "ethics-and-responsibility"
+  },
+  {
+    "query": "Write a postmortem for our server outage.",
+    "should_trigger": false,
+    "note": "operations"
+  }
+]
