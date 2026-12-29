@@ -1,0 +1,54 @@
+[
+  {
+    "query": "can I drive this MOSFET straight from a 3.3 V pin? threshold is 2 V max",
+    "should_trigger": true
+  },
+  {
+    "query": "my 24 V regulator dies when I hot plug the supply, would a TVS diode fix it?",
+    "should_trigger": true
+  },
+  {
+    "query": "why is my 22 uF ceramic cap giving four times the ripple I calculated?",
+    "should_trigger": true
+  },
+  {
+    "query": "how hot will the FET get at 7 amps if RDS(on) is 20 milliohm?",
+    "should_trigger": true
+  },
+  {
+    "query": "is it safe to float my oscilloscope to measure the high side of a mains supply?",
+    "should_trigger": true
+  },
+  {
+    "query": "4-20 mA transmitter reads fine but never shows a fault, why?",
+    "should_trigger": true
+  },
+  {
+    "query": "do I need termination on an 8 MHz SPI clock over 20 cm?",
+    "should_trigger": true
+  },
+  {
+    "query": "can I charge an 18650 outdoors in winter at -5 C?",
+    "should_trigger": true
+  },
+  {
+    "query": "three phase motor hums and won't start",
+    "should_trigger": false,
+    "note": "`circuits-and-motors`"
+  },
+  {
+    "query": "how do I ground the shield on an encoder cable next to a drive?",
+    "should_trigger": false,
+    "note": "`controls-and-signals`"
+  },
+  {
+    "query": "what does this symbol on the panel's ladder diagram mean?",
+    "should_trigger": false,
+    "note": "`reading-electrical-prints`"
+  },
+  {
+    "query": "how long does a hot steel plate take to cool to touch?",
+    "should_trigger": false,
+    "note": "`heat-transfer`"
+  }
+]

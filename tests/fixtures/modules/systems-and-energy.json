@@ -1,0 +1,54 @@
+[
+  {
+    "query": "salesman says this heat pump does COP 5 at -15 outside, is that even possible",
+    "should_trigger": true
+  },
+  {
+    "query": "we changed the fan motor to a premium one and the bill went UP, why",
+    "should_trigger": true
+  },
+  {
+    "query": "how do i work out if the 6% energy savings they claim is real, i have 12 months of bills before and 4 after",
+    "should_trigger": true
+  },
+  {
+    "query": "is it cheaper to leave the powder coat oven on all night or shut it off and reheat in the morning",
+    "should_trigger": true
+  },
+  {
+    "query": "where does all the power going into our air compressor actually end up",
+    "should_trigger": true
+  },
+  {
+    "query": "write state space equations for a DC motor driving a pump that also heats up",
+    "should_trigger": true
+  },
+  {
+    "query": "my hydraulic cylinder bounces when the valve shuts, can you model the hose and the load together",
+    "should_trigger": true
+  },
+  {
+    "query": "can i test a 1/4 scale model in water and trust the numbers for the full size in air",
+    "should_trigger": true
+  },
+  {
+    "query": "what size heat sink do i need for a 20 W part",
+    "should_trigger": false,
+    "note": "`heat-transfer`"
+  },
+  {
+    "query": "how do i tune the PID on this temperature loop",
+    "should_trigger": false,
+    "note": "`controls-and-signals`"
+  },
+  {
+    "query": "what pipe size for 60 gpm of water over 200 feet",
+    "should_trigger": false,
+    "note": "`thermodynamics-and-fluids`"
+  },
+  {
+    "query": "my motor draws 40 amps, what's the power factor",
+    "should_trigger": false,
+    "note": "`circuits-and-motors`"
+  }
+]

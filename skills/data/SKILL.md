@@ -1,21 +1,21 @@
 ---
 name: data
-description: "SQL and databases: schemas, migrations, indexes, transactions, SQL Server first; messy Excel, CSV and PDF files; statistics from few records; reporting copies; document search. Read it before any of these, and for any question on one."
+description: "SQL and databases: schemas, migrations, indexes, transactions, SQL Server first; messy Excel, CSV and PDF files; statistics and probability; reporting copies; document search. Read it before any of these, and for any question on one."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-28"
+  reviewed: "2026-12-29"
 ---
 
 # Data
 
 **This page is an index. Before you answer, open the module file below that fits the request and read it** (`references/<module>.md` in this skill's folder, and each one the request spans): the module holds the facts, versions and checks an answer needs, and this page doesn't.
 
-Relational databases and the SQL that runs on them, files other people made, statistics from few
-records, a reporting copy of a cloud ERP's data, and searching documents. SQL Server's T-SQL comes
-first and PostgreSQL second, with SQLite and DuckDB where they differ. Injection in each language
-belongs to `coding`'s security modules, secrets in connection strings to `security`, and Epicor
-Kinetic's BAQs and company filters to `business-apps`' `epicor-kinetic`. ORMs get a few lines in
-`coding`'s `python-web-apps`, and no module of their own yet.
+Relational databases and the SQL that runs on them, files other people made, probability and
+statistics, a reporting copy of a cloud ERP's data, and searching documents. SQL Server's T-SQL
+comes first and PostgreSQL second, with SQLite and DuckDB where they differ. Injection in each
+language belongs to `coding`'s security modules, secrets in connection strings to `security`, and
+Epicor Kinetic's BAQs and company filters to `business-apps`' `epicor-kinetic`. ORMs get a few lines
+in `coding`'s `python-web-apps`, and no module of their own yet.
 
 ## What applies to every module
 
@@ -44,6 +44,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`document-search`](references/document-search.md) | Searching a company's own documents and answering from them with sources: full-text search with SQLite's FTS5, part numbers, old revisions, PDF text and tables, embeddings and rerankers, checking citations, permissions, test questions |
 | [`small-data-statistics`](references/small-data-statistics.md) | Telling a real change from luck with 10 to 1,000 records: ranges, zero failures, XmR charts and run rules, rare faults, when to stop looking, defining a measure, and defaults in Excel, SciPy and statsmodels that mislead |
 | [`reporting-copy`](references/reporting-copy.md) | A second copy of a cloud ERP's data for reports, dashboards and small tools, with Epicor Kinetic as the example: ways out, licenses, paging, deletes, a bad load that never replaces a good one, the data's age, daily snapshots, where to keep it, and who may read costs and pay |
+| [`probability-and-statistics`](references/probability-and-statistics.md) | Statistics past a first course: what an interval means, readings that depend on each other, a few machines measured many times, regression and cause, lives with units still running, Weibull and B10, heavy tails, many tests at once, missing values, simulation error, and SciPy or statsmodels defaults that mislead |
 
 ## When something here is wrong
 

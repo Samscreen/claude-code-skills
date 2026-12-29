@@ -1,0 +1,54 @@
+[
+  {
+    "query": "can i prove this locking scheme never lets two workers in at once",
+    "should_trigger": true
+  },
+  {
+    "query": "an ai gave me a lean proof that compiles, how do i know it isn't cheating",
+    "should_trigger": true
+  },
+  {
+    "query": "is tla+ worth it for our order sync design",
+    "should_trigger": true
+  },
+  {
+    "query": "z3 returned unknown, does that mean it's true",
+    "should_trigger": true
+  },
+  {
+    "query": "dafny says my sort verifies but it wipes the array",
+    "should_trigger": true
+  },
+  {
+    "query": "what does formally verified actually cover for sel4",
+    "should_trigger": true
+  },
+  {
+    "query": "which is cheaper here, property tests or a real proof",
+    "should_trigger": true
+  },
+  {
+    "query": "tlc says stuttering and my property fails, what's wrong",
+    "should_trigger": true
+  },
+  {
+    "query": "kani says the unwinding assertion failed, what bound do i need",
+    "should_trigger": false,
+    "note": "`proving-fast-code`"
+  },
+  {
+    "query": "what should my test compare the answer to when nobody knows it",
+    "should_trigger": false,
+    "note": "`test-oracles`"
+  },
+  {
+    "query": "set up hypothesis tests for this function",
+    "should_trigger": false,
+    "note": "`testing-patterns`"
+  },
+  {
+    "query": "is this threat model complete for our login page",
+    "should_trigger": false,
+    "note": "`secure-coding`"
+  }
+]

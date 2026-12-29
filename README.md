@@ -66,7 +66,7 @@ mkdir -p ~/Downloads ~/.agents/skills && curl -fsSLo ~/Downloads/skills.zip http
 unzip -qo ~/Downloads/skills.zip -x release.json -d ~/.agents/skills
 ```
 
-Start the tool again, and ask it to list its skills: there are 20, from `agent-engineering` to
+Start the tool again, and ask it to list its skills: there are 23, from `agent-engineering` to
 `visual-design`. The Windows commands haven't been run on Windows yet.
 
 ### Any AI chat, with nothing to install
@@ -109,7 +109,9 @@ Once they're installed, ask the way you normally would. Some requests that load 
 | "This page takes four seconds to load. Why?" | `performance` |
 | "Review this C# for security." | `coding`, then `security` |
 | "What preheat do I need to weld 1/2 inch AR400 to A36?" | `manufacturing` |
+| "There's a crack in this machine's side plate. How long can it run?" | `mechanical-and-electrical-engineering` |
 | "We had 8 rejects in 50 and now 2 in 50. Did the change work?" | `data` |
+| "Two of our servers sometimes do the same job. Why?" | `computer-science` |
 | "Is this vendor's claim true?" | `research-and-decisions` |
 
 If an answer is wrong, say so in the same chat. Every skill tells the AI to check itself and to
@@ -168,8 +170,9 @@ Each skill opens with a table of its modules and when to read each. The first be
 | Skill | What it helps with |
 |---|---|
 | [`coding`](skills/coding/SKILL.md) | Writing, fixing and reviewing code in Python, TypeScript, C#, PowerShell, Bash, C, C++, Go, Rust, Java and more, small web apps included, and shipping it on Windows and Linux |
+| [`computer-science`](skills/computer-science/SKILL.md) | What code stands on, at about fifth-year level: algorithms, discrete math, parsers, proving a program right, operating systems, several servers sharing work, computer hardware and firmware |
 | [`architecture`](skills/architecture/SKILL.md) | Where files go, designing systems and APIs, recording decisions, turning a spreadsheet into a tool, making several in-house tools work as one set, and leaving old systems a piece at a time |
-| [`data`](skills/data/SKILL.md) | SQL and databases, reading other people's messy files, statistics from few records, a reporting copy of an ERP's data, and searching a company's documents |
+| [`data`](skills/data/SKILL.md) | SQL and databases, reading other people's messy files, probability and statistics, a reporting copy of an ERP's data, and searching a company's documents |
 | [`security`](skills/security/SKILL.md) | Threat models, sign-in, cryptography, the supply chain, privacy law and software licenses |
 | [`testing`](skills/testing/SKILL.md) | Tests that can be trusted, proving a check can fail, and looking for a fixed bug's relatives |
 | [`performance`](skills/performance/SKILL.md) | Making programs faster, smaller and lighter, with proof that the answers haven't changed |
@@ -180,7 +183,7 @@ Each skill opens with a table of its modules and when to read each. The first be
 |---|---|
 | [`user-experience`](skills/user-experience/SKILL.md) | How a program behaves: layout, wording, forms, tables, settings, help, wall displays and feedback |
 | [`visual-design`](skills/visual-design/SKILL.md) | How it looks: a ready-made look to copy, color, type, dark mode, charts, and accessibility to WCAG 2.2 AA |
-| [`house-style`](skills/house-style/SKILL.md) | Plain, consistent writing for documents and READMEs such as this one, with the tools that check it |
+| [`house-style`](skills/house-style/SKILL.md) | Plain, consistent writing for documents, READMEs such as this one and technical reports, with the tools that check it |
 
 ### Run a company and its shop floor
 
@@ -189,14 +192,14 @@ Each skill opens with a table of its modules and when to read each. The first be
 | [`operations`](skills/operations/SKILL.md) | A small company's IT: Windows Server, Microsoft 365, email, payment fraud, protecting PCs and the first hours of a break-in, backups, networks, phones, shop machines, Linux and cloud services |
 | [`business-apps`](skills/business-apps/SKILL.md) | Word, Excel, PDF, Google Sheets, Microsoft 365, Epicor Kinetic and SOLIDWORKS |
 | [`manufacturing`](skills/manufacturing/SKILL.md) | Metal fabrication: choosing plate, cutting, bending, welding, machining, drawings and quality; stock, quotes and shipping; work instructions; safety, with draft lockout and safety forms; and buying, guarding and maintaining machines |
-| [`mechanical-and-electrical-engineering`](skills/mechanical-and-electrical-engineering/SKILL.md) | Machine drawings, PLCs and faults, and engineering at about fifth-year level: math, strength, vibration, motors, heat, fluids and controls |
+| [`mechanical-and-electrical-engineering`](skills/mechanical-and-electrical-engineering/SKILL.md) | Machine drawings, PLCs and faults, and engineering at about fifth-year level: math, strength, machine parts, fatigue, materials, vibration, motors, electronics, heat, fluids and controls |
 | [`optimization-and-scheduling`](skills/optimization-and-scheduling/SKILL.md) | Schedules, rosters and lead times by solver or simple rule, with room for people's judgment |
 
 ### Decide, and work with people
 
 | Skill | What it helps with |
 |---|---|
-| [`research-and-decisions`](skills/research-and-decisions/SKILL.md) | Checking a report, quote or AI answer at its source, and choosing between options |
+| [`research-and-decisions`](skills/research-and-decisions/SKILL.md) | Checking a report, quote or AI answer at its source, running an experiment that proves something, and choosing between options |
 | [`human-factors`](skills/human-factors/SKILL.md) | What a habit, workaround or double check is for, before a change removes it |
 
 ### Beyond work

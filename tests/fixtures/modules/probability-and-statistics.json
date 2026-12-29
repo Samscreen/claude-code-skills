@@ -1,0 +1,54 @@
+[
+  {
+    "query": "12 bearings ran 1500 hours and none failed, what life can I claim",
+    "should_trigger": true
+  },
+  {
+    "query": "does running the parts from only two machines of each brand prove brand A is better",
+    "should_trigger": true
+  },
+  {
+    "query": "what's the difference between a confidence interval and a tolerance interval, I need to set a limit",
+    "should_trigger": true
+  },
+  {
+    "query": "should I control for this variable in my regression or does it make it worse",
+    "should_trigger": true
+  },
+  {
+    "query": "half my units were still running when we stopped the test, how do I fit a weibull",
+    "should_trigger": true
+  },
+  {
+    "query": "scipy weibull_min.fit gives me a weird negative location",
+    "should_trigger": true
+  },
+  {
+    "query": "our sensor logs every second, how sure is the hourly average really",
+    "should_trigger": true
+  },
+  {
+    "query": "the trend looks better overall but worse in every group, which one is right",
+    "should_trigger": true
+  },
+  {
+    "query": "3 bad out of 40, what's the real defect rate",
+    "should_trigger": false,
+    "note": "`small-data-statistics`"
+  },
+  {
+    "query": "how many runs do I need to compare two blade types and in what order",
+    "should_trigger": false,
+    "note": "`designing-experiments`"
+  },
+  {
+    "query": "simulate our order line to see where jobs wait",
+    "should_trigger": false,
+    "note": "`simulation`"
+  },
+  {
+    "query": "is the 20% speedup in my benchmark real or noise",
+    "should_trigger": false,
+    "note": "`benchmarking`"
+  }
+]

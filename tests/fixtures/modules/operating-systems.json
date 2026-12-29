@@ -1,0 +1,54 @@
+[
+  {
+    "query": "my settings file is 0 bytes after the power went out, how do I save it safely in python",
+    "should_trigger": true
+  },
+  {
+    "query": "windows says out of virtual memory but task manager shows 10 gb free",
+    "should_trigger": true
+  },
+  {
+    "query": "linux killed my process and there's nothing in my log, how do I find out why",
+    "should_trigger": true
+  },
+  {
+    "query": "two copies of my program both got the file lock on linux, how is that possible",
+    "should_trigger": true
+  },
+  {
+    "query": "process won't die even with kill -9",
+    "should_trigger": true
+  },
+  {
+    "query": "my container is slow but the cpu graph says 20%",
+    "should_trigger": true
+  },
+  {
+    "query": "app froze on a user's pc, what should I grab before I restart it",
+    "should_trigger": true
+  },
+  {
+    "query": "token check thinks it's still valid after the laptop was asleep all night",
+    "should_trigger": true
+  },
+  {
+    "query": "my python loop is slow, how do I profile it",
+    "should_trigger": false,
+    "note": "`performance-and-concurrency`"
+  },
+  {
+    "query": "do I need to escape backslashes in a windows path in python",
+    "should_trigger": false,
+    "note": "`windows-and-linux`"
+  },
+  {
+    "query": "write me a dockerfile for a small flask app",
+    "should_trigger": false,
+    "note": "`docker-containers`"
+  },
+  {
+    "query": "how do I add retries with backoff around this api call",
+    "should_trigger": false,
+    "note": "`error-handling`"
+  }
+]

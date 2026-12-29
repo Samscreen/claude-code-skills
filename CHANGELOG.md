@@ -6,6 +6,35 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.99] - 2026-12-29
+
+### Added
+
+- `computer-science`, a new skill with eight modules at about graduate level: `algorithms-and-data-structures`,
+  `discrete-mathematics`, `languages-and-parsers`, `proving-programs-correct`, `operating-systems`, `distributed-systems`,
+  `computer-hardware` and `digital-and-embedded-systems`.
+- `mechanical-and-electrical-engineering`: seven modules more. `machine-design`, `fatigue-and-fracture` and
+  `engineering-materials` cover a machine's parts and why they break; `electronics` covers circuit boards and parts;
+  `systems-and-energy` covers whole-system energy sums, and `property-data` where to get a property and how to check it;
+  `numerical-methods` covers the sums a computer gets wrong without saying so. Its router now says what to know before each.
+- `data`: `probability-and-statistics`, for questions with more than a handful of readings, or with cause and effect in them.
+- `research-and-decisions`: `designing-experiments`, on planning a test that can answer its question, the people in it included.
+- `house-style`: `technical-reports`, on writing a test procedure, a lab record and an engineering report.
+- `mechanical-and-electrical-engineering` tells an AI to read an organization's own skill too, where it has one with company data
+  or reference books.
+
+### Changed
+
+- `skillcheck` holds the skill listing to 23 skills, not 22, for `computer-science`.
+- `statics-and-strength` says to plan on half the weld life its sum gives, as the new fatigue module does. `shop-quality` asks for
+  three people in a gauge study when many use the gauge, and `applied-mathematics` for ten restarts, not three.
+
+### Fixed
+
+- The README gave 20 skills when 0.1.98 shipped 22. A test now compares its count with the skills in the repository.
+- `engineering-calculations` said to vary every input by 1%. It now says to vary each by its own uncertainty.
+- `work-instructions`: the worked example put an action, putting on gloves, inside a warning. It's now a step.
+
 ## [0.1.98] - 2026-12-29
 
 ### Added

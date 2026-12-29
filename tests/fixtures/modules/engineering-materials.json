@@ -1,0 +1,54 @@
+[
+  {
+    "query": "316L tank cracked under the insulation, i thought L meant it couldn't",
+    "should_trigger": true
+  },
+  {
+    "query": "center of our 4 inch shaft won't harden, do we need more carbon",
+    "should_trigger": true
+  },
+  {
+    "query": "nylon block fit fine in winter and now it's jammed",
+    "should_trigger": true
+  },
+  {
+    "query": "can i use the yield number off the data sheet for my calc",
+    "should_trigger": true
+  },
+  {
+    "query": "how strong is 6061-T6 right next to the weld",
+    "should_trigger": true
+  },
+  {
+    "query": "best material for a light stiff panel, steel aluminum or fiberglass?",
+    "should_trigger": true
+  },
+  {
+    "query": "convert 95 HRB on cold rolled 304 to tensile strength",
+    "should_trigger": true
+  },
+  {
+    "query": "will stainless bolts eat my aluminum bracket",
+    "should_trigger": true
+  },
+  {
+    "query": "which tool steel for punching 3 mm stainless",
+    "should_trigger": false,
+    "note": "`tool-steel-tooling`"
+  },
+  {
+    "query": "what overlay for a chute liner that wears out in 3 months",
+    "should_trigger": false,
+    "note": "`wear-surfacing`"
+  },
+  {
+    "query": "where do I look up the specific heat of steam at 180 C",
+    "should_trigger": false,
+    "note": "`property-data`"
+  },
+  {
+    "query": "how fast does this crack grow",
+    "should_trigger": false,
+    "note": "`fatigue-and-fracture`"
+  }
+]

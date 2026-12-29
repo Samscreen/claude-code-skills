@@ -1,0 +1,54 @@
+[
+  {
+    "query": "how do I prove the new coolant makes tools last longer",
+    "should_trigger": true
+  },
+  {
+    "query": "I want to try speed, feed and coating together, how many runs do I need",
+    "should_trigger": true
+  },
+  {
+    "query": "write me a test procedure someone else can follow and get the same answer",
+    "should_trigger": true
+  },
+  {
+    "query": "we're buying a machine, what should the acceptance run show before we pay",
+    "should_trigger": true
+  },
+  {
+    "query": "we changed the form in march and errors dropped, can I say the form did it",
+    "should_trigger": true
+  },
+  {
+    "query": "A/B test has more people in one side than the other, is that ok",
+    "should_trigger": true
+  },
+  {
+    "query": "the oven takes hours to change temperature, how do I set up the trial",
+    "should_trigger": true
+  },
+  {
+    "query": "what should go in a lab notebook so it holds up later",
+    "should_trigger": true
+  },
+  {
+    "query": "is our gauge good enough for a plus or minus .005 tolerance",
+    "should_trigger": false,
+    "note": "`shop-quality`"
+  },
+  {
+    "query": "I have a year of data, how do I tell if x causes y",
+    "should_trigger": false,
+    "note": "`probability-and-statistics`"
+  },
+  {
+    "query": "what tests should I write for this function",
+    "should_trigger": false,
+    "note": "`test-strategy`"
+  },
+  {
+    "query": "this vendor says a study proves it, do I believe them",
+    "should_trigger": false,
+    "note": "`checking-and-deciding`"
+  }
+]

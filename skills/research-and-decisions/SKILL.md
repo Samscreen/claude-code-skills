@@ -1,9 +1,9 @@
 ---
 name: research-and-decisions
-description: "Checking a report, study, quote, vendor claim or AI answer at its source; sources that disagree; starting on a new subject; choosing between options. Read it before research, a recommendation or a decision, or a question on them."
+description: "Checking a report, study, vendor claim or AI answer at its source; sources that disagree; experiments and trials; starting on a new subject; choosing between options. Read it before research, a test or a decision, or a question on them."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-28"
+  reviewed: "2026-12-29"
 ---
 
 # Research and decisions
@@ -32,6 +32,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 | Module | Read it for |
 |---|---|
 | [`checking-and-deciding`](references/checking-and-deciding.md) | Framing research by its decision, who is placed to know, checking quotes and AI reports, vendor claims, conflicting sources, weak studies, when to stop, reversible choices, premortems, a first week on a new subject |
+| [`designing-experiments`](references/designing-experiments.md) | Finding out whether something is true by trying it, in a shop, a lab, an office or software: what to change and hold, how many runs and in what order, several factors at once, checking the gauge first, writing a test procedure, records, accepting a machine, A/B tests, and what a test can prove |
 
 ## When something here is wrong
 

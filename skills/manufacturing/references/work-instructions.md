@@ -115,14 +115,15 @@ For: anyone new to this bench. Tools: [file], [deburring tool], gauge [ID]
   Do this                      How                       Why
 1 Match the tag to the         Part number and revision  An old revision has
   traveler.                    are the same.             other hole positions.
-  WARNING: cut edges slice skin. Put on [glove type] first.
-2 Clamp the part, tab          Flat face down.           A loose part slips
+  WARNING: cut edges slice skin.
+2 Put on [glove type].         Both hands.               Edges are raw.
+3 Clamp the part, tab          Flat face down.           A loose part slips
   against the stop.                                      and cuts.
-3 File each outside edge.      Stop when no burr         More rounds the edge
+4 File each outside edge.      Stop when no burr         More rounds the edge
                                catches.                  past [limit, drawing].
-4 Try gauge [ID] in            Drops in by hand.         Forcing it hides a
+5 Try gauge [ID] in            Drops in by hand.         Forcing it hides a
   each hole.                                             misplaced hole.
-5 If it drops in: green bin.
+6 If it drops in: green bin.
   If not: red bin, tell [role], and stop the job.
 End. Initial the traveler.
 ```

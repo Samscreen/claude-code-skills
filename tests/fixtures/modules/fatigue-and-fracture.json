@@ -1,0 +1,54 @@
+[
+  {
+    "query": "shaft broke clean across with ring marks on the face, what happened",
+    "should_trigger": true
+  },
+  {
+    "query": "found a 4 mm crack in the frame, how long can we keep running",
+    "should_trigger": true
+  },
+  {
+    "query": "should i fit the two broken pieces back together to take a photo",
+    "should_trigger": true
+  },
+  {
+    "query": "how often should we inspect this arm for cracks",
+    "should_trigger": true
+  },
+  {
+    "query": "what charpy value do we need for steel outside at -30",
+    "should_trigger": true
+  },
+  {
+    "query": "plated bolts snapped overnight with nobody touching them",
+    "should_trigger": true
+  },
+  {
+    "query": "the endurance limit says infinite life but it broke after 2 years outdoors",
+    "should_trigger": true
+  },
+  {
+    "query": "how do I count cycles from a messy strain gauge recording",
+    "should_trigger": true
+  },
+  {
+    "query": "what fatigue category is this fillet weld",
+    "should_trigger": false,
+    "note": "`statics-and-strength`"
+  },
+  {
+    "query": "which preheat stops cracks when welding 4140",
+    "should_trigger": false,
+    "note": "`welding-procedures`"
+  },
+  {
+    "query": "how big a sample do I need to compare two fatigue tests",
+    "should_trigger": false,
+    "note": "`designing-experiments`"
+  },
+  {
+    "query": "what grade of wear plate should I order",
+    "should_trigger": false,
+    "note": "`structural-and-wear-plate`"
+  }
+]

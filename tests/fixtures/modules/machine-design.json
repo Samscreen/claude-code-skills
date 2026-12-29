@@ -1,0 +1,54 @@
+[
+  {
+    "query": "bearing on our shaker shaft keeps spinning in the housing, which ring is supposed to be tight?",
+    "should_trigger": true
+  },
+  {
+    "query": "how much grease and how often for a 22320 at 900 rpm in a dusty spot",
+    "should_trigger": true
+  },
+  {
+    "query": "what diameter shaft do i need for 2 kNm torque and a gear pulling sideways",
+    "should_trigger": true
+  },
+  {
+    "query": "will an acme screw hold the load if the motor is off, or do i need a brake",
+    "should_trigger": true
+  },
+  {
+    "query": "I have 8 spacers each +/- 0.15, what gap should I leave",
+    "should_trigger": true
+  },
+  {
+    "query": "bigger bearing failed faster than the small one, how is that possible",
+    "should_trigger": true
+  },
+  {
+    "query": "how do I set coupling alignment cold when the pump runs at 90C",
+    "should_trigger": true
+  },
+  {
+    "query": "is AGMA 2101-D04 still the current gear rating standard",
+    "should_trigger": true
+  },
+  {
+    "query": "what bolt torque gives me enough clamp on this flange",
+    "should_trigger": false,
+    "note": "`statics-and-strength`"
+  },
+  {
+    "query": "machine shakes hard at one speed, is that resonance",
+    "should_trigger": false,
+    "note": "`dynamics-and-vibration`"
+  },
+  {
+    "query": "do I need a guard on this belt drive",
+    "should_trigger": false,
+    "note": "`machine-safety`"
+  },
+  {
+    "query": "how do I write an H7/g6 fit on the drawing",
+    "should_trigger": false,
+    "note": "`engineering-drawings`"
+  }
+]

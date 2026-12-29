@@ -1,0 +1,54 @@
+[
+  {
+    "query": "do these 9 approval rules cover every case or is there a gap",
+    "should_trigger": true
+  },
+  {
+    "query": "how many ways can 8 jobs go on 3 machines if order matters",
+    "should_trigger": true
+  },
+  {
+    "query": "if i cut a uuid to 8 characters when do i get a collision",
+    "should_trigger": true
+  },
+  {
+    "query": "why does NOT IN return nothing when there's a null",
+    "should_trigger": true
+  },
+  {
+    "query": "one job runs every 18 minutes and one every 24, when do they hit at the same time",
+    "should_trigger": true
+  },
+  {
+    "query": "prove this loop always ends and gives the right index",
+    "should_trigger": true
+  },
+  {
+    "query": "what does -7 % 3 give in python vs c#",
+    "should_trigger": true
+  },
+  {
+    "query": "is 'within half a mm' ok as an equality for sorting",
+    "should_trigger": true
+  },
+  {
+    "query": "is a 3% defect rate from 40 parts any better than last month",
+    "should_trigger": false,
+    "note": "`small-data-statistics`"
+  },
+  {
+    "query": "solve this differential equation for tank level",
+    "should_trigger": false,
+    "note": "`differential-equations`"
+  },
+  {
+    "query": "add type hints to this module",
+    "should_trigger": false,
+    "note": "`types`"
+  },
+  {
+    "query": "what's the chance two of five pumps fail in the same year",
+    "should_trigger": false,
+    "note": "`probability-and-statistics`"
+  }
+]

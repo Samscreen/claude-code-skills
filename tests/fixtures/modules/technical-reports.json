@@ -1,0 +1,54 @@
+[
+  {
+    "query": "help me write up the tensile test i ran today, not sure what sections it needs",
+    "should_trigger": true
+  },
+  {
+    "query": "is it ok to say the coating had no effect if p was 0.2",
+    "should_trigger": true
+  },
+  {
+    "query": "do i have to tell the journal i used chatgpt to clean up my english",
+    "should_trigger": true
+  },
+  {
+    "query": "write a failure report for the pump shaft that snapped",
+    "should_trigger": true
+  },
+  {
+    "query": "my advisor says my abstract is just an intro, what should be in it",
+    "should_trigger": true
+  },
+  {
+    "query": "how do i write 12.1333 plus or minus 0.44121 properly",
+    "should_trigger": true
+  },
+  {
+    "query": "check this test procedure, the warnings are all at the bottom",
+    "should_trigger": true
+  },
+  {
+    "query": "how do i cite a standard and a web page in IEEE format",
+    "should_trigger": true
+  },
+  {
+    "query": "make a one page setup sheet for the press brake operators",
+    "should_trigger": false,
+    "note": "`work-instructions`"
+  },
+  {
+    "query": "write a README for this repo",
+    "should_trigger": false,
+    "note": "`documentation`"
+  },
+  {
+    "query": "how many samples do i need to see a 5% difference",
+    "should_trigger": false,
+    "note": "`designing-experiments`"
+  },
+  {
+    "query": "bar chart or line chart for monthly scrap",
+    "should_trigger": false,
+    "note": "`choosing-charts`"
+  }
+]

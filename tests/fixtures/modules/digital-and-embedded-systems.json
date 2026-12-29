@@ -1,0 +1,54 @@
+[
+  {
+    "query": "my i2c sensor works on the bench but drops out at 400 kHz once I add the 5 V display, what pull-up should I use?",
+    "should_trigger": true
+  },
+  {
+    "query": "stm32h7 dma buffer sometimes has stale data even though I made it volatile",
+    "should_trigger": true
+  },
+  {
+    "query": "how do I tell if my freertos tasks will always meet their deadlines?",
+    "should_trigger": true
+  },
+  {
+    "query": "where should I kick the watchdog in firmware with four tasks?",
+    "should_trigger": true
+  },
+  {
+    "query": "CAN bus measures 40 ohms between high and low with power off, is that a problem?",
+    "should_trigger": true
+  },
+  {
+    "query": "should this be an FPGA, a microcontroller or a Raspberry Pi? it has to react in 5 microseconds",
+    "should_trigger": true
+  },
+  {
+    "query": "we sell a wifi sensor in Europe, is EN 18031 enough for units we ship in 2028?",
+    "should_trigger": true
+  },
+  {
+    "query": "can I wire a Raspberry Pi into my press brake's light curtain so it stops the ram?",
+    "should_trigger": true
+  },
+  {
+    "query": "my C program crashes after free, how do I find it?",
+    "should_trigger": false,
+    "note": "`c-coding`"
+  },
+  {
+    "query": "EtherCAT drive keeps dropping off the network on our machine",
+    "should_trigger": false,
+    "note": "`plc-and-machine-networks`"
+  },
+  {
+    "query": "how do pipelining and branch prediction work in a desktop CPU?",
+    "should_trigger": false,
+    "note": "`computer-hardware`"
+  },
+  {
+    "query": "how do I read part counts and run time off our CNC over the network?",
+    "should_trigger": false,
+    "note": "`machine-data`"
+  }
+]

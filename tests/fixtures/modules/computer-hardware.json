@@ -1,0 +1,54 @@
+[
+  {
+    "query": "will 4 sticks of ddr5 run at 6000 on a ryzen 9",
+    "should_trigger": true
+  },
+  {
+    "query": "ssd says 7000 MB/s but my copy drops to 1 GB/s after a minute",
+    "should_trigger": true
+  },
+  {
+    "query": "what pc should I buy for solidworks",
+    "should_trigger": true
+  },
+  {
+    "query": "is raid 5 ok with eight 16 tb drives",
+    "should_trigger": true
+  },
+  {
+    "query": "random blue screens with a different code every time, is it the cpu",
+    "should_trigger": true
+  },
+  {
+    "query": "do we need ecc memory in the server",
+    "should_trigger": true
+  },
+  {
+    "query": "can the shop floor pc with a 7th gen i5 go to windows 11, and when does ltsc 2021 end",
+    "should_trigger": true
+  },
+  {
+    "query": "would a gpu speed this up if I have to copy 8 gb to it first",
+    "should_trigger": true
+  },
+  {
+    "query": "how do I make this loop use avx",
+    "should_trigger": false,
+    "note": "`one-core-speed`"
+  },
+  {
+    "query": "how many threads should my program start",
+    "should_trigger": false,
+    "note": "`using-every-core`"
+  },
+  {
+    "query": "what size ups do I need and what happens when the server dies",
+    "should_trigger": false,
+    "note": "`staying-up`"
+  },
+  {
+    "query": "wire a sensor to a 24 volt plc input",
+    "should_trigger": false,
+    "note": "`digital-and-embedded-systems`"
+  }
+]
