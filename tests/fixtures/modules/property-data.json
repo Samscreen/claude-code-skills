@@ -1,0 +1,54 @@
+[
+  {
+    "query": "whats the thermal conductivity of 6061 aluminum in W/mK",
+    "should_trigger": true
+  },
+  {
+    "query": "how much will a 40 ft steel pipe grow going from 70F to 500F",
+    "should_trigger": true
+  },
+  {
+    "query": "what viscosity is ISO 46 hydraulic oil at zero degrees",
+    "should_trigger": true
+  },
+  {
+    "query": "is refprop worth paying for or is coolprop good enough",
+    "should_trigger": true
+  },
+  {
+    "query": "these two tables give totally different enthalpy for r134a, which one is right",
+    "should_trigger": true
+  },
+  {
+    "query": "convert k = 1160 btu-in/hr-ft2-F to metric",
+    "should_trigger": true
+  },
+  {
+    "query": "emissivity of rusty steel for my IR thermometer",
+    "should_trigger": true
+  },
+  {
+    "query": "propane tank pressure at 95F?",
+    "should_trigger": true
+  },
+  {
+    "query": "why does quenching make 4140 hard",
+    "should_trigger": false,
+    "note": "`engineering-materials`"
+  },
+  {
+    "query": "how long until this 2 inch steel block cools to 100F",
+    "should_trigger": false,
+    "note": "`heat-transfer`"
+  },
+  {
+    "query": "how do i combine the uncertainty of three measurements",
+    "should_trigger": false,
+    "note": "`engineering-calculations`"
+  },
+  {
+    "query": "what's the allowable load on this bracket at a million cycles",
+    "should_trigger": false,
+    "note": "`fatigue-and-fracture`"
+  }
+]

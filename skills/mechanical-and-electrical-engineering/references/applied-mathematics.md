@@ -61,7 +61,7 @@ gives a wrong number.
     `absolute_sigma=True` when your errors have units (fact `apm-sigma`). Plot what's left over, and
     never trust a fit outside its data.
 11. **Scale the variables before optimizing.** With inches near 0.25 beside pounds near 40,000, one
-    solver stopped at its starting value and reported success. Restart from three places.
+    solver stopped at its starting value and reported success. Restart from ten places.
 12. **A short arc can't tell you its radius.** The bow is the only information, and a simple fit is
     biased small (fact `apm-arc`). Measure a longer arc.
 13. **Integrate a spike by itself.** An adaptive integrator returned zero, with zero error, for a

@@ -32,10 +32,11 @@ in `screen-media`, visual weld acceptance in `welding-procedures`, and what a te
    not a law, and four to one the usual floor (fact `qual-ratio`). Below it, use a better gauge, or
    accept only inside the limits by the gauge's error.
 6. **Run a gauge study only on a close call:** a tight feature, two people who disagree, or a
-   dispute. Two people measure ten parts twice, in mixed order, without seeing earlier readings. For
-   each person, repeatability is the square root of (sum of squared differences ÷ 20). Compare six
-   times that, and the gap between the two people's averages, with the whole tolerance: under 10% is
-   good, over 30% unusable, between is a judgment (fact `qual-study-limits`).
+   dispute. Two people (three if many use it) measure ten parts twice, in mixed order, without
+   seeing earlier readings. For each person, repeatability is the square root of (sum of squared
+   differences ÷ 20). Compare six times that, and the gap between the two people's averages, with
+   the whole tolerance: under 10% is good, over 30% unusable, between is a judgment (fact
+   `qual-study-limits`).
 7. **Set calibration intervals from each gauge's history.** No general rule says yearly (fact
    `qual-interval`), though a contract may. Start at a year, or less for hard use. Lengthen it after
    several good results, shorten it after a bad one. Ask for as-found readings: without them rule 8

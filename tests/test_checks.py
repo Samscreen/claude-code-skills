@@ -80,8 +80,8 @@ def test_a_description_over_the_cap_fails_the_listing_rule_alone(repo, length):
 
 
 # Each skill-NNN entry is "- skill-NNN: " and a newline around its description: 264 characters
-# at the cap, so 21 fit the budget and 22 don't.
-@pytest.mark.parametrize(("count", "over"), [(21, False), (22, True)])
+# at the cap, so 22 fit the budget and 23 don't.
+@pytest.mark.parametrize(("count", "over"), [(22, False), (23, True)])
 def test_the_whole_listing_is_held_to_its_budget(repo, count, over):
     for number in range(count):
         name = f"skill-{number:03}"
@@ -93,7 +93,7 @@ def test_the_whole_listing_is_held_to_its_budget(repo, count, over):
         assert [(f.path, f.rule) for f in report.findings] == [("skills", "listing")]
         assert report.findings[0].message == (
             f"the skills' listing is {count * 264} characters; the budget is "
-            f"{LISTING_BUDGET}, room for 22 skills at 240; grow by modules instead"
+            f"{LISTING_BUDGET}, room for 23 skills at 240; grow by modules instead"
         )
     else:
         assert report.findings == []
@@ -599,7 +599,7 @@ def test_context_file_at_the_byte_limit_passes(repo):
 
 def test_a_listing_at_its_budget_passes(repo):
     # Each skill-NNN entry is its name, its description and 5 characters: 260 each at 246.
-    for number in range(22):
+    for number in range(23):
         name = f"skill-{number:03}"
         repo.skill(name, f"name: {name}\ndescription: {'d' * 246}\n")
     repo.catalog(repo.plugin("everything", "./skills/"))

@@ -1,0 +1,54 @@
+[
+  {
+    "query": "what's the fastest way to find duplicates in 40 million rows without running out of memory",
+    "should_trigger": true
+  },
+  {
+    "query": "my dijkstra gives the wrong answer when some edges are negative, can i just add a constant",
+    "should_trigger": true
+  },
+  {
+    "query": "is this problem np hard or am i just doing it wrong",
+    "should_trigger": true
+  },
+  {
+    "query": "need to sort a 2 TB file on a box with 16 gigs of ram",
+    "should_trigger": true
+  },
+  {
+    "query": "how big should a bloom filter be for 10 million keys",
+    "should_trigger": true
+  },
+  {
+    "query": "does sort keep equal rows in order in c# and go",
+    "should_trigger": true
+  },
+  {
+    "query": "count unique visitors roughly without storing every id",
+    "should_trigger": true
+  },
+  {
+    "query": "pick the best set of parts that fits a 24,000 kg truck exactly",
+    "should_trigger": true
+  },
+  {
+    "query": "my python loop over a big list is slow, make it faster",
+    "should_trigger": false,
+    "note": "`one-core-speed`"
+  },
+  {
+    "query": "build a shift roster that respects rest rules",
+    "should_trigger": false,
+    "note": "`optimization-and-scheduling`"
+  },
+  {
+    "query": "this sql query takes 40 seconds",
+    "should_trigger": false,
+    "note": "`sql-craftsman`"
+  },
+  {
+    "query": "two threads update the same counter and it's off",
+    "should_trigger": false,
+    "note": "`performance-and-concurrency`"
+  }
+]

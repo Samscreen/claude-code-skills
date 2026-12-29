@@ -37,7 +37,8 @@ whether it's right, and whether anyone can tell.
    readings.
 9. **One instrument used twice ties the readings together** (fact `enc-shared`). Its zero error
    doesn't average away.
-10. **Vary each input 1% and list what moves.** The top two say what to measure better.
+10. **Vary each input by its own uncertainty and list what moves.** The top two say what to measure
+    better. A flat 1% ranks a well-known input above a doubtful one.
 
 ### Safety factors
 

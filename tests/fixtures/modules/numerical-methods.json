@@ -1,0 +1,54 @@
+[
+  {
+    "query": "my numpy float32 sum is off by 9 percent, no error",
+    "should_trigger": true
+  },
+  {
+    "query": "scipy minimize says success but it never moved from my starting guess",
+    "should_trigger": true
+  },
+  {
+    "query": "same code gives slightly different answers on my laptop and the server",
+    "should_trigger": true
+  },
+  {
+    "query": "matrix_rank says 5 but I think two of those columns are only noise",
+    "should_trigger": true
+  },
+  {
+    "query": "conjugate gradient converged but the answer is wrong",
+    "should_trigger": true
+  },
+  {
+    "query": "what step size do I use for a numerical derivative",
+    "should_trigger": true
+  },
+  {
+    "query": "how do I sharpen this blurred measurement without blowing up the noise",
+    "should_trigger": true
+  },
+  {
+    "query": "my spline comes out as a straight line in scipy",
+    "should_trigger": true
+  },
+  {
+    "query": "which kind of math do I need to work out the angle of this bracket",
+    "should_trigger": false,
+    "note": "`applied-mathematics`"
+  },
+  {
+    "query": "what time step do I need for this cooling simulation",
+    "should_trigger": false,
+    "note": "`differential-equations`"
+  },
+  {
+    "query": "how do I make this numpy loop faster",
+    "should_trigger": false,
+    "note": "`benchmarking`"
+  },
+  {
+    "query": "is there an algorithm to find the shortest route through these stops",
+    "should_trigger": false,
+    "note": "`algorithms-and-data-structures`"
+  }
+]

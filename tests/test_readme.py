@@ -77,3 +77,14 @@ def test_the_picture_matches_the_module_it_names(shape):
     assert "2.5 seconds for three" in said
     assert "web.dev" in said
     assert "web.dev" in row
+
+
+@pytest.mark.parametrize(
+    ("page", "says"),
+    [("README.md", r"list its skills: there are (\d+),"), ("ROADMAP.md", r"all (\d+) skills have")],
+)
+def test_a_page_that_counts_the_skills_counts_them_right(page, says):
+    """The README said 20 in the release that shipped 22."""
+    skills = [p for p in (ROOT / "skills").iterdir() if (p / "SKILL.md").is_file()]
+    found = re.findall(says, (ROOT / page).read_text(encoding="utf-8"))
+    assert found == [str(len(skills))]

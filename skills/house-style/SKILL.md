@@ -1,9 +1,9 @@
 ---
 name: house-style
-description: "Prose and Markdown in one house style: the answer first, plain words, facts with sources, American spelling; ships a Vale style. Read it before writing a README, docs, records, changelogs, pull requests or reports, and before any question on style."
+description: "Prose and Markdown in one house style: the answer first, plain words, facts with sources, American spelling; technical and test reports; a Vale style. Read it before writing a README, docs, records, pull requests or reports, or a question on style."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-28"
+  reviewed: "2026-12-29"
 ---
 
 # House style
@@ -84,6 +84,7 @@ as fact `vale-current`, and the fact's row is in whichever module holds it.
 | [`docs-for-people-and-agents`](references/docs-for-people-and-agents.md) | how long a page should be and splitting one, how much of a file each agent reads, `llms.txt`, where to break lines, and documentation an AI wrote: checking it, and projects' policies |
 | [`markdown-linting`](references/markdown-linting.md) | checking Markdown's structure by machine: markdownlint or rumdl, its configuration and CI job, which rule holds which house rule, broken links, and alerts such as `> [!NOTE]` and where they're drawn |
 | [`project-front-page`](references/project-front-page.md) | a README or other public page that has to represent a company or a person: its first screen, badges, pictures for light and dark, claims with proof, limits, tone, a template, and looking it over before it ships |
+| [`technical-reports`](references/technical-reports.md) | Writing or reviewing a lab, test, engineering or failure report, a design document, a thesis, paper or abstract, or a written procedure: what goes in and in what order, how strongly to claim, numbers with ± and units, figures, captions, equations, citations in IEEE, CSE or ISO 690, and what to disclose about AI |
 
 ## What this doesn't cover
 

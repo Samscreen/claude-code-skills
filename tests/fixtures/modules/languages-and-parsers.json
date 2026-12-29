@@ -1,0 +1,54 @@
+[
+  {
+    "query": "i want users to type formulas like (qty*2)+setup in a box, how do i evaluate that safely",
+    "should_trigger": true
+  },
+  {
+    "query": "this regex locks up the server on long input",
+    "should_trigger": true
+  },
+  {
+    "query": "bison says 1 shift/reduce conflict, do i care",
+    "should_trigger": true
+  },
+  {
+    "query": "should i make a little config language for our rules or use something that exists",
+    "should_trigger": true
+  },
+  {
+    "query": "why is -2^2 equal to 4 in excel but -4 in python",
+    "should_trigger": true
+  },
+  {
+    "query": "write a parser for this machine's odd text format with good error messages",
+    "should_trigger": true
+  },
+  {
+    "query": "gcc deleted my overflow check at -O2",
+    "should_trigger": true
+  },
+  {
+    "query": "my go service uses twice the memory i expected, is that the garbage collector",
+    "should_trigger": true
+  },
+  {
+    "query": "should this settings file be yaml or toml",
+    "should_trigger": false,
+    "note": "`config-formats`"
+  },
+  {
+    "query": "how do i stop sql injection in this form",
+    "should_trigger": false,
+    "note": "`input-handling`"
+  },
+  {
+    "query": "explain what this cobol paragraph does",
+    "should_trigger": false,
+    "note": "`legacy-languages`"
+  },
+  {
+    "query": "pull the line items out of these messy supplier csv files",
+    "should_trigger": false,
+    "note": "`data-intake`"
+  }
+]

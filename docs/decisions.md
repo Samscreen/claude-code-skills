@@ -6,6 +6,38 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-29: graduate-level computer science, statistics, machine design and electronics
+
+- **Asked, by the owner (2026-12-29),** about being an expert "with a bachelor's degree or masters degree, so like 500 level classes
+  (and all prerequisites)", then: "yes, build all four groups in that order and release. but make sure you have the relevant math,
+  systems, thermodynamics, heat transfer/energy transfer data, etc as prerequisites to go along with them. as well as technical
+  writing, lab/experiment/procedure method as well for testing and proving".
+- **Eighteen modules, one new skill.** Homes considered: `coding` is about writing in a language, `architecture` about a design's
+  shape, `performance` about speed and `testing` about checks; none answers whether a problem can be solved, a protocol is safe or
+  a board will survive, so `computer-science` holds those eight. The rest had homes: seven in
+  `mechanical-and-electrical-engineering`, one each in `data`, `research-and-decisions` and `house-style`.
+- **The listing budget goes from 22 skills to 23.** The rule stays: a new kind of situation gets a skill, new coverage a module. At
+  5,474 characters the listing is shorter than before, and fits Claude Code's 8,000 for a 200,000-token model.
+- **They hold what a current model gets wrong.** We put graduate questions to two models first. Most sums came out right, so the
+  modules leave out what a textbook holds and keep what was missed: current versions and rules, vendors' behavior, figures from
+  memory, and methods used where they don't hold.
+- **Six independent reviews, one per group, recomputed the numbers, ran the code and read the sources.** They made 219 findings, 36 of
+  them blockers, and all but a few points of wording led to a change. Some could have hurt someone: a safety nut taken
+  as protection under a raised load, a crack's life counted from a size smaller than the crack found, a weld's loss of strength
+  given for the wrong strength, random order with no check that each run is safe, and a debugger warning that forgot
+  machine controls. Others would have given a confident wrong answer: a grouping rule that creates a difference where there's
+  none, a noise limit that threw away real signal, and a model checker's sample taken as proof.
+- **Sixteen questions put to fresh sessions,** one each: 14 opened the right skill, and two were answered correctly without one. An
+  earlier run was thrown out, because a fault in our script showed every session all sixteen.
+- **Where two modules disagreed,** the older one changed: the damage sum in `statics-and-strength`, the number of people in
+  `shop-quality`'s gauge study, and the restarts in `applied-mathematics`.
+- **Released as 0.1.99.**
+- **Not done:** no licensed engineer, statistician or professor has reviewed these. Lean, Rocq, Dafny, P, Quint, KLEE and Verus weren't
+  run, nor code on a graphics card. Standards that are sold, such as BS 7910, ISO 281, AGMA 2101, the gauge standards and the current
+  aluminum manual, weren't read; the modules say so and send the reader to them. Rules on seals, brakes, rubber and
+  ceramics rest on general knowledge.
+- **Reviewed** by `docs/authoring-a-skill.md`: any AI tool, Windows and Linux, a home or a company.
+
 ## 2026-12-29: engineering at about fifth-year level, and a humanities skill
 
 - **Asked, by the owner (2026-12-29):** "lets look at the electrical and mechanical engineering and those skills. we need college level

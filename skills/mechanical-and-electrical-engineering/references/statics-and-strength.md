@@ -58,7 +58,8 @@ right formula give a wrong answer.
 11. **Life goes as one over the range cubed:** 10% less range, 37% more life (fact `sas-cube`). Weld
     curves take the full range, not the amplitude. That slip is a factor of 8.
 12. **A few overloads cancel the safe limit.** Cracks have come with 0.01% of cycles over the
-    threshold (fact `sas-exceed`). Count start and stop cycles, then count everything.
+    threshold (fact `sas-exceed`). Count start and stop cycles, then count everything. Real sums
+    scatter, so plan on half the life they give (`fatigue-and-fracture`).
 
 Bridge values from a 2016 federal manual, for life N = A/S³ with S in ksi. They already hold 97.5%
 survival. Check the edition in force before designing to them:
@@ -93,8 +94,8 @@ Each was solved two ways. The numbers are made up.
   **36.0 kN**. Two legs carrying it all would take 44.4, so that's the figure to buy for.
 - **A gusset on a vibrating frame,** category E: 3.5 ksi range for 16 hours a day at 900 rpm, and
   four starts or stops a day of 40 cycles at 14 ksi. The running range is under the 4.5 threshold,
-  so it looks endless. Counting everything, it lasts **29 days**. That's the cautious reading:
-  measure the ranges.
+  so it looks endless. Counting everything, the sum reaches 1 in **29 days**, so plan on 14. Measure
+  the ranges.
 - **An M20 bolt at 400 N·m dry** in a 40 mm steel grip. The nominal preload is 100 kN. The joint may
   open at **80.5 kN** of outside load, from the lowest preload of 61.8.
 

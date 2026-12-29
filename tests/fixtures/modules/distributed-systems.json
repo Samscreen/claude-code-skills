@@ -1,0 +1,54 @@
+[
+  {
+    "query": "the POST timed out, did the order go through or not? can I send it again",
+    "should_trigger": true
+  },
+  {
+    "query": "keep order status in sync between our cloud erp and our own sql database",
+    "should_trigger": true
+  },
+  {
+    "query": "rabbitmq message keeps getting redelivered forever, what's supposed to stop it",
+    "should_trigger": true
+  },
+  {
+    "query": "is kafka exactly once really exactly once if I write to sql server",
+    "should_trigger": true
+  },
+  {
+    "query": "both servers think they're the primary after the network blip",
+    "should_trigger": true
+  },
+  {
+    "query": "is a redis lock safe enough so only one job runs",
+    "should_trigger": true
+  },
+  {
+    "query": "do we need a cluster or is one server fine for 40 people",
+    "should_trigger": true
+  },
+  {
+    "query": "service stays down after a short outage even though traffic is normal",
+    "should_trigger": true
+  },
+  {
+    "query": "what http status should my api return for a duplicate request",
+    "should_trigger": false,
+    "note": "`api-patterns`"
+  },
+  {
+    "query": "how do I write the MERGE without a race in sql server",
+    "should_trigger": false,
+    "note": "`sql-craftsman`"
+  },
+  {
+    "query": "how often should I test restoring our backups",
+    "should_trigger": false,
+    "note": "`backup-and-recovery`"
+  },
+  {
+    "query": "which of our two systems should own the customer address",
+    "should_trigger": false,
+    "note": "`tool-families`"
+  }
+]
