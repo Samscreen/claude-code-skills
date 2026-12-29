@@ -166,7 +166,7 @@ These add to the table in `optimizing-with-agents`. A clean run is a hint, not a
 
 | Language | Tool | Limits |
 |---|---|---|
-| Python | frontrun 0.8.0 tries orderings and replays the bad one | Alpha; blind inside NumPy and other C extensions; no Windows wheels; not run here |
+| Python | frontrun 0.9.0 tries orderings and replays the bad one | Blind inside NumPy and other C extensions; no Windows wheels; not run here |
 | Python | Blanket 1.0: you script who runs next | You must know the ordering, and use its locks |
 | Python | PyTSAN 0.1.0, a race detector | Linux. It warned us about Python's own `threading`, not our unlocked counter |
 | C++ | cpp-systematic-testing | Windows and Linux, but "work-in-progress" |
@@ -243,7 +243,7 @@ Severity uses the standard's status words.
 | `pfc-sandbox` | Unsafe defaults; `wsb exec` | [settings](https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-configure-using-wsb-file), [commands](https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-cli) | "Networking is enabled by default" and "Defaults to false" and "no way to retrieve the output of a command" | 2026-12-27 | 2027-06-27 |
 | `pfc-wsl` | Windows drives appear in WSL | [WSL settings](https://learn.microsoft.com/en-us/windows/wsl/wsl-config) | "to be automatically mounted with DrvFs" | 2026-12-27 | 2027-12-27 |
 | `pfc-container` | Docker | [Network](https://docs.docker.com/engine/network/drivers/none/), [security](https://docs.docker.com/engine/security/) | "only the loopback device is created" and "only trusted users should be allowed to control your Docker daemon" | 2026-12-27 | 2027-12-27 |
-| `pfc-python-order` | Versions as of 2026-12-27 | [frontrun](https://pypi.org/pypi/frontrun/json), [its README](https://raw.githubusercontent.com/lucaswiman/frontrun/main/README.md), [Blanket](https://pypi.org/pypi/blanket/json), [PyTSAN](https://pypi.org/pypi/pytsan/json) | "Development Status :: 3 - Alpha" and "is not tracked at all" and "it can only detect bugs by observing a" | 2026-12-27 | 2027-03-27 |
+| `pfc-python-order` | Versions as of 2026-12-29 | [frontrun](https://pypi.org/pypi/frontrun/json), [its README](https://raw.githubusercontent.com/lucaswiman/frontrun/main/README.md), [Blanket](https://pypi.org/pypi/blanket/json), [PyTSAN](https://pypi.org/pypi/pytsan/json) | "Development Status :: 5 - Production/Stable" and "is not tracked at all" and "it can only detect bugs by observing a" | 2026-12-29 | 2027-03-29 |
 | `pfc-order` | C++ and rr | [README](https://raw.githubusercontent.com/microsoft/cpp-systematic-testing/main/README.md), [rr](https://rr-project.org/) | "This is still work-in-progress (WIP) and provided here as-is." and "emulates a single-core machine" | 2026-12-27 | 2027-06-27 |
 | `pfc-pgo` | Go's own figure; BOLT needs ELF | [Go](https://go.dev/doc/pgo), [BOLT](https://raw.githubusercontent.com/llvm/llvm-project/main/bolt/README.md) | "improves performance by around 2-14%" and "BOLT operates on X86-64 and AArch64 ELF binaries" | 2026-12-27 | 2027-12-27 |
 | `pfc-reference` | Kept as the test | [PEP 399](https://peps.python.org/pep-0399/), [checkasm](https://checkasm.videolan.me/) | "tested using the same tests" and "against reference C code" | 2026-12-27 | 2027-12-27 |
