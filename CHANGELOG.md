@@ -6,6 +6,18 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- `mechanical-and-electrical-engineering`, a new skill for a machine's drawings and faults, with four modules:
+  `reading-electrical-prints`, `reading-fluid-schematics`, `plc-and-machine-networks` and `tracing-a-machine-fault`. They cover
+  US and IEC styles, say what stays live after a stop, and give an AI tool a way to read a print without inventing wires.
+
+### Changed
+
+- `agent-engineering`: `agent-harness` says to give each helper a folder of its own and a second copy of its work after every
+  commit, after one helper's cleanup deleted several others' unpushed fixes.
+- `skillcheck` holds the skill listing to 22 skills, not 20, since a new subject needs a skill of its own.
+
 ## [0.1.97] - 2026-12-28
 
 ### Added

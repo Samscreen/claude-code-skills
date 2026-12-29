@@ -6,6 +6,25 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-29: a skill for machine schematics and faults, and room for 22 skills
+
+- **Asked, by the owner (2026-12-29):** "do you know how to read schematics? you need for like 4 different skills for this". Built as
+  four modules of one new skill, `mechanical-and-electrical-engineering`, since a real question usually spans two of them.
+- **Homes considered:** `manufacturing` holds part drawings, upkeep and lockout, and its router already lists 28 modules;
+  `operations` holds the office side of a machine's network. Neither loads for "the machine won't start, and here is its print".
+- **The listing budget goes from 20 skills to 22.** The rule stays: a new kind of situation gets a skill, new coverage a module. At
+  5,720 characters it still fits Claude Code's 8,000 for a 200,000-token model. The second place is for a humanities skill the
+  owner asked for the same day. No other check changed, and no mutation run was made for one constant.
+- **An independent reviewer read all four before release** and made 32 findings. All but one,
+  a matter of judgment, led to a change. Two could have hurt someone: nothing said a drive
+  stays charged after lockout, and the hydraulic rule released the pressure before blocking the load. Others were a relay contact
+  that reads open and is fine, power poles read as closed contacts, and a clamp example that dropped the part. Two quotes didn't
+  support the sentence that cited them.
+- **Left out, and said so in the modules:** the text of NFPA 79, NFPA 70E, IEC 60204-1, IEC 60617, ISO 1219 and ISA-5.1, which is sold.
+  No working electrician or fluid-power technician has reviewed them.
+- **`agent-harness` gains a lesson of ours:** helpers that shared a folder, and one that deleted "everything but mine".
+- **Reviewed** by `docs/authoring-a-skill.md`: any AI tool, Windows and Linux, a home or a company.
+
 ## 2026-12-28: any AI can use the skills, and the scripts' own faults fixed
 
 - **Asked, by the owner (2026-12-28):** "make sure in the readme file you either give clear instructions for a claude, and also

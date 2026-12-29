@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:c4fcc4e5-699d-5455-902b-b852a77f5d25",
+  "serialNumber": "urn:uuid:1982917a-29c2-5e19-ab9d-7586ae6339ad",
   "version": 1,
   "metadata": {
     "tools": {
@@ -33,11 +33,11 @@
       "properties": [
         {
           "name": "claude-code-skills:language",
-          "value": "Markdown: 624 file(s)"
+          "value": "Markdown: 629 file(s)"
         },
         {
           "name": "claude-code-skills:language",
-          "value": "JSON: 247 file(s)"
+          "value": "JSON: 251 file(s)"
         },
         {
           "name": "claude-code-skills:language",
@@ -480,7 +480,7 @@
           "type": "data",
           "bom-ref": "skill:agent-engineering",
           "name": "agent-engineering",
-          "description": "reviewed 2026-12-28",
+          "description": "reviewed 2026-12-29",
           "licenses": [
             {
               "expression": "Apache-2.0"
@@ -3735,6 +3735,111 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "www1.eere.energy.gov: 1 fact(s)"
+            }
+          ]
+        },
+        {
+          "type": "data",
+          "bom-ref": "skill:mechanical-and-electrical-engineering",
+          "name": "mechanical-and-electrical-engineering",
+          "description": "reviewed 2026-12-29",
+          "licenses": [
+            {
+              "expression": "Apache-2.0"
+            }
+          ],
+          "properties": [
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.osha.gov: 14 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.energy.gov: 9 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.clippard.com: 8 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "cdn.automationdirect.com: 6 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "infosys.beckhoff.com: 6 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.ecmweb.com: 5 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "arxiv.org: 4 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.powermotiontech.com: 4 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.sick.com: 4 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "download.schneider-electric.com: 3 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "library.e.abb.com: 3 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "media.fluke.com: 3 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.fluke.com: 3 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.norgren.com: 3 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "cache.industry.siemens.com: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "webstore.iec.ch: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "download.autodesk.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "hsrm.umn.edu: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "myelectrical.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "product-help.se.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.hse.gov.uk: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.rosscontrols.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.ul.com: 1 fact(s)"
             }
           ]
         },

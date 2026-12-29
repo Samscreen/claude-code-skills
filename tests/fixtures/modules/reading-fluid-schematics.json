@@ -1,0 +1,58 @@
+[
+  {
+    "query": "The valve's coil lights up but the cylinder doesn't move. What do I check, in order?",
+    "should_trigger": true
+  },
+  {
+    "query": "What does this pneumatic symbol with two squares, a spring and a solenoid mean?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I read the hydraulic schematic for our press brake?",
+    "should_trigger": true
+  },
+  {
+    "query": "What happens to this clamp cylinder if the air is shut off, going by the drawing?",
+    "should_trigger": true
+  },
+  {
+    "query": "What's the difference between a 5/2 and a 5/3 valve on a print?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is the pressure in this circuit gone after I turn the pump off? It has an accumulator.",
+    "should_trigger": true
+  },
+  {
+    "query": "Which lines on this hydraulic diagram are pilot lines and which are drains?",
+    "should_trigger": true
+  },
+  {
+    "query": "Read this gas diagram and tell me what the oxygen passes through before the torch.",
+    "should_trigger": true
+  },
+  {
+    "query": "What do the arrows and blocked ports inside a valve box mean?",
+    "should_trigger": true
+  },
+  {
+    "query": "What contacts does relay CR4 operate on this ladder diagram?",
+    "should_trigger": false,
+    "note": "reading-electrical-prints"
+  },
+  {
+    "query": "What gas pressure should we use to cut 1/2 inch plate with oxy-propane?",
+    "should_trigger": false,
+    "note": "cutting-process-settings"
+  },
+  {
+    "query": "How should lockout be written for a machine with an air supply and stored pressure?",
+    "should_trigger": false,
+    "note": "machine-safety"
+  },
+  {
+    "query": "Which pipe size do I need for the shop's compressed air line at 100 cfm?",
+    "should_trigger": false,
+    "note": "reading-fluid-schematics covers symbols, not sizing"
+  }
+]

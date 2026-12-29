@@ -1,0 +1,54 @@
+[
+  {
+    "query": "Why is the stop button a normally open contact in the PLC program when it's wired normally closed?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can I connect a PNP sensor to a sourcing input card?",
+    "should_trigger": true
+  },
+  {
+    "query": "Beckhoff shows WcState 1 on the drive. Which device is bad?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is it safe to work on the motor with STO active?",
+    "should_trigger": true
+  },
+  {
+    "query": "I opened the PLC program from the controller and there are no comments or tag names. Why?",
+    "should_trigger": true
+  },
+  {
+    "query": "The input light on the card is on but the program doesn't see it. What now?",
+    "should_trigger": true
+  },
+  {
+    "query": "An EtherCAT slave keeps dropping to SAFEOP. How do I find the cause?",
+    "should_trigger": true
+  },
+  {
+    "query": "What's the difference between stop category 0 and safety category 3?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I get production counts out of our PLCs into a database for a dashboard?",
+    "should_trigger": false,
+    "note": "machine-data"
+  },
+  {
+    "query": "How do I put the shop machines on their own VLAN, away from the office?",
+    "should_trigger": false,
+    "note": "shop-floor-network"
+  },
+  {
+    "query": "Draw me the ladder print for a start-stop station and read its line numbers.",
+    "should_trigger": false,
+    "note": "reading-electrical-prints"
+  },
+  {
+    "query": "How do I write a state machine in TypeScript?",
+    "should_trigger": false,
+    "note": "typescript"
+  }
+]

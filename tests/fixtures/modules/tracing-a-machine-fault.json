@@ -1,0 +1,58 @@
+[
+  {
+    "query": "The motor just hums and then trips its overload. What do I measure first?",
+    "should_trigger": true
+  },
+  {
+    "query": "The machine won't start. I have 24 volts at the fuse and nothing at the relay coil. Where next?",
+    "should_trigger": true
+  },
+  {
+    "query": "My meter shows 40 volts on a wire that isn't connected to anything. Is it live?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can I jumper the door switch for a minute to see if that's the problem?",
+    "should_trigger": true
+  },
+  {
+    "query": "The breaker for the shear tripped. Can I just reset it?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I find which of ten limit switches in a row is open?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is it a short or an open if the fuse blows as soon as I press start?",
+    "should_trigger": true
+  },
+  {
+    "query": "The contact beeps on my meter, so it must be good, right?",
+    "should_trigger": true
+  },
+  {
+    "query": "Do I need to be an electrician to check voltage inside the machine's cabinet?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our plasma table faults maybe once in 20 pierces. We've had 25 good starts since the repair. Is it fixed?",
+    "should_trigger": false,
+    "note": "machine-upkeep"
+  },
+  {
+    "query": "Write a lockout procedure for the leaf press.",
+    "should_trigger": false,
+    "note": "machine-safety"
+  },
+  {
+    "query": "The program sees the input but the output never turns on. What does this rung do?",
+    "should_trigger": false,
+    "note": "plc-and-machine-networks"
+  },
+  {
+    "query": "Our web service returns errors now and then. How do I track down the cause?",
+    "should_trigger": false,
+    "note": "debugging"
+  }
+]
