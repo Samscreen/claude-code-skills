@@ -1,0 +1,50 @@
+[
+  {
+    "query": "is pipewire resampling my 44.1k flacs to 48k and how do i stop it",
+    "should_trigger": true
+  },
+  {
+    "query": "ffmpeg loudnorm gave me a 192khz file, what did i do wrong",
+    "should_trigger": true
+  },
+  {
+    "query": "my master peaks at -0.3 but the mp3 clips, why",
+    "should_trigger": true
+  },
+  {
+    "query": "do i need to dither going from 24 bit to 16 bit wav",
+    "should_trigger": true
+  },
+  {
+    "query": "my 20 Hz highpass biquad has the wrong gain on the DSP board, code looks right",
+    "should_trigger": true
+  },
+  {
+    "query": "two usb interfaces at once and the tracks drift apart after half an hour",
+    "should_trigger": true
+  },
+  {
+    "query": "null test between my wav and the aac only cancels 3 dB, is aac that bad?",
+    "should_trigger": true
+  },
+  {
+    "query": "our dante mixer mutes itself every so often, it's also on word clock",
+    "should_trigger": true
+  },
+  {
+    "query": "how do i prove my cd rip is bit perfect",
+    "should_trigger": false
+  },
+  {
+    "query": "is 192k hi-res streaming worth paying for",
+    "should_trigger": false
+  },
+  {
+    "query": "what lufs should my podcast be for apple and spotify",
+    "should_trigger": false
+  },
+  {
+    "query": "which window should i use for a vibration spectrum",
+    "should_trigger": false
+  }
+]

@@ -10,7 +10,7 @@
 AI tools are quick, and confident even when they're wrong or out of date. These skills give them
 what an experienced colleague would: the rule, the reason for it, when to do something else, and
 the source to check it against. They cover building software, running a small company's IT,
-fabricating metal, and the engineering behind the machines that do it.
+fabricating metal, the engineering behind the machines that do it, and sound.
 
 They're written for Claude, ChatGPT, Gemini, Codex, Copilot, Cursor and
 [any AI that can read a page](#install), on Windows 11 and Linux.
@@ -66,7 +66,7 @@ mkdir -p ~/Downloads ~/.agents/skills && curl -fsSLo ~/Downloads/skills.zip http
 unzip -qo ~/Downloads/skills.zip -x release.json -d ~/.agents/skills
 ```
 
-Start the tool again, and ask it to list its skills: there are 23, from `agent-engineering` to
+Start the tool again, and ask it to list its skills: there are 24, from `agent-engineering` to
 `visual-design`. The Windows commands haven't been run on Windows yet.
 
 ### Any AI chat, with nothing to install
@@ -112,6 +112,7 @@ Once they're installed, ask the way you normally would. Some requests that load 
 | "There's a crack in this machine's side plate. How long can it run?" | `mechanical-and-electrical-engineering` |
 | "We had 8 rejects in 50 and now 2 in 50. Did the change work?" | `data` |
 | "Two of our servers sometimes do the same job. Why?" | `computer-science` |
+| "We boxed in the pump and it's louder than before. Why?" | `audio-and-acoustics` |
 | "Is this vendor's claim true?" | `research-and-decisions` |
 
 If an answer is wrong, say so in the same chat. Every skill tells the AI to check itself and to
@@ -193,6 +194,7 @@ Each skill opens with a table of its modules and when to read each. The first be
 | [`business-apps`](skills/business-apps/SKILL.md) | Word, Excel, PDF, Google Sheets, Microsoft 365, Epicor Kinetic and SOLIDWORKS |
 | [`manufacturing`](skills/manufacturing/SKILL.md) | Metal fabrication: choosing plate, cutting, bending, welding, machining, drawings and quality; stock, quotes and shipping; work instructions; safety, with draft lockout and safety forms; and buying, guarding and maintaining machines |
 | [`mechanical-and-electrical-engineering`](skills/mechanical-and-electrical-engineering/SKILL.md) | Machine drawings, PLCs and faults, and engineering at about fifth-year level: math, strength, machine parts, fatigue, materials, vibration, motors, electronics, heat, fluids and controls |
+| [`audio-and-acoustics`](skills/audio-and-acoustics/SKILL.md) | Sound: measuring it, quieting machines and rooms, loudspeakers and microphones, digital audio, recording and mixing, meetings and shows, podcasts, and what people hear |
 | [`optimization-and-scheduling`](skills/optimization-and-scheduling/SKILL.md) | Schedules, rosters and lead times by solver or simple rule, with room for people's judgment |
 
 ### Decide, and work with people

@@ -25,7 +25,7 @@ on any repository's path.
 
 ## Where things stand
 
-As of 2026-12-29, all 23 skills have shipped, and three kinds of work are left.
+As of 2026-12-29, all 24 skills have shipped, and three kinds of work are left.
 
 **6 new modules, and additions to 8 shipped ones.** Each waits for the owner to run its research
 prompt. A session then checks each claim at its source and builds the module. In the order
@@ -95,6 +95,7 @@ research. These rules are that structure.
 | `house-style` | `engineering` | Writing prose, Markdown, READMEs and documentation | shipped |
 | `coding` | `engineering` | Writing, reviewing or fixing code in any language: the contract every change meets, then the language and the practice at hand | shipped |
 | `computer-science` | `engineering` | What a program stands on, at about fifth-year level: algorithms, discrete math, languages and parsers, proving a program right, operating systems, distributed systems, computer hardware, and firmware | shipped |
+| `audio-and-acoustics` | `engineering` | Sound: measuring it, noise and rooms, loudspeakers and microphones, digital audio, recording and mixing, live sound, podcasts and video, and what people hear | shipped |
 | `performance` | `engineering` | Making a program faster, smaller or lighter, and showing it still gives the same answers | shipped |
 | `testing` | `engineering` | Writing, reviewing or fixing tests, and choosing a test strategy | shipped |
 | `architecture` | `engineering` | Laying out a repository: where each file and folder goes, designing APIs, designing systems and plans, modernizing old code, and turning a request or a spreadsheet into a tool | shipped |
@@ -187,6 +188,15 @@ Grouped by subject; the Skill column is each module's one home.
 | `discrete-mathematics` | `computer-science` | Logic, counting and proof for programs: whether rules cover every case once, what "unless" means, NULL logic, equal and ordered done right, how many combinations, chance of an ID clash, repeating cycles, remainders, induction and invariants, recurrences, state machines | shipped | on request | owner |
 | `languages-and-parsers` | `computer-science` | Reading or writing a small language, format, formula box or compiler: grammars, tokens, operator precedence, parser generators, error messages, regexes that hang, scope and types, interpreters, garbage collectors, undefined behavior, safe parsing, and whether to invent a language at all | shipped | on request | owner |
 | `proving-programs-correct` | `computer-science` | Showing code or a design right, and what that's worth: types, property tests, model checkers (TLA+, Alloy, P), solvers (Z3), proof assistants (Lean, Rocq, Dafny), specifications that aren't empty, what a proof leaves out, current versions, and checking a proof an AI wrote | shipped | on request | owner |
+| `acoustics` | `audio-and-acoustics` | Sound levels: adding, subtracting and carrying decibels over distance, A, C and Z weighting, Leq and maximums, sound power, octave bands, sound level meters, classes, calibration and phone apps, wind, humidity and barriers outdoors, and why pipes and cavities ring | shipped | on request | owner |
+| `digital-audio` | `audio-and-acoustics` | Sound as numbers: sample rates and hidden resampling on Windows and Linux, true peaks, bit depth, dither, dBFS and dBu, equalizer filters failing at low frequency, clocks, drift, latency, how LUFS is measured, codecs, null tests | shipped | on request | owner |
+| `hearing-and-perception` | `audio-and-acoustics` | What people hear and how to prove it: loudness, masking, direction, echoes, the smallest change noticed, speech in noise, fair listening tests (ABX, MUSHRA, BS.1116), hearing aids, loops and Auracast, and ear problems that can't wait, such as sudden loss | shipped | on request | owner |
+| `loudspeakers-and-microphones` | `audio-and-acoustics` | How speakers and mics behave and connect: Thiele/Small, sealed and ported boxes, crossovers, baffle step, sensitivity, impedance, amplifier matching, bridging, 70 V lines, cables, hum and ground loops, mic data sheets and patterns, headphones, measuring a speaker in a room by gating | shipped | on request | owner |
+| `room-acoustics` | `audio-and-acoustics` | How a room sounds: reverberation time and when Sabine or Eyring holds, booming bass and room modes, flutter echo, absorber thickness, foam and its fire rating, bass traps, speech clarity (STI), small studios, classrooms, meeting rooms, open offices, sweep measurements, and what room correction can't fix | shipped | on request | owner |
+| `noise-control` | `audio-and-acoustics` | Making something quieter: neighbor and machine noise, walls, doors, windows and leaks, STC and Rw, bass through walls and floors, enclosures, isolators, fans, ducts and silencers, NC and RC, a noise complaint or local code, and how a worker's noise dose is counted under OSHA and NIOSH | shipped | on request | owner |
+| `recording-and-mixing` | `audio-and-acoustics` | Recording music or voice and finishing it: gain, choosing and placing mics, stereo pairs and mono, 3:1, phantom power and ribbons, compression, EQ, reverb, monitoring level, mastering for streaming, stems, session files and backups, automatic mastering and stem splitters | shipped | on request | owner |
+| `live-sound` | `audio-and-acoustics` | Sound in front of people: a meeting, service, band or outdoor event. Feedback and gain, subwoofers, delays and fills, radio microphones and what's legal in the US, in-ears, sound checks, paging, generators and weather, and hybrid meetings that echo | shipped | on request | owner |
+| `sound-for-video-and-podcasts` | `audio-and-acoustics` | Speech to be published: recording interviews, video and podcasts, sync drift, loudness targets by platform, mono or stereo, captions, music licenses, cleaning up noise and echo, copying old tapes and records, and consent and labels for AI voices | shipped | on request | owner |
 | `document-search` | `data` | Searching a company's documents and answering from them: FTS5, part numbers, revisions, extraction, citations checked by code, permissions, testing | shipped | standard | R48 |
 | `reporting-copy` | `data` | A second copy of a cloud ERP's data for reports: ways out, licenses, key paging, deletes, checked loads, data age, snapshots, the store, and who reads pay | shipped | standard | R52 |
 | `data-intake` | `data` | Taking in CSV, Excel, PDF and web data other people made: checked, held, loaded once, undone | shipped | standard | R74 |

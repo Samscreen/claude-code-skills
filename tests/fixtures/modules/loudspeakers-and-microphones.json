@@ -1,0 +1,50 @@
+[
+  {
+    "query": "what size sealed box for a woofer with qts 0.35 and vas 80 litres",
+    "should_trigger": true
+  },
+  {
+    "query": "my powered speakers hum only when the laptop charger is plugged in",
+    "should_trigger": true
+  },
+  {
+    "query": "can i use a ground lift plug to stop amp hum",
+    "should_trigger": true
+  },
+  {
+    "query": "can i put my scope on the speaker terminals of a class d amp",
+    "should_trigger": true
+  },
+  {
+    "query": "70v ceiling speaker amp keeps going into protect on bass",
+    "should_trigger": true
+  },
+  {
+    "query": "do i need a cloudlifter for a dynamic mic with a -128 dBu preamp",
+    "should_trigger": true
+  },
+  {
+    "query": "88 dB 2.83v 4 ohm vs 87 dB 1w 8 ohm which speaker is louder",
+    "should_trigger": true
+  },
+  {
+    "query": "why does my gated speaker measurement look perfect below 200 hz",
+    "should_trigger": true
+  },
+  {
+    "query": "how do i aim a line array at an outdoor show",
+    "should_trigger": false
+  },
+  {
+    "query": "where should i put my speakers in a small living room",
+    "should_trigger": false
+  },
+  {
+    "query": "noise on my 4-20 mA sensor when the drive starts",
+    "should_trigger": false
+  },
+  {
+    "query": "op-amp oscillates when i add a long cable",
+    "should_trigger": false
+  }
+]

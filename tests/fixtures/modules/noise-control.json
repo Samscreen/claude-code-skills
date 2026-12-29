@@ -1,0 +1,50 @@
+[
+  {
+    "query": "I can hear the upstairs neighbor's subwoofer. Would another layer of drywall help?",
+    "should_trigger": true
+  },
+  {
+    "query": "We boxed in the pump and it's louder for the operator than before. Why?",
+    "should_trigger": true
+  },
+  {
+    "query": "The wall is STC 60 on paper but you can hear every word next door.",
+    "should_trigger": true
+  },
+  {
+    "query": "The town got a noise complaint about our dust collector. What do we do first?",
+    "should_trigger": true
+  },
+  {
+    "query": "He's at 95 dBA for 4 hours and 88 for 3. Is he over the limit, and does he need a hearing program?",
+    "should_trigger": true
+  },
+  {
+    "query": "The office vent rumbles but the engineer says it meets NC 35.",
+    "should_trigger": true
+  },
+  {
+    "query": "Should I add a third sheet of drywall in the middle of the double stud wall?",
+    "should_trigger": true
+  },
+  {
+    "query": "The earplugs say NRR 29 and the saw is 102 dBA. What reaches the ear?",
+    "should_trigger": true
+  },
+  {
+    "query": "What does a hearing conservation program have to include, and how long do we keep the records?",
+    "should_trigger": false
+  },
+  {
+    "query": "The conference room echoes and people on the call complain.",
+    "should_trigger": false
+  },
+  {
+    "query": "How do I work out the natural frequency of the machine on its rubber mounts?",
+    "should_trigger": false
+  },
+  {
+    "query": "My recording has a hiss under the voice. How do I take it out?",
+    "should_trigger": false
+  }
+]

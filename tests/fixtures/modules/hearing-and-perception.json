@@ -1,0 +1,50 @@
+[
+  {
+    "query": "woke up and cant hear out of my left ear, friend says its wax",
+    "should_trigger": true
+  },
+  {
+    "query": "how many trials do i need to prove people can hear the difference between two codecs",
+    "should_trigger": true
+  },
+  {
+    "query": "one of our testers got 13 of 16 right, does that mean he can hear it",
+    "should_trigger": true
+  },
+  {
+    "query": "how many hearing assist receivers do we need for a 300 seat hall",
+    "should_trigger": true
+  },
+  {
+    "query": "should we put in auracast or a hearing loop",
+    "should_trigger": true
+  },
+  {
+    "query": "why does the bass disappear when i turn it down",
+    "should_trigger": true
+  },
+  {
+    "query": "how many db louder is twice as loud",
+    "should_trigger": true
+  },
+  {
+    "query": "my dad passed his hearing test but cant follow anyone in a restaurant",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I add two machines at 82 and 85 dBA?",
+    "should_trigger": false
+  },
+  {
+    "query": "Does our shop have to start a hearing program at 86 dBA?",
+    "should_trigger": false
+  },
+  {
+    "query": "Is hi-res streaming worth paying for?",
+    "should_trigger": false
+  },
+  {
+    "query": "How is integrated LUFS worked out, gate and all?",
+    "should_trigger": false
+  }
+]
