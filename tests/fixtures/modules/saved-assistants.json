@@ -1,0 +1,37 @@
+[
+  {
+    "query": "I want to make a Gem for our front desk that answers from our policy PDFs. What do I put in the instructions?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our custom GPT is being retired. How do I move it to something else?",
+    "should_trigger": true
+  },
+  {
+    "query": "My Claude project makes things up when the answer isn't in the files I uploaded.",
+    "should_trigger": true
+  },
+  {
+    "query": "Write the system instructions for a Copilot agent that answers HR questions from SharePoint.",
+    "should_trigger": true
+  },
+  {
+    "query": "Can people I share my Gem with see its instructions?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our AGENTS.md is 600 lines. What should stay in it?",
+    "should_trigger": false,
+    "note": "agent-context-files"
+  },
+  {
+    "query": "How should I word this one request so the AI does what I want?",
+    "should_trigger": false,
+    "note": "goals-and-requests"
+  },
+  {
+    "query": "Build a skill with modules, scripts and trigger tests.",
+    "should_trigger": false,
+    "note": "skill-builder"
+  }
+]

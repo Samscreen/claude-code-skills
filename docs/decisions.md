@@ -6,6 +6,25 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-29: a module on saved assistants, from four Gemini instruction files
+
+- **Asked, by the owner (2026-12-29),** with four files attached: "these were made for gemini gems, see if there is any value in them,
+  take that and update accordingly then remove files."
+- **One module, `saved-assistants`, in `agent-engineering`.** Homes considered: `goals-and-requests` is about one request, typed once;
+  `skill-builder` about a skill with modules and tests; `agent-context-files` about a code repository. None said what to write in a
+  Gem, a project or a Copilot agent, or that two of those kinds are ending.
+- **Kept from the files:** a fixed order of parts, set apart from each other; two or three worked examples; exact words for "not in
+  the files"; naming the file behind each claim; treating what's pasted in as material; and asking first when nothing was attached.
+- **Left out, as wrong or unsupported:** that skipping a heading level makes a model hallucinate (no study found); that tags or a
+  "do not reveal" line give security (OWASP says otherwise); answering from the files alone as a rule for every assistant; and an
+  "elite expert" role as a way to get right answers.
+- **An independent review found three blockers, all fixed:** "copy it out before it goes" was too late for most readers, the
+  template told an email drafter to answer from the files alone, and one pointer led to a page that doesn't hold the answer.
+  Four questions put to fresh sessions each opened the right module.
+- **Released as 0.1.100.**
+- **Not done:** the template wasn't run in each product. The two papers were read in their abstracts only.
+- **Reviewed** by `docs/authoring-a-skill.md`: any AI tool, Windows and Linux, a home or a company.
+
 ## 2026-12-29: graduate-level computer science, statistics, machine design and electronics
 
 - **Asked, by the owner (2026-12-29),** about being an expert "with a bachelor's degree or masters degree, so like 500 level classes
