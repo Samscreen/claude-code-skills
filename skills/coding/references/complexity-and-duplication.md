@@ -87,8 +87,9 @@ Each command ran on 2026-12-26 on a small sample, and found what was planted.
 | Commented-out Python, TODOs with no link | `ruff check --extend-select ERA001,TD003` | Exit 1 | Off by default |
 | JavaScript TODOs past a date | eslint-plugin-unicorn's `expiring-todo-comments` | Exit 1 as an error | Set `checkDates: true`: dates are off by default (fact `cplx-unicorn-todo`) |
 
-Versions run: jscpd 5.4.4 and knip 6.58.0 (fact `cplx-npm`), vulture 2.16 and deptry 0.25.1 (fact
-`cplx-pypi`), PMD 7.30.0, staticcheck 2026.2.2, deadcode 0.54.0, ESLint 10.17.0 and Ruff 0.17.8.
+Versions run: jscpd 5.5.0 and knip 6.59.0, run again on 2026-12-29 (fact `cplx-npm`), vulture 2.16
+and deptry 0.25.1 (fact `cplx-pypi`), PMD 7.30.0, staticcheck 2026.2.2, deadcode 0.54.0, ESLint
+10.17.0 and Ruff 0.17.8.
 
 ## Mistakes
 
@@ -186,7 +187,7 @@ Vendor and independent figures disagree, so quote neither as settled:
 | `cplx-ruff-off` | Ruff's default list has no `C901`, `PLR09`, `ERA` or `TD` rule; read here with 0.17.8 | [Default rules](https://docs.astral.sh/ruff/default-rules/) | "Ruff enables the following rules by default" | 2026-12-26 | 2027-03-26 |
 | `cplx-eslint-max` | ESLint's defaults | [complexity](https://eslint.org/docs/latest/rules/complexity), [max-lines-per-function](https://eslint.org/docs/latest/rules/max-lines-per-function) | "(default is 20)" and "(default 50) enforces a maximum number of lines" | 2026-12-26 | 2027-06-26 |
 | `cplx-unicorn-todo` | The rule skips dates unless told otherwise | [Rule](https://raw.githubusercontent.com/sindresorhus/eslint-plugin-unicorn/main/docs/rules/expiring-todo-comments.md) | "Date expiry checks are disabled by default." | 2026-12-26 | 2027-06-26 |
-| `cplx-npm` | jscpd 5.4.4 (2026-12-17); knip 6.58.0 (2026-12-23) | [jscpd](https://registry.npmjs.org/jscpd/latest), [knip](https://registry.npmjs.org/knip/latest) | "\"version\":\"5.4.4\"" and "\"version\":\"6.58.0\"" | 2026-12-26 | 2027-03-26 |
+| `cplx-npm` | jscpd 5.5.0 (2026-12-28); knip 6.59.0 (2026-12-27) | [jscpd](https://registry.npmjs.org/jscpd/latest), [knip](https://registry.npmjs.org/knip/latest) | "\"version\":\"5.5.0\"" and "\"version\":\"6.59.0\"" | 2026-12-29 | 2027-03-29 |
 | `cplx-pypi` | vulture 2.16 (2026-03-25); deptry 0.25.1 (2026-03-18) | [vulture](https://pypi.org/pypi/vulture/json), [deptry](https://pypi.org/pypi/deptry/json) | "\"version\":\"2.16\"" and "\"version\":\"0.25.1\"" | 2026-12-26 | 2027-03-26 |
 
 ## Sources

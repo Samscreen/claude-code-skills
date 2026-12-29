@@ -189,7 +189,7 @@ Checked 2026-12-26.
 | `ds-agent` | Text tools against a retriever | [Li et al., 2026](https://arxiv.org/pdf/2605.05242) | "improves accuracy from 69.0% to 80.0% (+11.0 points)" | 2026-12-26 | 2027-06-26 |
 | `ds-grep` | Matching against vectors | [Sen et al., 2026](https://arxiv.org/abs/2605.15184) | "grep generally yields higher accuracy than vector retrieval" | 2026-12-26 | 2027-06-26 |
 | `ds-rrf` | The constant 60 | [Cormack et al., 2009](https://cormack.uwaterloo.ca/cormacksigir09-rrf.pdf) | "k = 60 was near-optimal, but that the choice was not critical" | 2026-12-26 | 2027-12-26 |
-| `ds-reranker` | A reranker that lowered a score | [Qwen](https://huggingface.co/Qwen/Qwen3-Reranker-0.6B/raw/main/README.md) | "Qwen3-Embedding-0.6B** \| 0.6B \| 61.82" and "BGE-reranker-v2-m3 \| 0.6B \| 57.03" | 2026-12-26 | 2027-06-26 |
+| `ds-reranker` | A reranker that lowered a score | [Qwen](https://huggingface.co/Qwen/Qwen3-Reranker-0.6B/raw/main/README.md) | "Qwen3-Embedding-0.6B … 61.82" and "BGE-reranker-v2-m3 … 57.03" | 2026-12-29 | 2027-06-29 |
 | `ds-vec` | Not stable yet | [sqlite-vec](https://raw.githubusercontent.com/asg017/sqlite-vec/main/README.md) | "is a pre-v1, so expect breaking changes!" | 2026-12-26 | 2027-06-26 |
 | `ds-pypdf` | pypdf 7.4.2, 2026-12-19 | [PyPI](https://pypi.org/pypi/pypdf/json) | "BSD-3-Clause" | 2026-12-26 | 2027-06-26 |
 | `ds-docling` | Docling 2.159.2, 2026-12-23 | [PyPI](https://pypi.org/pypi/docling/json) | "license":"MIT" | 2026-12-26 | 2027-06-26 |
