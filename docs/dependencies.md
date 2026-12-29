@@ -17,7 +17,7 @@ freshness run and the release workflow both run it.
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
 | `standards` | 0.1.97 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.53.1 |
-| `engineering` | 0.1.97 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-28 |
+| `engineering` | 0.1.97 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-29 |
 | `engineering` | 0.1.97 | Apache-2.0 | `architecture` | reviewed 2026-12-28 |
 | `engineering` | 0.1.97 | Apache-2.0 | `business-apps` | reviewed 2026-12-28 |
 | `engineering` | 0.1.97 | Apache-2.0 | `coding` | reviewed 2026-12-28 |
@@ -27,6 +27,7 @@ freshness run and the release workflow both run it.
 | `engineering` | 0.1.97 | Apache-2.0 | `house-style` | reviewed 2026-12-28 |
 | `engineering` | 0.1.97 | Apache-2.0 | `human-factors` | reviewed 2026-12-28 |
 | `engineering` | 0.1.97 | Apache-2.0 | `manufacturing` | reviewed 2026-12-28 |
+| `engineering` | 0.1.97 | Apache-2.0 | `mechanical-and-electrical-engineering` | reviewed 2026-12-29 |
 | `engineering` | 0.1.97 | Apache-2.0 | `operations` | reviewed 2026-12-28 |
 | `engineering` | 0.1.97 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-28 |
 | `engineering` | 0.1.97 | Apache-2.0 | `research-and-decisions` | reviewed 2026-12-28 |
@@ -41,8 +42,8 @@ freshness run and the release workflow both run it.
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 624 |
-| JSON | 247 |
+| Markdown | 629 |
+| JSON | 251 |
 | Python | 80 |
 | YAML | 26 |
 | Shell | 4 |
@@ -929,6 +930,29 @@ again.
 | `manufacturing` | www.uni-bell.org | 1 |
 | `manufacturing` | www.voestalpine.com | 1 |
 | `manufacturing` | www1.eere.energy.gov | 1 |
+| `mechanical-and-electrical-engineering` | www.osha.gov | 14 |
+| `mechanical-and-electrical-engineering` | www.energy.gov | 9 |
+| `mechanical-and-electrical-engineering` | www.clippard.com | 8 |
+| `mechanical-and-electrical-engineering` | cdn.automationdirect.com | 6 |
+| `mechanical-and-electrical-engineering` | infosys.beckhoff.com | 6 |
+| `mechanical-and-electrical-engineering` | www.ecmweb.com | 5 |
+| `mechanical-and-electrical-engineering` | arxiv.org | 4 |
+| `mechanical-and-electrical-engineering` | www.powermotiontech.com | 4 |
+| `mechanical-and-electrical-engineering` | www.sick.com | 4 |
+| `mechanical-and-electrical-engineering` | download.schneider-electric.com | 3 |
+| `mechanical-and-electrical-engineering` | library.e.abb.com | 3 |
+| `mechanical-and-electrical-engineering` | media.fluke.com | 3 |
+| `mechanical-and-electrical-engineering` | www.fluke.com | 3 |
+| `mechanical-and-electrical-engineering` | www.norgren.com | 3 |
+| `mechanical-and-electrical-engineering` | cache.industry.siemens.com | 2 |
+| `mechanical-and-electrical-engineering` | webstore.iec.ch | 2 |
+| `mechanical-and-electrical-engineering` | download.autodesk.com | 1 |
+| `mechanical-and-electrical-engineering` | hsrm.umn.edu | 1 |
+| `mechanical-and-electrical-engineering` | myelectrical.com | 1 |
+| `mechanical-and-electrical-engineering` | product-help.se.com | 1 |
+| `mechanical-and-electrical-engineering` | www.hse.gov.uk | 1 |
+| `mechanical-and-electrical-engineering` | www.rosscontrols.com | 1 |
+| `mechanical-and-electrical-engineering` | www.ul.com | 1 |
 | `operations` | learn.microsoft.com | 140 |
 | `operations` | www.law.cornell.edu | 19 |
 | `operations` | kubernetes.io | 16 |

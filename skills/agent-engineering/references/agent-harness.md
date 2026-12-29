@@ -76,6 +76,11 @@ def delete_records(state: dict) -> dict:
   107,000 simulated agent merges, 27.67% (fact `agentic-flict`).
 - **So give each agent its own files,** declared before they start, merge one at a time, and run
   the full tests after each merge.
+- **Give each one a folder nobody else writes in, and a second copy of its work after every
+  commit:** a push, or `git bundle create` to another folder. We once let several helpers share one.
+  One of them cleaned up "everything but mine" and deleted work the others had committed and not
+  pushed. The fixes had to be written again.
+- **A cleanup names what it deletes.** Never "all but" a list, since the list goes out of date.
 
 ## Mistakes
 
@@ -87,6 +92,8 @@ def delete_records(state: dict) -> dict:
 - **`InMemorySaver` in production,** or a new `thread_id` on each call, so nothing resumes.
 - **A prompt telling the model to "ask before deleting"** instead of an interrupt or hook.
 - **Parallel agents editing the same files** in separate worktrees, expecting no conflicts.
+- **Commits that live only in a scratch folder.** A commit isn't a backup until a second copy
+  exists.
 - **An unpinned framework.** The OpenAI Agents SDK is still at 0.x, where a minor release can
   break code.
 

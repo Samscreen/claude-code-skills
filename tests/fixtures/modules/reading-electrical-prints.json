@@ -1,0 +1,54 @@
+[
+  {
+    "query": "Here's the ladder diagram for our press. What does pressing the emergency stop actually cut?",
+    "should_trigger": true
+  },
+  {
+    "query": "The print says CR4 has 'NO 206, 209' beside the coil. What does that mean?",
+    "should_trigger": true
+  },
+  {
+    "query": "What's the difference between a wiring diagram, a schematic and a one-line?",
+    "should_trigger": true
+  },
+  {
+    "query": "On this relay the terminals are marked 13-14 and 21-22. Which is normally closed?",
+    "should_trigger": true
+  },
+  {
+    "query": "I attached a PDF of a machine's electrical drawings. Can you list every wire that goes to drive 2?",
+    "should_trigger": true
+  },
+  {
+    "query": "Why is this door switch drawn closed when it's a normally open contact?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I read a German-made machine's schematic when I only know US ladder prints?",
+    "should_trigger": true
+  },
+  {
+    "query": "The safety relay won't reset after an E-stop. Where on the print do I look?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I read the GD&T frame and hole callouts on this machined part drawing?",
+    "should_trigger": false,
+    "note": "engineering-drawings"
+  },
+  {
+    "query": "What does this valve symbol with three boxes and two solenoids mean on the hydraulic drawing?",
+    "should_trigger": false,
+    "note": "reading-fluid-schematics"
+  },
+  {
+    "query": "Draw an architecture diagram of our web app's services.",
+    "should_trigger": false,
+    "note": "diagrams-and-structure"
+  },
+  {
+    "query": "I have 24 volts at the fuse and nothing at the coil. Where do I measure next?",
+    "should_trigger": false,
+    "note": "tracing-a-machine-fault"
+  }
+]

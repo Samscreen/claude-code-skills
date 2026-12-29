@@ -25,7 +25,7 @@ on any repository's path.
 
 ## Where things stand
 
-As of 2026-12-28, all 20 skills have shipped, and three kinds of work are left.
+As of 2026-12-29, all 21 skills have shipped, and three kinds of work are left.
 
 **6 new modules, and additions to 8 shipped ones.** Each waits for the owner to run its research
 prompt. A session then checks each claim at its source and builds the module. In the order
@@ -108,6 +108,7 @@ research. These rules are that structure.
 | `human-factors` | `engineering` | Designing or changing what people do: the habits that look wasteful and serve a purpose. It never bends a factual finding | shipped |
 | `research-and-decisions` | `engineering` | Planning research, checking a report or a claim at its source, starting on a new subject, and choosing between options | shipped |
 | `manufacturing` | `engineering` | Metal fabrication and manufacturing terms and practice: the standard terms with their metric and foreign names, drawings, CAD to cut, plate selection, cutting, forming, welding, bolts and finishes, wear surfacing, screen media, shop quality, starting settings for welding and machining, stock, quoting and selling, shop safety, work instructions, and buying, guarding and keeping up shop machines | shipped |
+| `mechanical-and-electrical-engineering` | `engineering` | How machines are drawn, wired, controlled and found faulty: electrical prints, fluid power, gas and air drawings, PLCs, drives and machine networks, and tracing a fault | shipped |
 | `linux-gaming` | `personal` | Windows games on Linux: Proton, Steam, Bazzite and handheld PCs | shipped |
 | `optical-discs` | `personal` | Optical drives and their firmware, ripping audio CDs, and copying, writing and keeping DVD, Blu-ray and data discs | shipped |
 
@@ -352,6 +353,10 @@ Grouped by subject; the Skill column is each module's one home.
 | `shop-safety-program` | `manufacturing` | Safety beyond the machine: cranes, slings and forklifts, hot work and fire, chemicals, electricity, air, and OSHA records | shipped | standard | R82 |
 | `everyday-process-settings` | `manufacturing` | Starting settings for MIG on carbon steel and stainless, laser, waterjet, drilling, milling and turning, and the test piece that proves them | shipped | standard | R83 |
 | `quoting-and-selling` | `manufacturing` | Building a price, what a quote must say, tariffs, export control and sales tax, freight and packing | shipped | standard | R84 |
+| `reading-electrical-prints` | `mechanical-and-electrical-engineering` | Ladder diagrams, schematics, one-lines and wiring diagrams, tags and cross-references, US and IEC styles, emergency-stop circuits, and how an AI tool reads a print without inventing wires | shipped | on request | owner |
+| `reading-fluid-schematics` | `mechanical-and-electrical-engineering` | Air, hydraulic, gas and coolant drawings: valve boxes and ports, cylinders, check valves and accumulators, P&IDs, and what stays under pressure | shipped | on request | owner |
+| `plc-and-machine-networks` | `mechanical-and-electrical-engineering` | Wires to PLC addresses, ladder contacts, sinking and sourcing, forces and saved programs, safe torque off, emergency stops, and EtherCAT faults | shipped | on request | owner |
+| `tracing-a-machine-fault` | `mechanical-and-electrical-engineering` | Who may test, proving a circuit dead, splitting a circuit in half, what a reading means, stray voltage, tripped breakers, and marking up a print | shipped | on request | owner |
 | `linux` | `operations` | Administration and troubleshooting across distributions | shipped | standard | R15 |
 | `networking-security` | `operations` | Firewalls, segmentation, IDS, VPN, Wi-Fi, DNS | shipped | standard | R15 |
 | `docker-containers` | `operations` | Dockerfiles, Compose, hardening, registries | shipped | standard | R15 |
