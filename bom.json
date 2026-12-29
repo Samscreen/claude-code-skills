@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:2d7cb36e-26e5-5f42-824a-ecb45fbe389c",
+  "serialNumber": "urn:uuid:e7cb7b87-b6d0-5d55-ad46-a1629b1cd685",
   "version": 1,
   "metadata": {
     "tools": {
@@ -33,11 +33,11 @@
       "properties": [
         {
           "name": "claude-code-skills:language",
-          "value": "Markdown: 666 file(s)"
+          "value": "Markdown: 667 file(s)"
         },
         {
           "name": "claude-code-skills:language",
-          "value": "JSON: 286 file(s)"
+          "value": "JSON: 287 file(s)"
         },
         {
           "name": "claude-code-skills:language",
