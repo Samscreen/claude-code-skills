@@ -53,10 +53,10 @@ module chooses plate grades, `welding-procedures` writes the hook strip's weld p
    stainless (fact `punch-stainless-hole`). The bar: twice the thickness (fact `punch-spacing`), or
    what the perforator agrees. State the crown at the centerline or its default (fact
    `screen-ipa-crown`). A plasma hole is wider on the torch side: say which face goes up.
-7. **Draw a tensioned section to its deck.** Side-tension sections are ordered over the outside
-   of the hooks, end-tension over the inside. Side-tension hooks open at about 45°, end-tension
-   hooks have parallel legs or a 180° U. Get the machine's make, model, deck and rail style. Leave
-   the maker's side clearance.
+7. **Draw a tensioned section to its deck.** Say if each size is inside or outside the
+   hooks, and ask the maker: some go by tension, others by the media's stretch.
+   Side-tension hooks open at about 45°, end-tension hooks have parallel legs or a 180° U. Get the
+   make, model, deck, rail style and side clearance.
 8. **Make the hook to suit the media, and never arc-weld across tensioned high-carbon wire.** Cloth
    takes a folded sheet shroud spot-welded at its edge (facts `screen-hook-type-a`,
    `screen-shroud-wire`), and fine wire a double fold that can't cut it. Makers anneal or

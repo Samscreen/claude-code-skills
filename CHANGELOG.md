@@ -6,6 +6,11 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- `manufacturing`: `screen-media` no longer says every side-tension screen is ordered over the outside of its hooks and every
+  end-tension one over the inside. Makers differ, so the size says which, and the maker is asked.
+
 ## [0.1.101] - 2026-12-29
 
 ### Added
