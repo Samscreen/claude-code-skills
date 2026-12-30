@@ -13,12 +13,19 @@ Notable changes to this repository. The format follows
 - `product-design-and-process-choice`, in `mechanical-and-electrical-engineering`: a customer's words into requirements, picking a
   concept, design reviews, and cast, forged, molded, machined or printed by quantity, with what each process can and can't work in.
 
+- `trusses-frames-and-structures`, `stress-and-deflection` and `platforms-racks-and-lifting-frames`, in
+  `mechanical-and-electrical-engineering`: what carries the load, what stops it falling sideways, beams that roll over, the stress inside
+  a part, and the built things a rule governs, such as storage platforms, racks, rails, anchors and lifting beams. Each says when a
+  licensed engineer must sign.
+
 ### Fixed
 
 - `fatigue-and-fracture`: the NASA inspection standard is edition C, which replaced B in 2023, and its smallest crack is what fluorescent
   particles find on flat test pieces, so a rough weld hides bigger ones.
 - `tracing-a-machine-fault`: four of its facts have open sources now, in place of a meter maker's site whose terms bar automated reading. Two
   more are gone, and their rules rest on arithmetic and stated judgment.
+- `everyday-process-settings` and `welding-procedures`: three facts moved to federal sources from sites that bar AI readers. The 48-hour wait
+  before inspecting A514 welds now rests on NASA's 2026 welding rules.
 
 ## [0.1.103] - 2026-12-30
 

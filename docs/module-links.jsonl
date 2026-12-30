@@ -161,6 +161,7 @@
 {"from": "buying-machines", "to": "engineering-economics", "weight": 2, "why": "whether the machine pays, and over how long"}
 {"from": "buying-machines", "to": "machine-safety", "weight": 2, "why": "guards and lockout settled before the machine runs"}
 {"from": "buying-machines", "to": "machine-upkeep", "weight": 1, "why": "spares and service after the machine arrives"}
+{"from": "buying-machines", "to": "platforms-racks-and-lifting-frames", "weight": 1, "why": "platforms and stands a new machine needs"}
 {"from": "buying-machines", "to": "quoting-and-selling", "weight": 1, "why": "tariffs and sales terms on a purchased machine"}
 {"from": "buying-machines", "to": "shop-quality", "weight": 1, "why": "proving a process capable at acceptance"}
 {"from": "c-build", "to": "c-coding", "weight": 2, "why": "warnings, sanitizers and the C mistakes they catch"}
@@ -886,6 +887,12 @@
 {"from": "plate-rolling", "to": "plate-and-sheet-forming", "weight": 1, "why": "press brake bends, and springback by grade"}
 {"from": "plate-rolling", "to": "plate-cutting-and-machining", "weight": 1, "why": "the blank and its edges before rolling"}
 {"from": "plate-rolling", "to": "welding-procedures", "weight": 1, "why": "seam welds on a rolled shell"}
+{"from": "platforms-racks-and-lifting-frames", "to": "trusses-frames-and-structures", "weight": 3, "why": "member forces, sway and beams that roll over"}
+{"from": "platforms-racks-and-lifting-frames", "to": "shop-safety-program", "weight": 2, "why": "rail, ladder and lifter law, and the forms"}
+{"from": "platforms-racks-and-lifting-frames", "to": "statics-and-strength", "weight": 2, "why": "loads, columns and bolts underneath"}
+{"from": "platforms-racks-and-lifting-frames", "to": "stress-and-deflection", "weight": 2, "why": "sag and stress in one member"}
+{"from": "platforms-racks-and-lifting-frames", "to": "quoting-and-selling", "weight": 1, "why": "tie-down counts on a loaded truck"}
+{"from": "platforms-racks-and-lifting-frames", "to": "welding-procedures", "weight": 1, "why": "welds that hold people or loads up"}
 {"from": "plc-and-machine-networks", "to": "reading-electrical-prints", "weight": 3, "why": "tags, contacts at rest and wires to an address"}
 {"from": "plc-and-machine-networks", "to": "shop-floor-network", "weight": 1, "why": "the office side of a machine's network"}
 {"from": "polymers-and-rubber", "to": "general-chemistry", "weight": 3, "why": "moles and reactions behind mix ratios and curing"}
@@ -1114,6 +1121,10 @@
 {"from": "stock-and-material-planning", "to": "optimization-and-scheduling", "weight": 1, "why": "planning material by solver"}
 {"from": "stock-and-material-planning", "to": "shop-quality", "weight": 1, "why": "which jobs need a traced heat number"}
 {"from": "stock-and-material-planning", "to": "structural-and-wear-plate", "weight": 1, "why": "swapping one plate grade for another"}
+{"from": "stress-and-deflection", "to": "statics-and-strength", "weight": 3, "why": "simple stress, sections and factors"}
+{"from": "stress-and-deflection", "to": "fatigue-and-fracture", "weight": 2, "why": "when the load repeats"}
+{"from": "stress-and-deflection", "to": "finite-elements", "weight": 2, "why": "when no formula fits the shape"}
+{"from": "stress-and-deflection", "to": "engineering-materials", "weight": 1, "why": "which strength to use"}
 {"from": "structural-and-wear-plate", "to": "engineering-materials", "weight": 1, "why": "why quenched plate is hard and heat softens it"}
 {"from": "systems-and-energy", "to": "heat-transfer", "weight": 3, "why": "coefficients for heat gained and lost"}
 {"from": "systems-and-energy", "to": "thermodynamics-and-fluids", "weight": 3, "why": "energy balance and efficiency limits for each device"}
@@ -1173,6 +1184,9 @@
 {"from": "transforms-and-partial-differential-equations", "to": "calculus-and-linear-algebra", "weight": 3, "why": "integrals, series and complex numbers"}
 {"from": "transforms-and-partial-differential-equations", "to": "differential-equations", "weight": 2, "why": "numerical solvers when no formula fits"}
 {"from": "triathlon", "to": "checking-and-deciding", "weight": 1, "why": "weighing a training claim or a weak study"}
+{"from": "trusses-frames-and-structures", "to": "statics-and-strength", "weight": 3, "why": "loads, reactions and bending"}
+{"from": "trusses-frames-and-structures", "to": "stress-and-deflection", "weight": 2, "why": "stress and sag in one member"}
+{"from": "trusses-frames-and-structures", "to": "shop-safety-program", "weight": 1, "why": "what the law asks of a shop-made lifter"}
 {"from": "type-and-fonts", "to": "visual-theme", "weight": 2, "why": "text sizes and fonts named as tokens"}
 {"from": "type-and-fonts", "to": "wall-displays", "weight": 1, "why": "text size by reading distance"}
 {"from": "uptime-and-downtime", "to": "time-study", "weight": 2, "why": "the ideal cycle time that OEE rests on"}

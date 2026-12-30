@@ -54,7 +54,7 @@ hole limits, `plate-cutting-and-machining`; hot-work steel and thick plate,
      size, travel last.
 8. **Read the fault.** Porosity: gas flow, leaks, drafts, dirt, stickout. Lack of fusion: arc on the
    puddle's leading edge, more wire speed or volts. Undercut: less current and voltage, slower
-   travel (fact `eps-bernard`, for all three). Burn-through: the reverse of lack of fusion, with
+   travel (fact `eps-navy-faults`, for all three). Burn-through: the reverse of lack of fusion, with
    faster travel.
 9. **Change the setup, not only the number, for other metals.**
    - **Stainless:** matching wire. Short-circuit takes a mostly helium gas: at 16 gauge, .035 at 180
@@ -157,11 +157,11 @@ leg they name.
 | `eps-lincoln-more` | Spray needs 82% argon or more; pages 9 and 28 | [Same guide](https://static.gasandsupply.com/docs/LIN_c4200.pdf) | Checked by hand, 2026-12-28: “Restricted to the flat and horizontal welding positions” and “nominally set at 35 - 50 cfh” | 2026-12-28 | 2027-12-28 |
 | `eps-stainless` | Pages 71 to 74; 90 helium, 7.5 argon, 2.5 CO2 | [Same guide](https://static.gasandsupply.com/docs/LIN_c4200.pdf) | Checked by hand, 2026-12-28: tables, not prose | 2026-12-28 | 2027-12-28 |
 | `eps-miller-amps` | Rule of thumb | [Miller](https://www.millerwelds.com/en-us/resources/knowledge-hub/mig-welding/how-to/mig-welding-setting-the-correct-parameters) | "each .001 inch of material thickness requires 1 amp of output" | 2026-12-28 | 2027-12-28 |
-| `eps-not-prequal` | D1.3 does prequalify it, to 3/16 in | [The Fabricator](https://www.thefabricator.com/thewelder/article/arcwelding/short-circuit-mig-prequalification-in-aws-welding-codes) | Checked by hand, 2026-12-28: “GMAW-S is not a prequalified process per AWS D1.1” | 2026-12-28 | 2027-12-28 |
+| `eps-not-prequal` | Short-circuit under D1.1 | [FHWA manual](https://www.fhwa.dot.gov/bridge/steel/pubs/hif19088.pdf) | Checked by hand, 2026-12-30: “Allowed but not prequalified” | 2026-12-30 | 2027-12-30 |
 | `eps-fcaw` | UltraCore 71A85, 75 to 85% argon, DC+ | [Lincoln](https://ch-delivery.lincolnelectric.com/api/public/content/bccbb0275c274b939093bd89ddb193f5) | Checked by hand, 2026-12-28: “22-27” volts at “(250)” in/min | 2026-12-28 | 2027-12-28 |
 | `eps-root` | How a fillet's etched slice is judged | [OpenWA](https://openwa.pressbooks.pub/welding1/chapter/wa17-3/) | "Fillet welds shall have fusion to the root of the joint" | 2026-12-28 | 2027-12-28 |
 | `eps-break` | Break and etch show different things | [ESAB](https://esab.com/us/nam_en/esab-university/blogs/introduction-to-destructive-weld-testing/) | Checked by hand, 2026-12-28: “rather than a cross-sectional snapshot, like the macro etch test” | 2026-12-28 | 2027-12-28 |
-| `eps-bernard` | Porosity, fusion and undercut | [Bernard](https://www.bernardtregaskiss.com/the-basics-mig-troubleshooting/) | "first check the regulator or flow meter" and "reduce the welding current, decrease the welding arc voltage" | 2026-12-28 | 2027-12-28 |
+| `eps-navy-faults` | Porosity, fusion and undercut | [NAVEDTRA 14250A, 10-142 to 10-144](https://media.defense.gov/2014/Jun/20/2002655936/-1/-1/1/140620-N-ZZ182-6576.pdf) | "Letting the weld metal get ahead of the arc" | 2026-12-30 | 2028-12-30 |
 | `eps-zinc` | Galvanized preparation | [AGA](https://galvanizeit.org/knowledgebase/article/can-you-weld-galvanized-steel) | "removed at least 1-4 inches from either side of the intended weld" | 2026-12-28 | 2027-12-28 |
 | `eps-aluminum` | .030 in wire misfeeds when pushed | [Miller](https://www.millerwelds.com/en-US/resources/knowledge-hub/aluminum-welding/mig/mig-welding-aluminum-important-questions-and-best-practices) | "It requires u-groove drive rolls" | 2026-12-28 | 2027-12-28 |
 | `eps-osg` | EX-GOLD cobalt drills, page 352 | [OSG](https://osgtool.com/content/literature/8002024CA/Tech%20pg.%20List%20(s)-%201000_%201500.pdf) | Checked by hand, 2026-12-28: “Recommended feeds and speeds are starting points only.” | 2026-12-28 | 2027-12-28 |
@@ -180,8 +180,9 @@ leg they name.
 
 | Source | Used for | License |
 |---|---|---|
-| Lincoln, Miller, Bernard, ESAB, Hobart (QCL-6) | Welding | All rights reserved: figures and short quotes |
+| Lincoln, Miller, ESAB, Hobart (QCL-6) | Welding | All rights reserved: figures and short quotes |
 | OpenWA Introduction to Welding | Fillet test | CC BY 4.0 |
 | OSG, Harvey Tool, Kyocera, Lenox, SSAB, Seco, BSSA | Cutting | All rights reserved: figures and short quotes |
-| US Army TC 9-524 | HSS turning | Public domain |
-| Bystronic, SendCutSend, OMAX, AGA, The Fabricator | Laser, waterjet, zinc, D1.1 | Their own terms: short quotes |
+| US Army TC 9-524, NAVEDTRA 14250A | HSS turning, weld faults | Public domain |
+| Bystronic, SendCutSend, OMAX, AGA | Laser, waterjet, zinc | Their own terms: short quotes |
+| FHWA bridge welding manual | D1.1 | US government work |

@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:82b4ce7b-00b9-5b56-b722-644a64e0bbf2",
+  "serialNumber": "urn:uuid:558d478c-2fb1-5bd0-977a-abf1e38a3c8d",
   "version": 1,
   "metadata": {
     "tools": {
@@ -33,11 +33,11 @@
       "properties": [
         {
           "name": "claude-code-skills:language",
-          "value": "Markdown: 739 file(s)"
+          "value": "Markdown: 742 file(s)"
         },
         {
           "name": "claude-code-skills:language",
-          "value": "JSON: 329 file(s)"
+          "value": "JSON: 332 file(s)"
         },
         {
           "name": "claude-code-skills:language",
@@ -4131,6 +4131,10 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "www.nasa.gov: 6 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "www.wilatooling.com: 6 fact(s)"
             },
             {
@@ -4148,10 +4152,6 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "www.imoa.info: 5 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "www.nasa.gov: 5 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -4475,11 +4475,11 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "law.resource.org: 1 fact(s)"
+              "value": "library.ctr.utexas.edu: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "library.ctr.utexas.edu: 1 fact(s)"
+              "value": "media.defense.gov: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -4615,10 +4615,6 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "www.bernardtregaskiss.com: 1 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
               "value": "www.bis.gov: 1 fact(s)"
             },
             {
@@ -4692,6 +4688,10 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "www.faa.gov: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.fhwa.dot.gov: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -4819,10 +4819,6 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "www.thefabricator.com: 1 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
               "value": "www.tjlituo.com: 1 fact(s)"
             },
             {
@@ -4868,11 +4864,11 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "www.osha.gov: 19 fact(s)"
+              "value": "ntrs.nasa.gov: 19 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "ntrs.nasa.gov: 17 fact(s)"
+              "value": "www.osha.gov: 19 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -4880,11 +4876,19 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "nvlpubs.nist.gov: 14 fact(s)"
+              "value": "nvlpubs.nist.gov: 15 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
               "value": "arxiv.org: 12 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.fhwa.dot.gov: 12 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "web.mit.edu: 11 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -4896,11 +4900,11 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "www.nasa.gov: 10 fact(s)"
+              "value": "www.law.cornell.edu: 10 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "web.mit.edu: 9 fact(s)"
+              "value": "www.nasa.gov: 10 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -4916,7 +4920,7 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "www.fhwa.dot.gov: 7 fact(s)"
+              "value": "ocw.mit.edu: 7 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -4925,10 +4929,6 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "infosys.beckhoff.com: 6 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "ocw.mit.edu: 6 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -5016,6 +5016,14 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "api.digital.wbdg.org: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "archive.nptel.ac.in: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "cache.industry.siemens.com: 2 fact(s)"
             },
             {
@@ -5044,6 +5052,10 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "intertechnology.com: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "journals.pan.pl: 2 fact(s)"
             },
             {
@@ -5065,6 +5077,10 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "rosap.ntl.bts.gov: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "steeltubeinstitute.org: 2 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -5092,6 +5108,10 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "www.jstage.jst.go.jp: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "www.mmpds.org: 2 fact(s)"
             },
             {
@@ -5112,6 +5132,10 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "www.volvotrucks.us: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "xnet.hypertherm.com: 2 fact(s)"
             },
             {
@@ -5128,11 +5152,11 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "archive.nptel.ac.in: 1 fact(s)"
+              "value": "arlweb.msha.gov: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "arlweb.msha.gov: 1 fact(s)"
+              "value": "assets.enercalc.com: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -5149,6 +5173,10 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "coolprop.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "courses.washington.edu: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -5217,6 +5245,10 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "hsrm.umn.edu: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "icc-es.org: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -5380,6 +5412,14 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "wisconsindot.gov: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.ae.msstate.edu: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "www.aluminum.org: 1 fact(s)"
             },
             {
@@ -5397,6 +5437,10 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "www.cummins.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.dir.ca.gov: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -5456,14 +5500,6 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "www.jstage.jst.go.jp: 1 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "www.law.cornell.edu: 1 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
               "value": "www.legislation.gov.uk: 1 fact(s)"
             },
             {
@@ -5477,6 +5513,10 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "www.me.psu.edu: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.michigan.gov: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -5505,6 +5545,10 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "www.ni.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.ntsb.gov: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -5565,6 +5609,10 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "www.weather.gov: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.worksafe.vic.gov.au: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",

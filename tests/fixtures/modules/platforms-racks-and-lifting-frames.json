@@ -1,0 +1,54 @@
+[
+  {
+    "query": "How much load is on each post of a 16 by 20 foot storage platform, and what else do I need to check?",
+    "should_trigger": true
+  },
+  {
+    "query": "We took the bottom beam out of a pallet rack bay to fit taller skids, is that a problem?",
+    "should_trigger": true
+  },
+  {
+    "query": "What's the pull on a steel cable strung between two columns with 200 lb hung in the middle?",
+    "should_trigger": true
+  },
+  {
+    "query": "Carport keeps pulling its anchors in storms, how much uplift should I design each post for?",
+    "should_trigger": true
+  },
+  {
+    "query": "Need to size a spreader bar for a 9,000 lb lift with two eyes, what loads does the bar see?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can I hang a 2 ton trolley hoist from this W8 beam we have lying around?",
+    "should_trigger": true
+  },
+  {
+    "query": "How many chains do I need on a 20,000 lb machine on my trailer, and does each one count in full?",
+    "should_trigger": true
+  },
+  {
+    "query": "Guardrail post bolts into the slab two inches from the edge, will it take 200 lb?",
+    "should_trigger": true
+  },
+  {
+    "query": "How often must an overhead crane be inspected?",
+    "should_trigger": false,
+    "note": "`shop-safety-program`"
+  },
+  {
+    "query": "The channel leg twists when I hang the load on its web",
+    "should_trigger": false,
+    "note": "`stress-and-deflection`"
+  },
+  {
+    "query": "What sling angle cuts a sling's capacity in half?",
+    "should_trigger": false,
+    "note": "`statics-and-strength`"
+  },
+  {
+    "query": "What does freight on a flatbed cost to quote?",
+    "should_trigger": false,
+    "note": "`quoting-and-selling`"
+  }
+]

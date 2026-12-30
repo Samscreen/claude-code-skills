@@ -64,8 +64,8 @@ shop. Which grade to buy is the `structural-and-wear-plate` module; cutting and 
 10. **Remove zinc from the joint or extract the fume** (fact `zinc-indoors`).
 11. **Accept welds by the named code's visual table, after cracks have had time.** Read the
     table of the edition and amendment the drawing names. On AR and quenched-and-tempered
-    plate, accept no sooner than 48 hours after welding. D1.1 has asked that of A514 (fact
-    `weld-d11-a514-48h`), and SSAB looks at 16 to 48 (fact `weld-crack-delay`). Record the time.
+    plate, accept no sooner than 48 hours after welding. NASA asks that of A514 (fact
+    `weld-a514-48h`), and SSAB looks at 16 to 48 (fact `weld-crack-delay`). Record the time.
 
 ## Mistakes
 
@@ -136,7 +136,7 @@ Severity uses the standard's status words.
 | `weld-ar400f-preheat` | SSAB AR400F: 60 °F (15 °C) to 3/4 in, 210 °F (100 °C) to 1.25 in, 300 °F (150 °C) to 2 in; filler at most 5 ml/100 g hydrogen | [SSAB](https://www.ssab.com/en-us/brands-and-products/commercial-steel/abrasion-resistant-steels/400f) | "using a maximum hydrogen potential of 5 ml/100g" | 2026-12-07 | 2027-12-07 |
 | `weld-ar235-preheat` | SSAB AR235: 300 °F (150 °C) to 1/2 in, 400 °F (205 °C) over that to 1 in; carbon to 0.40 % | [SSAB](https://www.ssab.com/en-us/brands-and-products/commercial-steel/abrasion-resistant-steels/235) | "400 [205]" | 2026-12-28 | 2027-12-28 |
 | `weld-cet-range` | The CET preheat method is stated for 0.05 to 0.32 % carbon | [Dillinger](https://service.dillinger.de/d/en/e-service/tools/welding/help/embed_index.shtml) | "0.05 - 0.32" | 2026-12-28 | 2027-12-28 |
-| `weld-d11-a514-48h` | D1.1:2000 accepted A514 welds no sooner than 48 hours after welding; the 2025 text wasn't read | [AWS D1.1:2000, 6.11](https://law.resource.org/pub/us/cfr/ibr/003/aws.d1.1.2000.pdf) | "not less than 48 hours after completion of the welds" | 2026-12-28 | 2027-12-28 |
+| `weld-a514-48h` | NASA inspects A514 and A517 welds no sooner than 48 hours after welding | [NASA PRC-0005 Rev. I, 6.4](https://www.nasa.gov/wp-content/uploads/2026/11/prc-0005-rev-i.pdf) | "shall not occur less than 48 hours after welding" | 2026-12-30 | 2027-12-30 |
 | `weld-hardox-interpass` | Maximum interpass for Hardox 400 to 600 plate is 225 °C (437 °F) | [SSAB](https://www.ssab.com/en/support/how-to-process/how-to-weld/preheating-and-interpass-temperature/recommended-interpass-preheating-temperature) | "225 °C (437 °F)" | 2026-12-07 | 2027-12-07 |
 | `weld-hardox-heat-input-band` | Hardox preheats hold at 1.7 kJ/mm (43.2 kJ/in) or more; add 25 °C (45 °F) at 1.0-1.69 kJ/mm; below that, WeldCalc | [SSAB, Welding of Hardox](https://www.ssab.com/-/media/files/en/hardox/welding-of-hardox-wear-plate-103env4-2026.pdf) | "Tables 4a and 4b are applicable for heat inputs of 1.7 kJ/mm" | 2026-12-07 | 2027-12-07 |
 | `weld-ssab-k` | Process factor k: GMAW 0.8, SMAW 0.8, SAW 1.0, GTAW 0.6 | [SSAB, Welding of Hardox](https://www.ssab.com/-/media/files/en/hardox/welding-of-hardox-wear-plate-103env4-2026.pdf) | "Thermal efficiency factors of different welding methods" | 2026-12-07 | 2027-12-07 |
@@ -159,4 +159,4 @@ stated in our own words with a link.
 | [AWS](https://www.aws.org/) D1.1 page; D1.1:2025 and D14.0:2024 previews | Editions, history, scope, table titles | Copyright AWS; short quotes, the rest in our own words |
 | [SIS](https://www.sis.se/) and [SNV](https://connect.snv.ch/) standard pages | ISO 3834-2, ISO 15614-1 status | Copyright; short quotes |
 | [SSAB](https://www.ssab.com/) pages, brochure and handbook; [Lincoln Electric](https://www.lincolnelectric.com/); [ArcelorMittal](https://amiresources.arcelormittal.com/); [DNV](https://rules.dnv.com/) | Preheat, heat input, filler, hydrogen, fatigue, weld ends | Each maker's copyright; short quotes, values stated with a link |
-| [OSHA regulations](https://www.osha.gov/laws-regs/regulations/standardnumber/1910) | Fume rules | US federal work, public domain |
+| [OSHA regulations](https://www.osha.gov/laws-regs/regulations/standardnumber/1910); NASA PRC-0005 | Fume rules; A514 wait | US federal work, public domain |
