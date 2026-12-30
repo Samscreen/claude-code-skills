@@ -1197,8 +1197,8 @@ again.
 | `manufacturing` | www.uni-bell.org | 1 |
 | `manufacturing` | www.voestalpine.com | 1 |
 | `manufacturing` | www1.eere.energy.gov | 1 |
+| `mechanical-and-electrical-engineering` | www.energy.gov | 33 |
 | `mechanical-and-electrical-engineering` | www.ecfr.gov | 31 |
-| `mechanical-and-electrical-engineering` | www.energy.gov | 31 |
 | `mechanical-and-electrical-engineering` | www.osha.gov | 19 |
 | `mechanical-and-electrical-engineering` | ntrs.nasa.gov | 17 |
 | `mechanical-and-electrical-engineering` | docs.scipy.org | 15 |
@@ -1228,9 +1228,7 @@ again.
 | `mechanical-and-electrical-engineering` | www.powermotiontech.com | 4 |
 | `mechanical-and-electrical-engineering` | www.sick.com | 4 |
 | `mechanical-and-electrical-engineering` | download.schneider-electric.com | 3 |
-| `mechanical-and-electrical-engineering` | media.fluke.com | 3 |
 | `mechanical-and-electrical-engineering` | www.bipm.org | 3 |
-| `mechanical-and-electrical-engineering` | www.fluke.com | 3 |
 | `mechanical-and-electrical-engineering` | www.grc.nasa.gov | 3 |
 | `mechanical-and-electrical-engineering` | www.imoa.info | 3 |
 | `mechanical-and-electrical-engineering` | www.jirka.org | 3 |
@@ -1241,6 +1239,7 @@ again.
 | `mechanical-and-electrical-engineering` | cache.industry.siemens.com | 2 |
 | `mechanical-and-electrical-engineering` | dlmf.nist.gov | 2 |
 | `mechanical-and-electrical-engineering` | docs.jax.dev | 2 |
+| `mechanical-and-electrical-engineering` | ecampusontario.pressbooks.pub | 2 |
 | `mechanical-and-electrical-engineering` | fbilabqsd.fbi.gov | 2 |
 | `mechanical-and-electrical-engineering` | galvanizeit.org | 2 |
 | `mechanical-and-electrical-engineering` | help.solidworks.com | 2 |

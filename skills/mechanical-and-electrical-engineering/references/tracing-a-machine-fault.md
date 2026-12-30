@@ -67,12 +67,12 @@ give the places to measure.
     pulse. On an ungrounded control circuit the first short to ground trips nothing, and a second
     can bypass a stop contact. Find a short dead, by disconnecting branches and measuring each,
     never by trying the breaker. Unplug drives and electronics before any insulation test.
-15. **A modern meter can show voltage on a dead wire** (fact `tf-ghost`), picked up from a live one
-    beside it. A low-impedance setting tells them apart, but don't use such an adapter on a
-    low-voltage control circuit (fact `tf-lowz`): it can load the circuit or switch an input on.
+15. **A modern meter can show voltage on a dead wire,** picked up from a live one beside it. A
+    low-impedance setting tells them apart (fact `tf-ghost`), but don't use it on a low-voltage
+    control circuit: it can load the circuit or switch an input on.
 16. **A non-contact tester is only a first look** (fact `tf-pen`).
-17. **A beep isn't a good contact.** One meter beeps at up to 40 ohms (fact `tf-beep`), far too much
-    for a power contact. Read the number.
+17. **A beep isn't a good contact.** A meter beeps below a limit in its manual, and one ohm loses
+    10 volts at 10 amps. Read the number.
 
 ### A three-phase motor that hums, trips or won't start
 
@@ -177,13 +177,11 @@ OSHA's text was read in the government's own copy (eCFR), as of 2026-12-01.
 | `tf-jumpers` | Clear jumpers before power | [29 CFR 1910.333](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.333) | "all tools, electrical jumpers, shorts, grounds, and other such devices have been removed" | 2026-12-29 | 2027-06-29 |
 | `tf-half` | Half the circuit each time | [EC&M, 2006-11-01](https://www.ecmweb.com/maintenance-repair-operations/article/20889049/the-beauty-of-half-splitting) | "the troubleshooter eliminates half the circuit as the cause of the problem." | 2026-12-29 | 2028-12-29 |
 | `tf-half-dead` | It can be done dead | [EC&M, 2006-11-01](https://www.ecmweb.com/maintenance-repair-operations/article/20889049/the-beauty-of-half-splitting) | "with the power locked out using a simple continuity test." | 2026-12-29 | 2028-12-29 |
-| `tf-continuity` | Continuity on a dead part | [Fluke, continuity](https://www.fluke.com/en-us/learn/blog/digital-multimeters/how-to-test-for-continuity) | "With the circuit de-energized, connect the test leads across the component being tested." | 2026-12-29 | 2028-12-29 |
-| `tf-beep` | One meter's beep, on its 400 ohm range | [Fluke, continuity](https://www.fluke.com/en-us/learn/blog/digital-multimeters/how-to-test-for-continuity) | "40 Ω or less resistance." | 2026-12-29 | 2028-12-29 |
-| `tf-drop` | A closed contact | [Fluke 3105934, 2007-09](https://media.fluke.com/b62556c1-b59a-4976-a018-b10600676913_original%20file.pdf) | "Voltage drop should be negligible." | 2026-12-29 | 2028-12-29 |
+| `tf-continuity` | Continuity on a dead part | [Multimeters 101](https://ecampusontario.pressbooks.pub/multimeters101/chapter/continuity-test/) | "Make sure all power is off in the circuit you are testing." | 2026-12-30 | 2028-12-30 |
+| `tf-drop` | A closed switch reads near zero | [Multimeters 101](https://ecampusontario.pressbooks.pub/multimeters101/chapter/troubleshooting-principles/) | "when reading across a closed switch, a very small reading could indicate a very slight resistance across the switch contacts" | 2026-12-30 | 2028-12-30 |
 | `tf-poles` | Compare poles, live work | [EC&M, 1999-06-01](https://www.ecmweb.com/content/article/20888346/troubleshooting-your-way-through-electrical-problems) | "relay poles and compare them with one another" | 2026-12-29 | 2028-12-29 |
-| `tf-ghost` | Ghost voltage | [Fluke 2105317, 2003-08](https://media.fluke.com/493a7acd-f9e0-48c7-9495-b10600669529_original%20file.pdf) | "measuring voltage coupled into the disconnected conductor." | 2026-12-29 | 2028-12-29 |
-| `tf-lowz` | Where not to use a low-impedance adapter | [Fluke 2514193](https://media.fluke.com/0e76ffe6-557c-474e-beb5-b1060066e152_original%20file.pdf) | "should not be used on low voltage control circuits" | 2026-12-29 | 2028-12-29 |
-| `tf-pen` | Follow a non-contact tester with a meter | [Fluke, absence of voltage](https://www.fluke.com/en-gb/learn/blog/electrical/part-1-electrical-testing-safety-preparing-for-absence-of-voltage-testing) | "should always be followed up with a direct-contact meter." | 2026-12-29 | 2028-12-29 |
+| `tf-ghost` | A low-impedance tester sorts out induced voltage | [DOE handbook 1092](https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1092-2013.pdf) | "should be considered when there is the possibility of small induced voltages to detect when those voltages would be hazardous" | 2026-12-30 | 2028-12-30 |
+| `tf-pen` | A non-contact tester that stays quiet proves nothing | [DOE handbook 1092](https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1092-2013.pdf) | "failure to detect voltage does not guarantee that the equipment or device is" | 2026-12-30 | 2028-12-30 |
 
 ## Sources
 
@@ -191,9 +189,9 @@ OSHA's text was read in the government's own copy (eCFR), as of 2026-12-01.
 |---|---|---|
 | 29 CFR 1910.333, 1910.334 and 1910.335 | What the law requires | US government work |
 | [EC&M](https://www.ecmweb.com/), two articles | Splitting a circuit and comparing poles | Copyrighted, short quotes |
-| Fluke's notes, linked in the table | What a meter's reading means | Copyrighted, short quotes |
+| Multimeters 101; DOE-HDBK-1092-2013 | What a meter's reading means | CC BY 4.0; US government work |
 
 These are US federal rules. A state plan, Canada, the UK and the EU have their own. NFPA 70E is sold
 and wasn't read: it's a consensus standard, which a contract or a site can still make binding. Rules
-8, 9, 12, 14, 19 to 21, 23 and 25, the solid-state figure and the example are this module's
-judgment. No electrician reviewed it.
+8, 9, 12, 14, 17, 19 to 21, 23 and 25, the low-voltage warning in 15, the solid-state figure and the
+example are this module's judgment. No electrician reviewed it.

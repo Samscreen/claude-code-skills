@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:baffac9f-87ac-5295-8340-cfa7892e0158",
+  "serialNumber": "urn:uuid:82b4ce7b-00b9-5b56-b722-644a64e0bbf2",
   "version": 1,
   "metadata": {
     "tools": {
@@ -4860,11 +4860,11 @@
           "properties": [
             {
               "name": "claude-code-skills:fact-source",
-              "value": "www.ecfr.gov: 31 fact(s)"
+              "value": "www.energy.gov: 33 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "www.energy.gov: 31 fact(s)"
+              "value": "www.ecfr.gov: 31 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -4984,15 +4984,7 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "media.fluke.com: 3 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
               "value": "www.bipm.org: 3 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "www.fluke.com: 3 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -5033,6 +5025,10 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "docs.jax.dev: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "ecampusontario.pressbooks.pub: 2 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",

@@ -17,6 +17,8 @@ Notable changes to this repository. The format follows
 
 - `fatigue-and-fracture`: the NASA inspection standard is edition C, which replaced B in 2023, and its smallest crack is what fluorescent
   particles find on flat test pieces, so a rough weld hides bigger ones.
+- `tracing-a-machine-fault`: four of its facts have open sources now, in place of a meter maker's site whose terms bar automated reading. Two
+  more are gone, and their rules rest on arithmetic and stated judgment.
 
 ## [0.1.103] - 2026-12-30
 
