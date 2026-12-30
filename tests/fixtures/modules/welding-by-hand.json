@@ -1,0 +1,54 @@
+[
+  {
+    "query": "switched to flux core and now its spattering everywhere with pinholes",
+    "should_trigger": true
+  },
+  {
+    "query": "how do i use a fillet weld gauge on a hollow weld",
+    "should_trigger": true
+  },
+  {
+    "query": "there's an 1/8 gap under my T joint, how big do I make the weld",
+    "should_trigger": true
+  },
+  {
+    "query": "my welded frame is 3/16 out on the diagonals how do i pull it back",
+    "should_trigger": true
+  },
+  {
+    "query": "wire keeps bird nesting at the rollers",
+    "should_trigger": true
+  },
+  {
+    "query": "can I just grind the crack out and weld over it on a lifting beam",
+    "should_trigger": true
+  },
+  {
+    "query": "how long can 7018 rods sit out of the oven",
+    "should_trigger": true
+  },
+  {
+    "query": "what does 3G mean and does it let me weld flat too",
+    "should_trigger": true
+  },
+  {
+    "query": "What wire speed and volts for 1/8 in mild steel with .035 wire?",
+    "should_trigger": false,
+    "note": "`everyday-process-settings`"
+  },
+  {
+    "query": "Do I need a PQR or can I use a prequalified WPS?",
+    "should_trigger": false,
+    "note": "`welding-procedures`"
+  },
+  {
+    "query": "How do I TIG stainless mesh to a frame without burning the wires?",
+    "should_trigger": false,
+    "note": "`wire-welding`"
+  },
+  {
+    "query": "What preheat for welding AR500 or tool steel?",
+    "should_trigger": false,
+    "note": "`tool-steel-and-thick-plate-welding`"
+  }
+]

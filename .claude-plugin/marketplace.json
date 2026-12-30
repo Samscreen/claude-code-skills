@@ -24,7 +24,7 @@
       "name": "engineering",
       "source": "./skills",
       "strict": false,
-      "description": "Engineering practice: writing, testing and securing code, the computer science and hardware under it, making it faster and lighter, laying out projects, SQL and databases, statistics, Git, pull requests, CI and releases, running systems and reading their logs, interfaces people use, how interfaces and charts look, business documents written from code, the people in a plan and its solver, agents that review each other, checking research, running experiments and making decisions, metal fabrication from drawing to finish and the shop around it (stock, quotes, safety and work instructions), machine schematics, controls and fault finding, the mechanical, electrical and electronic engineering behind them with its math, materials and machine parts, crushing and screening, process improvement, basic math and science, sound from noise and rooms to recording, and the house style for prose and Markdown.",
+      "description": "Engineering practice: writing, testing and securing code, the computer science and hardware under it, making it faster and lighter, laying out projects, SQL and databases, statistics, Git, pull requests, CI and releases, running systems and reading their logs, interfaces people use, how interfaces and charts look, business documents written from code, the people in a plan and its solver, agents that review each other, checking research, running experiments and making decisions, metal fabrication from drawing to finish and the shop around it (stock, quotes, safety and work instructions), machine schematics, controls and fault finding, the mechanical, electrical and electronic engineering behind them with its math, materials and machine parts, crushing and screening, process improvement, basic math and science, hands-on shop work, sound from noise and rooms to recording, and the house style for prose and Markdown.",
       "version": "0.1.103",
       "author": {
         "name": "Samscreen"
@@ -41,6 +41,7 @@
         "./crushing-and-screening",
         "./process-improvement",
         "./math-and-science-basics",
+        "./hands-on-trades",
         "./performance",
         "./data",
         "./git-workflows",

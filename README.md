@@ -67,7 +67,7 @@ mkdir -p ~/Downloads ~/.agents/skills && curl -fsSLo ~/Downloads/skills.zip http
 unzip -qo ~/Downloads/skills.zip -x release.json -d ~/.agents/skills
 ```
 
-Start the tool again, and ask it to list its skills: there are 27, from `agent-engineering` to
+Start the tool again, and ask it to list its skills: there are 28, from `agent-engineering` to
 `visual-design`. The Windows commands haven't been run on Windows yet.
 
 ### Any AI chat, with nothing to install
@@ -117,6 +117,7 @@ Once they're installed, ask the way you normally would. Some requests that load 
 | "Our screen blinds every time it rains. What do we change first?" | `crushing-and-screening` |
 | "Write us a procedure for logging machine downtime." | `process-improvement` |
 | "How much is left in a round tank lying on its side?" | `math-and-science-basics` |
+| "Show the new hire how to read a micrometer." | `hands-on-trades` |
 | "What's this formula based on, and when does it stop working?" | `mechanical-and-electrical-engineering` |
 | "Is this vendor's claim true?" | `research-and-decisions` |
 
@@ -198,6 +199,7 @@ one: what to read first, and what's usually needed beside it. The first skill be
 |---|---|
 | [`operations`](skills/operations/SKILL.md) | A small company's IT: Windows Server, Microsoft 365, email, payment fraud, protecting PCs and the first hours of a break-in, backups, networks, phones, shop machines, Linux and cloud services |
 | [`business-apps`](skills/business-apps/SKILL.md) | Word, Excel, PDF, Google Sheets, Microsoft 365, Epicor Kinetic and SOLIDWORKS |
+| [`hands-on-trades`](skills/hands-on-trades/SKILL.md) | How shop work is done, step by step, for the person doing it: safe work, rigging, measuring, reading a print, cutting, welding, fitting and machining |
 | [`manufacturing`](skills/manufacturing/SKILL.md) | Metal fabrication: choosing plate, cutting, bending, welding, machining, drawings and quality; stock, quotes and shipping; work instructions; safety, with draft lockout and safety forms; and buying, guarding and maintaining machines |
 | [`mechanical-and-electrical-engineering`](skills/mechanical-and-electrical-engineering/SKILL.md) | Machine drawings, PLCs and faults, and engineering at about fifth-year level: math, strength, machine parts, gears and robots, fatigue, materials, vibration, motors, circuits, electronics, heating and cooling, pumps and fluids, and controls |
 | [`crushing-and-screening`](skills/crushing-and-screening/SKILL.md) | Rock, gravel, recycled concrete and topsoil: testing it, crushers and settings, sizing screens, conveyors and bins, dust, and balancing a whole plant |

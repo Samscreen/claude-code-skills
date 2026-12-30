@@ -119,7 +119,7 @@ and dependencies. A second version of a published rule drifts from the first.
    the situations its modules cover, so a request for any of them loads it. Claude Code lists
    every skill's name and description within a budget, and past it the skills used least keep
    only their names, so the name says what the skill is for. `skillcheck` enforces the cap, and
-   holds the whole listing to room for 27 skills: coverage grows by modules.
+   holds the whole listing to room for 28 skills: coverage grows by modules.
 7. **Shape.** A skill is a router and its modules.
    - **`SKILL.md`,** under 500 lines and 20,000 characters: the situations it loads for, what
      applies to every module, and a section headed `Modules` with a table, `Module | Read it for`,

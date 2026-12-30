@@ -1,0 +1,54 @@
+[
+  {
+    "query": "found a coffee can of loose bolts, how do i tell metric from inch",
+    "should_trigger": true
+  },
+  {
+    "query": "bolt head has 6 lines on it what is that",
+    "should_trigger": true
+  },
+  {
+    "query": "torque sheet says 75 dry but we put never seize on them, what do i set the wrench to",
+    "should_trigger": true
+  },
+  {
+    "query": "what order do i tighten a 6 bolt flange",
+    "should_trigger": true
+  },
+  {
+    "query": "rivet nut just spins in the hole when i put the screw in",
+    "should_trigger": true
+  },
+  {
+    "query": "snapped a 3/8 stud off flush in the frame how do i get it out",
+    "should_trigger": true
+  },
+  {
+    "query": "keep breaking 1/4-20 taps doing it by hand",
+    "should_trigger": true
+  },
+  {
+    "query": "got to get a collar on a shaft, press it or heat it and how hot",
+    "should_trigger": true
+  },
+  {
+    "query": "can i swap grade 5 for 8.8 on this print and is galvanized ok with stainless",
+    "should_trigger": false,
+    "note": "`fasteners-and-finishes`"
+  },
+  {
+    "query": "what interference should the drawing call for on a gear hub",
+    "should_trigger": false,
+    "note": "`machine-design`"
+  },
+  {
+    "query": "motor coupling keeps eating inserts, how do i line it up",
+    "should_trigger": false,
+    "note": "`machine-design`"
+  },
+  {
+    "query": "how do i read a micrometer to the tenth",
+    "should_trigger": false,
+    "note": "`measuring-and-layout-by-hand`"
+  }
+]

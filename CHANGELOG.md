@@ -8,6 +8,10 @@ Notable changes to this repository. The format follows
 
 ### Added
 
+- A skill, `hands-on-trades`, for the person doing the work and the lead showing them, from a first day. Nine modules: `safe-work-by-task`,
+  `rigging-and-moving-loads`, `forklifts-ladders-and-machine-moves`, `measuring-and-layout-by-hand`, `reading-shop-prints`,
+  `torch-saw-shear-and-grinder`, `welding-by-hand`, `fitting-and-assembly` and `machining-at-the-machine`. Each gives the steps in the order the
+  hands do them, what can hurt you before the step where it does, and what good and bad look like. None replaces training.
 - `precision-measurement-and-flaw-detection`, in `manufacturing`: heat and error budgets, hole patterns, coordinate measuring machines,
   strain gauges, and finding cracks by dye, magnetic particle, ultrasonic, X-ray and eddy current.
 - `product-design-and-process-choice`, in `mechanical-and-electrical-engineering`: a customer's words into requirements, picking a

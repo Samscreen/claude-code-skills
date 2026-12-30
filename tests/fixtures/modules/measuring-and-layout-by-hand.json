@@ -1,0 +1,54 @@
+[
+  {
+    "query": "burned an inch on the tape and got 47 3/8, whats the real length",
+    "should_trigger": true
+  },
+  {
+    "query": "how do I read a micrometer, first day on inspection",
+    "should_trigger": true
+  },
+  {
+    "query": "whats 13/16 in decimal and mm",
+    "should_trigger": true
+  },
+  {
+    "query": "diagonals are 86 5/8 and 86 3/8 on a 48x72 frame, how far do i push it",
+    "should_trigger": true
+  },
+  {
+    "query": "divider setting for 8 holes on a 10 inch bolt circle",
+    "should_trigger": true
+  },
+  {
+    "query": "no go gauge went in 2 turns is that a fail",
+    "should_trigger": true
+  },
+  {
+    "query": "my calipers read a drilled hole small, why",
+    "should_trigger": true
+  },
+  {
+    "query": "indicator swings .012 on the shaft, is that the runout or do I halve it",
+    "should_trigger": true
+  },
+  {
+    "query": "is our caliper good enough for a plus or minus .002 tolerance, and how often do we calibrate it",
+    "should_trigger": false,
+    "note": "`shop-quality`"
+  },
+  {
+    "query": "what torque for a 5/8 grade 8 bolt",
+    "should_trigger": false,
+    "note": "`fasteners-and-finishes`"
+  },
+  {
+    "query": "plasma cut parts are coming out 1/16 small, what kerf do I set",
+    "should_trigger": false,
+    "note": "`cutting-process-settings`"
+  },
+  {
+    "query": "what does the position box with a circled M on this print mean",
+    "should_trigger": false,
+    "note": "`reading-shop-prints`"
+  }
+]

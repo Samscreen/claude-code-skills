@@ -25,7 +25,7 @@ on any repository's path.
 
 ## Where things stand
 
-As of 2026-12-29, all 27 skills have shipped, and three kinds of work are left.
+As of 2026-12-29, all 28 skills have shipped, and three kinds of work are left.
 
 **6 new modules, and additions to 8 shipped ones.** Each waits for the owner to run its research
 prompt. A session then checks each claim at its source and builds the module. In the order
@@ -101,6 +101,7 @@ research. These rules are that structure.
 | `crushing-and-screening` | `engineering` | Rock, gravel and other loose material: testing it, breaking it, sorting it, moving it, and running the whole plant safely | shipped |
 | `process-improvement` | `engineering` | Lean, Six Sigma and the rest: which fits, how to map, time and measure work, and what a procedure on it needs | shipped |
 | `math-and-science-basics` | `engineering` | High school to second-year math, physics and chemistry: which law fits, where it stops, and a source for each | shipped |
+| `hands-on-trades` | `engineering` | Shop work by hand, from a first day: safe work, rigging, measuring, prints, cutting, welding, fitting and machining | shipped |
 | `performance` | `engineering` | Making a program faster, smaller or lighter, and showing it still gives the same answers | shipped |
 | `testing` | `engineering` | Writing, reviewing or fixing tests, and choosing a test strategy | shipped |
 | `architecture` | `engineering` | Laying out a repository: where each file and folder goes, designing APIs, designing systems and plans, modernizing old code, and turning a request or a spreadsheet into a tool | shipped |
@@ -218,6 +219,15 @@ Grouped by subject; the Skill column is each module's one home.
 | `physics-motion-and-energy` | `math-and-science-basics` | A first or second year physics question on motion, forces, friction, circular motion, gravity and orbits, work and energy, collisions, spin and torque, springs, waves, fluids, heat, gases or the laws of thermodynamics, and which law fits | shipped | on request | owner |
 | `physics-electricity-light-and-atoms` | `math-and-science-basics` | A first or second year physics question on charge, fields, voltage, capacitors, simple circuits, magnets, induction, light, lenses, interference, relativity, photons, atoms, half-life or radiation units, and which law fits | shipped | on request | owner |
 | `general-chemistry` | `math-and-science-basics` | First-year chemistry: atoms, bonds, shapes, naming, moles, limiting reagent, solutions, the gas law, heats of reaction, rates, equilibrium, pH, buffers, batteries, phases, organic groups, how plastics form, and what never to mix at home | shipped | on request | owner |
+| `safe-work-by-task` | `hands-on-trades` | Staying whole at the machine or bench: gloves or bare hands by task, welding shade by process and amps, a tingle off the torch, cutting coil bands, carrying sheet by hand, heat, exits, solvent rags, who can call stop, a job hazard sheet | shipped | on request | owner |
+| `rigging-and-moving-loads` | `hands-on-trades` | Lifting with a crane or hoist: reading a sling tag, hitches, pull per leg by angle, chain, wire rope or web, eyebolts and shackles, hand signals, tag lines, turning a plate over, two cranes on one load, a lift plan, and who must do it: operator, rigger or engineer | shipped | on request | owner |
+| `forklifts-ladders-and-machine-moves` | `hands-on-trades` | Forklifts, ladders, lifts and moving machines: the daily truck check, load center past the plate, horn and people on foot, tip-over, parking, trailer chocks and dock plates, step and leaning ladders, scissor and boom lifts, an open edge, jacks, cribbing and skates under a machine | shipped | on request | owner |
+| `measuring-and-layout-by-hand` | `hands-on-trades` | Reading a tape, caliper or micrometer, burning an inch, fractions to decimals or millimeters, squaring a frame by diagonals or 3-4-5, laying out holes and bolt circles, thread pitch and go/no-go gauges, dial indicator and runout, and writing readings down | shipped | on request | owner |
+| `reading-shop-prints` | `hands-on-trades` | Making a part from a print: views and lines, title block and revision, why nobody scales a print, hole, thread and countersink callouts, a tolerance box in plain words, full weld symbols, bend notes, a cut list, and what to do when the print is wrong or two disagree | shipped | on request | owner |
+| `torch-saw-shear-and-grinder` | `hands-on-trades` | A cutting torch's leak check, lighting and shutdown, a flashback, a hot acetylene cylinder, propane near a pit, hand plasma, squaring and shearing sheet, blade gap, saw blade teeth, grinding wheels and the ring test, deburring, hot-work checks, and what a burr or dross says is wrong | shipped | on request | owner |
+| `welding-by-hand` | `hands-on-trades` | Welding with the gun, rod or torch in hand: cleaning, gaps, tacks, polarity, gun angle, stick and TIG basics, positions, wire that won't feed, a frame pulled out of square, using a fillet gauge, porosity, undercut and cracks, gouging out a bad weld, whose card covers what, and when a repair needs a written procedure | shipped | on request | owner |
+| `fitting-and-assembly` | `hands-on-trades` | Putting it together by hand: telling inch from metric bolts by gauge, head marks, a torque wrench, crossing pattern and anti-seize, rivets and rivet nuts, dowels, keys, shims, press and shrink fits, a seized or snapped bolt, tapping without breaking the tap, and proving an assembly before it ships | shipped | on request | owner |
+| `machining-at-the-machine` | `hands-on-trades` | Running a drill press, mill, lathe or CNC: gloves and chuck keys, bar out the back, tramming a head and vise, edge finding, tap drills for cut and forming taps, speeds fixed by sound and chip, chatter, wear offsets, G-code and how controls differ, a safe first run, and what to do after a crash | shipped | on request | owner |
 | `document-search` | `data` | Searching a company's documents and answering from them: FTS5, part numbers, revisions, extraction, citations checked by code, permissions, testing | shipped | standard | R48 |
 | `reporting-copy` | `data` | A second copy of a cloud ERP's data for reports: ways out, licenses, key paging, deletes, checked loads, data age, snapshots, the store, and who reads pay | shipped | standard | R52 |
 | `data-intake` | `data` | Taking in CSV, Excel, PDF and web data other people made: checked, held, loaded once, undone | shipped | standard | R74 |

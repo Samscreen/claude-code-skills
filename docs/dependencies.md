@@ -26,6 +26,7 @@ freshness run and the release workflow both run it.
 | `engineering` | 0.1.103 | Apache-2.0 | `crushing-and-screening` | reviewed 2026-12-29 |
 | `engineering` | 0.1.103 | Apache-2.0 | `process-improvement` | reviewed 2026-12-29 |
 | `engineering` | 0.1.103 | Apache-2.0 | `math-and-science-basics` | reviewed 2026-12-30 |
+| `engineering` | 0.1.103 | Apache-2.0 | `hands-on-trades` | reviewed 2026-12-30 |
 | `engineering` | 0.1.103 | Apache-2.0 | `performance` | reviewed 2026-12-28 |
 | `engineering` | 0.1.103 | Apache-2.0 | `data` | reviewed 2026-12-30 |
 | `engineering` | 0.1.103 | Apache-2.0 | `git-workflows` | reviewed 2026-12-28 |
@@ -48,8 +49,8 @@ freshness run and the release workflow both run it.
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 742 |
-| JSON | 332 |
+| Markdown | 753 |
+| JSON | 341 |
 | Python | 84 |
 | YAML | 26 |
 | Shell | 4 |
@@ -744,6 +745,43 @@ again.
 | `math-and-science-basics` | www.nrc.gov | 1 |
 | `math-and-science-basics` | www.urmc.rochester.edu | 1 |
 | `math-and-science-basics` | www.vdh.virginia.gov | 1 |
+| `hands-on-trades` | www.law.cornell.edu | 13 |
+| `hands-on-trades` | openwa.pressbooks.pub | 8 |
+| `hands-on-trades` | www.hse.gov.uk | 7 |
+| `hands-on-trades` | www.fhwa.dot.gov | 5 |
+| `hands-on-trades` | archive.org | 4 |
+| `hands-on-trades` | wtcs.pressbooks.pub | 4 |
+| `hands-on-trades` | www.ecfr.gov | 4 |
+| `hands-on-trades` | kiprc.uky.edu | 3 |
+| `hands-on-trades` | www.machsupport.com | 3 |
+| `hands-on-trades` | armypubs.army.mil | 2 |
+| `hands-on-trades` | nvlpubs.nist.gov | 2 |
+| `hands-on-trades` | training.bnl.gov | 2 |
+| `hands-on-trades` | www.cdph.ca.gov | 2 |
+| `hands-on-trades` | www.millerwelds.com | 2 |
+| `hands-on-trades` | www.nist.gov | 2 |
+| `hands-on-trades` | archive.cdc.gov | 1 |
+| `hands-on-trades` | cif.ie | 1 |
+| `hands-on-trades` | en.wikipedia.org | 1 |
+| `hands-on-trades` | engstandards.lanl.gov | 1 |
+| `hands-on-trades` | linuxcnc.org | 1 |
+| `hands-on-trades` | media.defense.gov | 1 |
+| `hands-on-trades` | nonprod.docs.rs-online.com | 1 |
+| `hands-on-trades` | ntrs.nasa.gov | 1 |
+| `hands-on-trades` | web.mst.edu | 1 |
+| `hands-on-trades` | www.bosch-pt.co.in | 1 |
+| `hands-on-trades` | www.ctemag.com | 1 |
+| `hands-on-trades` | www.dot.state.mn.us | 1 |
+| `hands-on-trades` | www.energy.gov | 1 |
+| `hands-on-trades` | www.everycrsreport.com | 1 |
+| `hands-on-trades` | www.faa.gov | 1 |
+| `hands-on-trades` | www.lni.wa.gov | 1 |
+| `hands-on-trades` | www.mitutoyo.com | 1 |
+| `hands-on-trades` | www.msha.gov | 1 |
+| `hands-on-trades` | www.nasa.gov | 1 |
+| `hands-on-trades` | www.ontario.ca | 1 |
+| `hands-on-trades` | www.robins.af.mil | 1 |
+| `hands-on-trades` | www.thecrosbygroup.com | 1 |
 | `performance` | learn.microsoft.com | 44 |
 | `performance` | raw.githubusercontent.com | 33 |
 | `performance` | docs.python.org | 11 |

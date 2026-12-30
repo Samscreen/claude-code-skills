@@ -1,0 +1,54 @@
+[
+  {
+    "query": "four leg chain sling 2650 a leg at 45 degrees can i pick 6000 lb",
+    "should_trigger": true
+  },
+  {
+    "query": "tag is half gone on this web sling can i still use it",
+    "should_trigger": true
+  },
+  {
+    "query": "how much do i lose on an eyebolt when the sling pulls sideways",
+    "should_trigger": true
+  },
+  {
+    "query": "safest way to flip a 1 inch plate over with the overhead crane",
+    "should_trigger": true
+  },
+  {
+    "query": "need a blank lift plan for a 6000 lb frame on two 4000 lb slings",
+    "should_trigger": true
+  },
+  {
+    "query": "whats the hand signal for emergency stop on the crane",
+    "should_trigger": true
+  },
+  {
+    "query": "do i need a rigger for this pick or can i just do it",
+    "should_trigger": true
+  },
+  {
+    "query": "two 5 ton cranes one 9 ton beam, where do we hook it",
+    "should_trigger": true
+  },
+  {
+    "query": "how often does the crane need a full inspection",
+    "should_trigger": false,
+    "note": "`shop-safety-program`"
+  },
+  {
+    "query": "how thick should this lifting lug be",
+    "should_trigger": false,
+    "note": "`statics-and-strength`"
+  },
+  {
+    "query": "crate is 72 inches deep and 3800 lb, forklift says 5000, ok?",
+    "should_trigger": false,
+    "note": "`forklifts-ladders-and-machine-moves`"
+  },
+  {
+    "query": "can the two of us carry this sheet",
+    "should_trigger": false,
+    "note": "`safe-work-by-task`"
+  }
+]

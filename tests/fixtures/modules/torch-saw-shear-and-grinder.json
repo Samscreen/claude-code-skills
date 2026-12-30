@@ -1,0 +1,54 @@
+[
+  {
+    "query": "torch popped then started hissing inside the handle, which valve first?",
+    "should_trigger": true
+  },
+  {
+    "query": "can i run propane through my acetylene cutting tip",
+    "should_trigger": true
+  },
+  {
+    "query": "acetylene bottle is warm to the touch after the torch popped, what do I do",
+    "should_trigger": true
+  },
+  {
+    "query": "how do you ring test a bench grinder wheel, mine sounds dull",
+    "should_trigger": true
+  },
+  {
+    "query": "what tooth count band saw blade for 2x2 square tube 1/8 wall",
+    "should_trigger": true
+  },
+  {
+    "query": "what blade gap do i set on the shear for 10 gauge",
+    "should_trigger": true
+  },
+  {
+    "query": "hand plasma keeps blowing sparks back up at me when I pierce 1/2 plate",
+    "should_trigger": true
+  },
+  {
+    "query": "how long do we have to stay and watch after grinding and torch work",
+    "should_trigger": true
+  },
+  {
+    "query": "What amps, speed and tip for 1/2 in plate on the plasma table?",
+    "should_trigger": false,
+    "note": "`cutting-process-settings`"
+  },
+  {
+    "query": "Laser, plasma or waterjet for 3/8 AR400 with small holes?",
+    "should_trigger": false,
+    "note": "`plate-cutting-and-machining`"
+  },
+  {
+    "query": "Does our press need a light curtain or a two-hand control?",
+    "should_trigger": false,
+    "note": "`machine-safety`"
+  },
+  {
+    "query": "Write us a hot-work and lockout program for the plant",
+    "should_trigger": false,
+    "note": "`shop-safety-program`"
+  }
+]
