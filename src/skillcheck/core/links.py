@@ -14,7 +14,6 @@ leads to would each send a session wrong with no error.
 """
 
 import json
-import textwrap
 from collections import defaultdict
 from collections.abc import Callable, Iterable
 from dataclasses import dataclass
@@ -27,12 +26,14 @@ PAGE = "assets/related.md"
 STANDARD = "PROJECT-BOOTSTRAP-AND-AUDIT-v*.md"
 FIRST, WITH, SEE = 3, 2, 1
 KEYS = ("from", "to", "weight", "why")
-# A page is read beside the module it came with. Past these a session reads more than it needs.
+# A line is read beside the module it came with. Past these a session opens more than it needs.
 LIMITS = {FIRST: 3, WITH: 6}
 WHY_CHARACTERS = 70
+# Searched for one line, not read through, so it may be longer than a module: the router's limit.
+PAGE_CHARACTERS = 20_000
 
 POINTER = f"""\
-Then find that module's entry in [{PAGE}]({PAGE}). It names what to read
+Then search [{PAGE}]({PAGE}) for that module's line. It names what to read
 first, and what's usually needed with it: open those the request needs, not all of them."""
 
 HEAD = f"""\
@@ -46,7 +47,8 @@ Written by `skillcheck --links` from the list in the source repository,
 - **See:** only if the request reaches that far.
 - **Leads to:** modules that build on this one.
 
-A name in brackets is the skill that holds it. If you don't have that skill, say so and go on.
+The skill that holds a module is in brackets after it, or before a list of them. If you don't have
+that skill, say so and go on.
 """
 
 Add = Callable[[str, str, str], None]
@@ -141,7 +143,7 @@ def _line(module: modules.Module, links: list[Link], home: dict[str, str]) -> st
     def named(name: str) -> str:
         return f"`{name}`" if home[name] == module.skill else f"`{name}` ({home[name]})"
 
-    parts = {"First": [], "With": [], "See": [], "Leads to": []}
+    parts: dict[str, list[tuple[str, str]]] = {"First": [], "With": [], "See": [], "Leads to": []}
     for link in links:
         if link.source not in home or link.target not in home:
             continue
@@ -151,25 +153,23 @@ def _line(module: modules.Module, links: list[Link], home: dict[str, str]) -> st
             other, label = link.source, {FIRST: "Leads to", WITH: "With", SEE: "See"}[link.weight]
         else:
             continue
+        parts[label].append((other, link.why))
+
+    def listed(label: str, items: list[tuple[str, str]]) -> str:
         # A reason costs reading, so only what's likely to be opened carries one.
-        reason = f": {link.why}" if label in ("First", "With") else ""
-        parts[label].append(named(other) + reason)
-    told = [
-        f"**{label}:** {('; ' if label in ('First', 'With') else ', ').join(sorted(items))}."
-        for label, items in parts.items()
-        if items
-    ]
-    # Wrapped like every other page here, and never inside a name.
-    return (
-        textwrap.fill(
-            " ".join([f"- `{module.name}`", *told]),
-            width=100,
-            subsequent_indent="  ",
-            break_long_words=False,
-            break_on_hyphens=False,
-        )
-        + "\n"
-    )
+        if label in ("First", "With"):
+            return "; ".join(sorted(f"{named(other)}: {why}" for other, why in items))
+        # The rest are names alone, each other skill's said once.
+        groups: dict[str, list[str]] = defaultdict(list)
+        for other, _ in sorted(items):
+            groups[home[other]].append(f"`{other}`")
+        own = groups.pop(module.skill, [])
+        told = [", ".join(own)] if own else []
+        return "; ".join(told + [f"{skill}: {', '.join(names)}" for skill, names in groups.items()])
+
+    told = [f"**{label}:** {listed(label, items)}." for label, items in parts.items() if items]
+    # One line each, however long: a session searches the page for the module, and gets it whole.
+    return " ".join([f"- `{module.name}`", *told]) + "\n"
 
 
 def write(root: Path, found: list[modules.Module]) -> list[str]:
@@ -218,8 +218,8 @@ def check(root: Path, found: list[modules.Module], add: Add) -> int:
         path = root / where
         if not path.is_file() or path.read_text(encoding="utf-8") != text:
             add(where, "links", "out of date; run `uv run skillcheck --links`")
-        if len(text) > modules.MAX_CHARACTERS:
-            add(where, "links", f"{len(text):,} characters, over {modules.MAX_CHARACTERS:,}")
+        if len(text) > PAGE_CHARACTERS:
+            add(where, "links", f"{len(text):,} characters, over {PAGE_CHARACTERS:,}")
         if POINTER not in (root / "skills" / skill / "SKILL.md").read_text(encoding="utf-8"):
             add(f"skills/{skill}/SKILL.md", "links", "doesn't point to its page; copy POINTER")
     return len(links)

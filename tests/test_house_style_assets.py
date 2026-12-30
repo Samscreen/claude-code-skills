@@ -257,7 +257,8 @@ def test_this_repository_keeps_its_own_wrap_rule():
         "CHANGELOG.md",
         "skills/project-bootstrap-and-audit/",  # it changes only through its own proposals
     )
-    pages = [p for p in listed if not p.startswith(exempt)]
+    # A generated page keeps one line a module, so that a search for the module returns all of it.
+    pages = [p for p in listed if not p.startswith(exempt) and not p.endswith("/assets/related.md")]
     assert len(pages) > 250
     named = subprocess.run(
         ["sh", str(WRAP_CHECK), *pages], cwd=ROOT, capture_output=True, text=True, check=False

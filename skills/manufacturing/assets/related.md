@@ -8,163 +8,35 @@ Written by `skillcheck --links` from the list in the source repository,
 - **See:** only if the request reaches that far.
 - **Leads to:** modules that build on this one.
 
-A name in brackets is the skill that holds it. If you don't have that skill, say so and go on.
+The skill that holds a module is in brackets after it, or before a list of them. If you don't have
+that skill, say so and go on.
 
-- `manufacturing-terms` **See:** `engineering-drawings`, `shop-quality`, `technical-german`
-  (humanities).
-- `engineering-drawings` **With:** `shop-quality`: tolerances and datums an inspection checks
-  against. **See:** `fasteners-and-finishes`, `machine-design`
-  (mechanical-and-electrical-engineering), `manufacturing-terms`, `plate-and-sheet-forming`,
-  `plate-cutting-and-machining`, `reading-electrical-prints`
-  (mechanical-and-electrical-engineering), `solidworks-automation` (business-apps),
-  `technical-german` (humanities), `welding-procedures`. **Leads to:** `cad-to-cut`.
-- `cad-to-cut` **First:** `engineering-drawings`: which file governs, tolerances and notes to keep.
-  **With:** `plate-and-sheet-forming`: bend allowance and K-factor for a flat pattern;
-  `plate-cutting-and-machining`: process, smallest hole and edge quality the part can take. **See:**
-  `algebra-geometry-and-trigonometry` (math-and-science-basics), `cutting-process-settings`,
-  `quoting-and-selling`, `sheet-metal-forming`, `shop-floor-network` (operations),
-  `solidworks-automation` (business-apps), `stock-and-material-planning`.
-- `structural-and-wear-plate` **With:** `wear-surfacing`: when plain AR plate is enough. **See:**
-  `crushing` (crushing-and-screening), `engineering-materials`
-  (mechanical-and-electrical-engineering), `friction-and-wear`
-  (mechanical-and-electrical-engineering), `quoting-and-selling`, `screen-media`, `shop-quality`,
-  `stock-and-material-planning`. **Leads to:** `plate-and-sheet-forming`,
-  `plate-cutting-and-machining`, `plate-rolling`, `welding-procedures`.
-- `plate-cutting-and-machining` **First:** `structural-and-wear-plate`: grade and hardness that set
-  preheat and heat limits. **With:** `cad-to-cut`: process, smallest hole and edge quality the part
-  can take. **See:** `engineering-drawings`, `everyday-process-settings`, `plate-and-sheet-forming`,
-  `plate-rolling`, `punching-and-perforating`, `tool-steel-and-thick-plate-welding`,
-  `wear-surfacing`, `welding-procedures`. **Leads to:** `cutting-process-settings`.
-- `plate-and-sheet-forming` **First:** `structural-and-wear-plate`: grade, thickness and heat limits
-  before a bend. **With:** `cad-to-cut`: bend allowance and K-factor for a flat pattern. **See:**
-  `engineering-drawings`, `fasteners-and-finishes`, `plastics-forming`,
-  `plate-cutting-and-machining`, `plate-rolling`, `screen-media`, `spring-wire`,
-  `tool-steel-tooling`, `wear-surfacing`, `welding-procedures`. **Leads to:** `sheet-metal-forming`.
-- `welding-procedures` **First:** `structural-and-wear-plate`: grade and thickness that set preheat.
-  **With:** `everyday-process-settings`: when a weld needs a written procedure, not a chart;
-  `statics-and-strength` (mechanical-and-electrical-engineering): weld size for the load, and weld
-  fatigue life. **See:** `cutting-process-settings`, `engineering-drawings`, `engineering-materials`
-  (mechanical-and-electrical-engineering), `fasteners-and-finishes`, `heat-transfer`
-  (mechanical-and-electrical-engineering), `plate-and-sheet-forming`, `plate-cutting-and-machining`,
-  `plate-rolling`, `screen-media`, `shop-quality`, `wire-welding`. **Leads to:**
-  `tool-steel-and-thick-plate-welding`, `wear-surfacing`.
-- `wear-surfacing` **First:** `welding-procedures`: filler, preheat and hydrogen for hardfacing.
-  **With:** `friction-and-wear` (mechanical-and-electrical-engineering): naming the wear mechanism
-  before picking a surface; `structural-and-wear-plate`: when plain AR plate is enough. **See:**
-  `crushing` (crushing-and-screening), `engineering-materials`
-  (mechanical-and-electrical-engineering), `machine-safety`, `plastics-forming`,
-  `plate-and-sheet-forming`, `plate-cutting-and-machining`, `tool-steel-and-thick-plate-welding`,
-  `tool-steel-tooling`.
-- `screen-media` **With:** `punching-and-perforating`: hole pattern, open area and life of
-  perforated plate; `screening-and-sizing` (crushing-and-screening): opening, open area and wire for
-  the cut size; `spring-wire`: wire strength and hook bends for tensioned screens. **See:**
-  `fasteners-and-finishes`, `friction-and-wear` (mechanical-and-electrical-engineering),
-  `plastics-forming`, `plate-and-sheet-forming`, `polymers-and-rubber`
-  (mechanical-and-electrical-engineering), `rock-and-particles` (crushing-and-screening),
-  `sheet-metal-forming`, `shop-quality`, `structural-and-wear-plate`, `welding-procedures`,
-  `wire-welding`.
-- `spring-wire` **With:** `screen-media`: wire strength and hook bends for tensioned screens.
-  **See:** `fasteners-and-finishes`, `plate-and-sheet-forming`, `shop-quality`,
-  `tool-steel-tooling`. **Leads to:** `wire-welding`.
-- `tool-steel-tooling` **With:** `punching-and-perforating`: punch and die steel, and why one chips
-  or galls; `tool-steel-and-thick-plate-welding`: grade and temper before repairing a tool. **See:**
-  `engineering-materials` (mechanical-and-electrical-engineering), `plate-and-sheet-forming`,
-  `sheet-metal-forming`, `spring-wire`, `wear-surfacing`.
-- `plate-rolling` **First:** `structural-and-wear-plate`: yield strength and heat limits of the
-  plate rolled. **See:** `plastics-forming`, `plate-and-sheet-forming`,
-  `plate-cutting-and-machining`, `sheet-metal-forming`, `welding-procedures`.
-- `sheet-metal-forming` **First:** `plate-and-sheet-forming`: gauge against decimal, air bending and
-  bend test strips. **With:** `punching-and-perforating`: how close a hole can sit to a bend.
-  **See:** `cad-to-cut`, `fasteners-and-finishes`, `plastics-forming`, `plate-rolling`,
-  `screen-media`, `tool-steel-tooling`.
-- `punching-and-perforating` **With:** `screen-media`: hole pattern, open area and life of
-  perforated plate; `sheet-metal-forming`: how close a hole can sit to a bend; `tool-steel-tooling`:
-  punch and die steel, and why one chips or galls. **See:** `cutting-process-settings`,
-  `fasteners-and-finishes`, `machine-safety`, `plate-cutting-and-machining`.
-- `plastics-forming` **First:** `polymers-and-rubber` (mechanical-and-electrical-engineering):
-  softening temperature, creep and chemical limits of plastics. **See:** `engineering-materials`
-  (mechanical-and-electrical-engineering), `plate-and-sheet-forming`, `plate-rolling`,
-  `screen-media`, `sheet-metal-forming`, `wear-surfacing`.
-- `cutting-process-settings` **First:** `plate-cutting-and-machining`: choosing the process, edge
-  hardening and hole limits. **See:** `cad-to-cut`, `everyday-process-settings`, `machine-upkeep`,
-  `punching-and-perforating`, `welding-procedures`.
-- `everyday-process-settings` **With:** `welding-procedures`: when a weld needs a written procedure,
-  not a chart. **See:** `cutting-process-settings`, `machine-safety`, `plate-cutting-and-machining`,
-  `tool-steel-and-thick-plate-welding`, `wire-welding`.
-- `wire-welding` **First:** `spring-wire`: wire strength and what heat does to it. **See:**
-  `everyday-process-settings`, `fasteners-and-finishes`, `screen-media`,
-  `tool-steel-and-thick-plate-welding`, `welding-procedures`.
-- `tool-steel-and-thick-plate-welding` **First:** `welding-procedures`: preheat, heat input,
-  hydrogen control and written procedures. **With:** `tool-steel-tooling`: grade and temper before
-  repairing a tool. **See:** `everyday-process-settings`, `plate-cutting-and-machining`,
-  `wear-surfacing`, `wire-welding`.
-- `fasteners-and-finishes` **With:** `chemistry-and-corrosion`
-  (mechanical-and-electrical-engineering): zinc and paint life, pickling, mixed-metal bolts;
-  `statics-and-strength` (mechanical-and-electrical-engineering): bolt preload and joint slip.
-  **See:** `engineering-drawings`, `friction-and-wear` (mechanical-and-electrical-engineering),
-  `plate-and-sheet-forming`, `punching-and-perforating`, `screen-media`, `sheet-metal-forming`,
-  `spring-wire`, `welding-procedures`, `wire-welding`.
-- `shop-quality` **With:** `engineering-drawings`: tolerances and datums an inspection checks
-  against; `six-sigma-and-variation` (process-improvement): gauge studies, capability and charts on
-  real parts. **See:** `buying-machines`, `designing-experiments` (research-and-decisions),
-  `human-factors` (human-factors), `improvement-programs` (process-improvement),
-  `manufacturing-terms`, `quoting-and-selling`, `screen-media`, `small-data-statistics` (data),
-  `spring-wire`, `stock-and-material-planning`, `structural-and-wear-plate`, `welding-procedures`,
-  `work-instructions`.
-- `machine-upkeep` **With:** `reliability-and-risk` (mechanical-and-electrical-engineering): failure
-  records and what to inspect or replace when; `tracing-a-machine-fault`
-  (mechanical-and-electrical-engineering): logging a fault that comes and goes, proving the fix.
-  **See:** `buying-machines`, `controls-and-signals` (mechanical-and-electrical-engineering),
-  `cutting-process-settings`, `machine-data` (operations), `machine-safety`,
-  `reading-electrical-prints` (mechanical-and-electrical-engineering), `shop-safety-program`,
-  `small-data-statistics` (data), `uptime-and-downtime` (process-improvement),
-  `workplace-and-flow-tools` (process-improvement).
-- `machine-safety` **With:** `buying-machines`: guards and lockout settled before the machine runs;
-  `noise-control` (audio-and-acoustics): exposure limits and the hearing program for loud machines;
-  `reading-fluid-schematics` (mechanical-and-electrical-engineering): trapped pressure and lockout
-  before opening a line; `shop-safety-program`: guarding and lockout beside the wider OSHA duties;
-  `tracing-a-machine-fault` (mechanical-and-electrical-engineering): lockout and safe testing on a
-  live machine. **See:** `bulk-solids-handling` (crushing-and-screening),
-  `everyday-process-settings`, `friction-and-wear` (mechanical-and-electrical-engineering),
-  `hearing-and-perception` (audio-and-acoustics), `history-of-technology-and-failure` (humanities),
-  `live-sound` (audio-and-acoustics), `machine-design` (mechanical-and-electrical-engineering),
-  `machine-upkeep`, `punching-and-perforating`, `reliability-and-risk`
-  (mechanical-and-electrical-engineering), `screening-and-sizing` (crushing-and-screening),
-  `thermodynamics-and-fluids` (mechanical-and-electrical-engineering), `uptime-and-downtime`
-  (process-improvement), `wear-surfacing`, `work-instructions`, `workplace-and-flow-tools`
-  (process-improvement).
-- `shop-safety-program` **With:** `machine-safety`: guarding and lockout beside the wider OSHA
-  duties; `statics-and-strength` (mechanical-and-electrical-engineering): whether a sling, hook or
-  shop-made lifter will hold. **See:** `chemistry-and-corrosion`
-  (mechanical-and-electrical-engineering), `ethics-and-responsibility` (humanities),
-  `fatigue-and-fracture` (mechanical-and-electrical-engineering), `machine-upkeep`,
-  `polymers-and-rubber` (mechanical-and-electrical-engineering), `reading-fluid-schematics`
-  (mechanical-and-electrical-engineering), `rock-and-particles` (crushing-and-screening),
-  `work-instructions`.
-- `work-instructions` **With:** `studying-work` (human-factors): seeing the real method before
-  writing it. **See:** `human-factors` (human-factors), `improvement-programs`
-  (process-improvement), `machine-safety`, `shop-quality`, `shop-safety-program`,
-  `six-sigma-and-variation` (process-improvement), `technical-reports` (house-style), `time-study`
-  (process-improvement), `uptime-and-downtime` (process-improvement), `user-help` (user-experience),
-  `value-stream-mapping` (process-improvement), `work-methods-and-layout`,
-  `workplace-and-flow-tools` (process-improvement), `writing-style` (house-style).
-- `stock-and-material-planning` **With:** `quoting-and-selling`: what plate costs, and what's on
-  hand to promise. **See:** `cad-to-cut`, `epicor-engineering-data` (business-apps),
-  `epicor-kinetic` (business-apps), `excel-modeling` (business-apps), `optimization-and-scheduling`
-  (optimization-and-scheduling), `shop-quality`, `structural-and-wear-plate`,
-  `workplace-and-flow-tools` (process-improvement).
-- `quoting-and-selling` **With:** `stock-and-material-planning`: what plate costs, and what's on
-  hand to promise; `time-study` (process-improvement): labor hours a price is built on. **See:**
-  `buying-machines`, `cad-to-cut`, `engineering-economics` (research-and-decisions),
-  `epicor-kinetic` (business-apps), `shop-quality`, `structural-and-wear-plate`.
-- `buying-machines` **With:** `engineering-economics` (research-and-decisions): whether the machine
-  pays, and over how long; `machine-safety`: guards and lockout settled before the machine runs.
-  **See:** `machine-upkeep`, `quoting-and-selling`, `shop-quality`.
-- `work-methods-and-layout` **With:** `time-study` (process-improvement): a standard time from
-  timings, rating and allowances. **See:** `human-factors` (human-factors), `improvement-programs`
-  (process-improvement), `machine-data` (operations), `optimization-and-scheduling`
-  (optimization-and-scheduling), `overrides-and-slack` (optimization-and-scheduling),
-  `plant-flow-and-balance` (crushing-and-screening), `probability-and-statistics` (data),
-  `simulation` (optimization-and-scheduling), `studying-work` (human-factors), `uptime-and-downtime`
-  (process-improvement), `work-instructions`. **Leads to:** `value-stream-mapping`
-  (process-improvement), `workplace-and-flow-tools` (process-improvement).
+- `manufacturing-terms` **See:** `engineering-drawings`, `shop-quality`; humanities: `technical-german`.
+- `engineering-drawings` **With:** `shop-quality`: tolerances and datums an inspection checks against. **See:** `fasteners-and-finishes`, `manufacturing-terms`, `plate-and-sheet-forming`, `plate-cutting-and-machining`, `welding-procedures`; mechanical-and-electrical-engineering: `machine-design`, `reading-electrical-prints`; business-apps: `solidworks-automation`; humanities: `technical-german`. **Leads to:** `cad-to-cut`.
+- `cad-to-cut` **First:** `engineering-drawings`: which file governs, tolerances and notes to keep. **With:** `plate-and-sheet-forming`: bend allowance and K-factor for a flat pattern; `plate-cutting-and-machining`: process, smallest hole and edge quality the part can take. **See:** `cutting-process-settings`, `quoting-and-selling`, `sheet-metal-forming`, `stock-and-material-planning`; math-and-science-basics: `algebra-geometry-and-trigonometry`; operations: `shop-floor-network`; business-apps: `solidworks-automation`.
+- `structural-and-wear-plate` **With:** `wear-surfacing`: when plain AR plate is enough. **See:** `quoting-and-selling`, `screen-media`, `shop-quality`, `stock-and-material-planning`; crushing-and-screening: `crushing`; mechanical-and-electrical-engineering: `engineering-materials`, `friction-and-wear`. **Leads to:** `plate-and-sheet-forming`, `plate-cutting-and-machining`, `plate-rolling`, `welding-procedures`.
+- `plate-cutting-and-machining` **First:** `structural-and-wear-plate`: grade and hardness that set preheat and heat limits. **With:** `cad-to-cut`: process, smallest hole and edge quality the part can take. **See:** `engineering-drawings`, `everyday-process-settings`, `plate-and-sheet-forming`, `plate-rolling`, `punching-and-perforating`, `tool-steel-and-thick-plate-welding`, `wear-surfacing`, `welding-procedures`. **Leads to:** `cutting-process-settings`.
+- `plate-and-sheet-forming` **First:** `structural-and-wear-plate`: grade, thickness and heat limits before a bend. **With:** `cad-to-cut`: bend allowance and K-factor for a flat pattern. **See:** `engineering-drawings`, `fasteners-and-finishes`, `plastics-forming`, `plate-cutting-and-machining`, `plate-rolling`, `screen-media`, `spring-wire`, `tool-steel-tooling`, `wear-surfacing`, `welding-procedures`. **Leads to:** `sheet-metal-forming`.
+- `welding-procedures` **First:** `structural-and-wear-plate`: grade and thickness that set preheat. **With:** `everyday-process-settings`: when a weld needs a written procedure, not a chart; `statics-and-strength` (mechanical-and-electrical-engineering): weld size for the load, and weld fatigue life. **See:** `cutting-process-settings`, `engineering-drawings`, `fasteners-and-finishes`, `plate-and-sheet-forming`, `plate-cutting-and-machining`, `plate-rolling`, `screen-media`, `shop-quality`, `wire-welding`; mechanical-and-electrical-engineering: `engineering-materials`, `heat-transfer`. **Leads to:** `tool-steel-and-thick-plate-welding`, `wear-surfacing`.
+- `wear-surfacing` **First:** `welding-procedures`: filler, preheat and hydrogen for hardfacing. **With:** `friction-and-wear` (mechanical-and-electrical-engineering): naming the wear mechanism before picking a surface; `structural-and-wear-plate`: when plain AR plate is enough. **See:** `machine-safety`, `plastics-forming`, `plate-and-sheet-forming`, `plate-cutting-and-machining`, `tool-steel-and-thick-plate-welding`, `tool-steel-tooling`; crushing-and-screening: `crushing`; mechanical-and-electrical-engineering: `engineering-materials`.
+- `screen-media` **With:** `punching-and-perforating`: hole pattern, open area and life of perforated plate; `screening-and-sizing` (crushing-and-screening): opening, open area and wire for the cut size; `spring-wire`: wire strength and hook bends for tensioned screens. **See:** `fasteners-and-finishes`, `plastics-forming`, `plate-and-sheet-forming`, `sheet-metal-forming`, `shop-quality`, `structural-and-wear-plate`, `welding-procedures`, `wire-welding`; mechanical-and-electrical-engineering: `friction-and-wear`, `polymers-and-rubber`; crushing-and-screening: `rock-and-particles`.
+- `spring-wire` **With:** `screen-media`: wire strength and hook bends for tensioned screens. **See:** `fasteners-and-finishes`, `plate-and-sheet-forming`, `shop-quality`, `tool-steel-tooling`. **Leads to:** `wire-welding`.
+- `tool-steel-tooling` **With:** `punching-and-perforating`: punch and die steel, and why one chips or galls; `tool-steel-and-thick-plate-welding`: grade and temper before repairing a tool. **See:** `plate-and-sheet-forming`, `sheet-metal-forming`, `spring-wire`, `wear-surfacing`; mechanical-and-electrical-engineering: `engineering-materials`.
+- `plate-rolling` **First:** `structural-and-wear-plate`: yield strength and heat limits of the plate rolled. **See:** `plastics-forming`, `plate-and-sheet-forming`, `plate-cutting-and-machining`, `sheet-metal-forming`, `welding-procedures`.
+- `sheet-metal-forming` **First:** `plate-and-sheet-forming`: gauge against decimal, air bending and bend test strips. **With:** `punching-and-perforating`: how close a hole can sit to a bend. **See:** `cad-to-cut`, `fasteners-and-finishes`, `plastics-forming`, `plate-rolling`, `screen-media`, `tool-steel-tooling`.
+- `punching-and-perforating` **With:** `screen-media`: hole pattern, open area and life of perforated plate; `sheet-metal-forming`: how close a hole can sit to a bend; `tool-steel-tooling`: punch and die steel, and why one chips or galls. **See:** `cutting-process-settings`, `fasteners-and-finishes`, `machine-safety`, `plate-cutting-and-machining`.
+- `plastics-forming` **First:** `polymers-and-rubber` (mechanical-and-electrical-engineering): softening temperature, creep and chemical limits of plastics. **See:** `plate-and-sheet-forming`, `plate-rolling`, `screen-media`, `sheet-metal-forming`, `wear-surfacing`; mechanical-and-electrical-engineering: `engineering-materials`.
+- `cutting-process-settings` **First:** `plate-cutting-and-machining`: choosing the process, edge hardening and hole limits. **See:** `cad-to-cut`, `everyday-process-settings`, `machine-upkeep`, `punching-and-perforating`, `welding-procedures`.
+- `everyday-process-settings` **With:** `welding-procedures`: when a weld needs a written procedure, not a chart. **See:** `cutting-process-settings`, `machine-safety`, `plate-cutting-and-machining`, `tool-steel-and-thick-plate-welding`, `wire-welding`.
+- `wire-welding` **First:** `spring-wire`: wire strength and what heat does to it. **See:** `everyday-process-settings`, `fasteners-and-finishes`, `screen-media`, `tool-steel-and-thick-plate-welding`, `welding-procedures`.
+- `tool-steel-and-thick-plate-welding` **First:** `welding-procedures`: preheat, heat input, hydrogen control and written procedures. **With:** `tool-steel-tooling`: grade and temper before repairing a tool. **See:** `everyday-process-settings`, `plate-cutting-and-machining`, `wear-surfacing`, `wire-welding`.
+- `fasteners-and-finishes` **With:** `chemistry-and-corrosion` (mechanical-and-electrical-engineering): zinc and paint life, pickling, mixed-metal bolts; `statics-and-strength` (mechanical-and-electrical-engineering): bolt preload and joint slip. **See:** `engineering-drawings`, `plate-and-sheet-forming`, `punching-and-perforating`, `screen-media`, `sheet-metal-forming`, `spring-wire`, `welding-procedures`, `wire-welding`; mechanical-and-electrical-engineering: `friction-and-wear`.
+- `shop-quality` **With:** `engineering-drawings`: tolerances and datums an inspection checks against; `six-sigma-and-variation` (process-improvement): gauge studies, capability and charts on real parts. **See:** `buying-machines`, `manufacturing-terms`, `quoting-and-selling`, `screen-media`, `spring-wire`, `stock-and-material-planning`, `structural-and-wear-plate`, `welding-procedures`, `work-instructions`; research-and-decisions: `designing-experiments`; data: `first-statistics-course`, `small-data-statistics`; human-factors: `human-factors`; process-improvement: `improvement-programs`.
+- `machine-upkeep` **With:** `reliability-and-risk` (mechanical-and-electrical-engineering): failure records and what to inspect or replace when; `tracing-a-machine-fault` (mechanical-and-electrical-engineering): logging a fault that comes and goes, proving the fix. **See:** `buying-machines`, `cutting-process-settings`, `machine-safety`, `shop-safety-program`; mechanical-and-electrical-engineering: `controls-and-signals`, `reading-electrical-prints`; operations: `machine-data`; data: `small-data-statistics`; process-improvement: `uptime-and-downtime`, `workplace-and-flow-tools`.
+- `machine-safety` **With:** `buying-machines`: guards and lockout settled before the machine runs; `mechanisms-gears-and-robots` (mechanical-and-electrical-engineering): guards, robot cells and lockout; `noise-control` (audio-and-acoustics): exposure limits and the hearing program for loud machines; `reading-fluid-schematics` (mechanical-and-electrical-engineering): trapped pressure and lockout before opening a line; `shop-safety-program`: guarding and lockout beside the wider OSHA duties; `tracing-a-machine-fault` (mechanical-and-electrical-engineering): lockout and safe testing on a live machine. **See:** `everyday-process-settings`, `machine-upkeep`, `punching-and-perforating`, `wear-surfacing`, `work-instructions`; crushing-and-screening: `bulk-solids-handling`, `screening-and-sizing`; mechanical-and-electrical-engineering: `circuits-logic-and-power`, `friction-and-wear`, `machine-design`, `reliability-and-risk`, `thermodynamics-and-fluids`; audio-and-acoustics: `hearing-and-perception`, `live-sound`; humanities: `history-of-technology-and-failure`; process-improvement: `uptime-and-downtime`, `workplace-and-flow-tools`.
+- `shop-safety-program` **With:** `machine-safety`: guarding and lockout beside the wider OSHA duties; `statics-and-strength` (mechanical-and-electrical-engineering): whether a sling, hook or shop-made lifter will hold. **See:** `machine-upkeep`, `work-instructions`; mechanical-and-electrical-engineering: `chemistry-and-corrosion`, `fatigue-and-fracture`, `polymers-and-rubber`, `reading-fluid-schematics`; humanities: `ethics-and-responsibility`; crushing-and-screening: `rock-and-particles`.
+- `work-instructions` **With:** `studying-work` (human-factors): seeing the real method before writing it. **See:** `machine-safety`, `shop-quality`, `shop-safety-program`, `work-methods-and-layout`; human-factors: `human-factors`; process-improvement: `improvement-programs`, `six-sigma-and-variation`, `time-study`, `uptime-and-downtime`, `value-stream-mapping`, `workplace-and-flow-tools`; house-style: `technical-reports`, `writing-style`; user-experience: `user-help`.
+- `stock-and-material-planning` **With:** `quoting-and-selling`: what plate costs, and what's on hand to promise. **See:** `cad-to-cut`, `shop-quality`, `structural-and-wear-plate`; business-apps: `epicor-engineering-data`, `epicor-kinetic`, `excel-modeling`; optimization-and-scheduling: `optimization-and-scheduling`; process-improvement: `workplace-and-flow-tools`.
+- `quoting-and-selling` **With:** `stock-and-material-planning`: what plate costs, and what's on hand to promise; `time-study` (process-improvement): labor hours a price is built on. **See:** `buying-machines`, `cad-to-cut`, `shop-quality`, `structural-and-wear-plate`; research-and-decisions: `engineering-economics`; business-apps: `epicor-kinetic`.
+- `buying-machines` **With:** `engineering-economics` (research-and-decisions): whether the machine pays, and over how long; `machine-safety`: guards and lockout settled before the machine runs. **See:** `machine-upkeep`, `quoting-and-selling`, `shop-quality`.
+- `work-methods-and-layout` **With:** `time-study` (process-improvement): a standard time from timings, rating and allowances. **See:** `work-instructions`; human-factors: `human-factors`, `studying-work`; process-improvement: `improvement-programs`, `uptime-and-downtime`; operations: `machine-data`; optimization-and-scheduling: `optimization-and-scheduling`, `overrides-and-slack`, `simulation`; crushing-and-screening: `plant-flow-and-balance`; data: `probability-and-statistics`. **Leads to:** process-improvement: `value-stream-mapping`, `workplace-and-flow-tools`.

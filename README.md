@@ -10,8 +10,8 @@
 AI tools are quick, and confident even when they're wrong or out of date. These skills give them
 what an experienced colleague would: the rule, the reason for it, when to do something else, and
 the source to check it against. They cover building software, running a small company's IT,
-fabricating metal, the engineering behind the machines that do it, crushing and screening rock,
-and sound.
+fabricating metal, the engineering behind the machines that do it, improving how the work flows,
+crushing and screening rock, sound, and the math and science under all of it.
 
 They're written for Claude, ChatGPT, Gemini, Codex, Copilot, Cursor and
 [any AI that can read a page](#install), on Windows 11 and Linux.
@@ -160,7 +160,8 @@ certified welder.
 
 ## Skills
 
-Each skill opens with a table of its modules and when to read each. The first belongs to the
+Each skill opens with a table of its modules and when to read each, and lists what goes with each
+one: what to read first, and what's usually needed beside it. The first skill belongs to the
 `standards` plugin and the last three to `personal`; the rest are in `engineering`.
 
 ### Set up a repository and work with AI agents
@@ -198,7 +199,7 @@ Each skill opens with a table of its modules and when to read each. The first be
 | [`operations`](skills/operations/SKILL.md) | A small company's IT: Windows Server, Microsoft 365, email, payment fraud, protecting PCs and the first hours of a break-in, backups, networks, phones, shop machines, Linux and cloud services |
 | [`business-apps`](skills/business-apps/SKILL.md) | Word, Excel, PDF, Google Sheets, Microsoft 365, Epicor Kinetic and SOLIDWORKS |
 | [`manufacturing`](skills/manufacturing/SKILL.md) | Metal fabrication: choosing plate, cutting, bending, welding, machining, drawings and quality; stock, quotes and shipping; work instructions; safety, with draft lockout and safety forms; and buying, guarding and maintaining machines |
-| [`mechanical-and-electrical-engineering`](skills/mechanical-and-electrical-engineering/SKILL.md) | Machine drawings, PLCs and faults, and engineering at about fifth-year level: math, strength, machine parts, fatigue, materials, vibration, motors, electronics, heat, fluids and controls |
+| [`mechanical-and-electrical-engineering`](skills/mechanical-and-electrical-engineering/SKILL.md) | Machine drawings, PLCs and faults, and engineering at about fifth-year level: math, strength, machine parts, gears and robots, fatigue, materials, vibration, motors, circuits, electronics, heating and cooling, pumps and fluids, and controls |
 | [`crushing-and-screening`](skills/crushing-and-screening/SKILL.md) | Rock, gravel, recycled concrete and topsoil: testing it, crushers and settings, sizing screens, conveyors and bins, dust, and balancing a whole plant |
 | [`process-improvement`](skills/process-improvement/SKILL.md) | Lean, 5S, Six Sigma and the rest compared: value stream maps, changeovers, control charts, time studies, uptime, and what a procedure on each needs |
 | [`audio-and-acoustics`](skills/audio-and-acoustics/SKILL.md) | Sound: measuring it, quieting machines and rooms, loudspeakers and microphones, digital audio, recording and mixing, meetings and shows, podcasts, and what people hear |
@@ -237,8 +238,9 @@ flowchart TB
 
 ## What comes next
 
-Being written now: engineering built around everyday jobs, such as a pump that won't make its flow,
-and what each trade expects of an operator, a welder or a maintenance technician. After those come
+Being written now: more engineering built around everyday jobs, such as a frame that sags, a list of
+lean and quality terms, and hands-on shop work from the first day up: safe work, rigging, measuring,
+reading a print, cutting, welding, fitting and machining. After those come
 taxes, retirement, saving and business finance, then
 modules on testing features that use AI, building MCP servers, desktop programs with Qt, Linux PCs
 at work, a home server and network, and a company's public pages. Each of those waits for its

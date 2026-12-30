@@ -48,7 +48,7 @@ and mounts, and `electronics` for circuits. Open the earlier one too when a requ
 Read the module that fits the request, and each one a request spans. Each holds its rules,
 mistakes, audit checks, reasons, dated facts and sources.
 
-Then find that module's entry in [assets/related.md](assets/related.md). It names what to read
+Then search [assets/related.md](assets/related.md) for that module's line. It names what to read
 first, and what's usually needed with it: open those the request needs, not all of them.
 
 | Module | Read it for |

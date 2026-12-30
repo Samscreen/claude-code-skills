@@ -6,6 +6,8 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.103] - 2026-12-30
+
 ### Added
 
 - `process-improvement`, a new skill with six modules: `improvement-programs`, `value-stream-mapping`, `workplace-and-flow-tools`,
@@ -13,11 +15,15 @@ Notable changes to this repository. The format follows
   the evidence for each is, how to run the tools, and what a written procedure for each needs.
 - `math-and-science-basics`, a new skill with five modules: `algebra-geometry-and-trigonometry`, `calculus-and-linear-algebra`,
   `physics-motion-and-energy`, `physics-electricity-light-and-atoms` and `general-chemistry`, from high school to second-year college.
+- Six modules for using engineering, each built on a table of what to measure first: `circuits-logic-and-power`,
+  `mechanisms-gears-and-robots`, `fluid-mechanics`, `power-cycles-exchangers-and-hvac` and
+  `transforms-and-partial-differential-equations` in `mechanical-and-electrical-engineering`, and `first-statistics-course` in `data`.
 - **Every module says what goes with it.** Each skill has a page, `assets/related.md`, naming for each module what to read first, what's
   usually needed with it, what's nearby and what builds on it. More than 1,200 links, each weighted and most with a reason, are kept in one
   list, `docs/module-links.jsonl`. `skillcheck --links` writes the pages, and a check fails a dead link, a module nothing links and a
   circle of things to read first.
-- `equations-and-theory`: 235 more equations and laws, from algebra, physics and chemistry to the figures behind lean and Six Sigma.
+- `equations-and-theory`: 362 more equations and laws, from algebra, physics and chemistry to pumps, circuits, gears and the figures
+  behind lean and Six Sigma. There are 1,261.
 
 ### Changed
 

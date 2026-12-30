@@ -3,7 +3,7 @@ name: data
 description: "SQL and databases: schemas, migrations, indexes, transactions, SQL Server first; messy Excel, CSV and PDF files; statistics and probability; reporting copies; document search. Read it before any of these, and for any question on one."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-29"
+  reviewed: "2026-12-30"
 ---
 
 # Data
@@ -37,7 +37,7 @@ fits before answering. The first three are about databases.
 Read the module that fits the request, and each one a request spans. Each holds its rules,
 mistakes, audit checks, reasons, dated facts and sources.
 
-Then find that module's entry in [assets/related.md](assets/related.md). It names what to read
+Then search [assets/related.md](assets/related.md) for that module's line. It names what to read
 first, and what's usually needed with it: open those the request needs, not all of them.
 
 | Module | Read it for |
@@ -48,6 +48,7 @@ first, and what's usually needed with it: open those the request needs, not all 
 | [`small-data-statistics`](references/small-data-statistics.md) | Telling a real change from luck with 10 to 1,000 records: ranges, zero failures, XmR charts and run rules, rare faults, when to stop looking, defining a measure, and defaults in Excel, SciPy and statsmodels that mislead |
 | [`reporting-copy`](references/reporting-copy.md) | A second copy of a cloud ERP's data for reports, dashboards and small tools, with Epicor Kinetic as the example: ways out, licenses, paging, deletes, a bad load that never replaces a good one, the data's age, daily snapshots, where to keep it, and who may read costs and pay |
 | [`probability-and-statistics`](references/probability-and-statistics.md) | Statistics past a first course: what an interval means, readings that depend on each other, a few machines measured many times, regression and cause, lives with units still running, Weibull and B10, heavy tails, many tests at once, missing values, simulation error, and SciPy or statsmodels defaults that mislead |
+| [`first-statistics-course`](references/first-statistics-course.md) | Statistics from the start: averages and spread, who to sample, chance, binomial, Poisson, normal, confidence ranges, and which test fits: t, chi-square, ANOVA. Did a change help, how many to check, two machines that differ, a supplier's claim, an odd reading |
 
 ## When something here is wrong
 

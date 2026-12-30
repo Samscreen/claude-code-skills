@@ -3,7 +3,7 @@ name: mechanical-and-electrical-engineering
 description: "Mechanical and electrical engineering: prints, faults, PLCs, motors, strength, machine parts, wear, materials, corrosion, heat, fluids, power, controls, math, and the equation or theory behind any rule. Read it before such work or a question on it."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-29"
+  reviewed: "2026-12-30"
 ---
 
 # Mechanical and electrical engineering
@@ -47,11 +47,15 @@ Open the earlier module too when a request leans on it.
 - **Units and checking:** `engineering-calculations`, before any sum someone will rely on,
   `equations-and-theory` for the equation behind it and its source, and `property-data` for a
   material's or a fluid's numbers.
-- **Math:** `applied-mathematics`, then `differential-equations` and `numerical-methods`.
+- **Math:** `applied-mathematics`, then `differential-equations`, `numerical-methods` and
+  `transforms-and-partial-differential-equations`.
 - **Parts:** `statics-and-strength` and `dynamics-and-vibration`, then `machine-design`,
-  `engineering-materials` and `fatigue-and-fracture`.
-- **Heat and energy:** `heat-transfer` and `thermodynamics-and-fluids`, then `systems-and-energy`.
-- **Electrical:** `circuits-and-motors`, then `electronics` and `controls-and-signals`.
+  `engineering-materials` and `fatigue-and-fracture`. For a part that moves on purpose,
+  `mechanisms-gears-and-robots`.
+- **Heat and energy:** `heat-transfer` and `thermodynamics-and-fluids`, then `fluid-mechanics`,
+  `power-cycles-exchangers-and-hvac` and `systems-and-energy`.
+- **Electrical:** `circuits-and-motors` and `circuits-logic-and-power`, then `electronics` and
+  `controls-and-signals`.
 - **Proving it by a test:** `designing-experiments` in `research-and-decisions`,
   `probability-and-statistics` in `data`, and `technical-reports` in `house-style` to write it up.
 
@@ -60,7 +64,7 @@ Open the earlier module too when a request leans on it.
 Read the module that fits the request, and each one a request spans. Each holds its rules,
 mistakes, audit checks, reasons, dated facts and sources.
 
-Then find that module's entry in [assets/related.md](assets/related.md). It names what to read
+Then search [assets/related.md](assets/related.md) for that module's line. It names what to read
 first, and what's usually needed with it: open those the request needs, not all of them.
 
 | Module | Read it for |
@@ -92,6 +96,11 @@ first, and what's usually needed with it: open those the request needs, not all 
 | [`finite-elements`](references/finite-elements.md) | Finite-element simulation, FEA: element choice, locking and hourglassing, restraints, loads, bonded contact, bolts and welds in a model, mesh convergence, averaging, buckling, modes, heat stress, checking a result or someone's report, CAD simulation, CalculiX, PrePoMax, FreeCAD, code_aster |
 | [`electromagnetism-and-power`](references/electromagnetism-and-power.md) | Fields and power supply: Gauss, Ampere, Faraday, skin effect, a wire as an antenna; per unit, transformers, inrush, harmonics, generators, power factor, voltage drop, breaker coordination, arc flash, grounding and bonding, ground rods, lightning, surge, electrical noise, lifting magnets |
 | [`reliability-and-risk`](references/reliability-and-risk.md) | How often equipment fails and what to do about it: MTBF, bathtub curve, series, parallel and backup units, common cause, availability, planned or condition-based replacement, how many spares, FMEA and action priority, fault trees, bow-ties, risk matrices, root cause without blame, and PL and SIL in outline |
+| [`transforms-and-partial-differential-equations`](references/transforms-and-partial-differential-equations.md) | Laplace and Fourier transforms, separable equations, heat, wave and Laplace equations, Bessel and Legendre, which method fits which edges: how long a thick plate takes to cool through, a panel's natural frequencies, a tank that empties, a sensor's lag, ringing near a jump |
+| [`circuits-logic-and-power`](references/circuits-logic-and-power.md) | A circuit misbehaving on a machine or bench: a sensor that reads wrong, a relay or solenoid that chatters, a supply that sags, a drive that trips, a phantom voltage, phases out of balance; picking node, Thevenin, transient, phasor or logic methods and the meter or scope reading that proves each |
+| [`mechanisms-gears-and-robots`](references/mechanisms-gears-and-robots.md) | Picking or fixing something that moves on purpose: a gearmotor for an indexing table, inertia ratio, backlash, a gantry that loses position or racks, a chain that jumps, a gearbox that runs hot, a linkage, cam or planetary ratio, a robot's reach, payload, grip and singularities, and the current robot standard |
+| [`fluid-mechanics`](references/fluid-mechanics.md) | A pump that won't make its flow, air pressure that sags at a tool, a slow air cylinder, dust left in a duct or a weak hood, a wash, coolant or spray line, water hammer, drains, a flow meter you doubt, pipe and fitting losses, or whether a CFD study is worth it |
+| [`power-cycles-exchangers-and-hvac`](references/power-cycles-exchangers-and-hvac.md) | Heating, cooling or ventilating a shop: a cold shop, makeup air, an overheating control cabinet, a chiller that trips, sweating steel or air lines, an open door, heat exchangers, boilers, engine, steam and refrigeration cycles, or the US refrigerant, furnace and SEER2 rules in force |
 
 ## When something here is wrong
 

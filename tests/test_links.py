@@ -50,9 +50,9 @@ def test_a_page_says_each_link_from_both_ends(repo):
     built(repo, *GOOD)
     demo = (repo.root / "skills/demo" / links.PAGE).read_text(encoding="utf-8")
     assert "- `bolts` **First:** `loads`: what the joint carries.\n" in demo
-    assert "- `loads` **See:** `algebra` (sums). **Leads to:** `bolts`.\n" in demo
+    assert "- `loads` **See:** sums: `algebra`. **Leads to:** `bolts`.\n" in demo
     sums = (repo.root / "skills/sums" / links.PAGE).read_text(encoding="utf-8")
-    assert "- `algebra` **See:** `loads` (demo).\n" in sums
+    assert "- `algebra` **See:** demo: `loads`.\n" in sums
     assert "`bolts`" not in sums
 
 
@@ -138,9 +138,9 @@ def test_a_router_that_never_points_to_its_page_fires(repo):
     assert found(repo) == ["skills/demo/SKILL.md: doesn't point to its page; copy POINTER"]
 
 
-def test_a_page_too_long_for_claude_ai_fires(repo, monkeypatch):
+def test_a_page_too_long_to_search_fires(repo, monkeypatch):
     built(repo, *GOOD)
-    monkeypatch.setattr(links.modules, "MAX_CHARACTERS", 500)
+    monkeypatch.setattr(links, "PAGE_CHARACTERS", 500)
     assert any("characters, over 500" in text for text in found(repo))
 
 

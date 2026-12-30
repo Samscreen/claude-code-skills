@@ -1,0 +1,58 @@
+[
+  {
+    "query": "we changed the wheel on 8 dies and got more parts per grind, is that real or just luck",
+    "should_trigger": true
+  },
+  {
+    "query": "how many of these 40 castings do I have to check to be pretty sure they're ok",
+    "should_trigger": true
+  },
+  {
+    "query": "three machines, five parts each, are they actually making different sizes",
+    "should_trigger": true
+  },
+  {
+    "query": "supplier says 1% bad and I found 3 in 60, can I send the lot back",
+    "should_trigger": true
+  },
+  {
+    "query": "one of my readings looks way off, can I throw it out",
+    "should_trigger": true
+  },
+  {
+    "query": "night shift has fewer rejects than days, does that mean they're better",
+    "should_trigger": true
+  },
+  {
+    "query": "what's the difference between a paired t test and a regular one",
+    "should_trigger": true
+  },
+  {
+    "query": "I'm taking intro stats, explain what a p value is without the jargon",
+    "should_trigger": true
+  },
+  {
+    "query": "same 50 parts checked pass or fail before and after the coating, did it help",
+    "should_trigger": true
+  },
+  {
+    "query": "we had 4 injuries last year and 1 this year, is the program working",
+    "should_trigger": false,
+    "note": "`small-data-statistics`"
+  },
+  {
+    "query": "plan me a test of three feeds and two coolants with the fewest runs",
+    "should_trigger": false,
+    "note": "`designing-experiments`"
+  },
+  {
+    "query": "set up a control chart and Cpk for this bore",
+    "should_trigger": false,
+    "note": "`six-sigma-and-variation`"
+  },
+  {
+    "query": "a test is 99% accurate and came back positive, what are the odds it's right",
+    "should_trigger": false,
+    "note": "`probability-and-statistics`"
+  }
+]

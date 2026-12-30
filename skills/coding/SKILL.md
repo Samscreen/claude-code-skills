@@ -72,7 +72,7 @@ the fact's row is in whichever module holds it.
 tasks and Go contexts, threads and processes, caches, and helper programs left running. Open it as
 well.
 
-Then find that module's entry in [assets/related.md](assets/related.md). It names what to read
+Then search [assets/related.md](assets/related.md) for that module's line. It names what to read
 first, and what's usually needed with it: open those the request needs, not all of them.
 
 | Module | Read it for |

@@ -251,6 +251,12 @@
 {"from": "circuits-and-motors", "to": "controls-and-signals", "weight": 1, "why": "drive noise and speed loop tuning"}
 {"from": "circuits-and-motors", "to": "electronics", "weight": 1, "why": "drives and motors against circuits on a board"}
 {"from": "circuits-and-motors", "to": "reading-electrical-prints", "weight": 1, "why": "finding the motor circuit on the drawing"}
+{"from": "circuits-logic-and-power", "to": "physics-electricity-light-and-atoms", "weight": 3, "why": "volts, amps, fields and basic circuits"}
+{"from": "circuits-logic-and-power", "to": "circuits-and-motors", "weight": 2, "why": "motor starting, overloads and wire sizes"}
+{"from": "circuits-logic-and-power", "to": "electronics", "weight": 2, "why": "parts and noise on the board"}
+{"from": "circuits-logic-and-power", "to": "reading-electrical-prints", "weight": 2, "why": "finding the wire on the drawing"}
+{"from": "circuits-logic-and-power", "to": "electromagnetism-and-power", "weight": 1, "why": "transformers, faults and harmonics"}
+{"from": "circuits-logic-and-power", "to": "machine-safety", "weight": 1, "why": "lockout before a hand goes in"}
 {"from": "cloud", "to": "kubernetes", "weight": 1, "why": "the account and support window behind a managed cluster"}
 {"from": "cloud", "to": "log-analysis", "weight": 1, "why": "reading the logs a cloud account keeps"}
 {"from": "cloud", "to": "microsoft-365-admin", "weight": 1, "why": "emergency accounts and admin sign-in in Entra ID"}
@@ -299,6 +305,7 @@
 {"from": "configuration", "to": "windows-and-linux", "weight": 1, "why": "where settings live on each system"}
 {"from": "controls-and-signals", "to": "differential-equations", "weight": 3, "why": "time constants, damping and stability of a loop"}
 {"from": "controls-and-signals", "to": "dynamics-and-vibration", "weight": 2, "why": "taking a vibration spectrum and knowing what it means"}
+{"from": "controls-and-signals", "to": "transforms-and-partial-differential-equations", "weight": 2, "why": "Laplace transforms behind every loop"}
 {"from": "controls-and-signals", "to": "machine-upkeep", "weight": 1, "why": "grounding a plasma table against noise"}
 {"from": "controls-and-signals", "to": "plc-and-machine-networks", "weight": 1, "why": "the program and wiring around a control loop"}
 {"from": "cpp-coding", "to": "error-handling", "weight": 1, "why": "exceptions or error values, and cleaning up"}
@@ -367,6 +374,7 @@
 {"from": "design-systems", "to": "tables-and-grids", "weight": 1, "why": "one table component for every screen"}
 {"from": "design-systems", "to": "tool-families", "weight": 1, "why": "one look shared across several tools"}
 {"from": "designing-experiments", "to": "probability-and-statistics", "weight": 3, "why": "variance, power and what a test can show"}
+{"from": "designing-experiments", "to": "first-statistics-course", "weight": 2, "why": "which test reads the result"}
 {"from": "designing-experiments", "to": "small-data-statistics", "weight": 2, "why": "how many yes-or-no results are enough"}
 {"from": "designing-experiments", "to": "engineering-calculations", "weight": 1, "why": "uncertainty in what each run measures"}
 {"from": "designing-experiments", "to": "shop-quality", "weight": 1, "why": "checking the gauge before the trial"}
@@ -431,6 +439,7 @@
 {"from": "dynamics-and-vibration", "to": "physics-motion-and-energy", "weight": 3, "why": "forces, energy, spin and springs behind every shaking machine"}
 {"from": "dynamics-and-vibration", "to": "statics-and-strength", "weight": 2, "why": "whether a shaking frame or shaft cracks"}
 {"from": "dynamics-and-vibration", "to": "differential-equations", "weight": 1, "why": "solving the equations of motion"}
+{"from": "dynamics-and-vibration", "to": "transforms-and-partial-differential-equations", "weight": 1, "why": "natural frequencies of a panel"}
 {"from": "electromagnetism-and-power", "to": "circuits-and-motors", "weight": 3, "why": "three-phase power, wire size and motor load"}
 {"from": "electromagnetism-and-power", "to": "physics-electricity-light-and-atoms", "weight": 3, "why": "charge, fields, induction and capacitors"}
 {"from": "electromagnetism-and-power", "to": "applied-mathematics", "weight": 1, "why": "complex numbers and vector calculus for fields and phasors"}
@@ -547,12 +556,18 @@
 {"from": "finite-elements", "to": "dynamics-and-vibration", "weight": 1, "why": "natural frequencies of a shaking machine"}
 {"from": "finite-elements", "to": "fatigue-and-fracture", "weight": 1, "why": "turning a computed stress into a life"}
 {"from": "finite-elements", "to": "numerical-methods", "weight": 1, "why": "solvers, conditioning and convergence"}
+{"from": "first-statistics-course", "to": "small-data-statistics", "weight": 2, "why": "what a handful of counts can show"}
+{"from": "first-statistics-course", "to": "algebra-geometry-and-trigonometry", "weight": 1, "why": "the algebra the formulas use"}
+{"from": "first-statistics-course", "to": "shop-quality", "weight": 1, "why": "how many parts to check on the floor"}
 {"from": "flaky-tests", "to": "performance-and-concurrency", "weight": 2, "why": "races behind a test that comes and goes"}
 {"from": "flaky-tests", "to": "screenshot-tests", "weight": 2, "why": "pictures that differ from run to run"}
 {"from": "flaky-tests", "to": "test-gates", "weight": 1, "why": "a test that never fails or fails at random"}
 {"from": "flaky-tests", "to": "test-oracles", "weight": 1, "why": "a check that wavers because its reference does"}
 {"from": "flaky-tests", "to": "test-strategy", "weight": 1, "why": "test data shared between tests"}
 {"from": "flaky-tests", "to": "testing-patterns", "weight": 1, "why": "runner settings that retry or shuffle tests"}
+{"from": "fluid-mechanics", "to": "physics-motion-and-energy", "weight": 3, "why": "pressure, energy and momentum"}
+{"from": "fluid-mechanics", "to": "property-data", "weight": 2, "why": "density, viscosity and vapor pressure"}
+{"from": "fluid-mechanics", "to": "reading-fluid-schematics", "weight": 2, "why": "finding the part on the print"}
 {"from": "forms", "to": "html-coding", "weight": 2, "why": "a web form's markup, bounds and CSRF protection"}
 {"from": "forms", "to": "interface-text", "weight": 2, "why": "labels, hints and button words on a form"}
 {"from": "forms", "to": "interface-patterns", "weight": 1, "why": "where forms sit in a screen's layout"}
@@ -602,6 +617,7 @@
 {"from": "heat-transfer", "to": "differential-equations", "weight": 2, "why": "solving how temperature changes with time and depth"}
 {"from": "heat-transfer", "to": "property-data", "weight": 2, "why": "conductivity, specific heat and emissivity of the real material"}
 {"from": "heat-transfer", "to": "thermodynamics-and-fluids", "weight": 2, "why": "how much heat there is and how fast it moves"}
+{"from": "heat-transfer", "to": "transforms-and-partial-differential-equations", "weight": 2, "why": "how long a thick part takes to cool through"}
 {"from": "history-of-technology-and-failure", "to": "machine-safety", "weight": 1, "why": "where guarding and lockout rules came from"}
 {"from": "html-coding", "to": "web-security", "weight": 2, "why": "pages and forms that show what people typed"}
 {"from": "html-coding", "to": "internationalization", "weight": 1, "why": "markup for text that runs right to left"}
@@ -762,6 +778,11 @@
 {"from": "markdown-format", "to": "repo-structure", "weight": 1, "why": "naming Markdown files"}
 {"from": "markdown-linting", "to": "markdown-format", "weight": 3, "why": "the layout rules a linter is set to check"}
 {"from": "markdown-linting", "to": "prose-check", "weight": 2, "why": "words and structure checked in one CI job"}
+{"from": "mechanisms-gears-and-robots", "to": "dynamics-and-vibration", "weight": 3, "why": "inertia, torque and motion"}
+{"from": "mechanisms-gears-and-robots", "to": "controls-and-signals", "weight": 2, "why": "tuning a servo that hunts"}
+{"from": "mechanisms-gears-and-robots", "to": "machine-design", "weight": 2, "why": "shaft, bearing and gear strength"}
+{"from": "mechanisms-gears-and-robots", "to": "machine-safety", "weight": 2, "why": "guards, robot cells and lockout"}
+{"from": "mechanisms-gears-and-robots", "to": "circuits-and-motors", "weight": 1, "why": "motor sizing and starting"}
 {"from": "microsoft-365-admin", "to": "payment-fraud-and-insurance", "weight": 2, "why": "hijacked mailboxes and hidden forwarding rules"}
 {"from": "microsoft-365-admin", "to": "people-leaving", "weight": 2, "why": "closing an account and handing over its mailbox"}
 {"from": "microsoft-365-admin", "to": "microsoft-365-automation", "weight": 1, "why": "app consent and admin settings a flow meets"}
@@ -873,6 +894,10 @@
 {"from": "polymers-and-rubber", "to": "screen-media", "weight": 1, "why": "urethane and rubber screen panels"}
 {"from": "polymers-and-rubber", "to": "shop-safety-program", "weight": 1, "why": "the law on isocyanates and solvents"}
 {"from": "polymers-and-rubber", "to": "statics-and-strength", "weight": 1, "why": "stress, strain and shape in a rubber pad"}
+{"from": "power-cycles-exchangers-and-hvac", "to": "thermodynamics-and-fluids", "weight": 3, "why": "energy, steam and gas laws"}
+{"from": "power-cycles-exchangers-and-hvac", "to": "fluid-mechanics", "weight": 2, "why": "duct and pipe losses"}
+{"from": "power-cycles-exchangers-and-hvac", "to": "heat-transfer", "weight": 2, "why": "how fast heat crosses a wall or coil"}
+{"from": "power-cycles-exchangers-and-hvac", "to": "systems-and-energy", "weight": 1, "why": "what the energy costs over a year"}
 {"from": "power-query-and-dax", "to": "sql-craftsman", "weight": 1, "why": "writing the query the model folds into"}
 {"from": "powershell-scripts", "to": "powershell-security", "weight": 2, "why": "PowerShell scripts that hold credentials or take input"}
 {"from": "powershell-scripts", "to": "windows-admin", "weight": 2, "why": "scripts that change Windows servers and accounts"}
@@ -885,6 +910,7 @@
 {"from": "privacy-and-compliance", "to": "supply-chain-security", "weight": 1, "why": "SBOMs and scans the EU rules ask for"}
 {"from": "privacy-and-compliance", "to": "telemetry-setup", "weight": 1, "why": "consent before telemetry leaves a user's PC"}
 {"from": "privacy-and-compliance", "to": "testing-with-people", "weight": 1, "why": "consent and recordings of people in a test"}
+{"from": "probability-and-statistics", "to": "first-statistics-course", "weight": 3, "why": "averages, spread, chance and the first tests"}
 {"from": "probability-and-statistics", "to": "algebra-geometry-and-trigonometry", "weight": 1, "why": "counting arrangements and powers for simple odds"}
 {"from": "probability-and-statistics", "to": "applied-mathematics", "weight": 1, "why": "matrices behind regression"}
 {"from": "progress-and-notifications", "to": "usability-review", "weight": 1, "why": "status that is current and true"}
@@ -1033,6 +1059,7 @@
 {"from": "simulation", "to": "probability-and-statistics", "weight": 3, "why": "random draws, repeats and confidence intervals"}
 {"from": "simulation", "to": "work-methods-and-layout", "weight": 1, "why": "testing a layout before moving machines"}
 {"from": "six-sigma-and-variation", "to": "probability-and-statistics", "weight": 3, "why": "standard deviation and the normal curve"}
+{"from": "six-sigma-and-variation", "to": "first-statistics-course", "weight": 2, "why": "spread, sampling and which test fits"}
 {"from": "six-sigma-and-variation", "to": "shop-quality", "weight": 2, "why": "gauge studies, capability and charts on real parts"}
 {"from": "six-sigma-and-variation", "to": "designing-experiments", "weight": 1, "why": "trials in the improve step"}
 {"from": "six-sigma-and-variation", "to": "reliability-and-risk", "weight": 1, "why": "FMEA done properly"}
@@ -1113,6 +1140,7 @@
 {"from": "testing-with-people", "to": "studying-work", "weight": 1, "why": "watching people without leading them"}
 {"from": "testing-with-people", "to": "user-help", "weight": 1, "why": "whether people find and use the help"}
 {"from": "thermodynamics-and-fluids", "to": "physics-motion-and-energy", "weight": 3, "why": "pressure, gas laws, energy and flow basics"}
+{"from": "thermodynamics-and-fluids", "to": "fluid-mechanics", "weight": 2, "why": "pipe, pump and air-line trouble worked through"}
 {"from": "thermodynamics-and-fluids", "to": "property-data", "weight": 2, "why": "density, viscosity and vapor pressure of the real fluid"}
 {"from": "thermodynamics-and-fluids", "to": "machine-safety", "weight": 1, "why": "stored air and pressure tests"}
 {"from": "time-study", "to": "engineering-calculations", "weight": 1, "why": "rounding and uncertainty in a timed average"}
@@ -1130,10 +1158,13 @@
 {"from": "tool-steel-tooling", "to": "sheet-metal-forming", "weight": 1, "why": "folder and brake tools for thin sheet"}
 {"from": "tool-steel-tooling", "to": "wear-surfacing", "weight": 1, "why": "hardfacing a worn tool edge"}
 {"from": "tracing-a-machine-fault", "to": "reading-electrical-prints", "weight": 3, "why": "which contacts sit in the dead circuit"}
+{"from": "tracing-a-machine-fault", "to": "circuits-logic-and-power", "weight": 2, "why": "the reading that proves each cause"}
 {"from": "tracing-a-machine-fault", "to": "machine-safety", "weight": 2, "why": "lockout and safe testing on a live machine"}
 {"from": "tracing-a-machine-fault", "to": "machine-upkeep", "weight": 2, "why": "logging a fault that comes and goes, proving the fix"}
 {"from": "tracing-a-machine-fault", "to": "plc-and-machine-networks", "weight": 2, "why": "using the controller's lights and addresses to find a fault"}
 {"from": "tracing-a-machine-fault", "to": "reading-fluid-schematics", "weight": 1, "why": "when the fault is air or oil, not wiring"}
+{"from": "transforms-and-partial-differential-equations", "to": "calculus-and-linear-algebra", "weight": 3, "why": "integrals, series and complex numbers"}
+{"from": "transforms-and-partial-differential-equations", "to": "differential-equations", "weight": 2, "why": "numerical solvers when no formula fits"}
 {"from": "triathlon", "to": "checking-and-deciding", "weight": 1, "why": "weighing a training claim or a weak study"}
 {"from": "type-and-fonts", "to": "visual-theme", "weight": 2, "why": "text sizes and fonts named as tokens"}
 {"from": "type-and-fonts", "to": "wall-displays", "weight": 1, "why": "text size by reading distance"}

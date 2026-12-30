@@ -8,35 +8,11 @@ Written by `skillcheck --links` from the list in the source repository,
 - **See:** only if the request reaches that far.
 - **Leads to:** modules that build on this one.
 
-A name in brackets is the skill that holds it. If you don't have that skill, say so and go on.
+The skill that holds a module is in brackets after it, or before a list of them. If you don't have
+that skill, say so and go on.
 
-- `algebra-geometry-and-trigonometry` **See:** `applied-mathematics`
-  (mechanical-and-electrical-engineering), `cad-to-cut` (manufacturing), `discrete-mathematics`
-  (computer-science), `engineering-calculations` (mechanical-and-electrical-engineering),
-  `numerical-methods` (mechanical-and-electrical-engineering), `probability-and-statistics` (data).
-  **Leads to:** `calculus-and-linear-algebra`, `general-chemistry`, `physics-motion-and-energy`.
-- `calculus-and-linear-algebra` **First:** `algebra-geometry-and-trigonometry`: functions, logs and
-  trigonometry that calculus works on. **See:** `physics-motion-and-energy`. **Leads to:**
-  `applied-mathematics` (mechanical-and-electrical-engineering), `differential-equations`
-  (mechanical-and-electrical-engineering), `numerical-methods`
-  (mechanical-and-electrical-engineering).
-- `physics-motion-and-energy` **First:** `algebra-geometry-and-trigonometry`: triangles, powers and
-  rearranging a formula. **See:** `acoustics` (audio-and-acoustics), `calculus-and-linear-algebra`,
-  `engineering-calculations` (mechanical-and-electrical-engineering), `general-chemistry`,
-  `heat-transfer` (mechanical-and-electrical-engineering), `reading-fluid-schematics`
-  (mechanical-and-electrical-engineering), `statics-and-strength`
-  (mechanical-and-electrical-engineering), `systems-and-energy`
-  (mechanical-and-electrical-engineering). **Leads to:** `dynamics-and-vibration`
-  (mechanical-and-electrical-engineering), `friction-and-wear`
-  (mechanical-and-electrical-engineering), `physics-electricity-light-and-atoms`,
-  `thermodynamics-and-fluids` (mechanical-and-electrical-engineering).
-- `physics-electricity-light-and-atoms` **First:** `physics-motion-and-energy`: force, work and
-  energy behind voltage and fields. **See:** `general-chemistry`, `heat-transfer`
-  (mechanical-and-electrical-engineering). **Leads to:** `circuits-and-motors`
-  (mechanical-and-electrical-engineering), `electromagnetism-and-power`
-  (mechanical-and-electrical-engineering), `electronics` (mechanical-and-electrical-engineering).
-- `general-chemistry` **First:** `algebra-geometry-and-trigonometry`: logs, powers and ratios for pH
-  and moles. **See:** `physics-electricity-light-and-atoms`, `physics-motion-and-energy`,
-  `thermodynamics-and-fluids` (mechanical-and-electrical-engineering). **Leads to:**
-  `chemistry-and-corrosion` (mechanical-and-electrical-engineering), `polymers-and-rubber`
-  (mechanical-and-electrical-engineering).
+- `algebra-geometry-and-trigonometry` **See:** mechanical-and-electrical-engineering: `applied-mathematics`, `engineering-calculations`, `numerical-methods`; manufacturing: `cad-to-cut`; computer-science: `discrete-mathematics`; data: `first-statistics-course`, `probability-and-statistics`. **Leads to:** `calculus-and-linear-algebra`, `general-chemistry`, `physics-motion-and-energy`.
+- `calculus-and-linear-algebra` **First:** `algebra-geometry-and-trigonometry`: functions, logs and trigonometry that calculus works on. **See:** `physics-motion-and-energy`. **Leads to:** mechanical-and-electrical-engineering: `applied-mathematics`, `differential-equations`, `numerical-methods`, `transforms-and-partial-differential-equations`.
+- `physics-motion-and-energy` **First:** `algebra-geometry-and-trigonometry`: triangles, powers and rearranging a formula. **See:** `calculus-and-linear-algebra`, `general-chemistry`; audio-and-acoustics: `acoustics`; mechanical-and-electrical-engineering: `engineering-calculations`, `heat-transfer`, `reading-fluid-schematics`, `statics-and-strength`, `systems-and-energy`. **Leads to:** `physics-electricity-light-and-atoms`; mechanical-and-electrical-engineering: `dynamics-and-vibration`, `fluid-mechanics`, `friction-and-wear`, `thermodynamics-and-fluids`.
+- `physics-electricity-light-and-atoms` **First:** `physics-motion-and-energy`: force, work and energy behind voltage and fields. **See:** `general-chemistry`; mechanical-and-electrical-engineering: `heat-transfer`. **Leads to:** mechanical-and-electrical-engineering: `circuits-and-motors`, `circuits-logic-and-power`, `electromagnetism-and-power`, `electronics`.
+- `general-chemistry` **First:** `algebra-geometry-and-trigonometry`: logs, powers and ratios for pH and moles. **See:** `physics-electricity-light-and-atoms`, `physics-motion-and-energy`; mechanical-and-electrical-engineering: `thermodynamics-and-fluids`. **Leads to:** mechanical-and-electrical-engineering: `chemistry-and-corrosion`, `polymers-and-rubber`.

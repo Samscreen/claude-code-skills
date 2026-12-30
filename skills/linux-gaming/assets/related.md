@@ -8,7 +8,7 @@ Written by `skillcheck --links` from the list in the source repository,
 - **See:** only if the request reaches that far.
 - **Leads to:** modules that build on this one.
 
-A name in brackets is the skill that holds it. If you don't have that skill, say so and go on.
+The skill that holds a module is in brackets after it, or before a list of them. If you don't have
+that skill, say so and go on.
 
-- `linux-gaming` **See:** `linux` (operations), `log-analysis` (operations), `mixed-windows-linux`
-  (operations).
+- `linux-gaming` **See:** operations: `linux`, `log-analysis`, `mixed-windows-linux`.
