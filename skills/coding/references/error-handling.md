@@ -168,7 +168,7 @@ Versions, dates and defaults, each named elsewhere in this module by its ID.
 | `eh-php-throwable` | PHP: `$previous` takes any `Throwable`; `Error` isn't an `Exception` | [Exception::__construct](https://www.php.net/manual/en/exception.construct.php), [Error](https://www.php.net/manual/en/class.error.php) | "?Throwable $previous = null" and "class Error implements Throwable" | 2026-11-16 | 2027-05-16 |
 | `eh-ruby-cause` | Ruby: `cause` defaults to `$!` | [Kernel (3.4)](https://docs.ruby-lang.org/en/3.4/Kernel.html) | "If keyword argument cause is not given, the cause is the value of $!." | 2026-11-16 | 2027-05-16 |
 | `eh-rust-result` | Rust: `Result` for expected failure | [The Book, 9.3](https://doc.rust-lang.org/book/ch09-03-to-panic-or-not-to-panic.html) | "However, when failure is expected, it’s more appropriate to return a Result than to make a panic! call." | 2026-11-16 | 2027-05-16 |
-| `eh-rust-crates` | thiserror 2.0.24 (2026-12-23); anyhow 1.0.105 (2026-11-23) | [anyhow](https://raw.githubusercontent.com/dtolnay/anyhow/master/README.md), [crates.io](https://crates.io/api/v1/crates/thiserror), [crates.io](https://crates.io/api/v1/crates/anyhow) | "This is common in application code." and "\"max_stable_version\":\"2.0.24\"" and "\"max_stable_version\":\"1.0.105\"" | 2026-12-24 | 2027-03-24 |
+| `eh-rust-crates` | thiserror 2.0.27 (2026-12-28); anyhow 1.0.105 (2026-11-23) | [anyhow](https://raw.githubusercontent.com/dtolnay/anyhow/master/README.md), [crates.io](https://crates.io/api/v1/crates/thiserror), [crates.io](https://crates.io/api/v1/crates/anyhow) | "This is common in application code." and "\"max_stable_version\":\"2.0.27\"" and "\"max_stable_version\":\"1.0.105\"" | 2026-12-29 | 2027-03-29 |
 
 ## Sources
 

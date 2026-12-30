@@ -115,12 +115,12 @@ components that don't exist (fact `dsys-atl-fail`). Ways to give one the system,
 | The system's own MCP server | You use that system | A program to trust and update |
 | DESIGN.md | A prototype, or a tool that can't read your code | Rebuilds parts instead of reusing them |
 
-| MCP server or tool | Version, 2026-12-26 | Notes |
+| MCP server or tool | Version, 2026-12-29 | Notes |
 |---|---|---|
 | `@primer/mcp` | 1.1.4 | Runs locally; checks CSS for tokens (fact `dsys-primer-mcp`) |
 | `@atlaskit/ads-mcp` | 3.0.8 | Runs locally (fact `dsys-ads-version`) |
 | Carbon MCP | Hosted by IBM | Needs an IBMid sign-in (fact `dsys-carbon-mcp`) |
-| `@storybook/addon-mcp` | 11.1.0 | In Storybook's own dev server (fact `dsys-sb-version`) |
+| `@storybook/addon-mcp` | 11.1.2 | In Storybook's own dev server (fact `dsys-sb-version`) |
 | Figma Code Connect | 2.2.0 | Links Figma parts to code; template files are the kept way (facts `dsys-figma-version`, `dsys-figma-templates`) |
 
 An MCP server runs with the agent's rights and feeds it text: treat it as `ai-agent-security` says.
@@ -191,7 +191,7 @@ Severity uses the standard's status words.
 | `dsys-atl-lint` | Atlassian: lint for people and agents | [2026-06-15](https://www.atlassian.com/blog/how-we-build/atlassians-design-md-is-here-what-we-learned-testing-portable-design-context-in-practice) | "for humans and agents alike with no token spend at all" | 2026-12-26 | 2027-06-26 |
 | `dsys-atl-cli` | Atlassian's own figures, command line against server | [2026-09-16](https://www.atlassian.com/blog/ai-at-work/giving-ai-agents-design-system-context-from-the-terminal-what-we-learned-building-a-cli) | Checked by hand, 2026-12-26: “Sessions completed 8% faster” and “surfaces the CLI command by default” | 2026-12-26 | 2027-06-26 |
 | `dsys-sb-skills` | Storybook 11: skills over MCP for most | [Storybook MCP](https://storybook.js.org/docs/ai/mcp/overview) | "For most setups, we recommend skills." | 2026-12-26 | 2027-03-26 |
-| `dsys-sb-version` | Storybook's MCP addon | [npm](https://registry.npmjs.org/@storybook/addon-mcp) | "\"latest\":\"11.1.0\"" | 2026-12-26 | 2027-03-26 |
+| `dsys-sb-version` | Storybook's MCP addon | [npm](https://registry.npmjs.org/@storybook/addon-mcp) | "\"latest\":\"11.1.2\"" | 2026-12-29 | 2027-03-29 |
 | `dsys-figma-version` | Code Connect | [npm](https://registry.npmjs.org/@figma/code-connect) | "\"latest\":\"2.2.0\"" | 2026-12-26 | 2027-03-26 |
 | `dsys-figma-templates` | Code Connect: template files only | [Figma](https://developers.figma.com/docs/code-connect/html/) | "Template files are now the only actively maintained way of using Code Connect." | 2026-12-26 | 2027-06-26 |
 

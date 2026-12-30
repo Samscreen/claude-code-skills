@@ -38,7 +38,7 @@ services run longer:
 
 | Service | Standard support | After it |
 |---|---|---|
-| EKS | 14 months (fact `k8s-eks`) | 12 months of extended support, on by default and charged per cluster hour; then an automatic upgrade |
+| EKS | 14 months (fact `k8s-eks`) | 12 months extended, charged per cluster hour, then an automatic upgrade. A cluster made in the console skips the 12 months by default |
 | AKS | 12 months (fact `k8s-aks`) | Long-term support: one more year, on the Premium tier only |
 | GKE | 14 months (fact `k8s-gke`) | The Extended channel, up to 24 months in all |
 
@@ -231,7 +231,7 @@ Versions, dates and defaults, each named elsewhere by its ID. Checked 2026-12-03
 | `k8s-gateway` | Gateway API's newest tag is v1.7.0 | `git ls-remote --tags https://github.com/kubernetes-sigs/gateway-api` | `refs/tags/v1.7.0` | 2026-12-03 | 2027-03-03 |
 | `k8s-helm-current` | Helm's newest tag is v4.3.2 | `git ls-remote --tags https://github.com/helm/helm` | `refs/tags/v4.3.2` | 2026-12-03 | 2027-03-03 |
 | `k8s-helm3` | Helm 3 security fixes end 2027-02-10 | [Helm blog](https://helm.sh/blog/helm-v3-end-of-life/) | "Security fixes end February 10th, 2027" | 2026-12-03 | 2027-03-03 |
-| `k8s-eks` | EKS: 14 months, then 12 months extended, on by default | [EKS versions](https://docs.aws.amazon.com/eks/latest/userguide/kubernetes-versions.html) | "for the first 14 months after it" and "it enters extended support for the next 12 months" and "Extended support is enabled by default." | 2026-12-03 | 2027-06-03 |
+| `k8s-eks` | EKS: 14 months, then 12 extended; off by default in the console | [EKS versions](https://docs.aws.amazon.com/eks/latest/userguide/kubernetes-versions.html) | "it enters extended support for the next 12 months" and "In the AWS console, the default is STANDARD" and "the default is EXTENDED" | 2026-12-29 | 2027-06-29 |
 | `k8s-eks-134` | 1.34's EKS standard support ended 2026-12-02 | [EKS versions](https://docs.aws.amazon.com/eks/latest/userguide/kubernetes-versions.html) | "1.34 August 27, 2025 October 2, 2025 December 2, 2026" | 2026-12-03 | 2027-06-03 |
 | `k8s-aks` | AKS: 12 months, then LTS on Premium | [AKS versions](https://learn.microsoft.com/en-us/azure/aks/supported-kubernetes-versions), [LTS](https://learn.microsoft.com/en-us/azure/aks/long-term-support) | "AKS follows a 12-month support policy" and "one additional year of long-term support" and "Enabling LTS requires moving your cluster to the Premium tier" | 2026-12-03 | 2027-06-03 |
 | `k8s-gke` | GKE: 14 months, up to 24 on Extended | [Release channels](https://cloud.google.com/kubernetes-engine/docs/concepts/release-channels) | "After the 14-month standard support period" and "up to 24 months" | 2026-12-03 | 2027-06-03 |

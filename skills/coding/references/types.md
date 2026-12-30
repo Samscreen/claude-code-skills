@@ -64,7 +64,7 @@ A count shows whether the ratchet turns. Each command ran on 2026-12-26 on a sma
 | TypeScript | `npx type-coverage --strict --detail` lists each `any` | `--at-least 95` | None in `tsc` |
 | mypy | `mypy --any-exprs-report report pkg` writes `any-exprs.txt` | Compare the file yourself | mypy-baseline (not run) |
 | pyright | `pyright --verifytypes pkg --ignoreexternal`, for a library's public names | Exit 1 under 100% | basedpyright's `--writebaseline` (fact `types-baselines`) |
-| Pyrefly | `pyrefly coverage check pkg --strict` | `--fail-under 90` | `--baseline FILE --update-baseline`, experimental |
+| Pyrefly | `pyrefly coverage check pkg --strict` | `--fail-under 90` | `--baseline FILE --update-baseline` |
 | ty | None found | | The same two options, in preview |
 
 - **The percentages don't compare** between tools. Follow one, hold it, then raise it.
@@ -188,7 +188,7 @@ Severity uses the standard's status words.
 | `types-gao` | Gao, Bird and Barr, 2017 | [Paper](https://discovery.ucl.ac.uk/10064729/1/typestudy.pdf) | Checked by hand, 2026-12-26: “both Flow 0.30 and TypeScript 2.0 successfully detect 15%” | 2026-12-26 | 2027-12-26 |
 | `types-khan` | Khan and others, 2022 | [Paper](https://rebels.cs.uwaterloo.ca/papers/tse2021_khan.pdf) | Checked by hand, 2026-12-26: “15% of the defects could have been prevented by mypy” | 2026-12-26 | 2027-12-26 |
 | `types-bogner` | Bogner and Merkel, 2022 | [arXiv](https://arxiv.org/abs/2203.11115) | "more than 60% larger (0.126 vs. 0.206)" | 2026-12-26 | 2027-12-26 |
-| `types-baselines` | basedpyright, Pyrefly and ty keep a baseline | [basedpyright](https://docs.basedpyright.com/latest/benefits-over-pyright/baseline/), [Pyrefly](https://raw.githubusercontent.com/facebook/pyrefly/main/website/docs/error-suppressions.mdx), [ty](https://raw.githubusercontent.com/astral-sh/ty/main/docs/reference/configuration.md) | "only report errors on new or modified code" and "Baseline Files (Experimental)" and "Diagnostic baselines are in preview" | 2026-12-26 | 2027-03-26 |
+| `types-baselines` | basedpyright, Pyrefly and ty keep a baseline | [basedpyright](https://docs.basedpyright.com/latest/benefits-over-pyright/baseline/), [Pyrefly](https://raw.githubusercontent.com/facebook/pyrefly/main/website/docs/error-suppressions.mdx), [ty](https://raw.githubusercontent.com/astral-sh/ty/main/docs/reference/configuration.md) | "only report errors on new or modified code" and "storing errors in a baseline file" and "Diagnostic baselines are in preview" | 2026-12-29 | 2027-03-29 |
 | `types-ts-strict` | `strict` turns on a family; later releases add to it | [TSConfig](https://www.typescriptlang.org/tsconfig/) | "it turns on all of the strict mode family options" and "Future versions of TypeScript may introduce additional stricter checking" | 2026-12-24 | 2027-03-24 |
 | `types-ts-assertion` | An `as` assertion has no run-time check | [Everyday types](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html) | "there is no runtime checking associated with a type assertion" | 2026-11-11 | 2027-05-11 |
 | `types-mypy-existing` | mypy: a subset first, in CI early | [Existing codebase](https://mypy.readthedocs.io/en/stable/existing_code.html) | "get mypy to run successfully only on this subset at first" and "run mypy as part of your Continuous Integration (CI) system" | 2026-11-11 | 2027-05-11 |
