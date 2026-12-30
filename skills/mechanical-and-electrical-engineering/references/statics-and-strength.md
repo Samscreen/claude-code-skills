@@ -15,7 +15,11 @@ right formula give a wrong answer.
    thickness for a shell, length over depth for a beam, stress range for a weld.
 2. **Draw the free body of the whole part first.** Reactions must balance the loads in three
    directions and about a point off the load line.
-3. **Check buckling even when stress is low.** A static run in a stress program never reports it.
+3. **Check buckling even when stress is low.** A static run in a stress program never reports it. A
+   deep I-beam rolls over sideways if nothing holds its squeezed flange: a 20 ft W8×18 loaded in the
+   middle passes on yield at two to three times what it may carry. A hoist or a hanging load isn't a
+   brace. A post that carries a load and also bends uses up its strength twice, so add the two
+   shares.
 4. **A lifting device, a pressure vessel or a building frame has its own code,** and often needs a
    licensed engineer's seal. Say so with the answer.
 
@@ -23,7 +27,7 @@ right formula give a wrong answer.
 
 | Method | Good when | Stops when |
 |---|---|---|
-| Simple beam | Length over 20 × depth (fact `sas-beam`) | Under 10: add shear |
+| Simple beam | Length over 20 × depth (fact `sas-beam`), its squeezed flange held sideways | Under 10: add shear. Flange free: it can roll over far below yield (fact `sas-ltb`) |
 | Euler column | Critical stress at most half of yield (fact `sas-euler`): KL/r over 126 for 36 ksi steel, 107 for 50 | Shorter: use Johnson |
 | Shell in compression | With a knockdown factor, 0.68 at r/t = 50, 0.58 at 100, 0.47 at 200 | Ever used without one: real shells failed at a tenth of theory (fact `sas-shell`) |
 | Flat plate, buckling factor 4 | Long, all four edges hinged | One edge free: about 0.43 for steel. Books that print 0.46 used a Poisson ratio of 0.25 |
@@ -39,7 +43,7 @@ right formula give a wrong answer.
 6. **Four stiff legs don't share.** Statics can't solve it, and two legs may carry nearly
    everything. **So size each leg as if two opposite legs carry the whole load,** with the hook
    where it will really be. Use the sling maker's table, and a qualified rigger for anything
-   unusual.
+   unusual. A spreader bar is a column, and a lifting beam can roll over: an engineer designs both.
 
 ### Bolted joints
 
@@ -129,7 +133,7 @@ assert 29 < days < 30
 | Check | What to look for | Severity | Fix |
 |---|---|---|---|
 | Lift | Four rigid legs each given a quarter | `BLOCKER` | Rule 6 |
-| Buckling | Compression with no buckling check | `BLOCKER` | Rules 1 and 3 |
+| Buckling | Compression, or a beam with its flange free, and no buckling check | `BLOCKER` | Rules 1 and 3 |
 | Fatigue | A cycling weld judged on yield strength | `BLOCKER` | Rules 10 to 12 |
 | Mesh | A peak stress quoted at a sharp corner | `BLOCKER` | Rule 14 |
 | Bolts | One preload used for both checks | `GAP` | Rule 8 |
@@ -160,6 +164,7 @@ assert 29 < days < 30
 
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|
+| `sas-ltb` | Beams buckle sideways and twist | [FHWA-NHI-15-044, section 4.5.1](https://www.fhwa.dot.gov/bridge/pubs/nhi15044.pdf) | "the mode of buckling is often referred to as lateral-torsional buckling (LTB)" | 2026-12-30 | 2028-12-30 |
 | `sas-beam` | Where simple beams hold | [MIT 2.080J text, 2013](https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/2_080j_f13_coursetextbook.pdf) | "10 develop considerable shear stresses in addition" | 2026-12-29 | 2028-12-29 |
 | `sas-euler` | Where Euler holds | [Purdue ME 323, lecture 42](https://purdue.edu/freeform/me323/wp-content/uploads/sites/2/2019/12/Lecture42_annotated.pdf) | "the critical stress for Euler buckling is at least half the yield strength" | 2026-12-29 | 2028-12-29 |
 | `sas-shell` | Shells fail far under theory | [NASA/SP-8007, rev. 2, 2020](https://ntrs.nasa.gov/api/citations/20205011530/downloads/20205011530%20Rev%202FINALa%201-2023.pdf) | "Not only did cylinders buckle at loads sometimes as low as 10 percent of the theoretical values" | 2026-12-29 | 2028-12-29 |

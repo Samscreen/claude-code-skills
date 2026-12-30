@@ -37,6 +37,9 @@ Notable changes to this repository. The format follows
 - Eight places that said to lock out a machine and stop there now say that a drive stays charged afterward: wait the time on its label,
   then test its DC bus before touching it. They're the engineering router, `circuits-and-motors`, `plc-and-machine-networks`,
   `controls-and-signals`, `machine-data`, `machine-upkeep`, `digital-and-embedded-systems` and `computer-hardware`.
+- `statics-and-strength`: a beam whose squeezed flange isn't held sideways can roll over far below its yield load. The module checked
+  yield and column buckling and never said so.
+- `quoting-and-selling`: a machine on wheels or tracks that weighs 10,000 lb or more needs at least four tie-downs.
 - `machine-design`: the stretch at which a drive chain is changed falls as the largest sprocket's tooth count rises, from 1.5% to 0.8%.
   The rule gave 1.5% to 2% for all.
 - `shop-quality`: a control chart can work on short runs when it follows the machine, not the part number. The rule said to leave charts out.

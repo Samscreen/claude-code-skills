@@ -117,14 +117,14 @@ messages, before quoting an import. The importer owes the duty (fact `qas-import
   or crate. Four 4 × 8 ft × 1/2 in sheets on a 60 lb skid 4 in high: 2,674 lb ÷ 16 ft³ = 167 lb/ft³,
   class 50. Weigh and measure it packed.
 - **Count, look and write damage on the delivery receipt before signing.** A carrier can't set less
-  than nine months to claim (fact `qas-claim`), but clean paper is hard to argue against. Photograph
-  the load at both ends.
+  than nine months to claim (fact `qas-claim`), but clean paper is hard to dispute. Photograph
+  it at both ends.
 - **Tie-downs on a truck in interstate commerce of 10,001 lb rating or more:** their combined
   working load limit is at least half the cargo's weight (fact `qas-wll`), each counted at its
   weakest part, anchor included (393.108), and length sets a minimum count (fact `qas-count`). A
-  10,000 lb, 12 ft load needs 5,000 lb combined, and three if nothing blocks it in front. A chain
-  hooked to the load itself, or passed around it and back to the same side of the truck, counts
-  half; one over the load to the other side counts whole. Coils differ.
+  chain hooked to the load, or passed around it back to the same side, counts half; one over it to
+  the other side counts whole. A 10,000 lb, 12 ft load needs 5,000 lb counted, and three if
+  nothing blocks it in front; a machine on wheels or tracks, four (393.130). Coils differ.
 
 ## Mistakes
 
