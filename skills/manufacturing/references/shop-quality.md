@@ -78,9 +78,10 @@ in `screen-media`, visual weld acceptance in `welding-procedures`, and what a te
     lot. For a small lot, check first and last, and all of any feature that could hurt someone.
 15. **Don't count on looking harder.** Trained inspectors caught 85% of defects and rejected 35% of
     good parts (fact `qual-misses`). Use a go/no-go pin or a fixture for what matters.
-16. **Leave out control charts and Cpk on short runs.** Limits want about 25 subgroups in control
-    and capability about 50 values (fact `qual-chart`). Chart one repeated feature on a long run, or
-    plot readings in order.
+16. **On short runs, leave out Cpk and any chart for one part number.** Neither has enough pieces: a
+    capability study wants 50 to 100 (fact `qual-chart`). A chart of one machine across jobs can
+    work where like jobs come most days: see `six-sigma-and-variation` in `process-improvement`. It
+    never replaces first and last pieces.
 17. **Keep few records, and set the time by the claim.** Keep the order and print revision,
     certificates, first and last piece results with gauge and name, nonconformance decisions and
     calibrations. The contract's period comes first. US sale-of-goods claims run four years from
@@ -151,7 +152,7 @@ Severity uses the standard's status words.
 | `qual-cause` | VA's rules for causes and actions; training and double checks rank weaker | [VA](https://www.patientsafety.va.gov/docs/rca-guidebook_02052021.pdf) | Checked by hand, 2026-12-26: “Human Errors must have a preceding cause.” and “An action plan should not consist solely of Weaker actions.” | 2026-12-26 | 2027-12-26 |
 | `qual-z14` | What ANSI/ASQ Z1.4-2003 (R2018) is for | [ASQ](https://asq.org/quality-press/display-item?item=T1164) | Checked by hand, 2026-12-26: “to be used with switching rules on a continuing stream of lots” | 2026-12-26 | 2027-06-26 |
 | `qual-misses` | 82 inspectors, 140 small machined parts | [Sandia](https://www.sandia.gov/research/publications/details/visual-inspection-reliability-for-precision-manufactured-parts-2015-12-01/) | "correctly rejected 85% of defective items and incorrectly rejected 35% of acceptable parts" | 2026-12-26 | 2027-12-26 |
-| `qual-chart` | Data behind control limits and a capability index | [NIST](https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc32.htm) and [NIST](https://www.itl.nist.gov/div898/handbook/pmc/section1/pmc16.htm) | "not less than twenty five samples of size four" and "about 50 independent data values" | 2026-12-26 | 2027-12-26 |
+| `qual-chart` | Data behind a capability index | [NIST](https://www.itl.nist.gov/div898/handbook/pmc/section1/pmc16.htm) | "about 50 independent data values"; "In general, however, we need" 100 "for capability studies" | 2026-12-30 | 2027-12-30 |
 | `qual-claims` | UCC 2-725, as states adopt it | [Cornell](https://www.law.cornell.edu/ucc/2/2-725) | "must be commenced within four years" | 2026-12-26 | 2027-12-26 |
 | `qual-iso-manual` | ISO 9001 has asked for no quality manual since its 2015 edition, by a registrar | [DQS](https://www.dqsglobal.com/en/explore/dqs-knowledge-center/what-is-a-management-manual) | Checked by hand, 2026-12-26: “the revised standards no longer require a (QM) manual” | 2026-12-26 | 2027-12-26 |
 | `qual-iso-dates` | The transition dates | [Global ACI](https://global-aci.org/en/news/global-aci-publishes-transition-requirements-for-iso-90012026/) | "From 31 March 2028, new and initial accredited certifications may only be issued to ISO 9001:2026" | 2026-12-26 | 2027-06-26 |

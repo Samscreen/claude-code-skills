@@ -1,13 +1,14 @@
 # Work methods and layout
 
-Read this for how long work should take and how to arrange it: process charts, time studies, work
-sampling, standard times, learning curves, takt and line balance, bottlenecks, one worker on several
-machines, changeovers, cells, plant layout, OEE, and planning a project.
+Read this for how to arrange work and what a standard time is made of: process charts, work
+sampling, allowances, learning curves, takt and line balance, bottlenecks, one worker on several
+machines, cells, plant layout, and planning a project.
 
-`studying-work` in `human-factors` finds what a step is for before you cut it, `work-instructions`
-writes the method down, `simulation` in `optimization-and-scheduling` tests a layout, and
-`overrides-and-slack` there says how full to load. It builds on `probability-and-statistics` in
-`data` for samples and intervals, and on arithmetic.
+In `process-improvement`, `time-study` runs a study, `uptime-and-downtime` holds OEE, and
+`workplace-and-flow-tools` changeovers. `studying-work` in `human-factors` finds what a step is for
+before you cut it, `work-instructions` writes the method down, `simulation` in
+`optimization-and-scheduling` tests a layout, and `overrides-and-slack` there says how full to load.
+It builds on `probability-and-statistics` in `data` for samples and intervals, and on arithmetic.
 
 ## Rules
 
@@ -24,7 +25,6 @@ a guard open or a lockout skipped.
   included.
 - **The bottleneck** is the step with the least capacity for the work it's given.
 - **Little's law:** work in process = output rate × lead time (fact `wml-little`).
-- **OEE** is the share of planned time turned into good parts at full speed.
 
 ### The rules
 
@@ -54,9 +54,7 @@ a guard open or a lockout skipped.
 11. **Lay out by flow times distance, then check what flow can't see:** noise, fumes, crane reach,
     drains, power and fire separation. Draw the path one part really takes (a spaghetti diagram).
 12. **Compare OEE only with the same machine's past.** People define it differently (fact
-    `wml-oee`), and in one count most machines sat at the system's default for speed (`machine-data`
-    in `operations`). 85% as "world class" had no study behind it that we could find. It's about 90%
-    × 95% × 99%, three targets multiplied.
+    `wml-oee`): see `uptime-and-downtime`.
 
 ### Which method, and where it stops
 
@@ -152,7 +150,6 @@ assert round(crawford) == 429 and round(wright) == 337      # one name, 27% apar
 - **Taking takt for capacity.** [A government
   page](https://www.epa.gov/sustainability/lean-thinking-and-methods-cellular-manufacturing) defines
   it as what an operation can produce. It's what demand needs.
-- **Pushing OEE on a machine that isn't the bottleneck.** It rises by making stock nobody ordered.
 
 
 - **Planning a move with no room to pull a shaft, a mold or a motor.**
@@ -167,7 +164,6 @@ assert round(crawford) == 429 and round(wright) == 337      # one name, 27% apar
 | Union shop | Standard changed without bargaining, or against the contract | BLOCKER | Stop, and ask counsel |
 | Sampling | Fewer than 20 rounds, or fixed times | GAP | More rounds, random times |
 | Learning curve | Slope with no system named | GAP | Name it, redo the total |
-| OEE | Breaks or changeovers left out unsaid | GAP | Write the definition beside it |
 | Standard's age | Tool, part or machine changed since | DRIFT | Restudy |
 
 ## Why

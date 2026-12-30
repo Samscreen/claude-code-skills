@@ -39,6 +39,9 @@ that fits before answering.
 Read the module that fits the request, and each one a request spans. Each holds its rules,
 mistakes, audit checks, reasons, dated facts and sources.
 
+Then search [assets/related.md](assets/related.md) for that module's line. It names what to read
+first, and what's usually needed with it: open those the request needs, not all of them.
+
 | Module | Read it for |
 |---|---|
 | [`optimization-and-scheduling`](references/optimization-and-scheduling.md) | Building a solver's plan: choosing CP-SAT, HiGHS, SCIP, Timefold, Gurobi or CPLEX; hard and soft constraints, weights and strict priorities; CP-SAT settings; solver licenses in containers; fatigue, learning and utilization; lead-time quotes from backlog |

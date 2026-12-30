@@ -34,6 +34,9 @@ fits before answering.
 Read the module that fits the request, and each one a request spans. Each holds its rules,
 mistakes, audit checks, reasons, dated facts and sources.
 
+Then search [assets/related.md](assets/related.md) for that module's line. It names what to read
+first, and what's usually needed with it: open those the request needs, not all of them.
+
 | Module | Read it for |
 |---|---|
 | [`ethics-and-responsibility`](references/ethics-and-responsibility.md) | A hard choice at work: a danger kept quiet, an overruled safety concern, whistleblower deadlines, refusing dangerous work, conflicts of interest, who answers for AI work, and using an ethical theory |

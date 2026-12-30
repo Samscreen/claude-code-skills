@@ -46,6 +46,9 @@ read the one that fits before answering.
 Read the module that fits the request, and each one a request spans. Each holds its rules,
 mistakes, audit checks, reasons, dated facts and sources.
 
+Then search [assets/related.md](assets/related.md) for that module's line. It names what to read
+first, and what's usually needed with it: open those the request needs, not all of them.
+
 | Module | Read it for |
 |---|---|
 | [`windows-admin`](references/windows-admin.md) | Windows Server and Active Directory: supported versions, tiered admin accounts, Protected Users, LAPS, Group Policy changes, DNS and DHCP, AD CS, file shares and SMB, updates, baselines, PowerShell Remoting and JEA |

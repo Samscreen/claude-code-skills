@@ -1,0 +1,54 @@
+[
+  {
+    "query": "how do we figure out how much the plasma table is actually running",
+    "should_trigger": true
+  },
+  {
+    "query": "need a procedure for logging downtime and the reason codes to go with it",
+    "should_trigger": true
+  },
+  {
+    "query": "is 85% OEE really what we should be shooting for",
+    "should_trigger": true
+  },
+  {
+    "query": "our OEE went up 10 points but we didn't ship any more, what gives",
+    "should_trigger": true
+  },
+  {
+    "query": "what's a good arc on time for our mig welders",
+    "should_trigger": true
+  },
+  {
+    "query": "what does it cost us when the saw is down for an hour",
+    "should_trigger": true
+  },
+  {
+    "query": "make me a simple paper sheet for machine downtime",
+    "should_trigger": true
+  },
+  {
+    "query": "software guy wants to sell us machine monitoring, what should we do before that",
+    "should_trigger": true
+  },
+  {
+    "query": "how do i pull the run status off the cnc over the network",
+    "should_trigger": false,
+    "note": "`machine-data`"
+  },
+  {
+    "query": "how often should we grease the brake and who does it",
+    "should_trigger": false,
+    "note": "`machine-upkeep`"
+  },
+  {
+    "query": "what are the odds two pumps both fail the same week",
+    "should_trigger": false,
+    "note": "`reliability-and-risk`"
+  },
+  {
+    "query": "changeovers on the brake take an hour, how do we cut that",
+    "should_trigger": false,
+    "note": "`workplace-and-flow-tools`"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "query": "how much CO2 do I get from 50 g of baking soda and a cup of vinegar",
+    "should_trigger": true
+  },
+  {
+    "query": "can I mix bleach and vinegar to clean the shower",
+    "should_trigger": true
+  },
+  {
+    "query": "how do I make 2 liters of 0.5 molar from concentrated acid",
+    "should_trigger": true
+  },
+  {
+    "query": "why does my pool pH hardly move when I add acid",
+    "should_trigger": true
+  },
+  {
+    "query": "what's the difference between sulfide, sulfite and sulfate",
+    "should_trigger": true
+  },
+  {
+    "query": "tank reads 100 psi in the morning, what will it read when it's hot out",
+    "should_trigger": true
+  },
+  {
+    "query": "is pure hot water acidic if the meter says 6.4",
+    "should_trigger": true
+  },
+  {
+    "query": "which one runs out first, the iron or the oxygen",
+    "should_trigger": true
+  },
+  {
+    "query": "will stainless bolts rust out my aluminum plate",
+    "should_trigger": false,
+    "note": "`chemistry-and-corrosion`"
+  },
+  {
+    "query": "what rubber holds up to hot hydraulic oil",
+    "should_trigger": false,
+    "note": "`polymers-and-rubber`"
+  },
+  {
+    "query": "how much steam does it take to heat this tank",
+    "should_trigger": false,
+    "note": "`thermodynamics-and-fluids`"
+  },
+  {
+    "query": "how do I solve A to B to C reaction rates over time",
+    "should_trigger": false,
+    "note": "`differential-equations`"
+  }
+]

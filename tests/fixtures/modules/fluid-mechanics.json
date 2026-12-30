@@ -1,0 +1,54 @@
+[
+  {
+    "query": "electrician swapped the pump starter and now we get half the flow, do I need a new impeller",
+    "should_trigger": true
+  },
+  {
+    "query": "our blast cabinet drops to 70 psi when it runs but the compressor room says 110",
+    "should_trigger": true
+  },
+  {
+    "query": "air cylinder takes 2 seconds to extend, will turning the regulator up speed it up",
+    "should_trigger": true
+  },
+  {
+    "query": "dust keeps piling up in the main duct since we took one grinder off it",
+    "should_trigger": true
+  },
+  {
+    "query": "what size air line do I need for 90 cfm over 80 feet",
+    "should_trigger": true
+  },
+  {
+    "query": "pipe bangs every time the solenoid on the wash line shuts",
+    "should_trigger": true
+  },
+  {
+    "query": "how close does the hood have to be to catch the grinding dust",
+    "should_trigger": true
+  },
+  {
+    "query": "the consultant wants $15k for a CFD study of our hood, is it worth it and how do I check it",
+    "should_trigger": true
+  },
+  {
+    "query": "how much is an 1/8 inch air leak costing us a year",
+    "should_trigger": false,
+    "note": "`thermodynamics-and-fluids`"
+  },
+  {
+    "query": "what does this valve symbol with three boxes and a spring mean",
+    "should_trigger": false,
+    "note": "`reading-fluid-schematics`"
+  },
+  {
+    "query": "how much dust does the material falling down our chute pull in",
+    "should_trigger": false,
+    "note": "`bulk-solids-handling`"
+  },
+  {
+    "query": "the fan by the office is too loud, how do we quiet it",
+    "should_trigger": false,
+    "note": "`noise-control`"
+  }
+]

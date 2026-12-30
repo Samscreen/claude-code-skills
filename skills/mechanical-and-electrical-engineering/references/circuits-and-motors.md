@@ -8,7 +8,10 @@ capacitors, and fault current.
 drawings, and `controls-and-signals` tuning and noise. The rules assume you can already work a
 balanced three-phase circuit.
 
-**Work inside energized gear is for a qualified person.** Installations follow the electrical code
+**Work inside energized gear is for a qualified person.** A drive stays charged after lockout: wait
+the time on its label, then test its DC bus, plus to minus and each to ground, before touching the
+drive, its motor or its cable (facts `tf-wait` and `tf-capacitor`, rule 5 of
+`tracing-a-machine-fault`). Installations follow the electrical code
 the place has adopted, and its inspector. Nothing here replaces either.
 
 ## Rules
@@ -122,6 +125,7 @@ assert [round(v, 1) for v in volts] == [86.5, 157.4, 127.0]
 | Edition | No adopted code named | `GAP` | Rule 1 |
 | Interrupting rating | No fault current at the panel | `BLOCKER` | Rule 3 |
 | Wire | Sized from a motor's nameplate, across the line | `BLOCKER` | Rule 2 |
+| Drive opened after lockout | No wait, no DC bus test | `BLOCKER` | Wait, then test it |
 | Drive cable | Long leads to an ordinary motor | `GAP` | Rule 10 |
 | Capacitors | A bank beside drives with no resonance check | `BLOCKER` | Rules 12 and 13 |
 | Overspeed | "Constant power" with no torque margin | `GAP` | Rule 8 |

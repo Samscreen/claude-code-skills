@@ -1,0 +1,54 @@
+[
+  {
+    "query": "4 inch plate comes out of the furnace, how long till the middle is under 600",
+    "should_trigger": true
+  },
+  {
+    "query": "my tank took ten minutes to go down halfway, when's it going to be empty",
+    "should_trigger": true
+  },
+  {
+    "query": "sheet metal guard is humming, what frequency does a panel that size want to vibrate at",
+    "should_trigger": true
+  },
+  {
+    "query": "thermocouple says plus or minus 2 but the real temperature must swing more, how much",
+    "should_trigger": true
+  },
+  {
+    "query": "why does my rebuilt square wave have little horns at the corners",
+    "should_trigger": true
+  },
+  {
+    "query": "solve y'' + 4y = step with laplace, starting from rest",
+    "should_trigger": true
+  },
+  {
+    "query": "insulated on the back, heater on the front, what temp does it level off at",
+    "should_trigger": true
+  },
+  {
+    "query": "when do I use a sine series and when do I use a cosine one",
+    "should_trigger": true
+  },
+  {
+    "query": "ode45 is taking forever and the answer wiggles, which solver do I use",
+    "should_trigger": false,
+    "note": "`differential-equations`"
+  },
+  {
+    "query": "what's the heat transfer coefficient for air blowing over a hot plate",
+    "should_trigger": false,
+    "note": "`heat-transfer`"
+  },
+  {
+    "query": "tune the PID on my oven, it keeps overshooting",
+    "should_trigger": false,
+    "note": "`controls-and-signals`"
+  },
+  {
+    "query": "run an FFT on my vibration data, what sample rate do I need",
+    "should_trigger": false,
+    "note": "`applied-mathematics`"
+  }
+]

@@ -115,9 +115,10 @@ often aren't. On I2C use an open-drain type.
     someone qualified for it. Logging through an isolated input is fine.
 21. **Read, don't drive.** Isolate each signal, and take power from the board's own listed supply.
     Industrial 24 V sags and spikes. Never land a wire on a safety circuit, even to "only watch" it.
-22. **Work inside the cabinet is for a qualified person with the power locked out,** and at work
-    with the employer's and maker's consent. At home, switch mains with a listed product, not a bare
-    relay board.
+22. **Work inside the cabinet is for a qualified person with the power locked out,** each drive left
+    for its label's wait and its DC bus tested dead (fact `tf-wait`), and at work with the
+    employer's and maker's consent. At home, switch mains with a listed product, not a bare relay
+    board.
 
 ### On a network, in the EU
 

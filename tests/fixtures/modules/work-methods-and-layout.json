@@ -1,6 +1,14 @@
 [
   {
-    "query": "how many times do i need to time this job to get a decent standard",
+    "query": "does work sampling need a stopwatch, and how many rounds do i walk",
+    "should_trigger": true
+  },
+  {
+    "query": "one step on the line takes twice as long as the rest, where do i put people",
+    "should_trigger": true
+  },
+  {
+    "query": "where should the saw go so parts dont cross the shop twice",
     "should_trigger": true
   },
   {
@@ -20,16 +28,23 @@
     "should_trigger": true
   },
   {
-    "query": "our OEE is 62%, is that bad?",
+    "query": "can we start timing people if the shop is union",
     "should_trigger": true
+  },
+  {
+    "query": "how many times do i need to time this job to get a decent standard",
+    "should_trigger": false,
+    "note": "`time-study`"
+  },
+  {
+    "query": "our OEE is 62%, is that bad?",
+    "should_trigger": false,
+    "note": "`uptime-and-downtime`"
   },
   {
     "query": "it takes 90 minutes to change over the punch, how do we cut that",
-    "should_trigger": true
-  },
-  {
-    "query": "can we start timing people if the shop is union",
-    "should_trigger": true
+    "should_trigger": false,
+    "note": "`workplace-and-flow-tools`"
   },
   {
     "query": "operators keep a notebook beside the machine, find out what its for before we get rid of it",

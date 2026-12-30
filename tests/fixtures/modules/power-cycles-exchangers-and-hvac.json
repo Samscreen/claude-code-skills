@@ -1,0 +1,54 @@
+[
+  {
+    "query": "shop won't get above 48 in January with the welding fans on, do we need another heater",
+    "should_trigger": true
+  },
+  {
+    "query": "control cabinet hits 52 C in summer and the drive trips",
+    "should_trigger": true
+  },
+  {
+    "query": "laser chiller keeps tripping on high pressure on hot afternoons, dealer wants to sell a bigger one",
+    "should_trigger": true
+  },
+  {
+    "query": "steel sweats and rusts when we bring it in from the yard",
+    "should_trigger": true
+  },
+  {
+    "query": "the area by the dock door never warms up",
+    "should_trigger": true
+  },
+  {
+    "query": "can I still get an R-410A condensing unit to fix our old air conditioner",
+    "should_trigger": true
+  },
+  {
+    "query": "oil cooler isn't cooling like it used to, should we double the water flow",
+    "should_trigger": true
+  },
+  {
+    "query": "explain why a diesel cycle beats a gasoline engine for my thermo class",
+    "should_trigger": true
+  },
+  {
+    "query": "how long until this forging is cool enough to handle",
+    "should_trigger": false,
+    "note": "`heat-transfer`"
+  },
+  {
+    "query": "is this heat pump's claimed COP even possible",
+    "should_trigger": false,
+    "note": "`systems-and-energy`"
+  },
+  {
+    "query": "where do I get steam table values I can trust",
+    "should_trigger": false,
+    "note": "`property-data`"
+  },
+  {
+    "query": "the motor runs hot and trips its overload",
+    "should_trigger": false,
+    "note": "`circuits-and-motors`"
+  }
+]

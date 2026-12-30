@@ -1,0 +1,54 @@
+[
+  {
+    "query": "write us a corrective action procedure, 8D style, for when a customer sends parts back",
+    "should_trigger": true
+  },
+  {
+    "query": "our jobs are 5 to 20 pieces, all different. can we even use control charts?",
+    "should_trigger": true
+  },
+  {
+    "query": "customer wants a Cpk of 1.33 and we only made 10 parts, they came out 1.6, is that good enough",
+    "should_trigger": true
+  },
+  {
+    "query": "what does six sigma 3.4 defects per million actually mean and where does the 1.5 shift come from",
+    "should_trigger": true
+  },
+  {
+    "query": "a point went outside the limits on the bend angle chart, what are we supposed to do now",
+    "should_trigger": true
+  },
+  {
+    "query": "difference between cp cpk pp ppk in plain english",
+    "should_trigger": true
+  },
+  {
+    "query": "how do I work out what rework and scrap are costing us so I know what to fix first",
+    "should_trigger": true
+  },
+  {
+    "query": "what should a gauge R&R procedure say, and who does it",
+    "should_trigger": true
+  },
+  {
+    "query": "should a 40 person shop do lean, six sigma or theory of constraints",
+    "should_trigger": false,
+    "note": "`improvement-programs`"
+  },
+  {
+    "query": "how many first pieces do I check on an order of 200 and what do I do with a bad gauge",
+    "should_trigger": false,
+    "note": "`shop-quality`"
+  },
+  {
+    "query": "we had 3 late orders last month and 6 this month, is it getting worse",
+    "should_trigger": false,
+    "note": "`small-data-statistics`"
+  },
+  {
+    "query": "how do I word the steps so a new guy can follow them at the brake",
+    "should_trigger": false,
+    "note": "`work-instructions`"
+  }
+]

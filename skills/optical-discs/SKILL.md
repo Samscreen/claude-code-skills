@@ -39,6 +39,9 @@ fits before answering.
 Read the module that fits the request, and each one a request spans. Each holds its rules,
 mistakes, audit checks, reasons, dated facts and sources.
 
+Then search [assets/related.md](assets/related.md) for that module's line. It names what to read
+first, and what's usually needed with it: open those the request needs, not all of them.
+
 | Module | Read it for |
 |---|---|
 | [`optical-drives`](references/optical-drives.md) | Identifying a drive and its features, C2 and read offset; speed, noise and Pioneer's Quiet Mode; which SCSI commands need root on Linux, containers and the locked tray; replacing a Windows-only utility; scanning disc quality with QPxTool; and commands that ruin a drive |

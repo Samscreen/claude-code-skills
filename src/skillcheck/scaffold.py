@@ -9,7 +9,7 @@ placeholder rule fails a skill that still holds one, so a skeleton can't ship by
 import json
 from pathlib import Path
 
-from skillcheck.core import any_agent, modules, reporting
+from skillcheck.core import any_agent, links, modules, reporting
 from skillcheck.core.checks import MAX_NAME_LENGTH, NAME_PATTERN, PLACEHOLDER, SKILLS_DIR
 
 
@@ -24,7 +24,11 @@ def create(root: Path, name: str) -> list[Path]:
         raise ScaffoldError(f"already there: {SKILLS_DIR}/{name}")
     path = f"{SKILLS_DIR}/{name}/SKILL.md"
     title = name.replace("-", " ").capitalize()
-    text = _SKILL.format(name=name, title=title, todo=PLACEHOLDER, index=any_agent.INDEX)
+    # Only where links are kept: the page the line points to is written by --links.
+    pointer = f"{links.POINTER}\n\n" if (root / links.MAP).is_file() else ""
+    text = _SKILL.format(
+        name=name, title=title, todo=PLACEHOLDER, index=any_agent.INDEX, pointer=pointer
+    )
     text += "\n" + reporting.section(reporting.report_to(root))
     return _write(root, {path: text})
 
@@ -110,7 +114,7 @@ secrets and dependencies, name its section rather than restating it.
 Read the module that fits the request, and each one a request spans. Each holds its rules,
 mistakes, audit checks, reasons, dated facts and sources.
 
-| Module | Read it for |
+{pointer}| Module | Read it for |
 |---|---|
 """
 

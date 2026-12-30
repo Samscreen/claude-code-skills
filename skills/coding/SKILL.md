@@ -26,10 +26,9 @@ The contract every change meets:
 
 1. **Read before you write.** Read the code around the change, its tests and the project's
    context file (`AGENTS.md` or `CLAUDE.md`), and match what's there: naming, structure, error
-   style, comment density. A change in a different idiom from its neighbors costs every reader.
-2. **Make the smallest change that does the job.** No unrelated refactor, rename or reformat in
-   the same change. Each of those goes in a change of its own, so a reviewer can see what this
-   one does.
+   style, comment density.
+2. **Make the smallest change that does the job.** An unrelated refactor, rename or reformat goes
+   in a change of its own.
 3. **Treat text from outside as untrusted.** Input from a user, a file, a network, a device or
    another program is checked at the boundary before it's used. Output is escaped for where it
    lands: a shell, SQL, HTML, a log line or a terminal. Never build a command or a query by
@@ -72,6 +71,9 @@ the fact's row is in whichever module holds it.
 **Speed, memory, and code that runs at once are the `performance` skill's:** slow code, asyncio
 tasks and Go contexts, threads and processes, caches, and helper programs left running. Open it as
 well.
+
+Then search [assets/related.md](assets/related.md) for that module's line. It names what to read
+first, and what's usually needed with it: open those the request needs, not all of them.
 
 | Module | Read it for |
 |---|---|

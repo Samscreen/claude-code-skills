@@ -40,9 +40,9 @@ The table is reasoning from how parts fail, not a maker's rule. A cable that ben
 its insulation or shield before it shows outside, and a broken shield looks like bad electronics
 (fact `mu-flex`).
 
-- **Try to make it happen on demand.** Jog across the place, run the program cold and hot. With the
-  power locked out, flex the cable there while a meter watches continuity. A fault you can call up
-  is proven fixed in a few tries.
+- **Try to make it happen on demand.** Jog across the place, run the program cold and hot. Locked
+  out and proven dead, flex the cable there while a meter watches continuity. A fault you can call
+  up is proven fixed in a few tries.
 - **A swap is a fair test** when it's one part, it can be swapped back, and the fault is frequent
   enough to prove the result. In a quiet spell, any swap looks like a cure.
 - **Call the maker** when it needs measurements inside the supply, survives the ground checks, or
@@ -138,7 +138,7 @@ that could be found. Use your own downtime.
 Discharge capacitors, then test for dead: turning a machine off does neither (facts `mu-cap`,
 `mu-dead`). Hypertherm limits any work behind the power supply's covers to a qualified technician
 (fact `mu-qual`). An operator can look, clean outside, read counters and write the log. Tightening a
-ground joint, with the power locked out, is for someone trained and authorized to lock out (fact
+ground joint, locked out and proven dead, is for someone trained and authorized to lock out (fact
 `mu-authorized`).
 
 ## Mistakes

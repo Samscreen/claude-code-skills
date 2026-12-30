@@ -1,0 +1,54 @@
+[
+  {
+    "query": "my pressure sensor reads low once it's plugged into the plc but fine on its own",
+    "should_trigger": true
+  },
+  {
+    "query": "contactor chatters every time the big motor starts, bad coil or what",
+    "should_trigger": true
+  },
+  {
+    "query": "24v supply drops out when all the valves fire together",
+    "should_trigger": true
+  },
+  {
+    "query": "there's 70 volts on a wire that should be dead, is it real",
+    "should_trigger": true
+  },
+  {
+    "query": "one leg of our three phase motor pulls 20 amps more than the others, supply or motor",
+    "should_trigger": true
+  },
+  {
+    "query": "vfd trips on overvoltage around 7 every morning",
+    "should_trigger": true
+  },
+  {
+    "query": "why does my clamp meter show less current going into the drive than coming out",
+    "should_trigger": true
+  },
+  {
+    "query": "prox sensor input stays on even with nothing in front of it",
+    "should_trigger": true
+  },
+  {
+    "query": "how do I size the overload and starter for a 20 hp motor",
+    "should_trigger": false,
+    "note": "`circuits-and-motors`"
+  },
+  {
+    "query": "my microcontroller resets when the relay on the board switches",
+    "should_trigger": false,
+    "note": "`electronics`"
+  },
+  {
+    "query": "what's the arc flash fault current at the end of a 200 ft feeder",
+    "should_trigger": false,
+    "note": "`electromagnetism-and-power`"
+  },
+  {
+    "query": "tune the PID loop on a tank level valve",
+    "should_trigger": false,
+    "note": "`controls-and-signals`"
+  }
+]

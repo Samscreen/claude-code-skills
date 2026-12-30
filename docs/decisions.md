@@ -6,6 +6,36 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-30: lean, basic math and science, and links between modules
+
+- **Asked, by the owner (2026-12-29 and 30):** to know "lean, sigma, 5s, etc" and use it "when i am making procedures"; to build
+  "high-school level understanding of math, science" ourselves and up; and "You could add relationships to all with a weight."
+- **Two skills of eleven modules, and six more modules for using engineering.** Homes considered: `manufacturing` for the lean modules, but its router and modules are full, and
+  someone improving an office wouldn't look there; `optimization-and-scheduling` plans work and doesn't improve it.
+  `mechanical-and-electrical-engineering` and `data` start above the basics, and a student's question isn't about a machine.
+- **The listing budget goes from 25 skills to 27.** At about 7,000 characters the listing fits the 8,000 that Claude Code gives it on a
+  model with a 200,000-token context.
+- **What a model already knows, it isn't taught.** Two sizes of model were given school, first-year and graduate exams first. Both did
+  well on the sums and badly on naming a source, so these modules carry sources, limits, safety lines and current rules.
+- **One list holds every link, `docs/module-links.jsonl`,** and each skill's page is written from it. Before, modules named each other
+  about 1,400 times, nearly two thirds one way only, and few said what to read first. A link has one of three weights: read first,
+  usually needed together, see also. A module has at most three and six of the first two, so a session isn't sent to
+  open everything.
+  Homes considered for the links: each router, held to 20,000 characters, and each module, held to 16,000. Neither had room.
+- **A fault found in one draft was looked for everywhere.** A reviewer found a new module that let someone reach into a drive after
+  lockout without waiting for its charge to drain. Eight shipped places had the same gap.
+- **Independent reviews recomputed the figures and opened the sources.** The findings are fixed.
+- **Twelve questions put to fresh sessions,** one each: ten opened the right new skill. One, on heat in a wire, opened the engineering
+  skill, and one, on bleach mixed with vinegar, was answered well without one.
+- **The links were tried before they shipped.** Fourteen questions that each span two modules went to fresh sessions twice, with the
+  pages and without, and the modules an expert would open were written down first. With the pages, sessions opened 25 of 28; without,
+  22 of 28, at the same cost. One run each is a small trial: it shows no harm and a likely gain. A first try was thrown out, because its
+  copy without the pages still pointed to them.
+- **All eight sessions that used a page searched it for one line.** So a module's entry is one long line, a search returns all of it,
+  and the pages are exempt from the wrap rule and held to 20,000 characters.
+- **Reused under another license:** none.
+- **Released as 0.1.103.**
+
 ## 2026-12-29: the missing basics, a crushing and screening skill, and equations with sources
 
 - **Asked, by the owner (2026-12-29):** "fill in missing basic stuff"; "everything you find or discover, if i ask, you should be able

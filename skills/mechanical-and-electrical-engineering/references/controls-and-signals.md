@@ -57,6 +57,8 @@ transfer function is. They're about what breaks between the theory and the machi
     against electric-field pickup: thermocouples, 60 Hz hum (fact `csg-oneend`). It does little
     against a magnetic field: twist the pair and move it away. Drive and starter noise needs both
     ends, clamped all round, with the cabinets bonded first. Follow the maker of the equipment.
+    At a drive, lock out, wait the time on its label and have the DC bus tested before touching it
+    (fact `tf-wait`).
     Balanced audio lines are an exception: `loudspeakers-and-microphones` in `audio-and-acoustics`.
 17. **Length and shape beat thickness.** At radio frequency a ground wire is an inductor. Shorten
     it, or use a wide braid. An ohmmeter says nothing about it.

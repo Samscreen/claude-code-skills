@@ -1,0 +1,1240 @@
+{"from": "acceptance-runs", "to": "test-gates", "weight": 2, "why": "proving that a passing run could have failed"}
+{"from": "acceptance-runs", "to": "flaky-tests", "weight": 1, "why": "tests that fail only sometimes on a healthy device"}
+{"from": "acceptance-runs", "to": "gui-testing", "weight": 1, "why": "driving the program's own windows from tests"}
+{"from": "acceptance-runs", "to": "optical-drives", "weight": 1, "why": "long unattended runs against a real disc drive"}
+{"from": "acceptance-runs", "to": "test-oracles", "weight": 1, "why": "what each measured result is compared with"}
+{"from": "acceptance-runs", "to": "test-strategy", "weight": 1, "why": "which tests belong on hardware and which don't"}
+{"from": "accessibility", "to": "html-coding", "weight": 3, "why": "labels, headings, alt text and focus in the markup"}
+{"from": "accessibility", "to": "keyboard-and-commands", "weight": 2, "why": "reaching and working every control from the keyboard"}
+{"from": "accessibility", "to": "pdf-from-code", "weight": 2, "why": "tagged PDFs and the standard they have to meet"}
+{"from": "accessibility", "to": "visual-theme", "weight": 2, "why": "contrast thresholds and Windows contrast themes"}
+{"from": "accessibility", "to": "gui-testing", "weight": 1, "why": "finding controls by their accessible names"}
+{"from": "accessibility", "to": "internationalization", "weight": 1, "why": "language tags and reading order for screen readers"}
+{"from": "accessibility", "to": "progress-and-notifications", "weight": 1, "why": "how a screen reader hears that work has finished"}
+{"from": "accessibility", "to": "technical-reports", "weight": 1, "why": "tagging a report's PDF so everyone can read it"}
+{"from": "accessibility", "to": "testing-with-people", "weight": 1, "why": "running sessions with disabled users"}
+{"from": "accessibility", "to": "usability-review", "weight": 1, "why": "whether everyone can use what the review covers"}
+{"from": "accessibility", "to": "wall-displays", "weight": 1, "why": "contrast and text size for people far away"}
+{"from": "accessibility", "to": "windows-and-dialogs", "weight": 1, "why": "keyboard and screen reader access to a dialog"}
+{"from": "accessibility", "to": "word-documents", "weight": 1, "why": "heading styles and alt text in a Word file"}
+{"from": "accessible-charts", "to": "accessibility", "weight": 3, "why": "keyboard and screen reader testing, and the standards"}
+{"from": "accessible-charts", "to": "data-visualization", "weight": 2, "why": "color never alone, and data offered beside the chart"}
+{"from": "accessible-charts", "to": "choosing-charts", "weight": 1, "why": "which chart fits before describing it in words"}
+{"from": "accessible-charts", "to": "office-themes-and-charts", "weight": 1, "why": "alt text for charts inside Office files"}
+{"from": "accessible-charts", "to": "pdf-from-code", "weight": 1, "why": "what a chart's text alternative says in a PDF"}
+{"from": "accessible-charts", "to": "readable-charts-and-dashboards", "weight": 1, "why": "titles and takeaways that also serve a listener"}
+{"from": "acoustics", "to": "applied-mathematics", "weight": 1, "why": "logarithms and Fourier behind the decibel sums"}
+{"from": "acoustics", "to": "controls-and-signals", "weight": 1, "why": "narrow-band spectra for a hum or a whine"}
+{"from": "acoustics", "to": "differential-equations", "weight": 1, "why": "the wave equation behind resonance"}
+{"from": "acoustics", "to": "engineering-calculations", "weight": 1, "why": "combining uncertainty in sound level readings"}
+{"from": "action-pinning", "to": "ci-workflows", "weight": 3, "why": "how workflow files, triggers and jobs are written"}
+{"from": "action-pinning", "to": "actions-security", "weight": 2, "why": "keeping other people's code from taking over a workflow"}
+{"from": "action-pinning", "to": "ci-cd", "weight": 1, "why": "pinning the action that deploys"}
+{"from": "action-pinning", "to": "infrastructure-as-code", "weight": 1, "why": "pinning the actions that plan and apply"}
+{"from": "action-pinning", "to": "supply-chain-security", "weight": 1, "why": "pinning actions as part of trusting dependencies"}
+{"from": "actions-security", "to": "ci-workflows", "weight": 3, "why": "triggers, jobs and required checks, before locking them down"}
+{"from": "actions-security", "to": "ai-agent-security", "weight": 1, "why": "injected text that reaches an agent in a workflow"}
+{"from": "actions-security", "to": "coding-agent-hardening", "weight": 1, "why": "secrets and permissions when an agent runs in Actions"}
+{"from": "actions-security", "to": "leaked-data", "weight": 1, "why": "a workflow secret that already reached a commit"}
+{"from": "actions-security", "to": "supply-chain-security", "weight": 1, "why": "the job that publishes a package, and its rights"}
+{"from": "active-directory-security", "to": "windows-admin", "weight": 3, "why": "admin tiers, Group Policy and supported server versions"}
+{"from": "active-directory-security", "to": "windows-server-upgrades", "weight": 2, "why": "sign-in defaults that change with a new domain controller"}
+{"from": "active-directory-security", "to": "endpoint-protection-and-response", "weight": 1, "why": "protecting domain accounts after a PC is infected"}
+{"from": "active-directory-security", "to": "log-analysis", "weight": 1, "why": "finding NTLM and sign-in events in quantity"}
+{"from": "active-directory-security", "to": "microsoft-365-admin", "weight": 1, "why": "on-premises sign-in beside Entra ID"}
+{"from": "active-directory-security", "to": "mixed-windows-linux", "weight": 1, "why": "Linux machines signing in to a Windows domain"}
+{"from": "active-directory-security", "to": "people-leaving", "weight": 1, "why": "service accounts a leaver knew or owned"}
+{"from": "active-directory-security", "to": "shop-floor-network", "weight": 1, "why": "signing changes that can cut off old machine PCs"}
+{"from": "active-directory-security", "to": "sign-in-and-recovery", "weight": 1, "why": "sign-in for an application you write yourself"}
+{"from": "agent-context-files", "to": "coding-agent-hardening", "weight": 2, "why": "settings, hooks and permission rules an agent obeys"}
+{"from": "agent-context-files", "to": "skill-builder", "weight": 2, "why": "whether a rule belongs in a skill or an always-read file"}
+{"from": "agent-context-files", "to": "agent-harness", "weight": 1, "why": "giving a subagent its tools and worktree"}
+{"from": "agent-context-files", "to": "ai-agent-security", "weight": 1, "why": "deny rules and MCP settings against injected text"}
+{"from": "agent-context-files", "to": "ai-running-costs", "weight": 1, "why": "instructions loaded every session, and their token cost"}
+{"from": "agent-context-files", "to": "design-systems", "weight": 1, "why": "telling an agent which shared components to use"}
+{"from": "agent-context-files", "to": "goals-and-requests", "weight": 1, "why": "what belongs in standing instructions, not one request"}
+{"from": "agent-context-files", "to": "review-loops", "weight": 1, "why": "the context file each reviewing session reads"}
+{"from": "agent-context-files", "to": "saved-assistants", "weight": 1, "why": "standing instructions for a chat app or a repository"}
+{"from": "agent-context-files", "to": "skills-across-tools", "weight": 1, "why": "where each tool looks for its instruction files"}
+{"from": "agent-harness", "to": "ai-agent-security", "weight": 2, "why": "limiting what an agent you build can read and do"}
+{"from": "agent-harness", "to": "ai-running-costs", "weight": 2, "why": "step and spending limits that stop a runaway agent"}
+{"from": "agent-harness", "to": "model-choice", "weight": 1, "why": "which model runs the loop, and when to switch"}
+{"from": "agent-harness", "to": "multimodal-pipelines", "weight": 1, "why": "the agent loop around speech, image or video steps"}
+{"from": "agent-harness", "to": "optimizing-with-agents", "weight": 1, "why": "loop limits and stopping rules for the tuning agent"}
+{"from": "agent-harness", "to": "review-loops", "weight": 1, "why": "when agents check each other instead of a verifier"}
+{"from": "agent-written-tests", "to": "test-gates", "weight": 3, "why": "seeing a test fail before trusting that it passes"}
+{"from": "agent-written-tests", "to": "testing-patterns", "weight": 2, "why": "test doubles, mutation tools and runner settings"}
+{"from": "agent-written-tests", "to": "flaky-tests", "weight": 1, "why": "quarantine for a test that comes and goes"}
+{"from": "agent-written-tests", "to": "optimizing-with-agents", "weight": 1, "why": "how agents game a check, and hiding tests from them"}
+{"from": "agent-written-tests", "to": "test-oracles", "weight": 1, "why": "what an agent's output should be graded against"}
+{"from": "ai-agent-security", "to": "ai-code-review", "weight": 1, "why": "pull request text aimed at an AI reviewer"}
+{"from": "ai-agent-security", "to": "input-handling", "weight": 1, "why": "hidden characters in files an agent reads"}
+{"from": "ai-agent-security", "to": "issue-triage", "weight": 1, "why": "issue text that tries to instruct the agent"}
+{"from": "ai-agent-security", "to": "leaked-data", "weight": 1, "why": "rotating a secret that reached a transcript"}
+{"from": "ai-agent-security", "to": "model-choice", "weight": 1, "why": "what a provider or local model may be exposed to"}
+{"from": "ai-agent-security", "to": "outbound-requests", "weight": 1, "why": "limiting which addresses an agent can fetch"}
+{"from": "ai-agent-security", "to": "review-loops", "weight": 1, "why": "a peer's message is data, not orders"}
+{"from": "ai-agent-security", "to": "skill-builder", "weight": 1, "why": "vetting someone else's skill before installing it"}
+{"from": "ai-code-review", "to": "pr-stewardship", "weight": 2, "why": "whether an AI's approval lets a pull request merge"}
+{"from": "ai-code-review", "to": "commits-and-pull-requests", "weight": 1, "why": "branch rules and approvals a merge needs"}
+{"from": "ai-code-review", "to": "review-loops", "weight": 1, "why": "one automatic reviewer or two sessions trading rounds"}
+{"from": "ai-code-review", "to": "secure-coding", "weight": 1, "why": "security review of code an AI wrote"}
+{"from": "ai-code-review", "to": "specialist-reviews", "weight": 1, "why": "one general reviewer or several specialists"}
+{"from": "ai-running-costs", "to": "model-choice", "weight": 2, "why": "which model does the job for the least money"}
+{"from": "ai-running-costs", "to": "goals-and-requests", "weight": 1, "why": "what an ambitious goal costs to run"}
+{"from": "ai-running-costs", "to": "review-loops", "weight": 1, "why": "what each extra review round costs"}
+{"from": "ai-running-costs", "to": "specialist-reviews", "weight": 1, "why": "what several reviewers cost together"}
+{"from": "algebra-geometry-and-trigonometry", "to": "engineering-calculations", "weight": 1, "why": "units and rounding once the numbers are real"}
+{"from": "algorithms-and-data-structures", "to": "discrete-mathematics", "weight": 3, "why": "counting, recurrences and invariants behind cost claims"}
+{"from": "algorithms-and-data-structures", "to": "performance-and-concurrency", "weight": 2, "why": "slow code caused by the wrong data structure"}
+{"from": "algorithms-and-data-structures", "to": "one-core-speed", "weight": 1, "why": "memory layout once the right structure is chosen"}
+{"from": "algorithms-and-data-structures", "to": "optimization-and-scheduling", "weight": 1, "why": "handing a hard planning problem to a solver"}
+{"from": "algorithms-and-data-structures", "to": "probability-and-statistics", "weight": 1, "why": "expected cost and error rates of random methods"}
+{"from": "algorithms-and-data-structures", "to": "sql-craftsman", "weight": 1, "why": "letting a database index do the search"}
+{"from": "api-patterns", "to": "distributed-systems", "weight": 2, "why": "idempotency keys that make repeated messages harmless"}
+{"from": "api-patterns", "to": "error-responses", "weight": 2, "why": "status codes and error bodies an API's clients can use"}
+{"from": "api-patterns", "to": "tool-families", "weight": 2, "why": "the feed one tool offers another, and its versions"}
+{"from": "api-patterns", "to": "architecture-and-design", "weight": 1, "why": "contract tests, and changing an API in steps"}
+{"from": "api-patterns", "to": "sign-in-and-recovery", "weight": 1, "why": "OAuth and tokens between services"}
+{"from": "applied-mathematics", "to": "calculus-and-linear-algebra", "weight": 3, "why": "derivatives, integrals and matrices it puts to use"}
+{"from": "applied-mathematics", "to": "algebra-geometry-and-trigonometry", "weight": 1, "why": "angles and triangles before three dimensions"}
+{"from": "applied-mathematics", "to": "differential-equations", "weight": 1, "why": "when the problem changes over time"}
+{"from": "applied-mathematics", "to": "engineering-calculations", "weight": 1, "why": "units, digits and uncertainty on a worked answer"}
+{"from": "applied-mathematics", "to": "small-data-statistics", "weight": 1, "why": "whether a fitted trend is real"}
+{"from": "architecture-and-design", "to": "legacy-modernization", "weight": 2, "why": "refactoring in small steps, and new module boundaries"}
+{"from": "architecture-and-design", "to": "careful-rollout", "weight": 1, "why": "changing a shared database in steps both versions survive"}
+{"from": "architecture-and-design", "to": "repo-structure", "weight": 1, "why": "turning module boundaries into folders"}
+{"from": "architecture-and-design", "to": "tool-families", "weight": 1, "why": "the design inside one tool of the family"}
+{"from": "audio-cd-ripping", "to": "optical-drives", "weight": 3, "why": "the drive's features, read offset and C2 support"}
+{"from": "audio-cd-ripping", "to": "drive-profiles", "weight": 1, "why": "ripping a known disc to test a drive"}
+{"from": "audio-cd-ripping", "to": "drive-study", "weight": 1, "why": "finding which second of a track reads wrong"}
+{"from": "audio-cd-ripping", "to": "video-and-data-discs", "weight": 1, "why": "discs that mix audio with data or video"}
+{"from": "backup-and-recovery", "to": "endpoint-protection-and-response", "weight": 2, "why": "the first hours when infection may be ransomware"}
+{"from": "backup-and-recovery", "to": "staying-up", "weight": 2, "why": "working through an outage, then restoring"}
+{"from": "backup-and-recovery", "to": "windows-admin", "weight": 2, "why": "backing up and restoring a domain controller"}
+{"from": "backup-and-recovery", "to": "windows-server-upgrades", "weight": 2, "why": "a tested way back before an upgrade begins"}
+{"from": "backup-and-recovery", "to": "computer-hardware", "weight": 1, "why": "why RAID isn't a backup, and how disks fail"}
+{"from": "backup-and-recovery", "to": "distributed-systems", "weight": 1, "why": "why replication isn't a backup"}
+{"from": "backup-and-recovery", "to": "internal-tools-on-windows", "weight": 1, "why": "backups of a tool's data that really restore"}
+{"from": "backup-and-recovery", "to": "linux", "weight": 1, "why": "copies of a Linux host an attacker can't reach"}
+{"from": "backup-and-recovery", "to": "microsoft-365-admin", "weight": 1, "why": "backing up mail and files in Microsoft 365"}
+{"from": "backup-and-recovery", "to": "payment-fraud-and-insurance", "weight": 1, "why": "the first day of ransomware, beside the insurer's claim"}
+{"from": "backup-and-recovery", "to": "people-leaving", "weight": 1, "why": "resetting every account after an attack"}
+{"from": "backup-and-recovery", "to": "shop-floor-network", "weight": 1, "why": "backup schedules for machine PCs and programs"}
+{"from": "bash-coding", "to": "code-style", "weight": 1, "why": "naming and comments, with shfmt for layout"}
+{"from": "bash-coding", "to": "docker-containers", "weight": 1, "why": "writing a container's entrypoint script safely"}
+{"from": "bash-coding", "to": "windows-and-linux", "weight": 1, "why": "Bash scripts that also have to run elsewhere"}
+{"from": "bash-security", "to": "bash-coding", "weight": 3, "why": "quoting, globs and exit handling in shell scripts"}
+{"from": "bash-security", "to": "command-line-interfaces", "weight": 1, "why": "keeping secrets off the command line"}
+{"from": "bash-security", "to": "input-handling", "weight": 1, "why": "checking input before it reaches a shell command"}
+{"from": "bash-security", "to": "secure-coding", "weight": 1, "why": "shell risks to look for in a security review"}
+{"from": "benchmarking", "to": "performance-and-concurrency", "weight": 2, "why": "finding the slow part, then proving it got faster"}
+{"from": "benchmarking", "to": "using-every-core", "weight": 2, "why": "whether more workers really made it faster"}
+{"from": "benchmarking", "to": "caching", "weight": 1, "why": "proving that the cache made something faster"}
+{"from": "benchmarking", "to": "ci-speed", "weight": 1, "why": "timing tests in CI that fail now and then"}
+{"from": "benchmarking", "to": "designing-experiments", "weight": 1, "why": "fair comparison, run order and repeats"}
+{"from": "benchmarking", "to": "load-testing", "weight": 1, "why": "timing one piece of code or a whole server"}
+{"from": "benchmarking", "to": "proving-fast-code", "weight": 1, "why": "measuring the tuned version once it's proved equal"}
+{"from": "benchmarking", "to": "resource-budgets", "weight": 1, "why": "measuring before and after a limit is set"}
+{"from": "benchmarking", "to": "small-data-statistics", "weight": 1, "why": "telling a real speedup from luck"}
+{"from": "benchmarking", "to": "windows-program-cost", "weight": 1, "why": "timing start-up fairly on Windows"}
+{"from": "branches-and-merging", "to": "ci-workflows", "weight": 2, "why": "required checks on a protected branch"}
+{"from": "branches-and-merging", "to": "commits-and-pull-requests", "weight": 2, "why": "pull requests, and what merging makes of their commits"}
+{"from": "branches-and-merging", "to": "rebasing-and-recovery", "weight": 2, "why": "merge or rebase, and clearing the conflicts"}
+{"from": "branches-and-merging", "to": "keeping-a-fork", "weight": 1, "why": "squash or merge when taking upstream's changes"}
+{"from": "branches-and-merging", "to": "pr-stewardship", "weight": 1, "why": "merge method and branch protection a steward obeys"}
+{"from": "branches-and-merging", "to": "releases-and-versions", "weight": 1, "why": "release branches and when you need them"}
+{"from": "bug-families", "to": "test-gates", "weight": 2, "why": "proving that a new check would have caught the bug"}
+{"from": "bug-families", "to": "test-strategy", "weight": 1, "why": "finding what no test covers at all"}
+{"from": "bulk-solids-handling", "to": "rock-and-particles", "weight": 3, "why": "particle size, density, moisture and angle of repose"}
+{"from": "bulk-solids-handling", "to": "statics-and-strength", "weight": 3, "why": "stress and buckling in bins, frames and belt supports"}
+{"from": "bulk-solids-handling", "to": "plant-flow-and-balance", "weight": 2, "why": "tons per hour each belt and bin must carry"}
+{"from": "bulk-solids-handling", "to": "crushing", "weight": 1, "why": "the crusher between two belts"}
+{"from": "bulk-solids-handling", "to": "engineering-calculations", "weight": 1, "why": "units, bulk density and safety factors"}
+{"from": "bulk-solids-handling", "to": "friction-and-wear", "weight": 1, "why": "wall friction and liner wear in chutes and bins"}
+{"from": "bulk-solids-handling", "to": "machine-safety", "weight": 1, "why": "conveyor guards and lockout"}
+{"from": "bulk-solids-handling", "to": "screening-and-sizing", "weight": 1, "why": "feeding a screen evenly from a belt or chute"}
+{"from": "business-phones", "to": "staying-up", "weight": 2, "why": "calls and alarm lines when power or internet fails"}
+{"from": "business-phones", "to": "microsoft-365-admin", "weight": 1, "why": "accounts and licenses behind Teams phones"}
+{"from": "business-phones", "to": "networking-security", "weight": 1, "why": "the network phones run on, kept apart"}
+{"from": "business-phones", "to": "shop-floor-network", "weight": 1, "why": "dialing 911 from phones on the shop floor"}
+{"from": "buying-machines", "to": "engineering-economics", "weight": 2, "why": "whether the machine pays, and over how long"}
+{"from": "buying-machines", "to": "machine-safety", "weight": 2, "why": "guards and lockout settled before the machine runs"}
+{"from": "buying-machines", "to": "machine-upkeep", "weight": 1, "why": "spares and service after the machine arrives"}
+{"from": "buying-machines", "to": "quoting-and-selling", "weight": 1, "why": "tariffs and sales terms on a purchased machine"}
+{"from": "buying-machines", "to": "shop-quality", "weight": 1, "why": "proving a process capable at acceptance"}
+{"from": "c-build", "to": "c-coding", "weight": 2, "why": "warnings, sanitizers and the C mistakes they catch"}
+{"from": "c-build", "to": "performance-and-concurrency", "weight": 1, "why": "ThreadSanitizer builds for finding races"}
+{"from": "c-coding", "to": "c-testing", "weight": 1, "why": "the language rules a test is meant to exercise"}
+{"from": "c-msvc", "to": "c-build", "weight": 3, "why": "Meson, warning gates and hardening flags in general"}
+{"from": "c-msvc", "to": "c-coding", "weight": 3, "why": "the C standard and undefined behavior before porting"}
+{"from": "c-msvc", "to": "c-security", "weight": 1, "why": "which calls MSVC warns of, and safer ones"}
+{"from": "c-msvc", "to": "c-testing", "weight": 1, "why": "running and fuzzing tests with Windows compilers"}
+{"from": "c-msvc", "to": "windows-app-shipping", "weight": 1, "why": "signing and installing what MSVC built"}
+{"from": "c-security", "to": "c-coding", "weight": 3, "why": "undefined behavior, ownership and bounds in C"}
+{"from": "c-security", "to": "digital-and-embedded-systems", "weight": 1, "why": "checking lengths and formats in firmware input"}
+{"from": "c-security", "to": "input-handling", "weight": 1, "why": "cleaning file names and numbers from outside"}
+{"from": "c-security", "to": "secure-coding", "weight": 1, "why": "C risks to look for in a security review"}
+{"from": "c-testing", "to": "c-build", "weight": 3, "why": "Meson, sanitizers and coverage builds the tests run on"}
+{"from": "c-testing", "to": "testing-patterns", "weight": 1, "why": "coverage targets and doubles in any language"}
+{"from": "caching", "to": "performance-and-concurrency", "weight": 2, "why": "finding what's slow before caching it"}
+{"from": "caching", "to": "slow-dependencies", "weight": 2, "why": "serving an old value while its source is down"}
+{"from": "caching", "to": "ci-speed", "weight": 1, "why": "reusing what an earlier CI job built"}
+{"from": "caching", "to": "error-handling", "weight": 1, "why": "retries, and \"not found\" against \"couldn't look\""}
+{"from": "caching", "to": "load-testing", "weight": 1, "why": "caching what a loaded server keeps recomputing"}
+{"from": "caching", "to": "logging-and-observability", "weight": 1, "why": "counting cache hits and misses"}
+{"from": "caching", "to": "resource-budgets", "weight": 1, "why": "a memory limit for what the cache keeps"}
+{"from": "caching", "to": "web-speed", "weight": 1, "why": "values the server keeps between requests"}
+{"from": "cad-to-cut", "to": "engineering-drawings", "weight": 3, "why": "which file governs, tolerances and notes to keep"}
+{"from": "cad-to-cut", "to": "plate-and-sheet-forming", "weight": 2, "why": "bend allowance and K-factor for a flat pattern"}
+{"from": "cad-to-cut", "to": "plate-cutting-and-machining", "weight": 2, "why": "process, smallest hole and edge quality the part can take"}
+{"from": "cad-to-cut", "to": "algebra-geometry-and-trigonometry", "weight": 1, "why": "triangles and arcs for laying out a part"}
+{"from": "cad-to-cut", "to": "cutting-process-settings", "weight": 1, "why": "kerf, pierce and cut charts for the nest"}
+{"from": "cad-to-cut", "to": "sheet-metal-forming", "weight": 1, "why": "K-factor for thin gauge flat patterns"}
+{"from": "cad-to-cut", "to": "solidworks-automation", "weight": 1, "why": "macros that export flat patterns and DXF"}
+{"from": "calculus-and-linear-algebra", "to": "algebra-geometry-and-trigonometry", "weight": 3, "why": "functions, logs and trigonometry that calculus works on"}
+{"from": "careful-rollout", "to": "configuration", "weight": 2, "why": "feature flags: reading, switching and removing them"}
+{"from": "careful-rollout", "to": "internal-tools-on-windows", "weight": 2, "why": "updating an in-house tool and going back safely"}
+{"from": "careful-rollout", "to": "ci-cd", "weight": 1, "why": "smoke tests and rollback for a deployed service"}
+{"from": "careful-rollout", "to": "feedback-loop", "weight": 1, "why": "giving a fix to a few people first"}
+{"from": "careful-rollout", "to": "release-notes", "weight": 1, "why": "telling each group what's new as it reaches them"}
+{"from": "careful-rollout", "to": "releases-and-versions", "weight": 1, "why": "version numbers for what each group runs"}
+{"from": "careful-rollout", "to": "versioning-and-releases", "weight": 1, "why": "which versions still get fixes during a rollout"}
+{"from": "careful-rollout", "to": "windows-app-shipping", "weight": 1, "why": "installers and updaters that can go back"}
+{"from": "changing-a-layout", "to": "human-factors", "weight": 2, "why": "what a familiar habit is for before moving it"}
+{"from": "changing-a-layout", "to": "release-notes", "weight": 2, "why": "telling people what moved and where it went"}
+{"from": "changing-a-layout", "to": "usability-review", "weight": 2, "why": "whether a better screen is worth relearning"}
+{"from": "changing-a-layout", "to": "feedback-loop", "weight": 1, "why": "hearing whether people like the change"}
+{"from": "changing-a-layout", "to": "interface-patterns", "weight": 1, "why": "current patterns to move a screen toward"}
+{"from": "changing-a-layout", "to": "keyboard-and-commands", "weight": 1, "why": "keeping shortcuts people know in their fingers"}
+{"from": "changing-a-layout", "to": "settings-and-options", "weight": 1, "why": "a setting that keeps the old way for a while"}
+{"from": "changing-a-layout", "to": "tables-and-grids", "weight": 1, "why": "moving columns people know by position"}
+{"from": "changing-a-layout", "to": "testing-with-people", "weight": 1, "why": "watching whether people find what moved"}
+{"from": "checking-and-deciding", "to": "designing-experiments", "weight": 2, "why": "when sources can't settle it, run a trial"}
+{"from": "checking-and-deciding", "to": "engineering-economics", "weight": 2, "why": "weighing a choice by evidence and by money"}
+{"from": "checking-and-deciding", "to": "ai-code-review", "weight": 1, "why": "having a model review code"}
+{"from": "checking-and-deciding", "to": "architecture-and-design", "weight": 1, "why": "recording a software decision"}
+{"from": "checking-and-deciding", "to": "studying-work", "weight": 1, "why": "interviewing people about their work"}
+{"from": "chemistry-and-corrosion", "to": "general-chemistry", "weight": 3, "why": "moles, pH and how metals give up electrons"}
+{"from": "chemistry-and-corrosion", "to": "engineering-materials", "weight": 2, "why": "which alloy survives the salt, acid or heat"}
+{"from": "chemistry-and-corrosion", "to": "fasteners-and-finishes", "weight": 2, "why": "zinc and paint life, pickling, mixed-metal bolts"}
+{"from": "chemistry-and-corrosion", "to": "engineering-calculations", "weight": 1, "why": "units and safety factors in dosing and wall loss"}
+{"from": "chemistry-and-corrosion", "to": "fatigue-and-fracture", "weight": 1, "why": "cracks that grow under load in a wet place"}
+{"from": "chemistry-and-corrosion", "to": "polymers-and-rubber", "weight": 1, "why": "plastics and rubber in contact with chemicals"}
+{"from": "chemistry-and-corrosion", "to": "shop-safety-program", "weight": 1, "why": "the law on storing and handling chemicals"}
+{"from": "chemistry-and-corrosion", "to": "thermodynamics-and-fluids", "weight": 1, "why": "heat balance of a reacting tank"}
+{"from": "choosing-charts", "to": "office-themes-and-charts", "weight": 1, "why": "which chart to draw in an Office file"}
+{"from": "choosing-charts", "to": "wall-displays", "weight": 1, "why": "charts that can be read from across a room"}
+{"from": "ci-cd", "to": "ci-workflows", "weight": 3, "why": "triggers, jobs and checks that a deploy builds on"}
+{"from": "ci-cd", "to": "actions-security", "weight": 2, "why": "tokens and permissions of the job that deploys"}
+{"from": "ci-cd", "to": "infrastructure-as-code", "weight": 2, "why": "running plan and apply from CI without stored keys"}
+{"from": "ci-cd", "to": "releases-and-versions", "weight": 2, "why": "the tag and artifact that a deploy ships"}
+{"from": "ci-cd", "to": "ci-speed", "weight": 1, "why": "which suites run before a deploy"}
+{"from": "ci-cd", "to": "cloud", "weight": 1, "why": "signing in to the cloud from CI without keys"}
+{"from": "ci-cd", "to": "docker-containers", "weight": 1, "why": "deploying the image that was built and tested"}
+{"from": "ci-cd", "to": "kubernetes", "weight": 1, "why": "deploying to a cluster from CI"}
+{"from": "ci-cd", "to": "versioning-and-releases", "weight": 1, "why": "deploying an older release to go back"}
+{"from": "ci-speed", "to": "ci-workflows", "weight": 3, "why": "jobs, triggers and required checks before trimming them"}
+{"from": "ci-speed", "to": "flaky-tests", "weight": 2, "why": "timing tests and timeouts that come and go"}
+{"from": "ci-speed", "to": "performance-and-concurrency", "weight": 1, "why": "timing tests that depend on a busy runner"}
+{"from": "ci-speed", "to": "pr-stewardship", "weight": 1, "why": "stalled and slow checks on a pull request"}
+{"from": "ci-speed", "to": "test-gates", "weight": 1, "why": "how long a gate may take"}
+{"from": "ci-speed", "to": "test-strategy", "weight": 1, "why": "which suites run before and after merging"}
+{"from": "ci-speed", "to": "testing-patterns", "weight": 1, "why": "splitting or sharding a slow suite"}
+{"from": "ci-workflows", "to": "git-hooks", "weight": 2, "why": "one check run on the laptop and again as the gate"}
+{"from": "ci-workflows", "to": "test-gates", "weight": 2, "why": "a CI gate that can really go red"}
+{"from": "ci-workflows", "to": "docker-containers", "weight": 1, "why": "building images in a workflow"}
+{"from": "ci-workflows", "to": "releases-and-versions", "weight": 1, "why": "checks that must pass before a release"}
+{"from": "ci-workflows", "to": "testing-patterns", "weight": 1, "why": "runner settings that let an empty run pass"}
+{"from": "circuits-and-motors", "to": "physics-electricity-light-and-atoms", "weight": 3, "why": "voltage, current, power and magnetism behind motors"}
+{"from": "circuits-and-motors", "to": "tracing-a-machine-fault", "weight": 2, "why": "a motor that hums, trips or won't start"}
+{"from": "circuits-and-motors", "to": "controls-and-signals", "weight": 1, "why": "drive noise and speed loop tuning"}
+{"from": "circuits-and-motors", "to": "electronics", "weight": 1, "why": "drives and motors against circuits on a board"}
+{"from": "circuits-and-motors", "to": "reading-electrical-prints", "weight": 1, "why": "finding the motor circuit on the drawing"}
+{"from": "circuits-logic-and-power", "to": "physics-electricity-light-and-atoms", "weight": 3, "why": "volts, amps, fields and basic circuits"}
+{"from": "circuits-logic-and-power", "to": "circuits-and-motors", "weight": 2, "why": "motor starting, overloads and wire sizes"}
+{"from": "circuits-logic-and-power", "to": "electronics", "weight": 2, "why": "parts and noise on the board"}
+{"from": "circuits-logic-and-power", "to": "reading-electrical-prints", "weight": 2, "why": "finding the wire on the drawing"}
+{"from": "circuits-logic-and-power", "to": "electromagnetism-and-power", "weight": 1, "why": "transformers, faults and harmonics"}
+{"from": "circuits-logic-and-power", "to": "machine-safety", "weight": 1, "why": "lockout before a hand goes in"}
+{"from": "cloud", "to": "kubernetes", "weight": 1, "why": "the account and support window behind a managed cluster"}
+{"from": "cloud", "to": "log-analysis", "weight": 1, "why": "reading the logs a cloud account keeps"}
+{"from": "cloud", "to": "microsoft-365-admin", "weight": 1, "why": "emergency accounts and admin sign-in in Entra ID"}
+{"from": "cloud", "to": "networking-security", "weight": 1, "why": "firewalls and private links around cloud servers"}
+{"from": "cloud", "to": "outbound-requests", "weight": 1, "why": "cloud metadata addresses a fetch must never reach"}
+{"from": "code-style", "to": "complexity-and-duplication", "weight": 1, "why": "limits on length, nesting and repeated code"}
+{"from": "code-style", "to": "csharp-coding", "weight": 1, "why": "naming, comments and what dotnet format settles"}
+{"from": "code-style", "to": "javascript-coding", "weight": 1, "why": "naming, comments and what the formatter settles"}
+{"from": "code-style", "to": "powershell-scripts", "weight": 1, "why": "naming, comments and what PSScriptAnalyzer checks"}
+{"from": "code-style", "to": "python-coding", "weight": 1, "why": "naming, docstrings and what Ruff settles"}
+{"from": "code-style", "to": "repo-structure", "weight": 1, "why": "naming files and folders"}
+{"from": "code-style", "to": "types", "weight": 1, "why": "when a type says it better than a comment"}
+{"from": "code-style", "to": "vba-coding", "weight": 1, "why": "naming variables and procedures"}
+{"from": "coding-agent-hardening", "to": "ai-agent-security", "weight": 3, "why": "prompt injection and what limits its reach"}
+{"from": "cognitive-task-analysis", "to": "studying-work", "weight": 3, "why": "watching the work and its goals before probing judgment"}
+{"from": "command-line-interfaces", "to": "configuration", "weight": 2, "why": "flags, environment and files, and which one wins"}
+{"from": "command-line-interfaces", "to": "error-handling", "weight": 2, "why": "exit codes and messages a script can rely on"}
+{"from": "command-line-interfaces", "to": "input-handling", "weight": 1, "why": "escaping odd characters printed to a terminal"}
+{"from": "command-line-interfaces", "to": "powershell-scripts", "weight": 1, "why": "parameters, streams and exit codes in PowerShell"}
+{"from": "command-line-interfaces", "to": "progress-and-notifications", "weight": 1, "why": "showing progress in a terminal"}
+{"from": "command-line-interfaces", "to": "settings-and-options", "weight": 1, "why": "one setting shared by the window and the command line"}
+{"from": "command-line-interfaces", "to": "user-help", "weight": 1, "why": "help text for a command and for a window"}
+{"from": "commit-signing", "to": "commits-and-pull-requests", "weight": 1, "why": "sign-off lines and the address a commit carries"}
+{"from": "commit-signing", "to": "leaked-data", "weight": 1, "why": "what rewriting history does to signatures"}
+{"from": "commit-signing", "to": "releases-and-versions", "weight": 1, "why": "signed release tags and build provenance"}
+{"from": "commits-and-pull-requests", "to": "pr-stewardship", "weight": 2, "why": "answering review and keeping a pull request ready"}
+{"from": "commits-and-pull-requests", "to": "releases-and-versions", "weight": 2, "why": "commit messages that become changelog and version"}
+{"from": "commits-and-pull-requests", "to": "git-hooks", "weight": 1, "why": "checking commit messages before they're made"}
+{"from": "commits-and-pull-requests", "to": "leaked-data", "weight": 1, "why": "keeping a private address out of commits"}
+{"from": "commits-and-pull-requests", "to": "rebasing-and-recovery", "weight": 1, "why": "tidying commits before and after review"}
+{"from": "commits-and-pull-requests", "to": "repo-structure", "weight": 1, "why": "giving mass renames a commit of their own"}
+{"from": "computer-hardware", "to": "operating-systems", "weight": 2, "why": "what is really on disk after a power cut"}
+{"from": "computer-hardware", "to": "electronics", "weight": 1, "why": "power, heat and voltage on a board"}
+{"from": "computer-hardware", "to": "performance-and-concurrency", "weight": 1, "why": "telling a slow machine from slow code"}
+{"from": "computer-hardware", "to": "staying-up", "weight": 1, "why": "power supplies, UPS units and safe shutdown"}
+{"from": "computer-hardware", "to": "using-every-core", "weight": 1, "why": "how many cores, and whether a graphics card helps"}
+{"from": "config-formats", "to": "configuration", "weight": 2, "why": "settings files: their format and how they're loaded"}
+{"from": "config-formats", "to": "input-handling", "weight": 1, "why": "safe parsing of files from outside"}
+{"from": "config-formats", "to": "java-coding", "weight": 1, "why": "reading outside XML with DTDs off"}
+{"from": "config-formats", "to": "languages-and-parsers", "weight": 1, "why": "using an existing format instead of a new one"}
+{"from": "config-formats", "to": "python-security", "weight": 1, "why": "loading YAML safely in Python"}
+{"from": "config-formats", "to": "ruby-coding", "weight": 1, "why": "YAML's surprises and safe loading"}
+{"from": "config-formats", "to": "types", "weight": 1, "why": "a schema for the settings file"}
+{"from": "configuration", "to": "error-handling", "weight": 1, "why": "failing at startup on a bad setting"}
+{"from": "configuration", "to": "python-web-apps", "weight": 1, "why": "the app's settings and secrets"}
+{"from": "configuration", "to": "windows-and-linux", "weight": 1, "why": "where settings live on each system"}
+{"from": "controls-and-signals", "to": "differential-equations", "weight": 3, "why": "time constants, damping and stability of a loop"}
+{"from": "controls-and-signals", "to": "dynamics-and-vibration", "weight": 2, "why": "taking a vibration spectrum and knowing what it means"}
+{"from": "controls-and-signals", "to": "transforms-and-partial-differential-equations", "weight": 2, "why": "Laplace transforms behind every loop"}
+{"from": "controls-and-signals", "to": "machine-upkeep", "weight": 1, "why": "grounding a plasma table against noise"}
+{"from": "controls-and-signals", "to": "plc-and-machine-networks", "weight": 1, "why": "the program and wiring around a control loop"}
+{"from": "cpp-coding", "to": "error-handling", "weight": 1, "why": "exceptions or error values, and cleaning up"}
+{"from": "cpp-coding", "to": "performance-and-concurrency", "weight": 1, "why": "threads, races and slow C++"}
+{"from": "cpp-coding", "to": "supply-chain-security", "weight": 1, "why": "trusting packages from vcpkg or Conan"}
+{"from": "crash-reporting", "to": "feedback-loop", "weight": 2, "why": "a crash turned into a report someone acts on"}
+{"from": "crash-reporting", "to": "log-analysis", "weight": 2, "why": "opening a dump and reading its stack"}
+{"from": "crash-reporting", "to": "issue-triage", "weight": 1, "why": "what to ask for when an issue is a crash"}
+{"from": "crash-reporting", "to": "windows-app-shipping", "weight": 1, "why": "symbols kept for each build you ship"}
+{"from": "crushing", "to": "rock-and-particles", "weight": 3, "why": "rock hardness, abrasiveness and gradation"}
+{"from": "crushing", "to": "plant-flow-and-balance", "weight": 2, "why": "crusher setting, recirculating load and plant tonnage"}
+{"from": "crushing", "to": "friction-and-wear", "weight": 1, "why": "wear laws behind liner life"}
+{"from": "crushing", "to": "screening-and-sizing", "weight": 1, "why": "the screen that closes the circuit"}
+{"from": "crushing", "to": "structural-and-wear-plate", "weight": 1, "why": "plate for chutes and liners"}
+{"from": "crushing", "to": "systems-and-energy", "weight": 1, "why": "where crushing power goes"}
+{"from": "crushing", "to": "wear-surfacing", "weight": 1, "why": "hardfacing and liners for crusher wear parts"}
+{"from": "cryptography", "to": "sign-in-and-recovery", "weight": 2, "why": "session tokens, password hashes and random values"}
+{"from": "cryptography", "to": "networking-security", "weight": 1, "why": "key exchange and pre-shared keys in a VPN"}
+{"from": "cryptography", "to": "python-security", "weight": 1, "why": "random values and keys in Python"}
+{"from": "cryptography", "to": "secure-coding", "weight": 1, "why": "using current algorithms, never your own"}
+{"from": "cryptography", "to": "supply-chain-security", "weight": 1, "why": "signing what you ship"}
+{"from": "cryptography", "to": "windows-admin", "weight": 1, "why": "certificates from Windows' own authority"}
+{"from": "csharp-coding", "to": "csharp-security", "weight": 2, "why": "C# projects that handle data from outside"}
+{"from": "csharp-coding", "to": "epicor-kinetic", "weight": 2, "why": "C# in BPM directives and Epicor Functions"}
+{"from": "csharp-coding", "to": "windows-desktop-apps", "weight": 2, "why": "the C# side of a Windows desktop program"}
+{"from": "csharp-coding", "to": "solidworks-automation", "weight": 1, "why": "an add-in's C#, on .NET Framework"}
+{"from": "csharp-coding", "to": "supply-chain-security", "weight": 1, "why": "NuGet packages and their lock files"}
+{"from": "csharp-coding", "to": "types", "weight": 1, "why": "nullable reference types and strictness"}
+{"from": "csharp-coding", "to": "windows-app-shipping", "weight": 1, "why": ".NET targets, trimming and single-file builds"}
+{"from": "csharp-security", "to": "input-handling", "weight": 1, "why": "checking outside data before C# uses it"}
+{"from": "csharp-security", "to": "secure-coding", "weight": 1, "why": "C# risks to look for in a security review"}
+{"from": "cutting-process-settings", "to": "plate-cutting-and-machining", "weight": 3, "why": "choosing the process, edge hardening and hole limits"}
+{"from": "cutting-process-settings", "to": "welding-procedures", "weight": 1, "why": "welding the edge after it's cut"}
+{"from": "dark-mode", "to": "visual-theme", "weight": 3, "why": "color tokens and contrast that both modes share"}
+{"from": "dark-mode", "to": "data-visualization", "weight": 1, "why": "series colors that work on a dark page"}
+{"from": "dark-mode", "to": "default-look", "weight": 1, "why": "why the dark values are what they are"}
+{"from": "dark-mode", "to": "office-themes-and-charts", "weight": 1, "why": "Office's own dark mode and your colors"}
+{"from": "dark-mode", "to": "type-and-fonts", "weight": 1, "why": "text weight and size on dark backgrounds"}
+{"from": "dark-mode", "to": "windows-desktop-apps", "weight": 1, "why": "dark title bars and controls on Windows"}
+{"from": "data-intake", "to": "sql-craftsman", "weight": 2, "why": "staging tables, types and constraints for loaded rows"}
+{"from": "data-intake", "to": "ai-agent-security", "weight": 1, "why": "instructions hidden in documents being read"}
+{"from": "data-intake", "to": "document-search", "weight": 1, "why": "getting text out of a PDF"}
+{"from": "data-intake", "to": "epicor-engineering-data", "weight": 1, "why": "parts and revisions arriving from a file"}
+{"from": "data-intake", "to": "excel-master", "weight": 1, "why": "writing the cleaned workbook from code"}
+{"from": "data-intake", "to": "excel-modeling", "weight": 1, "why": "better formulas in the workbook itself"}
+{"from": "data-intake", "to": "input-handling", "weight": 1, "why": "rejecting bad values and safe CSV output"}
+{"from": "data-intake", "to": "model-choice", "weight": 1, "why": "what may be sent to a hosted model"}
+{"from": "data-intake", "to": "python-http-clients", "weight": 1, "why": "fetching the file from a web service"}
+{"from": "data-intake", "to": "python-security", "weight": 1, "why": "unpacking and parsing files safely"}
+{"from": "data-intake", "to": "reporting-copy", "weight": 1, "why": "loading files against copying a live database"}
+{"from": "data-visualization", "to": "choosing-charts", "weight": 3, "why": "which chart fits the data, before building it"}
+{"from": "data-visualization", "to": "visual-theme", "weight": 3, "why": "color tokens and contrast that chart palettes come from"}
+{"from": "data-visualization", "to": "readable-charts-and-dashboards", "weight": 2, "why": "labels, rounding and how many series to draw"}
+{"from": "data-visualization", "to": "default-look", "weight": 1, "why": "series colors for charts in the plain look"}
+{"from": "data-visualization", "to": "office-themes-and-charts", "weight": 1, "why": "series colors and contrast for Office charts"}
+{"from": "data-visualization", "to": "type-and-fonts", "weight": 1, "why": "fonts and figures in chart labels"}
+{"from": "data-visualization", "to": "wall-displays", "weight": 1, "why": "marks and colors seen from across a room"}
+{"from": "default-look", "to": "design-systems", "weight": 1, "why": "one ready look, or a system of your own"}
+{"from": "default-look", "to": "type-and-fonts", "weight": 1, "why": "web fonts and line length for long reading"}
+{"from": "default-look", "to": "visual-theme", "weight": 1, "why": "moving the plain look into tokens"}
+{"from": "design-systems", "to": "visual-theme", "weight": 3, "why": "color, spacing and type tokens components are built on"}
+{"from": "design-systems", "to": "interface-patterns", "weight": 2, "why": "one shared component for each interface pattern"}
+{"from": "design-systems", "to": "forms", "weight": 1, "why": "forms that match on every screen"}
+{"from": "design-systems", "to": "interface-text", "weight": 1, "why": "the same words for the same action"}
+{"from": "design-systems", "to": "screenshot-tests", "weight": 1, "why": "pictures that catch a component changing"}
+{"from": "design-systems", "to": "tables-and-grids", "weight": 1, "why": "one table component for every screen"}
+{"from": "design-systems", "to": "tool-families", "weight": 1, "why": "one look shared across several tools"}
+{"from": "designing-experiments", "to": "probability-and-statistics", "weight": 3, "why": "variance, power and what a test can show"}
+{"from": "designing-experiments", "to": "first-statistics-course", "weight": 2, "why": "which test reads the result"}
+{"from": "designing-experiments", "to": "small-data-statistics", "weight": 2, "why": "how many yes-or-no results are enough"}
+{"from": "designing-experiments", "to": "engineering-calculations", "weight": 1, "why": "uncertainty in what each run measures"}
+{"from": "designing-experiments", "to": "shop-quality", "weight": 1, "why": "checking the gauge before the trial"}
+{"from": "designing-experiments", "to": "test-strategy", "weight": 1, "why": "planning software tests instead"}
+{"from": "differential-equations", "to": "calculus-and-linear-algebra", "weight": 3, "why": "derivatives, integrals and eigenvalues in every solution"}
+{"from": "digital-and-embedded-systems", "to": "c-coding", "weight": 3, "why": "C itself: undefined behavior, ownership, integer widths"}
+{"from": "digital-and-embedded-systems", "to": "electronics", "weight": 2, "why": "pins, power and levels between chip and circuit"}
+{"from": "digital-and-embedded-systems", "to": "differential-equations", "weight": 1, "why": "resistor-capacitor charging times"}
+{"from": "digital-and-embedded-systems", "to": "machine-data", "weight": 1, "why": "a small board that reads a machine's signals"}
+{"from": "digital-and-embedded-systems", "to": "plc-and-machine-networks", "weight": 1, "why": "an industrial controller instead of a board"}
+{"from": "digital-and-embedded-systems", "to": "privacy-and-compliance", "weight": 1, "why": "EU cyber rules for connected devices"}
+{"from": "digital-and-embedded-systems", "to": "shop-floor-network", "weight": 1, "why": "putting a homemade device on the machine network"}
+{"from": "digital-audio", "to": "controls-and-signals", "weight": 2, "why": "sampling, aliasing and reading a spectrum"}
+{"from": "digital-audio", "to": "music-and-recordings", "weight": 2, "why": "hi-res, loudness and comparing masters fairly"}
+{"from": "digital-audio", "to": "acoustics", "weight": 1, "why": "decibels in air against decibels in a file"}
+{"from": "digital-audio", "to": "applied-mathematics", "weight": 1, "why": "logarithms, Fourier and cancellation"}
+{"from": "digital-audio", "to": "audio-cd-ripping", "weight": 1, "why": "getting exact samples off a disc"}
+{"from": "digital-audio", "to": "digital-and-embedded-systems", "weight": 1, "why": "converters, clocks and buffers in hardware"}
+{"from": "digital-audio", "to": "hearing-and-perception", "weight": 1, "why": "whether a measured difference can be heard"}
+{"from": "digital-audio", "to": "loudspeakers-and-microphones", "weight": 1, "why": "matching line levels and amplifier noise"}
+{"from": "digital-audio", "to": "numerical-methods", "weight": 1, "why": "rounding and precision in sample math"}
+{"from": "digital-audio", "to": "operating-systems", "weight": 1, "why": "buffers and dropouts on a busy computer"}
+{"from": "discrete-mathematics", "to": "algebra-geometry-and-trigonometry", "weight": 1, "why": "counting, sums and powers from school algebra"}
+{"from": "discrete-mathematics", "to": "probability-and-statistics", "weight": 1, "why": "chance beyond counting collisions"}
+{"from": "discrete-mathematics", "to": "sql-craftsman", "weight": 1, "why": "sets and logic put to work in a query"}
+{"from": "dispatching-rules", "to": "simulation", "weight": 2, "why": "comparing sequencing rules on a simulated shop"}
+{"from": "dispatching-rules", "to": "optimization-and-scheduling", "weight": 1, "why": "when a solver beats a simple rule"}
+{"from": "dispatching-rules", "to": "overrides-and-slack", "weight": 1, "why": "lead times and loading under a rule"}
+{"from": "distributed-systems", "to": "error-handling", "weight": 3, "why": "retries, backoff and timeouts within one program"}
+{"from": "distributed-systems", "to": "operating-systems", "weight": 2, "why": "what a flush to disk promises between servers"}
+{"from": "distributed-systems", "to": "probability-and-statistics", "weight": 1, "why": "how often independent parts fail together"}
+{"from": "distributed-systems", "to": "slow-dependencies", "weight": 1, "why": "bulkheads and breakers around one slow server"}
+{"from": "distributed-systems", "to": "sql-craftsman", "weight": 1, "why": "transactions within one database"}
+{"from": "distributed-systems", "to": "staying-up", "weight": 1, "why": "what failover does when a link drops"}
+{"from": "distributed-systems", "to": "tool-families", "weight": 1, "why": "copies of one fact drifting apart between tools"}
+{"from": "docker-containers", "to": "networking-security", "weight": 2, "why": "published ports that slip past the host's firewall"}
+{"from": "docker-containers", "to": "linux", "weight": 1, "why": "the host's disks, journal and updates under containers"}
+{"from": "docker-containers", "to": "log-analysis", "weight": 1, "why": "reading what a container logged"}
+{"from": "docker-containers", "to": "operating-systems", "weight": 1, "why": "memory and process limits inside a container"}
+{"from": "docs-for-people-and-agents", "to": "documentation", "weight": 2, "why": "docs pages: their kind, length and readers"}
+{"from": "docs-for-people-and-agents", "to": "markdown-format", "weight": 1, "why": "where to break lines, and headings agents can find"}
+{"from": "docs-for-people-and-agents", "to": "writing-style", "weight": 1, "why": "plain sentences for people and agents"}
+{"from": "document-search", "to": "agent-harness", "weight": 1, "why": "the agent loop around a search tool"}
+{"from": "document-search", "to": "ai-agent-security", "weight": 1, "why": "instructions hidden in retrieved documents"}
+{"from": "document-search", "to": "model-choice", "weight": 1, "why": "which model to run and what a provider keeps"}
+{"from": "document-search", "to": "multimodal-pipelines", "weight": 1, "why": "reading scans and drawings with a vision model"}
+{"from": "document-search", "to": "sql-craftsman", "weight": 1, "why": "tables and indexes under the search"}
+{"from": "documentation", "to": "markdown-format", "weight": 3, "why": "headings, links, tables and a page's layout"}
+{"from": "documentation", "to": "writing-style", "weight": 3, "why": "plain words, claims with evidence, clear instructions"}
+{"from": "documentation", "to": "markdown-linting", "weight": 1, "why": "checking links and structure in a docs build"}
+{"from": "documentation", "to": "project-front-page", "weight": 1, "why": "the pages behind the README"}
+{"from": "documentation", "to": "prose-check", "weight": 1, "why": "checking the wording of docs in CI"}
+{"from": "documentation", "to": "technical-reports", "weight": 1, "why": "a report or a page kept up to date"}
+{"from": "documentation", "to": "user-help", "weight": 1, "why": "help in the program or on a docs site"}
+{"from": "drive-firmware", "to": "optical-drives", "weight": 3, "why": "identifying a drive, permissions and commands that ruin it"}
+{"from": "drive-firmware", "to": "drive-profiles", "weight": 2, "why": "telling a drive's real maker from its label"}
+{"from": "drive-firmware", "to": "drive-study", "weight": 1, "why": "how risky it is to write to an unknown drive"}
+{"from": "drive-firmware", "to": "video-and-data-discs", "weight": 1, "why": "drives and firmware for reading video discs"}
+{"from": "drive-profiles", "to": "optical-drives", "weight": 3, "why": "drive commands, permissions and which are dangerous"}
+{"from": "drive-profiles", "to": "drive-study", "weight": 2, "why": "finding out what a drive's settings really do"}
+{"from": "drive-study", "to": "optical-drives", "weight": 3, "why": "the basic commands, permissions and ones never to send"}
+{"from": "dynamics-and-vibration", "to": "physics-motion-and-energy", "weight": 3, "why": "forces, energy, spin and springs behind every shaking machine"}
+{"from": "dynamics-and-vibration", "to": "statics-and-strength", "weight": 2, "why": "whether a shaking frame or shaft cracks"}
+{"from": "dynamics-and-vibration", "to": "differential-equations", "weight": 1, "why": "solving the equations of motion"}
+{"from": "dynamics-and-vibration", "to": "transforms-and-partial-differential-equations", "weight": 1, "why": "natural frequencies of a panel"}
+{"from": "electromagnetism-and-power", "to": "circuits-and-motors", "weight": 3, "why": "three-phase power, wire size and motor load"}
+{"from": "electromagnetism-and-power", "to": "physics-electricity-light-and-atoms", "weight": 3, "why": "charge, fields, induction and capacitors"}
+{"from": "electromagnetism-and-power", "to": "applied-mathematics", "weight": 1, "why": "complex numbers and vector calculus for fields and phasors"}
+{"from": "electromagnetism-and-power", "to": "controls-and-signals", "weight": 1, "why": "shielding and grounding by frequency"}
+{"from": "electromagnetism-and-power", "to": "electronics", "weight": 1, "why": "supply power against circuits on a board"}
+{"from": "electromagnetism-and-power", "to": "staying-up", "weight": 1, "why": "running a generator safely in an outage"}
+{"from": "electromagnetism-and-power", "to": "tracing-a-machine-fault", "weight": 1, "why": "proving gear dead before touching it"}
+{"from": "electronics", "to": "physics-electricity-light-and-atoms", "weight": 3, "why": "voltage, current, capacitors and Kirchhoff's laws"}
+{"from": "electronics", "to": "controls-and-signals", "weight": 1, "why": "filters, sampling and shields around a circuit"}
+{"from": "electronics", "to": "differential-equations", "weight": 1, "why": "how fast capacitors and inductors settle"}
+{"from": "electronics", "to": "heat-transfer", "weight": 1, "why": "keeping a transistor or regulator cool"}
+{"from": "electronics", "to": "tracing-a-machine-fault", "weight": 1, "why": "draining capacitors and proving a circuit dead"}
+{"from": "email-authentication", "to": "microsoft-365-admin", "weight": 2, "why": "tenant settings that send, forward or block mail"}
+{"from": "email-authentication", "to": "payment-fraud-and-insurance", "weight": 2, "why": "forged mail that asks for money"}
+{"from": "email-authentication", "to": "endpoint-protection-and-response", "weight": 1, "why": "forged or infected mail that reached a PC"}
+{"from": "email-authentication", "to": "internal-tools-on-windows", "weight": 1, "why": "sending mail from an in-house tool"}
+{"from": "email-authentication", "to": "microsoft-365-automation", "weight": 1, "why": "flows and scripts that send mail"}
+{"from": "endpoint-protection-and-response", "to": "log-analysis", "weight": 2, "why": "finding out what happened on an infected PC"}
+{"from": "endpoint-protection-and-response", "to": "microsoft-365-admin", "weight": 2, "why": "Intune, BitLocker keys and stolen sessions"}
+{"from": "endpoint-protection-and-response", "to": "linux", "weight": 1, "why": "updates and support dates on Linux desktops"}
+{"from": "endpoint-protection-and-response", "to": "mixed-windows-linux", "weight": 1, "why": "protecting a PC that boots two systems"}
+{"from": "endpoint-protection-and-response", "to": "payment-fraud-and-insurance", "weight": 1, "why": "the infected PC behind a payment theft"}
+{"from": "endpoint-protection-and-response", "to": "people-leaving", "weight": 1, "why": "cutting off every session for one person"}
+{"from": "endpoint-protection-and-response", "to": "shop-floor-network", "weight": 1, "why": "PCs too old to run current protection"}
+{"from": "endpoint-protection-and-response", "to": "windows-admin", "weight": 1, "why": "update rules and LAPS for domain PCs"}
+{"from": "engineering-drawings", "to": "fasteners-and-finishes", "weight": 1, "why": "bolt and finish callouts"}
+{"from": "engineering-drawings", "to": "manufacturing-terms", "weight": 1, "why": "what a word on a drawing means"}
+{"from": "engineering-drawings", "to": "plate-and-sheet-forming", "weight": 1, "why": "bend radius and allowance behind a bend note"}
+{"from": "engineering-drawings", "to": "plate-cutting-and-machining", "weight": 1, "why": "ISO 9013 cut tolerances on a drawing"}
+{"from": "engineering-drawings", "to": "solidworks-automation", "weight": 1, "why": "making drawings by macro"}
+{"from": "engineering-drawings", "to": "welding-procedures", "weight": 1, "why": "weld sizes and codes behind a weld symbol"}
+{"from": "engineering-economics", "to": "probability-and-statistics", "weight": 1, "why": "expected value when costs are uncertain"}
+{"from": "engineering-economics", "to": "quoting-and-selling", "weight": 1, "why": "setting a price once costs are known"}
+{"from": "engineering-economics", "to": "uptime-and-downtime", "weight": 1, "why": "what lost machine hours are worth"}
+{"from": "engineering-materials", "to": "statics-and-strength", "weight": 3, "why": "stress, stiffness and yield that a choice must satisfy"}
+{"from": "engineering-materials", "to": "heat-transfer", "weight": 1, "why": "cooling rate that sets hardness"}
+{"from": "engineering-materials", "to": "polymers-and-rubber", "weight": 1, "why": "going deeper on plastics, rubber and adhesives"}
+{"from": "engineering-materials", "to": "probability-and-statistics", "weight": 1, "why": "scatter in strength values"}
+{"from": "engineering-materials", "to": "property-data", "weight": 1, "why": "measured values once the material is picked"}
+{"from": "epicor-data-and-reports", "to": "epicor-kinetic", "weight": 3, "why": "BAQs, REST and directives behind loads and reports"}
+{"from": "epicor-data-and-reports", "to": "epicor-engineering-data", "weight": 1, "why": "the methods and costs a job report compares"}
+{"from": "epicor-data-and-reports", "to": "power-query-and-dax", "weight": 1, "why": "job data pulled into Power BI or Excel"}
+{"from": "epicor-engineering-data", "to": "epicor-kinetic", "weight": 2, "why": "parts and methods read or changed through BAQs and REST"}
+{"from": "epicor-engineering-data", "to": "solidworks-automation", "weight": 2, "why": "part numbers and revisions passed between CAD and ERP"}
+{"from": "epicor-kinetic", "to": "power-query-and-dax", "weight": 1, "why": "the URL and key for a BAQ"}
+{"from": "equations-and-theory", "to": "checking-and-deciding", "weight": 1, "why": "weighing a claim that isn't an equation"}
+{"from": "equations-and-theory", "to": "engineering-calculations", "weight": 1, "why": "units and checks once an equation is chosen"}
+{"from": "equations-and-theory", "to": "property-data", "weight": 1, "why": "numbers that go into an equation"}
+{"from": "error-handling", "to": "error-responses", "weight": 2, "why": "what the program does, and what the person is told"}
+{"from": "error-handling", "to": "logging-and-observability", "weight": 2, "why": "what to catch, and what to record about it"}
+{"from": "error-handling", "to": "go-coding", "weight": 1, "why": "wrapping and checking errors"}
+{"from": "error-handling", "to": "input-handling", "weight": 1, "why": "refusing bad input early"}
+{"from": "error-handling", "to": "java-coding", "weight": 1, "why": "exceptions, causes and cleanup"}
+{"from": "error-handling", "to": "kotlin-coding", "weight": 1, "why": "swallowed exceptions and cancellation"}
+{"from": "error-handling", "to": "performance-and-concurrency", "weight": 1, "why": "timeouts and canceled tasks"}
+{"from": "error-handling", "to": "php-coding", "weight": 1, "why": "Throwable, warnings and exit codes"}
+{"from": "error-handling", "to": "powershell-scripts", "weight": 1, "why": "terminating errors and exit codes"}
+{"from": "error-handling", "to": "python-coding", "weight": 1, "why": "exceptions and what a script returns"}
+{"from": "error-handling", "to": "ruby-coding", "weight": 1, "why": "rescue, retries and causes"}
+{"from": "error-handling", "to": "rust-coding", "weight": 1, "why": "error types for libraries and applications"}
+{"from": "error-responses", "to": "forms", "weight": 2, "why": "the message shown when an answer is refused"}
+{"from": "error-responses", "to": "interface-text", "weight": 1, "why": "wording an error that says what to do"}
+{"from": "error-responses", "to": "java-coding", "weight": 1, "why": "problem details from Spring"}
+{"from": "error-responses", "to": "python-http-clients", "weight": 1, "why": "reading a service's error replies"}
+{"from": "error-responses", "to": "python-web-apps", "weight": 1, "why": "error pages and JSON errors"}
+{"from": "error-responses", "to": "slow-dependencies", "weight": 1, "why": "what a rejected caller is told"}
+{"from": "error-responses", "to": "user-help", "weight": 1, "why": "an error that links to its help topic"}
+{"from": "ethics-and-responsibility", "to": "making-a-case", "weight": 2, "why": "getting a safety concern heard by whoever decides"}
+{"from": "ethics-and-responsibility", "to": "history-of-technology-and-failure", "weight": 1, "why": "what happened when a warning went unheard"}
+{"from": "ethics-and-responsibility", "to": "shop-safety-program", "weight": 1, "why": "OSHA duties and reporting a danger"}
+{"from": "everyday-process-settings", "to": "welding-procedures", "weight": 2, "why": "when a weld needs a written procedure, not a chart"}
+{"from": "everyday-process-settings", "to": "cutting-process-settings", "weight": 1, "why": "plasma and oxyfuel settings"}
+{"from": "everyday-process-settings", "to": "machine-safety", "weight": 1, "why": "guards and fume before the first test piece"}
+{"from": "everyday-process-settings", "to": "plate-cutting-and-machining", "weight": 1, "why": "picking the process and drilling hard plate"}
+{"from": "everyday-process-settings", "to": "tool-steel-and-thick-plate-welding", "weight": 1, "why": "when the steel needs more than a chart setting"}
+{"from": "everyday-process-settings", "to": "wire-welding", "weight": 1, "why": "TIG settings for fine wire"}
+{"from": "excel-master", "to": "office-themes-and-charts", "weight": 2, "why": "charts and theme colors in generated workbooks"}
+{"from": "excel-master", "to": "excel-modeling", "weight": 1, "why": "a workbook made by code or kept by hand"}
+{"from": "excel-master", "to": "office-scripts-and-add-ins", "weight": 1, "why": "a program writing the file or a script inside Excel"}
+{"from": "excel-master", "to": "pdf-from-code", "weight": 1, "why": "turning a generated workbook into a PDF"}
+{"from": "excel-master", "to": "power-query-and-dax", "weight": 1, "why": "a file written by code or data that refreshes"}
+{"from": "excel-master", "to": "python-coding", "weight": 1, "why": "the Python around the workbook code"}
+{"from": "excel-master", "to": "vba-coding", "weight": 1, "why": "a macro in Excel or code outside it"}
+{"from": "excel-modeling", "to": "google-sheets-and-apps-script", "weight": 2, "why": "formulas that change when a workbook moves"}
+{"from": "excel-modeling", "to": "from-request-to-tool", "weight": 1, "why": "improving the workbook instead of replacing it"}
+{"from": "excel-modeling", "to": "office-scripts-and-add-ins", "weight": 1, "why": "formulas or a script for the same step"}
+{"from": "excel-modeling", "to": "office-themes-and-charts", "weight": 1, "why": "theme colors and charts in a workbook"}
+{"from": "excel-modeling", "to": "power-query-and-dax", "weight": 1, "why": "loading and shaping data before formulas"}
+{"from": "excel-modeling", "to": "vba-coding", "weight": 1, "why": "when formulas aren't enough and a macro is"}
+{"from": "fasteners-and-finishes", "to": "statics-and-strength", "weight": 2, "why": "bolt preload and joint slip"}
+{"from": "fasteners-and-finishes", "to": "friction-and-wear", "weight": 1, "why": "thread friction that sets bolt tension"}
+{"from": "fasteners-and-finishes", "to": "plate-and-sheet-forming", "weight": 1, "why": "bending galvanized plate"}
+{"from": "fasteners-and-finishes", "to": "punching-and-perforating", "weight": 1, "why": "fatigue at punched bolt holes"}
+{"from": "fasteners-and-finishes", "to": "screen-media", "weight": 1, "why": "bolts that hold down a screen"}
+{"from": "fasteners-and-finishes", "to": "sheet-metal-forming", "weight": 1, "why": "bending galvanized sheet"}
+{"from": "fasteners-and-finishes", "to": "welding-procedures", "weight": 1, "why": "welding near zinc, and bolts or welds"}
+{"from": "fasteners-and-finishes", "to": "wire-welding", "weight": 1, "why": "welding galvanized wire"}
+{"from": "fatigue-and-fracture", "to": "statics-and-strength", "weight": 3, "why": "stress range and weld categories a life starts from"}
+{"from": "fatigue-and-fracture", "to": "engineering-materials", "weight": 2, "why": "toughness, strength and heat treatment behind a crack"}
+{"from": "fatigue-and-fracture", "to": "applied-mathematics", "weight": 1, "why": "integrating crack growth to a life"}
+{"from": "fatigue-and-fracture", "to": "designing-experiments", "weight": 1, "why": "planning a life test"}
+{"from": "fatigue-and-fracture", "to": "dynamics-and-vibration", "weight": 1, "why": "finding the load that repeats"}
+{"from": "fatigue-and-fracture", "to": "probability-and-statistics", "weight": 1, "why": "scatter in lives and survival odds"}
+{"from": "fatigue-and-fracture", "to": "shop-safety-program", "weight": 1, "why": "cracks in hooks and lifting gear"}
+{"from": "feedback-loop", "to": "issue-triage", "weight": 2, "why": "user reports sorted, answered and confirmed fixed"}
+{"from": "feedback-loop", "to": "release-notes", "weight": 2, "why": "telling the reporter and everyone else it's fixed"}
+{"from": "feedback-loop", "to": "gui-testing", "weight": 1, "why": "a test that replays a reported fault"}
+{"from": "feedback-loop", "to": "logging-and-observability", "weight": 1, "why": "logs attached to a report, with secrets removed"}
+{"from": "feedback-loop", "to": "screenshot-tests", "weight": 1, "why": "a picture test for a reported layout fault"}
+{"from": "feedback-loop", "to": "testing-with-people", "weight": 1, "why": "reports from users or watching them work"}
+{"from": "feedback-loop", "to": "usability-review", "weight": 1, "why": "how severe a reported problem is"}
+{"from": "finite-elements", "to": "statics-and-strength", "weight": 3, "why": "hand checks and whether a stress can be believed"}
+{"from": "finite-elements", "to": "applied-mathematics", "weight": 1, "why": "matrices and shape-function integrals"}
+{"from": "finite-elements", "to": "dynamics-and-vibration", "weight": 1, "why": "natural frequencies of a shaking machine"}
+{"from": "finite-elements", "to": "fatigue-and-fracture", "weight": 1, "why": "turning a computed stress into a life"}
+{"from": "finite-elements", "to": "numerical-methods", "weight": 1, "why": "solvers, conditioning and convergence"}
+{"from": "first-statistics-course", "to": "small-data-statistics", "weight": 2, "why": "what a handful of counts can show"}
+{"from": "first-statistics-course", "to": "algebra-geometry-and-trigonometry", "weight": 1, "why": "the algebra the formulas use"}
+{"from": "first-statistics-course", "to": "shop-quality", "weight": 1, "why": "how many parts to check on the floor"}
+{"from": "flaky-tests", "to": "performance-and-concurrency", "weight": 2, "why": "races behind a test that comes and goes"}
+{"from": "flaky-tests", "to": "screenshot-tests", "weight": 2, "why": "pictures that differ from run to run"}
+{"from": "flaky-tests", "to": "test-gates", "weight": 1, "why": "a test that never fails or fails at random"}
+{"from": "flaky-tests", "to": "test-oracles", "weight": 1, "why": "a check that wavers because its reference does"}
+{"from": "flaky-tests", "to": "test-strategy", "weight": 1, "why": "test data shared between tests"}
+{"from": "flaky-tests", "to": "testing-patterns", "weight": 1, "why": "runner settings that retry or shuffle tests"}
+{"from": "fluid-mechanics", "to": "physics-motion-and-energy", "weight": 3, "why": "pressure, energy and momentum"}
+{"from": "fluid-mechanics", "to": "property-data", "weight": 2, "why": "density, viscosity and vapor pressure"}
+{"from": "fluid-mechanics", "to": "reading-fluid-schematics", "weight": 2, "why": "finding the part on the print"}
+{"from": "forms", "to": "html-coding", "weight": 2, "why": "a web form's markup, bounds and CSRF protection"}
+{"from": "forms", "to": "interface-text", "weight": 2, "why": "labels, hints and button words on a form"}
+{"from": "forms", "to": "interface-patterns", "weight": 1, "why": "where forms sit in a screen's layout"}
+{"from": "forms", "to": "tables-and-grids", "weight": 1, "why": "editing in a form or in the row"}
+{"from": "forms", "to": "usability-review", "weight": 1, "why": "forms that confuse the people filling them"}
+{"from": "forms", "to": "user-help", "weight": 1, "why": "hint text beside a field"}
+{"from": "friction-and-wear", "to": "physics-motion-and-energy", "weight": 3, "why": "normal force, friction force and energy"}
+{"from": "friction-and-wear", "to": "designing-experiments", "weight": 2, "why": "paired wear trials that can settle a winner"}
+{"from": "friction-and-wear", "to": "engineering-materials", "weight": 2, "why": "hardness and metal pairs that gall or last"}
+{"from": "friction-and-wear", "to": "machine-design", "weight": 1, "why": "bearing film, viscosity and grease"}
+{"from": "friction-and-wear", "to": "machine-safety", "weight": 1, "why": "blocking a raised part before reaching in"}
+{"from": "friction-and-wear", "to": "property-data", "weight": 1, "why": "oil viscosity at running temperature"}
+{"from": "friction-and-wear", "to": "screen-media", "weight": 1, "why": "field method for paired screen trials"}
+{"from": "friction-and-wear", "to": "statics-and-strength", "weight": 1, "why": "contact stress and normal load"}
+{"from": "friction-and-wear", "to": "structural-and-wear-plate", "weight": 1, "why": "picking AR plate for abrasion"}
+{"from": "from-request-to-tool", "to": "data-intake", "weight": 2, "why": "reading the old spreadsheet's messy data into the tool"}
+{"from": "from-request-to-tool", "to": "python-web-apps", "weight": 2, "why": "building the web app that replaces a spreadsheet"}
+{"from": "from-request-to-tool", "to": "test-oracles", "weight": 2, "why": "proving that old and new numbers match"}
+{"from": "from-request-to-tool", "to": "tool-families", "weight": 2, "why": "whether another tool already owns the data"}
+{"from": "from-request-to-tool", "to": "human-factors", "weight": 1, "why": "what a habit in the old spreadsheet is for"}
+{"from": "from-request-to-tool", "to": "legacy-modernization", "weight": 1, "why": "replacing a spreadsheet or a whole system"}
+{"from": "from-request-to-tool", "to": "studying-work", "weight": 1, "why": "watching how the old spreadsheet is used"}
+{"from": "general-chemistry", "to": "algebra-geometry-and-trigonometry", "weight": 3, "why": "logs, powers and ratios for pH and moles"}
+{"from": "general-chemistry", "to": "physics-electricity-light-and-atoms", "weight": 1, "why": "atoms, light and cell voltage"}
+{"from": "general-chemistry", "to": "physics-motion-and-energy", "weight": 1, "why": "heat, energy and gas pressure"}
+{"from": "general-chemistry", "to": "thermodynamics-and-fluids", "weight": 1, "why": "gas laws and heat in real equipment"}
+{"from": "gitignore", "to": "leaked-data", "weight": 2, "why": "a secret file that Git already tracks"}
+{"from": "gitignore", "to": "repo-structure", "weight": 1, "why": "which generated folders stay out of Git"}
+{"from": "go-coding", "to": "performance-and-concurrency", "weight": 2, "why": "goroutines, contexts and the race detector"}
+{"from": "go-coding", "to": "supply-chain-security", "weight": 1, "why": "go.sum and vulnerability scans"}
+{"from": "goals-and-requests", "to": "specialist-reviews", "weight": 1, "why": "who checks the finished work"}
+{"from": "google-sheets-and-apps-script", "to": "javascript-coding", "weight": 1, "why": "the JavaScript underneath Apps Script"}
+{"from": "google-sheets-and-apps-script", "to": "office-scripts-and-add-ins", "weight": 1, "why": "scripts in Google Sheets or in Excel"}
+{"from": "google-sheets-and-apps-script", "to": "vba-coding", "weight": 1, "why": "turning a macro into Apps Script"}
+{"from": "gui-testing", "to": "windows-and-dialogs", "weight": 2, "why": "windows that open wrongly, twice or behind another"}
+{"from": "gui-testing", "to": "screenshot-tests", "weight": 1, "why": "driving a program, then comparing its picture"}
+{"from": "gui-testing", "to": "settings-and-options", "weight": 1, "why": "tests that a setting does what it says"}
+{"from": "gui-testing", "to": "testing-patterns", "weight": 1, "why": "where GUI tests fit in the suite"}
+{"from": "gui-testing", "to": "testing-with-people", "weight": 1, "why": "what a machine can test and only people can"}
+{"from": "gui-testing", "to": "usability-review", "weight": 1, "why": "problems no automatic test will notice"}
+{"from": "hearing-and-perception", "to": "acoustics", "weight": 3, "why": "decibels, weighting and how loudness changes with level"}
+{"from": "hearing-and-perception", "to": "music-and-recordings", "weight": 2, "why": "blind listening tests with levels matched"}
+{"from": "hearing-and-perception", "to": "designing-experiments", "weight": 1, "why": "fixing the number of listening trials first"}
+{"from": "hearing-and-perception", "to": "loudspeakers-and-microphones", "weight": 1, "why": "what a data sheet says against what's heard"}
+{"from": "hearing-and-perception", "to": "machine-safety", "weight": 1, "why": "the hearing program an employer owes"}
+{"from": "hearing-and-perception", "to": "probability-and-statistics", "weight": 1, "why": "odds of guessing right in a listening test"}
+{"from": "heat-transfer", "to": "differential-equations", "weight": 2, "why": "solving how temperature changes with time and depth"}
+{"from": "heat-transfer", "to": "property-data", "weight": 2, "why": "conductivity, specific heat and emissivity of the real material"}
+{"from": "heat-transfer", "to": "thermodynamics-and-fluids", "weight": 2, "why": "how much heat there is and how fast it moves"}
+{"from": "heat-transfer", "to": "transforms-and-partial-differential-equations", "weight": 2, "why": "how long a thick part takes to cool through"}
+{"from": "history-of-technology-and-failure", "to": "machine-safety", "weight": 1, "why": "where guarding and lockout rules came from"}
+{"from": "html-coding", "to": "web-security", "weight": 2, "why": "pages and forms that show what people typed"}
+{"from": "html-coding", "to": "internationalization", "weight": 1, "why": "markup for text that runs right to left"}
+{"from": "html-coding", "to": "javascript-coding", "weight": 1, "why": "scripts behind the page's markup"}
+{"from": "html-coding", "to": "tables-and-grids", "weight": 1, "why": "a web table's markup, headers and focus"}
+{"from": "html-coding", "to": "visual-theme", "weight": 1, "why": "styling from tokens instead of fixed colors"}
+{"from": "http-headers-and-cookies", "to": "sign-in-and-recovery", "weight": 2, "why": "session cookies and how long they last"}
+{"from": "http-headers-and-cookies", "to": "web-security", "weight": 2, "why": "the content policy and other headers, set together"}
+{"from": "http-headers-and-cookies", "to": "web-speed", "weight": 1, "why": "cache headers and what they may keep"}
+{"from": "human-factors", "to": "studying-work", "weight": 2, "why": "finding what a step is for before changing it"}
+{"from": "human-factors", "to": "cognitive-task-analysis", "weight": 1, "why": "judgment hidden inside a step"}
+{"from": "human-factors", "to": "optimization-and-scheduling", "weight": 1, "why": "fatigue and shift design in a plan"}
+{"from": "human-factors", "to": "test-oracles", "weight": 1, "why": "checking a result instead of a habit"}
+{"from": "improvement-programs", "to": "six-sigma-and-variation", "weight": 2, "why": "running a problem-solving project and proving its gain"}
+{"from": "improvement-programs", "to": "value-stream-mapping", "weight": 2, "why": "finding which problem to work on first"}
+{"from": "improvement-programs", "to": "workplace-and-flow-tools", "weight": 2, "why": "5S, changeover and kanban inside a wider program"}
+{"from": "improvement-programs", "to": "shop-quality", "weight": 1, "why": "whether ISO 9001 pays"}
+{"from": "improvement-programs", "to": "uptime-and-downtime", "weight": 1, "why": "machine stops as the problem to attack"}
+{"from": "improvement-programs", "to": "work-instructions", "weight": 1, "why": "writing down the improved method"}
+{"from": "improvement-programs", "to": "work-methods-and-layout", "weight": 1, "why": "takt, the bottleneck and Little's law"}
+{"from": "infrastructure-as-code", "to": "cloud", "weight": 3, "why": "the account's identity, logs and budgets the code sets up"}
+{"from": "infrastructure-as-code", "to": "kubernetes", "weight": 1, "why": "creating a cluster and what runs in it"}
+{"from": "infrastructure-as-code", "to": "supply-chain-security", "weight": 1, "why": "vetting providers and modules"}
+{"from": "input-handling", "to": "outbound-requests", "weight": 2, "why": "checking a URL before fetching it"}
+{"from": "input-handling", "to": "secure-coding", "weight": 2, "why": "validating input as part of a security review"}
+{"from": "input-handling", "to": "types", "weight": 2, "why": "turning outside data into types you can trust"}
+{"from": "input-handling", "to": "web-security", "weight": 2, "why": "escaping or cleaning text shown in a page"}
+{"from": "input-handling", "to": "internationalization", "weight": 1, "why": "look-alike characters and which form to compare"}
+{"from": "input-handling", "to": "javascript-security", "weight": 1, "why": "checking outside data before Node.js uses it"}
+{"from": "input-handling", "to": "languages-and-parsers", "weight": 1, "why": "refusing input that breaks a parser"}
+{"from": "input-handling", "to": "logging-and-observability", "weight": 1, "why": "text that forges or breaks a log line"}
+{"from": "input-handling", "to": "php-coding", "weight": 1, "why": "validating a request in PHP"}
+{"from": "input-handling", "to": "powershell-security", "weight": 1, "why": "checking input before a PowerShell command"}
+{"from": "input-handling", "to": "python-security", "weight": 1, "why": "checking outside data before Python uses it"}
+{"from": "input-handling", "to": "ruby-coding", "weight": 1, "why": "validating a request in Ruby"}
+{"from": "interface-patterns", "to": "progress-and-notifications", "weight": 2, "why": "what shows while data loads or work runs"}
+{"from": "interface-patterns", "to": "interface-text", "weight": 1, "why": "words for buttons and empty views"}
+{"from": "interface-patterns", "to": "readable-charts-and-dashboards", "weight": 1, "why": "laying out a dense screen of figures"}
+{"from": "interface-patterns", "to": "settings-and-options", "weight": 1, "why": "where settings live in the layout"}
+{"from": "interface-patterns", "to": "tables-and-grids", "weight": 1, "why": "where a table sits among other views"}
+{"from": "interface-patterns", "to": "usability-review", "weight": 1, "why": "whether the chosen pattern confuses people"}
+{"from": "interface-patterns", "to": "user-help", "weight": 1, "why": "empty views that teach the next step"}
+{"from": "interface-patterns", "to": "wall-displays", "weight": 1, "why": "screens people use or only look at"}
+{"from": "interface-patterns", "to": "windows-and-dialogs", "weight": 1, "why": "a window, a panel or a page"}
+{"from": "interface-patterns", "to": "windows-desktop-apps", "weight": 1, "why": "toolkits and layout on Windows"}
+{"from": "interface-text", "to": "user-help", "weight": 2, "why": "labels first, then hints and help"}
+{"from": "interface-text", "to": "windows-and-dialogs", "weight": 2, "why": "what a dialog's title and buttons say"}
+{"from": "interface-text", "to": "internationalization", "weight": 1, "why": "words that will be translated"}
+{"from": "interface-text", "to": "release-notes", "weight": 1, "why": "wording a message about what's new"}
+{"from": "internal-tools-on-windows", "to": "active-directory-security", "weight": 2, "why": "service accounts and Windows sign-in for an in-house tool"}
+{"from": "internal-tools-on-windows", "to": "python-web-apps", "weight": 2, "why": "writing an in-house web app and running it on Windows"}
+{"from": "internal-tools-on-windows", "to": "load-testing", "weight": 1, "why": "how many people the tool can serve"}
+{"from": "internal-tools-on-windows", "to": "log-analysis", "weight": 1, "why": "reading IIS and service logs"}
+{"from": "internal-tools-on-windows", "to": "machine-data", "weight": 1, "why": "running the collector as a service"}
+{"from": "internal-tools-on-windows", "to": "wall-displays", "weight": 1, "why": "a wall screen fed by an in-house tool"}
+{"from": "internal-tools-on-windows", "to": "windows-admin", "weight": 1, "why": "certificates and support dates for the host"}
+{"from": "internationalization", "to": "python-coding", "weight": 1, "why": "time zones and text in Python"}
+{"from": "java-coding", "to": "kotlin-coding", "weight": 1, "why": "JVM versions, build tools and nulls between the two"}
+{"from": "java-coding", "to": "logging-libraries", "weight": 1, "why": "SLF4J, Logback and Log4j"}
+{"from": "java-coding", "to": "performance-and-concurrency", "weight": 1, "why": "virtual threads and structured concurrency"}
+{"from": "java-coding", "to": "supply-chain-security", "weight": 1, "why": "Maven and Gradle dependencies you can trust"}
+{"from": "javascript-coding", "to": "types", "weight": 1, "why": "strict settings and escape hatches in TypeScript"}
+{"from": "javascript-coding", "to": "web-security", "weight": 1, "why": "scripts that put data into a page"}
+{"from": "javascript-security", "to": "javascript-coding", "weight": 2, "why": "Node.js programs that take input from outside"}
+{"from": "javascript-security", "to": "secure-coding", "weight": 1, "why": "Node.js risks to look for in a review"}
+{"from": "javascript-security", "to": "web-security", "weight": 1, "why": "untrusted data on the server and in the browser"}
+{"from": "keeping-a-fork", "to": "rebasing-and-recovery", "weight": 3, "why": "rebasing, conflicts and recovering a lost commit"}
+{"from": "keeping-a-fork", "to": "releases-and-versions", "weight": 1, "why": "tags and backports on a fork"}
+{"from": "keeping-a-fork", "to": "software-licenses", "weight": 1, "why": "marking changed files as the license asks"}
+{"from": "keeping-a-fork", "to": "versioning-and-releases", "weight": 1, "why": "which of your fork's versions you support"}
+{"from": "keeping-current", "to": "slow-dependencies", "weight": 1, "why": "what a dependency costs before updating it"}
+{"from": "keeping-current", "to": "supply-chain-security", "weight": 1, "why": "which known holes to fix first"}
+{"from": "keyboard-and-commands", "to": "tables-and-grids", "weight": 1, "why": "keys inside a grid and across the program"}
+{"from": "keyboard-and-commands", "to": "user-help", "weight": 1, "why": "F1 and showing people the shortcuts"}
+{"from": "keyboard-and-commands", "to": "windows-and-dialogs", "weight": 1, "why": "Enter, Esc and default buttons"}
+{"from": "kotlin-coding", "to": "performance-and-concurrency", "weight": 1, "why": "coroutines and structured concurrency"}
+{"from": "kotlin-coding", "to": "supply-chain-security", "weight": 1, "why": "Gradle dependencies you can trust"}
+{"from": "kotlin-coding", "to": "testing-patterns", "weight": 1, "why": "JUnit, coverage and doubles on the JVM"}
+{"from": "kubernetes", "to": "docker-containers", "weight": 3, "why": "images, users and digests that a Pod runs"}
+{"from": "kubernetes", "to": "linux", "weight": 1, "why": "the operating system on each node"}
+{"from": "languages-and-parsers", "to": "discrete-mathematics", "weight": 3, "why": "automata, induction and sets behind grammars"}
+{"from": "languages-and-parsers", "to": "algorithms-and-data-structures", "weight": 1, "why": "what a parser's algorithm costs on long input"}
+{"from": "languages-and-parsers", "to": "types", "weight": 1, "why": "scope and type checking in a language you write"}
+{"from": "leaked-data", "to": "rebasing-and-recovery", "weight": 2, "why": "rewriting history and what it does to others' clones"}
+{"from": "leaked-data", "to": "people-leaving", "weight": 1, "why": "a leaver's key that is in a repository"}
+{"from": "leaked-data", "to": "privacy-and-compliance", "weight": 1, "why": "personal data that reached a commit"}
+{"from": "leaked-data", "to": "supply-chain-security", "weight": 1, "why": "a publishing key that leaked"}
+{"from": "legacy-languages", "to": "legacy-modernization", "weight": 2, "why": "what old code does, and how to move off it"}
+{"from": "legacy-languages", "to": "powershell-scripts", "weight": 1, "why": "VBScript and batch files moved to PowerShell"}
+{"from": "legacy-languages", "to": "python-versions", "weight": 1, "why": "code still on Python 2"}
+{"from": "legacy-languages", "to": "vba-coding", "weight": 1, "why": "VB6 code against Office's VBA"}
+{"from": "legacy-modernization", "to": "test-oracles", "weight": 2, "why": "pinning what the old code does today"}
+{"from": "legacy-modernization", "to": "test-strategy", "weight": 1, "why": "comparing old and new side by side"}
+{"from": "linux", "to": "log-analysis", "weight": 2, "why": "the journal: finding the fault, then fixing it"}
+{"from": "linux", "to": "linux-app-shipping", "weight": 1, "why": "packages and services on the user's host"}
+{"from": "linux", "to": "linux-gaming", "weight": 1, "why": "the system under the games: boot, disks, journal"}
+{"from": "linux", "to": "machine-data", "weight": 1, "why": "running the collector as a systemd unit"}
+{"from": "linux", "to": "mixed-windows-linux", "weight": 1, "why": "the Linux half of a shared PC"}
+{"from": "linux", "to": "networking-security", "weight": 1, "why": "SSH and the firewall on the same host"}
+{"from": "linux", "to": "operating-systems", "weight": 1, "why": "out-of-memory kills, signals and stuck processes"}
+{"from": "linux", "to": "optical-drives", "weight": 1, "why": "permissions and services on the host"}
+{"from": "linux", "to": "windows-and-linux", "weight": 1, "why": "services and scheduled runs on Linux"}
+{"from": "linux-app-shipping", "to": "python-packaging", "weight": 1, "why": "a desktop package or one on PyPI"}
+{"from": "linux-app-shipping", "to": "release-notes", "weight": 1, "why": "release notes that Flathub and AppStream show"}
+{"from": "linux-app-shipping", "to": "software-licenses", "weight": 1, "why": "codec and library licenses in a package"}
+{"from": "linux-app-shipping", "to": "supply-chain-security", "weight": 1, "why": "signing packages and proving who built them"}
+{"from": "linux-app-shipping", "to": "windows-and-linux", "weight": 1, "why": "paths and folders that differ on Linux"}
+{"from": "linux-app-shipping", "to": "windows-app-shipping", "weight": 1, "why": "shipping the same program for both systems"}
+{"from": "linux-gaming", "to": "log-analysis", "weight": 1, "why": "reading Proton and system logs"}
+{"from": "linux-gaming", "to": "mixed-windows-linux", "weight": 1, "why": "a gaming PC that keeps Windows beside Linux"}
+{"from": "live-sound", "to": "acoustics", "weight": 3, "why": "decibels, distance and adding loudspeaker levels"}
+{"from": "live-sound", "to": "loudspeakers-and-microphones", "weight": 2, "why": "loudspeaker coverage, mic patterns and balanced lines"}
+{"from": "live-sound", "to": "room-acoustics", "weight": 2, "why": "echo and speech clarity in a hall"}
+{"from": "live-sound", "to": "circuits-and-motors", "weight": 1, "why": "stage power, grounding and generators"}
+{"from": "live-sound", "to": "hearing-and-perception", "weight": 1, "why": "how delays and echoes are heard"}
+{"from": "live-sound", "to": "machine-safety", "weight": 1, "why": "hearing limits for crew at a show"}
+{"from": "live-sound", "to": "noise-control", "weight": 1, "why": "keeping a show from the neighbors"}
+{"from": "live-sound", "to": "recording-and-mixing", "weight": 1, "why": "mic choice, placement and gain"}
+{"from": "load-testing", "to": "performance-and-concurrency", "weight": 2, "why": "finding what gives way when many people arrive"}
+{"from": "load-testing", "to": "python-web-apps", "weight": 1, "why": "how many people the app can serve"}
+{"from": "load-testing", "to": "slow-dependencies", "weight": 1, "why": "refusing work before the server falls over"}
+{"from": "load-testing", "to": "sql-craftsman", "weight": 1, "why": "slow queries found under load"}
+{"from": "load-testing", "to": "web-speed", "weight": 1, "why": "heavy pages and polling that load a server"}
+{"from": "log-analysis", "to": "windows-admin", "weight": 2, "why": "Windows event logs: finding the fault, then fixing it"}
+{"from": "log-analysis", "to": "logging-and-observability", "weight": 1, "why": "logs written so they can be read later"}
+{"from": "log-analysis", "to": "networking-security", "weight": 1, "why": "firewall and packet logs"}
+{"from": "logging-and-observability", "to": "privacy-and-compliance", "weight": 1, "why": "personal data in logs and how long it stays"}
+{"from": "logging-and-observability", "to": "secure-coding", "weight": 1, "why": "security events worth logging"}
+{"from": "logging-libraries", "to": "logging-and-observability", "weight": 3, "why": "what to log, at which level, and what to keep out"}
+{"from": "logging-libraries", "to": "php-coding", "weight": 1, "why": "setting up Monolog"}
+{"from": "logging-libraries", "to": "ruby-coding", "weight": 1, "why": "setting up semantic_logger"}
+{"from": "logging-libraries", "to": "telemetry-setup", "weight": 1, "why": "trace IDs in each logging library's output"}
+{"from": "loudspeakers-and-microphones", "to": "acoustics", "weight": 3, "why": "decibels, distance and wavelength behind a data sheet"}
+{"from": "loudspeakers-and-microphones", "to": "circuits-and-motors", "weight": 1, "why": "impedance and protective earth"}
+{"from": "loudspeakers-and-microphones", "to": "controls-and-signals", "weight": 1, "why": "where the one-end shield rule applies"}
+{"from": "loudspeakers-and-microphones", "to": "differential-equations", "weight": 1, "why": "the cone as a mass on a spring"}
+{"from": "loudspeakers-and-microphones", "to": "electronics", "weight": 1, "why": "amplifier noise and safe scope measurements"}
+{"from": "machine-data", "to": "shop-floor-network", "weight": 2, "why": "reaching machines without exposing them"}
+{"from": "machine-data", "to": "uptime-and-downtime", "weight": 2, "why": "turning run and stop signals into honest uptime"}
+{"from": "machine-data", "to": "machine-upkeep", "weight": 1, "why": "hours and faults that time the maintenance"}
+{"from": "machine-data", "to": "work-methods-and-layout", "weight": 1, "why": "cycle times off the control for line balance"}
+{"from": "machine-design", "to": "statics-and-strength", "weight": 3, "why": "loads, stress, deflection and stress concentration"}
+{"from": "machine-design", "to": "engineering-materials", "weight": 2, "why": "grade and heat treatment for shafts, gears and springs"}
+{"from": "machine-design", "to": "fatigue-and-fracture", "weight": 2, "why": "life of shafts, gears and springs under repeated load"}
+{"from": "machine-design", "to": "dynamics-and-vibration", "weight": 1, "why": "shaft resonance, balance and shock loads"}
+{"from": "machine-design", "to": "engineering-calculations", "weight": 1, "why": "units, service factors and safety margins"}
+{"from": "machine-design", "to": "engineering-drawings", "weight": 1, "why": "fits and tolerances on a shaft drawing"}
+{"from": "machine-design", "to": "machine-safety", "weight": 1, "why": "guards and lockout around a drive"}
+{"from": "machine-design", "to": "probability-and-statistics", "weight": 1, "why": "bearing life as odds of survival"}
+{"from": "machine-design", "to": "property-data", "weight": 1, "why": "oil viscosity and metal stiffness"}
+{"from": "machine-design", "to": "reliability-and-risk", "weight": 1, "why": "bearing life in a replacement plan"}
+{"from": "machine-safety", "to": "machine-upkeep", "weight": 1, "why": "lockout before a repair"}
+{"from": "machine-upkeep", "to": "cutting-process-settings", "weight": 1, "why": "consumable life and cut quality"}
+{"from": "making-a-case", "to": "checking-and-deciding", "weight": 2, "why": "making sure a claim is true before arguing it"}
+{"from": "manufacturing-terms", "to": "technical-german", "weight": 1, "why": "German shop words and their English names"}
+{"from": "markdown-format", "to": "writing-style", "weight": 2, "why": "how a page is worded and how it's laid out"}
+{"from": "markdown-format", "to": "prose-check", "weight": 1, "why": "heading rules the check enforces"}
+{"from": "markdown-format", "to": "repo-structure", "weight": 1, "why": "naming Markdown files"}
+{"from": "markdown-linting", "to": "markdown-format", "weight": 3, "why": "the layout rules a linter is set to check"}
+{"from": "markdown-linting", "to": "prose-check", "weight": 2, "why": "words and structure checked in one CI job"}
+{"from": "mechanisms-gears-and-robots", "to": "dynamics-and-vibration", "weight": 3, "why": "inertia, torque and motion"}
+{"from": "mechanisms-gears-and-robots", "to": "controls-and-signals", "weight": 2, "why": "tuning a servo that hunts"}
+{"from": "mechanisms-gears-and-robots", "to": "machine-design", "weight": 2, "why": "shaft, bearing and gear strength"}
+{"from": "mechanisms-gears-and-robots", "to": "machine-safety", "weight": 2, "why": "guards, robot cells and lockout"}
+{"from": "mechanisms-gears-and-robots", "to": "circuits-and-motors", "weight": 1, "why": "motor sizing and starting"}
+{"from": "microsoft-365-admin", "to": "payment-fraud-and-insurance", "weight": 2, "why": "hijacked mailboxes and hidden forwarding rules"}
+{"from": "microsoft-365-admin", "to": "people-leaving", "weight": 2, "why": "closing an account and handing over its mailbox"}
+{"from": "microsoft-365-admin", "to": "microsoft-365-automation", "weight": 1, "why": "app consent and admin settings a flow meets"}
+{"from": "microsoft-365-admin", "to": "sign-in-and-recovery", "weight": 1, "why": "sign-in for staff or for your own app's users"}
+{"from": "microsoft-365-admin", "to": "windows-admin", "weight": 1, "why": "on-premises servers beside Microsoft 365"}
+{"from": "microsoft-365-automation", "to": "people-leaving", "weight": 2, "why": "flows that stop when their owner's account does"}
+{"from": "microsoft-365-automation", "to": "office-scripts-and-add-ins", "weight": 1, "why": "a script run on a schedule by a flow"}
+{"from": "microsoft-365-automation", "to": "powershell-scripts", "weight": 1, "why": "Graph and scheduled jobs from PowerShell"}
+{"from": "microsoft-365-automation", "to": "python-http-clients", "weight": 1, "why": "calling Graph from Python"}
+{"from": "mixed-windows-linux", "to": "windows-admin", "weight": 1, "why": "the Windows half of a shared network"}
+{"from": "mixed-windows-linux", "to": "windows-and-linux", "weight": 1, "why": "one program that runs on either system"}
+{"from": "model-choice", "to": "multimodal-pipelines", "weight": 2, "why": "a hosted or local model for speech and images"}
+{"from": "model-choice", "to": "supply-chain-security", "weight": 1, "why": "installing model packages safely"}
+{"from": "multimodal-pipelines", "to": "privacy-and-compliance", "weight": 1, "why": "recordings and pictures of people"}
+{"from": "multimodal-pipelines", "to": "sound-for-video-and-podcasts", "weight": 1, "why": "recording speech clear enough to transcribe"}
+{"from": "networking-security", "to": "outbound-requests", "weight": 1, "why": "blocking outbound traffic at the network too"}
+{"from": "networking-security", "to": "staying-up", "weight": 1, "why": "a second internet line and its firewall"}
+{"from": "networking-security", "to": "windows-admin", "weight": 1, "why": "Windows servers and the firewall between networks"}
+{"from": "noise-control", "to": "acoustics", "weight": 3, "why": "measuring levels, background noise and octave bands"}
+{"from": "noise-control", "to": "dynamics-and-vibration", "weight": 2, "why": "choosing mounts that keep a machine from shaking the floor"}
+{"from": "noise-control", "to": "machine-safety", "weight": 2, "why": "exposure limits and the hearing program for loud machines"}
+{"from": "noise-control", "to": "room-acoustics", "weight": 2, "why": "absorbing sound in a room against blocking it"}
+{"from": "noise-control", "to": "engineering-materials", "weight": 1, "why": "rubber and foam that creep under a mount"}
+{"from": "noise-control", "to": "hearing-and-perception", "weight": 1, "why": "what a noise level does to a listener"}
+{"from": "numerical-methods", "to": "calculus-and-linear-algebra", "weight": 3, "why": "matrices, derivatives and series being approximated"}
+{"from": "numerical-methods", "to": "applied-mathematics", "weight": 2, "why": "fits, matrices and optimizers whose answers need checking"}
+{"from": "numerical-methods", "to": "algebra-geometry-and-trigonometry", "weight": 1, "why": "quadratics and roots a formula can't reach"}
+{"from": "numerical-methods", "to": "benchmarking", "weight": 1, "why": "timing one solver against another"}
+{"from": "numerical-methods", "to": "differential-equations", "weight": 1, "why": "time steps and grid error"}
+{"from": "office-scripts-and-add-ins", "to": "javascript-coding", "weight": 3, "why": "TypeScript, promises and modules the scripts are written in"}
+{"from": "office-scripts-and-add-ins", "to": "vba-coding", "weight": 2, "why": "keeping a macro or moving it to a script"}
+{"from": "office-scripts-and-add-ins", "to": "power-query-and-dax", "weight": 1, "why": "a script that refreshes and reshapes data"}
+{"from": "office-themes-and-charts", "to": "visual-theme", "weight": 2, "why": "theme colors in Office files, and their contrast"}
+{"from": "office-themes-and-charts", "to": "pdf-from-code", "weight": 1, "why": "Office charts that survive a PDF export"}
+{"from": "office-themes-and-charts", "to": "word-documents", "weight": 1, "why": "fonts and colors from the Word template's theme"}
+{"from": "one-core-speed", "to": "benchmarking", "weight": 3, "why": "run counts and harnesses that prove a gain is real"}
+{"from": "one-core-speed", "to": "performance-and-concurrency", "weight": 3, "why": "profiling to find the loop worth tuning"}
+{"from": "one-core-speed", "to": "computer-hardware", "weight": 2, "why": "caches, memory channels and vector units code runs on"}
+{"from": "one-core-speed", "to": "using-every-core", "weight": 2, "why": "speeding up one core before or beside using more"}
+{"from": "one-core-speed", "to": "optimizing-with-agents", "weight": 1, "why": "letting an agent try the low-level tuning"}
+{"from": "one-core-speed", "to": "resource-budgets", "weight": 1, "why": "size and start-up cost of compiled options"}
+{"from": "operating-systems", "to": "error-handling", "weight": 1, "why": "telling a failed system call from an empty answer"}
+{"from": "operating-systems", "to": "performance-and-concurrency", "weight": 1, "why": "scheduling, sleep and stuck threads"}
+{"from": "operating-systems", "to": "resource-budgets", "weight": 1, "why": "what memory figures mean on each system"}
+{"from": "operating-systems", "to": "windows-and-linux", "weight": 1, "why": "files, locks and signals that differ by system"}
+{"from": "operating-systems", "to": "windows-program-cost", "weight": 1, "why": "timers, job objects and helper processes"}
+{"from": "optimizing-with-agents", "to": "benchmarking", "weight": 3, "why": "run counts and noise, before believing an agent's speedup"}
+{"from": "optimizing-with-agents", "to": "performance-and-concurrency", "weight": 3, "why": "profiling to pick a target worth an agent's time"}
+{"from": "optimizing-with-agents", "to": "proving-fast-code", "weight": 2, "why": "proving an agent's fast version gives the same answers"}
+{"from": "optimizing-with-agents", "to": "test-oracles", "weight": 1, "why": "the reference an agent's version is judged by"}
+{"from": "optimizing-with-agents", "to": "test-strategy", "weight": 1, "why": "comparing old and new versions on random input"}
+{"from": "optimizing-with-agents", "to": "using-every-core", "weight": 1, "why": "parallel code an agent wrote"}
+{"from": "outbound-requests", "to": "python-http-clients", "weight": 2, "why": "fetching an address safely, with limits and redirects"}
+{"from": "outbound-requests", "to": "python-security", "weight": 1, "why": "fetching a user's address from Python"}
+{"from": "outbound-requests", "to": "secure-coding", "weight": 1, "why": "server-side fetches as part of a review"}
+{"from": "overrides-and-slack", "to": "rosters-and-replanning", "weight": 2, "why": "re-planning after people change the plan"}
+{"from": "overrides-and-slack", "to": "optimization-and-scheduling", "weight": 1, "why": "the plan people are changing"}
+{"from": "overrides-and-slack", "to": "simulation", "weight": 1, "why": "queues and buffers tried on a model"}
+{"from": "payment-fraud-and-insurance", "to": "people-leaving", "weight": 1, "why": "ending an intruder's sessions"}
+{"from": "payment-fraud-and-insurance", "to": "staying-up", "weight": 1, "why": "what an insurer's form asks about outages"}
+{"from": "pdf-from-code", "to": "word-documents", "weight": 2, "why": "turning a filled Word template into a good PDF"}
+{"from": "pdf-from-code", "to": "technical-reports", "weight": 1, "why": "making the report's PDF from code"}
+{"from": "people-leaving", "to": "windows-admin", "weight": 1, "why": "disabling domain accounts in the right order"}
+{"from": "performance-and-concurrency", "to": "python-coding", "weight": 1, "why": "profiling Python and its async tasks"}
+{"from": "performance-and-concurrency", "to": "python-versions", "weight": 1, "why": "free-threaded Python and new profilers"}
+{"from": "performance-and-concurrency", "to": "resource-budgets", "weight": 1, "why": "code that is slow because memory runs short"}
+{"from": "performance-and-concurrency", "to": "rust-coding", "weight": 1, "why": "threads, Send and blocking in async code"}
+{"from": "php-coding", "to": "supply-chain-security", "weight": 1, "why": "Composer's lock file and invented packages"}
+{"from": "php-coding", "to": "web-security", "weight": 1, "why": "escaping what a PHP page prints"}
+{"from": "physics-electricity-light-and-atoms", "to": "physics-motion-and-energy", "weight": 3, "why": "force, work and energy behind voltage and fields"}
+{"from": "physics-electricity-light-and-atoms", "to": "heat-transfer", "weight": 1, "why": "the glow of hot bodies"}
+{"from": "physics-motion-and-energy", "to": "algebra-geometry-and-trigonometry", "weight": 3, "why": "triangles, powers and rearranging a formula"}
+{"from": "physics-motion-and-energy", "to": "acoustics", "weight": 1, "why": "waves taken on to real sound levels"}
+{"from": "physics-motion-and-energy", "to": "calculus-and-linear-algebra", "weight": 1, "why": "derivatives and integrals for changing forces"}
+{"from": "physics-motion-and-energy", "to": "engineering-calculations", "weight": 1, "why": "units, digits and error on the answer"}
+{"from": "physics-motion-and-energy", "to": "heat-transfer", "weight": 1, "why": "how fast heat moves in real parts"}
+{"from": "physics-motion-and-energy", "to": "reading-fluid-schematics", "weight": 1, "why": "force from pressure and cylinder area"}
+{"from": "plan-checking", "to": "optimization-and-scheduling", "weight": 3, "why": "solver statuses, constraints and settings being checked"}
+{"from": "plan-checking", "to": "simulation", "weight": 1, "why": "testing a planner on many made-up shops"}
+{"from": "plan-checking", "to": "test-oracles", "weight": 1, "why": "independent answers to check a solver against"}
+{"from": "plant-flow-and-balance", "to": "rock-and-particles", "weight": 3, "why": "gradation curves and fair sampling"}
+{"from": "plant-flow-and-balance", "to": "screening-and-sizing", "weight": 2, "why": "screen efficiency that sets oversize and return load"}
+{"from": "plant-flow-and-balance", "to": "probability-and-statistics", "weight": 1, "why": "sampling error in a measured split"}
+{"from": "plant-flow-and-balance", "to": "reliability-and-risk", "weight": 1, "why": "availability of machines in a chain"}
+{"from": "plant-flow-and-balance", "to": "simulation", "weight": 1, "why": "trying plant changes on a model"}
+{"from": "plant-flow-and-balance", "to": "systems-and-energy", "weight": 1, "why": "steady balances and power per ton"}
+{"from": "plant-flow-and-balance", "to": "work-methods-and-layout", "weight": 1, "why": "the bottleneck that sets tonnage"}
+{"from": "plastics-forming", "to": "polymers-and-rubber", "weight": 3, "why": "softening temperature, creep and chemical limits of plastics"}
+{"from": "plastics-forming", "to": "engineering-materials", "weight": 1, "why": "choosing a plastic or a metal"}
+{"from": "plastics-forming", "to": "plate-and-sheet-forming", "weight": 1, "why": "bending metal instead of plastic"}
+{"from": "plastics-forming", "to": "plate-rolling", "weight": 1, "why": "rolling metal instead of plastic"}
+{"from": "plastics-forming", "to": "screen-media", "weight": 1, "why": "urethane and plastic screen panels"}
+{"from": "plastics-forming", "to": "sheet-metal-forming", "weight": 1, "why": "bending thin metal instead of plastic"}
+{"from": "plastics-forming", "to": "wear-surfacing", "weight": 1, "why": "choosing a plastic wear liner"}
+{"from": "plate-and-sheet-forming", "to": "structural-and-wear-plate", "weight": 3, "why": "grade, thickness and heat limits before a bend"}
+{"from": "plate-and-sheet-forming", "to": "plate-cutting-and-machining", "weight": 1, "why": "the cut edge that starts a bend crack"}
+{"from": "plate-and-sheet-forming", "to": "spring-wire", "weight": 1, "why": "hooks bent in wire, not plate"}
+{"from": "plate-and-sheet-forming", "to": "welding-procedures", "weight": 1, "why": "welding near a bend"}
+{"from": "plate-cutting-and-machining", "to": "structural-and-wear-plate", "weight": 3, "why": "grade and hardness that set preheat and heat limits"}
+{"from": "plate-rolling", "to": "structural-and-wear-plate", "weight": 3, "why": "yield strength and heat limits of the plate rolled"}
+{"from": "plate-rolling", "to": "plate-and-sheet-forming", "weight": 1, "why": "press brake bends, and springback by grade"}
+{"from": "plate-rolling", "to": "plate-cutting-and-machining", "weight": 1, "why": "the blank and its edges before rolling"}
+{"from": "plate-rolling", "to": "welding-procedures", "weight": 1, "why": "seam welds on a rolled shell"}
+{"from": "plc-and-machine-networks", "to": "reading-electrical-prints", "weight": 3, "why": "tags, contacts at rest and wires to an address"}
+{"from": "plc-and-machine-networks", "to": "shop-floor-network", "weight": 1, "why": "the office side of a machine's network"}
+{"from": "polymers-and-rubber", "to": "general-chemistry", "weight": 3, "why": "moles and reactions behind mix ratios and curing"}
+{"from": "polymers-and-rubber", "to": "friction-and-wear", "weight": 1, "why": "wear rates of urethane and plastic"}
+{"from": "polymers-and-rubber", "to": "heat-transfer", "weight": 1, "why": "heat trapped in curing or flexing rubber"}
+{"from": "polymers-and-rubber", "to": "screen-media", "weight": 1, "why": "urethane and rubber screen panels"}
+{"from": "polymers-and-rubber", "to": "shop-safety-program", "weight": 1, "why": "the law on isocyanates and solvents"}
+{"from": "polymers-and-rubber", "to": "statics-and-strength", "weight": 1, "why": "stress, strain and shape in a rubber pad"}
+{"from": "power-cycles-exchangers-and-hvac", "to": "thermodynamics-and-fluids", "weight": 3, "why": "energy, steam and gas laws"}
+{"from": "power-cycles-exchangers-and-hvac", "to": "fluid-mechanics", "weight": 2, "why": "duct and pipe losses"}
+{"from": "power-cycles-exchangers-and-hvac", "to": "heat-transfer", "weight": 2, "why": "how fast heat crosses a wall or coil"}
+{"from": "power-cycles-exchangers-and-hvac", "to": "systems-and-energy", "weight": 1, "why": "what the energy costs over a year"}
+{"from": "power-query-and-dax", "to": "sql-craftsman", "weight": 1, "why": "writing the query the model folds into"}
+{"from": "powershell-scripts", "to": "powershell-security", "weight": 2, "why": "PowerShell scripts that hold credentials or take input"}
+{"from": "powershell-scripts", "to": "windows-admin", "weight": 2, "why": "scripts that change Windows servers and accounts"}
+{"from": "powershell-scripts", "to": "windows-and-linux", "weight": 1, "why": "scripts that run on both systems"}
+{"from": "powershell-security", "to": "secure-coding", "weight": 1, "why": "PowerShell risks to look for in a review"}
+{"from": "powershell-security", "to": "windows-admin", "weight": 1, "why": "admin scripts that hold credentials"}
+{"from": "pr-stewardship", "to": "ci-workflows", "weight": 3, "why": "what each check, rerun and timeout really means"}
+{"from": "pr-stewardship", "to": "releases-and-versions", "weight": 1, "why": "what a session may release, and when"}
+{"from": "pr-stewardship", "to": "review-loops", "weight": 1, "why": "who may merge after two sessions agree"}
+{"from": "privacy-and-compliance", "to": "supply-chain-security", "weight": 1, "why": "SBOMs and scans the EU rules ask for"}
+{"from": "privacy-and-compliance", "to": "telemetry-setup", "weight": 1, "why": "consent before telemetry leaves a user's PC"}
+{"from": "privacy-and-compliance", "to": "testing-with-people", "weight": 1, "why": "consent and recordings of people in a test"}
+{"from": "probability-and-statistics", "to": "first-statistics-course", "weight": 3, "why": "averages, spread, chance and the first tests"}
+{"from": "probability-and-statistics", "to": "algebra-geometry-and-trigonometry", "weight": 1, "why": "counting arrangements and powers for simple odds"}
+{"from": "probability-and-statistics", "to": "applied-mathematics", "weight": 1, "why": "matrices behind regression"}
+{"from": "progress-and-notifications", "to": "usability-review", "weight": 1, "why": "status that is current and true"}
+{"from": "progress-and-notifications", "to": "windows-and-dialogs", "weight": 1, "why": "progress shown in a dialog, and closing it"}
+{"from": "project-front-page", "to": "markdown-format", "weight": 3, "why": "the sections, order and layout of a README"}
+{"from": "project-front-page", "to": "writing-style", "weight": 3, "why": "plain words and claims with proof"}
+{"from": "property-data", "to": "engineering-calculations", "weight": 1, "why": "converting units and stating uncertainty of a value"}
+{"from": "property-data", "to": "probability-and-statistics", "weight": 1, "why": "typical value against guaranteed minimum"}
+{"from": "prose-check", "to": "writing-style", "weight": 3, "why": "what the checked rules mean and why"}
+{"from": "proving-fast-code", "to": "proving-programs-correct", "weight": 2, "why": "provers for real code, and what their bounds leave out"}
+{"from": "proving-fast-code", "to": "test-oracles", "weight": 1, "why": "the simple version kept as reference"}
+{"from": "proving-fast-code", "to": "test-strategy", "weight": 1, "why": "random comparison of two versions"}
+{"from": "proving-programs-correct", "to": "discrete-mathematics", "weight": 3, "why": "quantifiers, induction and invariants a proof uses"}
+{"from": "proving-programs-correct", "to": "distributed-systems", "weight": 1, "why": "designs worth checking with TLA+"}
+{"from": "proving-programs-correct", "to": "test-oracles", "weight": 1, "why": "what a test compares with, short of proof"}
+{"from": "proving-programs-correct", "to": "testing-patterns", "weight": 1, "why": "property tests as the step before proof"}
+{"from": "punching-and-perforating", "to": "screen-media", "weight": 2, "why": "hole pattern, open area and life of perforated plate"}
+{"from": "punching-and-perforating", "to": "tool-steel-tooling", "weight": 2, "why": "punch and die steel, and why one chips or galls"}
+{"from": "punching-and-perforating", "to": "cutting-process-settings", "weight": 1, "why": "when to cut the hole instead"}
+{"from": "punching-and-perforating", "to": "machine-safety", "weight": 1, "why": "guards and lockout on a punch press"}
+{"from": "punching-and-perforating", "to": "plate-cutting-and-machining", "weight": 1, "why": "cutting holes a punch can't make"}
+{"from": "python-coding", "to": "python-security", "weight": 2, "why": "Python programs that take input from outside"}
+{"from": "python-coding", "to": "python-versions", "weight": 2, "why": "Python code that moves to a newer version"}
+{"from": "python-coding", "to": "python-http-clients", "weight": 1, "why": "types and project setup around the client"}
+{"from": "python-coding", "to": "repo-structure", "weight": 1, "why": "src layout and where tests go"}
+{"from": "python-coding", "to": "supply-chain-security", "weight": 1, "why": "pinning and locking Python packages"}
+{"from": "python-coding", "to": "testing-patterns", "weight": 1, "why": "pytest setup, coverage and doubles"}
+{"from": "python-coding", "to": "types", "weight": 1, "why": "type hints and a strict checker"}
+{"from": "python-coding", "to": "windows-and-linux", "weight": 1, "why": "encodings and console output on Windows"}
+{"from": "python-coding", "to": "word-documents", "weight": 1, "why": "the Python around the template code"}
+{"from": "python-http-clients", "to": "error-handling", "weight": 2, "why": "retries and time limits on HTTP calls"}
+{"from": "python-http-clients", "to": "slow-dependencies", "weight": 1, "why": "deadlines and caps around HTTP calls"}
+{"from": "python-packaging", "to": "python-coding", "weight": 3, "why": "pyproject.toml, uv and the src layout"}
+{"from": "python-packaging", "to": "releases-and-versions", "weight": 2, "why": "version numbers and tags for a published package"}
+{"from": "python-packaging", "to": "python-versions", "weight": 1, "why": "which Python versions a package supports"}
+{"from": "python-packaging", "to": "software-licenses", "weight": 1, "why": "the license field, and which licenses fit"}
+{"from": "python-packaging", "to": "supply-chain-security", "weight": 1, "why": "publishing without a stored token"}
+{"from": "python-packaging", "to": "windows-app-shipping", "weight": 1, "why": "a package on PyPI or an installer"}
+{"from": "python-security", "to": "secure-coding", "weight": 1, "why": "authorization and threats beyond Python's calls"}
+{"from": "python-security", "to": "sign-in-and-recovery", "weight": 1, "why": "passwords and sessions in a Python app"}
+{"from": "python-security", "to": "supply-chain-security", "weight": 1, "why": "which Python packages to trust"}
+{"from": "python-security", "to": "web-security", "weight": 1, "why": "the browser side of a Python web app"}
+{"from": "python-versions", "to": "resource-budgets", "weight": 1, "why": "lazy imports for a faster start"}
+{"from": "python-web-apps", "to": "python-coding", "weight": 3, "why": "project setup, types, encodings and time zones"}
+{"from": "python-web-apps", "to": "web-security", "weight": 2, "why": "attacks on a small web app's pages and forms"}
+{"from": "python-web-apps", "to": "sign-in-and-recovery", "weight": 1, "why": "passwords and sessions for the app's users"}
+{"from": "python-web-apps", "to": "staying-up", "weight": 1, "why": "keeping an in-house tool up on Linux"}
+{"from": "python-web-apps", "to": "web-speed", "weight": 1, "why": "live updates and slow pages in the app"}
+{"from": "quoting-and-selling", "to": "stock-and-material-planning", "weight": 2, "why": "what plate costs, and what's on hand to promise"}
+{"from": "quoting-and-selling", "to": "time-study", "weight": 2, "why": "labor hours a price is built on"}
+{"from": "quoting-and-selling", "to": "cad-to-cut", "weight": 1, "why": "nesting yield in a job's material cost"}
+{"from": "quoting-and-selling", "to": "epicor-kinetic", "weight": 1, "why": "quotes and orders kept in Epicor"}
+{"from": "quoting-and-selling", "to": "shop-quality", "weight": 1, "why": "certificates and inspection a customer asks for"}
+{"from": "quoting-and-selling", "to": "structural-and-wear-plate", "weight": 1, "why": "which grade and whose melt is quoted"}
+{"from": "readable-charts-and-dashboards", "to": "choosing-charts", "weight": 3, "why": "which chart fits, before trimming and labeling it"}
+{"from": "readable-charts-and-dashboards", "to": "wall-displays", "weight": 2, "why": "few figures and clear labels, seen from afar"}
+{"from": "reading-electrical-prints", "to": "reading-fluid-schematics", "weight": 2, "why": "following a solenoid from its wire to its valve"}
+{"from": "reading-electrical-prints", "to": "engineering-drawings", "weight": 1, "why": "part drawings instead of circuits"}
+{"from": "reading-electrical-prints", "to": "machine-upkeep", "weight": 1, "why": "what to fix once the circuit is found"}
+{"from": "reading-fluid-schematics", "to": "machine-safety", "weight": 2, "why": "trapped pressure and lockout before opening a line"}
+{"from": "reading-fluid-schematics", "to": "shop-safety-program", "weight": 1, "why": "gas cylinders and compressed air rules"}
+{"from": "reading-fluid-schematics", "to": "thermodynamics-and-fluids", "weight": 1, "why": "pressure, flow and stored air in figures"}
+{"from": "recording-and-mixing", "to": "digital-audio", "weight": 3, "why": "headroom, true peak, bit depth and loudness meters"}
+{"from": "recording-and-mixing", "to": "loudspeakers-and-microphones", "weight": 2, "why": "mic types, phantom power, hum and monitor speakers"}
+{"from": "recording-and-mixing", "to": "acoustics", "weight": 1, "why": "decibels and how level falls with distance"}
+{"from": "recording-and-mixing", "to": "circuits-and-motors", "weight": 1, "why": "source and load impedance in a signal chain"}
+{"from": "recording-and-mixing", "to": "hearing-and-perception", "weight": 1, "why": "masking and loudness in a mix"}
+{"from": "recording-and-mixing", "to": "music-and-recordings", "weight": 1, "why": "matching levels when comparing two mixes"}
+{"from": "recording-and-mixing", "to": "noise-control", "weight": 1, "why": "safe listening levels over a working day"}
+{"from": "release-notes", "to": "releases-and-versions", "weight": 1, "why": "tags and changelog behind the announcement"}
+{"from": "release-notes", "to": "user-help", "weight": 1, "why": "announcing a feature and explaining how to use it"}
+{"from": "release-notes", "to": "versioning-and-releases", "weight": 1, "why": "notes for users or for people who upgrade"}
+{"from": "releases-and-versions", "to": "windows-app-shipping", "weight": 1, "why": "version numbers inside the installer"}
+{"from": "reliability-and-risk", "to": "probability-and-statistics", "weight": 3, "why": "failure odds, life distributions and unfinished lives"}
+{"from": "reliability-and-risk", "to": "machine-upkeep", "weight": 2, "why": "failure records and what to inspect or replace when"}
+{"from": "reliability-and-risk", "to": "machine-safety", "weight": 1, "why": "guarding against a failure that hurts"}
+{"from": "reliability-and-risk", "to": "small-data-statistics", "weight": 1, "why": "what a few failures, or none, can prove"}
+{"from": "reliability-and-risk", "to": "tracing-a-machine-fault", "weight": 1, "why": "finding the fault behind a failure record"}
+{"from": "repo-structure", "to": "tool-families", "weight": 1, "why": "whether tools share one repository"}
+{"from": "reporting-copy", "to": "sql-craftsman", "weight": 3, "why": "tables, keys, logins and indexes on SQL Server"}
+{"from": "reporting-copy", "to": "epicor-kinetic", "weight": 2, "why": "reading Epicor by REST without missing or repeated rows"}
+{"from": "reporting-copy", "to": "backup-and-recovery", "weight": 1, "why": "why a copy for reports isn't a backup"}
+{"from": "reporting-copy", "to": "epicor-data-and-reports", "weight": 1, "why": "the queries a copy is filled from"}
+{"from": "reporting-copy", "to": "internal-tools-on-windows", "weight": 1, "why": "running the nightly copy as a service"}
+{"from": "reporting-copy", "to": "power-query-and-dax", "weight": 1, "why": "the report model that reads the copy"}
+{"from": "resource-budgets", "to": "using-every-core", "weight": 1, "why": "memory each worker uses"}
+{"from": "resource-budgets", "to": "web-speed", "weight": 1, "why": "page weight and how much a server sends"}
+{"from": "resource-budgets", "to": "windows-app-shipping", "weight": 1, "why": "installer size and start-up"}
+{"from": "review-loops", "to": "session-reports", "weight": 1, "why": "handing a session's state to another"}
+{"from": "review-loops", "to": "specialist-reviews", "weight": 1, "why": "several specialists or two sessions in rounds"}
+{"from": "rock-and-particles", "to": "engineering-materials", "weight": 1, "why": "hardness and brittle breakage"}
+{"from": "rock-and-particles", "to": "friction-and-wear", "weight": 1, "why": "how abrasive rock wears steel"}
+{"from": "rock-and-particles", "to": "probability-and-statistics", "weight": 1, "why": "sampling error and size distributions"}
+{"from": "rock-and-particles", "to": "screen-media", "weight": 1, "why": "cloth opening for a wanted size"}
+{"from": "rock-and-particles", "to": "shop-safety-program", "weight": 1, "why": "silica dust limits and controls"}
+{"from": "room-acoustics", "to": "acoustics", "weight": 3, "why": "decibels, octave bands and resonance before treating a room"}
+{"from": "room-acoustics", "to": "loudspeakers-and-microphones", "weight": 2, "why": "telling the speaker's bass from the room's"}
+{"from": "room-acoustics", "to": "applied-mathematics", "weight": 1, "why": "logarithms and decay fits for reverberation time"}
+{"from": "room-acoustics", "to": "controls-and-signals", "weight": 1, "why": "sweeps, windows and room measurements"}
+{"from": "room-acoustics", "to": "differential-equations", "weight": 1, "why": "room modes from the wave equation"}
+{"from": "room-acoustics", "to": "hearing-and-perception", "weight": 1, "why": "how a room blurs speech"}
+{"from": "room-acoustics", "to": "recording-and-mixing", "weight": 1, "why": "where to put a microphone in the room"}
+{"from": "rosters-and-replanning", "to": "optimization-and-scheduling", "weight": 3, "why": "hard and soft rules, weights and fatigue limits"}
+{"from": "rosters-and-replanning", "to": "human-factors", "weight": 1, "why": "whether to change how people work at all"}
+{"from": "ruby-coding", "to": "supply-chain-security", "weight": 1, "why": "Gemfile.lock and invented gems"}
+{"from": "ruby-coding", "to": "web-security", "weight": 1, "why": "escaping in Rails views"}
+{"from": "rust-coding", "to": "supply-chain-security", "weight": 1, "why": "cargo-deny, cargo-audit and locked builds"}
+{"from": "saved-assistants", "to": "goals-and-requests", "weight": 3, "why": "saying the result you want and how to check it"}
+{"from": "saved-assistants", "to": "skill-builder", "weight": 1, "why": "a chat assistant or a tested skill"}
+{"from": "screen-media", "to": "spring-wire", "weight": 2, "why": "wire strength and hook bends for tensioned screens"}
+{"from": "screen-media", "to": "plate-and-sheet-forming", "weight": 1, "why": "bending a hook in plate or sheet"}
+{"from": "screen-media", "to": "sheet-metal-forming", "weight": 1, "why": "a sheet shroud for a hook"}
+{"from": "screen-media", "to": "structural-and-wear-plate", "weight": 1, "why": "plate grades for perforated decks and hook strips"}
+{"from": "screen-media", "to": "welding-procedures", "weight": 1, "why": "welding a hook strip to a screen"}
+{"from": "screening-and-sizing", "to": "rock-and-particles", "weight": 3, "why": "sieve curves, near-size and fair samples"}
+{"from": "screening-and-sizing", "to": "dynamics-and-vibration", "weight": 2, "why": "stroke, speed and g that carry rock along a deck"}
+{"from": "screening-and-sizing", "to": "screen-media", "weight": 2, "why": "opening, open area and wire for the cut size"}
+{"from": "screening-and-sizing", "to": "machine-design", "weight": 1, "why": "bearings and drives on a vibrating screen"}
+{"from": "screening-and-sizing", "to": "machine-safety", "weight": 1, "why": "blocking a screen before a repair"}
+{"from": "screenshot-tests", "to": "test-gates", "weight": 1, "why": "seeing a picture test fail once"}
+{"from": "screenshot-tests", "to": "test-oracles", "weight": 1, "why": "saved results that aren't pictures"}
+{"from": "secure-coding", "to": "sign-in-and-recovery", "weight": 2, "why": "sign-in and sessions within a security review"}
+{"from": "secure-coding", "to": "web-security", "weight": 2, "why": "script injection found in a security review"}
+{"from": "secure-coding", "to": "supply-chain-security", "weight": 1, "why": "dependencies as part of a security review"}
+{"from": "session-reports", "to": "skill-builder", "weight": 1, "why": "which skills loaded in the session"}
+{"from": "settings-and-options", "to": "usability-review", "weight": 1, "why": "settings that confuse people"}
+{"from": "settings-and-options", "to": "windows-and-dialogs", "weight": 1, "why": "the settings window and its Save and Cancel"}
+{"from": "sheet-metal-forming", "to": "plate-and-sheet-forming", "weight": 3, "why": "gauge against decimal, air bending and bend test strips"}
+{"from": "sheet-metal-forming", "to": "punching-and-perforating", "weight": 2, "why": "how close a hole can sit to a bend"}
+{"from": "sheet-metal-forming", "to": "plate-rolling", "weight": 1, "why": "rolling instead of bending"}
+{"from": "shop-floor-network", "to": "networking-security", "weight": 3, "why": "segmentation, default-deny firewalls and VPNs"}
+{"from": "shop-floor-network", "to": "cad-to-cut", "weight": 1, "why": "making the cut file sent to the table"}
+{"from": "shop-floor-network", "to": "staying-up", "weight": 1, "why": "running machines with the network out"}
+{"from": "shop-floor-network", "to": "windows-admin", "weight": 1, "why": "old Windows PCs the servers must still serve"}
+{"from": "shop-quality", "to": "engineering-drawings", "weight": 2, "why": "tolerances and datums an inspection checks against"}
+{"from": "shop-quality", "to": "human-factors", "weight": 1, "why": "blame, workarounds and dropped checks"}
+{"from": "shop-quality", "to": "manufacturing-terms", "weight": 1, "why": "what a quality term means"}
+{"from": "shop-quality", "to": "screen-media", "weight": 1, "why": "paired trials of screen media"}
+{"from": "shop-quality", "to": "spring-wire", "weight": 1, "why": "what to ask for on a wire certificate"}
+{"from": "shop-quality", "to": "structural-and-wear-plate", "weight": 1, "why": "what to ask for on a mill certificate"}
+{"from": "shop-quality", "to": "welding-procedures", "weight": 1, "why": "accepting a weld by eye"}
+{"from": "shop-safety-program", "to": "machine-safety", "weight": 2, "why": "guarding and lockout beside the wider OSHA duties"}
+{"from": "shop-safety-program", "to": "statics-and-strength", "weight": 2, "why": "whether a sling, hook or shop-made lifter will hold"}
+{"from": "shop-safety-program", "to": "machine-upkeep", "weight": 1, "why": "working on a live electrical fault"}
+{"from": "shop-safety-program", "to": "work-instructions", "weight": 1, "why": "writing a safety procedure people follow"}
+{"from": "simulation", "to": "probability-and-statistics", "weight": 3, "why": "random draws, repeats and confidence intervals"}
+{"from": "simulation", "to": "work-methods-and-layout", "weight": 1, "why": "testing a layout before moving machines"}
+{"from": "six-sigma-and-variation", "to": "probability-and-statistics", "weight": 3, "why": "standard deviation and the normal curve"}
+{"from": "six-sigma-and-variation", "to": "first-statistics-course", "weight": 2, "why": "spread, sampling and which test fits"}
+{"from": "six-sigma-and-variation", "to": "shop-quality", "weight": 2, "why": "gauge studies, capability and charts on real parts"}
+{"from": "six-sigma-and-variation", "to": "designing-experiments", "weight": 1, "why": "trials in the improve step"}
+{"from": "six-sigma-and-variation", "to": "reliability-and-risk", "weight": 1, "why": "FMEA done properly"}
+{"from": "six-sigma-and-variation", "to": "small-data-statistics", "weight": 1, "why": "weekly numbers and small counts"}
+{"from": "six-sigma-and-variation", "to": "work-instructions", "weight": 1, "why": "holding the gain with a written method"}
+{"from": "skills-across-tools", "to": "skill-builder", "weight": 3, "why": "writing, describing and testing the skill itself"}
+{"from": "slow-dependencies", "to": "error-handling", "weight": 3, "why": "retries, backoff and timeouts that breakers build on"}
+{"from": "small-data-statistics", "to": "probability-and-statistics", "weight": 2, "why": "choosing a test and an interval for few records"}
+{"from": "small-data-statistics", "to": "choosing-charts", "weight": 1, "why": "drawing the weekly number"}
+{"from": "small-data-statistics", "to": "excel-modeling", "weight": 1, "why": "laying out the workbook behind the numbers"}
+{"from": "small-data-statistics", "to": "machine-upkeep", "weight": 1, "why": "how many clean starts prove a fix"}
+{"from": "small-data-statistics", "to": "shop-quality", "weight": 1, "why": "accepting parts from a sample"}
+{"from": "sociology", "to": "human-factors", "weight": 1, "why": "what one habit is for against how a group behaves"}
+{"from": "sociology", "to": "making-a-case", "weight": 1, "why": "persuading a group that ignores a rule"}
+{"from": "sociology", "to": "small-data-statistics", "weight": 1, "why": "reading a small staff survey"}
+{"from": "sociology", "to": "studying-work", "weight": 1, "why": "watching and interviewing without distorting"}
+{"from": "software-licenses", "to": "supply-chain-security", "weight": 1, "why": "license lists built from an SBOM"}
+{"from": "software-licenses", "to": "type-and-fonts", "weight": 1, "why": "bundling a font under its license"}
+{"from": "software-licenses", "to": "windows-and-linux", "weight": 1, "why": "personal-use licenses on a work PC"}
+{"from": "software-licenses", "to": "windows-desktop-apps", "weight": 1, "why": "Qt and PySide6 under the LGPL"}
+{"from": "solidworks-automation", "to": "vba-coding", "weight": 2, "why": "SOLIDWORKS macros and the VBA they're written in"}
+{"from": "sound-for-video-and-podcasts", "to": "digital-audio", "weight": 3, "why": "sample rates, true peak and how loudness is computed"}
+{"from": "sound-for-video-and-podcasts", "to": "recording-and-mixing", "weight": 2, "why": "mic distance, gain and cleaning up a voice"}
+{"from": "sound-for-video-and-podcasts", "to": "acoustics", "weight": 1, "why": "background noise and distance to the voice"}
+{"from": "sound-for-video-and-podcasts", "to": "audio-cd-ripping", "weight": 1, "why": "proving an audio copy exact"}
+{"from": "sound-for-video-and-podcasts", "to": "hearing-and-perception", "weight": 1, "why": "checking by ear that speech is clear"}
+{"from": "sound-for-video-and-podcasts", "to": "live-sound", "weight": 1, "why": "radio microphones and legal frequencies"}
+{"from": "sound-for-video-and-podcasts", "to": "loudspeakers-and-microphones", "weight": 1, "why": "reading a microphone's data sheet"}
+{"from": "sound-for-video-and-podcasts", "to": "music-and-recordings", "weight": 1, "why": "when an old recording is free to use"}
+{"from": "sound-for-video-and-podcasts", "to": "room-acoustics", "weight": 1, "why": "taming an echoing room"}
+{"from": "spring-wire", "to": "fasteners-and-finishes", "weight": 1, "why": "galvanizing, pickling and hydrogen in hard wire"}
+{"from": "spring-wire", "to": "tool-steel-tooling", "weight": 1, "why": "pins and dies that bend wire without marking it"}
+{"from": "sql-craftsman", "to": "architecture-and-design", "weight": 1, "why": "expand and contract for a schema change"}
+{"from": "sql-craftsman", "to": "careful-rollout", "weight": 1, "why": "changing tables under installed desktop programs"}
+{"from": "sql-craftsman", "to": "csharp-security", "weight": 1, "why": "SQL parameters in C#"}
+{"from": "sql-craftsman", "to": "epicor-kinetic", "weight": 1, "why": "Epicor's queries and company filters"}
+{"from": "sql-craftsman", "to": "javascript-security", "weight": 1, "why": "SQL placeholders in Node.js"}
+{"from": "sql-craftsman", "to": "python-security", "weight": 1, "why": "SQL placeholders in Python"}
+{"from": "statics-and-strength", "to": "engineering-calculations", "weight": 3, "why": "units, safety factors and when an engineer must sign"}
+{"from": "statics-and-strength", "to": "physics-motion-and-energy", "weight": 1, "why": "free bodies, torque and balanced forces"}
+{"from": "stock-and-material-planning", "to": "cad-to-cut", "weight": 1, "why": "what a nest makes of a sheet and leaves over"}
+{"from": "stock-and-material-planning", "to": "epicor-engineering-data", "weight": 1, "why": "part setup and units in Epicor"}
+{"from": "stock-and-material-planning", "to": "epicor-kinetic", "weight": 1, "why": "stock screens and transactions in Epicor"}
+{"from": "stock-and-material-planning", "to": "excel-modeling", "weight": 1, "why": "a stock workbook people keep by hand"}
+{"from": "stock-and-material-planning", "to": "optimization-and-scheduling", "weight": 1, "why": "planning material by solver"}
+{"from": "stock-and-material-planning", "to": "shop-quality", "weight": 1, "why": "which jobs need a traced heat number"}
+{"from": "stock-and-material-planning", "to": "structural-and-wear-plate", "weight": 1, "why": "swapping one plate grade for another"}
+{"from": "structural-and-wear-plate", "to": "engineering-materials", "weight": 1, "why": "why quenched plate is hard and heat softens it"}
+{"from": "systems-and-energy", "to": "heat-transfer", "weight": 3, "why": "coefficients for heat gained and lost"}
+{"from": "systems-and-energy", "to": "thermodynamics-and-fluids", "weight": 3, "why": "energy balance and efficiency limits for each device"}
+{"from": "systems-and-energy", "to": "applied-mathematics", "weight": 1, "why": "solving several balances at once"}
+{"from": "systems-and-energy", "to": "circuits-and-motors", "weight": 1, "why": "motor and drive losses in an energy balance"}
+{"from": "systems-and-energy", "to": "controls-and-signals", "weight": 1, "why": "how the controller shapes the whole machine's response"}
+{"from": "systems-and-energy", "to": "differential-equations", "weight": 1, "why": "how fast coupled parts settle"}
+{"from": "systems-and-energy", "to": "engineering-calculations", "weight": 1, "why": "uncertainty in an energy balance"}
+{"from": "systems-and-energy", "to": "physics-motion-and-energy", "weight": 1, "why": "energy, power and work in a whole machine"}
+{"from": "systems-and-energy", "to": "property-data", "weight": 1, "why": "densities and specific heats that go in"}
+{"from": "tables-and-grids", "to": "usability-review", "weight": 1, "why": "tables that slow people down"}
+{"from": "tables-and-grids", "to": "web-speed", "weight": 1, "why": "tables too long for the browser"}
+{"from": "technical-german", "to": "german", "weight": 3, "why": "cases, word order and compound words in a manual"}
+{"from": "technical-german", "to": "engineering-drawings", "weight": 1, "why": "reading DIN and foreign prints"}
+{"from": "technical-german", "to": "reading-electrical-prints", "weight": 1, "why": "IEC symbols and tags on German prints"}
+{"from": "technical-german", "to": "reading-fluid-schematics", "weight": 1, "why": "valve symbols on German drawings"}
+{"from": "technical-reports", "to": "writing-style", "weight": 3, "why": "plain words, evidence verbs, dates and units"}
+{"from": "technical-reports", "to": "engineering-calculations", "weight": 2, "why": "numbers with units, digits and uncertainty others can check"}
+{"from": "technical-reports", "to": "designing-experiments", "weight": 1, "why": "describing how a trial was run"}
+{"from": "technical-reports", "to": "making-a-case", "weight": 1, "why": "a report that has to win a decision"}
+{"from": "technical-reports", "to": "work-instructions", "weight": 1, "why": "a procedure in a report against one on the floor"}
+{"from": "telemetry-setup", "to": "logging-and-observability", "weight": 3, "why": "what to log, levels, sampling and alerts"}
+{"from": "test-gates", "to": "test-oracles", "weight": 2, "why": "a check that can fail, against the right reference"}
+{"from": "test-gates", "to": "testing-patterns", "weight": 2, "why": "empty runs, skipped tests and mutation tools"}
+{"from": "test-gates", "to": "test-strategy", "weight": 1, "why": "finding checks that no test covers"}
+{"from": "test-oracles", "to": "test-strategy", "weight": 2, "why": "what to compare with when no answer is known"}
+{"from": "test-oracles", "to": "testing-patterns", "weight": 1, "why": "coverage and doubles against real references"}
+{"from": "test-strategy", "to": "testing-patterns", "weight": 2, "why": "the mix of tests and the tools that run them"}
+{"from": "testing-with-people", "to": "usability-review", "weight": 2, "why": "finding what confuses people: experts, then real users"}
+{"from": "testing-with-people", "to": "human-factors", "weight": 1, "why": "users' work habits behind a test"}
+{"from": "testing-with-people", "to": "studying-work", "weight": 1, "why": "watching people without leading them"}
+{"from": "testing-with-people", "to": "user-help", "weight": 1, "why": "whether people find and use the help"}
+{"from": "thermodynamics-and-fluids", "to": "physics-motion-and-energy", "weight": 3, "why": "pressure, gas laws, energy and flow basics"}
+{"from": "thermodynamics-and-fluids", "to": "fluid-mechanics", "weight": 2, "why": "pipe, pump and air-line trouble worked through"}
+{"from": "thermodynamics-and-fluids", "to": "property-data", "weight": 2, "why": "density, viscosity and vapor pressure of the real fluid"}
+{"from": "thermodynamics-and-fluids", "to": "machine-safety", "weight": 1, "why": "stored air and pressure tests"}
+{"from": "time-study", "to": "engineering-calculations", "weight": 1, "why": "rounding and uncertainty in a timed average"}
+{"from": "time-study", "to": "human-factors", "weight": 1, "why": "what a step is for before timing it away"}
+{"from": "time-study", "to": "probability-and-statistics", "weight": 1, "why": "how many cycles give a steady average"}
+{"from": "time-study", "to": "small-data-statistics", "weight": 1, "why": "how sure a handful of timings makes you"}
+{"from": "time-study", "to": "studying-work", "weight": 1, "why": "what a step is for before timing it"}
+{"from": "time-study", "to": "work-instructions", "weight": 1, "why": "writing the timed method down"}
+{"from": "tool-families", "to": "visual-theme", "weight": 1, "why": "shared colors and fonts for every tool"}
+{"from": "tool-steel-and-thick-plate-welding", "to": "welding-procedures", "weight": 3, "why": "preheat, heat input, hydrogen control and written procedures"}
+{"from": "tool-steel-and-thick-plate-welding", "to": "tool-steel-tooling", "weight": 2, "why": "grade and temper before repairing a tool"}
+{"from": "tool-steel-and-thick-plate-welding", "to": "plate-cutting-and-machining", "weight": 1, "why": "hard cut edges before welding thick plate"}
+{"from": "tool-steel-tooling", "to": "engineering-materials", "weight": 1, "why": "hardenability and tempering behind a tool steel"}
+{"from": "tool-steel-tooling", "to": "plate-and-sheet-forming", "weight": 1, "why": "die edges for bending hard plate"}
+{"from": "tool-steel-tooling", "to": "sheet-metal-forming", "weight": 1, "why": "folder and brake tools for thin sheet"}
+{"from": "tool-steel-tooling", "to": "wear-surfacing", "weight": 1, "why": "hardfacing a worn tool edge"}
+{"from": "tracing-a-machine-fault", "to": "reading-electrical-prints", "weight": 3, "why": "which contacts sit in the dead circuit"}
+{"from": "tracing-a-machine-fault", "to": "circuits-logic-and-power", "weight": 2, "why": "the reading that proves each cause"}
+{"from": "tracing-a-machine-fault", "to": "machine-safety", "weight": 2, "why": "lockout and safe testing on a live machine"}
+{"from": "tracing-a-machine-fault", "to": "machine-upkeep", "weight": 2, "why": "logging a fault that comes and goes, proving the fix"}
+{"from": "tracing-a-machine-fault", "to": "plc-and-machine-networks", "weight": 2, "why": "using the controller's lights and addresses to find a fault"}
+{"from": "tracing-a-machine-fault", "to": "reading-fluid-schematics", "weight": 1, "why": "when the fault is air or oil, not wiring"}
+{"from": "transforms-and-partial-differential-equations", "to": "calculus-and-linear-algebra", "weight": 3, "why": "integrals, series and complex numbers"}
+{"from": "transforms-and-partial-differential-equations", "to": "differential-equations", "weight": 2, "why": "numerical solvers when no formula fits"}
+{"from": "triathlon", "to": "checking-and-deciding", "weight": 1, "why": "weighing a training claim or a weak study"}
+{"from": "type-and-fonts", "to": "visual-theme", "weight": 2, "why": "text sizes and fonts named as tokens"}
+{"from": "type-and-fonts", "to": "wall-displays", "weight": 1, "why": "text size by reading distance"}
+{"from": "uptime-and-downtime", "to": "time-study", "weight": 2, "why": "the ideal cycle time that OEE rests on"}
+{"from": "uptime-and-downtime", "to": "machine-safety", "weight": 1, "why": "never trading a guard for uptime"}
+{"from": "uptime-and-downtime", "to": "machine-upkeep", "weight": 1, "why": "fixing what stops the machine most"}
+{"from": "uptime-and-downtime", "to": "reliability-and-risk", "weight": 1, "why": "the math behind MTBF and MTTR"}
+{"from": "uptime-and-downtime", "to": "work-instructions", "weight": 1, "why": "writing the restart or setup steps"}
+{"from": "uptime-and-downtime", "to": "work-methods-and-layout", "weight": 1, "why": "why only the bottleneck's uptime ships more"}
+{"from": "uptime-and-downtime", "to": "workplace-and-flow-tools", "weight": 1, "why": "cutting changeover and small stops"}
+{"from": "usability-review", "to": "windows-and-dialogs", "weight": 2, "why": "needless dialogs, and undo in place of confirming"}
+{"from": "usability-review", "to": "wall-displays", "weight": 1, "why": "status words that say what they mean"}
+{"from": "using-every-core", "to": "performance-and-concurrency", "weight": 3, "why": "finding what's slow, and races, before splitting work"}
+{"from": "using-every-core", "to": "sql-craftsman", "weight": 1, "why": "fixing the query before adding workers"}
+{"from": "value-stream-mapping", "to": "work-methods-and-layout", "weight": 3, "why": "takt, Little's law and the bottleneck"}
+{"from": "value-stream-mapping", "to": "time-study", "weight": 2, "why": "timing each step on the map"}
+{"from": "value-stream-mapping", "to": "workplace-and-flow-tools", "weight": 2, "why": "which fix suits each wait on the map"}
+{"from": "value-stream-mapping", "to": "overrides-and-slack", "weight": 1, "why": "why a busy machine grows a queue"}
+{"from": "value-stream-mapping", "to": "studying-work", "weight": 1, "why": "watching the work without distorting it"}
+{"from": "value-stream-mapping", "to": "uptime-and-downtime", "weight": 1, "why": "machine stops inside the lead time"}
+{"from": "value-stream-mapping", "to": "work-instructions", "weight": 1, "why": "writing down the new flow"}
+{"from": "vba-coding", "to": "word-documents", "weight": 1, "why": "a macro or outside code to fill a template"}
+{"from": "versioning-and-releases", "to": "releases-and-versions", "weight": 3, "why": "tags, version numbers and changelog entries"}
+{"from": "video-and-data-discs", "to": "optical-drives", "weight": 3, "why": "identifying the drive and Linux permissions"}
+{"from": "wall-displays", "to": "visual-theme", "weight": 2, "why": "colors and contrast that hold up across a room"}
+{"from": "wall-displays", "to": "web-speed", "weight": 1, "why": "pages left open for weeks"}
+{"from": "wear-surfacing", "to": "welding-procedures", "weight": 3, "why": "filler, preheat and hydrogen for hardfacing"}
+{"from": "wear-surfacing", "to": "friction-and-wear", "weight": 2, "why": "naming the wear mechanism before picking a surface"}
+{"from": "wear-surfacing", "to": "structural-and-wear-plate", "weight": 2, "why": "when plain AR plate is enough"}
+{"from": "wear-surfacing", "to": "engineering-materials", "weight": 1, "why": "carbides, hardness and toughness of an overlay"}
+{"from": "wear-surfacing", "to": "machine-safety", "weight": 1, "why": "chromium fume limits in hardfacing"}
+{"from": "wear-surfacing", "to": "plate-and-sheet-forming", "weight": 1, "why": "bending plain AR plate"}
+{"from": "wear-surfacing", "to": "plate-cutting-and-machining", "weight": 1, "why": "cutting plain wear plate"}
+{"from": "wear-surfacing", "to": "tool-steel-and-thick-plate-welding", "weight": 1, "why": "hardfacing against repairing the tool steel itself"}
+{"from": "web-platform-features", "to": "html-coding", "weight": 3, "why": "semantic markup and the floor every page needs"}
+{"from": "web-platform-features", "to": "web-speed", "weight": 1, "why": "built-in features that replace heavy scripts"}
+{"from": "welding-procedures", "to": "structural-and-wear-plate", "weight": 3, "why": "grade and thickness that set preheat"}
+{"from": "welding-procedures", "to": "statics-and-strength", "weight": 2, "why": "weld size for the load, and weld fatigue life"}
+{"from": "welding-procedures", "to": "engineering-materials", "weight": 1, "why": "why a hard heat-affected zone cracks"}
+{"from": "welding-procedures", "to": "heat-transfer", "weight": 1, "why": "preheat soak and weld cooling time"}
+{"from": "welding-procedures", "to": "plate-cutting-and-machining", "weight": 1, "why": "edge preparation and grinding before a weld"}
+{"from": "windows-and-dialogs", "to": "windows-desktop-apps", "weight": 2, "why": "how a desktop program's windows and dialogs behave"}
+{"from": "windows-and-linux", "to": "windows-app-shipping", "weight": 1, "why": "the installer half of a two-system program"}
+{"from": "windows-and-linux", "to": "windows-desktop-apps", "weight": 1, "why": "desktop behavior that only Windows has"}
+{"from": "windows-app-shipping", "to": "windows-desktop-apps", "weight": 2, "why": "a Windows program: how it installs and how it behaves"}
+{"from": "windows-app-shipping", "to": "windows-program-cost", "weight": 1, "why": "bundle size, antivirus and start-up"}
+{"from": "windows-desktop-apps", "to": "windows-program-cost", "weight": 1, "why": "a toolkit's looks weighed against its cost"}
+{"from": "windows-program-cost", "to": "resource-budgets", "weight": 3, "why": "setting limits and measuring memory and idle use"}
+{"from": "windows-server-upgrades", "to": "windows-admin", "weight": 3, "why": "supported versions, roles and running a domain"}
+{"from": "wire-welding", "to": "spring-wire", "weight": 3, "why": "wire strength and what heat does to it"}
+{"from": "wire-welding", "to": "screen-media", "weight": 1, "why": "not welding tensioned screen wire where it flexes"}
+{"from": "wire-welding", "to": "tool-steel-and-thick-plate-welding", "weight": 1, "why": "repairing tool steel instead of welding wire"}
+{"from": "wire-welding", "to": "welding-procedures", "weight": 1, "why": "which code applies, and qualifying the weld"}
+{"from": "work-instructions", "to": "studying-work", "weight": 2, "why": "seeing the real method before writing it"}
+{"from": "work-instructions", "to": "human-factors", "weight": 1, "why": "why people leave the written method"}
+{"from": "work-instructions", "to": "machine-safety", "weight": 1, "why": "written lockout steps OSHA wants"}
+{"from": "work-instructions", "to": "shop-quality", "weight": 1, "why": "travelers, inspection steps and ISO 9001"}
+{"from": "work-instructions", "to": "user-help", "weight": 1, "why": "help inside a program instead of a page"}
+{"from": "work-instructions", "to": "work-methods-and-layout", "weight": 1, "why": "the best method before it's written"}
+{"from": "work-instructions", "to": "writing-style", "weight": 1, "why": "plain words for any reader"}
+{"from": "work-methods-and-layout", "to": "time-study", "weight": 2, "why": "a standard time from timings, rating and allowances"}
+{"from": "work-methods-and-layout", "to": "human-factors", "weight": 1, "why": "what a motion is for before cutting it"}
+{"from": "work-methods-and-layout", "to": "optimization-and-scheduling", "weight": 1, "why": "sequencing work by solver"}
+{"from": "work-methods-and-layout", "to": "overrides-and-slack", "weight": 1, "why": "how full to load a machine or a day"}
+{"from": "work-methods-and-layout", "to": "probability-and-statistics", "weight": 1, "why": "sample size for work sampling"}
+{"from": "work-methods-and-layout", "to": "studying-work", "weight": 1, "why": "what a step is for before cutting it"}
+{"from": "workplace-and-flow-tools", "to": "work-methods-and-layout", "weight": 3, "why": "takt, Little's law and line balance"}
+{"from": "workplace-and-flow-tools", "to": "dispatching-rules", "weight": 1, "why": "which job next once work reaches a machine"}
+{"from": "workplace-and-flow-tools", "to": "machine-safety", "weight": 1, "why": "guards kept through a fast changeover"}
+{"from": "workplace-and-flow-tools", "to": "machine-upkeep", "weight": 1, "why": "what operators maintain themselves"}
+{"from": "workplace-and-flow-tools", "to": "overrides-and-slack", "weight": 1, "why": "buffers and queues behind kanban"}
+{"from": "workplace-and-flow-tools", "to": "stock-and-material-planning", "weight": 1, "why": "order points and counts behind kanban"}
+{"from": "workplace-and-flow-tools", "to": "work-instructions", "weight": 1, "why": "standard work written so people use it"}

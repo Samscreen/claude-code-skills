@@ -50,6 +50,9 @@ on it.
 Read the module that fits the request, and each one a request spans. Each holds its rules,
 mistakes, audit checks, reasons, dated facts and sources.
 
+Then search [assets/related.md](assets/related.md) for that module's line. It names what to read
+first, and what's usually needed with it: open those the request needs, not all of them.
+
 | Module | Read it for |
 |---|---|
 | [`rock-and-particles`](references/rock-and-particles.md) | What rock is and how its size is measured: hardness, strength and abrasiveness, Los Angeles loss, Mohs, work and abrasion index, bulk density, swell, sieve curves, P80, fineness modulus, stone sizes such as No. 57, belt and stockpile sampling, silica dust limits |

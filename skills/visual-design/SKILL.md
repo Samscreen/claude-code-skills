@@ -43,6 +43,9 @@ that fits before answering.
 Read the module that fits the request, and each one a request spans. Each holds its rules,
 mistakes, audit checks, reasons, dated facts and sources.
 
+Then search [assets/related.md](assets/related.md) for that module's line. It names what to read
+first, and what's usually needed with it: open those the request needs, not all of them.
+
 | Module | Read it for |
 |---|---|
 | [`default-look`](references/default-look.md) | One plain, ready-made look for a public app, page, report or picture with no brand of its own, and for several projects that should match: a stylesheet to copy, fonts every system already has, five text sizes, five spaces, light and dark colors, buttons, tables, forms, and what carries over to a desktop program, a command line, a document or a README |

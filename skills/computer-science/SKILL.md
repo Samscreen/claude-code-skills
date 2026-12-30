@@ -47,6 +47,9 @@ earlier one too when a request leans on it.
 Read the module that fits the request, and each one a request spans. Each holds its rules,
 mistakes, audit checks, reasons, dated facts and sources.
 
+Then search [assets/related.md](assets/related.md) for that module's line. It names what to read
+first, and what's usually needed with it: open those the request needs, not all of them.
+
 | Module | Read it for |
 |---|---|
 | [`operating-systems`](references/operating-systems.md) | How Windows and Linux behave where programs go wrong: files lost or empty after a power cut, locks that vanish, out-of-memory kills, page files, priorities, timers and sleep, signals, stuck processes, container limits, and reading a hang or crash |

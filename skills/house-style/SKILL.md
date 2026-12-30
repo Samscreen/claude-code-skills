@@ -75,6 +75,9 @@ Read the module that fits the request, and each one a request spans. Each holds 
 mistakes, audit checks, reasons, dated facts and sources. A module names a fact by its ID, such
 as fact `vale-current`, and the fact's row is in whichever module holds it.
 
+Then search [assets/related.md](assets/related.md) for that module's line. It names what to read
+first, and what's usually needed with it: open those the request needs, not all of them.
+
 | Module | Read it for |
 |---|---|
 | [`writing-style`](references/writing-style.md) | writing or reviewing what prose says: claims and their evidence, instructions for a reader who isn't a programmer, word choice, spelling, dates and records, and why each rule is what it is |
