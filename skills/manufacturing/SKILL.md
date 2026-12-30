@@ -78,6 +78,7 @@ first, and what's usually needed with it: open those the request needs, not all 
 | [`quoting-and-selling`](references/quoting-and-selling.md) | Pricing a custom job by quantity, margin or markup, what a quote says, whose terms win, steel tariffs in and out, export control, sales tax certificates, freight class, damage claims, tie-down |
 | [`buying-machines`](references/buying-machines.md) | Buying a new or used shop machine: what the order says, power and fault current, floor and air, acceptance tests, holding back payment |
 | [`work-methods-and-layout`](references/work-methods-and-layout.md) | How to arrange work, and what a standard time is made of: rating and allowances, work sampling, TMU, learning curves, takt and line balance, bottlenecks, Little's law, one worker on several machines, cells, aisles and layout, critical path, float, earned value, and the law on changing standards with a union |
+| [`precision-measurement-and-flaw-detection`](references/precision-measurement-and-flaw-detection.md) | A part that passes here and fails at the customer, heat and error budgets, a hole pattern that won't line up, plate thickness and flatness, CMMs, strain gauges, and finding cracks: dye, magnetic particle, ultrasonic, X-ray, eddy current, who may do it |
 
 ## When something here is wrong
 

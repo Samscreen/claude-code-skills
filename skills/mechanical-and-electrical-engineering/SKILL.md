@@ -101,6 +101,7 @@ first, and what's usually needed with it: open those the request needs, not all 
 | [`mechanisms-gears-and-robots`](references/mechanisms-gears-and-robots.md) | Picking or fixing something that moves on purpose: a gearmotor for an indexing table, inertia ratio, backlash, a gantry that loses position or racks, a chain that jumps, a gearbox that runs hot, a linkage, cam or planetary ratio, a robot's reach, payload, grip and singularities, and the current robot standard |
 | [`fluid-mechanics`](references/fluid-mechanics.md) | A pump that won't make its flow, air pressure that sags at a tool, a slow air cylinder, dust left in a duct or a weak hood, a wash, coolant or spray line, water hammer, drains, a flow meter you doubt, pipe and fitting losses, or whether a CFD study is worth it |
 | [`power-cycles-exchangers-and-hvac`](references/power-cycles-exchangers-and-hvac.md) | Heating, cooling or ventilating a shop: a cold shop, makeup air, an overheating control cabinet, a chiller that trips, sweating steel or air lines, an open door, heat exchangers, boilers, engine, steam and refrigeration cycles, or the US refrigerant, furnace and SEER2 rules in force |
+| [`product-design-and-process-choice`](references/product-design-and-process-choice.md) | Turning a customer's words into requirements, picking a concept, design reviews, weld or bend, casting to weldment, cutting a part's cost without weakening it, a part that keeps breaking, cast, forge, mold, machine or print by quantity, prototypes, guards, warnings |
 
 ## When something here is wrong
 

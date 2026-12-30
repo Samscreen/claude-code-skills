@@ -907,12 +907,19 @@
 {"from": "pr-stewardship", "to": "ci-workflows", "weight": 3, "why": "what each check, rerun and timeout really means"}
 {"from": "pr-stewardship", "to": "releases-and-versions", "weight": 1, "why": "what a session may release, and when"}
 {"from": "pr-stewardship", "to": "review-loops", "weight": 1, "why": "who may merge after two sessions agree"}
+{"from": "precision-measurement-and-flaw-detection", "to": "shop-quality", "weight": 3, "why": "gauges, tolerance and capability"}
+{"from": "precision-measurement-and-flaw-detection", "to": "fatigue-and-fracture", "weight": 2, "why": "how large a crack may be"}
+{"from": "precision-measurement-and-flaw-detection", "to": "welding-procedures", "weight": 2, "why": "what a weld must pass"}
 {"from": "privacy-and-compliance", "to": "supply-chain-security", "weight": 1, "why": "SBOMs and scans the EU rules ask for"}
 {"from": "privacy-and-compliance", "to": "telemetry-setup", "weight": 1, "why": "consent before telemetry leaves a user's PC"}
 {"from": "privacy-and-compliance", "to": "testing-with-people", "weight": 1, "why": "consent and recordings of people in a test"}
 {"from": "probability-and-statistics", "to": "first-statistics-course", "weight": 3, "why": "averages, spread, chance and the first tests"}
 {"from": "probability-and-statistics", "to": "algebra-geometry-and-trigonometry", "weight": 1, "why": "counting arrangements and powers for simple odds"}
 {"from": "probability-and-statistics", "to": "applied-mathematics", "weight": 1, "why": "matrices behind regression"}
+{"from": "product-design-and-process-choice", "to": "engineering-drawings", "weight": 2, "why": "how the choice is drawn and toleranced"}
+{"from": "product-design-and-process-choice", "to": "plate-and-sheet-forming", "weight": 2, "why": "what a bend can and can't do"}
+{"from": "product-design-and-process-choice", "to": "quoting-and-selling", "weight": 2, "why": "what each choice costs"}
+{"from": "product-design-and-process-choice", "to": "engineering-materials", "weight": 1, "why": "the material behind each process"}
 {"from": "progress-and-notifications", "to": "usability-review", "weight": 1, "why": "status that is current and true"}
 {"from": "progress-and-notifications", "to": "windows-and-dialogs", "weight": 1, "why": "progress shown in a dialog, and closing it"}
 {"from": "project-front-page", "to": "markdown-format", "weight": 3, "why": "the sections, order and layout of a README"}

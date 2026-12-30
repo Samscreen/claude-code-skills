@@ -1,0 +1,54 @@
+[
+  {
+    "query": "customer rejected an aluminum part for length but it measured fine in our shop, how can that be",
+    "should_trigger": true
+  },
+  {
+    "query": "what kind of testing do I ask for to find out if this weld is cracked",
+    "should_trigger": true
+  },
+  {
+    "query": "four holes in this plate are all out of position on the CMM report, is my program wrong or what",
+    "should_trigger": true
+  },
+  {
+    "query": "ultrasonic thickness gauge says the tank wall is thicker than new, that can't be right can it",
+    "should_trigger": true
+  },
+  {
+    "query": "inspector did magnetic particle on a manganese steel liner and said no indications, are we good",
+    "should_trigger": true
+  },
+  {
+    "query": "how do I check a 2 m plate for flatness when it sags on the stands",
+    "should_trigger": true
+  },
+  {
+    "query": "I glued a strain gauge near a weld and it says 900 microstrain, how do I turn that into stress",
+    "should_trigger": true
+  },
+  {
+    "query": "can one of our own guys do dye penetrant or does he need to be certified by somebody",
+    "should_trigger": true
+  },
+  {
+    "query": "how often should calipers be recalibrated and what do I do with the parts if one was off",
+    "should_trigger": false,
+    "note": "`shop-quality`"
+  },
+  {
+    "query": "what does the circled M next to the position tolerance mean",
+    "should_trigger": false,
+    "note": "`engineering-drawings`"
+  },
+  {
+    "query": "there's a 10 mm crack in this arm, how long until it breaks",
+    "should_trigger": false,
+    "note": "`fatigue-and-fracture`"
+  },
+  {
+    "query": "our gauge study came out at 28% of tolerance, is that good enough",
+    "should_trigger": false,
+    "note": "`six-sigma-and-variation`"
+  }
+]

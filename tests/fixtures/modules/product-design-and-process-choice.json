@@ -1,0 +1,54 @@
+[
+  {
+    "query": "customer says it has to be strong and easy to move, how do I turn that into something we can build and check",
+    "should_trigger": true
+  },
+  {
+    "query": "should I weld this bracket out of three pieces or bend it from one",
+    "should_trigger": true
+  },
+  {
+    "query": "we want to replace an old cast iron base with a steel weldment, how thick should the plate be",
+    "should_trigger": true
+  },
+  {
+    "query": "how many do we have to sell before a stamping die pays for itself against laser cutting",
+    "should_trigger": true
+  },
+  {
+    "query": "this arm keeps cracking in the same place and we already made it thicker once",
+    "should_trigger": true
+  },
+  {
+    "query": "can I get cost out of this part without making it weaker",
+    "should_trigger": true
+  },
+  {
+    "query": "we tested five and none broke, what can we actually claim",
+    "should_trigger": true
+  },
+  {
+    "query": "buyer wants the machine without the guard and says he'll sign a waiver, is that ok",
+    "should_trigger": true
+  },
+  {
+    "query": "what bolt size and torque holds this flange with 20 kN on it",
+    "should_trigger": false,
+    "note": "`machine-design`"
+  },
+  {
+    "query": "which grade of plate is best for abrasion, 400 or 500",
+    "should_trigger": false,
+    "note": "`structural-and-wear-plate`"
+  },
+  {
+    "query": "how do I fill in the severity and detection columns on an FMEA",
+    "should_trigger": false,
+    "note": "`reliability-and-risk`"
+  },
+  {
+    "query": "what markup should I put on a one off weldment quote",
+    "should_trigger": false,
+    "note": "`quoting-and-selling`"
+  }
+]

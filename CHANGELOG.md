@@ -6,6 +6,18 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- `precision-measurement-and-flaw-detection`, in `manufacturing`: heat and error budgets, hole patterns, coordinate measuring machines,
+  strain gauges, and finding cracks by dye, magnetic particle, ultrasonic, X-ray and eddy current.
+- `product-design-and-process-choice`, in `mechanical-and-electrical-engineering`: a customer's words into requirements, picking a
+  concept, design reviews, and cast, forged, molded, machined or printed by quantity, with what each process can and can't work in.
+
+### Fixed
+
+- `fatigue-and-fracture`: the NASA inspection standard is edition C, which replaced B in 2023, and its smallest crack is what fluorescent
+  particles find on flat test pieces, so a rough weld hides bigger ones.
+
 ## [0.1.103] - 2026-12-30
 
 ### Added
