@@ -57,16 +57,17 @@ and uncertainty. This module joins them. It builds on those five, on `differenti
 
 9. **Know where the analogy breaks.** Effort × flow is power in the first three rows. In the thermal
    row it isn't, because heat is already power; the honest flow is entropy (fact `sye-pseudo`).
-   Nothing in the thermal row acts like a mass, so a passive thermal network never rings by itself.
-   A controller with a delay can make it.
+   Nothing in the thermal row acts like a mass, so a passive network of thermal resistances and
+   capacities never rings by itself. A controller with a delay can make it, and so can liquid
+   circulating by its own heat.
 10. **Count independent stores to get the number of states** (fact `sye-states`). Two masses on a
     rigid shaft are one store. Write one first-order equation for each: ẋ = Ax + Bu. The time
     constants are −1/λ for the real eigenvalues of A.
 11. **Couple both ways or say why not.** A hot winding has more resistance, so it makes more heat.
     An oil leak warms the oil, which leaks more. One-way models miss the point where these run away.
-    A cylinder's oil and hose are a spring: 2,000 kg on 20 cm² with 1.8 L of oil at an assumed 0.9
-    GPa rings near 5 Hz, so a fast valve shakes it. A tank's heating time constant moves with its
-    level.
+    A cylinder's oil and hose are a spring: 2,000 kg on 20 cm² with 1.8 L of oil shut in on one
+    side, at an assumed 0.9 GPa, rings near 5 Hz, and near 7 with as much shut in on the other, so a
+    fast valve shakes it. A tank's heating time constant moves with its level.
 12. **Linearize only about a real operating point** (fact `sye-linear`), then try the full equation
     at the edge of the range. Valves (flow as √Δp), fans and radiation bend most.
 13. **Shrink a model by its slowest parts.** Add half of the largest time constant you drop to the

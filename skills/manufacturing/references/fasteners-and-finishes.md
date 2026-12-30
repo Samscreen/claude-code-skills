@@ -46,8 +46,8 @@ The `spring-wire` module holds hydrogen in wire; `plate-and-sheet-forming` and
     `fin-iso-heads`). For plow bolts, copy the wear-part maker's hole.
 11. **Standard holes are the bolt plus 1/16 in, or plus 1/8 in from 1 in up** (fact `fin-holes`).
     Oversize holes need washers and a slip-critical joint. In a blind hole, size depth for the
-    weaker metal (fact `fin-engagement`): Grade 5 in A36 works out near 2 diameters.
-    A through bolt ends at least flush with its nut.
+    weaker metal (fact `fin-engagement`): it gives Grade 5 in A36 a cautious 2 diameters. A through
+    bolt ends at least flush with its nut.
 12. **Lubricate stainless threads and run them slowly,** or they seize (fact `fin-galling`). Lower
     the torque to suit.
 13. **Vent every closed space before galvanizing.** A sealed tube or lapped plate can burst in
@@ -66,13 +66,13 @@ The `spring-wire` module holds hydrogen in wire; `plate-and-sheet-forming` and
     quench. The coater then profiles and, for powder, outgasses (fact `fin-duplex`).
 18. **On bare steel, name the blast grade and the paint maker's profile.** SP 10 is cleaner than
     its near match, Sa 2½ (fact `fin-blast`). Break sharp edges; take oxide off oxygen-laser
-    edges, or paint chips (fact `fin-laser-oxide`). Under sliding
-    rock neither paint nor zinc lasts: use a liner.
-19. **Pickle weld tint; passivation isn't enough.** Passivation (A967) cleans off iron; the
-    chromium-poor layer under the tint has to come off (fact `fin-tint`).
-20. **In mixed metals, make the fastener the nobler one.** Stainless bolts in galvanized plate are
-    fine; zinc bolts in stainless plate corrode fast (fact `fin-area-ratio`). Isolate, or paint
-    both.
+    edges, or paint chips (fact `fin-laser-oxide`). Under sliding rock, use a liner.
+19. **Pickle weld tint; passivation isn't enough.** The acid often holds hydrofluoric acid: trained
+    crew only, calcium gluconate gel at hand, and any splash is an emergency, even if painless.
+    Passivation (A967) cleans off iron; the layer under the tint, short of chromium, must go too
+    (fact `fin-tint`).
+20. **In mixed metals, make the fastener the nobler one.** Stainless bolts suit galvanized plate;
+    zinc bolts in stainless corrode fast (fact `fin-area-ratio`).
 21. **Strip zinc back before welding and exhaust the fume** (fact `zinc-indoors`). Heat or
     grinding on chrome or stainless can release chromium (VI) (fact `wear-cr6-pel`).
 
@@ -103,7 +103,7 @@ Severity uses the standard's status words.
 - **The advice:** design against slip, tighten by a method with known scatter, then lock.
 - **The reason:** friction under the clamp stops the sideways motion that turns a nut.
 - **What it costs:** marking and a recheck.
-- **When to choose differently:** light covers, where a nylon-insert nut is enough.
+- **When to choose differently:** light covers, with a nylon-insert nut.
 
 ### Hard bolts and zinc
 
@@ -119,7 +119,7 @@ Severity uses the standard's status words.
 
 ## Facts
 
-Makers' and vendors' figures are labeled. Checked 2026-12-26.
+Vendors' figures are labeled.
 
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|

@@ -1,0 +1,54 @@
+[
+  {
+    "query": "my screen is only getting about half the fines out, how do I test it properly",
+    "should_trigger": true
+  },
+  {
+    "query": "vendor says the deck is 94% efficient but there's a ton of fines in my 3/4 stone",
+    "should_trigger": true
+  },
+  {
+    "query": "do I need a 5x16 or an 8x10 for 250 tons an hour",
+    "should_trigger": true
+  },
+  {
+    "query": "which deck on our triple deck is holding us back",
+    "should_trigger": true
+  },
+  {
+    "query": "screen keeps plugging up with wet clay every time it rains",
+    "should_trigger": true
+  },
+  {
+    "query": "should I speed the screen up to get cleaner chips",
+    "should_trigger": true
+  },
+  {
+    "query": "trommel or flat deck for screening compost",
+    "should_trigger": true
+  },
+  {
+    "query": "how deep should the material be coming off the end of the screen",
+    "should_trigger": true
+  },
+  {
+    "query": "what hook do I order for a side tensioned deck",
+    "should_trigger": false,
+    "note": "`screen-media`"
+  },
+  {
+    "query": "how do I work out the g force from stroke and rpm",
+    "should_trigger": false,
+    "note": "`dynamics-and-vibration`"
+  },
+  {
+    "query": "how do I run a sieve analysis on a gravel sample",
+    "should_trigger": false,
+    "note": "`rock-and-particles`"
+  },
+  {
+    "query": "how many tons go back around to my cone crusher",
+    "should_trigger": false,
+    "note": "`plant-flow-and-balance`"
+  }
+]

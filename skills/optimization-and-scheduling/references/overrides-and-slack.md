@@ -107,7 +107,8 @@ it with your own times before choosing a figure.
 - **Retraining on overrides unread.** Habit and favoritism are learned along with knowledge.
 - **Quoting total backlog over total capacity.** An order that needs only a free machine doesn't
   wait for the busy one.
-- **Quoting a mean.** About half the orders miss it. Quote a percentile of past errors.
+- **Quoting a mean.** A third to half of the orders miss it, since late runs long. Quote a
+  percentile of past errors.
 
 ## Audit
 

@@ -1,0 +1,54 @@
+[
+  {
+    "query": "someone poured drain cleaner in a mop bucket with bleach, how much chlorine is that",
+    "should_trigger": true
+  },
+  {
+    "query": "coupon lost 1.85 grams in 60 days, what's that in mpy and how long will the tank last",
+    "should_trigger": true
+  },
+  {
+    "query": "how long will galvanized last two miles from the ocean",
+    "should_trigger": true
+  },
+  {
+    "query": "can i use galvanized pipe on a 160 degree hot water loop",
+    "should_trigger": true
+  },
+  {
+    "query": "our -0.85 reading on the dock piles, does that pass with a silver chloride electrode",
+    "should_trigger": true
+  },
+  {
+    "query": "how much caustic to neutralize 1000 liters of spent pickle rinse",
+    "should_trigger": true
+  },
+  {
+    "query": "316 stainless line under insulation is cracking near the supports, why",
+    "should_trigger": true
+  },
+  {
+    "query": "scaling a batch reaction from 1 liter to 500 liters, is running it colder safer",
+    "should_trigger": true
+  },
+  {
+    "query": "which stainless grade should I buy for a shaft in salt water",
+    "should_trigger": false,
+    "note": "`engineering-materials`"
+  },
+  {
+    "query": "what thread fit do i need on hot dip galvanized bolts",
+    "should_trigger": false,
+    "note": "`fasteners-and-finishes`"
+  },
+  {
+    "query": "how fast will ore wear through this chute liner",
+    "should_trigger": false,
+    "note": "`friction-and-wear`"
+  },
+  {
+    "query": "what forms do i need for our hazard communication program",
+    "should_trigger": false,
+    "note": "`shop-safety-program`"
+  }
+]

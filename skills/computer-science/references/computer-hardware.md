@@ -36,7 +36,7 @@ spares. It builds on arithmetic with units, on `operating-systems` for what a fl
 | Graphics card (GPU) | Large, regular, parallel work that stays on the card | Its memory. Past that, everything crosses PCIe |
 | AI chip (NPU) | Small models at low power. Windows' own features ask for 40 TOPS, trillion operations a second | Large language models: memory speed sets those |
 | Solid-state drive (SSD) | Look at one request at a time, and at sustained writes | Sheets may print the first, as QD1 |
-| Hard drive | Big files in order, about 200 MB/s. Seeks: 100 to 200 a second | Small random work |
+| Hard drive | Big files in order, about 200 MB/s. Seeks: about 75 a second one at a time, to 170 with a queue | Small random work |
 
 ### Drives: what goes wrong with no error shown
 

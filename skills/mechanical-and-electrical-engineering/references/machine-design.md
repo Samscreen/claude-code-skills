@@ -70,7 +70,8 @@ fit is written down.
 
 18. **"Self-locking" ends where shaking starts.** A single-start screw holds only while friction
     stays above the tangent of its lead angle, and shaking may need a lock (fact `mde-screw`).
-    **Over people, fit a brake, and block the load.** A safety nut only catches a stripped thread.
+    **Nobody works under a load held by a screw or a brake: block it.** Fit the brake as well. A
+    safety nut only catches a stripped thread.
 19. **Work out a brake's heat before its torque.** Friction fades hot, and a drum that grabs one way
     may slip the other.
 20. **Keep a spring's own frequency 15 to 20 times the driving one,** and check it at solid height.

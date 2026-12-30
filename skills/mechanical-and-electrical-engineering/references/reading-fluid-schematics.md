@@ -76,8 +76,8 @@ the work, from memory.
     - the valve: a coil that's good with a spool that doesn't shift is a stuck spool or no pilot air
     - pressure at the cylinder's own port, on both sides: a blocked exhaust holds it as well as no
       supply
-    - the cylinder: equal pressure on both sides, or air at the exhaust with it stopped, means its
-      seal leaks; after that, a jammed load
+    - the cylinder: air at the exhaust with it stopped means its seal leaks. Equal pressure on both
+      sides may be that, a valve feeding both ports, or a shut exhaust. After that, a jammed load
 18. **A valve's manual button moves the machine,** past every guard and program. Treat pressing it
     as a start.
 

@@ -1,0 +1,54 @@
+[
+  {
+    "query": "belt scales say we lost 40 tons today, where did it go",
+    "should_trigger": true
+  },
+  {
+    "query": "how much is recirculating through the cone if my screen is 85% efficient",
+    "should_trigger": true
+  },
+  {
+    "query": "what's the bottleneck in my plant, crusher or screen",
+    "should_trigger": true
+  },
+  {
+    "query": "I've got a mountain of 3/8 minus nobody wants",
+    "should_trigger": true
+  },
+  {
+    "query": "how big does the settling pond have to be for 1000 gpm",
+    "should_trigger": true
+  },
+  {
+    "query": "I run one portable screen in a gravel pit, is that MSHA or OSHA",
+    "should_trigger": true
+  },
+  {
+    "query": "guy got his leg stuck in the hopper for 40 minutes but he's fine, do we have to report it",
+    "should_trigger": true
+  },
+  {
+    "query": "how many tons can I actually pull out of the surge pile",
+    "should_trigger": true
+  },
+  {
+    "query": "what setting should the jaw run at to make 6 inch minus",
+    "should_trigger": false,
+    "note": "`crushing`"
+  },
+  {
+    "query": "the hopper bridges and nothing comes out",
+    "should_trigger": false,
+    "note": "`bulk-solids-handling`"
+  },
+  {
+    "query": "build me a simulation of the plant with random breakdowns",
+    "should_trigger": false,
+    "note": "`simulation`"
+  },
+  {
+    "query": "how do I lock out the conveyor before we change the belt",
+    "should_trigger": false,
+    "note": "`machine-safety`"
+  }
+]

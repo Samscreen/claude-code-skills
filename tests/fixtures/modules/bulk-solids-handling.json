@@ -1,0 +1,54 @@
+[
+  {
+    "query": "our sand bin hangs up every monday morning and the guys beat on it with a hammer, what do we do",
+    "should_trigger": true
+  },
+  {
+    "query": "how steep does a cone bottom hopper need to be for damp limestone screenings",
+    "should_trigger": true
+  },
+  {
+    "query": "belt conveyor 30 in wide at 350 fpm, how many tons an hour of 3/4 stone can it carry",
+    "should_trigger": true
+  },
+  {
+    "query": "conveyor belt keeps running off to one side near the tail, how do i track it",
+    "should_trigger": true
+  },
+  {
+    "query": "do i need a backstop on a 200 ft incline conveyor or will friction hold it",
+    "should_trigger": true
+  },
+  {
+    "query": "how much of a 10,000 ton stockpile can one feeder underneath actually pull out",
+    "should_trigger": true
+  },
+  {
+    "query": "dust pouring out where one belt dumps on another, bigger fan or something else?",
+    "should_trigger": true
+  },
+  {
+    "query": "is it safe to climb in the hopper to poke a plug loose if the feeder is off",
+    "should_trigger": true
+  },
+  {
+    "query": "our crusher only makes 60 percent of its rated tons, is the closed side setting wrong",
+    "should_trigger": false,
+    "note": "`crushing`"
+  },
+  {
+    "query": "which overlay should i weld on this chute liner",
+    "should_trigger": false,
+    "note": "`wear-surfacing`"
+  },
+  {
+    "query": "what guard opening is allowed around a coupling on a machine",
+    "should_trigger": false,
+    "note": "`machine-safety`"
+  },
+  {
+    "query": "size a vibrating screen deck for 300 tph of gravel",
+    "should_trigger": false,
+    "note": "`screening-and-sizing`"
+  }
+]

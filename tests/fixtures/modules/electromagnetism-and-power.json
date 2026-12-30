@@ -1,0 +1,54 @@
+[
+  {
+    "query": "do i need a ground rod at the new machine",
+    "should_trigger": true
+  },
+  {
+    "query": "will my breaker trip if we're running on the generator",
+    "should_trigger": true
+  },
+  {
+    "query": "transformer trips the primary breaker when we energize it",
+    "should_trigger": true
+  },
+  {
+    "query": "ground fault on the 480 side, how much current does the 13.8 kv fuse see",
+    "should_trigger": true
+  },
+  {
+    "query": "magnet is rated 2000 lb, can i pick 1/4 inch plate with it",
+    "should_trigger": true
+  },
+  {
+    "query": "plasma cutter knocks out the computers next to it, how do i find the path",
+    "should_trigger": true
+  },
+  {
+    "query": "what does k-13 transformer mean and do i need one with all these drives",
+    "should_trigger": true
+  },
+  {
+    "query": "are surge strips any good against lightning",
+    "should_trigger": true
+  },
+  {
+    "query": "what size wire and breaker for a 25 hp motor",
+    "should_trigger": false,
+    "note": "`circuits-and-motors`"
+  },
+  {
+    "query": "ground the encoder shield at one end or both",
+    "should_trigger": false,
+    "note": "`controls-and-signals`"
+  },
+  {
+    "query": "my scope ground clip is ringing on the switching node",
+    "should_trigger": false,
+    "note": "`electronics`"
+  },
+  {
+    "query": "conveyor won't start and the overload isn't tripped",
+    "should_trigger": false,
+    "note": "`tracing-a-machine-fault`"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "query": "the drive has a 100,000 hour MTBF so it should last 11 years right?",
+    "should_trigger": true
+  },
+  {
+    "query": "should we change the bearings every 6 months or wait till they get noisy",
+    "should_trigger": true
+  },
+  {
+    "query": "how many spare motors do we need to keep on the shelf, lead time is 14 weeks",
+    "should_trigger": true
+  },
+  {
+    "query": "what's the action priority for severity 9 occurrence 4 detection 3",
+    "should_trigger": true
+  },
+  {
+    "query": "we have two pumps so if one dies the other covers it, how safe are we really",
+    "should_trigger": true
+  },
+  {
+    "query": "is multiplying severity x occurrence x detection actually valid",
+    "should_trigger": true
+  },
+  {
+    "query": "whats the difference between PL d and SIL 2 on a safety relay",
+    "should_trigger": true
+  },
+  {
+    "query": "how do i do a root cause review without everyone blaming the operator",
+    "should_trigger": true
+  },
+  {
+    "query": "i have 9 failures and 14 still running, fit a weibull",
+    "should_trigger": false,
+    "note": "`probability-and-statistics`"
+  },
+  {
+    "query": "we tested 20 parts and none failed, what does that prove",
+    "should_trigger": false,
+    "note": "`small-data-statistics`"
+  },
+  {
+    "query": "the conveyor trips its overload every morning, find out why",
+    "should_trigger": false,
+    "note": "`tracing-a-machine-fault`"
+  },
+  {
+    "query": "what guard do i need on this press brake",
+    "should_trigger": false,
+    "note": "`machine-safety`"
+  }
+]

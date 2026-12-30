@@ -1,0 +1,14 @@
+[
+  {"query": "you said to use that torque. what equation is that from and who says so", "should_trigger": true},
+  {"query": "is the rule about bending radius equals plate thickness actually true or does everyone repeat it", "should_trigger": true},
+  {"query": "whats the name of the theorem behind sampling at twice the frequency", "should_trigger": true},
+  {"query": "give me the formula for how much power a crusher needs with a source i can check", "should_trigger": true},
+  {"query": "explain what every letter in this buckling formula means and when it stops working", "should_trigger": true},
+  {"query": "is this formula a law of physics or did somebody fit it to test data", "should_trigger": true},
+  {"query": "add the equation we found today to the library with its source", "should_trigger": true},
+  {"query": "what theory says busy machines make the queue grow so fast", "should_trigger": true},
+  {"query": "what's the density of 6061 aluminum", "should_trigger": false, "note": "`property-data`"},
+  {"query": "a vendor says their pads cut noise by half. do i believe it", "should_trigger": false, "note": "`checking-and-deciding`"},
+  {"query": "solve this equation for t and plot it", "should_trigger": false, "note": "`applied-mathematics`"},
+  {"query": "how many digits should i round this load to", "should_trigger": false, "note": "`engineering-calculations`"}
+]

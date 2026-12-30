@@ -23,9 +23,10 @@ sampling, windows and spectra, `engineering-calculations` for units and combinin
 3. **Pick the time measure to fit the sound.** The same 50 ms bursts at 100 dBA, 20 a minute, read
    95 on Fast maximum (LAFmax), 87 on Slow maximum and 82 as an average (LAeq). A limit in one
    can't be checked with another.
-4. **A-weighting discards bass on purpose.** It follows the ear at modest levels: 54 dB at 3 kHz
-   sounds about as loud as 79 dB at 50 Hz (fact `aco-ear`). If the C level is 15 dB or more above
-   the A level (own judgment), bass dominates: get octave bands before choosing a cure.
+4. **A-weighting discards bass on purpose.** It follows the ear at modest levels: by ISO 226, 54 dB
+   at 3 kHz sounds about as loud as 89 dB at 50 Hz (worked here; fact `aco-ear`). If the C level is
+   15 dB or more above the A level (own judgment), bass dominates: get octave bands before choosing
+   a cure.
 
    | Band, Hz | 31.5 | 63 | 125 | 250 | 500 | 1k | 2k | 4k | 8k |
    |---|---|---|---|---|---|---|---|---|---|
@@ -216,7 +217,7 @@ assert abs(line(80, 2, 10, 40) - 71.8) < 0.05
 
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|
-| `aco-ear` | The ear and bass | [NRC Canada, CBD-236](https://web.mit.edu/parmstr/Public/NRCan/CanBldgDigests/cbd236_e.html) | "3 kHz and a level of 54 dB will sound about as loud as one at 50 Hz and a level of 79 dB" | 2026-12-29 | 2028-12-29 |
+| `aco-ear` | The 2003 and 2023 contours agree; older books, with 79 dB, don't | [Suzuki and others, 2024](https://www.jstage.jst.go.jp/article/ast/45/1/45_e23.66/_pdf) | "ISO 226:2023 may be regarded as having the same characteristics as ISO 226:2003" | 2026-12-29 | 2028-12-29 |
 | `aco-background` | Too close to subtract | [FHWA-HEP-18-065, 2018](https://www.fhwa.dot.gov/Environment/noise/measurement/fhwahep18065.pdf) | "does not exceed the background level by 5 dB or more, then the source-only level cannot be accurately determined" | 2026-12-29 | 2028-12-29 |
 | `aco-refraction` | Wind bends sound | [FHWA, barrier design](https://www.fhwa.dot.gov/environment/noise/noise_barriers/design_construction/design/design03.cfm) | "affected by up to 7 dB(A) as a result of wind refraction within just 100 m" | 2026-12-29 | 2028-12-29 |
 | `aco-humid` | Absorption peaks at one humidity | [NASA TN D-8406, 1977](https://ntrs.nasa.gov/api/citations/19770018971/downloads/19770018971.pdf) | "is the humidity at which absorption is a maximum for a given frequency and temperature" | 2026-12-29 | 2028-12-29 |

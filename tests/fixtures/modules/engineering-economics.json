@@ -1,0 +1,54 @@
+[
+  {
+    "query": "is it worth buying a new press for 180k if it saves us 45k a year?",
+    "should_trigger": true
+  },
+  {
+    "query": "my IRR in excel says 6% but the NPV is positive at 12%, whats going on",
+    "should_trigger": true
+  },
+  {
+    "query": "should we keep fixing the old forklift or just replace it",
+    "should_trigger": true
+  },
+  {
+    "query": "liners cost $400 and last 3 months, the hard ones are 2 grand and last over a year, which is cheaper",
+    "should_trigger": true
+  },
+  {
+    "query": "how much can we section 179 in 2027 and does bonus depreciation still apply to a machine we ordered in 2024",
+    "should_trigger": true
+  },
+  {
+    "query": "lease quote is 2,150 a month for 60 months or pay 98k cash, which one",
+    "should_trigger": true
+  },
+  {
+    "query": "can we save money sending this part out instead of making it in house",
+    "should_trigger": true
+  },
+  {
+    "query": "what does an hour of downtime on our main machine actually cost us",
+    "should_trigger": true
+  },
+  {
+    "query": "what markup do i put on this job to make 30 percent margin",
+    "should_trigger": false,
+    "note": "`quoting-and-selling`"
+  },
+  {
+    "query": "what should the purchase order say about acceptance testing on the new laser",
+    "should_trigger": false,
+    "note": "`buying-machines`"
+  },
+  {
+    "query": "two vendors claim different things about their product, how do i check who's right",
+    "should_trigger": false,
+    "note": "`checking-and-deciding`"
+  },
+  {
+    "query": "how many sheets of 3/8 plate should i keep on the rack",
+    "should_trigger": false,
+    "note": "`stock-and-material-planning`"
+  }
+]

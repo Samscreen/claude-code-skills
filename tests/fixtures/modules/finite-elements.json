@@ -1,0 +1,54 @@
+[
+  {
+    "query": "how fine does my mesh need to be in fea",
+    "should_trigger": true
+  },
+  {
+    "query": "solidworks simulation says fos 3 on this bracket can i trust it",
+    "should_trigger": true
+  },
+  {
+    "query": "should i use shell or solid elements for a 1/4 inch plate weldment",
+    "should_trigger": true
+  },
+  {
+    "query": "vendor sent me an FEA report, what do i ask them",
+    "should_trigger": true
+  },
+  {
+    "query": "is there a free fea program that runs on linux and windows",
+    "should_trigger": true
+  },
+  {
+    "query": "buckling analysis gave a load factor of 1.6, what does that mean if most of it is dead weight",
+    "should_trigger": true
+  },
+  {
+    "query": "my contact is bonded by default, does that matter",
+    "should_trigger": true
+  },
+  {
+    "query": "reactions balance so the model is right, right?",
+    "should_trigger": true
+  },
+  {
+    "query": "stress at the inside corner keeps going up every time i refine, is it real",
+    "should_trigger": false,
+    "note": "`statics-and-strength`"
+  },
+  {
+    "query": "how many cycles will this weld last at 80 MPa range",
+    "should_trigger": false,
+    "note": "`fatigue-and-fracture`"
+  },
+  {
+    "query": "fan base shakes at 1200 rpm, how do i isolate it",
+    "should_trigger": false,
+    "note": "`dynamics-and-vibration`"
+  },
+  {
+    "query": "which sparse solver should i use for a big linear system in python",
+    "should_trigger": false,
+    "note": "`numerical-methods`"
+  }
+]

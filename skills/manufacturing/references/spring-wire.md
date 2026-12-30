@@ -73,11 +73,12 @@ hooks bent in plate or sheet.
    the diameter deep halved the fatigue strength of unpeened springs (fact
    `spring-jsse-tool-marks`), and marks inside a hook were worst (fact `spring-jsse-hook-marks`).
    Bend over hardened, polished pins; keep serrated jaws off the working length; reject nicks.
-10. **Choose 304 where corrosion governs and impact is low, carbon wire where abrasion and
-    impact govern.** Carbon spring wire rusts readily (fact `spring-haver-carbon-rust`); 304
-    cracks under long chloride exposure (fact `spring-haver-304-chloride`), so use 316 in brine.
-    Stainless loses strength faster with size, has a lower modulus and anneals where welded, so
-    wet stainless wire goes up a size or to 302. No published test ranks 304 against carbon wire
+10. **Choose 304 where corrosion governs and impact is low, carbon wire where abrasion and impact
+    govern.** Carbon spring wire rusts readily (fact `spring-haver-carbon-rust`); 304 cracks under
+    long chloride exposure (fact `spring-haver-304-chloride`), and 316, which pits less in brine,
+    can crack the same way under tension: ask a corrosion engineer before a loaded part depends on
+    either. Stainless loses strength faster with size, has a lower modulus and anneals where welded,
+    so wet stainless wire goes up a size or to 302. No published test ranks 304 against carbon wire
     in wet abrasive slurry: run the paired trial the `screen-media` module gives.
 11. **Write a callout that leaves nothing to the mill, and order the certificate.** A227 and
     A228 list certificates and test reports among options the buyer must name. Give

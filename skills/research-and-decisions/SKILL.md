@@ -33,6 +33,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 |---|---|
 | [`checking-and-deciding`](references/checking-and-deciding.md) | Framing research by its decision, who is placed to know, checking quotes and AI reports, vendor claims, conflicting sources, weak studies, when to stop, reversible choices, premortems, a first week on a new subject |
 | [`designing-experiments`](references/designing-experiments.md) | Finding out whether something is true by trying it, in a shop, a lab, an office or software: what to change and hold, how many runs and in what order, several factors at once, checking the gauge first, writing a test procedure, records, accepting a machine, A/B tests, and what a test can prove |
+| [`engineering-economics`](references/engineering-economics.md) | Whether spending pays: present and annual worth, rate of return, payback, real and nominal rates, US equipment write-offs for 2026 and 2027, sunk and overhead costs, break-even, make or buy, repair or replace, lease or buy, the cost of downtime, and what a test is worth |
 
 ## When something here is wrong
 

@@ -1,0 +1,54 @@
+[
+  {
+    "query": "cone crusher adjustment ring keeps bouncing, should i turn up the clamping pressure",
+    "should_trigger": true
+  },
+  {
+    "query": "jaw is jammed with a big slab, how do we get it out safely",
+    "should_trigger": true
+  },
+  {
+    "query": "impact crusher or cone for recycled concrete",
+    "should_trigger": true
+  },
+  {
+    "query": "how many kw does a jaw need for 300 tph from 14 inch down to 3 inch",
+    "should_trigger": true
+  },
+  {
+    "query": "our 3/4 stone is coming out too flat, what do we change",
+    "should_trigger": true
+  },
+  {
+    "query": "the brochure says 350 tph so why are we only making 180 of product",
+    "should_trigger": true
+  },
+  {
+    "query": "what closed side setting do i run to make 20 mm",
+    "should_trigger": true
+  },
+  {
+    "query": "manganese liners are wearing out way too fast and never got hard",
+    "should_trigger": true
+  },
+  {
+    "query": "what's the bond work index of basalt and how is it tested",
+    "should_trigger": false,
+    "note": "`rock-and-particles`"
+  },
+  {
+    "query": "the screen is blinding and carrying over fines",
+    "should_trigger": false,
+    "note": "`screening-and-sizing`"
+  },
+  {
+    "query": "balance the tonnage on every belt in my two stage plant",
+    "should_trigger": false,
+    "note": "`plant-flow-and-balance`"
+  },
+  {
+    "query": "is it cheaper to rent a crusher or buy one over five years",
+    "should_trigger": false,
+    "note": "`engineering-economics`"
+  }
+]

@@ -65,13 +65,14 @@ risk is left. **OSHA's On-Site Consultation is free, confidential and separate f
 procedure, two worked examples, sign-out, handover, inspection and training sheets.
 
 - **Write the procedure for this machine,** listing every source: the main switch and any second
-  supply, capacitors, hydraulic pressure, air, gas, springs, and a ram that can fall.
+  supply, capacitors, hydraulic pressure, air, gas, springs, and anything gravity can move: a ram
+  that can fall, a raised part, a loaded inclined conveyor, a hung weight.
 - **A few simple machines need no written one,** if all eight conditions in 1910.147(c)(4)(i) hold:
   one energy source, nothing stored and no past accident are among them.
 - **In this order** (fact `mg-verify`): tell the people affected, shut down, open every isolating
-  device, put your own lock and tag on each, let out or block what's stored, **then try to start
-  it.** A qualified person tests electrical parts for dead. Work begins only when nothing moves and
-  every gauge reads zero.
+  device, put your own lock and tag on each, let out or block what's stored (a lock on the switch
+  doesn't hold a weight), **then try to start it.** A qualified person tests electrical parts for
+  dead. Work begins only when nothing moves and every gauge reads zero.
 - **One person, one lock, one key.** In a group, each person's own lock goes on the box. At shift
   change the new lock goes on before the old comes off. Take off an absent person's lock only by a
   written procedure: they aren't in the building, every reasonable try to reach them, and they're
