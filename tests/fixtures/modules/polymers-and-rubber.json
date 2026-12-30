@@ -1,0 +1,54 @@
+[
+  {
+    "query": "polyester or polyether urethane for a wet scraper that sees warm water",
+    "should_trigger": true
+  },
+  {
+    "query": "if i cut this rubber pad's thickness in half how much stiffer does it get",
+    "should_trigger": true
+  },
+  {
+    "query": "is 95A twice as hard as 50A",
+    "should_trigger": true
+  },
+  {
+    "query": "how much MDI for 100 kg of polyol with OH number 56 and a bit of water",
+    "should_trigger": true
+  },
+  {
+    "query": "o-rings in the drawer are dated 2016, still ok to use?",
+    "should_trigger": true
+  },
+  {
+    "query": "seal lasted 1000 hours at 100C, how many years at room temp",
+    "should_trigger": true
+  },
+  {
+    "query": "how do i tell if this scrap plastic is PVC without burning it",
+    "should_trigger": true
+  },
+  {
+    "query": "urethane keeps peeling off the steel core on our rollers",
+    "should_trigger": true
+  },
+  {
+    "query": "how do i bend a PVC sheet without it scorching",
+    "should_trigger": false,
+    "note": "`plastics-forming`"
+  },
+  {
+    "query": "which urethane screen panel opening do i need for half inch stone",
+    "should_trigger": false,
+    "note": "`screen-media`"
+  },
+  {
+    "query": "set up a Mooney-Rivlin rubber model in FEA",
+    "should_trigger": false,
+    "note": "`finite-elements`"
+  },
+  {
+    "query": "compare wear rates of rubber and AR steel in slurry",
+    "should_trigger": false,
+    "note": "`friction-and-wear`"
+  }
+]

@@ -103,9 +103,9 @@ clean metal.
 
 ### Deciding what to maintain, and when
 
-- **Most failures don't follow age.** Across three studies NASA cites, 77% to 92% were random (fact
-  `mu-random`), mostly in aircraft and ships. Overhauling such parts on a calendar can add failures
-  (fact `mu-overhaul`).
+- **Most kinds of equipment show no wear-out age:** 77% to 92% in three studies NASA cites, of
+  aircraft and ships (fact `mu-random`). Overhauling those by calendar can add failures (fact
+  `mu-overhaul`).
 - **Parts that wear, tire or corrode do follow use:** contactors, relays, leads, seals, belts,
   filters, coolant. Replace those by hours.
 - **Inspect at least three times within the warning period,** from the first sign to failure (fact
@@ -144,9 +144,9 @@ ground joint, with the power locked out, is for someone trained and authorized t
 ## Mistakes
 
 - **Replacing three parts at once.** If it stops, you've learned nothing; if it doesn't, neither.
-- **"It's been fine since Tuesday."** Count starts, under the same conditions.
+- **"It's been fine since Tuesday."** Count starts, like for like.
 - **Blaming the last part changed** for a fault that was there before it.
-- **Adding ground rods until the noise stops.** Check the joints and the star first.
+- **Adding ground rods to stop noise.** Check the joints and the star first.
 - **Telling an operator to open a power supply** to clean a contact.
 
 ## Audit
@@ -198,9 +198,9 @@ rubber: keep the maker's calendar limit too.
 | `mu-braid` | Braid at the breakaway | [Hypertherm XPR guide](https://xnet.hypertherm.com/docs/en/XPR_PMP_Guide/iap1699399529180.html) | "copper braid at least 12.7 mm (0.5 inches) wide" | 2026-12-26 | 2027-12-26 |
 | `mu-nocure` | No promise of a cure | [Hypertherm 805400](https://www.hypertherm.com/Download?fileId=HYP103900&zip=False) | "not known to succeed in every case" | 2026-12-26 | 2027-12-26 |
 | `mu-earth` | Earth won't trip a breaker | [Mike Holt on NEC 250.54](https://www.mikeholt.com/files/PDF/23_BG_250.54.pdf) | "very little fault current returns to the source" | 2026-12-26 | 2027-12-26 |
-| `mu-random` | Most failures are random | [NASA guide](https://www.nasa.gov/wp-content/uploads/2023/06/nasa-rcmguide.pdf) | "random failures are between 77 and 92 percent of the total failures" | 2026-12-26 | 2028-12-26 |
+| `mu-random` | A share of item kinds, by its figure | [NASA guide](https://www.nasa.gov/wp-content/uploads/2023/06/nasa-rcmguide.pdf) | "The percentage of equipment conforming to each of the six wear patterns" | 2026-12-26 | 2028-12-26 |
 | `mu-overhaul` | Overhaul can add failures | [NASA guide](https://www.nasa.gov/wp-content/uploads/2023/06/nasa-rcmguide.pdf) | "scheduled overhaul increases the overall failure rate" | 2026-12-26 | 2028-12-26 |
-| `mu-three` | Three checks in the window | [NASA guide](https://www.nasa.gov/wp-content/uploads/2023/06/nasa-rcmguide.pdf) | "three monitoring intervals before the anticipated" | 2026-12-26 | 2028-12-26 |
+| `mu-three` | Three checks in the window | [NASA guide](https://www.nasa.gov/wp-content/uploads/2023/06/nasa-rcmguide.pdf) | "three monitoring intervals before the anticipated onset of failures" | 2026-12-26 | 2028-12-26 |
 | `mu-shift` | One shift assumed | [Cincinnati EM-560](https://wwwassets.e-ci.com/PDF/Preinstallation/Press-Brakes/em-560-n-06-14-osmm-90-350-proform-plus.pdf) | "BASED ON ONE SHIFT AND NORMAL PRESS BRAKE OPERATION" | 2026-12-26 | 2027-12-26 |
 | `mu-comp` | Hours or months, whichever first | [Sullair manual](https://www.sullair.com/sites/default/files/support/products/manuals/02250231-030%28r12%29.pdf) | "After 2000 hours of normal operation, or at a minimum every six months" | 2026-12-26 | 2027-12-26 |
 | `mu-arc` | Arc hours are the best basis | [Hypertherm XPR guide](https://xnet.hypertherm.com/docs/en/XPR_PMP_Guide/jaa1695735143553.html) | "The use of arc hours is the most accurate method" | 2026-12-26 | 2027-12-26 |

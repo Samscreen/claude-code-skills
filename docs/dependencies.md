@@ -1,6 +1,6 @@
 # Dependency map
 
-What `claude-code-skills` 0.1.101 is built from, runs on and relies on: the
+What `claude-code-skills` 0.1.102 is built from, runs on and relies on: the
 plugins it ships, the languages it's written in, its runtimes and tools, every package
 at its exact version, the GitHub Actions it pins, the services it uses, and the sources
 its skills' facts cite.
@@ -16,38 +16,39 @@ freshness run and the release workflow both run it.
 
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
-| `standards` | 0.1.101 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.53.1 |
-| `engineering` | 0.1.101 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-29 |
-| `engineering` | 0.1.101 | Apache-2.0 | `architecture` | reviewed 2026-12-28 |
-| `engineering` | 0.1.101 | Apache-2.0 | `audio-and-acoustics` | reviewed 2026-12-29 |
-| `engineering` | 0.1.101 | Apache-2.0 | `business-apps` | reviewed 2026-12-28 |
-| `engineering` | 0.1.101 | Apache-2.0 | `coding` | reviewed 2026-12-28 |
-| `engineering` | 0.1.101 | Apache-2.0 | `computer-science` | reviewed 2026-12-29 |
-| `engineering` | 0.1.101 | Apache-2.0 | `performance` | reviewed 2026-12-28 |
-| `engineering` | 0.1.101 | Apache-2.0 | `data` | reviewed 2026-12-29 |
-| `engineering` | 0.1.101 | Apache-2.0 | `git-workflows` | reviewed 2026-12-28 |
-| `engineering` | 0.1.101 | Apache-2.0 | `house-style` | reviewed 2026-12-29 |
-| `engineering` | 0.1.101 | Apache-2.0 | `human-factors` | reviewed 2026-12-28 |
-| `engineering` | 0.1.101 | Apache-2.0 | `manufacturing` | reviewed 2026-12-29 |
-| `engineering` | 0.1.101 | Apache-2.0 | `mechanical-and-electrical-engineering` | reviewed 2026-12-29 |
-| `engineering` | 0.1.101 | Apache-2.0 | `operations` | reviewed 2026-12-28 |
-| `engineering` | 0.1.101 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-28 |
-| `engineering` | 0.1.101 | Apache-2.0 | `research-and-decisions` | reviewed 2026-12-29 |
-| `engineering` | 0.1.101 | Apache-2.0 | `security` | reviewed 2026-12-28 |
-| `engineering` | 0.1.101 | Apache-2.0 | `testing` | reviewed 2026-12-28 |
-| `engineering` | 0.1.101 | Apache-2.0 | `user-experience` | reviewed 2026-12-28 |
-| `engineering` | 0.1.101 | Apache-2.0 | `visual-design` | reviewed 2026-12-28 |
-| `personal` | 0.1.101 | Apache-2.0 | `humanities` | reviewed 2026-12-29 |
-| `personal` | 0.1.101 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
-| `personal` | 0.1.101 | Apache-2.0 | `optical-discs` | reviewed 2026-12-28 |
+| `standards` | 0.1.102 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.53.1 |
+| `engineering` | 0.1.102 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-29 |
+| `engineering` | 0.1.102 | Apache-2.0 | `architecture` | reviewed 2026-12-28 |
+| `engineering` | 0.1.102 | Apache-2.0 | `audio-and-acoustics` | reviewed 2026-12-29 |
+| `engineering` | 0.1.102 | Apache-2.0 | `business-apps` | reviewed 2026-12-28 |
+| `engineering` | 0.1.102 | Apache-2.0 | `coding` | reviewed 2026-12-28 |
+| `engineering` | 0.1.102 | Apache-2.0 | `computer-science` | reviewed 2026-12-29 |
+| `engineering` | 0.1.102 | Apache-2.0 | `crushing-and-screening` | reviewed 2026-12-29 |
+| `engineering` | 0.1.102 | Apache-2.0 | `performance` | reviewed 2026-12-28 |
+| `engineering` | 0.1.102 | Apache-2.0 | `data` | reviewed 2026-12-29 |
+| `engineering` | 0.1.102 | Apache-2.0 | `git-workflows` | reviewed 2026-12-28 |
+| `engineering` | 0.1.102 | Apache-2.0 | `house-style` | reviewed 2026-12-29 |
+| `engineering` | 0.1.102 | Apache-2.0 | `human-factors` | reviewed 2026-12-28 |
+| `engineering` | 0.1.102 | Apache-2.0 | `manufacturing` | reviewed 2026-12-29 |
+| `engineering` | 0.1.102 | Apache-2.0 | `mechanical-and-electrical-engineering` | reviewed 2026-12-29 |
+| `engineering` | 0.1.102 | Apache-2.0 | `operations` | reviewed 2026-12-28 |
+| `engineering` | 0.1.102 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-28 |
+| `engineering` | 0.1.102 | Apache-2.0 | `research-and-decisions` | reviewed 2026-12-29 |
+| `engineering` | 0.1.102 | Apache-2.0 | `security` | reviewed 2026-12-28 |
+| `engineering` | 0.1.102 | Apache-2.0 | `testing` | reviewed 2026-12-28 |
+| `engineering` | 0.1.102 | Apache-2.0 | `user-experience` | reviewed 2026-12-28 |
+| `engineering` | 0.1.102 | Apache-2.0 | `visual-design` | reviewed 2026-12-28 |
+| `personal` | 0.1.102 | Apache-2.0 | `humanities` | reviewed 2026-12-29 |
+| `personal` | 0.1.102 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
+| `personal` | 0.1.102 | Apache-2.0 | `optical-discs` | reviewed 2026-12-28 |
 
 ## Languages
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 677 |
-| JSON | 296 |
-| Python | 80 |
+| Markdown | 692 |
+| JSON | 310 |
+| Python | 82 |
 | YAML | 26 |
 | Shell | 4 |
 | TOML | 2 |
@@ -277,9 +278,9 @@ again.
 | `audio-and-acoustics` | www.wbdg.org | 5 |
 | `audio-and-acoustics` | raw.githubusercontent.com | 4 |
 | `audio-and-acoustics` | tech.ebu.ch | 4 |
-| `audio-and-acoustics` | web.mit.edu | 4 |
 | `audio-and-acoustics` | arxiv.org | 3 |
 | `audio-and-acoustics` | support.spotify.com | 3 |
+| `audio-and-acoustics` | web.mit.edu | 3 |
 | `audio-and-acoustics` | www.hse.gov.uk | 3 |
 | `audio-and-acoustics` | www.ranecommercial.com | 3 |
 | `audio-and-acoustics` | www.shure.com | 3 |
@@ -324,6 +325,7 @@ again.
 | `audio-and-acoustics` | www.epa.gov | 1 |
 | `audio-and-acoustics` | www.fcc.gov | 1 |
 | `audio-and-acoustics` | www.iccsafe.org | 1 |
+| `audio-and-acoustics` | www.jstage.jst.go.jp | 1 |
 | `audio-and-acoustics` | www.linkwitzlab.com | 1 |
 | `audio-and-acoustics` | www.ncbi.nlm.nih.gov | 1 |
 | `audio-and-acoustics` | www.neumann.com | 1 |
@@ -646,6 +648,34 @@ again.
 | `computer-science` | www.st.com | 1 |
 | `computer-science` | www.ti.com | 1 |
 | `computer-science` | www.trendforce.com | 1 |
+| `crushing-and-screening` | www.ecfr.gov | 15 |
+| `crushing-and-screening` | millops.community.uaf.edu | 5 |
+| `crushing-and-screening` | metso.com | 4 |
+| `crushing-and-screening` | superior-ind.com | 4 |
+| `crushing-and-screening` | www.msha.gov | 4 |
+| `crushing-and-screening` | www.chemengonline.com | 3 |
+| `crushing-and-screening` | www.govinfo.gov | 3 |
+| `crushing-and-screening` | www.metso.com | 3 |
+| `crushing-and-screening` | www.smctesting.com | 3 |
+| `crushing-and-screening` | fmshrc.gov | 2 |
+| `crushing-and-screening` | pavementinteractive.org | 2 |
+| `crushing-and-screening` | research.chalmers.se | 2 |
+| `crushing-and-screening` | www.fhwa.dot.gov | 2 |
+| `crushing-and-screening` | www.mclanahan.com | 2 |
+| `crushing-and-screening` | www.odot.org | 2 |
+| `crushing-and-screening` | arlweb.msha.gov | 1 |
+| `crushing-and-screening` | martinsprocket.com | 1 |
+| `crushing-and-screening` | papers.acg.uwa.edu.au | 1 |
+| `crushing-and-screening` | wtert.org | 1 |
+| `crushing-and-screening` | www.911metallurgist.com | 1 |
+| `crushing-and-screening` | www.aiche.org | 1 |
+| `crushing-and-screening` | www.cat.com | 1 |
+| `crushing-and-screening` | www.epa.gov | 1 |
+| `crushing-and-screening` | www.federalregister.gov | 1 |
+| `crushing-and-screening` | www.hse.gov.uk | 1 |
+| `crushing-and-screening` | www.modot.org | 1 |
+| `crushing-and-screening` | www.nist.gov | 1 |
+| `crushing-and-screening` | www.wsdot.wa.gov | 1 |
 | `performance` | learn.microsoft.com | 44 |
 | `performance` | raw.githubusercontent.com | 33 |
 | `performance` | docs.python.org | 11 |
@@ -922,12 +952,14 @@ again.
 | `manufacturing` | www.wilatooling.com | 6 |
 | `manufacturing` | esab.com | 5 |
 | `manufacturing` | www.algoma.com | 5 |
+| `manufacturing` | www.ecfr.gov | 5 |
 | `manufacturing` | www.imoa.info | 5 |
+| `manufacturing` | www.nasa.gov | 5 |
 | `manufacturing` | www.simona.de | 5 |
 | `manufacturing` | help.autodesk.com | 4 |
 | `manufacturing` | ntrs.nasa.gov | 4 |
 | `manufacturing` | www.hse.gov.uk | 4 |
-| `manufacturing` | www.nasa.gov | 4 |
+| `manufacturing` | www.nlrb.gov | 4 |
 | `manufacturing` | wwwassets.e-ci.com | 4 |
 | `manufacturing` | blog-oh.haverboecker.com | 3 |
 | `manufacturing` | bpb-us-e1.wpmucdn.com | 3 |
@@ -958,6 +990,7 @@ again.
 | `manufacturing` | webstore.ansi.org | 2 |
 | `manufacturing` | www.aws.org | 2 |
 | `manufacturing` | www.bisalloy.com | 2 |
+| `manufacturing` | www.dair.nps.edu | 2 |
 | `manufacturing` | www.deistermachine.com | 2 |
 | `manufacturing` | www.jfe-steel.co.jp | 2 |
 | `manufacturing` | www.jstage.jst.go.jp | 2 |
@@ -989,9 +1022,11 @@ again.
 | `manufacturing` | educationaldatamining.org | 1 |
 | `manufacturing` | ezdxf.readthedocs.io | 1 |
 | `manufacturing` | faculty.washington.edu | 1 |
+| `manufacturing` | fse.studenttheses.ub.rug.nl | 1 |
 | `manufacturing` | gallaghercorp.com | 1 |
 | `manufacturing` | global-aci.org | 1 |
 | `manufacturing` | harveytool.com | 1 |
+| `manufacturing` | homes.cs.washington.edu | 1 |
 | `manufacturing` | hypertherm.com | 1 |
 | `manufacturing` | ia.iowadot.gov | 1 |
 | `manufacturing` | iccwbo.org | 1 |
@@ -1018,10 +1053,12 @@ again.
 | `manufacturing` | search.r-project.org | 1 |
 | `manufacturing` | sendcutsend.com | 1 |
 | `manufacturing` | service.dillinger.de | 1 |
+| `manufacturing` | static.case.law | 1 |
 | `manufacturing` | std.samr.gov.cn | 1 |
 | `manufacturing` | support.minitab.com | 1 |
 | `manufacturing` | swisssteel-group.com | 1 |
 | `manufacturing` | sys.global-aci.org | 1 |
+| `manufacturing` | ticonhelp.mtm.org | 1 |
 | `manufacturing` | tmep.cis.tennessee.edu | 1 |
 | `manufacturing` | tu-dresden.de | 1 |
 | `manufacturing` | uw.pressbooks.pub | 1 |
@@ -1046,9 +1083,9 @@ again.
 | `manufacturing` | www.dillonsupply.com | 1 |
 | `manufacturing` | www.dqsglobal.com | 1 |
 | `manufacturing` | www.eaton.com | 1 |
-| `manufacturing` | www.ecfr.gov | 1 |
 | `manufacturing` | www.emcoplastics.com | 1 |
 | `manufacturing` | www.emplastic.com | 1 |
+| `manufacturing` | www.energy.gov | 1 |
 | `manufacturing` | www.eugenefast.com | 1 |
 | `manufacturing` | www.geon.com | 1 |
 | `manufacturing` | www.goengineer.com | 1 |
@@ -1089,35 +1126,39 @@ again.
 | `manufacturing` | www1.eere.energy.gov | 1 |
 | `mechanical-and-electrical-engineering` | www.energy.gov | 27 |
 | `mechanical-and-electrical-engineering` | www.osha.gov | 19 |
+| `mechanical-and-electrical-engineering` | ntrs.nasa.gov | 16 |
 | `mechanical-and-electrical-engineering` | docs.scipy.org | 15 |
-| `mechanical-and-electrical-engineering` | arxiv.org | 10 |
-| `mechanical-and-electrical-engineering` | ntrs.nasa.gov | 10 |
+| `mechanical-and-electrical-engineering` | nvlpubs.nist.gov | 14 |
+| `mechanical-and-electrical-engineering` | arxiv.org | 12 |
+| `mechanical-and-electrical-engineering` | www.ecfr.gov | 11 |
 | `mechanical-and-electrical-engineering` | ahtt.mit.edu | 9 |
+| `mechanical-and-electrical-engineering` | www.nasa.gov | 9 |
 | `mechanical-and-electrical-engineering` | www.clippard.com | 8 |
-| `mechanical-and-electrical-engineering` | nvlpubs.nist.gov | 7 |
+| `mechanical-and-electrical-engineering` | www.ecmweb.com | 8 |
+| `mechanical-and-electrical-engineering` | web.mit.edu | 7 |
+| `mechanical-and-electrical-engineering` | www.osti.gov | 7 |
 | `mechanical-and-electrical-engineering` | www.ti.com | 7 |
 | `mechanical-and-electrical-engineering` | cdn.automationdirect.com | 6 |
 | `mechanical-and-electrical-engineering` | infosys.beckhoff.com | 6 |
-| `mechanical-and-electrical-engineering` | web.mit.edu | 6 |
-| `mechanical-and-electrical-engineering` | www.ecfr.gov | 6 |
-| `mechanical-and-electrical-engineering` | www.ecmweb.com | 6 |
+| `mechanical-and-electrical-engineering` | standards.nasa.gov | 6 |
 | `mechanical-and-electrical-engineering` | iaeimagazine.org | 5 |
+| `mechanical-and-electrical-engineering` | ocw.mit.edu | 5 |
 | `mechanical-and-electrical-engineering` | skoge.folk.ntnu.no | 5 |
 | `mechanical-and-electrical-engineering` | www.cds.caltech.edu | 5 |
+| `mechanical-and-electrical-engineering` | www.dhondt.de | 5 |
 | `mechanical-and-electrical-engineering` | www.fhwa.dot.gov | 5 |
-| `mechanical-and-electrical-engineering` | www.nasa.gov | 5 |
-| `mechanical-and-electrical-engineering` | www.osti.gov | 5 |
 | `mechanical-and-electrical-engineering` | cdn.skfmediahub.skf.com | 4 |
+| `mechanical-and-electrical-engineering` | doi.org | 4 |
 | `mechanical-and-electrical-engineering` | numpy.org | 4 |
-| `mechanical-and-electrical-engineering` | standards.nasa.gov | 4 |
+| `mechanical-and-electrical-engineering` | www.phase-trans.msm.cam.ac.uk | 4 |
 | `mechanical-and-electrical-engineering` | www.powermotiontech.com | 4 |
 | `mechanical-and-electrical-engineering` | www.sick.com | 4 |
 | `mechanical-and-electrical-engineering` | download.schneider-electric.com | 3 |
 | `mechanical-and-electrical-engineering` | library.e.abb.com | 3 |
 | `mechanical-and-electrical-engineering` | media.fluke.com | 3 |
-| `mechanical-and-electrical-engineering` | ocw.mit.edu | 3 |
 | `mechanical-and-electrical-engineering` | www.bipm.org | 3 |
 | `mechanical-and-electrical-engineering` | www.fluke.com | 3 |
+| `mechanical-and-electrical-engineering` | www.imoa.info | 3 |
 | `mechanical-and-electrical-engineering` | www.jlab.org | 3 |
 | `mechanical-and-electrical-engineering` | www.norgren.com | 3 |
 | `mechanical-and-electrical-engineering` | www.op.nysed.gov | 3 |
@@ -1125,73 +1166,114 @@ again.
 | `mechanical-and-electrical-engineering` | cache.industry.siemens.com | 2 |
 | `mechanical-and-electrical-engineering` | docs.jax.dev | 2 |
 | `mechanical-and-electrical-engineering` | fbilabqsd.fbi.gov | 2 |
+| `mechanical-and-electrical-engineering` | galvanizeit.org | 2 |
+| `mechanical-and-electrical-engineering` | help.solidworks.com | 2 |
 | `mechanical-and-electrical-engineering` | journals.pan.pl | 2 |
 | `mechanical-and-electrical-engineering` | people.maths.ox.ac.uk | 2 |
+| `mechanical-and-electrical-engineering` | publikationen.dguv.de | 2 |
 | `mechanical-and-electrical-engineering` | rosap.ntl.bts.gov | 2 |
 | `mechanical-and-electrical-engineering` | webstore.iec.ch | 2 |
 | `mechanical-and-electrical-engineering` | www.at.schaeffler.com | 2 |
 | `mechanical-and-electrical-engineering` | www.bpa.gov | 2 |
-| `mechanical-and-electrical-engineering` | www.dhondt.de | 2 |
+| `mechanical-and-electrical-engineering` | www.edelstahl-rostfrei.de | 2 |
 | `mechanical-and-electrical-engineering` | www.grc.nasa.gov | 2 |
-| `mechanical-and-electrical-engineering` | www.imoa.info | 2 |
 | `mechanical-and-electrical-engineering` | www.mmpds.org | 2 |
 | `mechanical-and-electrical-engineering` | www.netlib.org | 2 |
 | `mechanical-and-electrical-engineering` | www.nist.gov | 2 |
 | `mechanical-and-electrical-engineering` | www.ssab.com | 2 |
 | `mechanical-and-electrical-engineering` | xnet.hypertherm.com | 2 |
 | `mechanical-and-electrical-engineering` | afgrow.net | 1 |
+| `mechanical-and-electrical-engineering` | americanchemistry.com | 1 |
+| `mechanical-and-electrical-engineering` | archive.cdc.gov | 1 |
 | `mechanical-and-electrical-engineering` | archive.nptel.ac.in | 1 |
+| `mechanical-and-electrical-engineering` | blog.vibrationdata.com | 1 |
+| `mechanical-and-electrical-engineering` | cameochemicals.noaa.gov | 1 |
 | `mechanical-and-electrical-engineering` | community.sw.siemens.com | 1 |
 | `mechanical-and-electrical-engineering` | coolprop.org | 1 |
+| `mechanical-and-electrical-engineering` | dlmf.nist.gov | 1 |
 | `mechanical-and-electrical-engineering` | docs.oracle.com | 1 |
 | `mechanical-and-electrical-engineering` | docs.python.org | 1 |
-| `mechanical-and-electrical-engineering` | doi.org | 1 |
 | `mechanical-and-electrical-engineering` | download.autodesk.com | 1 |
 | `mechanical-and-electrical-engineering` | emtoolbox.nist.gov | 1 |
 | `mechanical-and-electrical-engineering` | eprints.whiterose.ac.uk | 1 |
 | `mechanical-and-electrical-engineering` | everyspec.com | 1 |
+| `mechanical-and-electrical-engineering` | extapps.ksc.nasa.gov | 1 |
 | `mechanical-and-electrical-engineering` | files.technicalsafetybc.ca | 1 |
 | `mechanical-and-electrical-engineering` | formerra.com | 1 |
 | `mechanical-and-electrical-engineering` | genorma.com | 1 |
+| `mechanical-and-electrical-engineering` | gitlab.com | 1 |
+| `mechanical-and-electrical-engineering` | help.autodesk.com | 1 |
 | `mechanical-and-electrical-engineering` | help.bdsbearing.com | 1 |
 | `mechanical-and-electrical-engineering` | hsrm.umn.edu | 1 |
+| `mechanical-and-electrical-engineering` | ideas.repec.org | 1 |
+| `mechanical-and-electrical-engineering` | library.ctr.utexas.edu | 1 |
 | `mechanical-and-electrical-engineering` | llis.nasa.gov | 1 |
 | `mechanical-and-electrical-engineering` | lni.wa.gov | 1 |
+| `mechanical-and-electrical-engineering` | machinerylubrication.com | 1 |
 | `mechanical-and-electrical-engineering` | myelectrical.com | 1 |
+| `mechanical-and-electrical-engineering` | nrcoe.inl.gov | 1 |
+| `mechanical-and-electrical-engineering` | o-ring.info | 1 |
 | `mechanical-and-electrical-engineering` | openaccess.marmara.edu.tr | 1 |
 | `mechanical-and-electrical-engineering` | orf.od.nih.gov | 1 |
 | `mechanical-and-electrical-engineering` | pages.nist.gov | 1 |
+| `mechanical-and-electrical-engineering` | physics.nist.gov | 1 |
 | `mechanical-and-electrical-engineering` | physics.wisc.edu | 1 |
 | `mechanical-and-electrical-engineering` | pmc.ncbi.nlm.nih.gov | 1 |
+| `mechanical-and-electrical-engineering` | powerquality.blog | 1 |
+| `mechanical-and-electrical-engineering` | prepomax.fs.um.si | 1 |
 | `mechanical-and-electrical-engineering` | product-help.se.com | 1 |
+| `mechanical-and-electrical-engineering` | psnet.ahrq.gov | 1 |
 | `mechanical-and-electrical-engineering` | purdue.edu | 1 |
 | `mechanical-and-electrical-engineering` | pure.mpg.de | 1 |
 | `mechanical-and-electrical-engineering` | research.fs.usda.gov | 1 |
+| `mechanical-and-electrical-engineering` | research.google.com | 1 |
+| `mechanical-and-electrical-engineering` | ris.utwente.nl | 1 |
+| `mechanical-and-electrical-engineering` | rti.rockwool.com | 1 |
 | `mechanical-and-electrical-engineering` | shell.com.qa | 1 |
+| `mechanical-and-electrical-engineering` | skm.com | 1 |
+| `mechanical-and-electrical-engineering` | solutions.covestro.com | 1 |
 | `mechanical-and-electrical-engineering` | strathprints.strath.ac.uk | 1 |
 | `mechanical-and-electrical-engineering` | training.bnl.gov | 1 |
 | `mechanical-and-electrical-engineering` | trc.nist.gov | 1 |
 | `mechanical-and-electrical-engineering` | twi-global.com | 1 |
+| `mechanical-and-electrical-engineering` | uakron.edu | 1 |
 | `mechanical-and-electrical-engineering` | www.aluminum.org | 1 |
 | `mechanical-and-electrical-engineering` | www.analog.com | 1 |
+| `mechanical-and-electrical-engineering` | www.applerubber.com | 1 |
+| `mechanical-and-electrical-engineering` | www.carexcanada.ca | 1 |
+| `mechanical-and-electrical-engineering` | www.cummins.com | 1 |
 | `mechanical-and-electrical-engineering` | www.dli.mn.gov | 1 |
+| `mechanical-and-electrical-engineering` | www.ehs.washington.edu | 1 |
+| `mechanical-and-electrical-engineering` | www.eriez.com | 1 |
+| `mechanical-and-electrical-engineering` | www.fda.gov | 1 |
+| `mechanical-and-electrical-engineering` | www.freecad.org | 1 |
 | `mechanical-and-electrical-engineering` | www.geartechnology.com | 1 |
+| `mechanical-and-electrical-engineering` | www.goudsmitmagnetics.com | 1 |
+| `mechanical-and-electrical-engineering` | www.havtil.no | 1 |
+| `mechanical-and-electrical-engineering` | www.health.mn.gov | 1 |
 | `mechanical-and-electrical-engineering` | www.hse.gov.uk | 1 |
 | `mechanical-and-electrical-engineering` | www.iata.org | 1 |
 | `mechanical-and-electrical-engineering` | www.imm.dtu.dk | 1 |
+| `mechanical-and-electrical-engineering` | www.itl.nist.gov | 1 |
 | `mechanical-and-electrical-engineering` | www.jstage.jst.go.jp | 1 |
+| `mechanical-and-electrical-engineering` | www.legislation.gov.uk | 1 |
+| `mechanical-and-electrical-engineering` | www.marcorubber.com | 1 |
 | `mechanical-and-electrical-engineering` | www.mdpi.com | 1 |
+| `mechanical-and-electrical-engineering` | www.mikeholt.com | 1 |
 | `mechanical-and-electrical-engineering` | www.mtf.stuba.sk | 1 |
 | `mechanical-and-electrical-engineering` | www.nationalboard.org | 1 |
+| `mechanical-and-electrical-engineering` | www.nhs.uk | 1 |
 | `mechanical-and-electrical-engineering` | www.ni.com | 1 |
 | `mechanical-and-electrical-engineering` | www.purdue.edu | 1 |
 | `mechanical-and-electrical-engineering` | www.rosscontrols.com | 1 |
 | `mechanical-and-electrical-engineering` | www.roton.com | 1 |
 | `mechanical-and-electrical-engineering` | www.se.com | 1 |
+| `mechanical-and-electrical-engineering` | www.skm.com | 1 |
 | `mechanical-and-electrical-engineering` | www.st.com | 1 |
 | `mechanical-and-electrical-engineering` | www.ul.com | 1 |
 | `mechanical-and-electrical-engineering` | www.vishay.com | 1 |
 | `mechanical-and-electrical-engineering` | www.we-online.com | 1 |
+| `mechanical-and-electrical-engineering` | www.weather.gov | 1 |
 | `mechanical-and-electrical-engineering` | www2.lbl.gov | 1 |
 | `operations` | learn.microsoft.com | 140 |
 | `operations` | www.law.cornell.edu | 19 |
@@ -1345,22 +1427,30 @@ again.
 | `optimization-and-scheduling` | www.salabim.org | 1 |
 | `optimization-and-scheduling` | www.schedulingbenchmarks.org | 1 |
 | `optimization-and-scheduling` | www.sciencedirect.com | 1 |
+| `research-and-decisions` | www.irs.gov | 7 |
 | `research-and-decisions` | arxiv.org | 5 |
 | `research-and-decisions` | www.itl.nist.gov | 5 |
 | `research-and-decisions` | eutils.ncbi.nlm.nih.gov | 4 |
-| `research-and-decisions` | www.ecfr.gov | 2 |
+| `research-and-decisions` | nvlpubs.nist.gov | 3 |
+| `research-and-decisions` | www.ecfr.gov | 3 |
+| `research-and-decisions` | support.microsoft.com | 2 |
 | `research-and-decisions` | aclanthology.org | 1 |
 | `research-and-decisions` | dlab.sauder.ubc.ca | 1 |
+| `research-and-decisions` | dml.cz | 1 |
 | `research-and-decisions` | exp-platform.com | 1 |
 | `research-and-decisions` | idl.iscram.org | 1 |
 | `research-and-decisions` | journals.plos.org | 1 |
 | `research-and-decisions` | journals.sagepub.com | 1 |
 | `research-and-decisions` | www.bipm.org | 1 |
 | `research-and-decisions` | www.cochrane.org | 1 |
+| `research-and-decisions` | www.congress.gov | 1 |
 | `research-and-decisions` | www.cos.io | 1 |
 | `research-and-decisions` | www.nasa.gov | 1 |
 | `research-and-decisions` | www.nist.gov | 1 |
 | `research-and-decisions` | www.sec.gov | 1 |
+| `research-and-decisions` | www.tax.ny.gov | 1 |
+| `research-and-decisions` | www.whitehouse.gov | 1 |
+| `research-and-decisions` | xlinux.nist.gov | 1 |
 | `security` | cheatsheetseries.owasp.org | 15 |
 | `security` | eur-lex.europa.eu | 12 |
 | `security` | raw.githubusercontent.com | 10 |

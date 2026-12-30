@@ -42,12 +42,13 @@ is simulation's, and people changing the order is overrides-and-slack's.
 | SPT | Shortest step here | Mean time in the shop, number of late jobs | Long jobs wait and wait: cap their age |
 | EDD | Earliest due date | The worst lateness on one machine | Once overloaded, it spreads lateness over everyone |
 | CR | Least (due − now) / work left | Watching jobs with work still ahead | Below 1 is late already; the ratio turns negative past due |
-| ATC | Highest `exp(−slack / (k × mean time)) / time` | Total lateness: due dates when quiet, short jobs when late | `k` and the wait allowance need tuning |
+| ATC | Highest `exp(−slack / (k × mean time)) / time` | Total tardiness: due dates when quiet, short jobs when late | `k` and the wait allowance need tuning |
 
 The formulas are as a published comparison of rules lists them (fact `disp-formulas`). On one
 machine with every job present, SPT gives the least mean completion time and EDD the least
-maximum lateness; we checked both against every order of 1,000 random six-job sets. For *total*
-lateness, neither is safe: EDD was best on 34% of those sets and SPT on 5%.
+maximum lateness; we checked both against every order of 1,000 random six-job sets. For total
+*tardiness*, where an early job counts as zero, neither is safe: EDD was best on 34% of those sets
+and SPT on 5%.
 
 ATC's `k` says how far ahead slack matters. For one machine it "usually lies between 1 and 3"
 (fact `disp-atc-k`). In a job shop, subtract from the slack the work *and the waiting* still to

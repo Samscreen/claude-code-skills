@@ -106,9 +106,10 @@ absorbs, A the sum of S × α.
     | 1.5 | 0.40 | 0.46 | 0.48 | 0.50 |
 
     At 1.5 s, turning up the talker can't get past 0.50 there. Getting closer can, and so can a
-    loudspeaker that aims at the people: worked out for a 200 m³ room, 0.71 at 1 m and 0.58 at 2.
-    For a public address or alarm system, use a meter and the current edition, IEC 60268-16:2020
-    (fact `roo-edition`). An emergency voice system needs its licensed designer.
+    loudspeaker that aims at the people: worked out for a 200 m³ room and a loudspeaker of modest
+    aim (Q near 4), about 0.7 at 1 m and 0.57 at 2. For a public address or alarm system, use a
+    meter and the current edition, IEC 60268-16:2020 (fact `roo-edition`). An emergency voice system
+    needs its licensed designer.
 
 | Room | Aim for | Whose figure |
 |---|---|---|
@@ -124,8 +125,8 @@ absorbs, A the sum of S × α.
 19. **Use a sine sweep, not a clap.** A single long logarithmic sweep is the preferred way (fact
     `roo-sweep`): it beats noise and puts the loudspeaker's distortion ahead of the response, where
     you can cut it off. Start quietly: 20 Hz at full level can wreck a small loudspeaker.
-20. **A window sets the lowest frequency you can trust.** A 5 ms gate removes the room and
-    everything below **200 Hz**.
+20. **A window sets the lowest frequency you can trust.** A 5 ms gate removes the room and blurs
+    everything below **200 Hz**, so believe nothing there, though the plot still shows a line.
 21. **A decay needs room to fall.** T20 needs about 35 dB between the start and the noise, T30 about
     45. Average six or more positions. If the early and late slopes differ, report both. Bangs and
     voices spoil a sweep or an STI reading, so pick a quiet hour and add the working noise by

@@ -25,12 +25,12 @@ module chooses plate grades, `welding-procedures` writes the hook strip's weld p
    stainless weaving wire A478 with its type. Write "SAE 1065 (UNS G10650)", not "AISI 1065".
    Ask what a proprietary wire is certified to. E2016 tolerances wire before weaving: check the
    coil or mill certificate, not the cloth.
-3. **State open area and weight as reference values.** Square mesh: 100 w²/(w + d)², opening
-   w, wire d; rectangular: 100 w₁w₂/((w₁ + d₁)(w₂ + d₂)); harp and wedge wire:
-   100 w/(w + d). Perforated plate, hole D on centers C: 90.69 (D/C)² for 60° staggered round,
-   78.54 (D/C)² straight-line round, 100 (S/C)² for square holes of side S. Carbon-steel cloth
-   weighs about 12.7 d²/(w + d) kg/m², sizes in mm. Example: a 1.000 in (25.4 mm) opening with
-   0.250 in (6.35 mm) wire gives 64 % and 16.1 kg/m² (3.3 lb/ft²):
+3. **State open area and weight as reference values.** Square mesh: 100 w²/(w + d)², opening w, wire
+   d; rectangular: 100 w₁w₂/((w₁ + d₁)(w₂ + d₂)); harp and wedge wire: 100 w/(w + d). Perforated
+   plate, hole D on centers C: 90.69 (D/C)² for 60° staggered round, 78.54 (D/C)² straight-line
+   round, 100 (S/C)² for square holes of side S. Carbon-steel cloth weighs about 12.7 d²/(w + d)
+   kg/m², sizes in mm; under 3 wires of opening, crimp adds up to 10%. Example: a 1.000 in (25.4 mm)
+   opening with 0.250 in (6.35 mm) wire gives 64 % and 16.1 kg/m² (3.3 lb/ft²):
 
    ```text
    WOVEN WIRE CLOTH PER ASTM E2016-22, 1.000 IN SQUARE OPENING (SPACE CLOTH)
@@ -147,7 +147,7 @@ Severity uses the standard's status words.
 
 - **The advice:** pair by position, measure per ton, fix end of life first.
 - **The reason:** wear varies along a deck and with feed, so an unpaired result measures the
-  feed. Days hide throughput; cost per ton counts change-outs and lost production.
+  feed. Days hide throughput.
 - **What others do, and why:** makers publish multiples without conditions; tons, points and
   statistics outweigh them.
 - **What it costs:** weeks of site visits, samples and calibrated gauges.
@@ -155,7 +155,7 @@ Severity uses the standard's status words.
 
 ## Facts
 
-Each named above by its ID. Checked 2026-12-07.
+Each named above by its ID.
 
 | ID | Fact | Source | Quote | Checked | Check by |
 |---|---|---|---|---|---|

@@ -1,0 +1,54 @@
+[
+  {
+    "query": "our granite has a higher LA than the limestone down the road, does that mean it's easier on liners",
+    "should_trigger": true
+  },
+  {
+    "query": "how do i get fineness modulus from this sieve report",
+    "should_trigger": true
+  },
+  {
+    "query": "whats the p80 of this product, i have percent passing for 7 sieves",
+    "should_trigger": true
+  },
+  {
+    "query": "customer says our 57s fail the half inch but our sample passed, who's right",
+    "should_trigger": true
+  },
+  {
+    "query": "how many bank yards is a 5000 yard stockpile of shot rock",
+    "should_trigger": true
+  },
+  {
+    "query": "how big a sample do i need for 1 1/2 inch stone",
+    "should_trigger": true
+  },
+  {
+    "query": "what's the silica limit at a quarry right now, i heard the new rule got paused",
+    "should_trigger": true
+  },
+  {
+    "query": "what does an abrasion index of 0.5 mean",
+    "should_trigger": true
+  },
+  {
+    "query": "which crusher should i buy for 600 mm shot granite",
+    "should_trigger": false,
+    "note": "`crushing`"
+  },
+  {
+    "query": "what size screen deck do i need for 300 tph at 3/4 inch",
+    "should_trigger": false,
+    "note": "`screening-and-sizing`"
+  },
+  {
+    "query": "the crushed stone keeps hanging up in the hopper",
+    "should_trigger": false,
+    "note": "`bulk-solids-handling`"
+  },
+  {
+    "query": "how fast will AR400 wear out in this chute compared with overlay",
+    "should_trigger": false,
+    "note": "`friction-and-wear`"
+  }
+]

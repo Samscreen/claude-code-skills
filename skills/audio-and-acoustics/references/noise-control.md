@@ -14,8 +14,8 @@ what a hearing program holds, and `engineering-materials` for rubber and foam th
 ### Find the path before buying anything
 
 1. **Source, then path, then receiver, in that order.** Slow it, balance it, soften the impact or
-   fix the air leak first. A fan's noise rises with about the fifth power of its speed: 20% slower
-   is 5 dB, 30% is 8.
+   fix the air leak first. A fan's noise, on the same duct, rises with about the fifth power of its
+   speed: 20% slower is 5 dB, 30% is 8.
 2. **Cut the loudest path, and only that one, until another takes over.** Of 80, 74 and 70 dBA at
    one ear, removing the 74 and 70 completely gains 1.3 dB. Taking 10 dB off the 80 gains 4.8.
 3. **Airborne or structure-borne? Test it.** Loosen a pipe clamp, or set the machine on a soft
@@ -80,7 +80,7 @@ what a hearing program holds, and `engineering-materials` for rubber and foam th
 16. **Don't soften the feet of a machine the maker wants anchored.** It may walk or tip.
 17. **Treating a shop's ceiling helps far away, not at the machine.** Only bounced sound changes
     (fact `noi-reverb`). Going from 50 to 200 m² of absorption gives 6 dB across the shop and 1.3 at
-    1 m.
+    1 m from a machine on the floor.
 
 ### Fans, ducts and rooms
 

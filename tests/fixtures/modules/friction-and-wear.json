@@ -1,0 +1,54 @@
+[
+  {
+    "query": "what coefficient of friction should i use for steel on steel, every table says something different",
+    "should_trigger": true
+  },
+  {
+    "query": "slide on my machine jerks and chatters when it moves slow, how do i stop it",
+    "should_trigger": true
+  },
+  {
+    "query": "stainless bolts seized up solid while tightening, why and how do i stop it",
+    "should_trigger": true
+  },
+  {
+    "query": "if i go from 400 to 500 brinell liners will they last 25 percent longer in quartz gravel",
+    "should_trigger": true
+  },
+  {
+    "query": "reddish brown powder around a bearing seat that never turns, what is it",
+    "should_trigger": true
+  },
+  {
+    "query": "lab says plate B loses 40% less in the rubber wheel test, can i promise that to a customer",
+    "should_trigger": true
+  },
+  {
+    "query": "we slowed the gearbox to a quarter speed with a vfd, do we need different oil",
+    "should_trigger": true
+  },
+  {
+    "query": "how do i run a fair test of two liner materials in the same chute",
+    "should_trigger": true
+  },
+  {
+    "query": "which hardfacing wire for a bucket lip that digs in rock",
+    "should_trigger": false,
+    "note": "`wear-surfacing`"
+  },
+  {
+    "query": "what L10 life will this bearing get at 1200 rpm and 5 kN",
+    "should_trigger": false,
+    "note": "`machine-design`"
+  },
+  {
+    "query": "difference between AR400 and AR500 plate for bending",
+    "should_trigger": false,
+    "note": "`structural-and-wear-plate`"
+  },
+  {
+    "query": "polyurethane or woven wire screen for wet sand",
+    "should_trigger": false,
+    "note": "`screen-media`"
+  }
+]

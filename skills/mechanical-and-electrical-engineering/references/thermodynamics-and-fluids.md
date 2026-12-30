@@ -40,9 +40,10 @@ already apply the first law. They're about the mistakes that get past people who
 9. **Fit a relief device before any pressure test,** water or gas: set at the lower of the test
    pressure plus 50 psi or 110% of it, and able to pass all the source can deliver (fact
    `tfl-relief`). A cylinder at 2,640 psig on a closed tank with none is a bomb. **Test with water,
-   not air, unless there's a written reason.** Air stores thousands of times the energy at the same
-   pressure. NASA's baseline is water (fact `tfl-hydro`), and a trapped air pocket makes a water
-   test as dangerous as an air one (fact `tfl-pocket`).
+   not air, unless there's a written reason.** At the same pressure, air stores about 8,000 times
+   the energy at 100 psig, and still about 500 times at 2,640. NASA's baseline is water (fact
+   `tfl-hydro`), and a trapped air pocket makes a water test as dangerous as an air one (fact
+   `tfl-pocket`).
 10. **If it must be gas, work out the energy first,** then clear the area by distance and barricade
     it. NASA's method takes the distance where the blast falls to 0.5 psi, enough to break windows
     (fact `tfl-distance`), in Appendix C of the same chapter. One national laboratory wants written

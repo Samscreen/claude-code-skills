@@ -100,7 +100,7 @@ pack can start a fire. Rules 23 to 26 say who should do what.
     500 kHz. A loop makes L·di/dt: 20 nH at 5 A in 10 ns is **10 V**. A wave on circuit board covers
     about 15 cm in 1 ns.
 21. **Edge time decides termination, not clock rate.** An 8 MHz clock with 1 ns edges needs it past
-    3 cm. A resistor at the driver brings it up to the line's impedance.
+    about 2.5 cm. A resistor at the driver brings it up to the line's impedance.
 22. **Current returns under its trace. Don't cut that path.** For most boards, one solid ground
     plane beats two joined at a point. Keep each decoupling capacitor's loop and the switching loop
     small. Isolation must span its gap everywhere: no trace, plane or screw across.

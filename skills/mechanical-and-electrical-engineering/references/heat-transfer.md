@@ -78,6 +78,7 @@ SIGMA = 5.670374e-8
 
 
 def rate(_, temp):
+    # 1.31 reads about 50% high at 900 °C. Harmless here: radiation is 90% of the loss.
     rise = temp[0] - T_AIR
     flux = 1.31 * max(rise, 0.0) ** (4 / 3) + EPS * SIGMA * (temp[0] ** 4 - T_AIR**4)
     return [-flux / (RHO * 600.0 * HALF)]  # constant c: replace with c(T) for steel

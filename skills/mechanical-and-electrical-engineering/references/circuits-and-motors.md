@@ -41,7 +41,9 @@ the place has adopted, and its inspector. Nothing here replaces either.
    line-to-neutral voltages move apart as one load changes, while line-to-line voltages hold.
    **Treat it as urgent:** it burns equipment and can put voltage on metal. Shut the panel off, then
    call the utility or an electrician.
-7. **Third harmonics add in the neutral.** 100 A in each phase makes 300 A there (fact `cam-third`).
+7. **Third harmonics add in the neutral.** 100 A *of third harmonic* in each phase makes 300 A there
+   (fact `cam-third`). By total current, the worst they can do is 1.73 times: 173 A from 100 A
+   phases.
 
 ### Drives
 

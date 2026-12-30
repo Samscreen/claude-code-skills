@@ -51,7 +51,8 @@ It builds on `statics-and-strength` (stress and stiffness), `heat-transfer` (coo
 
 11. **316L doesn't cure chloride stress cracking.** Low carbon stops sensitizing, which is attack
     along grain edges beside welds. Branched cracks across grains, under salt and warmth, are a
-    different fault, and 316L has cracked that way at 50 °C (fact `emt-chloride`). Cut stress or
+    different fault, and 316L has cracked that way at 50 °C (fact `emt-chloride`). 304 has at 26 to
+    32 °C in pool-hall air, so no temperature is safe (`chemistry-and-corrosion`). Cut stress or
     heat; duplex resists better.
 12. **Duplex has two forbidden ranges.** 700 to 1,000 °C forms brittle sigma phase in minutes, so
     never stress-relieve it: solution anneal and water quench (fact `emt-sigma`). From 300 to 525 °C
@@ -68,8 +69,9 @@ It builds on `statics-and-strength` (stress and stiffness), `heat-transfer` (coo
 
 16. **Ask at what temperature, for how long, and how wet.** Creep at a year may leave a third of the
     data-sheet modulus. Nylon 66 grows 0.6% at half humidity and 2.6% soaked (fact `emt-nylon`).
-17. **Leave plastic room to grow.** Unfilled, it expands 5 to 11 times as much as steel. Hold it at
-    one point and slot the rest. Carbon black or a stabilizer stops sunlight, not heat.
+17. **Leave plastic room to grow.** Unfilled, it expands 5 to 11 times as much as steel, and UHMW
+    polyethylene about 17 times. Hold it at one point and slot the rest. Carbon black or a
+    stabilizer stops sunlight, not heat or ozone.
 18. **Pick rubber by fluid first, then temperature.** Nitrile takes oil and hates ozone; EPDM is the
     reverse. The squeeze you design in relaxes away, so a warm seal leaks when it cools.
 19. **Ceramics have no one strength.** They break from the worst flaw, so big parts are weaker. Keep
@@ -81,8 +83,8 @@ It builds on `statics-and-strength` (stress and stiffness), `heat-transfer` (coo
     angles: toughness or rubber. Torn metal between two parts: a different pair, or grease. Pits:
     corrosion.
 21. **Against quartz, 500 HBW isn't a new regime.** Quartz is about 1,070 HV (fact `emt-quartz`),
-    2.5 times 400 HBW plate and 2.0 times 500. Both get cut. Softer rock, such as granite at 725 HV,
-    gains more. Run a trial.
+    2.5 times 400 HBW plate and 2.0 times 500. Both get cut. Rock with little quartz, such as clean
+    limestone, gains more. Granite holds quartz, so treat it as quartz. Run a trial.
 22. **In a galvanic pair, fear the small anode.** The baser metal loses, and a small one beside a
     big noble one goes fast (fact `emt-galvanic`). Coat the noble one, or both, never the anode
     alone.

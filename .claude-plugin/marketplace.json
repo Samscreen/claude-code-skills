@@ -10,7 +10,7 @@
       "source": "./skills",
       "strict": false,
       "description": "Repository setup and audit: the PROJECT-BOOTSTRAP-AND-AUDIT standard as a skill.",
-      "version": "0.1.101",
+      "version": "0.1.102",
       "author": {
         "name": "Samscreen"
       },
@@ -24,8 +24,8 @@
       "name": "engineering",
       "source": "./skills",
       "strict": false,
-      "description": "Engineering practice: writing, testing and securing code, the computer science and hardware under it, making it faster and lighter, laying out projects, SQL and databases, statistics, Git, pull requests, CI and releases, running systems and reading their logs, interfaces people use, how interfaces and charts look, business documents written from code, the people in a plan and its solver, agents that review each other, checking research, running experiments and making decisions, metal fabrication from drawing to finish and the shop around it (stock, quotes, safety and work instructions), machine schematics, controls and fault finding, the mechanical, electrical and electronic engineering behind them with its math, materials and machine parts, sound from noise and rooms to recording, and the house style for prose and Markdown.",
-      "version": "0.1.101",
+      "description": "Engineering practice: writing, testing and securing code, the computer science and hardware under it, making it faster and lighter, laying out projects, SQL and databases, statistics, Git, pull requests, CI and releases, running systems and reading their logs, interfaces people use, how interfaces and charts look, business documents written from code, the people in a plan and its solver, agents that review each other, checking research, running experiments and making decisions, metal fabrication from drawing to finish and the shop around it (stock, quotes, safety and work instructions), machine schematics, controls and fault finding, the mechanical, electrical and electronic engineering behind them with its math, materials and machine parts, crushing and screening, sound from noise and rooms to recording, and the house style for prose and Markdown.",
+      "version": "0.1.102",
       "author": {
         "name": "Samscreen"
       },
@@ -38,6 +38,7 @@
         "./business-apps",
         "./coding",
         "./computer-science",
+        "./crushing-and-screening",
         "./performance",
         "./data",
         "./git-workflows",
@@ -59,7 +60,7 @@
       "source": "./skills",
       "strict": false,
       "description": "Three skills for home use: running Windows games on Linux with Proton, Steam and handheld PCs; CDs, DVDs, Blu-rays and their drives; and the humanities put to use, with ethics, argument, sociology, history, German, music and triathlon.",
-      "version": "0.1.101",
+      "version": "0.1.102",
       "author": {
         "name": "Samscreen"
       },

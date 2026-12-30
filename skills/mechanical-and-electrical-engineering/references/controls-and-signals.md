@@ -111,7 +111,9 @@ assert abs(peak - 5.0) < 0.05
 - **A model fitted from closed-loop data** with no deliberate step. The noise goes round the loop
   and biases it.
 - **Zero padding "for resolution".** It draws a smoother curve through the same information.
-- **A ground rod to cure noise.** The rod is for safety and lightning.
+- **A ground rod to cure noise.** The rod is for lightning and for holding the system near earth. It
+  won't trip a breaker on a fault: the ground wire back to the source does. A plasma table is the
+  exception where its maker asks for a rod (`machine-upkeep`).
 
 ## Audit
 

@@ -151,7 +151,8 @@ It worked for this oil. Below the pour point nothing here applies.
 
 - Water: ρ about 1,000, cp about 4.2 kJ/kg·K, μ about 1 mPa·s. If your units fail that, stop.
 - Gas density: p·M/(R·T) by hand.
-- Metal: k ≈ 7.15 × 10⁻⁶ ÷ resistivity in Ω·m, near 20 °C, within about 10% for good conductors.
+- Metal: k ≈ 7.15 × 10⁻⁶ ÷ resistivity in Ω·m, near 20 °C, within about 10% for copper and iron; it
+  read up to 16% high for 6061-T6 and 22% low for tungsten.
 - E doesn't rise with strength. A "stiffer" high-strength steel is a mistake.
 
 ## Mistakes

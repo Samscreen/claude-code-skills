@@ -6,8 +6,39 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.102] - 2026-12-30
+
+### Added
+
+- `crushing-and-screening`, a new skill with five modules: `rock-and-particles`, `crushing`, `screening-and-sizing`,
+  `bulk-solids-handling` and `plant-flow-and-balance`. It covers what a mineral-processing graduate knows of rock tests, crushers,
+  screen sizing, conveyors, bins, dust and balancing a plant.
+- `mechanical-and-electrical-engineering`: seven modules. `chemistry-and-corrosion`, `polymers-and-rubber`, `friction-and-wear`,
+  `finite-elements`, `electromagnetism-and-power` and `reliability-and-risk` fill basics the earlier modules assumed.
+  `equations-and-theory` looks up an equation, theorem, model or rule of thumb behind any module, and says what it rests on, when it
+  holds, when it fails, who says so, and a worked example. Nearly 900 are filed, from Newton's and Ohm's laws up, found by plain
+  name.
+- `research-and-decisions`: `engineering-economics`, for payback, present value, rates of return and what a job really costs.
+- `manufacturing`: `work-methods-and-layout`, for standard times, changeovers, line balance, takt and layout.
+
 ### Fixed
 
+- **Safety.** `machine-safety`: lockout now names what gravity can move, such as a raised part, a loaded inclined conveyor or a hung
+  weight, and says a lock on the switch doesn't hold one. `machine-design`: nobody works under a load held only by a screw or a
+  brake. `fasteners-and-finishes`: pickling can use hydrofluoric acid, which needs its own first aid. `controls-and-signals`: a
+  ground rod doesn't trip a breaker.
+- **Sound.** `acoustics`: the ear's equal-loudness figure at low frequency is 89 dB, not 79. `room-acoustics`: the reach of direct
+  sound, and what a gated measurement can't remove. `noise-control`: two figures now say what they hold for.
+- **Electrical.** `circuits-and-motors`: a neutral reaches 1.73 times the phase current by total current, and 3 times only counting
+  the third harmonic. `electronics`: the length at which a trace becomes a transmission line.
+- **Mechanical.** `statics-and-strength`: buckling of a plate with one free edge. `dynamics-and-vibration`: a worked frequency.
+  `thermodynamics-and-fluids`: the energy in compressed air, by pressure. `reading-fluid-schematics`: equal pressure at both ends of a
+  cylinder has three causes. `systems-and-energy`, `property-data` and `heat-transfer`: limits stated on four figures.
+- **Materials.** `engineering-materials`: 304 stainless can crack near room temperature, polyethylene grows about 17 times as much as
+  steel, and granite holds quartz. `spring-wire`: 316 can crack in salt too. `screen-media`: a cloth's weight by crimp.
+- **Numbers.** `overrides-and-slack`: a third to half of jobs miss an average lead time. `dispatching-rules`: the test of six-job
+  sets counted total tardiness, where an early job counts as zero, not total lateness. `computer-hardware`: how many seeks a disk
+  makes a second. `machine-upkeep`: 77% to 92% is a share of kinds of item that show no wear-out age, not of failures.
 - `manufacturing`: `screen-media` no longer says every side-tension screen is ordered over the outside of its hooks and every
   end-tension one over the inside. Makers differ, so the size says which, and the maker is asked.
 

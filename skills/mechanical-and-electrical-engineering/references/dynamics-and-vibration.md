@@ -35,8 +35,8 @@ of motion.
 
 ### Vibrating screens and feeders
 
-8. **G from full stroke S in inches: S × N² / 70,418,** N in rpm. In millimeters, divide by
-   1,788,617.
+8. **G from full stroke S in inches: S × N² / 70,414,** N in rpm. In millimeters, divide by
+   1,788,518.
 9. **Throw depends on the motion square to the deck.** Coefficient = amplitude × ω² × sin(angle to
    the deck) / (g × cos(deck slope)). Under 1 the material never leaves the deck (fact `dyv-throw`).
    At about 3.3 a particle flies for a whole turn (fact `dyv-double`), so beyond it, it misses

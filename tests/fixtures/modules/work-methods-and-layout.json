@@ -1,0 +1,54 @@
+[
+  {
+    "query": "how many times do i need to time this job to get a decent standard",
+    "should_trigger": true
+  },
+  {
+    "query": "can one guy run three machines if each one runs 11 minutes and takes 4 to load",
+    "should_trigger": true
+  },
+  {
+    "query": "how wide does a forklift aisle have to be by law",
+    "should_trigger": true
+  },
+  {
+    "query": "we make 40 a day and each one takes 3 hours, how many stations",
+    "should_trigger": true
+  },
+  {
+    "query": "first unit took 20 hours, what will 40 take on an 85% curve",
+    "should_trigger": true
+  },
+  {
+    "query": "our OEE is 62%, is that bad?",
+    "should_trigger": true
+  },
+  {
+    "query": "it takes 90 minutes to change over the punch, how do we cut that",
+    "should_trigger": true
+  },
+  {
+    "query": "can we start timing people if the shop is union",
+    "should_trigger": true
+  },
+  {
+    "query": "operators keep a notebook beside the machine, find out what its for before we get rid of it",
+    "should_trigger": false,
+    "note": "`studying-work`"
+  },
+  {
+    "query": "write up the steps for running this machine so a new hire can do it",
+    "should_trigger": false,
+    "note": "`work-instructions`"
+  },
+  {
+    "query": "which job should i run next, shortest or earliest due",
+    "should_trigger": false,
+    "note": "`dispatching-rules`"
+  },
+  {
+    "query": "model the paint line in simpy and tell me if a second oven helps",
+    "should_trigger": false,
+    "note": "`simulation`"
+  }
+]

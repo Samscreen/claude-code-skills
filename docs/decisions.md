@@ -6,6 +6,31 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-29: the missing basics, a crushing and screening skill, and equations with sources
+
+- **Asked, by the owner (2026-12-29):** "fill in missing basic stuff"; "everything you find or discover, if i ask, you should be able
+  to field an equation, theorem, theory, something, and source it"; "industry standards and rules should be fine, but if i dig deep,
+  they should also hold trueth"; and that overlap between subjects be kept in mind, asking before adding more.
+- **Thirteen modules, from a gap report.** We compared the skills with the published outlines of the licensing exams for engineers and
+  with degree programs in mineral processing. Homes considered: eight of the thirteen fit skills already here. The five on rock and
+  bulk material didn't: `manufacturing` makes the screen and doesn't run the plant, so they're a new skill, `crushing-and-screening`.
+- **The listing budget goes from 24 skills to 25.** At 5,973 characters the listing fits Claude Code's 8,000 for a 200,000-token model.
+- **Every equation says what it rests on:** derived, tested, a standard's choice, or habit. An empirical rule can ship if it says
+  so, and says where it stops. One entry holds each idea, with the modules that use it, so nothing is filed twice.
+- **Checking shipped rules against their own equations found faults,** and they're fixed here; the changelog lists them. Most came
+  from a figure copied from a later author, or a limit left off.
+- **A second look at 90 equations picked at random** found 2 wrong and 33 with a small fault, such as a symbol left undefined.
+  The same faults were then looked for in every entry and fixed.
+- **OpenStax isn't quoted.** Its pages bar AI tools from taking in its books without written permission, so the drafts that leaned
+  on it now cite other open sources. ASTM and ISO text is treated the same way.
+- **Independent reviews recomputed the figures and opened the sources** of all thirteen modules. The findings are fixed.
+- **Ten questions put to fresh sessions,** one each: eight opened a right skill. Two, on bleach mixed with drain cleaner and on a
+  drive's rated hours, were answered well without one.
+- **Left out, and said so:** civil and soils, mining methods and blasting, flotation, chemical process design, and heating and cooling
+  of buildings.
+- **Reused under another license:** none.
+- **Released as 0.1.102.**
+
 ## 2026-12-29: an audio and acoustics skill, built on the engineering modules
 
 - **Asked, by the owner (2026-12-29):** "i want you to add a few more things to your masters degree level of expertise: audio

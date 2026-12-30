@@ -26,7 +26,7 @@ right formula give a wrong answer.
 | Simple beam | Length over 20 × depth (fact `sas-beam`) | Under 10: add shear |
 | Euler column | Critical stress at most half of yield (fact `sas-euler`): KL/r over 126 for 36 ksi steel, 107 for 50 | Shorter: use Johnson |
 | Shell in compression | With a knockdown factor, 0.68 at r/t = 50, 0.58 at 100, 0.47 at 200 | Ever used without one: real shells failed at a tenth of theory (fact `sas-shell`) |
-| Flat plate, buckling factor 4 | Long, all four edges held | One edge free: the factor drops to about 0.46 |
+| Flat plate, buckling factor 4 | Long, all four edges hinged | One edge free: about 0.43 for steel. Books that print 0.46 used a Poisson ratio of 0.25 |
 | Hoop stress pr/t | r/t of 10 or more, on the mean radius | Ends, nozzles, thick walls |
 | Von Mises | First yield in a ductile metal | Fatigue, buckling, brittle metal |
 

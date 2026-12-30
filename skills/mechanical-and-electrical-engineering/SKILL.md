@@ -1,6 +1,6 @@
 ---
 name: mechanical-and-electrical-engineering
-description: "Mechanical and electrical engineering: machine prints, faults, PLCs, motors, electronics, strength, machine parts, fatigue, materials, heat, fluids, controls, and the math. Read it before such a calculation, design or repair, or a question on one."
+description: "Mechanical and electrical engineering: prints, faults, PLCs, motors, strength, machine parts, wear, materials, corrosion, heat, fluids, power, controls, math, and the equation or theory behind any rule. Read it before such work or a question on it."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-29"
@@ -43,8 +43,9 @@ fits before answering.
 
 Open the earlier module too when a request leans on it.
 
-- **Units and checking:** `engineering-calculations`, before any sum someone will rely on, and
-  `property-data` for a material's or a fluid's numbers.
+- **Units and checking:** `engineering-calculations`, before any sum someone will rely on,
+  `equations-and-theory` for the equation behind it and its source, and `property-data` for a
+  material's or a fluid's numbers.
 - **Math:** `applied-mathematics`, then `differential-equations` and `numerical-methods`.
 - **Parts:** `statics-and-strength` and `dynamics-and-vibration`, then `machine-design`,
   `engineering-materials` and `fatigue-and-fracture`.
@@ -66,6 +67,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`tracing-a-machine-fault`](references/tracing-a-machine-fault.md) | Why a machine won't start or drops out: who may test, proving a circuit and a drive dead, where to put the meter, a motor that hums or trips, splitting a circuit in half, open or short, stray voltages, tripped breakers, and marking up a print |
 | [`applied-mathematics`](references/applied-mathematics.md) | Angles between plates, valleys and rotations, flat patterns, vector and multivariable calculus, matrices, curve and circle fits, optimizing and integrating, and a math library that reports success with a wrong answer |
 | [`differential-equations`](references/differential-equations.md) | Ordinary and partial differential equations by hand or code: choosing a solver, stiffness, tolerances, impacts and events, boundary-value problems, stability limits, grid convergence, and proving your own code |
+| [`equations-and-theory`](references/equations-and-theory.md) | Which equation, theorem, law or theory an answer rests on, what each symbol means, when it holds and fails, who says so, whether a rule of thumb is true, and filing a new one; a lookup across every field here |
 | [`engineering-calculations`](references/engineering-calculations.md) | Making a calculation others can rely on: units, pound-force and pound-mass, significant digits, uncertainty, safety factors, independent checks, what to record, when a licensed engineer must sign, and AI tools doing engineering |
 | [`statics-and-strength`](references/statics-and-strength.md) | Will it hold: reactions, frames, slings, beams, columns and shells that buckle, combined stress, bolt preload, weld fatigue, and whether a finite-element stress can be believed |
 | [`dynamics-and-vibration`](references/dynamics-and-vibration.md) | Things that move or shake: linkages, cams, gears and inertia, natural frequency, mounts and springs, vibrating screens, G and stroke, coasting through resonance, balancing a fan, and measuring vibration |
@@ -80,6 +82,12 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`machine-design`](references/machine-design.md) | Sizing, choosing or fixing shafts, rolling and plain bearings, gears, belts, chains, couplings, seals, brakes, springs and power screws; bearing fits and clearance, grease amount and interval, minimum load, vibrating duty, alignment, press fits, tolerance stack-ups, reading a maker's catalog |
 | [`fatigue-and-fracture`](references/fatigue-and-fracture.md) | Why a part cracked or snapped, and how long a crack has: stress-life, strain-life, notches, rainflow and damage sums, multiaxial loads, corrosion fatigue, toughness, crack growth and inspection intervals, cold brittle steel, Charpy, hydrogen cracking, creep, reading a fracture surface, keeping the evidence |
 | [`engineering-materials`](references/engineering-materials.md) | Picking a metal, plastic, rubber, ceramic or coating, or why one failed: phase diagrams, hardenability, tempering ranges, stainless, duplex, aluminum and welding, cast iron, brass, creep, moisture, wear against corrosion, galvanic pairs, hardness conversion, typical and minimum values, certificates, printed parts |
+| [`friction-and-wear`](references/friction-and-wear.md) | Why something sticks, squeals, seizes or wears out: friction coefficients, stick-slip, abrasion, galling, erosion, fretting, Archard's wear equation, what a wear test can promise, a fair wear trial, oil film and viscosity at speed, grease mixing, coatings, and reading a worn surface |
+| [`chemistry-and-corrosion`](references/chemistry-and-corrosion.md) | Moles, ppm, pH, limiting amounts, reaction heat and runaway, data sheets, chemicals never to mix; corrosion rates, pits, mixed metals, stainless cracking, insulated pipe, concrete, soil, zinc life, coatings, pickling, cathodic protection, cooling and boiler water |
+| [`polymers-and-rubber`](references/polymers-and-rubber.md) | Plastics, rubber, cast urethane and adhesives: glass transition, creep, Shore hardness, pad stiffness and shape factor, polyester or polyether, hydrolysis, NCO ratios, chemical charts, bonding to steel, seal and shelf life, UV, unknown plastics, hot melt burns, isocyanates |
+| [`finite-elements`](references/finite-elements.md) | Finite-element simulation, FEA: element choice, locking and hourglassing, restraints, loads, bonded contact, bolts and welds in a model, mesh convergence, averaging, buckling, modes, heat stress, checking a result or someone's report, CAD simulation, CalculiX, PrePoMax, FreeCAD, code_aster |
+| [`electromagnetism-and-power`](references/electromagnetism-and-power.md) | Fields and power supply: Gauss, Ampere, Faraday, skin effect, a wire as an antenna; per unit, transformers, inrush, harmonics, generators, power factor, voltage drop, breaker coordination, arc flash, grounding and bonding, ground rods, lightning, surge, electrical noise, lifting magnets |
+| [`reliability-and-risk`](references/reliability-and-risk.md) | How often equipment fails and what to do about it: MTBF, bathtub curve, series, parallel and backup units, common cause, availability, planned or condition-based replacement, how many spares, FMEA and action priority, fault trees, bow-ties, risk matrices, root cause without blame, and PL and SIL in outline |
 
 ## When something here is wrong
 

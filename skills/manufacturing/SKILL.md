@@ -74,6 +74,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`stock-and-material-planning`](references/stock-and-material-planning.md) | Trusting plate and hardware counts: cycle counting, tolerances, units, which remnants to keep, buying for steady or uneven demand, labels, and a script that checks a stock export |
 | [`quoting-and-selling`](references/quoting-and-selling.md) | Pricing a custom job by quantity, margin or markup, what a quote says, whose terms win, steel tariffs in and out, export control, sales tax certificates, freight class, damage claims, tie-down |
 | [`buying-machines`](references/buying-machines.md) | Buying a new or used shop machine: what the order says, power and fault current, floor and air, acceptance tests, holding back payment |
+| [`work-methods-and-layout`](references/work-methods-and-layout.md) | How long work should take and how to arrange it: time study, rating and allowances, work sampling, TMU, standard time, learning curves, takt and line balance, bottlenecks, Little's law, one worker on several machines, changeovers, cells, aisles and layout, OEE, critical path, float, earned value, and unions and time studies |
 
 ## When something here is wrong
 
