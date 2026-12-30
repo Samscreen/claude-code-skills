@@ -1,0 +1,62 @@
+[
+  {
+    "query": "whats the difference between takt time and cycle time",
+    "should_trigger": true
+  },
+  {
+    "query": "is OEE the same as utilization",
+    "should_trigger": true
+  },
+  {
+    "query": "what does TEEP mean and how is it different from OEE",
+    "should_trigger": true
+  },
+  {
+    "query": "MTBF vs MTTF vs MTTR, which one do I use",
+    "should_trigger": true
+  },
+  {
+    "query": "our vendor says 95 percent availability, inherent or operational?",
+    "should_trigger": true
+  },
+  {
+    "query": "what counts as planned downtime and what doesn't",
+    "should_trigger": true
+  },
+  {
+    "query": "whats the difference between standard time and normal time",
+    "should_trigger": true
+  },
+  {
+    "query": "is arc on time the same as machine utilization",
+    "should_trigger": true
+  },
+  {
+    "query": "preventive vs predictive vs condition based maintenance, whats the difference",
+    "should_trigger": true
+  },
+  {
+    "query": "two reports show different uptime for the same machine, why",
+    "should_trigger": true
+  },
+  {
+    "query": "how do I log downtime reasons and work out OEE on our saw",
+    "should_trigger": false,
+    "note": "`uptime-and-downtime`"
+  },
+  {
+    "query": "how many cycles do I need to time with a stopwatch",
+    "should_trigger": false,
+    "note": "`time-study`"
+  },
+  {
+    "query": "what should we grease on the plasma table and how often",
+    "should_trigger": false,
+    "note": "`machine-upkeep`"
+  },
+  {
+    "query": "what does kaizen mean next to kaikaku",
+    "should_trigger": false,
+    "note": "`lean-and-quality-acronyms`"
+  }
+]

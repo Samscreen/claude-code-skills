@@ -24,7 +24,7 @@ freshness run and the release workflow both run it.
 | `engineering` | 0.1.103 | Apache-2.0 | `coding` | reviewed 2026-12-28 |
 | `engineering` | 0.1.103 | Apache-2.0 | `computer-science` | reviewed 2026-12-29 |
 | `engineering` | 0.1.103 | Apache-2.0 | `crushing-and-screening` | reviewed 2026-12-29 |
-| `engineering` | 0.1.103 | Apache-2.0 | `process-improvement` | reviewed 2026-12-29 |
+| `engineering` | 0.1.103 | Apache-2.0 | `process-improvement` | reviewed 2026-12-30 |
 | `engineering` | 0.1.103 | Apache-2.0 | `math-and-science-basics` | reviewed 2026-12-30 |
 | `engineering` | 0.1.103 | Apache-2.0 | `hands-on-trades` | reviewed 2026-12-30 |
 | `engineering` | 0.1.103 | Apache-2.0 | `performance` | reviewed 2026-12-28 |
@@ -49,8 +49,8 @@ freshness run and the release workflow both run it.
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 753 |
-| JSON | 341 |
+| Markdown | 755 |
+| JSON | 343 |
 | Python | 84 |
 | YAML | 26 |
 | Shell | 4 |
@@ -680,19 +680,28 @@ again.
 | `crushing-and-screening` | www.nist.gov | 1 |
 | `crushing-and-screening` | www.wsdot.wa.gov | 1 |
 | `process-improvement` | www.ecfr.gov | 11 |
+| `process-improvement` | en.wikipedia.org | 5 |
 | `process-improvement` | openalex.org | 5 |
 | `process-improvement` | ocw.mit.edu | 4 |
 | `process-improvement` | www.itl.nist.gov | 4 |
 | `process-improvement` | documents1.worldbank.org | 3 |
 | `process-improvement` | www.epa.gov | 3 |
+| `process-improvement` | www.twi-global.com | 3 |
 | `process-improvement` | escholarship.org | 2 |
 | `process-improvement` | research.chalmers.se | 2 |
+| `process-improvement` | sebokwiki.org | 2 |
+| `process-improvement` | www.allaboutlean.com | 2 |
+| `process-improvement` | www.millerwelds.com | 2 |
+| `process-improvement` | analyse-it.com | 1 |
 | `process-improvement` | digitalcommons.odu.edu | 1 |
+| `process-improvement` | docs.machinemetrics.com | 1 |
 | `process-improvement` | docs.oracle.com | 1 |
 | `process-improvement` | dol.ny.gov | 1 |
 | `process-improvement` | dspace.mit.edu | 1 |
+| `process-improvement` | eng.libretexts.org | 1 |
 | `process-improvement` | extapps.ksc.nasa.gov | 1 |
 | `process-improvement` | faculty.washington.edu | 1 |
+| `process-improvement` | global.toyota | 1 |
 | `process-improvement` | ieomsociety.org | 1 |
 | `process-improvement` | iise.org | 1 |
 | `process-improvement` | isixsigma.com | 1 |
@@ -709,13 +718,15 @@ again.
 | `process-improvement` | www.dir.ca.gov | 1 |
 | `process-improvement` | www.emerson.com | 1 |
 | `process-improvement` | www.govinfo.gov | 1 |
+| `process-improvement` | www.hilti.co.za | 1 |
+| `process-improvement` | www.iise.org | 1 |
 | `process-improvement` | www.industryweek.com | 1 |
 | `process-improvement` | www.ipr.northwestern.edu | 1 |
 | `process-improvement` | www.isixsigma.com | 1 |
 | `process-improvement` | www.jiem.org | 1 |
-| `process-improvement` | www.millerwelds.com | 1 |
+| `process-improvement` | www.nexteer.com | 1 |
+| `process-improvement` | www.oee.com | 1 |
 | `process-improvement` | www.osti.gov | 1 |
-| `process-improvement` | www.twi-global.com | 1 |
 | `math-and-science-basics` | tutorial.math.lamar.edu | 15 |
 | `math-and-science-basics` | hyperphysics.gsu.edu | 11 |
 | `math-and-science-basics` | textbooks.math.gatech.edu | 4 |

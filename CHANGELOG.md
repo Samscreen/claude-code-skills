@@ -8,6 +8,9 @@ Notable changes to this repository. The format follows
 
 ### Added
 
+- 508 lean, Six Sigma, time study, uptime and maintenance terms in the glossary `manufacturing-terms` looks up, which now has fourteen domains and
+  3,761 entries, and two modules in `process-improvement` that set names people mix up side by side: `time-and-uptime-terms` (takt and cycle time,
+  OEE, OOE and TEEP, the kinds of availability, MTBF and MTTR) and `lean-and-quality-acronyms` (PDCA, DMAIC and 8D, Cp to Ppk, DPMO and PPM).
 - A skill, `hands-on-trades`, for the person doing the work and the lead showing them, from a first day. Nine modules: `safe-work-by-task`,
   `rigging-and-moving-loads`, `forklifts-ladders-and-machine-moves`, `measuring-and-layout-by-hand`, `reading-shop-prints`,
   `torch-saw-shear-and-grinder`, `welding-by-hand`, `fitting-and-assembly` and `machining-at-the-machine`. Each gives the steps in the order the
@@ -16,14 +19,20 @@ Notable changes to this repository. The format follows
   strain gauges, and finding cracks by dye, magnetic particle, ultrasonic, X-ray and eddy current.
 - `product-design-and-process-choice`, in `mechanical-and-electrical-engineering`: a customer's words into requirements, picking a
   concept, design reviews, and cast, forged, molded, machined or printed by quantity, with what each process can and can't work in.
-
 - `trusses-frames-and-structures`, `stress-and-deflection` and `platforms-racks-and-lifting-frames`, in
   `mechanical-and-electrical-engineering`: what carries the load, what stops it falling sideways, beams that roll over, the stress inside
   a part, and the built things a rule governs, such as storage platforms, racks, rails, anchors and lifting beams. Each says when a
   licensed engineer must sign.
 
+### Changed
+
+- `manufacturing` and `hands-on-trades` say which of them answers what: planning and choosing in the first, doing it by hand in the second.
+- 45 older entries in the glossary, on quality, scheduling and machine use, say how the term differs from the one it's mistaken for.
+
 ### Fixed
 
+- `house-style`'s Vale rules leave just-in-time, just-in-case and one product's name alone; the bare words are still caught.
+- The glossary: 18 entries cite open pages in place of two sites that can't be read by machine, and two say no open source was found.
 - `fatigue-and-fracture`: the NASA inspection standard is edition C, which replaced B in 2023, and its smallest crack is what fluorescent
   particles find on flat test pieces, so a rough weld hides bigger ones.
 - `tracing-a-machine-fault`: four of its facts have open sources now, in place of a meter maker's site whose terms bar automated reading. Two

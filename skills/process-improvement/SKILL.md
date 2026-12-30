@@ -3,7 +3,7 @@ name: process-improvement
 description: "Improving how work is done: lean, 5S, Six Sigma, kaizen, value stream maps, kanban, changeovers, control charts, Cpk, time studies, OEE, uptime and downtime. Read it before advising on any or writing a procedure for one, and for a question on one."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-29"
+  reviewed: "2026-12-30"
 ---
 
 # Process improvement
@@ -12,7 +12,8 @@ metadata:
 
 How to see where work waits, fails or stops, choose a tool that fits, and measure whether it helped.
 It covers what each program and acronym means, what it's good for, and what a procedure on it must
-say. A term's plain meaning is in `manufacturing-terms`, in `manufacturing`.
+say. A single term's entry is in `manufacturing-terms`, in `manufacturing`; names that get mixed up
+are set side by side here.
 
 ## What applies to every module
 
@@ -61,6 +62,8 @@ first, and what's usually needed with it: open those the request needs, not all 
 | [`six-sigma-and-variation`](references/six-sigma-and-variation.md) | DMAIC, 8D, five whys, Pareto, control charts, Cp and Cpk, gauge studies, the 1.5 sigma shift, rolled yield, the cost of poor quality, short runs, and what a company procedure on any of these must contain |
 | [`time-study`](references/time-study.md) | How long work takes and finding out: a time study with a phone or a watch, how many cycles, rating and allowances, times by part size, cleaning job record times, predetermined times, writing a time study or standard-time procedure, and US law on piece rates and quotas |
 | [`uptime-and-downtime`](references/uptime-and-downtime.md) | How much of the time a machine makes good parts and what stops it: OEE, TEEP, availability and utilization, downtime reason codes and log sheets, arc-on and spindle time, MTBF and MTTR in use, what an hour down costs, and writing a procedure for logging downtime or reporting OEE |
+| [`time-and-uptime-terms`](references/time-and-uptime-terms.md) | Telling apart names for time and machine use: takt, cycle and lead time; OEE, OOE and TEEP; utilization, efficiency and availability; MTBF, MTTF and MTTR; kinds of downtime; arc-on and wrench time; normal, standard and ideal time; kinds of maintenance |
+| [`lean-and-quality-acronyms`](references/lean-and-quality-acronyms.md) | Telling apart lean, Six Sigma and quality names: PDCA, DMAIC and 8D; kaizen and kaikaku; kanban, CONWIP, POLCA and drum-buffer-rope; waste words; Cp, Cpk, Pp, Ppk and Cmk; yield, DPMO and PPM; FMEA and root cause tools; KPIs, targets and goals |
 
 ## When something here is wrong
 

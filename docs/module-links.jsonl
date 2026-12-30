@@ -718,6 +718,12 @@
 {"from": "leaked-data", "to": "people-leaving", "weight": 1, "why": "a leaver's key that is in a repository"}
 {"from": "leaked-data", "to": "privacy-and-compliance", "weight": 1, "why": "personal data that reached a commit"}
 {"from": "leaked-data", "to": "supply-chain-security", "weight": 1, "why": "a publishing key that leaked"}
+{"from": "lean-and-quality-acronyms", "to": "improvement-programs", "weight": 3, "why": "which program fits, and why they fail"}
+{"from": "lean-and-quality-acronyms", "to": "six-sigma-and-variation", "weight": 2, "why": "doing the capability study or the project"}
+{"from": "lean-and-quality-acronyms", "to": "workplace-and-flow-tools", "weight": 2, "why": "how each floor tool is set up and sized"}
+{"from": "lean-and-quality-acronyms", "to": "manufacturing-terms", "weight": 1, "why": "the full entry for one term"}
+{"from": "lean-and-quality-acronyms", "to": "shop-quality", "weight": 1, "why": "FMEA, PPAP and root cause on real parts"}
+{"from": "lean-and-quality-acronyms", "to": "value-stream-mapping", "weight": 1, "why": "which map to draw"}
 {"from": "legacy-languages", "to": "legacy-modernization", "weight": 2, "why": "what old code does, and how to move off it"}
 {"from": "legacy-languages", "to": "powershell-scripts", "weight": 1, "why": "VBScript and batch files moved to PowerShell"}
 {"from": "legacy-languages", "to": "python-versions", "weight": 1, "why": "code still on Python 2"}
@@ -1206,6 +1212,11 @@
 {"from": "thermodynamics-and-fluids", "to": "fluid-mechanics", "weight": 2, "why": "pipe, pump and air-line trouble worked through"}
 {"from": "thermodynamics-and-fluids", "to": "property-data", "weight": 2, "why": "density, viscosity and vapor pressure of the real fluid"}
 {"from": "thermodynamics-and-fluids", "to": "machine-safety", "weight": 1, "why": "stored air and pressure tests"}
+{"from": "time-and-uptime-terms", "to": "uptime-and-downtime", "weight": 3, "why": "logging the stops and working the numbers out"}
+{"from": "time-and-uptime-terms", "to": "time-study", "weight": 2, "why": "the readings every time here starts from"}
+{"from": "time-and-uptime-terms", "to": "lean-and-quality-acronyms", "weight": 1, "why": "the program and quality names"}
+{"from": "time-and-uptime-terms", "to": "machine-upkeep", "weight": 1, "why": "choosing and doing the maintenance"}
+{"from": "time-and-uptime-terms", "to": "manufacturing-terms", "weight": 1, "why": "the full entry for one term"}
 {"from": "time-study", "to": "engineering-calculations", "weight": 1, "why": "rounding and uncertainty in a timed average"}
 {"from": "time-study", "to": "human-factors", "weight": 1, "why": "what a step is for before timing it away"}
 {"from": "time-study", "to": "probability-and-statistics", "weight": 1, "why": "how many cycles give a steady average"}

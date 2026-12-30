@@ -158,6 +158,18 @@ def test_the_filler_rule_catches_the_words_rule_3_names():
         assert re.fullmatch(token, word, re.IGNORECASE), (word, token)
 
 
+def test_a_real_name_that_holds_a_flagged_word_is_left_alone():
+    """Just-in-time is a method and analyse-it a product; the bare words are still caught."""
+    [filler] = [token for token in rule("Filler")["tokens"] if token.startswith("just")]
+    [spelling] = [word for word in rule("Spelling")["swap"] if word.startswith("analyse(")]
+    for pattern, name, bare in (
+        (filler, "just-in-time", "just a moment"),
+        (spelling, "analyse-it", "analyse it"),
+    ):
+        assert re.search(rf"\b{pattern}\b", bare, re.IGNORECASE)
+        assert not re.search(rf"\b{pattern}\b", name, re.IGNORECASE)
+
+
 def test_the_spelling_rule_never_flags_its_own_answer():
     spelling = rule("Spelling")
     swap = spelling["swap"]

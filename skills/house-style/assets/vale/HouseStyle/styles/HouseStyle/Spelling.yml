@@ -10,7 +10,7 @@ swap:
   acknowledgements: acknowledgments
   ageing: aging
   amongst: among
-  analyse: analyze
+  analyse(?!-it): analyze
   analysed: analyzed
   analysing: analyzing
   artefact: artifact

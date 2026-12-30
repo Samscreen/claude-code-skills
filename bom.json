@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:5ddda24e-d804-5eba-b3ad-33cb2ada91c2",
+  "serialNumber": "urn:uuid:c0ed5604-be6d-56bb-89c0-b5ba3e8b2e82",
   "version": 1,
   "metadata": {
     "tools": {
@@ -33,11 +33,11 @@
       "properties": [
         {
           "name": "claude-code-skills:language",
-          "value": "Markdown: 753 file(s)"
+          "value": "Markdown: 755 file(s)"
         },
         {
           "name": "claude-code-skills:language",
-          "value": "JSON: 341 file(s)"
+          "value": "JSON: 343 file(s)"
         },
         {
           "name": "claude-code-skills:language",
@@ -2671,7 +2671,7 @@
           "type": "data",
           "bom-ref": "skill:process-improvement",
           "name": "process-improvement",
-          "description": "reviewed 2026-12-29",
+          "description": "reviewed 2026-12-30",
           "licenses": [
             {
               "expression": "Apache-2.0"
@@ -2681,6 +2681,10 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "www.ecfr.gov: 11 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "en.wikipedia.org: 5 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -2704,6 +2708,10 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "www.twi-global.com: 3 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "escholarship.org: 2 fact(s)"
             },
             {
@@ -2712,7 +2720,27 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "sebokwiki.org: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.allaboutlean.com: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.millerwelds.com: 2 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "analyse-it.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "digitalcommons.odu.edu: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "docs.machinemetrics.com: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -2728,11 +2756,19 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "eng.libretexts.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "extapps.ksc.nasa.gov: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
               "value": "faculty.washington.edu: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "global.toyota: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -2800,6 +2836,14 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "www.hilti.co.za: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.iise.org: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "www.industryweek.com: 1 fact(s)"
             },
             {
@@ -2816,15 +2860,15 @@
             },
             {
               "name": "claude-code-skills:fact-source",
-              "value": "www.millerwelds.com: 1 fact(s)"
+              "value": "www.nexteer.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
+              "value": "www.oee.com: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
               "value": "www.osti.gov: 1 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "www.twi-global.com: 1 fact(s)"
             }
           ]
         },

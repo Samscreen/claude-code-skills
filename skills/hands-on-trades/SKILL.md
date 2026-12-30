@@ -1,6 +1,6 @@
 ---
 name: hands-on-trades
-description: "Shop work by hand, from a first day: safe work, slings and lifts, tapes and micrometers, reading a print, torch, saw, grinder, welding, bolting up, mills and lathes. Read it before showing or telling someone how to do any, and for a question on one."
+description: "How to do shop work by hand, from a first day: safe work, slings, forklifts, micrometers, reading a print, torch, saw, grinder, welding, bolting up, running a mill or lathe, or freeing one after a crash. Read it before showing or telling anyone how."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-30"

@@ -1,6 +1,6 @@
 ---
 name: manufacturing
-description: "Metal fabrication: plate, sheet, wire, tool steel, plastics; drawings, DXF, cutting, bending, machining, welding, bolts, quality; stock, quotes, tariffs, work instructions, OSHA, cranes, machines. Read it before such work, and for any question on it."
+description: "Metal fabrication: plate, wire, tool steel, plastics; drawings, DXF, cutting, bending, machining, welding, bolts, quality; stock, quotes, tariffs, work instructions, OSHA, buying and guarding machines. Read it before planning such work or a question."
 license: Apache-2.0
 metadata:
   reviewed: "2026-12-29"
@@ -18,10 +18,11 @@ cutting, punching, forming, rolling and welding them, bolting and coating what's
 it from wear, checking it, and the screen media made from wire and plate. It also covers the
 machines themselves, buying them, starting them safely and keeping them running, and running the
 shop around them: stock, quotes and shipping, safety and its records, and instructions people
-follow, in an office too. `business-apps`
-takes the code that automates SOLIDWORKS, Excel and Epicor; `data` takes the databases behind them.
-A company's own words for these terms belong in its own repository, as a map onto this glossary's
-IDs.
+follow, in an office too. `business-apps` takes the code that automates SOLIDWORKS, Excel and
+Epicor; `data` takes the databases behind them. `hands-on-trades` takes the steps at the machine or
+bench: someone asking how to lift, drive, measure, cut, weld, bolt or free something, now, with
+their own hands. Open it first for those. A company's own words for these terms belong in its own
+repository, as a map onto this glossary's IDs.
 
 ## What applies to every module
 
