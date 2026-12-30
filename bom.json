@@ -2,7 +2,7 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:c0ed5604-be6d-56bb-89c0-b5ba3e8b2e82",
+  "serialNumber": "urn:uuid:eafef3df-a7e5-5a56-b15a-3ce98341a6ff",
   "version": 1,
   "metadata": {
     "tools": {
@@ -18,7 +18,7 @@
       "type": "application",
       "bom-ref": "claude-code-skills",
       "name": "claude-code-skills",
-      "version": "0.1.103",
+      "version": "0.1.104",
       "licenses": [
         {
           "expression": "Apache-2.0"
@@ -466,9 +466,9 @@
     },
     {
       "type": "application",
-      "bom-ref": "plugin:engineering@0.1.103",
+      "bom-ref": "plugin:engineering@0.1.104",
       "name": "engineering",
-      "version": "0.1.103",
+      "version": "0.1.104",
       "description": "A Claude Code plugin from this repository's catalog.",
       "licenses": [
         {
@@ -4255,7 +4255,7 @@
           "type": "data",
           "bom-ref": "skill:manufacturing",
           "name": "manufacturing",
-          "description": "reviewed 2026-12-29",
+          "description": "reviewed 2026-12-30",
           "licenses": [
             {
               "expression": "Apache-2.0"
@@ -4680,6 +4680,10 @@
             },
             {
               "name": "claude-code-skills:fact-source",
+              "value": "kta.com: 1 fact(s)"
+            },
+            {
+              "name": "claude-code-skills:fact-source",
               "value": "library.ctr.utexas.edu: 1 fact(s)"
             },
             {
@@ -4905,10 +4909,6 @@
             {
               "name": "claude-code-skills:fact-source",
               "value": "www.goengineer.com: 1 fact(s)"
-            },
-            {
-              "name": "claude-code-skills:fact-source",
-              "value": "www.graco.com: 1 fact(s)"
             },
             {
               "name": "claude-code-skills:fact-source",
@@ -7744,9 +7744,9 @@
     },
     {
       "type": "application",
-      "bom-ref": "plugin:personal@0.1.103",
+      "bom-ref": "plugin:personal@0.1.104",
       "name": "personal",
-      "version": "0.1.103",
+      "version": "0.1.104",
       "description": "A Claude Code plugin from this repository's catalog.",
       "licenses": [
         {
@@ -8197,9 +8197,9 @@
     },
     {
       "type": "application",
-      "bom-ref": "plugin:standards@0.1.103",
+      "bom-ref": "plugin:standards@0.1.104",
       "name": "standards",
-      "version": "0.1.103",
+      "version": "0.1.104",
       "description": "A Claude Code plugin from this repository's catalog.",
       "licenses": [
         {
@@ -8465,9 +8465,9 @@
         "pkg:golang/github.com/vale-cli/vale/v3/cmd/vale@v3.33.1",
         "pkg:golang/github.com/zricethezav/gitleaks/v8@v8.30.1",
         "pkg:npm/%40anthropic-ai/claude-code@2.1.353",
-        "plugin:engineering@0.1.103",
-        "plugin:personal@0.1.103",
-        "plugin:standards@0.1.103",
+        "plugin:engineering@0.1.104",
+        "plugin:personal@0.1.104",
+        "plugin:standards@0.1.104",
         "project:skillcheck@0.0.0",
         "tool:GitHub-hosted runner@ubuntu-latest",
         "tool:Go@1.27",

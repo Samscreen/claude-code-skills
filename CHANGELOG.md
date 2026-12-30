@@ -6,6 +6,8 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.1.104] - 2026-12-30
+
 ### Added
 
 - 508 lean, Six Sigma, time study, uptime and maintenance terms in the glossary `manufacturing-terms` looks up, which now has fourteen domains and
@@ -31,6 +33,8 @@ Notable changes to this repository. The format follows
 
 ### Fixed
 
+- `fasteners-and-finishes`: it no longer says a near-white blast is cleaner than Sa 2½. Sa 2½ gives no figure for stain, and no open source
+  supported the one we gave.
 - `house-style`'s Vale rules leave just-in-time, just-in-case and one product's name alone; the bare words are still caught.
 - The glossary: 18 entries cite open pages in place of two sites that can't be read by machine, and two say no open source was found.
 - `fatigue-and-fracture`: the NASA inspection standard is edition C, which replaced B in 2023, and its smallest crack is what fluorescent

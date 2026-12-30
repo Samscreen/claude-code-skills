@@ -6,6 +6,35 @@ From 2026-11-16, a release is one line in the entry of the change it ships, not 
 own. Entries before 2026-10-16, and the release-only entries since, are on the `archive` branch;
 the last section lists each that still stands or is cited.
 
+## 2026-12-30: hands-on trades, structures, and names that get mixed up
+
+- **Asked, by the owner (2026-12-30):** "keep going on engineering and application issues, include the 5s and lean stuff"; and "do a deep
+  dive into wht we have and are missing, and start at the bottom".
+- **A map came first.** 114 things people in a fabrication shop have to know, from a first day to a specialist engineer, were checked
+  against the skills. The engineer's rows were 72% covered and a new hire's 41%, so the work starts with the new hire.
+- **One new skill, `hands-on-trades`, with nine modules.** Homes considered: `manufacturing`, whose router is full and which speaks to
+  whoever plans the job; `math-and-science-basics`, which holds the sums behind a reading; and `shop-safety-program`, which holds the
+  program and its forms, not the steps at the machine.
+- **The listing budget goes from 27 skills to 28.** At about 6,700 characters the listing fits Claude Code's 8,000.
+- **Seven more modules.** `precision-measurement-and-flaw-detection` in `manufacturing`; `product-design-and-process-choice`,
+  `trusses-frames-and-structures`, `stress-and-deflection` and `platforms-racks-and-lifting-frames` in
+  `mechanical-and-electrical-engineering`; `time-and-uptime-terms` and `lean-and-quality-acronyms` in `process-improvement`. Homes considered
+  for the last two: `manufacturing-terms`, which looks one term up, and the modules that do the work, which are full.
+- **Two independent reviews of every hands-on and structures module, not one.** On the first three, safe work, rigging and forklifts, the
+  first review found 24 faults that could hurt someone, and the second still found 13, some of them brought in by the fixes. The usual kinds:
+  a warning after the step where it bites, a check that a wrong part passes, and words that can be read as the dangerous thing. Every one
+  is fixed.
+- **Reviewers were asked to walk each job as a tired beginner,** once in full and once on the bold words alone. That found more than checking
+  figures did.
+- **The glossary's 508 new terms were sampled by a fresh reviewer:** of 80 drawn at random, one misled and seven had a small fault. The first
+  two samples, of earlier drafts, had 25% and 15% faults.
+- **Twenty questions put to fresh sessions,** one each. The first twelve sent two on doing a job, topping up a truck battery and freeing a
+  crashed mill, to `manufacturing`, so both descriptions now say who plans and who does. Asked again, both opened the right skill.
+- **No rigger, welder, machinist, engineer or safety professional has read these modules.** Each says so, and says who must sign.
+- **Left out, and said so:** the ironworker, and state and Canadian safety rules.
+- **Reused under another license:** none.
+- **Released as 0.1.104.**
+
 ## 2026-12-30: lean, basic math and science, and links between modules
 
 - **Asked, by the owner (2026-12-29 and 30):** to know "lean, sigma, 5s, etc" and use it "when i am making procedures"; to build

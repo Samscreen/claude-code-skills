@@ -64,9 +64,9 @@ The `spring-wire` module holds hydrogen in wire; `plate-and-sheet-forming` and
     hardware: A153. Repair: A780, area agreed first.
 17. **Tell the galvanizer in writing if you'll paint or powder coat,** so they skip the
     quench. The coater then profiles and, for powder, outgasses (fact `fin-duplex`).
-18. **On bare steel, name the blast grade and the paint maker's profile.** SP 10 is cleaner than
-    its near match, Sa 2½ (fact `fin-blast`). Break sharp edges; take oxide off oxygen-laser
-    edges, or paint chips (fact `fin-laser-oxide`). Under sliding rock, use a liner.
+18. **On bare steel, name the blast grade and the paint maker's profile.** SP 10 allows 5 % stain;
+    its near match, Sa 2½, gives no figure (fact `fin-blast`). Break sharp edges; take oxide off
+    oxygen-laser edges, or paint chips (fact `fin-laser-oxide`). Under sliding rock, use a liner.
 19. **Pickle weld tint; passivation isn't enough.** The acid often holds hydrofluoric acid: trained
     crew only, calcium gluconate gel at hand, and any splash is an emergency, even if painless.
     Passivation (A967) cleans off iron; the layer under the tint, short of chromium, must go too
@@ -146,7 +146,7 @@ Vendors' figures are labeled.
 | `fin-a123` | A123/A123M-24 plate minimums: 65 µm from 1/16 in, 75 µm from 1/8 in, 100 µm from 5/8 in | [AGA](https://galvanizeit.org/knowledgebase/article/astm-a123-a123m) | "there are no maximum coating thickness requirements" | 2026-12-26 | 2027-12-26 |
 | `fin-f2329` | F2329/F2329M-15(2023) is current for spun hot-dip fasteners | [ASTM](https://store.astm.org/f2329_f2329m-15r23.html) | "applicable to fasteners that are centrifuged" | 2026-12-26 | 2027-12-26 |
 | `fin-duplex` | Preparing zinc for paint (D6386) or powder (D7803) is the coater's job | [AGA](https://galvanizeit.org/knowledgebase/article/hdg-industry-specification-updates) | "shall be the responsibility of the applicator" | 2026-12-26 | 2027-12-26 |
-| `fin-blast` | Vendor: stain allowed is 5 % at SP 10, about 15 % at Sa 2½ | [Graco](https://www.graco.com/gb/en/contractor/solutions/articles/surface-prep-standards-explained-sspc-nace-iso-8501.html) | "The two versions were not equal" | 2026-12-26 | 2027-12-26 |
+| `fin-blast` | Vendor: stain to 5 % at SP 10, no figure at Sa 2½ | [KTA](https://kta.com/differences-between-coating-inspection-standards/) | "does not quantify the amount of staining" | 2026-12-30 | 2027-12-30 |
 | `fin-laser-oxide` | Trade press: oxygen-cut edges shed powder; blast, or cut with nitrogen | [Products Finishing](https://www.pfonline.com/articles/pretreating-laser-cut-parts) | "The laser cut edge leaves an oxide area that causes adhesion problems" | 2026-12-26 | 2027-12-26 |
 | `fin-tint` | Remove tint and the chromium-poor layer beneath | [TWI](https://www.twi-global.com/technical-knowledge/faqs/faq-how-do-i-remove-heat-tint-formed-during-welding-or-improper-heat-treatment-of-stainless-steels) | "the best corrosion resistance is achieved by acid pickling" | 2026-12-26 | 2027-12-26 |
 | `fin-area-ratio` | Keep zinc area 10 times the nobler metal's or more | [AGA](https://galvanizeit.org/design-and-fabrication/design-considerations/dissimilar-metals-in-contact) | "anode-to-cathode surface ratio of at least 10:1" | 2026-12-26 | 2027-12-26 |

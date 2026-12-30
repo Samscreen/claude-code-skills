@@ -25,7 +25,16 @@ on any repository's path.
 
 ## Where things stand
 
-As of 2026-12-29, all 28 skills have shipped, and three kinds of work are left.
+As of 2026-12-30, all 28 skills have shipped, and four kinds of work are left.
+
+**Shop work from the bottom up, being built now.** These need no research prompt: each is written
+from open sources and read twice by independent reviewers. In order:
+`press-brake-setup-and-tube-bending`, `receiving-packing-and-shipping`,
+`painting-and-powder-coating`, `casting-molding-and-machining-plastics` and
+`making-wire-and-springs` in `hands-on-trades`; `maintenance-craft` and
+`sensors-drives-and-start-up` in `mechanical-and-electrical-engineering`; then service of screens
+and crushers, CAD modeling for fabrication, planning material and capacity, planning maintenance,
+and audits and complaints. Money and taxes come after those.
 
 **6 new modules, and additions to 8 shipped ones.** Each waits for the owner to run its research
 prompt. A session then checks each claim at its source and builds the module. In the order

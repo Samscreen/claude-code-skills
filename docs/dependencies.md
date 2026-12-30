@@ -1,6 +1,6 @@
 # Dependency map
 
-What `claude-code-skills` 0.1.103 is built from, runs on and relies on: the
+What `claude-code-skills` 0.1.104 is built from, runs on and relies on: the
 plugins it ships, the languages it's written in, its runtimes and tools, every package
 at its exact version, the GitHub Actions it pins, the services it uses, and the sources
 its skills' facts cite.
@@ -16,34 +16,34 @@ freshness run and the release workflow both run it.
 
 | Plugin | Version | License | Skill | What it carries |
 |---|---|---|---|---|
-| `standards` | 0.1.103 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.53.1 |
-| `engineering` | 0.1.103 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-29 |
-| `engineering` | 0.1.103 | Apache-2.0 | `architecture` | reviewed 2026-12-28 |
-| `engineering` | 0.1.103 | Apache-2.0 | `audio-and-acoustics` | reviewed 2026-12-29 |
-| `engineering` | 0.1.103 | Apache-2.0 | `business-apps` | reviewed 2026-12-28 |
-| `engineering` | 0.1.103 | Apache-2.0 | `coding` | reviewed 2026-12-28 |
-| `engineering` | 0.1.103 | Apache-2.0 | `computer-science` | reviewed 2026-12-29 |
-| `engineering` | 0.1.103 | Apache-2.0 | `crushing-and-screening` | reviewed 2026-12-29 |
-| `engineering` | 0.1.103 | Apache-2.0 | `process-improvement` | reviewed 2026-12-30 |
-| `engineering` | 0.1.103 | Apache-2.0 | `math-and-science-basics` | reviewed 2026-12-30 |
-| `engineering` | 0.1.103 | Apache-2.0 | `hands-on-trades` | reviewed 2026-12-30 |
-| `engineering` | 0.1.103 | Apache-2.0 | `performance` | reviewed 2026-12-28 |
-| `engineering` | 0.1.103 | Apache-2.0 | `data` | reviewed 2026-12-30 |
-| `engineering` | 0.1.103 | Apache-2.0 | `git-workflows` | reviewed 2026-12-28 |
-| `engineering` | 0.1.103 | Apache-2.0 | `house-style` | reviewed 2026-12-29 |
-| `engineering` | 0.1.103 | Apache-2.0 | `human-factors` | reviewed 2026-12-28 |
-| `engineering` | 0.1.103 | Apache-2.0 | `manufacturing` | reviewed 2026-12-29 |
-| `engineering` | 0.1.103 | Apache-2.0 | `mechanical-and-electrical-engineering` | reviewed 2026-12-30 |
-| `engineering` | 0.1.103 | Apache-2.0 | `operations` | reviewed 2026-12-28 |
-| `engineering` | 0.1.103 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-28 |
-| `engineering` | 0.1.103 | Apache-2.0 | `research-and-decisions` | reviewed 2026-12-29 |
-| `engineering` | 0.1.103 | Apache-2.0 | `security` | reviewed 2026-12-28 |
-| `engineering` | 0.1.103 | Apache-2.0 | `testing` | reviewed 2026-12-28 |
-| `engineering` | 0.1.103 | Apache-2.0 | `user-experience` | reviewed 2026-12-28 |
-| `engineering` | 0.1.103 | Apache-2.0 | `visual-design` | reviewed 2026-12-28 |
-| `personal` | 0.1.103 | Apache-2.0 | `humanities` | reviewed 2026-12-29 |
-| `personal` | 0.1.103 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
-| `personal` | 0.1.103 | Apache-2.0 | `optical-discs` | reviewed 2026-12-28 |
+| `standards` | 0.1.104 | CC0-1.0 | `project-bootstrap-and-audit` | standard v0.53.1 |
+| `engineering` | 0.1.104 | Apache-2.0 | `agent-engineering` | reviewed 2026-12-29 |
+| `engineering` | 0.1.104 | Apache-2.0 | `architecture` | reviewed 2026-12-28 |
+| `engineering` | 0.1.104 | Apache-2.0 | `audio-and-acoustics` | reviewed 2026-12-29 |
+| `engineering` | 0.1.104 | Apache-2.0 | `business-apps` | reviewed 2026-12-28 |
+| `engineering` | 0.1.104 | Apache-2.0 | `coding` | reviewed 2026-12-28 |
+| `engineering` | 0.1.104 | Apache-2.0 | `computer-science` | reviewed 2026-12-29 |
+| `engineering` | 0.1.104 | Apache-2.0 | `crushing-and-screening` | reviewed 2026-12-29 |
+| `engineering` | 0.1.104 | Apache-2.0 | `process-improvement` | reviewed 2026-12-30 |
+| `engineering` | 0.1.104 | Apache-2.0 | `math-and-science-basics` | reviewed 2026-12-30 |
+| `engineering` | 0.1.104 | Apache-2.0 | `hands-on-trades` | reviewed 2026-12-30 |
+| `engineering` | 0.1.104 | Apache-2.0 | `performance` | reviewed 2026-12-28 |
+| `engineering` | 0.1.104 | Apache-2.0 | `data` | reviewed 2026-12-30 |
+| `engineering` | 0.1.104 | Apache-2.0 | `git-workflows` | reviewed 2026-12-28 |
+| `engineering` | 0.1.104 | Apache-2.0 | `house-style` | reviewed 2026-12-29 |
+| `engineering` | 0.1.104 | Apache-2.0 | `human-factors` | reviewed 2026-12-28 |
+| `engineering` | 0.1.104 | Apache-2.0 | `manufacturing` | reviewed 2026-12-30 |
+| `engineering` | 0.1.104 | Apache-2.0 | `mechanical-and-electrical-engineering` | reviewed 2026-12-30 |
+| `engineering` | 0.1.104 | Apache-2.0 | `operations` | reviewed 2026-12-28 |
+| `engineering` | 0.1.104 | Apache-2.0 | `optimization-and-scheduling` | reviewed 2026-12-28 |
+| `engineering` | 0.1.104 | Apache-2.0 | `research-and-decisions` | reviewed 2026-12-29 |
+| `engineering` | 0.1.104 | Apache-2.0 | `security` | reviewed 2026-12-28 |
+| `engineering` | 0.1.104 | Apache-2.0 | `testing` | reviewed 2026-12-28 |
+| `engineering` | 0.1.104 | Apache-2.0 | `user-experience` | reviewed 2026-12-28 |
+| `engineering` | 0.1.104 | Apache-2.0 | `visual-design` | reviewed 2026-12-28 |
+| `personal` | 0.1.104 | Apache-2.0 | `humanities` | reviewed 2026-12-29 |
+| `personal` | 0.1.104 | Apache-2.0 | `linux-gaming` | reviewed 2026-12-03 |
+| `personal` | 0.1.104 | Apache-2.0 | `optical-discs` | reviewed 2026-12-28 |
 
 ## Languages
 
@@ -1153,6 +1153,7 @@ again.
 | `manufacturing` | ideas.repec.org | 1 |
 | `manufacturing` | indfast.org | 1 |
 | `manufacturing` | knowledge.bsigroup.com | 1 |
+| `manufacturing` | kta.com | 1 |
 | `manufacturing` | library.ctr.utexas.edu | 1 |
 | `manufacturing` | media.defense.gov | 1 |
 | `manufacturing` | mgsrl.com | 1 |
@@ -1210,7 +1211,6 @@ again.
 | `manufacturing` | www.fhwa.dot.gov | 1 |
 | `manufacturing` | www.geon.com | 1 |
 | `manufacturing` | www.goengineer.com | 1 |
-| `manufacturing` | www.graco.com | 1 |
 | `manufacturing` | www.groupe-tma.com | 1 |
 | `manufacturing` | www.haascnc.com | 1 |
 | `manufacturing` | www.haverboecker.com | 1 |

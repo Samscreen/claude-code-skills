@@ -3,7 +3,7 @@ name: manufacturing
 description: "Metal fabrication: plate, wire, tool steel, plastics; drawings, DXF, cutting, bending, machining, welding, bolts, quality; stock, quotes, tariffs, work instructions, OSHA, buying and guarding machines. Read it before planning such work or a question."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-29"
+  reviewed: "2026-12-30"
 ---
 
 # Manufacturing
