@@ -1,0 +1,54 @@
+[
+  {
+    "query": "how do i tram the head on the bridgeport",
+    "should_trigger": true
+  },
+  {
+    "query": "4 foot bar of 1 inch sticking out the back of the lathe, what rpm is ok",
+    "should_trigger": true
+  },
+  {
+    "query": "what drill for a 1/4-20 form tap",
+    "should_trigger": true
+  },
+  {
+    "query": "bore is 3 thou big, which way do i move the wear offset",
+    "should_trigger": true
+  },
+  {
+    "query": "end mill is singing and leaving ripples",
+    "should_trigger": true
+  },
+  {
+    "query": "what does G43 H5 do and why did it dive",
+    "should_trigger": true
+  },
+  {
+    "query": "first time running a new program, how do i prove it out without crashing",
+    "should_trigger": true
+  },
+  {
+    "query": "we hit the vise with the face mill, what do i check before running parts",
+    "should_trigger": true
+  },
+  {
+    "query": "what sfm and chip load for 304 with a half inch carbide end mill",
+    "should_trigger": false,
+    "note": "`everyday-process-settings`"
+  },
+  {
+    "query": "can you drill and tap AR500",
+    "should_trigger": false,
+    "note": "`plate-cutting-and-machining`"
+  },
+  {
+    "query": "does our lathe need a chuck guard by law",
+    "should_trigger": false,
+    "note": "`machine-safety`"
+  },
+  {
+    "query": "my caliper and mic disagree by 4 thou",
+    "should_trigger": false,
+    "note": "`measuring-and-layout-by-hand`"
+  }
+]

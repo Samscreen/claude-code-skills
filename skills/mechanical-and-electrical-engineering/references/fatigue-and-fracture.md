@@ -51,8 +51,9 @@ It builds on `statics-and-strength`, which holds stress and the weld fatigue cat
     thickness of 2.5 × (toughness ÷ yield)². If it's under that, the result is a value for that
     thickness only.
 14. **None found: start from what inspection can miss. One found: its size plus sizing error.** NASA
-    counts a size as found only at 90% probability with 95% confidence (fact `fft-pod`): for
-    magnetic particle work on thicker parts, a surface crack such as 0.97 mm deep and 9.6 mm long.
+    counts a size as found only at 90% probability with 95% confidence (fact `fft-pod`): for wet
+    fluorescent magnetic particle work on thicker parts, a surface crack such as 0.97 mm deep and
+    9.6 mm long. That's flat, etched test pieces, so expect to miss bigger ones on a rough weld.
 15. **Inspect at half the growth time or less,** counted from that missed size, and divide by a
     factor for scatter, commonly 2 or 3.
 16. **One overload can hide the danger.** It may stop a crack for a while (fact `fft-slow`), so
@@ -185,7 +186,7 @@ for small, m, hours in ((5.21e-13, 3, 5.23), (8.41e-14, 3.08, 19.2)):
 | `fft-iiw` | Weld limit falls to half out of phase | [Ng and others, 2024](https://eprints.whiterose.ac.uk/211424/3/Fatigue%20Fract%20Eng%20Mat%20Struct%20-%202024%20-%20Ng%20-%20Multiaxial%20fatigue%20assessment%20of%20welded%20joints%20%20A%20review%20of%20Eurocode%203%20and.pdf) | "is 1 for in-phase fatigue loading and 0.5 for out-of-phase fatigue loading" | 2026-12-29 | 2027-12-29 |
 | `fft-net` | Tough steel fails by net-section yield | [FHWA-HIF-18-047](https://www.fhwa.dot.gov/bridge/steel/pubs/hif18047.pdf) | "from a brittle fracture mode to a ductile tension fracture mode on the net section" | 2026-12-29 | 2028-12-29 |
 | `fft-thin` | Thin samples overstate toughness | [MIT, fracture notes](https://web.mit.edu/course/3/3.11/www/modules/frac.pdf) | "using too thin a specimen in measuring toughness will yield an unrealistically optimistic value" | 2026-12-29 | 2028-12-29 |
-| `fft-pod` | What "reliably detected" means | [NASA-STD-5009B](https://standards.nasa.gov/sites/default/files/standards/NASA/B/0/nasa-std-5009b.pdf) | "it can be detected with 90% POD with 95% confidence" | 2026-12-29 | 2027-12-29 |
+| `fft-pod` | What "reliably detected" means | [NASA-STD-5009C](https://standards.nasa.gov/sites/default/files/standards/NASA/C/0/2023-08-03-NASA-STD-5009C-Approved.pdf) | "can be detected with at least 90% POD with 95% confidence" | 2026-12-30 | 2027-12-30 |
 | `fft-slow` | An overload can stall a crack | [Damage Tolerant Design Handbook](https://afgrow.net/applications/DTDHandbook/sections/page5_2_1_0.aspx) | "the crack virtually stopped growing during many cycles" | 2026-12-29 | 2028-12-29 |
 | `fft-shift` | Shift in °F is 215 less 1.5 × yield in ksi | [FHWA-HIF-16-002, vol. 1](https://rosap.ntl.bts.gov/view/dot/42712/dot_42712_DS1.pdf) | "calculate a temperature shift between the static and impact transition curves" | 2026-12-29 | 2028-12-29 |
 | `fft-bridge` | Bridge Charpy tests run warmer than service | [FHWA-HIF-16-002, vol. 1](https://rosap.ntl.bts.gov/view/dot/42712/dot_42712_DS1.pdf) | "CVN test temperatures that are higher than the actual service temperatures in bridges" | 2026-12-29 | 2028-12-29 |

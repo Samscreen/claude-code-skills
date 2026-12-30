@@ -1,9 +1,9 @@
 ---
 name: manufacturing
-description: "Metal fabrication: plate, sheet, wire, tool steel, plastics; drawings, DXF, cutting, bending, machining, welding, bolts, quality; stock, quotes, tariffs, work instructions, OSHA, cranes, machines. Read it before such work, and for any question on it."
+description: "Metal fabrication: plate, wire, tool steel, plastics; drawings, DXF, cutting, bending, machining, welding, bolts, quality; stock, quotes, tariffs, work instructions, OSHA, buying and guarding machines. Read it before planning such work or a question."
 license: Apache-2.0
 metadata:
-  reviewed: "2026-12-29"
+  reviewed: "2026-12-30"
 ---
 
 # Manufacturing
@@ -18,10 +18,11 @@ cutting, punching, forming, rolling and welding them, bolting and coating what's
 it from wear, checking it, and the screen media made from wire and plate. It also covers the
 machines themselves, buying them, starting them safely and keeping them running, and running the
 shop around them: stock, quotes and shipping, safety and its records, and instructions people
-follow, in an office too. `business-apps`
-takes the code that automates SOLIDWORKS, Excel and Epicor; `data` takes the databases behind them.
-A company's own words for these terms belong in its own repository, as a map onto this glossary's
-IDs.
+follow, in an office too. `business-apps` takes the code that automates SOLIDWORKS, Excel and
+Epicor; `data` takes the databases behind them. `hands-on-trades` takes the steps at the machine or
+bench: someone asking how to lift, drive, measure, cut, weld, bolt or free something, now, with
+their own hands. Open it first for those. A company's own words for these terms belong in its own
+repository, as a map onto this glossary's IDs.
 
 ## What applies to every module
 
@@ -78,6 +79,7 @@ first, and what's usually needed with it: open those the request needs, not all 
 | [`quoting-and-selling`](references/quoting-and-selling.md) | Pricing a custom job by quantity, margin or markup, what a quote says, whose terms win, steel tariffs in and out, export control, sales tax certificates, freight class, damage claims, tie-down |
 | [`buying-machines`](references/buying-machines.md) | Buying a new or used shop machine: what the order says, power and fault current, floor and air, acceptance tests, holding back payment |
 | [`work-methods-and-layout`](references/work-methods-and-layout.md) | How to arrange work, and what a standard time is made of: rating and allowances, work sampling, TMU, learning curves, takt and line balance, bottlenecks, Little's law, one worker on several machines, cells, aisles and layout, critical path, float, earned value, and the law on changing standards with a union |
+| [`precision-measurement-and-flaw-detection`](references/precision-measurement-and-flaw-detection.md) | A part that passes here and fails at the customer, heat and error budgets, a hole pattern that won't line up, plate thickness and flatness, CMMs, strain gauges, and finding cracks: dye, magnetic particle, ultrasonic, X-ray, eddy current, who may do it |
 
 ## When something here is wrong
 

@@ -1,0 +1,54 @@
+[
+  {
+    "query": "Can I cut this web out of the roof truss to get a duct through? The program says it carries zero",
+    "should_trigger": true
+  },
+  {
+    "query": "My welded machine stand wobbles sideways when the motor starts, do I need thicker legs?",
+    "should_trigger": true
+  },
+  {
+    "query": "How long can an I-beam run with nothing bracing its top flange before it rolls sideways?",
+    "should_trigger": true
+  },
+  {
+    "query": "The skid has three supports and the middle one is a quarter inch low, how does that change the reactions?",
+    "should_trigger": true
+  },
+  {
+    "query": "We want to weld a bracket halfway up a building column, what does that do to the column?",
+    "should_trigger": true
+  },
+  {
+    "query": "Find the force in each member of this roof truss",
+    "should_trigger": true
+  },
+  {
+    "query": "The stand carries 20,000 lb and leans a bit when bumped, does the weight make the lean worse?",
+    "should_trigger": true
+  },
+  {
+    "query": "We're standing two bays of steel tomorrow, what bracing has to be in before the crane lets go?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is a 3/8 bolt strong enough for this clamp joint?",
+    "should_trigger": false,
+    "note": "`statics-and-strength`"
+  },
+  {
+    "query": "Which element type should I use to model this tubular frame?",
+    "should_trigger": false,
+    "note": "`finite-elements`"
+  },
+  {
+    "query": "The frame shakes badly at one motor speed only",
+    "should_trigger": false,
+    "note": "`dynamics-and-vibration`"
+  },
+  {
+    "query": "How tall must the rail on our mezzanine be, and how strong?",
+    "should_trigger": false,
+    "note": "`platforms-racks-and-lifting-frames`"
+  }
+]

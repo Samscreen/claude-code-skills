@@ -1,0 +1,54 @@
+[
+  {
+    "query": "Can I drill a 3/4 hole in a truck frame rail, and is the web or the flange better?",
+    "should_trigger": true
+  },
+  {
+    "query": "My strain gauge on the tank says 68 MPa but the hoop stress formula says 80, which is wrong?",
+    "should_trigger": true
+  },
+  {
+    "query": "Sheet metal door panel oil cans every afternoon when the sun hits it",
+    "should_trigger": true
+  },
+  {
+    "query": "Square tube crushes where the bar sits on it even though the bending stress is fine",
+    "should_trigger": true
+  },
+  {
+    "query": "C channel arm twists when I load it, how do I stop that?",
+    "should_trigger": true
+  },
+  {
+    "query": "L bracket bent from 3/8 plate cracked on the inside of the bend, why there?",
+    "should_trigger": true
+  },
+  {
+    "query": "Use Mohr's circle to find the principal stresses for a shaft in bending and torsion",
+    "should_trigger": true
+  },
+  {
+    "query": "How much stress does a slot in a tension plate add at its ends?",
+    "should_trigger": true
+  },
+  {
+    "query": "How long will this shaft last under repeated bending?",
+    "should_trigger": false,
+    "note": "`fatigue-and-fracture`"
+  },
+  {
+    "query": "Pick a key and bearing for a 40 mm shaft",
+    "should_trigger": false,
+    "note": "`machine-design`"
+  },
+  {
+    "query": "What inside radius should I use to bend 1/4 inch plate without cracking?",
+    "should_trigger": false,
+    "note": "`plate-and-sheet-forming`"
+  },
+  {
+    "query": "Find the force in each member of this roof truss",
+    "should_trigger": false,
+    "note": "`trusses-frames-and-structures`"
+  }
+]

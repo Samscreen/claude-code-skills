@@ -53,10 +53,10 @@ MAX_DESCRIPTION_LENGTH = 1024
 # window at 4 characters a token: 8,000 characters for a 200,000-token model, 40,000 for a
 # million (its code, read on 2.1.301). Over that, the skills used least keep only their names.
 # So coverage grows by modules, which cost nothing until read, and the skills stay few: each
-# description is capped well under the spec's limit, and the listing is held to 27 skills at 240,
+# description is capped well under the spec's limit, and the listing is held to 28 skills at 240,
 # which leaves room on a 200,000-token model for Anthropic's skills beside them (ROADMAP.md).
 DESCRIPTION_CAP = 250
-MAX_SKILLS = 27
+MAX_SKILLS = 28
 LISTING_BUDGET = MAX_SKILLS * (240 + 20)
 MAX_COMPATIBILITY_LENGTH = 500
 # Both the spec and Claude Code's docs: "Keep SKILL.md under 500 lines." The whole file loads

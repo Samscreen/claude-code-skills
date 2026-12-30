@@ -1,0 +1,54 @@
+[
+  {
+    "query": "crate is 72 inches deep and 3800 lb, forklift says 5000, ok?",
+    "should_trigger": true
+  },
+  {
+    "query": "we need to move a 9000 lb brake across the shop on skates",
+    "should_trigger": true
+  },
+  {
+    "query": "forklift starts tipping do i jump",
+    "should_trigger": true
+  },
+  {
+    "query": "trailer at the dock has no tractor hooked up, can i drive in",
+    "should_trigger": true
+  },
+  {
+    "query": "can i stand on the top step of the stepladder just for a second",
+    "should_trigger": true
+  },
+  {
+    "query": "can i leave the forklift running while i go sign for something",
+    "should_trigger": true
+  },
+  {
+    "query": "bought a boom that slides on the forks, can we use it",
+    "should_trigger": true
+  },
+  {
+    "query": "do i need a harness in the scissor lift",
+    "should_trigger": true
+  },
+  {
+    "query": "what records does osha want us to keep on our forklift drivers",
+    "should_trigger": false,
+    "note": "`shop-safety-program`"
+  },
+  {
+    "query": "will our floor hold the new press",
+    "should_trigger": false,
+    "note": "`buying-machines`"
+  },
+  {
+    "query": "safest way to flip a 1 inch plate over with the overhead crane",
+    "should_trigger": false,
+    "note": "`rigging-and-moving-loads`"
+  },
+  {
+    "query": "can the two of us carry this sheet",
+    "should_trigger": false,
+    "note": "`safe-work-by-task`"
+  }
+]

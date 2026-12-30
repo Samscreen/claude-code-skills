@@ -159,8 +159,9 @@
 {"from": "business-phones", "to": "networking-security", "weight": 1, "why": "the network phones run on, kept apart"}
 {"from": "business-phones", "to": "shop-floor-network", "weight": 1, "why": "dialing 911 from phones on the shop floor"}
 {"from": "buying-machines", "to": "engineering-economics", "weight": 2, "why": "whether the machine pays, and over how long"}
-{"from": "buying-machines", "to": "machine-safety", "weight": 2, "why": "guards and lockout settled before the machine runs"}
+{"from": "buying-machines", "to": "machine-safety", "weight": 1, "why": "guards and lockout settled before the machine runs"}
 {"from": "buying-machines", "to": "machine-upkeep", "weight": 1, "why": "spares and service after the machine arrives"}
+{"from": "buying-machines", "to": "platforms-racks-and-lifting-frames", "weight": 1, "why": "platforms and stands a new machine needs"}
 {"from": "buying-machines", "to": "quoting-and-selling", "weight": 1, "why": "tariffs and sales terms on a purchased machine"}
 {"from": "buying-machines", "to": "shop-quality", "weight": 1, "why": "proving a process capable at acceptance"}
 {"from": "c-build", "to": "c-coding", "weight": 2, "why": "warnings, sanitizers and the C mistakes they catch"}
@@ -559,6 +560,14 @@
 {"from": "first-statistics-course", "to": "small-data-statistics", "weight": 2, "why": "what a handful of counts can show"}
 {"from": "first-statistics-course", "to": "algebra-geometry-and-trigonometry", "weight": 1, "why": "the algebra the formulas use"}
 {"from": "first-statistics-course", "to": "shop-quality", "weight": 1, "why": "how many parts to check on the floor"}
+{"from": "fitting-and-assembly", "to": "reading-shop-prints", "weight": 3, "why": "finding the bolt, fit and torque on the print"}
+{"from": "fitting-and-assembly", "to": "safe-work-by-task", "weight": 3, "why": "gloves, eyes, hot-work permit and stopping the job"}
+{"from": "fitting-and-assembly", "to": "fasteners-and-finishes", "weight": 2, "why": "which bolt, torque and locking method is right"}
+{"from": "fitting-and-assembly", "to": "machining-at-the-machine", "weight": 2, "why": "drilling and power tapping the hole first"}
+{"from": "fitting-and-assembly", "to": "rigging-and-moving-loads", "weight": 2, "why": "holding up the part while bolts come out"}
+{"from": "fitting-and-assembly", "to": "machine-design", "weight": 1, "why": "how tight a press or shrink fit should be"}
+{"from": "fitting-and-assembly", "to": "machine-safety", "weight": 1, "why": "lockout rules before taking a machine apart"}
+{"from": "fitting-and-assembly", "to": "welding-by-hand", "weight": 1, "why": "welding a nut on a broken stud"}
 {"from": "flaky-tests", "to": "performance-and-concurrency", "weight": 2, "why": "races behind a test that comes and goes"}
 {"from": "flaky-tests", "to": "screenshot-tests", "weight": 2, "why": "pictures that differ from run to run"}
 {"from": "flaky-tests", "to": "test-gates", "weight": 1, "why": "a test that never fails or fails at random"}
@@ -568,6 +577,10 @@
 {"from": "fluid-mechanics", "to": "physics-motion-and-energy", "weight": 3, "why": "pressure, energy and momentum"}
 {"from": "fluid-mechanics", "to": "property-data", "weight": 2, "why": "density, viscosity and vapor pressure"}
 {"from": "fluid-mechanics", "to": "reading-fluid-schematics", "weight": 2, "why": "finding the part on the print"}
+{"from": "forklifts-ladders-and-machine-moves", "to": "shop-safety-program", "weight": 3, "why": "forklift licensing, records and the check sheets"}
+{"from": "forklifts-ladders-and-machine-moves", "to": "buying-machines", "weight": 2, "why": "floor loads and delivery when a machine arrives"}
+{"from": "forklifts-ladders-and-machine-moves", "to": "machine-safety", "weight": 2, "why": "lockout before a machine is moved"}
+{"from": "forklifts-ladders-and-machine-moves", "to": "statics-and-strength", "weight": 1, "why": "the forces behind tipping and jacking"}
 {"from": "forms", "to": "html-coding", "weight": 2, "why": "a web form's markup, bounds and CSRF protection"}
 {"from": "forms", "to": "interface-text", "weight": 2, "why": "labels, hints and button words on a form"}
 {"from": "forms", "to": "interface-patterns", "weight": 1, "why": "where forms sit in a screen's layout"}
@@ -705,6 +718,12 @@
 {"from": "leaked-data", "to": "people-leaving", "weight": 1, "why": "a leaver's key that is in a repository"}
 {"from": "leaked-data", "to": "privacy-and-compliance", "weight": 1, "why": "personal data that reached a commit"}
 {"from": "leaked-data", "to": "supply-chain-security", "weight": 1, "why": "a publishing key that leaked"}
+{"from": "lean-and-quality-acronyms", "to": "improvement-programs", "weight": 3, "why": "which program fits, and why they fail"}
+{"from": "lean-and-quality-acronyms", "to": "six-sigma-and-variation", "weight": 2, "why": "doing the capability study or the project"}
+{"from": "lean-and-quality-acronyms", "to": "workplace-and-flow-tools", "weight": 2, "why": "how each floor tool is set up and sized"}
+{"from": "lean-and-quality-acronyms", "to": "manufacturing-terms", "weight": 1, "why": "the full entry for one term"}
+{"from": "lean-and-quality-acronyms", "to": "shop-quality", "weight": 1, "why": "FMEA, PPAP and root cause on real parts"}
+{"from": "lean-and-quality-acronyms", "to": "value-stream-mapping", "weight": 1, "why": "which map to draw"}
 {"from": "legacy-languages", "to": "legacy-modernization", "weight": 2, "why": "what old code does, and how to move off it"}
 {"from": "legacy-languages", "to": "powershell-scripts", "weight": 1, "why": "VBScript and batch files moved to PowerShell"}
 {"from": "legacy-languages", "to": "python-versions", "weight": 1, "why": "code still on Python 2"}
@@ -771,6 +790,14 @@
 {"from": "machine-design", "to": "reliability-and-risk", "weight": 1, "why": "bearing life in a replacement plan"}
 {"from": "machine-safety", "to": "machine-upkeep", "weight": 1, "why": "lockout before a repair"}
 {"from": "machine-upkeep", "to": "cutting-process-settings", "weight": 1, "why": "consumable life and cut quality"}
+{"from": "machining-at-the-machine", "to": "measuring-and-layout-by-hand", "weight": 3, "why": "measuring the part and reading an indicator"}
+{"from": "machining-at-the-machine", "to": "reading-shop-prints", "weight": 3, "why": "sizes, tolerances and datums before setup"}
+{"from": "machining-at-the-machine", "to": "safe-work-by-task", "weight": 3, "why": "gloves, eyes, sleeves and when to stop"}
+{"from": "machining-at-the-machine", "to": "everyday-process-settings", "weight": 2, "why": "starting speeds and feeds by metal and tool"}
+{"from": "machining-at-the-machine", "to": "machine-safety", "weight": 2, "why": "guards, door switches and lockout law"}
+{"from": "machining-at-the-machine", "to": "shop-quality", "weight": 2, "why": "first pieces and who decides on a bad part"}
+{"from": "machining-at-the-machine", "to": "machine-upkeep", "weight": 1, "why": "service schedules, level and backlash checks"}
+{"from": "machining-at-the-machine", "to": "plate-cutting-and-machining", "weight": 1, "why": "drilling and milling wear plate"}
 {"from": "making-a-case", "to": "checking-and-deciding", "weight": 2, "why": "making sure a claim is true before arguing it"}
 {"from": "manufacturing-terms", "to": "technical-german", "weight": 1, "why": "German shop words and their English names"}
 {"from": "markdown-format", "to": "writing-style", "weight": 2, "why": "how a page is worded and how it's laid out"}
@@ -778,6 +805,12 @@
 {"from": "markdown-format", "to": "repo-structure", "weight": 1, "why": "naming Markdown files"}
 {"from": "markdown-linting", "to": "markdown-format", "weight": 3, "why": "the layout rules a linter is set to check"}
 {"from": "markdown-linting", "to": "prose-check", "weight": 2, "why": "words and structure checked in one CI job"}
+{"from": "measuring-and-layout-by-hand", "to": "fitting-and-assembly", "weight": 2, "why": "squaring and clamping before tacks and bolts"}
+{"from": "measuring-and-layout-by-hand", "to": "shop-quality", "weight": 2, "why": "which gauge is good enough and who decides"}
+{"from": "measuring-and-layout-by-hand", "to": "algebra-geometry-and-trigonometry", "weight": 1, "why": "triangles and sines behind layout"}
+{"from": "measuring-and-layout-by-hand", "to": "fasteners-and-finishes", "weight": 1, "why": "which bolt the measured thread belongs to"}
+{"from": "measuring-and-layout-by-hand", "to": "precision-measurement-and-flaw-detection", "weight": 1, "why": "heat, error budgets and tighter tolerances"}
+{"from": "measuring-and-layout-by-hand", "to": "safe-work-by-task", "weight": 1, "why": "lockout and guards before reaching in"}
 {"from": "mechanisms-gears-and-robots", "to": "dynamics-and-vibration", "weight": 3, "why": "inertia, torque and motion"}
 {"from": "mechanisms-gears-and-robots", "to": "controls-and-signals", "weight": 2, "why": "tuning a servo that hunts"}
 {"from": "mechanisms-gears-and-robots", "to": "machine-design", "weight": 2, "why": "shaft, bearing and gear strength"}
@@ -803,10 +836,10 @@
 {"from": "networking-security", "to": "windows-admin", "weight": 1, "why": "Windows servers and the firewall between networks"}
 {"from": "noise-control", "to": "acoustics", "weight": 3, "why": "measuring levels, background noise and octave bands"}
 {"from": "noise-control", "to": "dynamics-and-vibration", "weight": 2, "why": "choosing mounts that keep a machine from shaking the floor"}
-{"from": "noise-control", "to": "machine-safety", "weight": 2, "why": "exposure limits and the hearing program for loud machines"}
 {"from": "noise-control", "to": "room-acoustics", "weight": 2, "why": "absorbing sound in a room against blocking it"}
 {"from": "noise-control", "to": "engineering-materials", "weight": 1, "why": "rubber and foam that creep under a mount"}
 {"from": "noise-control", "to": "hearing-and-perception", "weight": 1, "why": "what a noise level does to a listener"}
+{"from": "noise-control", "to": "machine-safety", "weight": 1, "why": "exposure limits and the hearing program for loud machines"}
 {"from": "numerical-methods", "to": "calculus-and-linear-algebra", "weight": 3, "why": "matrices, derivatives and series being approximated"}
 {"from": "numerical-methods", "to": "applied-mathematics", "weight": 2, "why": "fits, matrices and optimizers whose answers need checking"}
 {"from": "numerical-methods", "to": "algebra-geometry-and-trigonometry", "weight": 1, "why": "quadratics and roots a formula can't reach"}
@@ -886,6 +919,12 @@
 {"from": "plate-rolling", "to": "plate-and-sheet-forming", "weight": 1, "why": "press brake bends, and springback by grade"}
 {"from": "plate-rolling", "to": "plate-cutting-and-machining", "weight": 1, "why": "the blank and its edges before rolling"}
 {"from": "plate-rolling", "to": "welding-procedures", "weight": 1, "why": "seam welds on a rolled shell"}
+{"from": "platforms-racks-and-lifting-frames", "to": "trusses-frames-and-structures", "weight": 3, "why": "member forces, sway and beams that roll over"}
+{"from": "platforms-racks-and-lifting-frames", "to": "shop-safety-program", "weight": 2, "why": "rail, ladder and lifter law, and the forms"}
+{"from": "platforms-racks-and-lifting-frames", "to": "statics-and-strength", "weight": 2, "why": "loads, columns and bolts underneath"}
+{"from": "platforms-racks-and-lifting-frames", "to": "stress-and-deflection", "weight": 2, "why": "sag and stress in one member"}
+{"from": "platforms-racks-and-lifting-frames", "to": "quoting-and-selling", "weight": 1, "why": "tie-down counts on a loaded truck"}
+{"from": "platforms-racks-and-lifting-frames", "to": "welding-procedures", "weight": 1, "why": "welds that hold people or loads up"}
 {"from": "plc-and-machine-networks", "to": "reading-electrical-prints", "weight": 3, "why": "tags, contacts at rest and wires to an address"}
 {"from": "plc-and-machine-networks", "to": "shop-floor-network", "weight": 1, "why": "the office side of a machine's network"}
 {"from": "polymers-and-rubber", "to": "general-chemistry", "weight": 3, "why": "moles and reactions behind mix ratios and curing"}
@@ -907,12 +946,19 @@
 {"from": "pr-stewardship", "to": "ci-workflows", "weight": 3, "why": "what each check, rerun and timeout really means"}
 {"from": "pr-stewardship", "to": "releases-and-versions", "weight": 1, "why": "what a session may release, and when"}
 {"from": "pr-stewardship", "to": "review-loops", "weight": 1, "why": "who may merge after two sessions agree"}
+{"from": "precision-measurement-and-flaw-detection", "to": "shop-quality", "weight": 3, "why": "gauges, tolerance and capability"}
+{"from": "precision-measurement-and-flaw-detection", "to": "fatigue-and-fracture", "weight": 2, "why": "how large a crack may be"}
+{"from": "precision-measurement-and-flaw-detection", "to": "welding-procedures", "weight": 2, "why": "what a weld must pass"}
 {"from": "privacy-and-compliance", "to": "supply-chain-security", "weight": 1, "why": "SBOMs and scans the EU rules ask for"}
 {"from": "privacy-and-compliance", "to": "telemetry-setup", "weight": 1, "why": "consent before telemetry leaves a user's PC"}
 {"from": "privacy-and-compliance", "to": "testing-with-people", "weight": 1, "why": "consent and recordings of people in a test"}
 {"from": "probability-and-statistics", "to": "first-statistics-course", "weight": 3, "why": "averages, spread, chance and the first tests"}
 {"from": "probability-and-statistics", "to": "algebra-geometry-and-trigonometry", "weight": 1, "why": "counting arrangements and powers for simple odds"}
 {"from": "probability-and-statistics", "to": "applied-mathematics", "weight": 1, "why": "matrices behind regression"}
+{"from": "product-design-and-process-choice", "to": "engineering-drawings", "weight": 2, "why": "how the choice is drawn and toleranced"}
+{"from": "product-design-and-process-choice", "to": "plate-and-sheet-forming", "weight": 2, "why": "what a bend can and can't do"}
+{"from": "product-design-and-process-choice", "to": "quoting-and-selling", "weight": 2, "why": "what each choice costs"}
+{"from": "product-design-and-process-choice", "to": "engineering-materials", "weight": 1, "why": "the material behind each process"}
 {"from": "progress-and-notifications", "to": "usability-review", "weight": 1, "why": "status that is current and true"}
 {"from": "progress-and-notifications", "to": "windows-and-dialogs", "weight": 1, "why": "progress shown in a dialog, and closing it"}
 {"from": "project-front-page", "to": "markdown-format", "weight": 3, "why": "the sections, order and layout of a README"}
@@ -973,6 +1019,14 @@
 {"from": "reading-fluid-schematics", "to": "machine-safety", "weight": 2, "why": "trapped pressure and lockout before opening a line"}
 {"from": "reading-fluid-schematics", "to": "shop-safety-program", "weight": 1, "why": "gas cylinders and compressed air rules"}
 {"from": "reading-fluid-schematics", "to": "thermodynamics-and-fluids", "weight": 1, "why": "pressure, flow and stored air in figures"}
+{"from": "reading-shop-prints", "to": "measuring-and-layout-by-hand", "weight": 3, "why": "checking the part once the print is read"}
+{"from": "reading-shop-prints", "to": "engineering-drawings", "weight": 2, "why": "which file governs, and fixing the print"}
+{"from": "reading-shop-prints", "to": "welding-procedures", "weight": 2, "why": "how to make the weld the symbol asks for"}
+{"from": "reading-shop-prints", "to": "cad-to-cut", "weight": 1, "why": "the cut file behind the print"}
+{"from": "reading-shop-prints", "to": "plate-and-sheet-forming", "weight": 1, "why": "flat length and radius behind a bend note"}
+{"from": "reading-shop-prints", "to": "reading-electrical-prints", "weight": 1, "why": "wiring prints instead of part prints"}
+{"from": "reading-shop-prints", "to": "rigging-and-moving-loads", "weight": 1, "why": "a part too heavy for two people"}
+{"from": "reading-shop-prints", "to": "torch-saw-shear-and-grinder", "weight": 1, "why": "cutting the pieces on the cut list"}
 {"from": "recording-and-mixing", "to": "digital-audio", "weight": 3, "why": "headroom, true peak, bit depth and loudness meters"}
 {"from": "recording-and-mixing", "to": "loudspeakers-and-microphones", "weight": 2, "why": "mic types, phantom power, hum and monitor speakers"}
 {"from": "recording-and-mixing", "to": "acoustics", "weight": 1, "why": "decibels and how level falls with distance"}
@@ -1001,6 +1055,10 @@
 {"from": "resource-budgets", "to": "windows-app-shipping", "weight": 1, "why": "installer size and start-up"}
 {"from": "review-loops", "to": "session-reports", "weight": 1, "why": "handing a session's state to another"}
 {"from": "review-loops", "to": "specialist-reviews", "weight": 1, "why": "several specialists or two sessions in rounds"}
+{"from": "rigging-and-moving-loads", "to": "shop-safety-program", "weight": 3, "why": "crane and sling inspection calendar, plate weights"}
+{"from": "rigging-and-moving-loads", "to": "forklifts-ladders-and-machine-moves", "weight": 2, "why": "when it goes on forks or skates, not a hook"}
+{"from": "rigging-and-moving-loads", "to": "statics-and-strength", "weight": 2, "why": "the forces behind slings, lugs and beams"}
+{"from": "rigging-and-moving-loads", "to": "algebra-geometry-and-trigonometry", "weight": 1, "why": "weights, angles and balance arithmetic"}
 {"from": "rock-and-particles", "to": "engineering-materials", "weight": 1, "why": "hardness and brittle breakage"}
 {"from": "rock-and-particles", "to": "friction-and-wear", "weight": 1, "why": "how abrasive rock wears steel"}
 {"from": "rock-and-particles", "to": "probability-and-statistics", "weight": 1, "why": "sampling error and size distributions"}
@@ -1018,6 +1076,13 @@
 {"from": "ruby-coding", "to": "supply-chain-security", "weight": 1, "why": "Gemfile.lock and invented gems"}
 {"from": "ruby-coding", "to": "web-security", "weight": 1, "why": "escaping in Rails views"}
 {"from": "rust-coding", "to": "supply-chain-security", "weight": 1, "why": "cargo-deny, cargo-audit and locked builds"}
+{"from": "safe-work-by-task", "to": "machine-safety", "weight": 3, "why": "guards and lockout come before hands go in"}
+{"from": "safe-work-by-task", "to": "shop-safety-program", "weight": 3, "why": "holds the permits, forms and records behind these steps"}
+{"from": "safe-work-by-task", "to": "forklifts-ladders-and-machine-moves", "weight": 2, "why": "ladders, heights and trucks on the same job"}
+{"from": "safe-work-by-task", "to": "rigging-and-moving-loads", "weight": 2, "why": "anything too heavy to carry goes on a hook"}
+{"from": "safe-work-by-task", "to": "noise-control", "weight": 1, "why": "measure and quiet a machine before handing out plugs"}
+{"from": "safe-work-by-task", "to": "polymers-and-rubber", "weight": 1, "why": "resin and hot plastic hazards in full"}
+{"from": "safe-work-by-task", "to": "work-instructions", "weight": 1, "why": "turn the hazard sheet into a posted procedure"}
 {"from": "saved-assistants", "to": "goals-and-requests", "weight": 3, "why": "saying the result you want and how to check it"}
 {"from": "saved-assistants", "to": "skill-builder", "weight": 1, "why": "a chat assistant or a tested skill"}
 {"from": "screen-media", "to": "spring-wire", "weight": 2, "why": "wire strength and hook bends for tensioned screens"}
@@ -1107,6 +1172,10 @@
 {"from": "stock-and-material-planning", "to": "optimization-and-scheduling", "weight": 1, "why": "planning material by solver"}
 {"from": "stock-and-material-planning", "to": "shop-quality", "weight": 1, "why": "which jobs need a traced heat number"}
 {"from": "stock-and-material-planning", "to": "structural-and-wear-plate", "weight": 1, "why": "swapping one plate grade for another"}
+{"from": "stress-and-deflection", "to": "statics-and-strength", "weight": 3, "why": "simple stress, sections and factors"}
+{"from": "stress-and-deflection", "to": "fatigue-and-fracture", "weight": 2, "why": "when the load repeats"}
+{"from": "stress-and-deflection", "to": "finite-elements", "weight": 2, "why": "when no formula fits the shape"}
+{"from": "stress-and-deflection", "to": "engineering-materials", "weight": 1, "why": "which strength to use"}
 {"from": "structural-and-wear-plate", "to": "engineering-materials", "weight": 1, "why": "why quenched plate is hard and heat softens it"}
 {"from": "systems-and-energy", "to": "heat-transfer", "weight": 3, "why": "coefficients for heat gained and lost"}
 {"from": "systems-and-energy", "to": "thermodynamics-and-fluids", "weight": 3, "why": "energy balance and efficiency limits for each device"}
@@ -1143,6 +1212,11 @@
 {"from": "thermodynamics-and-fluids", "to": "fluid-mechanics", "weight": 2, "why": "pipe, pump and air-line trouble worked through"}
 {"from": "thermodynamics-and-fluids", "to": "property-data", "weight": 2, "why": "density, viscosity and vapor pressure of the real fluid"}
 {"from": "thermodynamics-and-fluids", "to": "machine-safety", "weight": 1, "why": "stored air and pressure tests"}
+{"from": "time-and-uptime-terms", "to": "uptime-and-downtime", "weight": 3, "why": "logging the stops and working the numbers out"}
+{"from": "time-and-uptime-terms", "to": "time-study", "weight": 2, "why": "the readings every time here starts from"}
+{"from": "time-and-uptime-terms", "to": "lean-and-quality-acronyms", "weight": 1, "why": "the program and quality names"}
+{"from": "time-and-uptime-terms", "to": "machine-upkeep", "weight": 1, "why": "choosing and doing the maintenance"}
+{"from": "time-and-uptime-terms", "to": "manufacturing-terms", "weight": 1, "why": "the full entry for one term"}
 {"from": "time-study", "to": "engineering-calculations", "weight": 1, "why": "rounding and uncertainty in a timed average"}
 {"from": "time-study", "to": "human-factors", "weight": 1, "why": "what a step is for before timing it away"}
 {"from": "time-study", "to": "probability-and-statistics", "weight": 1, "why": "how many cycles give a steady average"}
@@ -1157,6 +1231,13 @@
 {"from": "tool-steel-tooling", "to": "plate-and-sheet-forming", "weight": 1, "why": "die edges for bending hard plate"}
 {"from": "tool-steel-tooling", "to": "sheet-metal-forming", "weight": 1, "why": "folder and brake tools for thin sheet"}
 {"from": "tool-steel-tooling", "to": "wear-surfacing", "weight": 1, "why": "hardfacing a worn tool edge"}
+{"from": "torch-saw-shear-and-grinder", "to": "measuring-and-layout-by-hand", "weight": 3, "why": "Marking and checking the piece before and after the cut"}
+{"from": "torch-saw-shear-and-grinder", "to": "safe-work-by-task", "weight": 3, "why": "Lens shade, gloves, fire and burns for these same jobs"}
+{"from": "torch-saw-shear-and-grinder", "to": "cutting-process-settings", "weight": 2, "why": "Tips, pressures, amps and speeds by thickness"}
+{"from": "torch-saw-shear-and-grinder", "to": "everyday-process-settings", "weight": 2, "why": "Saw, laser and waterjet starting settings"}
+{"from": "torch-saw-shear-and-grinder", "to": "welding-by-hand", "weight": 2, "why": "Edges cut here are the joints welded next"}
+{"from": "torch-saw-shear-and-grinder", "to": "machine-safety", "weight": 1, "why": "Guards and lockout the law requires"}
+{"from": "torch-saw-shear-and-grinder", "to": "plate-cutting-and-machining", "weight": 1, "why": "Which cutting process suits the plate"}
 {"from": "tracing-a-machine-fault", "to": "reading-electrical-prints", "weight": 3, "why": "which contacts sit in the dead circuit"}
 {"from": "tracing-a-machine-fault", "to": "circuits-logic-and-power", "weight": 2, "why": "the reading that proves each cause"}
 {"from": "tracing-a-machine-fault", "to": "machine-safety", "weight": 2, "why": "lockout and safe testing on a live machine"}
@@ -1166,6 +1247,9 @@
 {"from": "transforms-and-partial-differential-equations", "to": "calculus-and-linear-algebra", "weight": 3, "why": "integrals, series and complex numbers"}
 {"from": "transforms-and-partial-differential-equations", "to": "differential-equations", "weight": 2, "why": "numerical solvers when no formula fits"}
 {"from": "triathlon", "to": "checking-and-deciding", "weight": 1, "why": "weighing a training claim or a weak study"}
+{"from": "trusses-frames-and-structures", "to": "statics-and-strength", "weight": 3, "why": "loads, reactions and bending"}
+{"from": "trusses-frames-and-structures", "to": "stress-and-deflection", "weight": 2, "why": "stress and sag in one member"}
+{"from": "trusses-frames-and-structures", "to": "shop-safety-program", "weight": 1, "why": "what the law asks of a shop-made lifter"}
 {"from": "type-and-fonts", "to": "visual-theme", "weight": 2, "why": "text sizes and fonts named as tokens"}
 {"from": "type-and-fonts", "to": "wall-displays", "weight": 1, "why": "text size by reading distance"}
 {"from": "uptime-and-downtime", "to": "time-study", "weight": 2, "why": "the ideal cycle time that OEE rests on"}
@@ -1201,6 +1285,12 @@
 {"from": "wear-surfacing", "to": "tool-steel-and-thick-plate-welding", "weight": 1, "why": "hardfacing against repairing the tool steel itself"}
 {"from": "web-platform-features", "to": "html-coding", "weight": 3, "why": "semantic markup and the floor every page needs"}
 {"from": "web-platform-features", "to": "web-speed", "weight": 1, "why": "built-in features that replace heavy scripts"}
+{"from": "welding-by-hand", "to": "everyday-process-settings", "weight": 3, "why": "Volts, wire speed and gas by thickness, and the test piece"}
+{"from": "welding-by-hand", "to": "safe-work-by-task", "weight": 3, "why": "Lens shade, shock, fume and burns for this work"}
+{"from": "welding-by-hand", "to": "measuring-and-layout-by-hand", "weight": 2, "why": "Squaring a frame and reading diagonals"}
+{"from": "welding-by-hand", "to": "welding-procedures", "weight": 2, "why": "Written procedures, preheat and inspection for coded work"}
+{"from": "welding-by-hand", "to": "tool-steel-and-thick-plate-welding", "weight": 1, "why": "Hard or thick steel that cracks"}
+{"from": "welding-by-hand", "to": "wire-welding", "weight": 1, "why": "TIG and spot welds on wire"}
 {"from": "welding-procedures", "to": "structural-and-wear-plate", "weight": 3, "why": "grade and thickness that set preheat"}
 {"from": "welding-procedures", "to": "statics-and-strength", "weight": 2, "why": "weld size for the load, and weld fatigue life"}
 {"from": "welding-procedures", "to": "engineering-materials", "weight": 1, "why": "why a hard heat-affected zone cracks"}

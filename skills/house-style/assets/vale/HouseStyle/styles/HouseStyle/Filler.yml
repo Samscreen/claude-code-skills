@@ -4,7 +4,7 @@ message: "Cut '%s': it adds nothing, or claims what the text should show."
 level: error
 ignorecase: true
 tokens:
-  - just
+  - just(?!-in-)
   - simply
   - very
   - seamless(?:ly)?

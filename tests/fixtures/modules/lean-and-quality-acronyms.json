@@ -1,0 +1,62 @@
+[
+  {
+    "query": "what does DMAIC stand for and how is it different from PDCA",
+    "should_trigger": true
+  },
+  {
+    "query": "cpk vs ppk, which one does the customer want",
+    "should_trigger": true
+  },
+  {
+    "query": "whats the difference between kaizen and kaikaku",
+    "should_trigger": true
+  },
+  {
+    "query": "muda mura muri explained",
+    "should_trigger": true
+  },
+  {
+    "query": "is DPMO the same as PPM",
+    "should_trigger": true
+  },
+  {
+    "query": "kanban or conwip or polca, what do the names mean",
+    "should_trigger": true
+  },
+  {
+    "query": "8D vs A3 vs 5 whys, whats the difference",
+    "should_trigger": true
+  },
+  {
+    "query": "first pass yield vs rolled throughput yield",
+    "should_trigger": true
+  },
+  {
+    "query": "what is a gemba walk versus an audit",
+    "should_trigger": true
+  },
+  {
+    "query": "DFMEA and PFMEA, whats the difference",
+    "should_trigger": true
+  },
+  {
+    "query": "run a capability study on our bend angles",
+    "should_trigger": false,
+    "note": "`six-sigma-and-variation`"
+  },
+  {
+    "query": "should a 40 person shop start with lean or six sigma",
+    "should_trigger": false,
+    "note": "`improvement-programs`"
+  },
+  {
+    "query": "set up kanban cards for bolts",
+    "should_trigger": false,
+    "note": "`workplace-and-flow-tools`"
+  },
+  {
+    "query": "OEE vs TEEP",
+    "should_trigger": false,
+    "note": "`time-and-uptime-terms`"
+  }
+]

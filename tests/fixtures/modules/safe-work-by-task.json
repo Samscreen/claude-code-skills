@@ -1,0 +1,54 @@
+[
+  {
+    "query": "do i wear gloves on the drill press or not, the blanks are sharp",
+    "should_trigger": true
+  },
+  {
+    "query": "what shade do i need for 5/32 rod at 140 amps",
+    "should_trigger": true
+  },
+  {
+    "query": "got a tingle off my stinger today, is that normal",
+    "should_trigger": true
+  },
+  {
+    "query": "how do i cut the bands off a coil of spring wire without getting whipped",
+    "should_trigger": true
+  },
+  {
+    "query": "can two of us carry a 4x8 sheet of 3/16",
+    "should_trigger": true
+  },
+  {
+    "query": "its 97 in the shop and we got a new guy starting on the grinder",
+    "should_trigger": true
+  },
+  {
+    "query": "where do i put the acetone rags at the end of the day",
+    "should_trigger": true
+  },
+  {
+    "query": "need a blank job hazard sheet for the ironworker i can fill in with the operator",
+    "should_trigger": true
+  },
+  {
+    "query": "what records does osha want us to keep on our forklift drivers",
+    "should_trigger": false,
+    "note": "`shop-safety-program`"
+  },
+  {
+    "query": "what guard does our press brake need",
+    "should_trigger": false,
+    "note": "`machine-safety`"
+  },
+  {
+    "query": "can i lift a 2800 lb plate with two half inch eyebolts",
+    "should_trigger": false,
+    "note": "`rigging-and-moving-loads`"
+  },
+  {
+    "query": "do we need isocyanate air testing for the urethane line",
+    "should_trigger": false,
+    "note": "`polymers-and-rubber`"
+  }
+]

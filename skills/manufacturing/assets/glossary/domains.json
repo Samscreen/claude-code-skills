@@ -11,5 +11,6 @@
   {"prefix": "SAF", "domain": "safety", "file": "safety.jsonl", "about": "OSHA and shop safety: guarding, lockout, fume, exposure limits, hot work, machine standards"},
   {"prefix": "SCR", "domain": "screening-media", "file": "screening-media.jsonl", "about": "perforated plate, woven wire, piano-wire, wedge wire, panels, tensioning, vibrating screens, sizing"},
   {"prefix": "ERP", "domain": "manufacturing-and-erp", "file": "manufacturing-and-erp.jsonl", "about": "planning and production terms, and Epicor Kinetic's own names for them"},
-  {"prefix": "CRU", "domain": "crushing-and-wear-parts", "file": "crushing-and-wear-parts.jsonl", "about": "crushers and their wear parts, wear liners, wear materials and wear mechanisms"}
+  {"prefix": "CRU", "domain": "crushing-and-wear-parts", "file": "crushing-and-wear-parts.jsonl", "about": "crushers and their wear parts, wear liners, wear materials and wear mechanisms"},
+  {"prefix": "LEAN", "domain": "improvement-and-lean", "file": "improvement-and-lean.jsonl", "about": "lean, Six Sigma, kaizen, flow and pull, work and time study, uptime, maintenance strategy, improvement teams"}
 ]

@@ -1,0 +1,54 @@
+[
+  {
+    "query": "whats 2-6 mean on this weld symbol",
+    "should_trigger": true
+  },
+  {
+    "query": "print is missing a length can I just measure it with a ruler",
+    "should_trigger": true
+  },
+  {
+    "query": "what does 1/2-13 UNC-2B 1.25 deep mean",
+    "should_trigger": true
+  },
+  {
+    "query": "traveler says rev C my print is rev B ok to run it?",
+    "should_trigger": true
+  },
+  {
+    "query": "box says position .030 circle M A B C what is that in english",
+    "should_trigger": true
+  },
+  {
+    "query": "how do I make a cut list from this frame drawing",
+    "should_trigger": true
+  },
+  {
+    "query": "right side view is drawn on the left, is the print wrong",
+    "should_trigger": true
+  },
+  {
+    "query": "countersink .812 x 82, can I use my 90 degree bit",
+    "should_trigger": true
+  },
+  {
+    "query": "which GD&T callouts should I put on this bracket drawing",
+    "should_trigger": false,
+    "note": "`engineering-drawings`"
+  },
+  {
+    "query": "how do I read this relay ladder print",
+    "should_trigger": false,
+    "note": "`reading-electrical-prints`"
+  },
+  {
+    "query": "what preheat for 1 inch A514",
+    "should_trigger": false,
+    "note": "`welding-procedures`"
+  },
+  {
+    "query": "whats the bend deduction for 1/4 plate at 90",
+    "should_trigger": false,
+    "note": "`plate-and-sheet-forming`"
+  }
+]
