@@ -37,6 +37,9 @@ fits before answering. The first three are about databases.
 Read the module that fits the request, and each one a request spans. Each holds its rules,
 mistakes, audit checks, reasons, dated facts and sources.
 
+Then find that module's entry in [assets/related.md](assets/related.md). It names what to read
+first, and what's usually needed with it: open those the request needs, not all of them.
+
 | Module | Read it for |
 |---|---|
 | [`sql-craftsman`](references/sql-craftsman.md) | Designing tables, keys and constraints; writing or reviewing T-SQL or PostgreSQL; parameterized queries in each language; migrations and their tools; SQLFluff; indexes; window frames; compatibility levels; isolation and retries; row-level security; driver encryption |

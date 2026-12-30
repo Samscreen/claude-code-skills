@@ -24,6 +24,8 @@ freshness run and the release workflow both run it.
 | `engineering` | 0.1.102 | Apache-2.0 | `coding` | reviewed 2026-12-28 |
 | `engineering` | 0.1.102 | Apache-2.0 | `computer-science` | reviewed 2026-12-29 |
 | `engineering` | 0.1.102 | Apache-2.0 | `crushing-and-screening` | reviewed 2026-12-29 |
+| `engineering` | 0.1.102 | Apache-2.0 | `process-improvement` | reviewed 2026-12-29 |
+| `engineering` | 0.1.102 | Apache-2.0 | `math-and-science-basics` | reviewed 2026-12-30 |
 | `engineering` | 0.1.102 | Apache-2.0 | `performance` | reviewed 2026-12-28 |
 | `engineering` | 0.1.102 | Apache-2.0 | `data` | reviewed 2026-12-29 |
 | `engineering` | 0.1.102 | Apache-2.0 | `git-workflows` | reviewed 2026-12-28 |
@@ -46,9 +48,9 @@ freshness run and the release workflow both run it.
 
 | Language | Tracked files |
 |---|---|
-| Markdown | 692 |
-| JSON | 310 |
-| Python | 82 |
+| Markdown | 731 |
+| JSON | 321 |
+| Python | 84 |
 | YAML | 26 |
 | Shell | 4 |
 | TOML | 2 |
@@ -676,6 +678,72 @@ again.
 | `crushing-and-screening` | www.modot.org | 1 |
 | `crushing-and-screening` | www.nist.gov | 1 |
 | `crushing-and-screening` | www.wsdot.wa.gov | 1 |
+| `process-improvement` | www.ecfr.gov | 11 |
+| `process-improvement` | openalex.org | 5 |
+| `process-improvement` | ocw.mit.edu | 4 |
+| `process-improvement` | www.itl.nist.gov | 4 |
+| `process-improvement` | documents1.worldbank.org | 3 |
+| `process-improvement` | www.epa.gov | 3 |
+| `process-improvement` | escholarship.org | 2 |
+| `process-improvement` | research.chalmers.se | 2 |
+| `process-improvement` | digitalcommons.odu.edu | 1 |
+| `process-improvement` | docs.oracle.com | 1 |
+| `process-improvement` | dol.ny.gov | 1 |
+| `process-improvement` | dspace.mit.edu | 1 |
+| `process-improvement` | extapps.ksc.nasa.gov | 1 |
+| `process-improvement` | faculty.washington.edu | 1 |
+| `process-improvement` | ieomsociety.org | 1 |
+| `process-improvement` | iise.org | 1 |
+| `process-improvement` | isixsigma.com | 1 |
+| `process-improvement` | model.mtconnect.org | 1 |
+| `process-improvement` | oee.com | 1 |
+| `process-improvement` | peer.asee.org | 1 |
+| `process-improvement` | projectproduction.org | 1 |
+| `process-improvement` | publications.lib.chalmers.se | 1 |
+| `process-improvement` | qualityamerica.com | 1 |
+| `process-improvement` | repoa.or.tz | 1 |
+| `process-improvement` | static.nhtsa.gov | 1 |
+| `process-improvement` | strategyu.co | 1 |
+| `process-improvement` | www.baldrigefoundation.org | 1 |
+| `process-improvement` | www.dir.ca.gov | 1 |
+| `process-improvement` | www.emerson.com | 1 |
+| `process-improvement` | www.govinfo.gov | 1 |
+| `process-improvement` | www.industryweek.com | 1 |
+| `process-improvement` | www.ipr.northwestern.edu | 1 |
+| `process-improvement` | www.isixsigma.com | 1 |
+| `process-improvement` | www.jiem.org | 1 |
+| `process-improvement` | www.millerwelds.com | 1 |
+| `process-improvement` | www.osti.gov | 1 |
+| `process-improvement` | www.twi-global.com | 1 |
+| `math-and-science-basics` | tutorial.math.lamar.edu | 15 |
+| `math-and-science-basics` | hyperphysics.gsu.edu | 11 |
+| `math-and-science-basics` | textbooks.math.gatech.edu | 4 |
+| `math-and-science-basics` | chemed.chem.purdue.edu | 3 |
+| `math-and-science-basics` | math.vanderbilt.edu | 3 |
+| `math-and-science-basics` | ocw.mit.edu | 3 |
+| `math-and-science-basics` | support.microsoft.com | 3 |
+| `math-and-science-basics` | www.cdc.gov | 3 |
+| `math-and-science-basics` | science.nasa.gov | 2 |
+| `math-and-science-basics` | www.ecfr.gov | 2 |
+| `math-and-science-basics` | www.nist.gov | 2 |
+| `math-and-science-basics` | www1.grc.nasa.gov | 2 |
+| `math-and-science-basics` | mathcs.clarku.edu | 1 |
+| `math-and-science-basics` | nssdc.gsfc.nasa.gov | 1 |
+| `math-and-science-basics` | pdg.lbl.gov | 1 |
+| `math-and-science-basics` | physics.nist.gov | 1 |
+| `math-and-science-basics` | srd.nist.gov | 1 |
+| `math-and-science-basics` | umdearborn.edu | 1 |
+| `math-and-science-basics` | uwaterloo.ca | 1 |
+| `math-and-science-basics` | webarchive.library.unt.edu | 1 |
+| `math-and-science-basics` | www.andrews.edu | 1 |
+| `math-and-science-basics` | www.drs.illinois.edu | 1 |
+| `math-and-science-basics` | www.energy.gov | 1 |
+| `math-and-science-basics` | www.epa.gov | 1 |
+| `math-and-science-basics` | www.nasa.gov | 1 |
+| `math-and-science-basics` | www.nj.gov | 1 |
+| `math-and-science-basics` | www.nrc.gov | 1 |
+| `math-and-science-basics` | www.urmc.rochester.edu | 1 |
+| `math-and-science-basics` | www.vdh.virginia.gov | 1 |
 | `performance` | learn.microsoft.com | 44 |
 | `performance` | raw.githubusercontent.com | 33 |
 | `performance` | docs.python.org | 11 |
@@ -1129,8 +1197,8 @@ again.
 | `mechanical-and-electrical-engineering` | ntrs.nasa.gov | 16 |
 | `mechanical-and-electrical-engineering` | docs.scipy.org | 15 |
 | `mechanical-and-electrical-engineering` | nvlpubs.nist.gov | 14 |
+| `mechanical-and-electrical-engineering` | www.ecfr.gov | 13 |
 | `mechanical-and-electrical-engineering` | arxiv.org | 12 |
-| `mechanical-and-electrical-engineering` | www.ecfr.gov | 11 |
 | `mechanical-and-electrical-engineering` | ahtt.mit.edu | 9 |
 | `mechanical-and-electrical-engineering` | www.nasa.gov | 9 |
 | `mechanical-and-electrical-engineering` | www.clippard.com | 8 |
@@ -1271,6 +1339,7 @@ again.
 | `mechanical-and-electrical-engineering` | www.skm.com | 1 |
 | `mechanical-and-electrical-engineering` | www.st.com | 1 |
 | `mechanical-and-electrical-engineering` | www.ul.com | 1 |
+| `mechanical-and-electrical-engineering` | www.ustsubaki.com | 1 |
 | `mechanical-and-electrical-engineering` | www.vishay.com | 1 |
 | `mechanical-and-electrical-engineering` | www.we-online.com | 1 |
 | `mechanical-and-electrical-engineering` | www.weather.gov | 1 |

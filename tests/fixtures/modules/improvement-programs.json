@@ -1,0 +1,54 @@
+[
+  {
+    "query": "whats the difference between lean, six sigma and toc",
+    "should_trigger": true
+  },
+  {
+    "query": "we do none of this today, can a 40 person fab shop even use lean?",
+    "should_trigger": true
+  },
+  {
+    "query": "is it true 70% of lean programs fail",
+    "should_trigger": true
+  },
+  {
+    "query": "write the outline for a kaizen event procedure",
+    "should_trigger": true
+  },
+  {
+    "query": "what should our daily standup meeting procedure cover",
+    "should_trigger": true
+  },
+  {
+    "query": "is a lean bronze certificate worth anything",
+    "should_trigger": true
+  },
+  {
+    "query": "consultant says his kaizen saved us 45k, how do I check that",
+    "should_trigger": true
+  },
+  {
+    "query": "why did our 5s and kaizen program die after a year",
+    "should_trigger": true
+  },
+  {
+    "query": "how do I set up a kanban for hardware",
+    "should_trigger": false,
+    "note": "`workplace-and-flow-tools`"
+  },
+  {
+    "query": "what does a green belt have to know about sigma levels",
+    "should_trigger": false,
+    "note": "`six-sigma-and-variation`"
+  },
+  {
+    "query": "is iso 9001 certification worth it for us",
+    "should_trigger": false,
+    "note": "`shop-quality`"
+  },
+  {
+    "query": "how do I word the steps of a work instruction",
+    "should_trigger": false,
+    "note": "`work-instructions`"
+  }
+]

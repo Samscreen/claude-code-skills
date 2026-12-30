@@ -30,6 +30,9 @@ it and covers the choices it leaves. What a legacy language does is `coding`'s `
 Read the module that fits the request, and each one a request spans. Each holds its rules,
 mistakes, audit checks, reasons, dated facts and sources.
 
+Then find that module's entry in [assets/related.md](assets/related.md). It names what to read
+first, and what's usually needed with it: open those the request needs, not all of them.
+
 | Module | Read it for |
 |---|---|
 | [`repo-structure`](references/repo-structure.md) | Layouts by project type and ecosystem, where tests and each kind of file go, feature or layer folders, naming files and folders, monorepo or several repositories, and moving files without losing history |

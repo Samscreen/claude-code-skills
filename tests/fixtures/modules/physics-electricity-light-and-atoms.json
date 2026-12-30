@@ -1,0 +1,54 @@
+[
+  {
+    "query": "find the electric field halfway between two charges",
+    "should_trigger": true
+  },
+  {
+    "query": "which way does the induced current flow when the magnet drops through the ring",
+    "should_trigger": true
+  },
+  {
+    "query": "where is the image if the object is 12 cm from a 20 cm lens",
+    "should_trigger": true
+  },
+  {
+    "query": "why does a soap bubble have colors",
+    "should_trigger": true
+  },
+  {
+    "query": "explain time dilation with an example",
+    "should_trigger": true
+  },
+  {
+    "query": "what wavelength does hydrogen give off going from n=3 to n=2",
+    "should_trigger": true
+  },
+  {
+    "query": "how much is left after 5 half lives",
+    "should_trigger": true
+  },
+  {
+    "query": "what is the difference between a becquerel, a gray and a sievert",
+    "should_trigger": true
+  },
+  {
+    "query": "what size breaker for a 20 hp motor at 480 volts",
+    "should_trigger": false,
+    "note": "`circuits-and-motors`"
+  },
+  {
+    "query": "where do I bond the neutral on a separate transformer",
+    "should_trigger": false,
+    "note": "`electromagnetism-and-power`"
+  },
+  {
+    "query": "pick a flyback diode for a 24 V relay",
+    "should_trigger": false,
+    "note": "`electronics`"
+  },
+  {
+    "query": "how many decibels quieter if I stand twice as far away",
+    "should_trigger": false,
+    "note": "`acoustics`"
+  }
+]

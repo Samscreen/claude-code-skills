@@ -13,7 +13,8 @@ spares. It builds on arithmetic with units, on `operating-systems` for what a fl
 ## Rules
 
 1. **Safety first.** Never open a power supply: it holds a dangerous charge after it's unplugged. A
-   PC inside a machine's cabinet is for a qualified person, with the machine locked out.
+   PC inside a machine's cabinet is for a qualified person, with the machine locked out, its drives
+   left for their labels' wait, and everything in reach tested dead (fact `tf-wait`).
 2. **Find the bottleneck before buying.** Work out what each part could do at best, by hand. The
    smallest answer is the limit, and a faster anything else changes nothing.
 3. **Bytes moved usually beat calculations done.** Count both.

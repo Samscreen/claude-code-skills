@@ -37,6 +37,9 @@ oracles.
 Read the module that fits the request, and each one a request spans. Each holds its rules,
 mistakes, audit checks, reasons, dated facts and sources.
 
+Then find that module's entry in [assets/related.md](assets/related.md). It names what to read
+first, and what's usually needed with it: open those the request needs, not all of them.
+
 | Module | Read it for |
 |---|---|
 | [`performance-and-concurrency`](references/performance-and-concurrency.md) | Slow code, and code that runs at once: reading a profile or flame graph, a job that slows as it goes, the wrong data structure, asyncio tasks that vanish, Go contexts and cancellation, a blocked event loop, races, free-threaded Python and the GIL |

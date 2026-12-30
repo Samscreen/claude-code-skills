@@ -1,0 +1,54 @@
+[
+  {
+    "query": "my store marked it up 20% and then took 20% off, why isn't it the same price",
+    "should_trigger": true
+  },
+  {
+    "query": "I've got two sides of a triangle and one angle, how do I get the third side",
+    "should_trigger": true
+  },
+  {
+    "query": "round tank laying on its side, dipstick says a foot, how much is in there",
+    "should_trigger": true
+  },
+  {
+    "query": "solve log x + log(x-3) = 1, I keep getting two answers and one's wrong",
+    "should_trigger": true
+  },
+  {
+    "query": "how do I add two forces pulling at different angles",
+    "should_trigger": true
+  },
+  {
+    "query": "my kid's homework: how many ways can you pick 4 people out of 12",
+    "should_trigger": true
+  },
+  {
+    "query": "calculator says sin(30) is -0.988, what's wrong with it",
+    "should_trigger": true
+  },
+  {
+    "query": "what's the B squared minus 4AC thing for telling an ellipse from a hyperbola",
+    "should_trigger": true
+  },
+  {
+    "query": "how do I convert inch-pounds to newton meters and carry the plus or minus through",
+    "should_trigger": false,
+    "note": "`engineering-calculations`"
+  },
+  {
+    "query": "what's the angle between two sloped plates that are both tilted",
+    "should_trigger": false,
+    "note": "`applied-mathematics`"
+  },
+  {
+    "query": "find where this ugly curve crosses zero in Python",
+    "should_trigger": false,
+    "note": "`numerical-methods`"
+  },
+  {
+    "query": "what are the odds two people in a room of 30 share a birthday",
+    "should_trigger": false,
+    "note": "`probability-and-statistics`"
+  }
+]

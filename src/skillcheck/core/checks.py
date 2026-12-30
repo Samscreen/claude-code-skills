@@ -19,6 +19,7 @@ from skillcheck.core import (
     drafts,
     facts,
     frontmatter,
+    links,
     modules,
     reporting,
     scripts,
@@ -52,10 +53,10 @@ MAX_DESCRIPTION_LENGTH = 1024
 # window at 4 characters a token: 8,000 characters for a 200,000-token model, 40,000 for a
 # million (its code, read on 2.1.301). Over that, the skills used least keep only their names.
 # So coverage grows by modules, which cost nothing until read, and the skills stay few: each
-# description is capped well under the spec's limit, and the listing is held to 25 skills at 240,
+# description is capped well under the spec's limit, and the listing is held to 27 skills at 240,
 # which leaves room on a 200,000-token model for Anthropic's skills beside them (ROADMAP.md).
 DESCRIPTION_CAP = 250
-MAX_SKILLS = 25
+MAX_SKILLS = 27
 LISTING_BUDGET = MAX_SKILLS * (240 + 20)
 MAX_COMPATIBILITY_LENGTH = 500
 # Both the spec and Claude Code's docs: "Keep SKILL.md under 500 lines." The whole file loads
@@ -161,6 +162,8 @@ class Finding:
 class Report:
     skills: int = 0
     modules: int = 0
+    # Weighted links between modules, in docs/module-links.jsonl (core/links.py).
+    links: int = 0
     # Every installed skill's description is listed to the model, and the listing has a budget:
     # in one session 50 skills' 26,620 characters left the last 9 with no description at all.
     description_chars: int = 0
@@ -194,6 +197,8 @@ class Report:
             f"{self.skills} skill(s), {self.modules} module(s), "
             f"{self.description_chars} description characters, {self.facts} fact(s)"
         )
+        if self.links:
+            counts += f", {self.links} link(s)"
         if self.drafts:
             counts += f", {len(self.drafts)} draft(s): {', '.join(self.drafts)}"
         found = f"{len(self.findings)} finding(s)"
@@ -251,6 +256,8 @@ def check_repository(root: Path, project: bool = False) -> Report:
     names = {skill.name for skill in skills}
     found_modules = modules.check(root, skills, names, carriers, report.add)
     report.modules = len(found_modules)
+    if not project:
+        report.links = links.check(root, found_modules, report.add)
     _check_roadmap(root, names, report)
     _check_roadmap_modules(root, found_modules, report)
     _check_readme(root, names, report)

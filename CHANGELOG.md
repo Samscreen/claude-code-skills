@@ -6,6 +6,35 @@ Notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- `process-improvement`, a new skill with six modules: `improvement-programs`, `value-stream-mapping`, `workplace-and-flow-tools`,
+  `six-sigma-and-variation`, `time-study` and `uptime-and-downtime`. It says what lean, 5S, Six Sigma, TPM and the rest are for, what
+  the evidence for each is, how to run the tools, and what a written procedure for each needs.
+- `math-and-science-basics`, a new skill with five modules: `algebra-geometry-and-trigonometry`, `calculus-and-linear-algebra`,
+  `physics-motion-and-energy`, `physics-electricity-light-and-atoms` and `general-chemistry`, from high school to second-year college.
+- **Every module says what goes with it.** Each skill has a page, `assets/related.md`, naming for each module what to read first, what's
+  usually needed with it, what's nearby and what builds on it. More than 1,200 links, each weighted and most with a reason, are kept in one
+  list, `docs/module-links.jsonl`. `skillcheck --links` writes the pages, and a check fails a dead link, a module nothing links and a
+  circle of things to read first.
+- `equations-and-theory`: 235 more equations and laws, from algebra, physics and chemistry to the figures behind lean and Six Sigma.
+
+### Changed
+
+- `work-methods-and-layout`: stopwatch studies, OEE and changeovers moved to `process-improvement`, which it now points to.
+- `coding`: two sentences shorter in its contract, with nothing lost.
+
+### Fixed
+
+- `thermodynamics-and-fluids`: since January 1, 2026, the owner of a machine holding 15 pounds or more of an HFC refrigerant must work out its
+  leak rate at each top-up, and repair it past a limit. The rule named only who may open the circuit.
+- Eight places that said to lock out a machine and stop there now say that a drive stays charged afterward: wait the time on its label,
+  then test its DC bus before touching it. They're the engineering router, `circuits-and-motors`, `plc-and-machine-networks`,
+  `controls-and-signals`, `machine-data`, `machine-upkeep`, `digital-and-embedded-systems` and `computer-hardware`.
+- `machine-design`: the stretch at which a drive chain is changed falls as the largest sprocket's tooth count rises, from 1.5% to 0.8%.
+  The rule gave 1.5% to 2% for all.
+- `shop-quality`: a control chart can work on short runs when it follows the machine, not the part number. The rule said to leave charts out.
+
 ## [0.1.102] - 2026-12-30
 
 ### Added

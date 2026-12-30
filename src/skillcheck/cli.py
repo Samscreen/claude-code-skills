@@ -1,12 +1,11 @@
 """Command-line entry point: ``skillcheck [ROOT] [MODE]``.
 
-The modes are ``--due [DATE]``, ``--verify``, ``--outdated``, ``--examples``,
-``--triggers [NAME ...]``, ``--tries [NAME ...]``, ``--bom``,
-``--bom-check``, ``--new SKILL``, ``--new-module MODULE SKILL``, ``--move MODULE SKILL``,
-``--release-assets VERSION DIR``, ``--hash-name NAME ...`` and ``--time STAMP [ZONE]``, one at a
-time. With none, it runs
-every rule on the repository. ``--project`` points the run, ``--due``, ``--verify``,
-``--examples``, ``--triggers`` and ``--tries`` at a repository's own skills in ``.claude/``.
+The modes are ``--due [DATE]``, ``--verify``, ``--outdated``, ``--examples``, ``--triggers [NAME
+...]``, ``--tries [NAME ...]``, ``--bom``, ``--bom-check``, ``--links``, ``--new SKILL``,
+``--new-module MODULE SKILL``, ``--move MODULE SKILL``, ``--release-assets VERSION DIR``,
+``--hash-name NAME ...`` and ``--time STAMP [ZONE]``, one at a time. With none, it runs every rule
+on the repository. ``--project`` points the run, ``--due``, ``--verify``, ``--examples``,
+``--triggers`` and ``--tries`` at a repository's own skills in ``.claude/``.
 """
 
 import argparse
@@ -14,7 +13,7 @@ from datetime import UTC, date, datetime
 from pathlib import Path
 
 from skillcheck import bom, examples, move, outdated, release, scaffold, triggers
-from skillcheck.core import content, facts, times
+from skillcheck.core import content, facts, links, modules, times
 from skillcheck.core.checks import PLACEHOLDER, check_repository
 
 # The modes that read a whole repository, or write to one, and so never take --project.
@@ -22,6 +21,7 @@ WHOLE_REPOSITORY = (
     "outdated",
     "bom",
     "bom_check",
+    "links",
     "new",
     "new_module",
     "move",
@@ -100,6 +100,11 @@ def main(argv: list[str] | None = None) -> int:
         "--bom-check",
         action="store_true",
         help="name each dependency-map file that no longer matches the repository",
+    )
+    mode.add_argument(
+        "--links",
+        action="store_true",
+        help=f"write each skill's {links.PAGE}, what goes with each module, from {links.MAP}",
     )
     mode.add_argument(
         "--new",
@@ -188,6 +193,16 @@ def main(argv: list[str] | None = None) -> int:
         for path in bom.write(args.root):
             print(f"wrote {path}")
         print(f"skillcheck: dependency map written, {_summary(args.root)}")
+        return 0
+    if args.links:
+        found = [
+            module
+            for page in sorted((args.root / "skills").glob("*/SKILL.md"))
+            for module in (modules.router(page.parent) or ([], []))[0]
+        ]
+        for path in links.write(args.root, found):
+            print(f"wrote {path}")
+        print(f"skillcheck: what goes with each of {len(found)} module(s)")
         return 0
     if args.release_assets:
         return _release(args.root, *args.release_assets)

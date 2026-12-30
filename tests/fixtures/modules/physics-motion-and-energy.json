@@ -1,0 +1,54 @@
+[
+  {
+    "query": "how fast is a block going at the bottom of a 30 degree ramp with friction",
+    "should_trigger": true
+  },
+  {
+    "query": "help me draw the free body diagram for a car going round a banked curve",
+    "should_trigger": true
+  },
+  {
+    "query": "a ball is thrown at 20 m/s off a roof, how far from the building does it land",
+    "should_trigger": true
+  },
+  {
+    "query": "two carts collide and stick, how much energy is lost",
+    "should_trigger": true
+  },
+  {
+    "query": "why does a solid ball beat a hoop down a ramp",
+    "should_trigger": true
+  },
+  {
+    "query": "how long does a satellite 500 km up take to go round",
+    "should_trigger": true
+  },
+  {
+    "query": "explain why the pressure drops where the pipe gets narrower",
+    "should_trigger": true
+  },
+  {
+    "query": "what is entropy, in plain words, my physics midterm is tomorrow",
+    "should_trigger": true
+  },
+  {
+    "query": "how much will this I-beam sag with 2 tons in the middle",
+    "should_trigger": false,
+    "note": "`statics-and-strength`"
+  },
+  {
+    "query": "our vibrating screen shakes the building at 900 rpm, which springs",
+    "should_trigger": false,
+    "note": "`dynamics-and-vibration`"
+  },
+  {
+    "query": "size the air receiver for a blast cabinet",
+    "should_trigger": false,
+    "note": "`thermodynamics-and-fluids`"
+  },
+  {
+    "query": "how long does a red hot plate take to cool to 60 C",
+    "should_trigger": false,
+    "note": "`heat-transfer`"
+  }
+]

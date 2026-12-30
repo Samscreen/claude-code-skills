@@ -39,6 +39,9 @@ meets them.
 Read the module that fits the request, and each one a request spans. Each holds its rules,
 mistakes, audit checks, reasons, dated facts and sources.
 
+Then find that module's entry in [assets/related.md](assets/related.md). It names what to read
+first, and what's usually needed with it: open those the request needs, not all of them.
+
 | Module | Read it for |
 |---|---|
 | [`review-loops`](references/review-loops.md) | Agent sessions reviewing each other's work: rounds and turns between two repositories, messages, closing a round on evidence, shared contracts, and stopping for a person |

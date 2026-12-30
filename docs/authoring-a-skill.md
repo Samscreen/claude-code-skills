@@ -119,7 +119,7 @@ and dependencies. A second version of a published rule drifts from the first.
    the situations its modules cover, so a request for any of them loads it. Claude Code lists
    every skill's name and description within a budget, and past it the skills used least keep
    only their names, so the name says what the skill is for. `skillcheck` enforces the cap, and
-   holds the whole listing to room for 25 skills: coverage grows by modules.
+   holds the whole listing to room for 27 skills: coverage grows by modules.
 7. **Shape.** A skill is a router and its modules.
    - **`SKILL.md`,** under 500 lines and 20,000 characters: the situations it loads for, what
      applies to every module, and a section headed `Modules` with a table, `Module | Read it for`,
@@ -145,6 +145,12 @@ and dependencies. A second version of a published rule drifts from the first.
    - **One home:** a module's name is unique across the repository and never changes, and a
      skill made of modules holds no other Markdown in `references/`. Its `ROADMAP.md` row names
      its skill.
+   - **Links to what goes with it,** in `docs/module-links.jsonl`, one line a pair: 3 for a module
+     to read first, 2 for one usually needed with it, 1 for see also, and a reason in a few words.
+     Be strict, because each strong link is something more to read: at most three at 3 and six at 2.
+     `uv run skillcheck --links` then writes each skill's `assets/related.md`, both ways round. The
+     `links` rule fails a module nothing links, a circle of things to read first, and a page that's
+     out of date.
 
    `skillcheck` checks the headings, the limit and the one home, and that no section is empty; a
    reviewer checks the rest. Every skill is made of modules except the

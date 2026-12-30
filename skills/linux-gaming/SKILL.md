@@ -36,6 +36,9 @@ answering.
 Read the module that fits the request, and each one a request spans. Each holds its rules,
 mistakes, audit checks, reasons, dated facts and sources.
 
+Then find that module's entry in [assets/related.md](assets/related.md). It names what to read
+first, and what's usually needed with it: open those the request needs, not all of them.
+
 | Module | Read it for |
 |---|---|
 | [`linux-gaming`](references/linux-gaming.md) | Windows games on Linux: Proton, Proton Experimental and GE-Proton, forcing a version per game, launch options and Proton logs, ProtonDB and Steam Deck ratings, Easy Anti-Cheat, BattlEye and kernel anti-cheat, Bazzite's images, updates, rollback and pinning, ntsync, Lutris, Heroic and Bottles, gamescope and MangoHud, and fixes for shader stutter, controllers, lost Steam Cloud saves and Denuvo lockouts |

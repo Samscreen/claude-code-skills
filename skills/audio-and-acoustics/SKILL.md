@@ -48,6 +48,9 @@ and mounts, and `electronics` for circuits. Open the earlier one too when a requ
 Read the module that fits the request, and each one a request spans. Each holds its rules,
 mistakes, audit checks, reasons, dated facts and sources.
 
+Then find that module's entry in [assets/related.md](assets/related.md). It names what to read
+first, and what's usually needed with it: open those the request needs, not all of them.
+
 | Module | Read it for |
 |---|---|
 | [`acoustics`](references/acoustics.md) | Sound levels: adding, subtracting and carrying decibels over distance, A, C and Z weighting, Leq and maximums, sound power, octave bands, sound level meters, classes, calibration and phone apps, wind, humidity and barriers outdoors, and why pipes and cavities ring |

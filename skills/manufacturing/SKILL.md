@@ -44,6 +44,9 @@ IDs.
 Read the module that fits the request, and each one a request spans. Each holds its rules,
 mistakes, audit checks, reasons, dated facts and sources.
 
+Then find that module's entry in [assets/related.md](assets/related.md). It names what to read
+first, and what's usually needed with it: open those the request needs, not all of them.
+
 | Module | Read it for |
 |---|---|
 | [`manufacturing-terms`](references/manufacturing-terms.md) | What a fabrication term means, its standard and international names, its translations and traps; looking one up; adding terms; mapping a company's words onto the glossary |
@@ -74,7 +77,7 @@ mistakes, audit checks, reasons, dated facts and sources.
 | [`stock-and-material-planning`](references/stock-and-material-planning.md) | Trusting plate and hardware counts: cycle counting, tolerances, units, which remnants to keep, buying for steady or uneven demand, labels, and a script that checks a stock export |
 | [`quoting-and-selling`](references/quoting-and-selling.md) | Pricing a custom job by quantity, margin or markup, what a quote says, whose terms win, steel tariffs in and out, export control, sales tax certificates, freight class, damage claims, tie-down |
 | [`buying-machines`](references/buying-machines.md) | Buying a new or used shop machine: what the order says, power and fault current, floor and air, acceptance tests, holding back payment |
-| [`work-methods-and-layout`](references/work-methods-and-layout.md) | How long work should take and how to arrange it: time study, rating and allowances, work sampling, TMU, standard time, learning curves, takt and line balance, bottlenecks, Little's law, one worker on several machines, changeovers, cells, aisles and layout, OEE, critical path, float, earned value, and unions and time studies |
+| [`work-methods-and-layout`](references/work-methods-and-layout.md) | How to arrange work, and what a standard time is made of: rating and allowances, work sampling, TMU, learning curves, takt and line balance, bottlenecks, Little's law, one worker on several machines, cells, aisles and layout, critical path, float, earned value, and the law on changing standards with a union |
 
 ## When something here is wrong
 

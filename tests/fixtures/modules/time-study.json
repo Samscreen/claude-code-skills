@@ -1,0 +1,54 @@
+[
+  {
+    "query": "we've never timed anything in the shop, how do we start without ticking everybody off",
+    "should_trigger": true
+  },
+  {
+    "query": "write me a procedure for doing a time study on the press brake",
+    "should_trigger": true
+  },
+  {
+    "query": "how many pieces do i need to time before the number is any good",
+    "should_trigger": true
+  },
+  {
+    "query": "can i use the hours off our old jobs in the ERP to quote new ones, they look all over the place",
+    "should_trigger": true
+  },
+  {
+    "query": "want a formula for laser time from cut length and pierces instead of guessing",
+    "should_trigger": true
+  },
+  {
+    "query": "what do i add for bathroom breaks and fatigue, is it 15%",
+    "should_trigger": true
+  },
+  {
+    "query": "who should be allowed to change a standard time and how do we record it",
+    "should_trigger": true
+  },
+  {
+    "query": "guys are on piece rate and the machine was down 4 hours, do i owe them for that",
+    "should_trigger": true
+  },
+  {
+    "query": "how long will the 50th one take if the first took 6 hours",
+    "should_trigger": false,
+    "note": "`work-methods-and-layout`"
+  },
+  {
+    "query": "why do the welders keep walking over to check the tag board, can we drop that",
+    "should_trigger": false,
+    "note": "`studying-work`"
+  },
+  {
+    "query": "how should i lay out the steps and pictures on the work instruction sheet",
+    "should_trigger": false,
+    "note": "`work-instructions`"
+  },
+  {
+    "query": "orders take 6 weeks but only 5 hours of work, where does the rest go",
+    "should_trigger": false,
+    "note": "`value-stream-mapping`"
+  }
+]

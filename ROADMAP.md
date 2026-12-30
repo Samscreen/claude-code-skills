@@ -25,7 +25,7 @@ on any repository's path.
 
 ## Where things stand
 
-As of 2026-12-29, all 25 skills have shipped, and three kinds of work are left.
+As of 2026-12-29, all 27 skills have shipped, and three kinds of work are left.
 
 **6 new modules, and additions to 8 shipped ones.** Each waits for the owner to run its research
 prompt. A session then checks each claim at its source and builds the module. In the order
@@ -67,7 +67,9 @@ research. These rules are that structure.
 2. **A module is the unit of content.** It is one file, `skills/<skill>/references/<module>.md`,
    whose name is unique across the repository and never changes, because research, facts and
    lessons are keyed to it. It holds everything it needs: scope, rules, mistakes, audit checks,
-   why, dated facts and sources. It names other modules but never links into them. Its trigger
+   why, dated facts and sources. It names other modules but never links into them. How they lead to
+   one another, with a weight from 1 to 3, is in `docs/module-links.jsonl`, and
+   `skillcheck --links` writes each skill's `assets/related.md` from it. Its trigger
    tests, the requests that must reach it, sit beside it in `tests/fixtures/modules/`.
 3. **`SKILL.md` routes.** It holds what applies to every module of the skill, such as the
    contract every code change meets, and a table that says which module to read for which
@@ -97,6 +99,8 @@ research. These rules are that structure.
 | `computer-science` | `engineering` | What a program stands on, at about fifth-year level: algorithms, discrete math, languages and parsers, proving a program right, operating systems, distributed systems, computer hardware, and firmware | shipped |
 | `audio-and-acoustics` | `engineering` | Sound: measuring it, noise and rooms, loudspeakers and microphones, digital audio, recording and mixing, live sound, podcasts and video, and what people hear | shipped |
 | `crushing-and-screening` | `engineering` | Rock, gravel and other loose material: testing it, breaking it, sorting it, moving it, and running the whole plant safely | shipped |
+| `process-improvement` | `engineering` | Lean, Six Sigma and the rest: which fits, how to map, time and measure work, and what a procedure on it needs | shipped |
+| `math-and-science-basics` | `engineering` | High school to second-year math, physics and chemistry: which law fits, where it stops, and a source for each | shipped |
 | `performance` | `engineering` | Making a program faster, smaller or lighter, and showing it still gives the same answers | shipped |
 | `testing` | `engineering` | Writing, reviewing or fixing tests, and choosing a test strategy | shipped |
 | `architecture` | `engineering` | Laying out a repository: where each file and folder goes, designing APIs, designing systems and plans, modernizing old code, and turning a request or a spreadsheet into a tool | shipped |
@@ -203,6 +207,17 @@ Grouped by subject; the Skill column is each module's one home.
 | `screening-and-sizing` | `crushing-and-screening` | Is a screen big enough and doing its job: efficiency tests, screen area, bed depth, which deck limits, stroke and speed, horizontal, inclined or trommel, pegged or blinded decks, wet screening, media by duty | shipped | on request | owner |
 | `plant-flow-and-balance` | `crushing-and-screening` | A whole crushing, screening or washing plant: tons that don't add up, circulating load, the bottleneck, surge piles, sizes that won't sell, wash water and ponds, belt scales, rain, and whether MSHA or OSHA covers a site, down to one portable screen | shipped | on request | owner |
 | `bulk-solids-handling` | `crushing-and-screening` | Hoppers and bins that bridge, rathole or collapse, feeders, belt conveyors (capacity, slope, power, tracking, slip, holdbacks), chutes and transfer points, stockpiles, segregation, bucket elevators, screws, dust at transfers, and bin and conveyor safety | shipped | on request | owner |
+| `improvement-programs` | `process-improvement` | Lean, TPS, Six Sigma, theory of constraints, TPM, TQM, kaizen events, A3, hoshin, PDCA, daily meetings, ISO 9001, Shingo and Baldrige compared; the ideas under them, which fits a small shop, what the evidence says, who certifies whom, why programs die, what such a procedure needs | shipped | on request | owner |
+| `value-stream-mapping` | `process-improvement` | Value stream maps, process charts, swimlanes, SIPOC, spaghetti diagrams: which map to draw and how, value-added and the eight wastes, lead-time ladder, process cycle efficiency, percent complete and accurate, job shops and offices, and what a mapping procedure needs | shipped | on request | owner |
+| `workplace-and-flow-tools` | `process-improvement` | 5S and its audit, visual controls, andon, standard work, mistake-proofing (poka-yoke), quick changeover (SMED), kanban, CONWIP, POLCA, supermarkets, cells, one-piece flow, leveling, operator care: what each solves, where it fails, how to size it, and what a procedure on it needs | shipped | on request | owner |
+| `six-sigma-and-variation` | `process-improvement` | DMAIC, 8D, five whys, Pareto, control charts, Cp and Cpk, gauge studies, the 1.5 sigma shift, rolled yield, the cost of poor quality, short runs, and what a company procedure on any of these must contain | shipped | on request | owner |
+| `time-study` | `process-improvement` | How long work takes and finding out: a time study with a phone or a watch, how many cycles, rating and allowances, times by part size, cleaning job record times, predetermined times, writing a time study or standard-time procedure, and US law on piece rates and quotas | shipped | on request | owner |
+| `uptime-and-downtime` | `process-improvement` | How much of the time a machine makes good parts and what stops it: OEE, TEEP, availability and utilization, downtime reason codes and log sheets, arc-on and spindle time, MTBF and MTTR in use, what an hour down costs, and writing a procedure for logging downtime or reporting OEE | shipped | on request | owner |
+| `algebra-geometry-and-trigonometry` | `math-and-science-basics` | Percents, powers, logs, quadratics, inequalities, graphs, complex numbers, sums, counting, areas and volumes, a part-full tank, triangles from sides and angles, sine and cosine, radians, adding vectors, conics, and how many digits to keep | shipped | on request | owner |
+| `calculus-and-linear-algebra` | `math-and-science-basics` | First and second year calculus and linear algebra: limits, derivatives, best sizes, linked rates, integrals, series tests, gradients, saddles, polar area, Green's, Stokes' and the divergence theorems, elimination, determinants, eigenvalues, least squares | shipped | on request | owner |
+| `physics-motion-and-energy` | `math-and-science-basics` | A first or second year physics question on motion, forces, friction, circular motion, gravity and orbits, work and energy, collisions, spin and torque, springs, waves, fluids, heat, gases or the laws of thermodynamics, and which law fits | shipped | on request | owner |
+| `physics-electricity-light-and-atoms` | `math-and-science-basics` | A first or second year physics question on charge, fields, voltage, capacitors, simple circuits, magnets, induction, light, lenses, interference, relativity, photons, atoms, half-life or radiation units, and which law fits | shipped | on request | owner |
+| `general-chemistry` | `math-and-science-basics` | First-year chemistry: atoms, bonds, shapes, naming, moles, limiting reagent, solutions, the gas law, heats of reaction, rates, equilibrium, pH, buffers, batteries, phases, organic groups, how plastics form, and what never to mix at home | shipped | on request | owner |
 | `document-search` | `data` | Searching a company's documents and answering from them: FTS5, part numbers, revisions, extraction, citations checked by code, permissions, testing | shipped | standard | R48 |
 | `reporting-copy` | `data` | A second copy of a cloud ERP's data for reports: ways out, licenses, key paging, deletes, checked loads, data age, snapshots, the store, and who reads pay | shipped | standard | R52 |
 | `data-intake` | `data` | Taking in CSV, Excel, PDF and web data other people made: checked, held, loaded once, undone | shipped | standard | R74 |
@@ -380,7 +395,7 @@ Grouped by subject; the Skill column is each module's one home.
 | `machine-safety` | `manufacturing` | Guarding by machine type, lockout, electrical approval and CE marks, noise, hexavalent chromium, hydrogen over water tables, who to call | shipped | standard | R46 |
 | `buying-machines` | `manufacturing` | Buying new or used shop machines: order terms, power, fault current, floor and air, factory and floor acceptance, payment held back | shipped | standard | R46 |
 | `work-instructions` | `manufacturing` | Work instructions and training people follow: detail, pictures, languages, teaching from them, and keeping them true | shipped | standard | R71 |
-| `work-methods-and-layout` | `manufacturing` | How long work should take and how to arrange it: time study, rating and allowances, work sampling, TMU, standard time, learning curves, takt and line balance, bottlenecks, Little's law, one worker on several machines, changeovers, cells, aisles and layout, OEE, critical path, float, earned value, and unions and time studies | shipped | on request | owner |
+| `work-methods-and-layout` | `manufacturing` | How to arrange work, and what a standard time is made of: rating and allowances, work sampling, TMU, learning curves, takt and line balance, bottlenecks, Little's law, one worker on several machines, cells, aisles and layout, critical path, float, earned value, and the law on changing standards with a union | shipped | on request | owner |
 | `stock-and-material-planning` | `manufacturing` | Trusted stock counts, plate remnants with their heat numbers, and planning what to buy | shipped | standard | R72 |
 | `shop-safety-program` | `manufacturing` | Safety beyond the machine: cranes, slings and forklifts, hot work and fire, chemicals, electricity, air, and OSHA records | shipped | standard | R82 |
 | `everyday-process-settings` | `manufacturing` | Starting settings for MIG on carbon steel and stainless, laser, waterjet, drilling, milling and turning, and the test piece that proves them | shipped | standard | R83 |

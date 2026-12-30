@@ -61,7 +61,8 @@ office side of a machine's network is `shop-floor-network` in `operations`.
 ### Safe stops
 
 14. **Safe torque off isn't "off".** The drive's main circuits stay live (fact `pn-sto`). It's never
-    a lockout.
+    a lockout. After lockout the drive is still charged: wait the time on its label, then have its
+    DC bus tested before anyone touches it or its motor (facts `tf-wait` and `tf-capacitor`).
 15. **It doesn't brake.** The motor coasts (fact `pn-coast`), and a vertical axis can fall unless
     something holds it.
 16. **It usually has two inputs, and losing only one is a fault,** on the drive read here (fact
@@ -92,9 +93,9 @@ no longer answers, and B shows damaged frames on the port that leads to it.
 
 - Not proven: that C is bad. A good device with no link or no supply looks the same.
 - Look first at the cable between B and C, its two plugs, and C's supply.
-- Swap that cable for a known good one, with the machine stopped and locked out, and count clean
-  hours. If the errors stay, C's sending side is as likely as B's receiving side: bypass or swap C,
-  then B.
+- Swap that cable for a known good one, with the machine stopped, locked out and its drives proven
+  dead, and count clean hours. If the errors stay, C's sending side is as likely as B's receiving
+  side: bypass or swap C, then B.
 
 ## Mistakes
 
@@ -111,7 +112,7 @@ no longer answers, and B shows damaged frames on the port that leads to it.
 | Check | What to look for | Severity | Fix |
 |---|---|---|---|
 | Emergency stop | Only an ordinary PLC bit between the button and the stop | `BLOCKER` | Hardwired or safety-rated, by the maker or a machine-safety engineer |
-| Safe torque off | Used as a lockout, or with nothing holding a vertical axis | `BLOCKER` | Lock out power, block the axis |
+| Safe torque off | Used as a lockout, or with nothing holding a vertical axis | `BLOCKER` | Lock out power, wait, test the DC bus, block the axis |
 | Forces | Any left on, or none recorded | `BLOCKER` | List them, and clear them by rule 11 |
 | Saved program | No copy, or one never compared with the machine | `GAP` | Rules 9 and 10 |
 | Network alarm | A part ordered from the first alarm alone | `DRIFT` | Rules 20 to 22 |

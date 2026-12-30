@@ -29,6 +29,9 @@ about software structure to `architecture`, and finding out what people do at wo
 Read the module that fits the request, and each one a request spans. Each holds its rules,
 mistakes, audit checks, reasons, dated facts and sources.
 
+Then find that module's entry in [assets/related.md](assets/related.md). It names what to read
+first, and what's usually needed with it: open those the request needs, not all of them.
+
 | Module | Read it for |
 |---|---|
 | [`checking-and-deciding`](references/checking-and-deciding.md) | Framing research by its decision, who is placed to know, checking quotes and AI reports, vendor claims, conflicting sources, weak studies, when to stop, reversible choices, premortems, a first week on a new subject |

@@ -1,0 +1,54 @@
+[
+  {
+    "query": "how do I do a value stream map in a job shop",
+    "should_trigger": true
+  },
+  {
+    "query": "what counts as value added",
+    "should_trigger": true
+  },
+  {
+    "query": "our quotes take 6 days, map the office process",
+    "should_trigger": true
+  },
+  {
+    "query": "is it true parts wait 95% of the time",
+    "should_trigger": true
+  },
+  {
+    "query": "what is process cycle efficiency and what's a good number",
+    "should_trigger": true
+  },
+  {
+    "query": "swimlane or sipoc or vsm, which one",
+    "should_trigger": true
+  },
+  {
+    "query": "write what a process mapping procedure needs to have",
+    "should_trigger": true
+  },
+  {
+    "query": "list the 8 wastes with shop examples",
+    "should_trigger": true
+  },
+  {
+    "query": "how many cycles do I need to time on the brake",
+    "should_trigger": false,
+    "note": "`time-study`"
+  },
+  {
+    "query": "what makes a queue explode when the brake is 90% busy",
+    "should_trigger": false,
+    "note": "`overrides-and-slack`"
+  },
+  {
+    "query": "where should we put the new laser",
+    "should_trigger": false,
+    "note": "`work-methods-and-layout`"
+  },
+  {
+    "query": "how do I log why the laser was down",
+    "should_trigger": false,
+    "note": "`uptime-and-downtime`"
+  }
+]

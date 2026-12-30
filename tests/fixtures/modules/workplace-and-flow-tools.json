@@ -1,0 +1,54 @@
+[
+  {
+    "query": "what goes in a 5s audit procedure",
+    "should_trigger": true
+  },
+  {
+    "query": "how many kanban cards do I need",
+    "should_trigger": true
+  },
+  {
+    "query": "brake changeover takes 40 min, how do we cut it",
+    "should_trigger": true
+  },
+  {
+    "query": "is batch size of one realistic for us",
+    "should_trigger": true
+  },
+  {
+    "query": "does 5s actually raise productivity",
+    "should_trigger": true
+  },
+  {
+    "query": "kanban vs conwip for custom work",
+    "should_trigger": true
+  },
+  {
+    "query": "write up a mistake proofing procedure outline",
+    "should_trigger": true
+  },
+  {
+    "query": "can we skip lockout during a die change",
+    "should_trigger": true
+  },
+  {
+    "query": "what order should jobs run in at the brake",
+    "should_trigger": false,
+    "note": "`dispatching-rules`"
+  },
+  {
+    "query": "how much sheet should we keep on hand",
+    "should_trigger": false,
+    "note": "`stock-and-material-planning`"
+  },
+  {
+    "query": "set up a pm schedule for the laser",
+    "should_trigger": false,
+    "note": "`machine-upkeep`"
+  },
+  {
+    "query": "what does oee of 60% mean",
+    "should_trigger": false,
+    "note": "`uptime-and-downtime`"
+  }
+]

@@ -53,6 +53,9 @@ finds a line and misses the exception or trap beside it. Each holds its rules,
 mistakes, audit checks, reasons, dated facts and sources. A module names a fact by its ID, such
 as fact `node20`, and the fact's row is in whichever module holds it.
 
+Then find that module's entry in [assets/related.md](assets/related.md). It names what to read
+first, and what's usually needed with it: open those the request needs, not all of them.
+
 | Module | Read it for |
 |---|---|
 | [`commits-and-pull-requests`](references/commits-and-pull-requests.md) | writing a commit message, naming a branch, opening or reviewing a pull request, choosing and checking the commit grammar, or the address commits carry |

@@ -33,6 +33,9 @@ prompt injection is `agent-engineering`'s `ai-agent-security`, and locking down 
 Read the module that fits the request, and each one a request spans. Each holds its rules,
 mistakes, audit checks, reasons, dated facts and sources.
 
+Then find that module's entry in [assets/related.md](assets/related.md). It names what to read
+first, and what's usually needed with it: open those the request needs, not all of them.
+
 | Module | Read it for |
 |---|---|
 | [`secure-coding`](references/secure-coding.md) | Threat modeling a change, authorization, security logging, a security review against the OWASP Top 10, ASVS and the CWE Top 25, code an AI wrote, and what scanners catch and miss |

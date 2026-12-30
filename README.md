@@ -67,7 +67,7 @@ mkdir -p ~/Downloads ~/.agents/skills && curl -fsSLo ~/Downloads/skills.zip http
 unzip -qo ~/Downloads/skills.zip -x release.json -d ~/.agents/skills
 ```
 
-Start the tool again, and ask it to list its skills: there are 25, from `agent-engineering` to
+Start the tool again, and ask it to list its skills: there are 27, from `agent-engineering` to
 `visual-design`. The Windows commands haven't been run on Windows yet.
 
 ### Any AI chat, with nothing to install
@@ -115,6 +115,8 @@ Once they're installed, ask the way you normally would. Some requests that load 
 | "Two of our servers sometimes do the same job. Why?" | `computer-science` |
 | "We boxed in the pump and it's louder than before. Why?" | `audio-and-acoustics` |
 | "Our screen blinds every time it rains. What do we change first?" | `crushing-and-screening` |
+| "Write us a procedure for logging machine downtime." | `process-improvement` |
+| "How much is left in a round tank lying on its side?" | `math-and-science-basics` |
 | "What's this formula based on, and when does it stop working?" | `mechanical-and-electrical-engineering` |
 | "Is this vendor's claim true?" | `research-and-decisions` |
 
@@ -198,6 +200,7 @@ Each skill opens with a table of its modules and when to read each. The first be
 | [`manufacturing`](skills/manufacturing/SKILL.md) | Metal fabrication: choosing plate, cutting, bending, welding, machining, drawings and quality; stock, quotes and shipping; work instructions; safety, with draft lockout and safety forms; and buying, guarding and maintaining machines |
 | [`mechanical-and-electrical-engineering`](skills/mechanical-and-electrical-engineering/SKILL.md) | Machine drawings, PLCs and faults, and engineering at about fifth-year level: math, strength, machine parts, fatigue, materials, vibration, motors, electronics, heat, fluids and controls |
 | [`crushing-and-screening`](skills/crushing-and-screening/SKILL.md) | Rock, gravel, recycled concrete and topsoil: testing it, crushers and settings, sizing screens, conveyors and bins, dust, and balancing a whole plant |
+| [`process-improvement`](skills/process-improvement/SKILL.md) | Lean, 5S, Six Sigma and the rest compared: value stream maps, changeovers, control charts, time studies, uptime, and what a procedure on each needs |
 | [`audio-and-acoustics`](skills/audio-and-acoustics/SKILL.md) | Sound: measuring it, quieting machines and rooms, loudspeakers and microphones, digital audio, recording and mixing, meetings and shows, podcasts, and what people hear |
 | [`optimization-and-scheduling`](skills/optimization-and-scheduling/SKILL.md) | Schedules, rosters and lead times by solver or simple rule, with room for people's judgment |
 
@@ -205,6 +208,7 @@ Each skill opens with a table of its modules and when to read each. The first be
 
 | Skill | What it helps with |
 |---|---|
+| [`math-and-science-basics`](skills/math-and-science-basics/SKILL.md) | High school to second-year algebra, calculus, physics and chemistry: which law fits, where it stops, and a source for each |
 | [`research-and-decisions`](skills/research-and-decisions/SKILL.md) | Checking a report, quote or AI answer at its source, running an experiment that proves something, what a machine or a job really costs, and choosing between options |
 | [`human-factors`](skills/human-factors/SKILL.md) | What a habit, workaround or double check is for, before a change removes it |
 
@@ -233,8 +237,9 @@ flowchart TB
 
 ## What comes next
 
-Being written now: lean, Six Sigma and time study, high school and first-year math and science, and
-engineering built around everyday jobs, such as a pump that won't make its flow. After those come
+Being written now: engineering built around everyday jobs, such as a pump that won't make its flow,
+and what each trade expects of an operator, a welder or a maintenance technician. After those come
+taxes, retirement, saving and business finance, then
 modules on testing features that use AI, building MCP servers, desktop programs with Qt, Linux PCs
 at work, a home server and network, and a company's public pages. Each of those waits for its
 research, so none has a date. [ROADMAP.md](ROADMAP.md#where-things-stand) says what every

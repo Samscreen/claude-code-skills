@@ -53,7 +53,8 @@ accounts and unapproved AI tools.
 
 ### Sensors are electrical work
 
-- **Fitting one inside a cabinet is a qualified person's job,** with the power locked out.
+- **Fitting one inside a cabinet is a qualified person's job,** locked out, any drive left for its
+  label's wait, then tested dead (fact `tf-wait`).
   "Qualified" means trained and shown able on that equipment (fact `mdt-osha`). At home, use an
   electrician too.
 - **A current sensor shows power drawn, not good work.** Warm-up and idle draw too: record each
@@ -199,7 +200,7 @@ if __name__ == "__main__":
 | Check | What to look for | Severity | Fix |
 |---|---|---|---|
 | Write rights | An account or port that can change the machine | `BLOCKER` | A read-only account; close the port |
-| Work in a live cabinet | Sensors fitted by someone unqualified | `BLOCKER` | An electrician, power locked out |
+| Work in a live cabinet | Sensors fitted by someone unqualified | `BLOCKER` | An electrician, locked out and proven dead |
 | Silent gaps | No record of restarts and outages | `GAP` | A gap table, shown on the report |
 | Only totals, or one time, kept | No raw readings; no collector time | `GAP` | Store both |
 | Named operators in reports | A person's name beside run time | `DRIFT` | Report by machine and job |

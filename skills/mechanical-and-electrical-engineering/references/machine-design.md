@@ -64,7 +64,10 @@ fit is written down.
     than V-belts.
 16. **Align for hot, measure cold.** Work out each shaft's rise. A flexible coupling allows
     misalignment, but the bearings pay.
-17. **Chain stretch is pin wear.** Change the chain at 1.5% to 2%, and worn sprockets with it.
+17. **Chain stretch is pin wear, and big sprockets allow less of it.** By the tooth count of the
+    largest sprocket, change a roller drive chain at 1.5% up to 60 teeth, 1.2% to 80, 1.0% to 99
+    and 0.8% from 100 (fact `mde-chain`). The 2% figure is for conveyor chain. Change worn sprockets
+    with it. Lifting, leaf and sling chain have their own limits.
 
 ### Screws, brakes, springs, seals and plain bearings
 
@@ -192,6 +195,7 @@ assert abs(jams - shifted) < 0.002
 | `mde-agma` | A 2025 metric gear-rating edition | [Gear Technology, July 2025](https://www.geartechnology.com/decades-in-the-making-ansi-agma-2101-e25) | "New factors added to the standard were Y I reverse bending factor" | 2026-12-29 | 2027-12-29 |
 | `mde-iso` | ISO 281's revision passed to final draft in May 2026 | [Genorma](https://genorma.com/en/standards/iso-dis-281) | "DIS approved for registration as FDIS" | 2026-12-29 | 2027-12-29 |
 | `mde-belt` | Heat may halve V-belt life | [Gates maintenance manual](https://help.bdsbearing.com/hubfs/Knowledge%20Base/Gates/Gates%20Industrial%20Belt%20and%20Drive%20Preventative%20Maintenance.pdf) | "rise in ambient temperature – may cut V-belt life in half" | 2026-12-29 | 2027-12-29 |
+| `mde-chain` | Big sprockets allow less chain stretch | [Tsubaki](https://www.ustsubaki.com/pdf/the-complete-guide.pdf) | "sprockets with large numbers of teeth are very limited in stretch percentage" | 2026-12-30 | 2028-12-30 |
 | `mde-screw` | Shaking may call for a lock on a power screw | [Roton](https://www.roton.com/screw-university/types-of-screws/power-screws/) | "In vibrating environments, some locking means may be needed" | 2026-12-29 | 2027-12-29 |
 
 ## Sources

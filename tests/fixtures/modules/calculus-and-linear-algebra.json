@@ -1,0 +1,54 @@
+[
+  {
+    "query": "what size can uses the least metal for one liter",
+    "should_trigger": true
+  },
+  {
+    "query": "calc says the integral of 1/x^2 from -1 to 1 is -2, how is that negative",
+    "should_trigger": true
+  },
+  {
+    "query": "water's going into a cone at 2 gallons a minute, how fast is it coming up",
+    "should_trigger": true
+  },
+  {
+    "query": "does 1/2 + 1/3 + 1/4 and so on ever stop growing",
+    "should_trigger": true
+  },
+  {
+    "query": "how do I find the eigenvalues of a 3 by 3 by hand",
+    "should_trigger": true
+  },
+  {
+    "query": "why do I need an extra r when I integrate in polar",
+    "should_trigger": true
+  },
+  {
+    "query": "my system of equations came out 0 = 0, now what",
+    "should_trigger": true
+  },
+  {
+    "query": "second derivative test gave zero, is it a max or a min",
+    "should_trigger": true
+  },
+  {
+    "query": "how long until this tank cools to 80 degrees, dT/dt depends on T",
+    "should_trigger": false,
+    "note": "`differential-equations`"
+  },
+  {
+    "query": "my numerical derivative gets worse as I shrink the step",
+    "should_trigger": false,
+    "note": "`numerical-methods`"
+  },
+  {
+    "query": "fit a line to my gauge readings and tell me how good it is",
+    "should_trigger": false,
+    "note": "`probability-and-statistics`"
+  },
+  {
+    "query": "how do I turn a rotation matrix into roll, pitch and yaw",
+    "should_trigger": false,
+    "note": "`applied-mathematics`"
+  }
+]

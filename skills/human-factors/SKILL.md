@@ -40,6 +40,9 @@ that fits before answering.
 Read the module that fits the request, and each one a request spans. Each holds its rules,
 mistakes, audit checks, reasons, dated facts and sources.
 
+Then find that module's entry in [assets/related.md](assets/related.md). It names what to read
+first, and what's usually needed with it: open those the request needs, not all of them.
+
 | Module | Read it for |
 |---|---|
 | [`human-factors`](references/human-factors.md) | Removing, automating or redesigning a step people take: what a habit, workaround, double check or familiar tool is for, purpose versus bias or drift, keep or change or override, the dip after a tool change, take-over skill and trust in automation, and keeping facts apart from preferences |

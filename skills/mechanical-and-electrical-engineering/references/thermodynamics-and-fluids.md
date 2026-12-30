@@ -66,7 +66,11 @@ already apply the first law. They're about the mistakes that get past people who
     Assuming complete combustion gives over 5,000 °C. At equilibrium a fifth of the products is
     carbon monoxide, which only outside air burns off: ventilate.
 16. **Never use acetylene over 15 psig,** and never in plain copper pipe (fact `tfl-acetylene`).
-17. **Opening a refrigerant circuit is for a certified technician** (fact `tfl-refrigerant`).
+17. **Opening a refrigerant circuit is for a certified technician** (fact `tfl-refrigerant`). **The
+    owner has a duty too, since January 1, 2026.** If the machine holds 15 pounds or more of an HFC
+    refrigerant (fact `tfl-leakrule`), work out its leak rate at every top-up (fact `tfl-owner`).
+    Past the yearly limit, 10, 20 or 30% by type, it must be repaired within 30 days, or 120 if a
+    process has to shut down. Home and light commercial air conditioning is exempt.
 
 ### Property programs
 
@@ -174,6 +178,8 @@ assert 5000 < tank < 5150
 | `tfl-margin` | A margin | [DOE, pumping](https://www.energy.gov/sites/prod/files/2014/05/f16/pump.pdf) | "that NPSHA is 25% higher than NPSHR for all" | 2026-12-29 | 2028-12-29 |
 | `tfl-acetylene` | The pressure limit | [29 CFR 1910.253](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.253) | "in excess of 15 psig (103 kPa gauge pressure) or 30 psia" | 2026-12-29 | 2027-12-29 |
 | `tfl-refrigerant` | Certified technicians | [40 CFR 82.161](https://www.ecfr.gov/current/title-40/section-82.161) | "during the maintenance, service, repair, or disposal of appliances" | 2026-12-29 | 2027-12-29 |
+| `tfl-leakrule` | Leak rule size | [40 CFR 84.106](https://www.ecfr.gov/current/title-40/section-84.106) | "with a full charge of 15 or more pounds of refrigerant" | 2026-12-30 | 2027-12-30 |
+| `tfl-owner` | Owner works out the rate | [40 CFR 84.106](https://www.ecfr.gov/current/title-40/section-84.106) | "must calculate the leak rate every time refrigerant is added to an appliance" | 2026-12-30 | 2027-12-30 |
 | `tfl-reference` | Reference states differ | [CoolProp, high-level interface](https://coolprop.org/coolprop/HighLevelAPI.html) | "You should always be comparing differences in enthalpy rather than absolute values" | 2026-12-29 | 2027-12-29 |
 
 ## Sources
@@ -186,5 +192,5 @@ assert 5000 < tank < 5150
 | CoolProp 8.2.0 and Cantera 3.2.0, run on 2026-12-29 | Property and flame values | MIT; BSD |
 
 ASME's vessel, piping and repair standards are sold and weren't read, so no test pressure is given.
-The PVC row, the friction factor and the refrigerant rules are partly from memory. Flame
+The PVC row and the friction factor are partly from memory. Flame
 temperatures are ideal: a real torch is cooler.

@@ -27,8 +27,9 @@ fits before answering.
    whoever keeps the print.
 3. **Stopped isn't dead.** After an emergency stop, safe torque off or a closed valve, name what
    still holds power, pressure, height or heat.
-4. **Work inside a cabinet or on a pressure line is for a qualified person,** locked out. Ask who
-   will do it before saying where to measure.
+4. **Work inside a cabinet or on a pressure line is for a qualified person,** locked out and
+   proven dead. A drive stays charged after lockout: wait the time on its label, then test its DC
+   bus. Ask who will do it before saying where to measure.
 5. **Never suggest bypassing a safety device,** changing a machine's program or forcing a point to
    find a fault.
 6. **Measure before replacing.** Give the next reading to take and what each result would mean,
@@ -58,6 +59,9 @@ Open the earlier module too when a request leans on it.
 
 Read the module that fits the request, and each one a request spans. Each holds its rules,
 mistakes, audit checks, reasons, dated facts and sources.
+
+Then find that module's entry in [assets/related.md](assets/related.md). It names what to read
+first, and what's usually needed with it: open those the request needs, not all of them.
 
 | Module | Read it for |
 |---|---|
